@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   appendRequestedLengthReminder,
@@ -120,5 +122,62 @@ describe('adherence check', () => {
     );
     expect(report.requiredTerms.join(' ')).not.toMatch(/\d\s*자/);
     expect(report.missingTerms.join(' ')).not.toMatch(/\d\s*자/);
+  });
+});
+
+// Log review 2026-11-27 (owner: "여전히 분량에 맞춰서 안 쓰던데요"): wordings the parser misread, a saved personal prompt
+// beating this post's request, and app length guides (homefeed, shopping) that had no exception for a user count.
+describe('wordings found in the 2026-11-27 review', () => {
+  it('"최소 N자" is a floor, "N자 내로 / 까지" is a cap', () => {
+    expect(parseRequestedBodyLength('최소 2000자')).toEqual({ kind: 'atLeast', min: 2000 });
+    expect(parseRequestedBodyLength('적어도 1800자는 써 주세요')).toEqual({ kind: 'atLeast', min: 1800 });
+    expect(parseRequestedBodyLength('2000자 내로')).toEqual({ kind: 'atMost', max: 2000 });
+    expect(parseRequestedBodyLength('1500자까지만')).toEqual({ kind: 'atMost', max: 1500 });
+  });
+
+  it('reads a count without "자" when it follows 글자수 · 분량 · 본문', () => {
+    expect(parseRequestedBodyLength('글자수 2500')).toEqual({ kind: 'around', target: 2500, min: 2250, max: 2750 });
+    expect(parseRequestedBodyLength('본문 2000 이상')).toEqual({ kind: 'atLeast', min: 2000 });
+    expect(parseRequestedBodyLength('분량은 3,000 정도')).toEqual({ kind: 'around', target: 3000, min: 2700, max: 3300 });
+    expect(parseRequestedBodyLength('본문 사진 3장')).toBeNull();
+    expect(parseRequestedBodyLength('분량 1000% 늘려')).toBeNull();
+    expect(parseRequestedBodyLength('본문 2026년 기준으로')).toBeNull();
+  });
+
+  it('keeps "공백 제외" and says so in the contract and the reminder', () => {
+    const length = parseRequestedBodyLength('공백 제외 2000자')!;
+    expect(length).toEqual({ kind: 'around', target: 2000, min: 1800, max: 2200, spaces: 'excluded' });
+    expect(parseRequestedBodyLength('2000자 이상(공백 빼고)')).toEqual({ kind: 'atLeast', min: 2000, spaces: 'excluded' });
+    expect(buildRequestedLengthContract(length)).toContain('공백 제외');
+    expect(buildRequestedLengthContract(length)).not.toContain('공백 포함');
+    expect(buildRequestedLengthReminder(length)).toContain('공백 제외');
+    expect(buildRequestedLengthReminder({ kind: 'atLeast', min: 1500 })).toContain('공백 포함');
+  });
+
+  it("this post's request wins over a count in the saved personal prompt", () => {
+    expect(parseRequestedBodyLength('항상 3000자 이상으로 써줘\n\n[이번 글 요청사항]\n이번엔 1500자 이내로')).toEqual({ kind: 'atMost', max: 1500 });
+    expect(parseRequestedBodyLength('항상 3000자 이상으로 써줘\n\n[이번 글 요청사항]\n표로 정리해줘')).toEqual({ kind: 'atLeast', min: 3000 });
+  });
+
+  it('the contract names every app length guide it overrides', () => {
+    const contract = buildRequestedLengthContract({ kind: 'atLeast', min: 2000 });
+    expect(contract).toContain('홈판');
+    expect(contract).toContain('쇼핑');
+  });
+});
+
+describe('app length guides give way to a user count', () => {
+  const read = (rel: string) => readFileSync(join(process.cwd(), rel), 'utf8');
+
+  it('homefeed and shopping prompts carry the same exception the seo prompt has', () => {
+    expect(read('src/prompts/seo/base.prompt')).toMatch(/\[사용자 추가 지시사항\]에 본문 글자 수가 적혀 있으면/);
+    expect(read('src/prompts/homefeed/base.prompt')).toMatch(/분량 안내:[^\n]*\n[^\n]*\[사용자 추가 지시사항\]에 본문 글자 수가 적혀 있으면/);
+    expect(read('src/prompts/affiliate/base.prompt')).toMatch(/\[사용자 추가 지시사항\]에 본문 글자 수가 적혀 있으면/);
+  });
+
+  it('the shopping evidence-sized target never goes under the requested minimum, and the request is always logged', () => {
+    const source = read('src/contentGenerator.ts');
+    expect(source).toMatch(/raiseMinCharsForRequest\(resolveAffiliateContentLengthTarget\(source, minChars\), source\.customPrompt\)/);
+    expect(source).toMatch(/📏 요청 분량: \$\{describeRequestedLength\(/);
   });
 });

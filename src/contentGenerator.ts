@@ -185,7 +185,7 @@ import {
 } from './contentGenerationFailurePolicy.js';
 import { assessCustomPromptAdherence } from './contentPromptAdherence.js';
 import { buildCustomPromptReminderBlock, buildRequestChecklistBlock } from './contentRequestSections.js';
-import { appendRequestedLengthReminder, raiseMinCharsForRequest } from './contentRequestedLength.js';
+import { appendRequestedLengthReminder, describeRequestedLength, parseRequestedBodyLength, raiseMinCharsForRequest } from './contentRequestedLength.js';
 import {
   buildOpenAiGenerationFailureMessage,
   classifyOpenAiFailure,
@@ -6384,12 +6384,18 @@ async function generateStructuredContentInternal(
   let minChars = options.minChars ?? 2500; // ✅ [v1.4.14] 3000→2500 (출력 토큰 -15%, SEO 안전 1500자 이상 유지)
   // [2026-11-25] A body length the user typed in the request field raises the working target (time limit, output budget).
   const requestRaisedMinChars = raiseMinCharsForRequest(minChars, source.customPrompt);
+  // [2026-11-27] Always say what was read: a request under the default target used to leave no trace in the log.
+  const requestedBodyLength = parseRequestedBodyLength(source.customPrompt);
+  if (requestedBodyLength) {
+    console.log(`[ContentGenerator] 📏 요청 분량: ${describeRequestedLength(requestedBodyLength)}${requestedBodyLength.spaces === 'excluded' ? ' (공백 제외)' : ''}`);
+  }
   if (requestRaisedMinChars > minChars) {
     console.log(`[ContentGenerator] 📏 요청사항의 본문 분량 반영: ${minChars} → ${requestRaisedMinChars}자`);
     minChars = requestRaisedMinChars;
   }
   if (source.contentMode === 'affiliate') {
-    const evidenceSizedTarget = resolveAffiliateContentLengthTarget(source, minChars);
+    // [2026-11-27] The evidence-sized target must not go under a length the user asked for.
+    const evidenceSizedTarget = raiseMinCharsForRequest(resolveAffiliateContentLengthTarget(source, minChars), source.customPrompt);
     if (evidenceSizedTarget < minChars) {
       console.log(`[ContentGenerator] 🛒 쇼핑 근거량 기반 분량 조정: ${minChars} → ${evidenceSizedTarget}자 (반복 경고문 방지)`);
       minChars = evidenceSizedTarget;

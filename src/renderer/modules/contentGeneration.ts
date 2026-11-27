@@ -828,7 +828,7 @@ export async function generateContentFromUrl(
 
     // ✅ 진행률 업데이트 - AI 생성 중
     showUnifiedProgress(30, '🤖 AI 글 생성 중...', `${selectedModelLabel(generator)} 모델로 콘텐츠 생성 중`);
-    appendLog(`🤖 ${selectedModelLabel(generator)} 모델로 AI 글 생성 중... (${minChars}자 목표)`);
+    appendLog(`🤖 ${selectedModelLabel(generator)} 모델로 AI 글 생성 중...`);
     if (activeModal.addLog) activeModal.addLog(`🤖 ${selectedModelLabel(generator)} 모델로 콘텐츠 생성 중...`);
     appendContentGenerationRetryNotice(activeModal);
 
@@ -1494,7 +1494,7 @@ export async function generateContentFromKeywords(
     // ✅ 진행률 업데이트 - AI 생성 중
     const crawlStatus = crawledText ? ' (실시간 정보 기반)' : '';
     showUnifiedProgress(35, '🤖 AI 글 생성 중...', `${selectedModelLabel(generator)} 모델로 콘텐츠 생성 중${crawlStatus}`);
-    appendLog(`🤖 ${selectedModelLabel(generator)} 모델로 AI 글 생성 중... (${minChars}자 목표)${crawlStatus}`);
+    appendLog(`🤖 ${selectedModelLabel(generator)} 모델로 AI 글 생성 중...${crawlStatus}`);
     appendContentGenerationRetryNotice(activeModal);
 
     const apiResponse = await apiClient.call(
