@@ -7,6 +7,8 @@
 // 자동으로 바꿔치지 않는다. 목록을 보여주고 **사용자가 고른다** — 검색량과 문서수를
 // 나란히 보여줘서 왜 그 키워드인지 화면에서 판단할 수 있게 한다.
 
+import { applyLewordPickExtras } from './lewordPickApply.js';
+
 interface LewordBoardPick {
   keyword: string;
   searchVolume: number | null;
@@ -22,6 +24,8 @@ interface LewordBoardPick {
   layoutHeadline?: string;
   /* [2026-09-30] 오늘의 글감 브리프에만 있다 — 키워드만으로는 무슨 글인지 안 보인다. */
   briefTitle?: string;
+  /* [2026-11-27] 브리프의 작성 안내 — 추가 요청사항 칸에 그대로 넣는 구간형 글. */
+  requestText?: string;
 }
 
 interface LewordBoardSection {
@@ -217,6 +221,11 @@ async function loadLewordBoard(): Promise<void> {
     }
     list.innerHTML = buildLewordSectionsHtml(sections);
     lewordSetListOpen(true);
+    // [2026-11-27] keyword → pick, same order as rendering (first occurrence wins), so a click can find its brief.
+    const picksByKeyword = new Map<string, LewordBoardPick>();
+    sections.forEach((section) => section.picks.forEach((pick) => {
+      if (!picksByKeyword.has(pick.keyword)) picksByKeyword.set(pick.keyword, pick);
+    }));
     list.querySelectorAll<HTMLButtonElement>('.leword-pick').forEach((item) => {
       item.addEventListener('click', () => {
         const input = lewordById<HTMLInputElement>(LEWORD_IDS.keyword);
@@ -227,8 +236,18 @@ async function loadLewordBoard(): Promise<void> {
         input.dataset.keywordOrigin = 'leword';
         input.dataset.keywordOriginValue = input.value;
         input.dispatchEvent(new Event('input', { bubbles: true }));
+        // [2026-11-27] Carry the rest of the brief: writing guide + field. `lane` is a category name only for briefs.
+        const pick = picksByKeyword.get(item.dataset.keyword || '');
+        const applied = applyLewordPickExtras({
+          requestText: pick?.requestText,
+          field: pick?.briefTitle !== undefined ? pick.lane : undefined,
+        });
         lewordSetListOpen(false);
-        try { (window as any).toastManager?.success?.(`키워드 적용: ${input.value}`); } catch { /* ignore */ }
+        let message = `키워드 적용: ${input.value}`;
+        if (applied.requestFilled) message += ' · 작성 안내 채움';
+        if (applied.categoryLabel) message += ` · 카테고리 ${applied.categoryLabel}`;
+        if (applied.requestKeptUserText) message += ' · 요청사항은 적어 두신 글 그대로';
+        try { (window as any).toastManager?.success?.(message); } catch { /* ignore */ }
       });
     });
   } catch (error) {

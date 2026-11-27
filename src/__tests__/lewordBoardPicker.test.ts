@@ -114,6 +114,77 @@ describe('panel fold/unfold', () => {
   });
 });
 
+/**
+ * [2026-11-27] Stage B: picking a brief carries the whole brief — keyword, writing guide, category.
+ */
+describe('picking a brief carries its writing guide and field', () => {
+  const GUIDE = '이렇게 쓰세요: 제목의 질문에 답한다.\n반드시 들어갈 내용:\n- 항목 하나\n- 항목 둘';
+  const guidedBrief = { ...brief, keyword: '100일의 거짓말 김유정', lane: '방송', briefTitle: '김유정 화제성 1위', requestText: GUIDE };
+  // Same lane text as a category name, but from a non-brief board: it must NOT drive the category.
+  const laneOnlyNiche = { ...niche, keyword: '방송 틈새', lane: '방송' };
+  const sections = [
+    { key: 'briefs' as const, label: '오늘의 글감', publishedAt: '2026-11-27T03:00:00.000Z', picks: [guidedBrief] },
+    { key: 'niche' as const, label: '실검 틈새', publishedAt: '2026-11-27T03:00:00.000Z', picks: [laneOnlyNiche] },
+  ];
+  const toast = vi.fn();
+
+  beforeEach(() => {
+    toast.mockClear();
+    document.body.innerHTML = `
+      <input id="unified-keywords" />
+      <textarea id="unified-extra-request"></textarea>
+      <select id="unified-article-type" data-user-selected="false">
+        <option value="">카테고리를 선택해주세요</option>
+        <option value="broadcast">방송</option>
+      </select>
+      <button id="leword-board-btn">📋 오늘의 글감 불러오기 (leword)</button>
+      <div id="leword-board-meta" style="display:none"></div>
+      <button id="leword-board-toggle" style="display:none">▼ 펼치기</button>
+      <div id="leword-board-list" style="display:none"></div>`;
+    (window as any).toastManager = { success: toast };
+    (window as any).api = { getLewordBoard: vi.fn(async () => ({ success: true, board: { picks: [guidedBrief, laneOnlyNiche], sections, publishedAt: sections[0].publishedAt, measured: {} } })) };
+  });
+
+  async function loadBoard() {
+    initLewordBoardPicker();
+    document.getElementById('leword-board-btn')!.click();
+    await new Promise((r) => setTimeout(r, 0));
+    await new Promise((r) => setTimeout(r, 0));
+  }
+
+  it('clicking a brief fills keyword + request text + category, and the toast says what happened', async () => {
+    await loadBoard();
+    document.querySelector<HTMLButtonElement>('.leword-pick[data-keyword="100일의 거짓말 김유정"]')!.click();
+    expect((document.getElementById('unified-keywords') as HTMLInputElement).value).toBe('100일의 거짓말 김유정');
+    expect((document.getElementById('unified-extra-request') as HTMLTextAreaElement).value).toBe(GUIDE);
+    expect((document.getElementById('unified-article-type') as HTMLSelectElement).value).toBe('broadcast');
+    expect(toast).toHaveBeenCalledTimes(1);
+    expect(toast.mock.calls[0][0]).toBe('키워드 적용: 100일의 거짓말 김유정 · 작성 안내 채움 · 카테고리 방송');
+  });
+
+  it('keeps text the user already wrote and says so in the same single toast', async () => {
+    await loadBoard();
+    (document.getElementById('unified-extra-request') as HTMLTextAreaElement).value = '내 요청';
+    document.querySelector<HTMLButtonElement>('.leword-pick[data-keyword="100일의 거짓말 김유정"]')!.click();
+    expect((document.getElementById('unified-extra-request') as HTMLTextAreaElement).value).toBe('내 요청');
+    expect(toast).toHaveBeenCalledTimes(1);
+    expect(toast.mock.calls[0][0]).toBe('키워드 적용: 100일의 거짓말 김유정 · 카테고리 방송 · 요청사항은 적어 두신 글 그대로');
+  });
+
+  it('a non-brief pick never sets the category from its lane, and clears a guide it filled earlier', async () => {
+    await loadBoard();
+    const select = document.getElementById('unified-article-type') as HTMLSelectElement;
+    document.querySelector<HTMLButtonElement>('.leword-pick[data-keyword="방송 틈새"]')!.click();
+    expect(select.value).toBe('');
+    expect(toast.mock.calls[0][0]).toBe('키워드 적용: 방송 틈새');
+
+    document.querySelector<HTMLButtonElement>('.leword-pick[data-keyword="100일의 거짓말 김유정"]')!.click();
+    expect((document.getElementById('unified-extra-request') as HTMLTextAreaElement).value).toBe(GUIDE);
+    document.querySelector<HTMLButtonElement>('.leword-pick[data-keyword="방송 틈새"]')!.click();
+    expect((document.getElementById('unified-extra-request') as HTMLTextAreaElement).value).toBe('');
+  });
+});
+
 describe('wiring locks', () => {
   it('index.html has the toggle next to the meta line and the main fetches the briefs first', () => {
     const html = read('../public/index.html');

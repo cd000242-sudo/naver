@@ -703,6 +703,7 @@ try {
     'retiredImageEngineGate.js',
     // ✅ [v2.11.206] 장소(지도) 미리 확정 UI — 사진 모드 장소 블록
     'placePicker.js',
+    'lewordPickApply.js',
     'lewordBoardPicker.js',
     'agentModelSelect.js',
     // [2026-11-04] 에이전트 글 검수 방식 선택 (priceInfoModal 이 import)

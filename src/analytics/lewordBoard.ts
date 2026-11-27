@@ -14,6 +14,8 @@
 // 검색량과 문서수가 붙은 키워드다. 이걸 쓰면 32자 뉴스 제목이 키워드 자리에 들어가는
 // 일이 사라진다(그게 노출률 83% 허수의 뿌리였다).
 
+import { buildLewordRequestText, parseBriefGuide } from './lewordBriefRequest.js';
+
 /** 공개 보드 주소. 로그인 없이 읽히는 무료 데이터다. */
 export const LEWORD_BOARD_URL = 'https://leaderspro.kr/data/issue-niche-board.json';
 
@@ -59,6 +61,8 @@ export interface LewordPick {
   readonly layoutHeadline?: string;
   /** 오늘의 글감 브리프 제목(브리프에만 있다). 키워드만으로는 무슨 글인지 안 보인다. */
   readonly briefTitle?: string;
+  /** Sectioned writing guide ready for the extra-request field (briefs only). */
+  readonly requestText?: string;
 }
 
 export interface LewordBoard {
@@ -223,6 +227,7 @@ export function parseTopicBriefs(raw: unknown): LewordBoard {
     if (!keyword || seen.has(keyword)) continue;
     seen.add(keyword);
     const timing = str(row.timing).toUpperCase();
+    const guide = parseBriefGuide(row);
     picks.push({
       keyword,
       searchVolume: num(row.searchVolume),
@@ -231,6 +236,7 @@ export function parseTopicBriefs(raw: unknown): LewordBoard {
       lane: str(row.field),
       recommended: true,
       briefTitle: str(row.title),
+      ...(guide ? { requestText: buildLewordRequestText(guide) } : {}),
     });
   }
 

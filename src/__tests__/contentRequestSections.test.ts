@@ -103,6 +103,34 @@ describe('구간형 요청 준수 검사', () => {
     expect(r.missingTerms).toContain('환자 간에 이니셜');
   });
 
+  // [2026-11-27] LEWORD brief guides write the avoid section as full sentences. Taking every word of such a
+  // sentence as a banned word failed 30 of 45 real briefs on ordinary words (시청률 · 공개 · 채널 · 출시).
+  it('문장으로 적은 금지 항목("…와 혼동하지 않는다")은 낱말 금지로 읽지 않는다', () => {
+    const customPrompt = [
+      '이렇게 쓰세요: 김유정의 2주 연속 1위 기록으로 시작한다.',
+      '반드시 들어갈 내용:',
+      '- TV-OTT 드라마 출연자 화제성 부문 1위였다고 답한다.',
+      '넣지 않을 내용:',
+      '- 출연자 화제성 순위를 작품 화제성, 배우 브랜드평판, 시청률 순위와 혼동하지 않는다.',
+      '- 결말을 단정하지 말 것',
+      '- 기사 발행일을 평가회 개최일로 쓰기',
+      '- 취항 목표를 확정된 운항 개시일로 단정하는 표현',
+      '- 항공권 판매가 시작됐다고 단정하는 표현을 피한다.',
+    ].join('\n');
+    const bodyPlain = '김유정은 TV-OTT 드라마 출연자 화제성 부문에서 2주 연속 1위였다. 드라마는 자체 최고 시청률 11.7%를 기록했고, 배우의 다음 작품도 관심을 모은다.';
+    const r = assessCustomPromptAdherence({ selectedTitle: '김유정 화제성 1위', bodyPlain }, { customPrompt });
+    expect(r.forbiddenTerms).toEqual([]);
+    expect(r.foundForbiddenTerms).toEqual([]);
+    expect(r.passed).toBe(true);
+  });
+
+  it('문장형 금지 항목이라도 괄호 · 따옴표로 짚은 낱말은 그대로 검사한다', () => {
+    const customPrompt = '반드시 들어갈 내용:\n- 신청 기한\n넣지 않을 내용:\n- 다른 시리즈(일본판)와 혼동하지 않는다.';
+    const r = assessCustomPromptAdherence({ selectedTitle: '신청 안내', bodyPlain: '신청 기한은 이달 말입니다. 일본판과는 다릅니다.' }, { customPrompt });
+    expect(r.foundForbiddenTerms).toContain('일본판');
+    expect(r.passed).toBe(false);
+  });
+
   it('"표로 정리하지 말 것" 같은 금지 구간은 표를 요구하는 것으로 읽지 않는다', () => {
     const r = assessCustomPromptAdherence({ selectedTitle: '신청 안내', bodyPlain: '신청 기한은 이달 말입니다. 준비 서류는 신분증입니다.' }, { customPrompt: '반드시 들어갈 내용\n신청 기한\n준비 서류\n넣지 않을 내용\n비교표로 정리하지 말 것' });
     expect(r.missingFeatures).toEqual([]);

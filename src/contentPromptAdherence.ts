@@ -300,10 +300,18 @@ function sectionTokens(text: string): string[] {
   return extractPromptTokens(text).filter((t) => !SECTION_GENERIC_TERMS.has(t));
 }
 
+/*
+ * [2026-11-27] An avoid item written as a full sentence ("A를 B와 혼동하지 않는다", "결말을 단정하지 말 것") forbids an
+ * action, not its words. Reading every word as banned failed 30 of 45 real LEWORD briefs on ordinary words
+ * (시청률 · 공개 · 채널 · 출시), and on a paid engine each false failure costs one more full generation.
+ */
+const AVOID_INSTRUCTION_SENTENCE = /(?:않는다|않기|않음|않습니다|않아야\s*한다|말\s*것|말기|마세요|안\s*된다|피한다|피할\s*것|삼간다|금지|(?:하|쓰|적|넣|붙이|옮기)기|하는\s*(?:표현|것))\s*[.。!]?\s*$/;
+
 function specificAvoidTerms(item: string): string[] {
   const inner = [...item.matchAll(/\(([^)]*)\)|["'“”‘’「」『』]([^"'“”‘’「」『』]+)["'“”‘’「」『』]/g)].map((m) => m[1] || m[2] || '');
   const tokens = inner.flatMap((part) => sectionTokens(part));
-  return tokens.length > 0 ? tokens : sectionTokens(item);
+  if (tokens.length > 0) return tokens;
+  return AVOID_INSTRUCTION_SENTENCE.test(item.trim()) ? [] : sectionTokens(item);
 }
 
 type SectionedAssessment = Pick<PromptAdherenceReport, 'requiredTerms' | 'missingTerms' | 'forbiddenTerms' | 'foundForbiddenTerms' | 'missingFeatures'> & {
