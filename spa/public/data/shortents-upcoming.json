@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T14:24:14.306Z",
+ "builtAt": "2026-11-28T14:34:17.368Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,40 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "러시아 캄차카 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T13:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 러시아 캄차카 반도서 규모 6.7 지진 발생",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-28T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160535?sid=104"
+    },
+    {
+     "title": "러 캄차카서 규모 6.7 지진…\"인명·재산 피해 가능성 낮아\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T13:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315529?sid=104"
+    },
+    {
+     "title": "러시아 캄차카반도서 규모 6.7 지진 발생",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-28T13:54:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3452954"
+    }
+   ]
+  },
   {
    "keyword": "사랑이 온다",
    "sources": [
@@ -17,7 +49,7 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-28T13:06:00.000Z",
    "exclusive": false,
@@ -44,12 +76,13 @@
    ]
   },
   {
-   "keyword": "최민정 4대회 금메달",
+   "keyword": "최민정 4대회 금메달!",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-11-28T13:28:00.000Z",
    "exclusive": false,
@@ -88,7 +121,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
+     "title": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"[살...",
      "press": "starnewskorea.com",
      "publishedAt": "2026-11-28T14:17:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003490853"
@@ -110,7 +143,6 @@
   {
    "keyword": "로또 당첨번호",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -139,43 +171,11 @@
      "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
     }
    ]
-  },
-  {
-   "keyword": "트럼프 이라크 지지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T12:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-28T13:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000522951?sid=104"
-    },
-    {
-     "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T13:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014350933?sid=104"
-    },
-    {
-     "title": "트럼프, 이라크 중앙정부 지지 표명…쿠르드 자치지역과 갈등 고조",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-28T12:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122430?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2057,
+  "flagged": 2059,
   "matched": 1013,
   "avgLeadMin": 695,
   "recent": [
