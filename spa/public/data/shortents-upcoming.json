@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T12:53:39.364Z",
+ "builtAt": "2026-11-28T13:03:46.366Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "1252회 로또 1등 당첨 번호",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 1,
-   "press": 29,
-   "firstArticleAt": "2026-11-28T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
-     "press": "jbnews.com",
-     "publishedAt": "2026-11-28T12:48:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
-    },
-    {
-     "title": "제1252회 로또 당첨번호 '9·19·23·28·33·44'…1등 16명, 각 17억5909만...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T12:30:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96146"
-    },
-    {
-     "title": "[오늘 로또] 1,252회 추첨 서울 52억·강원 35억…'잭팟' 터졌나",
-     "press": "namdonews.com",
-     "publishedAt": "2026-11-28T12:24:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=930698"
-    }
-   ]
-  },
-  {
-   "keyword": "신지아 그랑프리 금메달",
+   "keyword": "신지아, 시니어 그랑프리 첫 금메달!",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-11-28T11:27:00.000Z",
+   "firstArticleAt": "2026-11-28T11:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "피겨 신지아, 시니어 그랑프리 첫 금메달…日에 역전 우승",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-28T12:57:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/016/0002729846"
+    },
     {
      "title": "일본서 대형사고! 韓 신지아 金메달 도둑 맞을 뻔…219.02점→220.84점 \"I...",
      "press": "xportsnews.com",
@@ -65,27 +39,28 @@
      "press": "donga.com",
      "publishedAt": "2026-11-28T12:34:00.000Z",
      "link": "https://m.sports.naver.com/general/article/020/0003765923"
-    },
-    {
-     "title": "1.81점 열세 뒤집은 ‘개인 최고 220.84점’ 대역전극…신지아, NHK 트로...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-28T12:32:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/241/0003544029"
     }
    ]
   },
   {
    "keyword": "트럼프 이라크 지지",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 11,
    "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-11-28T11:33:00.000Z",
+   "firstArticleAt": "2026-11-28T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 이라크 중앙정부 지지 표명…쿠르드 자치지역과 갈등 고조",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-28T12:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122430?sid=104"
+    },
     {
      "title": "트럼프 “이라크, 석유 밀수 차단 노력 지지”",
      "press": "sedaily.com",
@@ -97,22 +72,17 @@
      "press": "ajunews.com",
      "publishedAt": "2026-11-28T12:36:00.000Z",
      "link": "https://www.ajunews.com/view/20261128212505023"
-    },
-    {
-     "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-28T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485629?sid=104"
     }
    ]
   },
   {
    "keyword": "강금실 무보수 명예직",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-11-28T11:38:00.000Z",
    "exclusive": false,
@@ -135,38 +105,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-11-28T12:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "철도노조 준법투쟁 지연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T11:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "철도노조 준법투쟁 첫 주말…“큰 불편 없어”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303212?sid=101"
-    },
-    {
-     "title": "철도노조 준법투쟁 첫 주말…광역전철 105대 지연",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416901?sid=102"
-    },
-    {
-     "title": "철도노조 준법 투쟁 사흘째...열차 운행 지연 잇따라",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-11-28T11:34:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261128184136AE09284&id=213890"
     }
    ]
   },
@@ -203,12 +141,12 @@
    ]
   },
   {
-   "keyword": "유지애 곽시양 결혼",
+   "keyword": "유지애 결혼",
    "sources": [
     "daum"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-28T11:44:00.000Z",
    "exclusive": true,
@@ -235,49 +173,23 @@
    ]
   },
   {
-   "keyword": "문무",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T11:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘문무’ 피범벅 이현욱, 수많은 시체 속에서 홀로 눈 떴다",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-28T12:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329438"
-    },
-    {
-     "title": "KBS 대하드라마 ‘문무’ 방영…경주 신라 유적 주목",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T12:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303200?sid=103"
-    },
-    {
-     "title": "‘문무’ 사면초가 놓인 김춘추의 승부수",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-28T12:16:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305903"
-    }
-   ]
-  },
-  {
-   "keyword": "김용준 전 소장 별세 87세",
+   "keyword": "김용준 전 헌법재판소장 별세",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-11-28T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김용준 전 헌법재판소장 별세… 장애 가진 첫 대법관",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-28T13:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968308?sid=102"
+    },
     {
      "title": "[부고]김용준(전 헌법재판소장)씨 별세",
      "press": "rightknow.co.kr",
@@ -289,113 +201,171 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-11-28T12:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003568602?sid=102"
-    },
-    {
-     "title": "김용준 전 헌재소장 별세...22세 때 최연소 판사 임용",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439447?sid=102"
     }
    ]
   },
   {
-   "keyword": "DL 이앤씨",
+   "keyword": "대만 지방선거 개표",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-28T11:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이해욱 DL그룹 회장의 갑질…잊을 만하면 터진다",
-     "press": "dongponews.net",
-     "publishedAt": "2026-11-28T12:12:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=61959"
+     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
     },
     {
-     "title": "DL이앤씨 심야·주말 호출, 수당은?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T12:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288569"
+     "title": "대만 지방선거 양당 접전…국민당 11곳·민진당 10곳 우세",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014350930?sid=104"
     },
     {
-     "title": "'폭행 벌금형' DL 회장, 직원 400명 심야 소집해 또 '갑질' 논란",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-11-28T12:10:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95318"
+     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "최민정 4연속 금!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T11:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'4연속 금빛 레이스' 은퇴 앞둔 최민정, 女 쇼트트랙 1000m 금메달 획득...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T12:47:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004470522"
+    },
+    {
+     "title": "태극마크 내려놓는 최민정, 월드투어 4연속 정상으로 유종의 미",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-28T12:26:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611280022"
+    },
+    {
+     "title": "최민정, 쇼트트랙 월드투어 1000ｍ 금메달...4개 대회 연속 우승",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-28T11:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261128205617004"
+    }
+   ]
+  },
+  {
+   "keyword": "서경석 홍석천 친구 고백",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T12:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "72년생 서경석 연예계 족보 파괴자 \"70년생 홍석천과 친구\".. 이수근 \"사...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-28T12:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494229"
+    },
+    {
+     "title": "서경석, '2세 연상' 홍석천과 친구 사이 고백했다가…이수근 \"둘이 사귀...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-28T12:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085077"
+    },
+    {
+     "title": "서경석, 홍석천과 나이차 뛰어넘은 친구 고백에 이수근 “사귀었어?” ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-28T12:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192143"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2055,
-  "matched": 1001,
-  "avgLeadMin": 649,
+  "flagged": 2060,
+  "matched": 1012,
+  "avgLeadMin": 690,
   "recent": [
    {
-    "keyword": "이태현 KBS 사장 후보자",
-    "hitKeyword": "사랑이 온다 KBS 드라마",
-    "hitAt": "2026-11-28T21:30:00+09:00",
-    "leadMin": 6111
+    "keyword": "롯데카드 과징금",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 7370
    },
    {
-    "keyword": "이해욱 직원 소집",
-    "hitKeyword": "DL그룹 회장 직원 소집",
-    "hitAt": "2026-11-28T21:30:00+09:00",
-    "leadMin": 359
+    "keyword": "금융위, 롯데카드 과징금 10억원",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 7360
    },
    {
-    "keyword": "최민정 4연속 금메달",
-    "hitKeyword": "최민정 월드투어",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 137
+    "keyword": "금융위 롯데카드에 과징금 10억",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 7350
    },
    {
-    "keyword": "최민정 월드투어 4대회 금메달",
-    "hitKeyword": "최민정 월드투어",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 117
+    "keyword": "금융위, 롯데카드 과징금 10억",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 7310
    },
    {
-    "keyword": "최민정 1000M 금메달 4연속",
-    "hitKeyword": "최민정 월드투어",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 97
+    "keyword": "블랙프라이데이 직구 물품 세관",
+    "hitKeyword": "블랙프라이데이 온라인 최대",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 4892
    },
    {
-    "keyword": "최민정, 4개 대회 연속 금메달!",
-    "hitKeyword": "최민정 월드투어",
-    "hitAt": "2026-11-28T21:00:00+09:00",
+    "keyword": "블랙프라이데이 해외직구 물품 세관",
+    "hitKeyword": "블랙프라이데이 온라인 최대",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 4802
+   },
+   {
+    "keyword": "호재성 기사 주식 선행매매 과징금",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 4430
+   },
+   {
+    "keyword": "나는 솔로",
+    "hitKeyword": "나는 솔로 34기",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 3656
+   },
+   {
+    "keyword": "과징금",
+    "hitKeyword": "동행복권 과징금 적법",
+    "hitAt": "2026-11-28T22:00:00+09:00",
+    "leadMin": 779
+   },
+   {
+    "keyword": "1252회 로또 당첨 번호",
+    "hitKeyword": "로또 1252회",
+    "hitAt": "2026-11-28T22:00:00+09:00",
     "leadMin": 57
-   },
-   {
-    "keyword": "dl그룹",
-    "hitKeyword": "DL그룹 회장 논란",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 27
-   },
-   {
-    "keyword": "최민정 월드투어 4연속 금",
-    "hitKeyword": "최민정 월드투어",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 17
-   },
-   {
-    "keyword": "DL그룹 회장 400명 호출",
-    "hitKeyword": "DL그룹 회장 논란",
-    "hitAt": "2026-11-28T21:00:00+09:00",
-    "leadMin": 7
-   },
-   {
-    "keyword": "크라잉넛 특집",
-    "hitKeyword": "불후의 명곡 크라잉넛",
-    "hitAt": "2026-11-28T20:30:00+09:00",
-    "leadMin": 87
    }
   ]
  }
