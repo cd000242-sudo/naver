@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T21:56:44.357Z",
+ "builtAt": "2026-11-28T22:06:47.418Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "산불 대응 1단계 발령",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T20:34:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-28T20:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,6 +39,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-11-28T21:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000522952?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "재정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민 96% 공감 \"소방재정 중앙정부 지원 확대 필요\"…경기도 조사",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-28T22:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447784?sid=102"
+    },
+    {
+     "title": "추미애 주도 '소방재정 국가책임 확대'…국민 96% 공감",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-28T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214879?sid=102"
+    },
+    {
+     "title": "경기도 여론조사서 국민 96% \"소방재정 국가 지원 확대\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-28T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469143?sid=102"
     }
    ]
   },
@@ -77,6 +109,7 @@
   {
    "keyword": "2026년 11월 29일 운세",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -109,10 +142,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2066,
+  "flagged": 2065,
   "matched": 1023,
-  "avgLeadMin": 694,
+  "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "현대건설 역전승",
+    "hitKeyword": "정수빈 역전승",
+    "hitAt": "2026-11-29T07:00:00+09:00",
+    "leadMin": 3381
+   },
    {
     "keyword": "부동산",
     "hitKeyword": "강남 부동산 수요 증가",
@@ -166,12 +205,6 @@
     "hitKeyword": "굿파트너2 이혼테크",
     "hitAt": "2026-11-29T06:00:00+09:00",
     "leadMin": 356
-   },
-   {
-    "keyword": "1252회 로또 당첨 번호",
-    "hitKeyword": "횡성 로또 1등 당첨",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 325
    }
   ]
  }
