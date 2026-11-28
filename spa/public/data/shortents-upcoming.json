@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:54:04.805Z",
+ "builtAt": "2026-11-28T14:04:07.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 이라크 지지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T12:33:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T12:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,103 +39,6 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-11-28T12:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122430?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "곽시양♥유지애 결혼식 현장 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T12:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "곽시양♥유지애, 결혼식 현장 공개...선남선녀의 화려한 결혼",
-     "press": "joynews24.com",
-     "publishedAt": "2026-11-28T13:48:00.000Z",
-     "link": "http://www.joynews24.com/view/2031528"
-    },
-    {
-     "title": "곽시양♥유지애, 결혼식 현장 공개…신부는 활짝 웃는데 신랑은 눈물 펑...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085083"
-    },
-    {
-     "title": "곽시양♥유지애, 무릎 꿇은 로맨틱 결혼식 포착..러블리즈는 '오열 엔딩...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-28T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646616"
-    }
-   ]
-  },
-  {
-   "keyword": "로또 당첨번호",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-28T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
-    },
-    {
-     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
-     "press": "kwangju.co.kr",
-     "publishedAt": "2026-11-28T13:20:00.000Z",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
-    },
-    {
-     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
-     "press": "jbnews.com",
-     "publishedAt": "2026-11-28T12:48:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
-    }
-   ]
-  },
-  {
-   "keyword": "최민정 4대회 금메달",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'쇼트트랙 여제' 최민정, 여자 1,000ｍ 4개 대회 연속 금메달 위업…배서...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-28T13:34:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436056"
-    },
-    {
-     "title": "'국대 은퇴하는 거 맞아?'…최민정, 여자 1000ｍ 4개 대회 연속 우승",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-11-28T13:28:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/326794/?sc=Naver"
-    },
-    {
-     "title": "'4연속 금빛 레이스' 은퇴 앞둔 최민정, 女 쇼트트랙 1000m 금메달 획득...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-28T12:47:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004470522"
     }
    ]
   },
@@ -171,14 +74,127 @@
      "link": "https://m.entertain.naver.com/article/438/0000082469"
     }
    ]
+  },
+  {
+   "keyword": "최민정 4대회 금메달",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T12:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'쇼트트랙 여제' 최민정, 여자 1,000ｍ 4개 대회 연속 금메달 위업…배서...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T13:34:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436056"
+    },
+    {
+     "title": "'국대 은퇴하는 거 맞아?'…최민정, 여자 1000ｍ 4개 대회 연속 우승",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-11-28T13:28:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/326794/?sc=Naver"
+    },
+    {
+     "title": "'4연속 금빛 레이스' 은퇴 앞둔 최민정, 女 쇼트트랙 1000m 금메달 획득...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T12:47:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004470522"
+    }
+   ]
+  },
+  {
+   "keyword": "로또 당첨번호",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T12:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-28T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
+    },
+    {
+     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-11-28T13:20:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
+    },
+    {
+     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
+     "press": "jbnews.com",
+     "publishedAt": "2026-11-28T12:48:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2058,
-  "matched": 1006,
-  "avgLeadMin": 696,
+  "matched": 1014,
+  "avgLeadMin": 695,
   "recent": [
+   {
+    "keyword": "남경필 아들 스토킹 혐의",
+    "hitKeyword": "불륜 조사 스토킹",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 1925
+   },
+   {
+    "keyword": "남경필 장남 스토킹 혐의",
+    "hitKeyword": "불륜 조사 스토킹",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 1644
+   },
+   {
+    "keyword": "곽시양 유지애 결혼",
+    "hitKeyword": "곽시양 유지애 결혼식",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 107
+   },
+   {
+    "keyword": "유지애 곽시양 결혼",
+    "hitKeyword": "곽시양 유지애 결혼식",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "유지애 결혼",
+    "hitKeyword": "곽시양 유지애 결혼식",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "대만 지방선거 개표",
+    "hitKeyword": "대만 지방선거 중간평가",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "수지 제니",
+    "hitKeyword": "수지 제니 투샷",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 46
+   },
+   {
+    "keyword": "곽시양♥유지애 결혼식 현장 공개",
+    "hitKeyword": "곽시양 유지애 결혼식",
+    "hitAt": "2026-11-28T23:00:00+09:00",
+    "leadMin": 16
+   },
    {
     "keyword": "라면",
     "hitKeyword": "솔라 바퀴벌레 라면",
@@ -190,54 +206,6 @@
     "hitKeyword": "DL그룹 이해욱 회장",
     "hitAt": "2026-11-28T22:30:00+09:00",
     "leadMin": 529
-   },
-   {
-    "keyword": "이해욱 회장 질책",
-    "hitKeyword": "DL그룹 이해욱 회장",
-    "hitAt": "2026-11-28T22:30:00+09:00",
-    "leadMin": 358
-   },
-   {
-    "keyword": "롯데카드 과징금",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 7370
-   },
-   {
-    "keyword": "금융위, 롯데카드 과징금 10억원",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 7360
-   },
-   {
-    "keyword": "금융위 롯데카드에 과징금 10억",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 7350
-   },
-   {
-    "keyword": "금융위, 롯데카드 과징금 10억",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 7310
-   },
-   {
-    "keyword": "블랙프라이데이 직구 물품 세관",
-    "hitKeyword": "블랙프라이데이 온라인 최대",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 4892
-   },
-   {
-    "keyword": "블랙프라이데이 해외직구 물품 세관",
-    "hitKeyword": "블랙프라이데이 온라인 최대",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 4802
-   },
-   {
-    "keyword": "호재성 기사 주식 선행매매 과징금",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 4430
    }
   ]
  }
