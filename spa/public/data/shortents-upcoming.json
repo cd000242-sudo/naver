@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T16:35:00.879Z",
+ "builtAt": "2026-11-28T16:45:04.346Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "정수빈",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T15:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 정수빈 '나 또 우승했나봐'",
+     "press": "ppss.kr",
+     "publishedAt": "2026-11-28T16:43:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323597"
+    },
+    {
+     "title": "[포토] 정수빈 '마지막 위닝 뱅크샷'",
+     "press": "ppss.kr",
+     "publishedAt": "2026-11-28T16:42:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323596"
+    },
+    {
+     "title": "정수빈, 김가영 꺾고 휴온스 LPBA 챔피언십 우승…시즌 첫 2승 달성",
+     "press": "thebilliards.kr",
+     "publishedAt": "2026-11-28T16:42:00.000Z",
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32619"
+    }
+   ]
+  },
   {
    "keyword": "바이에른 뮌헨",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 3,
    "press": 3,
    "firstArticleAt": "2026-11-28T16:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'뮌헨 돌파 1위, 킬패스 1위' 모두 김민재! 함부르크전 하드캐리, 받아먹...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-11-28T16:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000115353"
+    },
     {
      "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승...",
      "press": "osen.co.kr",
@@ -34,12 +72,38 @@
      "press": "footballist.co.kr",
      "publishedAt": "2026-11-28T16:29:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115352"
+    }
+   ]
+  },
+  {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-11-28T15:35:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "맨유 팬 기뻐할 英 BBC '비피셜' 떴다, 페르난데스 계약 1년 연장 옵션 ...",
+     "press": "goal.com",
+     "publishedAt": "2026-11-28T16:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144039"
     },
     {
-     "title": "[bundes.review] '김민재 풀타임, 키미히 보복성 퇴장!'…뮌헨, 함부르크...",
+     "title": "\"퍼거슨이 사과 전화했는데 그냥 끊어버렸다!\"…맨유 때문에 강등당한 ...",
      "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-11-28T16:24:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000090621"
+     "publishedAt": "2026-11-28T15:53:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090620"
+    },
+    {
+     "title": "포체티노 '충격' 공식 발표, 맨유 '이적료 1300억' 신입생 7경기 뛰고 장...",
+     "press": "goal.com",
+     "publishedAt": "2026-11-28T15:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144038"
     }
    ]
   }
