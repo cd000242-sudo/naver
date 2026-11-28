@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T15:44:41.903Z",
+ "builtAt": "2026-11-28T15:54:44.996Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 6,
+   "articles90": 14,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-11-28T14:17:00.000Z",
+   "firstArticleAt": "2026-11-28T14:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,10 +35,10 @@
      "link": "http://www.stoo.com/article.php?aid=110138677934"
     },
     {
-     "title": "[ST포토] 당구 요정 정수빈 '우승 트로피에 키스'",
+     "title": "[ST포토] 우승 정수빈 '너무 행복해'",
      "press": "stoo.com",
      "publishedAt": "2026-11-28T15:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110138494479"
+     "link": "http://www.stoo.com/article.php?aid=110138341464"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T14:16:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-28T14:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
+   "articles90": 11,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-11-28T14:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FC서울, 대전 4-1 완파 .. 10년 만에 되찾은 7번째 별",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-28T15:50:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749493"
+    },
     {
      "title": "[포토] FC서울, '팬들과 함께 우승 감격'",
      "press": "polinews.co.kr",
@@ -98,12 +104,6 @@
      "press": "polinews.co.kr",
      "publishedAt": "2026-11-28T15:27:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749533"
-    },
-    {
-     "title": "[포토] FC서울, '챔피언 모자 던지며 우승 자축'",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-28T15:21:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749531"
     }
    ]
   }
