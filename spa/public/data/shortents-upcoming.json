@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T16:04:48.562Z",
+ "builtAt": "2026-11-28T16:14:52.220Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -36,10 +36,10 @@
      "link": "http://www.stoo.com/article.php?aid=110138677934"
     },
     {
-     "title": "[ST포토] 우승 정수빈 '너무 행복해'",
+     "title": "[ST포토] 당구 요정 정수빈 '우승 트로피에 키스'",
      "press": "stoo.com",
      "publishedAt": "2026-11-28T15:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110138341464"
+     "link": "http://www.stoo.com/article.php?aid=110138494479"
     }
    ]
   },
@@ -76,13 +76,45 @@
    ]
   },
   {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T15:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"퍼거슨이 사과 전화했는데 그냥 끊어버렸다!\"…맨유 때문에 강등당한 ...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-11-28T15:53:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090620"
+    },
+    {
+     "title": "포체티노 '충격' 공식 발표, 맨유 '이적료 1300억' 신입생 7경기 뛰고 장...",
+     "press": "goal.com",
+     "publishedAt": "2026-11-28T15:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144038"
+    },
+    {
+     "title": "맨유 초비상, 주장과 재계약 협상 중단...뒤늦게 알려진 1년 연장 옵션 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005646636"
+    }
+   ]
+  },
+  {
    "keyword": "FC서울 우승 대관식",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-11-28T14:53:00.000Z",
    "exclusive": false,
@@ -112,7 +144,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2062,
-  "matched": 1013,
+  "matched": 1012,
   "avgLeadMin": 695,
   "recent": [
    {
