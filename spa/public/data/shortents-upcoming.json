@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:13:51.800Z",
+ "builtAt": "2026-11-28T13:23:55.299Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 30,
-   "recent20": 0,
-   "press": 25,
-   "firstArticleAt": "2026-11-28T11:44:00.000Z",
+   "articles90": 25,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-11-28T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-11-28T13:20:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
+    },
     {
      "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
      "press": "jbnews.com",
@@ -33,12 +39,6 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-11-28T12:30:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96146"
-    },
-    {
-     "title": "[오늘 로또] 1,252회 추첨 서울 52억·강원 35억…'잭팟' 터졌나",
-     "press": "namdonews.com",
-     "publishedAt": "2026-11-28T12:24:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=930698"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-11-28T11:44:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-11-28T11:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -78,13 +78,12 @@
    "keyword": "트럼프 이라크 지지",
    "sources": [
     "signal.bz",
-    "nate",
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T11:53:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-11-28T11:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,42 +108,9 @@
    ]
   },
   {
-   "keyword": "곽시양 유지애 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T11:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'아츄' 울리고 신랑 입장.. 곽시양♥유지애, 결혼식 현장 공개→러블리...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-28T13:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409959"
-    },
-    {
-     "title": "유지애 곽시양♥결혼…입맞춤 나눈 웨딩 영상 공개",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-28T12:34:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631645"
-    },
-    {
-     "title": "곽시양♥유지애 결혼식 현장 공개, ‘아츄’에 신랑 입장→러블리즈 멤...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-28T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192150"
-    }
-   ]
-  },
-  {
    "keyword": "강금실 무보수 명예직",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -174,34 +140,34 @@
    ]
   },
   {
-   "keyword": "대만 지방선거 개표",
+   "keyword": "10시 직원 호출",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-28T11:46:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-11-28T12:10:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대만 지방선거…격전지 타이베이서 국민당 장완안 시장 재선 성공",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T13:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014350934?sid=104"
+     "title": "[단독] DL이앤씨 직원들, 한밤 호출 이어 주말에도 불려나왔다",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-28T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439457?sid=102"
     },
     {
-     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
+     "title": "[단독] '이해욱 비상식 행동' 직원들이 제보했다",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-11-28T12:48:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315330"
     },
     {
-     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
+     "title": "DL이앤씨 심야·주말 호출, 수당은?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T12:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288569"
     }
    ]
   },
@@ -211,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-28T11:55:00.000Z",
    "exclusive": false,
@@ -238,66 +204,34 @@
    ]
   },
   {
-   "keyword": "포스코 임금교섭 타결",
+   "keyword": "대만 지방선거 개표",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T11:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-28T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
-    },
-    {
-     "title": "포스코 노사 임금 교섭 5개월 만에 타결",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T12:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
-    },
-    {
-     "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코, 결국 도장 찍었...",
-     "press": "viva100.com",
-     "publishedAt": "2026-11-28T11:56:00.000Z",
-     "link": "https://www.viva100.com/article/20261128500211"
-    }
-   ]
-  },
-  {
-   "keyword": "수지 제니",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-28T13:00:00.000Z",
+   "firstArticleAt": "2026-11-28T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-28T13:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490849"
+     "title": "대만 지방선거…격전지 타이베이서 국민당 장완안 시장 재선 성공",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014350934?sid=104"
     },
     {
-     "title": "‘와 이 조합 뭐지?’ 수지X제니, 함께 운동하고 와인 마시는 사이였다",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-28T13:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128875"
+     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
     },
     {
-     "title": "수지X제니, 역대급 투샷 떴다..취기 오른 '와인 친목 데이트' 훈훈",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-28T13:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470524"
+     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
     }
    ]
   },
@@ -334,41 +268,73 @@
    ]
   },
   {
-   "keyword": "최민정 4연속 금!",
+   "keyword": "포스코 임금교섭 타결",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T11:58:00.000Z",
+   "firstArticleAt": "2026-11-28T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'4연속 금빛 레이스' 은퇴 앞둔 최민정, 女 쇼트트랙 1000m 금메달 획득...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-28T12:47:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004470522"
+     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-28T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
     },
     {
-     "title": "태극마크 내려놓는 최민정, 월드투어 4연속 정상으로 유종의 미",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-28T12:26:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611280022"
+     "title": "포스코 노사 임금 교섭 5개월 만에 타결",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-28T12:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
     },
     {
-     "title": "최민정, 쇼트트랙 월드투어 1000ｍ 금메달...4개 대회 연속 우승",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-28T11:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261128205617004"
+     "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코, 결국 도장 찍었...",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-28T11:56:00.000Z",
+     "link": "https://www.viva100.com/article/20261128500211"
+    }
+   ]
+  },
+  {
+   "keyword": "서경석 홍석천 친구 고백",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T12:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "72년생 서경석 연예계 족보 파괴자 \"70년생 홍석천과 친구\".. 이수근 \"사...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-28T12:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494229"
+    },
+    {
+     "title": "서경석, '2세 연상' 홍석천과 친구 사이 고백했다가…이수근 \"둘이 사귀...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-28T12:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085077"
+    },
+    {
+     "title": "서경석, 홍석천과 나이차 뛰어넘은 친구 고백에 이수근 “사귀었어?” ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-28T12:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192143"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2060,
+  "flagged": 2061,
   "matched": 1010,
   "avgLeadMin": 691,
   "recent": [
