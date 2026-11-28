@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:14:00.406Z",
+  "generatedAt": "2026-11-28T21:18:13.454Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -820,45 +820,6 @@
           "askedAt": "2025.10.14"
         }
       ]
-    },
-    {
-      "id": "e732b6b2038fff55",
-      "urls": [
-        "https://recreation.comingmoney.com/entry/%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88-3%EA%B4%80%EC%99%95-%EA%B0%95%EC%9C%A0%EC%A0%95-%EB%AC%B8%EC%B2%B4%EB%B6%80-%EC%9E%A5%EA%B4%80-%ED%9B%84%EB%B3%B4%EC%9E%90-%EA%B2%BD%EB%A0%A5-%EC%9D%B8%EC%84%A0",
-        "https://funding.tistory.com/entry/%EA%B0%95%EC%9C%A0%EC%A0%95-%EB%AC%B8%EC%B2%B4%EB%B6%80-%EC%9E%A5%EA%B4%80-%ED%9B%84%EB%B3%B4%EC%9E%90-%ED%94%84%EB%A1%9C%ED%95%84-%EC%B4%9D%EC%A0%95%EB%A6%AC-2026%EB%85%84-11%EC%9B%94-%EA%B8%B0%EC%A4%80-%EC%A3%BC%EC%9A%94-%EA%B2%BD%EB%A0%A5%C2%B7%ED%8A%B9%EA%B8%B0%EC%99%80-3%EB%8C%80-%EC%A0%95%EC%B1%85-%EC%9F%81%EC%A0%90",
-        "https://yoanarc.com/1802"
-      ],
-      "guide": {
-        "direction": "검색자는 '신춘문예 3관왕'이 어떤 장르 3개 당선인지, 강유정이 누구인지 생소해서 찾아온다. 기존 고수 글은 프로필·정책 쟁점을 다뤘지만 경력을 한눈에 보는 타임라인표가 약하다. 등단 장르·학력·주요 평론활동을 연도순 표로 정리해 한 번에 이해시킨다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "신춘문예 3관왕의 구체 장르(평론·시·소설 등, 확인 필요: 문체부 발표)",
-          "지명 날짜 및 발표 주체(확인 필요: 대통령실 공지)",
-          "주요 학력·저서·평론 경력 타임라인(확인 필요: 문체부 보도자료)",
-          "전임 문체부 장관과의 비교 한 줄(확인 필요: 언론 보도)",
-          "정책 3대 쟁점 요약표(확인 필요: 인선 관련 기사)"
-        ],
-        "mustAvoid": [
-          "다른 장관 후보자 인선 건과 섞어서 혼동 유발"
-        ],
-        "checkBefore": [
-          "문체부·대통령실 공식 인선 발표문",
-          "신춘문예 당선 장르 및 연도(언론 원문)"
-        ],
-        "solves": [
-          "신춘문예 3관왕이 뭔지 모름 → 당선 장르·연도별 타임라인으로 정리",
-          "경력이 낯설어 신뢰도 판단 어려움 → 학력·평론활동 표로 한눈에 제공",
-          "정책 방향이 궁금함 → 3대 쟁점을 표로 요약"
-        ],
-        "actionTitles": [
-          "강유정 문체부 장관 후보자 경력 총정리 확인",
-          "신춘문예 3관왕 의미, 강유정 프로필로 확인",
-          "강유정 후보자 정책 쟁점 3가지 비교 정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
     },
     {
       "id": "5583a3c496466ba1",
@@ -3699,71 +3660,6 @@
       ]
     },
     {
-      "id": "5ddf8e2621d005ac",
-      "urls": [
-        "https://theseusm.tistory.com/entry/%EB%B3%B5%EB%B6%84%EC%9E%90%EC%A3%BC-%ED%9A%A8%EB%8A%A5",
-        "https://infobros.tistory.com/entry/%EC%A5%90%EB%88%88%EC%9D%B4%EC%BD%A9-%ED%9A%A8%EB%8A%A5",
-        "https://theseusm.tistory.com/entry/%EB%8B%B9%EB%87%A8%EC%97%90-%EC%A2%8B%EC%9D%80-%EC%B0%A8"
-      ],
-      "guide": {
-        "direction": "\"복분자주 효능\"을 찾는 사람은 신장·눈·성기능 등 전통 효능이 사실인지, 남녀별로 다른 효과가 있는지, 피임약·당뇨약 복용 중에도 마셔도 되는지를 궁금해한다. 고수 글은 효능 오해와 섭취 주의사항을 다뤘지만 \"피임약 복용 중 상호작용\"과 \"원액과 비교해 알콜 때문에 생기는 차이\"는 명확히 안 풀렸다. 이 글은 남녀별 효능 구분표+부작용·상호작용 체크리스트+보관법으로 끝낸다.",
-        "searchTargets": [
-          "복분자주 효능 남자",
-          "복분자주 효능 여자",
-          "복분자주 효능 부작용"
-        ],
-        "mustInclude": [
-          "남성 효능(신장 기능, 성기능)과 여성 효능(항산화, 피로회복) 구분 정리표 (확인 필요: 한의학 자료)",
-          "복분자주는 알콜이 포함된 술이라는 점과 과다 섭취 시 부작용 명시",
-          "피임약·당뇨약 등 복용 중 섭취 주의사항 (확인 필요: 약사 상담 자료)",
-          "복분자즙(원액)과 복분자주의 도수·보관법 차이"
-        ],
-        "mustAvoid": [
-          "복분자주를 치료 효과 있는 약처럼 서술하지 않기(술은 당뇨에 오히려 해로울 수 있음)",
-          "피임 효과 저해 여부를 확정적으로 단정하지 않기(개인차 존재)"
-        ],
-        "checkBefore": [
-          "식약처 건강기능식품 정보 또는 약사 상담 자료로 상호작용 확인",
-          "제품별 알콜 함량·보관 안내 공식 자료 확인"
-        ],
-        "solves": [
-          "\"복분자주 효능이 정확히 뭔가\" → 남녀별 효능 구분표와 근거 정리",
-          "\"피임약 먹는 중에 마셔도 되나\" → 상호작용 주의사항과 전문가 상담 권장 안내",
-          "\"원액이랑 효능 차이 있나\" → 복분자즙 vs 복분자주 도수·보관 차이 비교"
-        ],
-        "actionTitles": [
-          "복분자주 효능 부작용 확인하고 안전하게 섭취하는 법",
-          "복분자주 효능 남자 성기능 진짜일까, 주의사항 체크"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "보해복분자주 효능은 뭐나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=302140101&docId=45975002&answerNo=1&qb=67O167aE7J6Q7KO87Zqo64ql",
-          "views": 24739,
-          "answers": 2,
-          "askedAt": "2007.02.17"
-        },
-        {
-          "title": "복준자 원액과 복분자주 중 어떤 게 몸에 더 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020506&docId=324866004&answerNo=1&qb=67O167aE7J6Q7KO87Zqo64ql",
-          "views": 912,
-          "answers": 1,
-          "askedAt": "2019.04.12"
-        },
-        {
-          "title": "피임약 복용 중에 복분자주 마시면 피임효과....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70404&docId=367273857&answerNo=1&qb=67O167aE7J6Q7KO87Zqo64ql",
-          "views": 374,
-          "answers": 1,
-          "askedAt": "2020.09.06"
-        }
-      ]
-    },
-    {
       "id": "fe6e17bd03197183",
       "urls": [
         "https://wealti.tistory.com/entry/GTA-6-%EA%B6%8C%EC%9E%A5%EC%82%AC%EC%96%91-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95%EF%BD%9C%EA%B3%B5%EC%8B%9D-PC-%EC%82%AC%EC%96%91-%EB%B0%9C%ED%91%9C-%EC%A0%84-%EB%82%B4-%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A0%90%EA%B2%80",
@@ -4983,72 +4879,6 @@
       "at": "2026-11-24T14:45:01.846Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "77079d17c973f089",
-      "urls": [
-        "https://ss.testis.shop/389",
-        "https://semo-gif.tistory.com/entry/%EC%B9%B4%ED%8E%98%EC%9D%B8-%ED%95%98%EB%A3%A8-%EA%B6%8C%EC%9E%A5%EB%9F%89%EA%B3%BC-%EA%B3%BC%EB%8B%A4-%EC%84%AD%EC%B7%A8-%EB%B6%80%EC%9E%91%EC%9A%A9%EF%BD%9C%EC%BB%A4%ED%94%BC%C2%B7%EC%97%90%EB%84%88%EC%A7%80%EC%9D%8C%EB%A3%8C-%ED%95%A8%EB%9F%89%EA%B3%BC-%EA%B8%88%EB%8B%A8-%EC%A6%9D%EC%83%81"
-      ],
-      "guide": {
-        "direction": "검색자는 2000iu·10ug·4000iu처럼 숫자가 뒤섞여 단위부터 헷갈리고, 결핍 시 고용량을 언제까지 먹어도 되는지에서 막힌다. 고수 글은 권장량 숫자만 나열해 IU-ug 환산과 상한섭취량 초과 기준을 짚지 못했다. 연령별 권장량·상한섭취량·IU-ug 환산표 하나로 '얼마나 먹어야 하나' 질문을 끝낸다.",
-        "searchTargets": [
-          "비타민d 하루 권장량 성인",
-          "비타민d 하루권장량 초과",
-          "비타민d 하루권장량 4000iu",
-          "비타민d 하루 권장량 ug"
-        ],
-        "mustInclude": [
-          "IU-ug 환산표(1ug=40IU 기준)로 2000iu·10ug·4000iu 숫자 혼동 정리",
-          "연령대별(성인·영아 400IU 등) 하루 권장섭취량 (확인 필요: 한국인 영양소 섭취기준)",
-          "상한섭취량과 초과 시 고칼슘혈증 등 부작용 증상",
-          "결핍 시 2000~4000IU 단기 고용량 복용 사례(지식인 답변 근거)"
-        ],
-        "mustAvoid": [
-          "특정 질환 진단처럼 '이렇게 드시면 낫는다' 단정",
-          "처방 없이 고용량(4000IU 이상) 장기복용을 권장",
-          "성인·영아·노인 기준을 구분 없이 동일하게 서술"
-        ],
-        "checkBefore": [
-          "한국인 영양소 섭취기준(보건복지부·한국영양학회) 최신 권장량·상한섭취량 수치 확인",
-          "식약처 고시 비타민D 1일 상한섭취량 수치 확인"
-        ],
-        "solves": [
-          "비타민d 하루권장량이 ug인지 iu인지 헷갈림 → 단위 환산표로 정리",
-          "4000iu 먹어도 되는지 궁금함 → 상한섭취량과 결핍 시 단기 고용량 기준 비교",
-          "과다섭취 부작용(고칼슘혈증) 궁금함 → 증상과 상한선 제시"
-        ],
-        "actionTitles": [
-          "비타민d 하루권장량 4000iu 초과 괜찮은지 확인하기",
-          "비타민d 하루권장량 ug·mg 단위 변환표로 헷갈림 해결"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "비타민 D 몸에 좋다고 하루 권장량보다 너무 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010105&docId=495764541&answerNo=1&qb=67mE7YOA66+8ZO2VmOujqOq2jOyepeufiQ==",
-          "views": 203,
-          "answers": 2,
-          "askedAt": "2026.10.30"
-        },
-        {
-          "title": "성인 기준 비타민 D 하루 권장량과 흡수율 좋....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70403&docId=495764706&answerNo=1&qb=67mE7YOA66+8ZO2VmOujqOq2jOyepeufiQ==",
-          "views": 138,
-          "answers": 2,
-          "askedAt": "2026.10.30"
-        },
-        {
-          "title": "아기 비타민d 권장량 하루 400IU가 맞나요?(아....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=71104&docId=495336493&answerNo=1&qb=67mE7YOA66+8ZO2VmOujqOq2jOyepeufiQ==",
-          "views": 588,
-          "answers": 1,
-          "askedAt": "2026.09.28"
-        }
-      ]
     },
     {
       "id": "9c89ac706f493191",
