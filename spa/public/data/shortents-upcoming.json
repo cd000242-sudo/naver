@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T22:47:00.309Z",
+ "builtAt": "2026-11-28T22:57:03.350Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "전국 아침 영하권 추위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T21:19:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-28T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T21:45:00.000Z",
    "exclusive": false,
@@ -71,38 +71,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-11-28T21:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003160540?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "곽시양 유지애 결혼식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T21:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "광시양-유지애 결혼식 공개-무릎 꿇고 부케 전달",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T22:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96149"
-    },
-    {
-     "title": "노브레인 이성우, 러블리즈 팬심 여전하네…곽시양♥유지애 결혼식서 축...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085136"
-    },
-    {
-     "title": "곽시양♥유지애 결혼식, 러블리즈 멤버부터 팬까지..특별한 축가 라인업...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-28T21:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490875"
     }
    ]
   }
