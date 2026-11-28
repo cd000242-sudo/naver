@@ -3,14 +3,16 @@
  * tests never touch the network. Request URLs, the key and error messages are never logged — only labels, HTTP
  * status, the API's error reason and the error name.
  *
- * Time: requests run one after another, each with its own timeout (REQUEST_TIMEOUT_MS) and all of them share one run
- * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 9 search + 29 uploads + up to 39
- * videos.list calls (~91 x 0.3-0.5 s = 27-46 s); when the budget is spent the remaining calls are skipped, so the
- * script always ends inside the workflow's `timeout 120`.
+ * Time: the chart and the genre searches run one after another; the channel uploads calls and the videos.list calls go out
+ * 6 at a time (youtube-rising-pool.mjs). Each call has its own timeout (REQUEST_TIMEOUT_MS) and all of them share one run
+ * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 9 search + 71 uploads + up to 81
+ * videos.list calls (~175 requests, ~49 one after another x 0.3-0.5 s = 15-25 s); when the budget is spent the remaining
+ * calls are skipped, so the script always ends inside the workflow's `timeout 120`.
  */
 import { normalizeVideo } from './youtube-rising-core.mjs';
 import { UPLOADS_PAGE } from './youtube-rising-channels.mjs';
 import { DEFAULT_DURATION } from './youtube-rising-genres.mjs';
+import { CONCURRENCY, mapLimit } from './youtube-rising-pool.mjs';
 
 export const RUN_BUDGET_MS = 100_000;
 export const REQUEST_TIMEOUT_MS = 15_000;
@@ -90,11 +92,9 @@ export function createYoutubeClient({ key, fetchImpl = fetch, log = () => {}, bu
     async fetchVideos(ids) {
       const valid = ids.filter((id) => VIDEO_ID.test(id));
       const calls = Array.from({ length: Math.ceil(valid.length / IDS_PER_CALL) }, (_, n) => valid.slice(n * IDS_PER_CALL, (n + 1) * IDS_PER_CALL));
-      const out = [];
-      for (const [n, chunk] of calls.entries()) {
-        out.push(...videosOf(await request(`영상 숫자 ${n + 1}/${calls.length}`, 'videos', { part: VIDEO_PARTS, maxWidth: 360, id: chunk.join(',') })));
-      }
-      return out;
+      // CONCURRENCY calls at a time; the answers are put back in the order of the ids, a failed call loses only its own ids.
+      const answers = await mapLimit(calls, CONCURRENCY, (chunk, n) => request(`영상 숫자 ${n + 1}/${calls.length}`, 'videos', { part: VIDEO_PARTS, maxWidth: 360, id: chunk.join(',') }));
+      return answers.flatMap((items) => videosOf(items));
     },
   };
 }

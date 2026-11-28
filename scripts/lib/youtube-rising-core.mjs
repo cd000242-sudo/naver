@@ -14,13 +14,14 @@
  *   already installed reads at most 200 items and reports every further one as "dropped". The rest goes into the new
  *   `more` array (items first, then more = one fastest-first order). Anything that reads a previous board must read both
  *   (boardItems); a board without `more` (old format) reads as items only.
- * - 2026-11-29: every item gets `kind` ('news' | 'rework' | '': youtube-rising-rework.mjs) and `original` (true = it came from the
- *   original-channel table; `source` is then 'channel'). Additions only; news and rework items are sorted behind all the others
+ * - 2026-11-29: every item gets `kind` ('news' | 'rework' | 'other' | '': youtube-rising-rework.mjs) and `original` (true = it came from the
+ *   original-channel table; `source` is then 'channel'). Additions only; news, rework and other items are sorted behind all the others
  *   (so they land in `more`), never dropped. A reader that does not know the two fields ignores them.
  * - 2026-11-27: the board header gets `genresKey` (fingerprint of the genre table of the last search round; an addition,
  *   schemaVersion stays 1). A previous board with another or no key makes the search run at once (youtube-rising-search.mjs).
  */
 import { GENRES } from './youtube-rising-genres.mjs';
+import { channelById } from './youtube-rising-channels.mjs';
 import { reworkKind } from './youtube-rising-rework.mjs';
 
 export const BOARD_SCHEMA_VERSION = 1;
@@ -147,10 +148,21 @@ export function summarizeGenres(items) {
 }
 
 /**
+ * The reserved items cut down to `maxItems` when there are more of them than slots (the order is kept). Who goes first: news and
+ * re-edits (kind set), then the slowest genre-search results; an item of the original-channel table is the last to go.
+ */
+function fitReserved(reserved, maxItems) {
+  if (reserved.length <= maxItems) return reserved;
+  const priority = ({ item }) => (item.kind ? 2 : item.source === 'channel' ? 0 : 1);
+  const kept = new Set(reserved.map((entry, at) => ({ entry, at })).sort((a, b) => priority(a.entry) - priority(b.entry) || a.at - b.at).slice(0, maxItems).map(({ entry }) => entry));
+  return reserved.filter((entry) => kept.has(entry));
+}
+
+/**
  * Keeps at most `genreCap` items per genre (items are already fastest first), then at most `maxItems` overall.
  * The first `genreFloor` items of each genre are reserved: they stay even when faster chart items would fill the board
  * (a slow genre must not vanish). The result keeps the fastest-first order. An item of the original-channel table
- * (source 'channel', at most 15 a channel) is outside the genre cap: it counts for no genre and is always reserved.
+ * (source 'channel', at most 10 a channel) is outside the genre cap: it counts for no genre and is always reserved.
  */
 function capItems(sorted, maxItems, genreCap, genreFloor) {
   const used = new Map();
@@ -160,7 +172,7 @@ function capItems(sorted, maxItems, genreCap, genreFloor) {
     used.set(item.genre, (used.get(item.genre) || 0) + 1);
     return { item, rank: used.get(item.genre) };
   }).filter((entry) => entry.rank === Infinity || entry.rank <= genreCap);
-  const reserved = ranked.filter((entry) => entry.rank <= genreFloor).slice(0, maxItems);
+  const reserved = fitReserved(ranked.filter((entry) => entry.rank <= genreFloor), maxItems);
   let room = maxItems - reserved.length;
   return ranked.filter((entry) => entry.rank <= genreFloor ? reserved.includes(entry) : room-- > 0).map((entry) => entry.item);
 }
@@ -178,7 +190,7 @@ export function buildRisingBoard(rawItems, previous, now, options = {}) {
   const previousById = new Map(boardItems(prior).map((item) => [item.videoId, item]));
   const seen = new Set();
   const fastestFirst = rawItems.filter((item) => item && !seen.has(item.videoId) && seen.add(item.videoId))
-    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now), kind: reworkKind(item), original: item.original === true }))
+    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now), kind: reworkKind(item), original: item.original === true || channelById(item.channelId) !== undefined }))
     .sort((a, b) => (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1));
   /* News and re-edits go behind everything else (still fastest first inside each group), before the caps, so they take the last slots. */
   const sorted = [...fastestFirst.filter((item) => item.kind === ''), ...fastestFirst.filter((item) => item.kind !== '')];

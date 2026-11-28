@@ -9,6 +9,7 @@
  * channel (the fastest by average views per hour). A channel that fails does not stop the others and keeps its old ids.
  */
 import { boardItems } from './youtube-rising-core.mjs';
+import { CONCURRENCY, mapLimit } from './youtube-rising-pool.mjs';
 import { CHANNELS, CHANNEL_CAP, CHANNEL_WINDOW_MS, LONGFORM_MIN_SEC, channelById, uploadsPlaylistOf } from './youtube-rising-channels.mjs';
 
 const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
@@ -57,15 +58,17 @@ export async function gatherChannelItems(client, previous, now, searching, chann
   if (!searching) return { items: await withNumbers(client, carried, now, channels), fetched: false };
   const failed = new Set();
   const fresh = [];
-  for (const channel of channels) {
-    const uploads = await client.fetchUploads(uploadsPlaylistOf(channel.id));
-    if (uploads === null) {
+  const since = now - CHANNEL_WINDOW_MS;
+  // CONCURRENCY channels at a time; the answers are read in table order, so the result does not depend on who answered first.
+  const answers = await mapLimit(channels, CONCURRENCY, (channel) => client.fetchUploads(uploadsPlaylistOf(channel.id)));
+  channels.forEach((channel, n) => {
+    const uploads = answers[n];
+    if (!Array.isArray(uploads)) {
       failed.add(channel.id);
-      continue;
+      return;
     }
-    const since = now - CHANNEL_WINDOW_MS;
     fresh.push(...uploads.filter((upload) => !upload.publishedAt || publishedOf(upload.publishedAt) >= since).map((upload) => ({ videoId: upload.videoId, channelId: channel.id })));
-  }
+  });
   const entries = firstWins([...fresh, ...carried.filter((entry) => failed.has(entry.channelId))]);
   return { items: await withNumbers(client, entries, now, channels), fetched: failed.size < channels.length };
 }

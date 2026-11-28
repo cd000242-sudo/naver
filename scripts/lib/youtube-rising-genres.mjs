@@ -13,13 +13,13 @@
  * Quota (YouTube Data API, 10,000 units/day shared with other features): search.list costs 100 units, so one genre
  * search = 9 genres x 100 = 900. The original-channel table (youtube-rising-channels.mjs) is collected in the same round:
  * playlistItems.list is 1 unit a channel and the newest 50 uploads of a channel are one videos.list call, so
- * 29 channels x 2 = 58. One round = 958 units. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
- * 3,832 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 9 search-id calls
- * (9 genres x 50 ids = 450 ids) + at most 9 channel-id calls (29 channels x 15 videos = 435 ids) = 32 units, and a
- * rebuild needs a previous board older than 25 minutes (<= 57 a day) -> at most 1,824 units.
- * Worst case 5,656 units/day (3,832 + 1,824); a normal day with a handful of deploys is ~4,000.
- * A changed table (genresKey) searches at once: one extra round, +958 units on the day of the change, so that
- * day's worst case is 6,614 — still under 10,000, and it leaves about 3,386 units for the other features.
+ * 71 channels x 2 = 142. One round = 1,042 units. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
+ * 4,168 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 9 search-id calls
+ * (9 genres x 50 ids = 450 ids) + at most 15 channel-id calls (71 channels x 10 videos = 710 ids) = 38 units, and a
+ * rebuild needs a previous board older than 25 minutes (<= 57 a day) -> at most 2,166 units.
+ * Worst case 6,334 units/day (4,168 + 2,166); a normal day with a handful of deploys is ~4,300.
+ * A changed table (genresKey) searches at once: one extra round, +1,042 units on the day of the change, so that
+ * day's worst case is 7,376 — under 8,000, and it leaves about 2,624 units for the other features.
  */
 import { createHash } from 'node:crypto';
 

@@ -11,6 +11,8 @@ import { BOARD_MAX_ITEMS, GENRES, GENRE_CAP, GENRE_FLOOR } from '../lib/youtube-
 import { carriedEntries, mergeSources } from '../lib/youtube-rising-search.mjs';
 import { createBudget, createYoutubeClient } from '../lib/youtube-rising-fetch.mjs';
 import './youtube-rising-rework.test.mjs';
+import './youtube-rising-pool.test.mjs';
+import './youtube-rising-overflow.test.mjs';
 
 const NOW = Date.parse('2026-11-29T09:00:00Z');
 const HOUR = 3_600_000;
@@ -26,21 +28,36 @@ const SPEC_IDS = [
   // Added 2026-11-29 (owner: web dramas / web entertainment / sketches that took off, and more broadcaster channels); genre of each below.
   'UC1B6SalAoiJD7eHfMUA9QrA', 'UCPqAop0fxZU3UH_i5Nmindg', 'UChgOgRNxrtCcVARDQT_c-Zg', 'UCV0qsJkUQXeaxiHsTcXsutw', 'UCePdAFPZ5985Y7nPuUcx7uw', 'UCReO0narAXjFs59KFqqtE8g',
   'UC-uIpGINZDL-VIHQQzJW8jw', 'UChK2DhvPSG3sY0jIYYngVBA', 'UCFL1sCAksD6_7JIZwwHcwjQ', 'UC78PMQprrZTbU0IlMDsYZPw', 'UCnx4Fi4cmkLGDiFfZ311wWw', 'UC6erIDuvbOaAO-OT5rB2Xew',
+  // Added 2026-11-29 (second round, owner: "욱여서"): web drama / web entertainment / sketch channels and broadcaster channels found on the real boards.
+  'UCKdfNLnTwKeTUn3l0m_hevA', 'UCYR9swrjJz6kSMLWNAOVrqQ', 'UC6QyH7yITx92iRpEW_AlrPQ',
+  'UCZCH_GHFMsFO2hso59kwXHQ', 'UCLVwgJVAzHwA-zv88mrAeZw', 'UCm2FOcZ6T1TyXAd3vctkbWw',
+  'UCCZ3InIIho_BmoaZIiiwDSg', 'UCzqOw51HyAq18r_Ok-z417Q', 'UCd_SdaxUfwY9jP2tJTrTOcA',
+  'UCyt2RQ1S71i1Ypj9fyxpuvA', 'UCaYAYPZQKEPVQoMGQeOTeqA', 'UCeHBATiSgnC6foGr-PX98ew',
+  'UC2fRmj7qqiuD5VXtBO4hh2A', 'UCtCgJ6RAwOHQK15FitaLgoQ', 'UCsbG5zt8H-GZD7ZW711C6XQ',
+  'UCKLAkVVZf_ZyeoLD2LaZb5Q', 'UCeUJ8B3krxw8zuDi19AlhaA', 'UCwx6n_4OcLgzAGdty0RWCoA',
+  'UCz1B9IThWrDgiUPcP6XDaSA', 'UClzB2iZ5jPoTNz0S-QU6Wiw', 'UClWg5n2YST6_697s-zQSMnA',
+  'UCLdnzOfQa2c_6TZG-FFuIag', 'UCmJEpV4hLzGWLU5rrdOHMhQ', 'UCrAhzG4rf642oTUCpdyo5Vw',
+  'UCNCH-FQB3GTfvEtBNK5lBiw', 'UCvpvxehqmA95v9Q5RS6B_DQ', 'UC3QsCXXj8b3uu9Elki3TE3A',
+  'UC9ta639M37zzWKwo7kKc80A', 'UCfVWxOKzPwSZkEcxXmrH6yw', 'UCAMGWbOnDd9dpAK7BO0Wftw',
+  'UC5xLohcPE65Y-U62X6snmRQ', 'UCOse3P58sDLm8Ry6fV4O_KA', 'UCsRIHt5FkbGc6cQtCxt-ufA',
+  'UCr0adenI5KeQFJkMIGjq5qw', 'UC1rVspUVgsWRqvSPGe7mSRQ', 'UCW6dahBN55HTDrzELng_vtg',
+  'UC-VbFgagk6GJGDJgRQIMpZw', 'UC271vX3c3kYZsgpz7-zPBoA', 'UCF3UEVPt5zZTlBVJwDG317g',
+  'UCe-gh0jfKlR_EvsNyzYphww', 'UCjPqSbyqm5IZEoXu7I-KPag', 'UCcOYEm78CpaZQvPE6LtoSeA',
 ];
-const ADDED_GENRES = ['comedy', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-ent', 'web-ent', 'web-ent', 'variety', 'variety', 'variety', 'drama'];
+const ADDED_GENRES = ['comedy', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-ent', 'web-ent', 'web-ent', 'variety', 'variety', 'variety', 'drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-drama', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'web-ent', 'comedy', 'prank', 'variety', 'variety', 'variety', 'variety', 'variety', 'variety', 'variety', 'variety', 'variety', 'drama'];
 
-test('channel table: the 29 channel numbers of the 2026-11-28 board (17 + 12 added on 2026-11-29), no other number; each row is well formed', () => {
-  assert.equal(CHANNELS.length, 29);
+test('channel table: the 71 channel numbers of the boards of 2026-11-28 (17 + 12 + 42 added on 2026-11-29), no other number; each row is well formed', () => {
+  assert.equal(CHANNELS.length, 71);
   assert.deepEqual(CHANNELS.map((c) => c.id), SPEC_IDS);
   assert.deepEqual(CHANNELS.slice(17).map((c) => c.genre), ADDED_GENRES);
-  assert.ok(GENRES.length * GENRE_CAP + CHANNELS.length * CHANNEL_CAP <= BOARD_MAX_ITEMS, 'genre search results and every channel\'s 15 videos all fit in the board');
+  assert.ok(CHANNELS.length * CHANNEL_CAP <= BOARD_MAX_ITEMS, 'every channel\'s videos alone fit in the board (the genre search shares what is left)');
   assert.ok(CHANNELS.every((c) => /^UC[A-Za-z0-9_-]{22}$/.test(c.id)), 'UC + 22 characters');
   assert.equal(new Set(CHANNELS.map((c) => c.id)).size, CHANNELS.length, 'no duplicate number');
   assert.equal(new Set(CHANNELS.map((c) => c.name)).size, CHANNELS.length, 'no duplicate name');
-  assert.deepEqual([...new Set(CHANNELS.map((c) => c.genre))].sort(), ['comedy', 'drama', 'variety', 'web-drama', 'web-ent']);
+  assert.deepEqual([...new Set(CHANNELS.map((c) => c.genre))].sort(), ['comedy', 'drama', 'prank', 'variety', 'web-drama', 'web-ent']);
   const known = new Set(GENRES.map((g) => g.id));
   assert.ok(CHANNELS.every((c) => known.has(c.genre) && /[가-힣A-Za-z]/.test(c.name)), 'genre is a row of the genre table');
-  assert.deepEqual(CHANNELS.filter((c) => c.genre === 'drama').map((c) => c.name), ['tvN DRAMA', 'KBS Drama', 'SBS 스브스 Drama']);
+  assert.deepEqual(CHANNELS.filter((c) => c.genre === 'drama').map((c) => c.name), ['tvN DRAMA', 'KBS Drama', 'SBS 스브스 Drama', 'SBS']);
   assert.ok(Object.isFrozen(CHANNELS) && CHANNELS.every((c) => Object.isFrozen(c)));
 });
 
@@ -161,8 +178,8 @@ test('gather: long form only (a Short or a video under 4 minutes is left out; ov
   assert.deepEqual(out.items.map((i) => i.videoId).sort(), [vid(1), vid(4), vid(5)]);
 });
 
-test('gather: at most 15 per channel, the fastest by average views per hour; another channel is not affected', async () => {
-  assert.equal(CHANNEL_CAP, 15);
+test('gather: at most 10 per channel, the fastest by average views per hour; another channel is not affected', async () => {
+  assert.equal(CHANNEL_CAP, 10);
   const kbs = Array.from({ length: 22 }, (_, n) => n + 1);
   const byId = Object.fromEntries(kbs.map((n) => [vid(n), video(n, KBS.id, { views: 1000 + n * 10 })]));
   const other = Array.from({ length: 4 }, (_, n) => 100 + n);
@@ -173,8 +190,8 @@ test('gather: at most 15 per channel, the fastest by average views per hour; ano
   });
   const out = await gatherChannelItems(client, null, NOW, true);
   const mine = out.items.filter((i) => i.channelId === KBS.id);
-  assert.equal(mine.length, 15);
-  assert.deepEqual(mine.map((i) => i.videoId).sort(), kbs.slice(7).map((n) => vid(n)).sort(), 'the 7 slowest are cut');
+  assert.equal(mine.length, 10);
+  assert.deepEqual(mine.map((i) => i.videoId).sort(), kbs.slice(12).map((n) => vid(n)).sort(), 'the 12 slowest are cut');
   assert.equal(out.items.filter((i) => i.channelId === DRAMA.id).length, 4);
 });
 

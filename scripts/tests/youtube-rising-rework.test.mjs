@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import { HEAD_ITEMS, boardItems, buildRisingBoard } from '../lib/youtube-rising-core.mjs';
 import { BOARD_MAX_ITEMS, GENRE_CAP, GENRE_FLOOR } from '../lib/youtube-rising-genres.mjs';
 import { reworkKind } from '../lib/youtube-rising-rework.mjs';
+import './youtube-rising-rework-more.test.mjs';
 
 const NOW = Date.parse('2026-11-29T09:00:00Z');
 const TEN_HOURS_AGO = new Date(NOW - 10 * 3_600_000).toISOString();
@@ -18,7 +19,7 @@ test('reworkKind: titles that re-tell, sum up, collect or review someone else\'s
     '영화 결말포함 | 지옥에서 온 판사', '영화 결말 포함 총정리', '≪쑤어사이드클럽≫ 완벽 해설 [영화 결말포함]',
     '존 윅 (2014) 리뷰 | 줄거리와 숨은 의미', '어린이 TV쇼의 숨겨진 진실 스토리 요약 및 해석', '영화리뷰 결말', 'Movie REVIEW 2026', 'Season 1 recap',
     '탁재훈 웃다가 눈물 나게 만든 예능 모음', '레전드 명장면 모음집 #shorts', '유머 쇼츠모음3', '웃긴 장면 모음ㅋㅋ',
-    '《34분 순삭》 중국집 알바 출신 레전드 조폭', '1시간 순삭 초능력 액션 시즌 1', '2시간 순삭', '떡밥 총정리', '엔비디아 급등 왜? 9분 정리', '이슈 정리 | 오늘의 사건',
+    '《34분 순삭》 중국집 알바 출신 레전드 조폭', '1시간 순삭 초능력 액션 시즌 1', '2시간 순삭', '떡밥 총정리', '엔비디아 급등 왜? 9분 정리', '이슈 정리 | 오늘의 상황',
     '짜깁기 영상', '짜집기 편집', '한방에 몰아보기 아마존 1위 드라마',
   ];
   for (const title of rework) assert.equal(kindOf(title), 'rework', title);
@@ -28,7 +29,7 @@ test('reworkKind: an original (web drama, web entertainment, sketch, episode num
   const original = [
     '[웹드라마] 첫사랑이 돌아왔다 | EP.1', '1화', '12화 하이라이트 | 박정연의 도움을 받아', 'EP.1 | 편의점 알바생의 하루', '[짠한형 EP.172] 완강 후 바로 찾아온 일타강사',
     '탁재훈 형사 콩트', '직장인 콩트 - 회식 편', '형사 탁재훈의 수사일지 [웹예능]', '[웹예능] 신입사원 1일 체험', '개그콘서트 풀버전', '[다시보기] 사극 시트콤 오포졸 16화 풀영상',
-    '정리정돈 꿀팁 5가지', '옷장 정리정돈 브이로그', '영화 프리뷰 공개', '배우 인터뷰 풀영상', '자모음 쉽게 배우기', '엔딩 크레딧 이후 쿠키 영상', '', '   ',
+    '정리정돈 꿀팁 5가지', '옷장 정리정돈 꿀팁 2편', '영화 프리뷰 공개', '배우 인터뷰 풀영상', '자모음 쉽게 배우기', '엔딩 크레딧 이후 쿠키 영상', '', '   ',
   ];
   for (const title of original) assert.equal(kindOf(title), '', title);
   assert.equal(reworkKind({}), '');

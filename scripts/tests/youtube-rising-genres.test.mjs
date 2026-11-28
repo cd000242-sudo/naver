@@ -10,6 +10,7 @@ import { BOARD_MAX_ITEMS, GENRES, GENRES_KEY, GENRE_CAP, GENRE_FLOOR, SEARCH_REF
 import { boardOptionsOf, carriedEntries, gatherSearchItems, planSearch } from '../lib/youtube-rising-search.mjs';
 import { RUN_BUDGET_MS, createBudget, createYoutubeClient } from '../lib/youtube-rising-fetch.mjs';
 import { CHANNELS, CHANNEL_CAP, UPLOADS_PAGE } from '../lib/youtube-rising-channels.mjs';
+import { CONCURRENCY } from '../lib/youtube-rising-pool.mjs';
 import './youtube-rising-channels.test.mjs';
 
 const NOW = Date.parse('2026-11-27T09:00:00Z');
@@ -240,7 +241,9 @@ function quotaFacts() {
   const listing = Math.floor(24 * 60 * MIN / MIN_REBUILD_MS) * rebuild;
   const worstDay = round * roundsPerDay + listing;
   const requests = chartCalls + GENRES.length + channelListCalls + idCalls + channelIdCalls + 1;
-  return { searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, channelIdCalls, rebuild, listing, worstDay, changeDay: worstDay + round, requests };
+  // The chart and the genre searches are one after another; the uploads calls and each videos.list group go out CONCURRENCY at a time.
+  const waves = chartCalls + GENRES.length + Math.ceil(channelListCalls / CONCURRENCY) + Math.ceil(idCalls / CONCURRENCY) + Math.ceil(channelIdCalls / CONCURRENCY);
+  return { searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, channelIdCalls, rebuild, listing, worstDay, changeDay: worstDay + round, requests, waves };
 }
 
 test('quota note: every number in it follows from the tables (search round = rows x 100, channel round = 2 units a channel)', () => {
@@ -248,8 +251,9 @@ test('quota note: every number in it follows from the tables (search round = row
   const fmt = (n) => n.toLocaleString('en-US');
   const facts = quotaFacts();
   const { searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay } = facts;
-  assert.deepEqual([searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay], [900, 58, 958, 4, 14, 9, 9, 32, 1824, 5656, 6614]);
-  assert.equal(CHANNELS.length, 29);
+  assert.deepEqual([searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay], [900, 142, 1042, 4, 14, 9, 15, 38, 2166, 6334, 7376]);
+  assert.equal(CHANNELS.length, 71);
+  assert.ok(worstDay < 8_000 && changeDay < 8_000, 'even the day of the change leaves 2,000 of the 10,000 units to the other features');
   for (const text of [`${GENRES.length} genres`, `${CHANNELS.length} channels`, fmt(searchRound), fmt(channelRound), fmt(round), fmt(round * roundsPerDay), `${chartCalls} chart calls`, `${idCalls} search-id calls`, `${keptIdCalls} channel-id calls`, `${rebuild} units`, fmt(listing), fmt(worstDay), fmt(changeDay), `about ${fmt(10_000 - changeDay)} units`]) {
     assert.ok(note.includes(text), `the quota note says "${text}"`);
   }
@@ -258,10 +262,13 @@ test('quota note: every number in it follows from the tables (search round = row
   assert.doesNotMatch(note, /1,300|5,200|6,739|8,039|1,539|27 units|13 search-id|13 genres|1,960|5,300/, 'no number of the old 13-row table is left');
   assert.doesNotMatch(note, /1,500|6,000|7,653|9,153|15 genres|15 search-id|about 847/, 'no number of the old 15-row table is left');
   assert.doesNotMatch(note, /17 channels|\b934\b|3,736|5,389|6,323|6 channel-id calls|about 3,677|~3,800/, 'no number of the 17-channel table is left');
+  assert.doesNotMatch(note, /29 channels|\b958\b|3,832|5,656|6,614|[^\d]9 channel-id calls|about 3,386|\b32 units|1,824|~4,000/, 'no number of the 29-channel table is left');
 });
 
 test('time note: youtube-rising-fetch.mjs counts the same requests as the tables do', () => {
-  const { chartCalls, idCalls, channelIdCalls, requests } = quotaFacts();
-  assert.ok(flat('../lib/youtube-rising-fetch.mjs').includes(`${chartCalls} chart + ${GENRES.length} search + ${CHANNELS.length} uploads + up to ${idCalls + channelIdCalls + 1} videos.list calls (~${requests} x 0.3-0.5 s`), 'the time note counts the same requests');
-  assert.ok(requests * 500 <= RUN_BUDGET_MS / 2, `${requests} requests at 0.5 s stay inside half of the ${RUN_BUDGET_MS / 1000} s budget`);
+  const { chartCalls, idCalls, channelIdCalls, requests, waves } = quotaFacts();
+  assert.deepEqual([requests, waves], [175, 49]);
+  const seconds = `${Math.round(waves * 0.3)}-${Math.round(waves * 0.5)} s`;
+  assert.ok(flat('../lib/youtube-rising-fetch.mjs').includes(`${chartCalls} chart + ${GENRES.length} search + ${CHANNELS.length} uploads + up to ${idCalls + channelIdCalls + 1} videos.list calls (~${requests} requests, ~${waves} one after another x 0.3-0.5 s = ${seconds})`), 'the time note counts the same requests');
+  assert.ok(waves * 500 <= RUN_BUDGET_MS / 4, `${waves} calls one after another at 0.5 s stay inside a quarter of the ${RUN_BUDGET_MS / 1000} s budget`);
 });
