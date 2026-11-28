@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T16:45:04.346Z",
+ "builtAt": "2026-11-28T16:55:07.256Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "정수빈",
+   "keyword": "맨유 경기",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T15:20:00.000Z",
-   "exclusive": false,
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T15:35:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 정수빈 '나 또 우승했나봐'",
-     "press": "ppss.kr",
-     "publishedAt": "2026-11-28T16:43:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323597"
+     "title": "포체티노 또 0-4로 대패! 맨유 부임 후 1무 2패! 브렌트퍼드 홈으로 불러...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-11-28T16:54:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000115354"
     },
     {
-     "title": "[포토] 정수빈 '마지막 위닝 뱅크샷'",
-     "press": "ppss.kr",
-     "publishedAt": "2026-11-28T16:42:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323596"
+     "title": "[PL REVIEW] 진짜 '강등 위기' 맞다! '19위' 맨유, 홈에서 브레트포드에...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-28T16:54:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227311"
     },
     {
-     "title": "정수빈, 김가영 꺾고 휴온스 LPBA 챔피언십 우승…시즌 첫 2승 달성",
-     "press": "thebilliards.kr",
-     "publishedAt": "2026-11-28T16:42:00.000Z",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32619"
+     "title": "맨유 팬 기뻐할 英 BBC '비피셜' 떴다, 페르난데스 계약 1년 연장 옵션 ...",
+     "press": "goal.com",
+     "publishedAt": "2026-11-28T16:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144039"
     }
    ]
   },
@@ -49,7 +50,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-11-28T16:24:00.000Z",
    "exclusive": false,
@@ -74,43 +75,11 @@
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115352"
     }
    ]
-  },
-  {
-   "keyword": "맨유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-11-28T15:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "맨유 팬 기뻐할 英 BBC '비피셜' 떴다, 페르난데스 계약 1년 연장 옵션 ...",
-     "press": "goal.com",
-     "publishedAt": "2026-11-28T16:40:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/216/0000144039"
-    },
-    {
-     "title": "\"퍼거슨이 사과 전화했는데 그냥 끊어버렸다!\"…맨유 때문에 강등당한 ...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-11-28T15:53:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000090620"
-    },
-    {
-     "title": "포체티노 '충격' 공식 발표, 맨유 '이적료 1300억' 신입생 7경기 뛰고 장...",
-     "press": "goal.com",
-     "publishedAt": "2026-11-28T15:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/216/0000144038"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2063,
+  "flagged": 2064,
   "matched": 1012,
   "avgLeadMin": 695,
   "recent": [
