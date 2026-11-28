@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T19:56:01.583Z",
+ "builtAt": "2026-11-28T20:06:04.739Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "맨유 경기",
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-11-28T18:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "맨유 팬 수천 명 일찍 떠났다, 남은 이들은 분노의 외침 \"너희는 이 유니...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-28T20:02:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/108/0003490866"
+    },
     {
      "title": "\"너희는 맨유 유니폼 입을 자격 없어\" 분노의 떼창 터졌다...포체티노, ...",
      "press": "fourfourtwo.co.kr",
@@ -33,12 +39,6 @@
      "press": "interfootball.co.kr",
      "publishedAt": "2026-11-28T19:40:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/413/0000227317"
-    },
-    {
-     "title": "\"긍정적으로 생각하기 어렵다\"…맨유 초비상! 브렌트포드에 0-4 완패→포...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-11-28T18:50:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227314"
     }
    ]
   }
