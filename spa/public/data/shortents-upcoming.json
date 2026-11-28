@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T22:26:53.582Z",
+ "builtAt": "2026-11-28T22:36:56.835Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "전국 아침 영하권 추위",
@@ -16,9 +16,9 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-11-28T21:00:00.000Z",
+   "firstArticleAt": "2026-11-28T21:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,42 +35,43 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288672"
     },
     {
-     "title": "[오늘 날씨] 전국 대부분 영하권 초겨울 추위-강풍에 체감온도 더 낮아...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-11-28T21:30:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447875"
+     "title": "[7시 날씨] 휴일, 영하권 추위…체감온도 더 낮아",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-28T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303254?sid=103"
     }
    ]
   },
   {
-   "keyword": "2026년 11월 29일 운세",
+   "keyword": "대만 국민당 11대10 승리",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T21:00:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 운세] 2026년 11월 29일 일요일 띠별 운세… 말띠 '대길', 소띠·...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-11-28T22:20:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084645"
+     "title": "대만 지방선거 민진당 10곳 승리, 국민당 텃밭 타이중 패배 충격",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-28T22:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000005"
     },
     {
-     "title": "[오늘의 운세] 2026년 11월 29일 (일) 띠별운세 '다음 달을 미리 그려보...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-11-28T21:30:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=104288"
+     "title": "대만 지방선거서 야당 국민당 '11대10' 신승",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-28T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359377?sid=104"
     },
     {
-     "title": "[오늘의 운세] 2026년 11월 29일 별자리 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416917?sid=103"
+     "title": "대만 지방선거 제1야당 국민당 辛勝…집권 민진당 ‘절반의 성공’",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-28T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160540?sid=104"
     }
    ]
   }
@@ -78,9 +79,51 @@
  "hitRate": {
   "days": 7,
   "flagged": 2063,
-  "matched": 1022,
-  "avgLeadMin": 687,
+  "matched": 1028,
+  "avgLeadMin": 692,
   "recent": [
+   {
+    "keyword": "정부",
+    "hitKeyword": "트럼프 이라크 정부",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 4608
+   },
+   {
+    "keyword": "신지아 6차 쇼트 2위",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 2063
+   },
+   {
+    "keyword": "신지아 시니어 그랑프리",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 647
+   },
+   {
+    "keyword": "신지아 그랑프리 금메달",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 596
+   },
+   {
+    "keyword": "신지아, 시니어 그랑프리 첫 금메달!",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 566
+   },
+   {
+    "keyword": "신지아 피겨 그랑프리 우승",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 415
+   },
+   {
+    "keyword": "신지아 그랑프리 첫 우승",
+    "hitKeyword": "신지아 4년 만 우승",
+    "hitAt": "2026-11-29T07:30:00+09:00",
+    "leadMin": 385
+   },
    {
     "keyword": "현대건설 역전승",
     "hitKeyword": "정수빈 역전승",
@@ -98,48 +141,6 @@
     "hitKeyword": "타이베이 시장 국민당 재선",
     "hitAt": "2026-11-29T06:30:00+09:00",
     "leadMin": 225
-   },
-   {
-    "keyword": "밤 10시 직원 호출",
-    "hitKeyword": "회장 직원 한밤 호출",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 738
-   },
-   {
-    "keyword": "김용준 전 헌법재판소장 별세",
-    "hitKeyword": "김용준 전 헌재소장 별세",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 577
-   },
-   {
-    "keyword": "김용준 전 소장 별세 87세",
-    "hitKeyword": "김용준 전 헌재소장 별세",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 537
-   },
-   {
-    "keyword": "로또 당첨 9 19 23 28 33 44 보너스 43",
-    "hitKeyword": "횡성 로또 1등 당첨",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 517
-   },
-   {
-    "keyword": "10시 직원 호출",
-    "hitKeyword": "회장 직원 한밤 호출",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 456
-   },
-   {
-    "keyword": "로또 1등 9, 19, 23, 28, 33, 44",
-    "hitKeyword": "횡성 로또 1등 당첨",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 376
-   },
-   {
-    "keyword": "굿파트너2",
-    "hitKeyword": "굿파트너2 이혼테크",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 356
    }
   ]
  }
