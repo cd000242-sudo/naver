@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T21:36:32.869Z",
+ "builtAt": "2026-11-28T21:46:36.334Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,10 +8,10 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "산불 대응 발령",
+   "keyword": "산불 대응 1단계 발령",
    "sources": [
     "nate"
    ],
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-28T20:20:00.000Z",
    "exclusive": false,
@@ -73,11 +73,43 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3452970"
     }
    ]
+  },
+  {
+   "keyword": "2026년 11월 29일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 2026년 11월 29일 (일) 띠별운세 '다음 달을 미리 그려보...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-11-28T21:30:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=104288"
+    },
+    {
+     "title": "[오늘의 운세] 2026년 11월 29일 별자리 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416917?sid=103"
+    },
+    {
+     "title": "[오늘의 운세] 2026년 11월 29일 띠별 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416916?sid=103"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
+  "flagged": 2066,
   "matched": 1023,
   "avgLeadMin": 694,
   "recent": [
