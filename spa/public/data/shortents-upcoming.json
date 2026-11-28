@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T15:04:26.537Z",
+ "builtAt": "2026-11-28T15:14:29.812Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "로또 당첨번호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T14:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또1등당첨지역 \"17억 서울5곳\" 1252회 로또당첨번호조회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T15:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766257"
+    },
+    {
+     "title": "로또 당첨번호 지역 1252회",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
+    },
+    {
+     "title": "연금복권 720+ 343회 당첨번호 조회 1조 574169 1등 2명",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084561"
+    }
+   ]
+  },
+  {
    "keyword": "러시아 캄차카 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T13:35:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +71,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-11-28T13:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009315529?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "로또 당첨번호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T14:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "로또 당첨번호 지역 1252회",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-28T15:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
-    },
-    {
-     "title": "연금복권 720+ 343회 당첨번호 조회 1조 574169 1등 2명",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-11-28T15:00:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084561"
-    },
-    {
-     "title": "로또 1252회 번호, 1등 당첨금 총 281억",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T15:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288601"
     }
    ]
   },
@@ -105,44 +105,12 @@
      "link": "https://m.entertain.naver.com/article/438/0000082473"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너2",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T13:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지승현, 딸 유나 대신 문서연 옆에…장나라 '분노'('굿파트너2')[종합]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-28T14:28:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795875604531708006"
-    },
-    {
-     "title": "'굿파트너2' 김혜윤, 섣부른 의욕 속에 거듭된 실패... 그러나 착실히 성...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-28T14:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494245"
-    },
-    {
-     "title": "장나라·김혜윤, 박해진과 상대편 변호사로 만났다(굿파트너2) [TV캡처]",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-28T13:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110135417291"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2059,
-  "matched": 1014,
+  "flagged": 2057,
+  "matched": 1013,
   "avgLeadMin": 695,
   "recent": [
    {
