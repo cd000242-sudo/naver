@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T14:34:17.368Z",
+ "builtAt": "2026-11-28T14:44:20.700Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-11-28T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 러시아 극동 캄차카반도서 규모 6.7 지진 발생",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-28T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061623?sid=104"
+    },
     {
      "title": "[속보] 러시아 캄차카 반도서 규모 6.7 지진 발생",
      "press": "dailian.co.kr",
@@ -33,12 +39,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-11-28T13:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009315529?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "최민정 4대회 금메달!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T13:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민정, 쇼트트랙 월드투어 4차 대회 또 金… 1000m 4연속 정상",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-28T14:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/009/0005770317"
     },
     {
-     "title": "러시아 캄차카반도서 규모 6.7 지진 발생",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-28T13:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3452954"
+     "title": "최민정, 상하이서 시즌 4번째 금빛 질주…김길리 동메달로 한국 쇼트트...",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-28T14:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848766"
+    },
+    {
+     "title": "쇼트트랙 최민정, 월드투어 1,000m 4개 대회 연속 금메달",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-28T14:13:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/052/0002439481"
     }
    ]
   },
@@ -48,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T13:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T13:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,67 +108,34 @@
    ]
   },
   {
-   "keyword": "최민정 4대회 금메달!",
+   "keyword": "로또 1등 9, 19, 23, 28, 33, 44",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T13:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민정, 상하이서 시즌 4번째 금빛 질주…김길리 동메달로 한국 쇼트트...",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-28T14:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848766"
-    },
-    {
-     "title": "쇼트트랙 최민정, 월드투어 1,000m 4개 대회 연속 금메달",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T14:13:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/052/0002439481"
-    },
-    {
-     "title": "'쇼트트랙 여제' 최민정, 여자 1,000ｍ 4개 대회 연속 금메달 위업…배서...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-28T13:34:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436056"
-    }
-   ]
-  },
-  {
-   "keyword": "은가은 母 연락 두절",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T13:45:00.000Z",
+   "firstArticleAt": "2026-11-28T13:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"[살...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-28T14:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490853"
+     "title": "로또 1252회 1등 16명…1인당 17억5910만원",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-11-28T14:20:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303793"
     },
     {
-     "title": "\"母가 인연 끊자고\"…은가은, 연락 두절된 母 찾아 김해行 ('살림남2')",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-28T14:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409961"
+     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-28T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
     },
     {
-     "title": "은가은, 母와 깊은 갈등 겪더니..연락 두절 “나한테 인연 끊자고”(살...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-28T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646624"
+     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-11-28T13:20:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
     }
    ]
   },
@@ -146,7 +145,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T13:20:00.000Z",
    "exclusive": false,
@@ -176,8 +175,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2059,
-  "matched": 1013,
-  "avgLeadMin": 695,
+  "matched": 1012,
+  "avgLeadMin": 696,
   "recent": [
    {
     "keyword": "남경필 아들 스토킹 혐의",
