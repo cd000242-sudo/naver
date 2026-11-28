@@ -25,6 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
+import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, modernRichFormatFor, withFormatStage } from './articleBodyStyle.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
 import {
@@ -437,17 +438,23 @@ export async function typeBodyWithRetry(self: any,
     const minBodyGrowth = Math.max(20, Math.floor(normalizedText.trim().length * 0.4));
 
     const richThemes = self.__richPasteThemes || (self.__richPasteThemes = pickRichArticleThemes());
+    // [2026-11-29] Modern format: one coloured bold phrase + keyword bold per paste (null = classic highlights).
+    const modernFormat = modernRichFormatFor(self.__articleFormat);
     const rich = buildMobileRichHtml(normalizedText, {
       fontSizePx: fontSize,
       highlight: true,
       // [v2.11.144] 38 오버라이드 제거 → 기본 22자(2026-06-11 사용자 레퍼런스 실측).
       // 38자는 모바일 폭(19px ~20자/줄)을 넘어 브라우저가 단어 중간에서 재줄바꿈
       // ("…바뀌/지") — 사용자 실측 스샷으로 재확인된 가독성 회귀의 원인이었다.
-      maxHighlights: 6,
+      maxHighlights: modernFormat ? modernFormat.emphasisLimit : 6,
       tableTheme: richThemes.tableTheme,
       highlightTheme: richThemes.highlightTheme,
       headingTheme: richThemes.headingTheme,
+      modern: modernFormat,
     });
+    if (modernFormat && self.__articleFormat) {
+      self.__articleFormat = consumeRichUsage(self.__articleFormat, rich);
+    }
 
     if (rich.html) {
       self.log(`   ✨ [리치입력] 모바일 단락 ${rich.paragraphCount}개, 하이라이트 ${rich.highlightCount}개, 표 ${rich.tableCount}개`);
@@ -720,6 +727,15 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
   // retry 재실행 시 이미 삽입된 공정문구를 다시 타이핑하지 않도록 함
   let ftcAlreadyInserted = false;
   self.__richPasteThemes = pickRichArticleThemes();
+  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default modern).
+  self.__articleFormat = createArticleFormatState({
+    contentMode: resolved.contentMode,
+    affiliateLink: resolved.affiliateLink,
+    setting: process.env[BODY_STYLE_ENV_KEY],
+    structured: resolved.structuredContent,
+    title: resolved.title,
+  });
+  self.log(`🎨 글 서식: ${self.__articleFormat.style === 'modern' ? '새 서식(색 소제목 · 따옴표 인용구 · 색 강조)' : '기존 서식(인용구 소제목 · 형광펜)'}`);
   // [SPEC-STABILITY-2026 R2] Reset stale expectations from a previous post so
   // the pre-publish assertion never judges this run against old plans.
   self.__prePublishExpectations = null;
@@ -1426,7 +1442,9 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
         // a) 소제목 입력 (전체 소제목 사용)
         // ✅ [복구] 쇼핑커넥트 모드: 'underline' (4번, 밑줄) / 일반 모드: 'line' (2번, 버티컬 바)
-        const quotationStyle = isShoppingConnectMode ? 'underline' : 'line';
+        // [2026-11-29] Modern format: coloured bold paragraph instead of quotation 2 (articleBodyStyle.ts).
+        const isModernHeading = !isShoppingConnectMode && self.__articleFormat?.style === 'modern';
+        const quotationStyle = isShoppingConnectMode ? 'underline' : isModernHeading ? 'modern' : 'line';
 
         // ✅ [수정] 고지문은 이제 서론 삽입 전에 최상단에 삽입되므로 여기서는 생략
 
@@ -1443,7 +1461,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           index: i,
           text: appliedHeadingTitle,
         });
-        const styleLabel = isShoppingConnectMode ? '4번-밑줄' : '2번-버티컬라인';
+        const styleLabel = isShoppingConnectMode ? '4번-밑줄' : isModernHeading ? '색 글씨 문단' : '2번-버티컬라인';
         self.log(`   ✅ 소제목 "${fullHeadingTitle}" 완료(인용구: ${styleLabel})`);
 
         // 소제목 입력 후 충분한 대기 (DOM 업데이트)
@@ -2519,12 +2537,15 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
       // 마무리 본문 타이핑
       const currentFrame = (await self.getAttachedFrame());
+      // [2026-11-29] Modern format colours the closing reader question only in the conclusion paste.
+      if (self.__articleFormat) self.__articleFormat = withFormatStage(self.__articleFormat, 'conclusion');
       appliedConclusion = await self.typeBodyWithRetry(
         currentFrame,
         page,
         structured.conclusion.trim(),
         19,
       );
+      if (self.__articleFormat) self.__articleFormat = withFormatStage(self.__articleFormat, 'body');
       await self.delay(self.DELAYS.MEDIUM);
 
       // ✅ [2026-01-18 삭제] 마무리 후 2번 배너 삽입 제거 (사용자 요청)

@@ -20,6 +20,7 @@ import {
 } from './security/secretValueUtils.js';
 import { dropRemovedConfigKeysOnce } from './security/removedConfigKeys.js';
 import { withFirstRunEngineDefaults } from './configFirstRunDefaults.js';
+import { BODY_STYLE_ENV_KEY, bodyStyleEnvValue } from './automation/articleBodyStyle.js';
 import {
   normalizeGeminiPrepaidTextModelId,
 } from './runtime/geminiTextModelNormalization.js';
@@ -209,6 +210,13 @@ export interface AppConfig {
    * 'strong' 은 사용자가 이 설정으로 명시했을 때만. (2026-07-30 "전 모드 strong" 지침은 폐기)
    */
   humanizerIntensity?: 'light' | 'strong';
+
+  /**
+   * [2026-11-29] 글 서식. **기본 'modern'**(색 소제목 · 따옴표 인용구 · 색 강조 · 끝 질문 색 글씨).
+   * 'classic' 이면 예전 서식(인용구 2번 소제목 + 형광펜). 쇼핑(제휴) 글은 설정과 관계없이 예전 서식.
+   * 화면 칸 없음 — settings.json 에 직접 적는 값. applyConfigToEnv 가 BLN_BODY_STYLE 로 넘긴다.
+   */
+  bodyStyle?: 'modern' | 'classic';
 
   /**
    * [2026-09-22 Critique Loop] 초안 → 비평 → 부분 수정 → 검증 → 최종 판정 루프. **기본 OFF**.
@@ -518,7 +526,7 @@ export async function loadConfig(): Promise<AppConfig> {
           'userDisplayName', 'userEmail',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
           'customImageSavePath',
           'openaiImageModel', 'openaiImageQuality', 'usdToKrwRate',
@@ -1112,7 +1120,7 @@ async function _saveConfigImpl(update: AppConfig): Promise<AppConfig> {
           'naverAdApiKey', 'naverAdSecretKey', 'naverAdCustomerId',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
         ];
         let changed = false;
@@ -1198,6 +1206,9 @@ export function applyConfigToEnv(config: AppConfig): void {
     process.env.GEMINI_RPM_CEILING = String(Math.floor(rpmCeiling));
     console.log('[Config] GEMINI_RPM_CEILING 설정됨:', process.env.GEMINI_RPM_CEILING);
   }
+
+  // [2026-11-29] Article body format — always written so switching back to the default takes effect.
+  process.env[BODY_STYLE_ENV_KEY] = bodyStyleEnvValue(config);
 
   // ✅ [2026-03-23 FIX] delete 패턴 제거 — GEMINI_API_KEY와 동일한 안전 패턴
   // 빈 값이어도 기존 process.env 값을 보존 (다른 경로에서 설정된 값 유지)

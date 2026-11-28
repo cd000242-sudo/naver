@@ -14,6 +14,7 @@ import { explainUserRunStop, resumePausedAccountForUserRun, type UserRunResumeDe
 import { classifyPublishFailure } from './automation/publishFailureClassifier.js';
 import { removeBareUrlParagraphs } from './automation/bareUrlCleanupDom.js';
 import { recoverSubtitleTyping } from './automation/subtitleRecovery.js';
+import { typeBodyWithPullQuotes, typeModernSubtitle } from './automation/modernEditorSteps.js';
 // [2026-10-11] Plain puppeteer (see browserSessionManager): no puppeteer-extra global plugins on the publish window.
 import puppeteer, { Browser, Dialog, Frame, Page, ElementHandle, KeyInput } from 'puppeteer';
 import type { StructuredContent, ImagePlan } from './contentGenerator.js';
@@ -4727,8 +4728,11 @@ export class NaverBlogAutomation {
     page: Page,
     text: string,
     fontSize: number,
-    quotationStyle: 'line' | 'bracket' | 'underline' = 'line'
+    quotationStyle: 'line' | 'bracket' | 'underline' | 'modern' = 'line'
   ): Promise<string> {
+    // [2026-11-29] Modern format subheading = coloured bold paragraph, not a quotation (modernEditorSteps.ts).
+    //   Its own fallback calls back here with 'line', so this branch cannot recurse.
+    if (quotationStyle === 'modern') return await typeModernSubtitle(this, frame, page, text, fontSize);
     return await this.retry(async () => {
       const normalizedText = normalizeEditorSubtitleText(text);
       this.log(`   → 소제목(인용구) 입력 시작: "${normalizedText}"`);
@@ -4843,7 +4847,9 @@ export class NaverBlogAutomation {
     text: string,
     fontSize: number = 19
   ): Promise<string> {
-    return await editorHelpers.typeBodyWithRetry(this, frame, page, text, fontSize);
+    // [2026-11-29] Modern posts lift a standalone quoted remark into a quotation 1 block; otherwise unchanged.
+    return await typeBodyWithPullQuotes(this, frame, page, text, fontSize,
+      (f, p, t, s) => editorHelpers.typeBodyWithRetry(this, f, p, t, s));
   }
 
   private async typeTextWithMarkdownBold(frame: Frame, page: Page, text: string, delay: number): Promise<void> {

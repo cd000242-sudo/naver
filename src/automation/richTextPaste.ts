@@ -8,6 +8,8 @@ import {
   logDuplicateSuspect,
   waitForPasteArrival,
 } from './pasteArrival.js';
+import type { ModernRichFormat } from './articleBodyStyle.js';
+import { renderModernParagraph, type ModernParagraphTools } from './modernInlineFormat.js';
 
 export interface MobileRichHtmlOptions {
   maxChunkChars?: number;
@@ -22,6 +24,8 @@ export interface MobileRichHtmlOptions {
   centerAlign?: boolean;
   /** [2026-09-02 사장님 참고글] 문단 안 문장은 이어 쓴다 — 문장별 <p>·22자 하드 줄바꿈 없이 자연 줄바꿈. 기본 true. */
   flowParagraphs?: boolean;
+  /** [2026-11-29] Modern article format (articleBodyStyle.ts). Absent = classic pastel highlights. */
+  modern?: ModernRichFormat | null;
 }
 
 export interface MobileRichHtmlResult {
@@ -30,6 +34,9 @@ export interface MobileRichHtmlResult {
   highlightCount: number;
   tableCount: number;
   paragraphCount: number;
+  /** Modern format only: coloured bold phrases and keyword bolds this paste used (budget accounting). */
+  emphasisCount?: number;
+  keywordBoldCount?: number;
 }
 
 export interface RichPasteResult {
@@ -1952,10 +1959,23 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     }
   }
 
-  const selectedHighlights = enableHighlight ? selectImportantParagraphs(renderNodes, maxHighlights) : new Set<number>();
+  const modernFormat = options.modern ?? null;
+  const highlightBudget = modernFormat ? Math.min(maxHighlights, modernFormat.emphasisLimit) : maxHighlights;
+  const selectedHighlights = enableHighlight ? selectImportantParagraphs(renderNodes, highlightBudget) : new Set<number>();
   const htmlParts: string[] = [];
   const plainParts: string[] = [];
   let paragraphCount = 0;
+  // [2026-11-29] Modern format: the closing reader question is the last node when it is a paragraph.
+  const lastNode = renderNodes[renderNodes.length - 1];
+  const closingIndex = modernFormat?.closingQuestion && lastNode?.type === 'paragraph' ? renderNodes.length - 1 : -1;
+  const modernTools: ModernParagraphTools = {
+    formatPlain: (value) => formatInline(value, terms, false, highlightTheme),
+    splitSentences: splitSentencesForMobile,
+    score: scoreImportantSentence,
+    escape: escapeHtml,
+  };
+  let emphasisCount = 0;
+  let keywordBoldCount = 0;
 
   if (enableToc && headings.length >= 2) {
     const toc = buildTocHtml(headings, headingTheme);
@@ -2006,6 +2026,20 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     //   빈 문단(스페이서)을 어디에 넣을지 결정하는 유일한 근거다.
     const endsParagraph = node.endsSourceLine !== false;
     const paraEnd = endsParagraph ? ' data-rich-para-end="true"' : '';
+    if (modernFormat) {
+      const mode = index === closingIndex ? 'closing' : important ? 'emphasis' : 'plain';
+      const rendered = renderModernParagraph(node.text, mode, {
+        accentColor: modernFormat.accentColor,
+        keyword: modernFormat.keyword,
+        keywordBoldLimit: Math.max(0, modernFormat.keywordBoldLimit - keywordBoldCount),
+      }, modernTools);
+      emphasisCount += rendered.emphasized ? 1 : 0;
+      keywordBoldCount += rendered.keywordBolds;
+      htmlParts.push(`<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph)}">${rendered.html}</p>`);
+      plainParts.push(node.plain);
+      paragraphCount += 1;
+      return;
+    }
     htmlParts.push(
       `<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph)}">${(important ? formatInlineHighlightBestSentence(node.text, terms, highlightTheme) : formatInline(node.text, terms, false, highlightTheme))}</p>`
     );
@@ -2016,9 +2050,10 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
   return {
     html: joinHtmlPartsWithParagraphSpacers(htmlParts, paragraphSpacerHtml(fontSizePx, centerAlign)),
     plainText: plainParts.join('\n\n'),
-    highlightCount: selectedHighlights.size,
+    highlightCount: modernFormat ? emphasisCount : selectedHighlights.size,
     tableCount,
     paragraphCount,
+    ...(modernFormat ? { emphasisCount, keywordBoldCount } : {}),
   };
 }
 
