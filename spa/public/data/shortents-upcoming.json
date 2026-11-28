@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:44:01.703Z",
+ "builtAt": "2026-11-28T13:54:04.805Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,47 +11,14 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "로또 당첨번호",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T12:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-28T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
-    },
-    {
-     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
-     "press": "kwangju.co.kr",
-     "publishedAt": "2026-11-28T13:20:00.000Z",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
-    },
-    {
-     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
-     "press": "jbnews.com",
-     "publishedAt": "2026-11-28T12:48:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 이라크 지지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T12:24:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-28T12:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,17 +48,17 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-28T12:20:00.000Z",
+   "firstArticleAt": "2026-11-28T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "곽시양♥유지애, 무릎 꿇은 로맨틱 결혼식 포착..러블리즈는 '오열 엔딩...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-28T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646616"
+     "title": "곽시양♥유지애, 결혼식 현장 공개...선남선녀의 화려한 결혼",
+     "press": "joynews24.com",
+     "publishedAt": "2026-11-28T13:48:00.000Z",
+     "link": "http://www.joynews24.com/view/2031528"
     },
     {
      "title": "곽시양♥유지애, 결혼식 현장 공개…신부는 활짝 웃는데 신랑은 눈물 펑...",
@@ -100,10 +67,43 @@
      "link": "https://m.entertain.naver.com/article/311/0002085083"
     },
     {
-     "title": "'아츄' 울리고 신랑 입장.. 곽시양♥유지애, 결혼식 현장 공개→러블리...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-28T13:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409959"
+     "title": "곽시양♥유지애, 무릎 꿇은 로맨틱 결혼식 포착..러블리즈는 '오열 엔딩...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646616"
+    }
+   ]
+  },
+  {
+   "keyword": "로또 당첨번호",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T12:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-28T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
+    },
+    {
+     "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-11-28T13:20:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1795871700805790339"
+    },
+    {
+     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
+     "press": "jbnews.com",
+     "publishedAt": "2026-11-28T12:48:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
     }
    ]
   },
@@ -113,7 +113,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-28T12:26:00.000Z",
    "exclusive": false,
@@ -145,103 +145,39 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 4,
+   "articles90": 7,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-11-28T13:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 김무진, “7년 전에 아...",
+     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 하석진, “7년 전에 아...",
      "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-28T13:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082470"
+     "publishedAt": "2026-11-28T13:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082473"
+    },
+    {
+     "title": "[사랑이 온다] “낳는 건 아무나 해도 키우는 건 아무나 못해” 의젓한...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082471"
     },
     {
      "title": "[사랑이 온다] 흔들리는 안희연에 든든한 위로 전하는 하석진, “우린 ...",
      "press": "kstar.kbs.co.kr",
      "publishedAt": "2026-11-28T13:32:00.000Z",
      "link": "https://m.entertain.naver.com/article/438/0000082469"
-    },
-    {
-     "title": "'사랑이 온다' 하석진 “결이는 내 아들”…35화 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-28T13:30:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611280126"
-    }
-   ]
-  },
-  {
-   "keyword": "포스코 임금교섭 타결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T12:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포스코 노사 임금 교섭 최종 타결…조합원 65.01% 찬성",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-28T13:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766254"
-    },
-    {
-     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-28T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
-    },
-    {
-     "title": "포스코 노사 임금 교섭 5개월 만에 타결",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T12:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실의 무보수 명예직",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실 “中특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687186?sid=100"
-    },
-    {
-     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930884?sid=100"
-    },
-    {
-     "title": "'친중' 공세에 입 연 강금실…\"박근혜 정부 때 무보수 명예직\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-28T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2060,
-  "matched": 1008,
-  "avgLeadMin": 701,
+  "flagged": 2058,
+  "matched": 1006,
+  "avgLeadMin": 696,
   "recent": [
    {
     "keyword": "라면",
