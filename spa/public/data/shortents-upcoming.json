@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T23:27:13.361Z",
+ "builtAt": "2026-11-28T23:37:16.288Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T22:01:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-11-28T22:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경주 양남면 산불…헬기 13대 투입, 진화율 70%(2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351078?sid=102"
+    },
     {
      "title": "경주서 산불 나 주민 23명 대피…헬기 13대 투입",
      "press": "news.sbs.co.kr",
@@ -33,6 +39,33 @@
      "press": "donga.com",
      "publishedAt": "2026-11-28T23:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003765926?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경주 산불",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-11-28T22:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경주 양남면 산불…헬기 13대 투입, 진화율 70%(2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351078?sid=102"
+    },
+    {
+     "title": "경주서 산불 나 주민 23명 대피…헬기 13대 투입",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-28T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406616?sid=102"
     },
     {
      "title": "경주서 산불 '대응 1단계' 발령…헬기 10대 투입",
@@ -43,14 +76,47 @@
    ]
   },
   {
+   "keyword": "곽시양 결혼식 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T22:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "곽시양·유지애 결혼식 포착…설렘 속 꿀 떨어지는 부부",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-28T23:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000522955"
+    },
+    {
+     "title": "곽시양♥유지애 동화 같은 결혼식 현장…러블리즈도 축하",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-28T23:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005770329"
+    },
+    {
+     "title": "곽시양 유지애 결혼식 현장 공개됐다",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014351068"
+    }
+   ]
+  },
+  {
    "keyword": "소방재정 지원 확대 필요",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T22:00:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +146,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 4,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-28T23:08:00.000Z",
    "exclusive": false,
@@ -107,66 +173,34 @@
    ]
   },
   {
-   "keyword": "2026년 11월 29일 운세",
+   "keyword": "맨유",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T22:20:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 운세] 2026년11월 29일 (음 10월 21일)",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-28T23:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162500?sid=103"
+     "title": "'브렌트퍼드에 0-4 대패→강등 위기' 맨유 처참한 현실 마주한 포체티노...",
+     "press": "goal.com",
+     "publishedAt": "2026-11-28T23:20:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144044"
     },
     {
-     "title": "[11월 29일 오늘의 별자리 운세] 인내와 신중함 속에 찾아오는 새로운 기...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T23:10:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96153"
+     "title": "[EPL 리뷰] '대충격' 올드 트래포드 대참사, 포체티노 왜 불렀나...맨유...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T23:07:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470551"
     },
     {
-     "title": "2026년 11월 29일, 오늘의 띠별 운세 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-11-28T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250115"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 아침 영하권 추위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T22:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 다시 영하권, 서울 체감 -5℃...중부 일부 한파특보",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439531?sid=103"
-    },
-    {
-     "title": "[날씨] 오늘 아침 반짝 추위…동해안 건조특보 주의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-28T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406612?sid=103"
-    },
-    {
-     "title": "[오늘날씨] 아침 영하권에 강풍…서울 낮 8도, 빙판길 주의",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T22:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288672"
+     "title": "[오피셜]'89년 만의 충격패' 19위 맨유, 1937년 강등 수모 굴욕 이후 첫...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T23:01:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470550"
     }
    ]
   },
@@ -203,44 +237,114 @@
    ]
   },
   {
-   "keyword": "곽시양 결혼식 공개",
+   "keyword": "신발",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-28T22:20:00.000Z",
+   "firstArticleAt": "2026-11-28T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "곽시양 유지애 결혼식 현장 공개됐다",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014351068"
+     "title": "\"메리제인도 뮬도 겨울 신발로\"... 계절의 경계 허문다 [최기자의 패션...",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-11-28T23:28:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204269"
     },
     {
-     "title": "광시양-유지애 결혼식 공개-무릎 꿇고 부케 전달",
-     "press": "mediafine.co.kr",
+     "title": "부주상골 통증, 신발 압박과 반복 자극이 원인",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-28T22:36:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413054"
+    },
+    {
+     "title": "봄·여름에 신던 신발에 털 달았더니…매출이 뛰기 시작했다",
+     "press": "segye.com",
+     "publishedAt": "2026-11-28T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004178890?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 아침 영하권 추위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 다시 영하권, 서울 체감 -5℃...중부 일부 한파특보",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-11-28T22:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96149"
+     "link": "https://n.news.naver.com/mnews/article/052/0002439531?sid=103"
     },
     {
-     "title": "노브레인 이성우, 러블리즈 팬심 여전하네…곽시양♥유지애 결혼식서 축...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085136"
+     "title": "[날씨] 오늘 아침 반짝 추위…동해안 건조특보 주의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-28T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406612?sid=103"
+    },
+    {
+     "title": "[오늘날씨] 아침 영하권에 강풍…서울 낮 8도, 빙판길 주의",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T22:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288672"
+    }
+   ]
+  },
+  {
+   "keyword": "1252회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 ‘대박’’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-28T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568626?sid=101"
+    },
+    {
+     "title": "1252회 로또, 1등 16명 17억씩…대박 판매점은 어디?",
+     "press": "kbsm.net",
+     "publishedAt": "2026-11-28T22:48:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=543700"
+    },
+    {
+     "title": "로또 1252회 당첨번호, 17억 주인공은?…강원 횡성군 같은 판매점에서 2...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-28T22:26:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447873"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2069,
+  "flagged": 2071,
   "matched": 1028,
-  "avgLeadMin": 693,
+  "avgLeadMin": 694,
   "recent": [
+   {
+    "keyword": "바이에른 뮌헨",
+    "hitKeyword": "김민재 바이에른 최고 평점",
+    "hitAt": "2026-11-29T08:30:00+09:00",
+    "leadMin": 415
+   },
    {
     "keyword": "FC서울 대전 4-1 승리",
     "hitKeyword": "FC서울 우승 파티",
@@ -294,12 +398,6 @@
     "hitKeyword": "신지아 4년 만 우승",
     "hitAt": "2026-11-29T07:30:00+09:00",
     "leadMin": 385
-   },
-   {
-    "keyword": "현대건설 역전승",
-    "hitKeyword": "정수빈 역전승",
-    "hitAt": "2026-11-29T07:00:00+09:00",
-    "leadMin": 3381
    }
   ]
  }
