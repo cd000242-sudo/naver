@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T21:46:36.334Z",
+ "builtAt": "2026-11-28T21:56:44.357Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-11-28T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "인천 영흥도 산불…6시간30분만에 초기 진화(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351024?sid=102"
+    },
+    {
+     "title": "경주 양남면 상라리 산불…대응 1단계 발령 진화 총력",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315601?sid=102"
+    },
+    {
      "title": "강풍 속 밤사이 경주·인천 산불…인천 영흥도 5시간 반 만에 진화",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-11-28T21:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000522952?sid=102"
-    },
-    {
-     "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-28T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538705?sid=102"
-    },
-    {
-     "title": "인천 십리포해수욕장 인근 산불‥대응 1단계 발령",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-28T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538704?sid=102"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T20:20:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +80,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T21:00:00.000Z",
    "exclusive": false,
