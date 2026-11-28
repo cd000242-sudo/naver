@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T23:47:20.022Z",
+ "builtAt": "2026-11-28T23:57:23.316Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "산불 대응 1단계 발령",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T22:23:00.000Z",
+   "articles90": 20,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-11-28T22:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경북 경주 양남면서 산불…대응 1단계 발령",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930911?sid=102"
+     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
     },
     {
-     "title": "인천 십리포해수욕장 인근서 산불…한때 대응1단계",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930908?sid=102"
+     "title": "경주 양남리 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000010"
     },
     {
-     "title": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-28T23:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485635?sid=102"
+     "title": "경주 양남면 산불, 헬기 13대 투입…진화율 80%(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315670?sid=102"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-28T22:23:00.000Z",
+   "articles90": 18,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-11-28T22:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경북 경주 양남면서 산불…대응 1단계 발령",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930911?sid=102"
+     "title": "경주 양남리 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000010"
     },
     {
-     "title": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-28T23:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485635?sid=102"
+     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
     },
     {
-     "title": "경주 양남면 산불…헬기 13대 투입, 진화율 70%(2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351078?sid=102"
+     "title": "경주 양남면 산불, 헬기 13대 투입…진화율 80%(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315670?sid=102"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-11-28T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 김혜윤 실책 딛고 장나라 역습 성공",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T23:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766297"
+    },
     {
      "title": "‘굿파트너2’ 장나라, ‘이혼 테크’ 남편에 통쾌한 역습…최고 12.2%",
      "press": "mk.co.kr",
@@ -98,12 +104,6 @@
      "press": "joynews24.com",
      "publishedAt": "2026-11-28T23:12:00.000Z",
      "link": "http://www.joynews24.com/view/2031533"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라, 통쾌한 반격→지승현에 분노…최고 12.2% [TV핫스...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-11-28T22:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762248"
     }
    ]
   },
@@ -113,30 +113,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
    "firstArticleAt": "2026-11-28T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민 96% \"소방재정 국가 지원 확대 필요\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-28T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001165996?sid=102"
+     "title": "국민 10명 중 9명 이상, 소방재정 국가 지원 확대 공감...경기도 여론조...",
+     "press": "paxetv.com",
+     "publishedAt": "2026-11-28T23:50:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288162"
     },
     {
-     "title": "경기도 여론조사 \"국민 96%, 소방재정 국비 확대 필요\"…소방차·보호장...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-11-28T23:38:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114274"
+     "title": "경기도 \"국민 96% 소방재정 국가지원 확대 필요성 공감 응답\"...여론조사...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T23:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766271"
     },
     {
-     "title": "추미애발 '소방재정 국가지원 확대' 힘 받는다…국민 96% \"공감\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-28T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849132?sid=102"
+     "title": "국민 96% “소방재정 국가책임 확대해야”…인건비도 \"국가가 더 부담\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315668?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "정수빈 당구선수",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-28T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신성' 정수빈, LPBA 결승서 김가영 꺾고 시즌 2승…랭킹 1위 등극",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T23:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288737"
+    },
+    {
+     "title": "정수빈, 김가영 꺾고 시즌 2승…뱅크샷 12방으로 LPBA 6차 투어 정상",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436061"
+    },
+    {
+     "title": "LPBA 정수빈 시대 활짝…'여제' 김가영 꺾고 시즌 2승째",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-28T23:49:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016469203"
     }
    ]
   },
@@ -145,13 +177,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-11-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "곽시양♥유지애 결혼식 현장 공개…‘아츄’ 입장·눈물 축사에 노브레...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-28T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544049"
+    },
     {
      "title": "곽시양·유지애 결혼식 포착…설렘 속 꿀 떨어지는 부부",
      "press": "news.jtbc.co.kr",
@@ -163,44 +201,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-11-28T23:32:00.000Z",
      "link": "https://m.entertain.naver.com/article/009/0005770329"
-    },
-    {
-     "title": "곽시양 유지애 결혼식 현장 공개됐다",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014351068"
     }
    ]
   },
   {
-   "keyword": "어벤져스: 둠스데이",
+   "keyword": "전국 아침 영하권 추위",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T22:21:00.000Z",
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006416931"
+     "title": "[오늘날씨] 아침 영하권 추위에 곳곳 한파특보…낮 최고 12도",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088864"
     },
     {
-     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-28T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307303"
+     "title": "[일요와이드] 휴일 반짝 영하권 추위…내일은 때아닌 봄 날씨",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930923?sid=103"
     },
     {
-     "title": "\"로다주는 미끼였다\"…'어벤져스: 둠스데이' 진짜 닥터 둠은 '킬리언 머...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-28T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128918"
+     "title": "오늘 영하권 반짝 추위…중부 일부 한파주의보",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930909?sid=103"
     }
    ]
   },
@@ -237,12 +269,76 @@
    ]
   },
   {
+   "keyword": "1252회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1252회 로또 1등 각 17억씩…자동 7명·수동 8명·반자동 1명",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-11-28T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033740?sid=102"
+    },
+    {
+     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 ‘대박’’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-28T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568626?sid=101"
+    },
+    {
+     "title": "1252회 로또, 1등 16명 17억씩…대박 판매점은 어디?",
+     "press": "kbsm.net",
+     "publishedAt": "2026-11-28T22:48:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=543700"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스: 둠스데이",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006416931"
+    },
+    {
+     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-28T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307303"
+    },
+    {
+     "title": "\"로다주는 미끼였다\"…'어벤져스: 둠스데이' 진짜 닥터 둠은 '킬리언 머...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-28T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128918"
+    }
+   ]
+  },
+  {
    "keyword": "신발",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T22:32:00.000Z",
    "exclusive": false,
@@ -267,45 +363,13 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004178890?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "1252회 로또 당첨 번호",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T22:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 ‘대박’’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-28T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568626?sid=101"
-    },
-    {
-     "title": "1252회 로또, 1등 16명 17억씩…대박 판매점은 어디?",
-     "press": "kbsm.net",
-     "publishedAt": "2026-11-28T22:48:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=543700"
-    },
-    {
-     "title": "로또 1252회 당첨번호, 17억 주인공은?…강원 횡성군 같은 판매점에서 2...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-11-28T22:26:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447873"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2072,
-  "matched": 1027,
-  "avgLeadMin": 694,
+  "matched": 1026,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "바이에른 뮌헨",
