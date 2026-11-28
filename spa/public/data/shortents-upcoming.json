@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T15:14:29.812Z",
+ "builtAt": "2026-11-28T15:24:32.748Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "로또 당첨번호",
+   "keyword": "FC서울 우승 대관식",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 10,
    "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T14:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로또1등당첨지역 \"17억 서울5곳\" 1252회 로또당첨번호조회",
-     "press": "gukjenews.com",
+     "title": "[포토] FC서울, '챔피언 모자 던지며 우승 자축'",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-28T15:21:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749531"
+    },
+    {
+     "title": "[포토] 조영욱, '우승 트로피 들고 환호'",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-28T15:14:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749528"
+    },
+    {
+     "title": "[포토] FC서울, 7번째 별 기념촬영",
+     "press": "polinews.co.kr",
      "publishedAt": "2026-11-28T15:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766257"
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749487"
+    }
+   ]
+  },
+  {
+   "keyword": "최민정, 월드투어 1000M 4연속 금메달",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T14:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쇼트트랙 최민정, 월드투어 1000ｍ 4연속 金… 배서찬 첫 우승",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-28T15:10:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888294"
     },
     {
-     "title": "로또 당첨번호 지역 1252회",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-28T15:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
+     "title": "최민정, 쇼트트랙 월드투어 4차 대회 또 金… 1000m 4연속 정상",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-28T14:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/009/0005770317"
     },
     {
-     "title": "연금복권 720+ 343회 당첨번호 조회 1조 574169 1등 2명",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-11-28T15:00:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084561"
+     "title": "최민정, 상하이서 시즌 4번째 금빛 질주…김길리 동메달로 한국 쇼트트...",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-28T14:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848766"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T13:54:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-28T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,41 +107,42 @@
    ]
   },
   {
-   "keyword": "사랑이 온다",
+   "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz"
+    "nate",
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T13:48:00.000Z",
+   "firstArticleAt": "2026-11-28T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘사랑이 온다’ 34회 하석진, 진경에 입양 사연 설명…35회 결혼 허락 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-28T14:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178650"
+     "title": "지승현, 딸 유나 대신 문서연 옆에…장나라 '분노'('굿파트너2')[종합]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-11-28T14:28:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1795875604531708006"
     },
     {
-     "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-28T14:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152197"
+     "title": "장나라·김혜윤, 도상우 열등감 자극…깡통 대표직 유인 성공(굿파트너...",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-28T14:22:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110137352623"
     },
     {
-     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 하석진, “7년 전에 아...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-28T13:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082473"
+     "title": "'굿파트너2' 김혜윤, 섣부른 의욕 속에 거듭된 실패... 그러나 착실히 성...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-28T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494245"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2057,
+  "flagged": 2058,
   "matched": 1013,
   "avgLeadMin": 695,
   "recent": [
