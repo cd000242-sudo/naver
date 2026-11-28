@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T17:35:19.663Z",
+ "builtAt": "2026-11-28T17:45:23.089Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,7 +17,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-11-28T16:40:00.000Z",
    "exclusive": false,
@@ -74,11 +74,43 @@
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115352"
     }
    ]
+  },
+  {
+   "keyword": "대만 지방선거 국민당 신승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T16:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대만 지방선거 야당 신승…국민당 11곳·민진당 10곳 차지(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-28T16:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469046?sid=104"
+    },
+    {
+     "title": "대만 지방선거 '11대10'…국민당 신승, 민진당 단체장 2배로(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315538?sid=104"
+    },
+    {
+     "title": "대만 지방선거서 야당 국민당 ‘11대 10’ 신승",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-28T16:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836206?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2062,
+  "flagged": 2063,
   "matched": 1010,
   "avgLeadMin": 696,
   "recent": [
