@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:33:58.233Z",
+ "builtAt": "2026-11-28T13:44:01.703Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "로또 당첨번호",
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-11-28T12:04:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-11-28T12:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -46,16 +46,21 @@
   {
    "keyword": "트럼프 이라크 지지",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-11-28T12:11:00.000Z",
+   "firstArticleAt": "2026-11-28T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-28T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000522951?sid=104"
+    },
     {
      "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
      "press": "newsis.com",
@@ -67,174 +72,70 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-11-28T12:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122430?sid=104"
-    },
-    {
-     "title": "트럼프 “이라크, 석유 밀수 차단 노력 지지”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-28T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687188?sid=104"
     }
    ]
   },
   {
-   "keyword": "주가",
+   "keyword": "곽시양♥유지애 결혼식 현장 공개",
    "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자·SK하이닉스 주가 경고…4만원대 폭락 시나리오의 전제는?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T13:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288588"
-    },
-    {
-     "title": "[마켓 뷰] 주가는 반토막, 기업 이익은 증가…코스피는 정말 바닥을 다...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-28T13:07:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8954"
-    },
-    {
-     "title": "[월가 영수증] 마이크론(MU) 주가 38.71% 털렸다…사상 최대 실적에도 왜",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-11-28T12:28:00.000Z",
-     "link": "http://coinreaders.com/274221"
-    }
-   ]
-  },
-  {
-   "keyword": "수지 제니",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T13:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수지X제니, 뭐지 이 여신 조합은? 와인 데이트→민낯으로 운동하는 찐친",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-28T13:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192164"
-    },
-    {
-     "title": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-28T13:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490849"
-    },
-    {
-     "title": "‘와 이 조합 뭐지?’ 수지X제니, 함께 운동하고 와인 마시는 사이였다",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-28T13:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128875"
-    }
-   ]
-  },
-  {
-   "keyword": "dl 이앤씨",
-   "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] 이해욱 회장, 갑질논란 침묵...DL \"주주가치 제고 노력\" 해명",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439458?sid=102"
-    },
-    {
-     "title": "[단독] DL이앤씨 직원들, 한밤 호출 이어 주말에도 불려나왔다",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T13:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439457?sid=102"
-    },
-    {
-     "title": "DL이앤씨 심야·주말 호출, 수당은?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T12:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288569"
-    }
-   ]
-  },
-  {
-   "keyword": "10시 직원 호출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] DL이앤씨 직원들, 한밤 호출 이어 주말에도 불려나왔다",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T13:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439457?sid=102"
-    },
-    {
-     "title": "[단독] '이해욱 비상식 행동' 직원들이 제보했다",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-11-28T12:48:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315330"
-    },
-    {
-     "title": "DL이앤씨 심야·주말 호출, 수당은?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T12:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288569"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실의 무보수 명예직",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T12:09:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-28T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실 “中특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687186?sid=100"
+     "title": "곽시양♥유지애, 무릎 꿇은 로맨틱 결혼식 포착..러블리즈는 '오열 엔딩...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646616"
     },
     {
-     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930884?sid=100"
+     "title": "곽시양♥유지애, 결혼식 현장 공개…신부는 활짝 웃는데 신랑은 눈물 펑...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-28T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085083"
     },
     {
-     "title": "'친중' 공세에 입 연 강금실…\"박근혜 정부 때 무보수 명예직\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-28T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
+     "title": "'아츄' 울리고 신랑 입장.. 곽시양♥유지애, 결혼식 현장 공개→러블리...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-28T13:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001409959"
+    }
+   ]
+  },
+  {
+   "keyword": "최민정 4대회 금메달",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T12:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'쇼트트랙 여제' 최민정, 여자 1,000ｍ 4개 대회 연속 금메달 위업…배서...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T13:34:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436056"
+    },
+    {
+     "title": "'국대 은퇴하는 거 맞아?'…최민정, 여자 1000ｍ 4개 대회 연속 우승",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-11-28T13:28:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/326794/?sc=Naver"
+    },
+    {
+     "title": "'4연속 금빛 레이스' 은퇴 앞둔 최민정, 女 쇼트트랙 1000m 금메달 획득...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T12:47:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004470522"
     }
    ]
   },
@@ -244,13 +145,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 4,
    "press": 3,
    "firstArticleAt": "2026-11-28T13:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 김무진, “7년 전에 아...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082470"
+    },
     {
      "title": "[사랑이 온다] 흔들리는 안희연에 든든한 위로 전하는 하석진, “우린 ...",
      "press": "kstar.kbs.co.kr",
@@ -262,12 +169,6 @@
      "press": "bntnews.co.kr",
      "publishedAt": "2026-11-28T13:30:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202611280126"
-    },
-    {
-     "title": "[사랑이 온다] “내 아들 돌려줘” 윤하빈 친모 뻔뻔한 요구에 분노 폭...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-28T13:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082468"
     }
    ]
   },
@@ -304,34 +205,34 @@
    ]
   },
   {
-   "keyword": "서경석 홍석천 친구 고백",
+   "keyword": "강금실의 무보수 명예직",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T12:15:00.000Z",
+   "firstArticleAt": "2026-11-28T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "72년생 서경석 연예계 족보 파괴자 \"70년생 홍석천과 친구\".. 이수근 \"사...",
-     "press": "mhnse.com",
+     "title": "강금실 “中특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란...",
+     "press": "sedaily.com",
      "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494229"
+     "link": "https://n.news.naver.com/mnews/article/011/0004687186?sid=100"
     },
     {
-     "title": "서경석, '2세 연상' 홍석천과 친구 사이 고백했다가…이수근 \"둘이 사귀...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T12:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085077"
+     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930884?sid=100"
     },
     {
-     "title": "서경석, 홍석천과 나이차 뛰어넘은 친구 고백에 이수근 “사귀었어?” ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-28T12:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192143"
+     "title": "'친중' 공세에 입 연 강금실…\"박근혜 정부 때 무보수 명예직\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-28T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
     }
    ]
   }
@@ -339,8 +240,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2060,
-  "matched": 1010,
-  "avgLeadMin": 700,
+  "matched": 1008,
+  "avgLeadMin": 701,
   "recent": [
    {
     "keyword": "라면",
