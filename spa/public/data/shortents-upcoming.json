@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T21:26:29.735Z",
+ "builtAt": "2026-11-28T21:36:32.869Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "산불 대응 발령",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-11-28T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강풍 속 밤사이 경주·인천 산불…인천 영흥도 5시간 반 만에 진화",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-28T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000522952?sid=102"
+    },
     {
      "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
      "press": "imnews.imbc.com",
@@ -33,12 +39,38 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-11-28T21:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001538704?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 아침 영하권 추위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T20:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘 날씨] 전국 대부분 영하권 초겨울 추위-강풍에 체감온도 더 낮아...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-28T21:30:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447875"
     },
     {
-     "title": "강풍주의보 속 경주 양남 야산 심야 산불… 소방 '대응 1단계' 발령",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-28T21:12:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731412"
+     "title": "일요일 아침 전날보다 5~10도 '뚝'…광주 5.7도, 전남 해안 강풍",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-28T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122434?sid=103"
+    },
+    {
+     "title": "[오늘날씨] 전국 대부분 영하권 추위… 강풍에 체감온도 '뚝'",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-28T21:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3452970"
     }
    ]
   }
@@ -46,9 +78,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 2065,
-  "matched": 1022,
-  "avgLeadMin": 691,
+  "matched": 1023,
+  "avgLeadMin": 694,
   "recent": [
+   {
+    "keyword": "부동산",
+    "hitKeyword": "강남 부동산 수요 증가",
+    "hitAt": "2026-11-29T06:30:00+09:00",
+    "leadMin": 3542
+   },
+   {
+    "keyword": "대만 지방선거 국민당 신승",
+    "hitKeyword": "타이베이 시장 국민당 재선",
+    "hitAt": "2026-11-29T06:30:00+09:00",
+    "leadMin": 225
+   },
    {
     "keyword": "밤 10시 직원 호출",
     "hitKeyword": "회장 직원 한밤 호출",
@@ -96,18 +140,6 @@
     "hitKeyword": "횡성 로또 1등 당첨",
     "hitAt": "2026-11-29T06:00:00+09:00",
     "leadMin": 325
-   },
-   {
-    "keyword": "정수빈 당구선수",
-    "hitKeyword": "정수빈 역전 우승",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 325
-   },
-   {
-    "keyword": "정수빈",
-    "hitKeyword": "정수빈 역전 우승",
-    "hitAt": "2026-11-29T06:00:00+09:00",
-    "leadMin": 315
    }
   ]
  }
