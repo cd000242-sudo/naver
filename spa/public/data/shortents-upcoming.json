@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T15:24:32.748Z",
+ "builtAt": "2026-11-28T15:34:37.470Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,209 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "FC서울 우승 대관식",
+   "keyword": "서현 효연",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T14:03:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-28T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "소녀시대 효연, 정반대 룸메 서현에 \"나를 잡아줘서 고마웠어\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-28T15:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785590"
+    },
+    {
+     "title": "'전참시' 서현, 바이올린 도전한 이유⋯\"큰 부상 후 행복 찾아\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-28T15:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654237"
+    },
+    {
+     "title": "서현, 다리 부상에 힘든 시기 보냈다 “클래식으로 인간 서주현 찾아”",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T15:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646643"
+    }
+   ]
+  },
+  {
+   "keyword": "dl 이앤씨",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이해욱 DL그룹 회장, 밤 10시 직원 400여명에 출근 지시… '갑질' 논란",
+     "press": "pennmike.com",
+     "publishedAt": "2026-11-28T15:30:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133021"
+    },
+    {
+     "title": "DL그룹 이해욱회장… 직원은 문책하고 중대재해 책임은 누가 지나",
+     "press": "wemakenews.co.kr",
+     "publishedAt": "2026-11-28T14:58:00.000Z",
+     "link": "https://wemakenews.co.kr/news/view.php?no=26967"
+    },
+    {
+     "title": "DL이앤씨, 직원 400명 심야·주말 소집",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T14:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288597"
+    }
+   ]
+  },
+  {
+   "keyword": "신지아 피겨 그랑프리 우승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "피겨 신지아, 시니어 그랑프리 첫 우승… 유영 3위",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-28T15:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888295"
+    },
+    {
+     "title": "'피겨 샛별' 신지아, 쇼트 2위 뒤집는 역전 드라마로 시니어 그랑프리 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T15:08:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436058"
+    },
+    {
+     "title": "김연아→김예림 이어 韓피겨 역대 세 번째 쾌거!…신지아 커리어 첫 시...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/468/0001284045"
+    }
+   ]
+  },
+  {
+   "keyword": "1252회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또1등당첨지역 \"17억 서울5곳\" 1252회 로또당첨번호조회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T15:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766257"
+    },
+    {
+     "title": "로또 당첨번호 지역 1252회",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
+    },
+    {
+     "title": "로또 1252회 번호, 1등 당첨금 총 281억",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288601"
+    }
+   ]
+  },
+  {
+   "keyword": "FC서울 우승 대관식",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T14:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] FC서울, '팬들과 함께 우승 감격'",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-28T15:30:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749534"
+    },
+    {
+     "title": "[포토] FC서울, 우승 축제 '샴페인 세리모니'",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-28T15:27:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749533"
+    },
     {
      "title": "[포토] FC서울, '챔피언 모자 던지며 우승 자축'",
      "press": "polinews.co.kr",
      "publishedAt": "2026-11-28T15:21:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749531"
+    }
+   ]
+  },
+  {
+   "keyword": "정수빈 당구선수",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T14:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김가영 당구선수, 정수빈 당구선수와 결승 격돌…통산 20승·상금 10억원...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-28T15:26:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631660"
     },
     {
-     "title": "[포토] 조영욱, '우승 트로피 들고 환호'",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-28T15:14:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749528"
+     "title": "'LPBA 차세대 스타' 정수빈, '여제' 김가영 꺾고 시즌 2승 선착…우승 상...",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-28T14:56:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110137795928"
     },
     {
-     "title": "[포토] FC서울, 7번째 별 기념촬영",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-28T15:06:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749487"
+     "title": "'신성' 정수빈, 김가영 꺾고 LPBA 정상…누적상금 1억원 돌파",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-28T14:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/417/0001165985"
     }
    ]
   },
   {
    "keyword": "최민정, 월드투어 1000M 4연속 금메달",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T14:16:00.000Z",
    "exclusive": false,
@@ -75,40 +237,9 @@
    ]
   },
   {
-   "keyword": "러시아 캄차카 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T13:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 러시아 극동 캄차카반도서 규모 6.7 지진 발생",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-28T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061623?sid=104"
-    },
-    {
-     "title": "[속보] 러시아 캄차카 반도서 규모 6.7 지진 발생",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-28T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160535?sid=104"
-    },
-    {
-     "title": "러 캄차카서 규모 6.7 지진…\"인명·재산 피해 가능성 낮아\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T13:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315529?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "굿파트너 2",
    "sources": [
+    "signal.bz",
     "nate",
     "google"
    ],
@@ -142,7 +273,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2058,
+  "flagged": 2062,
   "matched": 1013,
   "avgLeadMin": 695,
   "recent": [
