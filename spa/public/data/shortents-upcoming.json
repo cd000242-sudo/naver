@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T19:45:58.436Z",
+ "builtAt": "2026-11-28T19:56:01.583Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,7 +9,40 @@
   "minPress": 2
  },
  "measured": 27,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "맨유 경기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-11-28T18:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"너희는 맨유 유니폼 입을 자격 없어\" 분노의 떼창 터졌다...포체티노, ...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-11-28T19:55:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090626"
+    },
+    {
+     "title": "\"솔직히 말하면\" 89년 만에 올드 트래포드에서 맨유 잡고 신났다! 브렌트...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-28T19:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227317"
+    },
+    {
+     "title": "\"긍정적으로 생각하기 어렵다\"…맨유 초비상! 브렌트포드에 0-4 완패→포...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-28T18:50:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227314"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 2064,
