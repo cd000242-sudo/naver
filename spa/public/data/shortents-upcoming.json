@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T17:25:16.862Z",
+ "builtAt": "2026-11-28T17:35:19.663Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "맨유 경기",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-11-28T16:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'강등당한 팀들도 이런 짓은 안 했다' 맨유, 34년 EPL 역사상 최초의 치...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T17:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005646656"
+    },
     {
      "title": "'박살, 박살, 대박살' 맨유, 브렌트포드에 0-4 완패...10경기 무승→19위...",
      "press": "osen.co.kr",
@@ -34,19 +40,12 @@
      "press": "footballist.co.kr",
      "publishedAt": "2026-11-28T17:05:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115355"
-    },
-    {
-     "title": "[PL REVIEW] 진짜 '강등 위기' 맞다! '19위' 맨유, 홈에서 브레트포드에...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-11-28T16:54:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227311"
     }
    ]
   },
   {
    "keyword": "바이에른 뮌헨",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
