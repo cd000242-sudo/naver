@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T17:15:13.754Z",
+ "builtAt": "2026-11-28T17:25:16.862Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "맨유 경기",
@@ -16,24 +16,24 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-11-28T16:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'박살, 박살, 대박살' 맨유, 브렌트포드에 0-4 완패...10경기 무승→19위...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T17:17:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005646655"
+    },
+    {
      "title": "'역사티노' 맨유 오자마자 치욕 연달아 추가! '96년 만에' 나온 개막 후...",
      "press": "footballist.co.kr",
      "publishedAt": "2026-11-28T17:05:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115355"
-    },
-    {
-     "title": "포체티노 또 0-4로 대패! 맨유 부임 후 1무 2패! 브렌트퍼드 홈으로 불러...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-11-28T16:54:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115354"
     },
     {
      "title": "[PL REVIEW] 진짜 '강등 위기' 맞다! '19위' 맨유, 홈에서 브레트포드에...",
