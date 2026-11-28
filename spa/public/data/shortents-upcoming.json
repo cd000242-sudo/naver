@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T20:26:11.513Z",
+ "builtAt": "2026-11-28T20:36:14.493Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "이강인 시즌 3호골",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
+   "articles90": 11,
+   "recent20": 3,
    "press": 7,
    "firstArticleAt": "2026-11-28T19:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'바르셀로나 꼼짝마!' 73일 만 시즌 3호골 넣은 이강인, 오른쪽 아닌 왼...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-11-28T20:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000115358"
+    },
     {
      "title": "대한민국 국가대표 품격 미쳤다...73일 만의 3호골에도 겸손한 이강인 ...",
      "press": "fourfourtwo.co.kr",
@@ -33,44 +39,6 @@
      "press": "interfootball.co.kr",
      "publishedAt": "2026-11-28T20:20:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/413/0000227319"
-    },
-    {
-     "title": "\"바르셀로나전? 승리하도록 준비하겠다\" 리그 3호골→엘체전 3-2 승리 폭...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-28T20:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005646663"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 11월 29일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-28T19:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2026년 11월 29일(일) ♣띠별 운세♣",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-11-28T20:00:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=217968"
-    },
-    {
-     "title": "오늘의 MBTI 운세 11월 29일 일요일",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-28T19:02:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=412950"
-    },
-    {
-     "title": "오늘의 별자리 운세 11월 29일 일요일",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-28T19:00:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=412949"
     }
    ]
   }
