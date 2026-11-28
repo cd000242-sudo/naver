@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T22:16:50.570Z",
+ "builtAt": "2026-11-28T22:26:53.582Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "산불 대응 1단계 발령",
+   "keyword": "전국 아침 영하권 추위",
    "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T20:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "밤사이 곳곳 산불‥산림청 \"산불 예방 협조 당부\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-28T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538710?sid=102"
-    },
-    {
-     "title": "강풍 속 경주·영흥도에 야간 산불",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303250?sid=102"
-    },
-    {
-     "title": "인천 영흥도 산불…6시간30분만에 초기 진화(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351024?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "재정",
-   "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 5,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-11-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "추미애표 소방재정 국가책임 확대 힘 받는다...전 국민 96% 공감·도민 6...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-28T22:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129011450049"
+     "title": "[날씨] 오늘 아침 반짝 추위…동해안 건조특보 주의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-28T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406612?sid=103"
     },
-    {
-     "title": "국민 96% 공감 \"소방재정 중앙정부 지원 확대 필요\"…경기도 조사",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-28T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447784?sid=102"
-    },
-    {
-     "title": "추미애 주도 '소방재정 국가책임 확대'…국민 96% 공감",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-28T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214879?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 아침 영하권 추위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "[오늘날씨] 아침 영하권에 강풍…서울 낮 8도, 빙판길 주의",
      "press": "topstarnews.net",
@@ -97,28 +39,27 @@
      "press": "econonews.co.kr",
      "publishedAt": "2026-11-28T21:30:00.000Z",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447875"
-    },
-    {
-     "title": "일요일 아침 전날보다 5~10도 '뚝'…광주 5.7도, 전남 해안 강풍",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-28T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122434?sid=103"
     }
    ]
   },
   {
    "keyword": "2026년 11월 29일 운세",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘의 운세] 2026년 11월 29일 일요일 띠별 운세… 말띠 '대길', 소띠·...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-28T22:20:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084645"
+    },
     {
      "title": "[오늘의 운세] 2026년 11월 29일 (일) 띠별운세 '다음 달을 미리 그려보...",
      "press": "dailypop.kr",
@@ -130,21 +71,15 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-28T21:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006416917?sid=103"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 11월 29일 띠별 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416916?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
-  "matched": 1023,
-  "avgLeadMin": 693,
+  "flagged": 2063,
+  "matched": 1022,
+  "avgLeadMin": 687,
   "recent": [
    {
     "keyword": "현대건설 역전승",
