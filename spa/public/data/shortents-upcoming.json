@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T18:05:29.068Z",
+ "builtAt": "2026-11-28T18:15:32.854Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T16:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-28T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +39,6 @@
      "press": "footballist.co.kr",
      "publishedAt": "2026-11-28T17:05:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/436/0000115355"
-    }
-   ]
-  },
-  {
-   "keyword": "우크라이나 러시아 정유시설 공격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T16:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우크라, 러 정유시설 3곳 또 타격…에너지 수급 불안 가중",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-28T17:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980312?sid=104"
-    },
-    {
-     "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 '불안'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T17:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930891?sid=104"
-    },
-    {
-     "title": "러 ‘약한 고리’ 때리는 우크라이나…러 정유시설 3곳 타격",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T16:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303241?sid=104"
     }
    ]
   }
