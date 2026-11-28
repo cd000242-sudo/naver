@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T16:14:52.220Z",
+ "builtAt": "2026-11-28T16:24:58.084Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T14:51:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T14:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[영상] ‘차세대 당구여신’ 정수빈, 김가영 꺾고 시즌 첫 2승…상금 랭...",
+     "press": "feedapi.cloud.sbs.co.kr",
+     "publishedAt": "2026-11-28T16:18:00.000Z",
+     "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/S20000002585"
+    },
     {
      "title": "[ST포토] 당구 요정 정수빈 '행복한 우승 세레모니'",
      "press": "stoo.com",
@@ -34,44 +40,38 @@
      "press": "stoo.com",
      "publishedAt": "2026-11-28T15:30:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110138677934"
-    },
-    {
-     "title": "[ST포토] 당구 요정 정수빈 '우승 트로피에 키스'",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-28T15:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110138494479"
     }
    ]
   },
   {
-   "keyword": "신지아 그랑프리 첫 우승",
+   "keyword": "로또 1등 9,19,23,28,33,44",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T14:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-28T15:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "피겨 신지아, 시니어 그랑프리 첫 우승… 유영 3위",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-28T15:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888295"
+     "title": "로또1등당첨지역 \"17억 서울5곳\" 1252회 로또당첨번호조회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T15:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766257"
     },
     {
-     "title": "'피겨 샛별' 신지아, 쇼트 2위 뒤집는 역전 드라마로 시니어 그랑프리 ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-28T15:08:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436058"
-    },
-    {
-     "title": "김연아→김예림 이어 韓피겨 역대 세 번째 쾌거!…신지아 커리어 첫 시...",
-     "press": "sportsseoul.com",
+     "title": "로또 당첨금 번호·지역 1252회",
+     "press": "bntnews.co.kr",
      "publishedAt": "2026-11-28T15:02:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/468/0001284045"
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
+    },
+    {
+     "title": "로또 1252회 번호, 1등 당첨금 총 281억",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288601"
     }
    ]
   },
@@ -108,15 +108,47 @@
    ]
   },
   {
+   "keyword": "신지아 그랑프리 첫 우승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "피겨 신지아, 시니어 그랑프리 첫 우승… 유영 3위",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-28T15:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888295"
+    },
+    {
+     "title": "'피겨 샛별' 신지아, 쇼트 2위 뒤집는 역전 드라마로 시니어 그랑프리 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T15:08:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436058"
+    },
+    {
+     "title": "김연아→김예림 이어 韓피겨 역대 세 번째 쾌거!…신지아 커리어 첫 시...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/468/0001284045"
+    }
+   ]
+  },
+  {
    "keyword": "FC서울 우승 대관식",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-11-28T14:53:00.000Z",
+   "firstArticleAt": "2026-11-28T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
