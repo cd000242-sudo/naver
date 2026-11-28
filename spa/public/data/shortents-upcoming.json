@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:23:55.299Z",
+ "builtAt": "2026-11-28T13:33:58.233Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "로또 당첨번호",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 25,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-11-28T11:54:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-11-28T12:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "로또 1명이 35억 대박 터졌나…횡성서 1곳서 ‘수동 2게임’ 당첨",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-28T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729848?sid=101"
+    },
     {
      "title": "제1252회 로또 1등 16명…전남광주시 서구서도 ‘17억원’",
      "press": "kwangju.co.kr",
@@ -33,44 +40,6 @@
      "press": "jbnews.com",
      "publishedAt": "2026-11-28T12:48:00.000Z",
      "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
-    },
-    {
-     "title": "제1252회 로또 당첨번호 '9·19·23·28·33·44'…1등 16명, 각 17억5909만...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T12:30:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96146"
-    }
-   ]
-  },
-  {
-   "keyword": "신지아, 시니어 그랑프리 첫 금메달!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T11:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신지아 금빛 역전·유영 값진 동메달…한국 여자 피겨, 일본서 동반 시...",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-28T13:10:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848761"
-    },
-    {
-     "title": "신지아, NHK 트로피서 시니어 그랑프리 생애 첫 금메달…유영 동메달로...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-11-28T13:06:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1140840"
-    },
-    {
-     "title": "피겨 신지아, 시니어 그랑프리 첫 금메달…日에 역전 우승",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-28T12:57:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/016/0002729846"
     }
    ]
   },
@@ -80,10 +49,10 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-11-28T11:55:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-28T12:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,44 +77,109 @@
    ]
   },
   {
-   "keyword": "강금실 무보수 명예직",
+   "keyword": "주가",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T12:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T12:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실 “中특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687186?sid=100"
+     "title": "삼성전자·SK하이닉스 주가 경고…4만원대 폭락 시나리오의 전제는?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T13:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288588"
     },
     {
-     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930884?sid=100"
+     "title": "[마켓 뷰] 주가는 반토막, 기업 이익은 증가…코스피는 정말 바닥을 다...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-28T13:07:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8954"
     },
     {
-     "title": "'친중' 공세에 입 연 강금실…\"박근혜 정부 때 무보수 명예직\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-28T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
+     "title": "[월가 영수증] 마이크론(MU) 주가 38.71% 털렸다…사상 최대 실적에도 왜",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-11-28T12:28:00.000Z",
+     "link": "http://coinreaders.com/274221"
+    }
+   ]
+  },
+  {
+   "keyword": "수지 제니",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수지X제니, 뭐지 이 여신 조합은? 와인 데이트→민낯으로 운동하는 찐친",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-28T13:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192164"
+    },
+    {
+     "title": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-28T13:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490849"
+    },
+    {
+     "title": "‘와 이 조합 뭐지?’ 수지X제니, 함께 운동하고 와인 마시는 사이였다",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-28T13:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128875"
+    }
+   ]
+  },
+  {
+   "keyword": "dl 이앤씨",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T12:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] 이해욱 회장, 갑질논란 침묵...DL \"주주가치 제고 노력\" 해명",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-28T13:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439458?sid=102"
+    },
+    {
+     "title": "[단독] DL이앤씨 직원들, 한밤 호출 이어 주말에도 불려나왔다",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-28T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439457?sid=102"
+    },
+    {
+     "title": "DL이앤씨 심야·주말 호출, 수당은?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T12:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288569"
     }
    ]
   },
   {
    "keyword": "10시 직원 호출",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-28T12:10:00.000Z",
    "exclusive": true,
@@ -172,98 +206,68 @@
    ]
   },
   {
-   "keyword": "김용준 전 헌법재판소장 별세",
+   "keyword": "강금실의 무보수 명예직",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-11-28T11:55:00.000Z",
+   "firstArticleAt": "2026-11-28T12:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김용준 전 헌법재판소장 별세… 장애 가진 첫 대법관",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-28T13:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968308?sid=102"
+     "title": "강금실 “中특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-28T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687186?sid=100"
     },
     {
-     "title": "[부고]김용준(전 헌법재판소장)씨 별세",
-     "press": "rightknow.co.kr",
-     "publishedAt": "2026-11-28T12:04:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35491"
-    },
-    {
-     "title": "19세 고시 수석·첫 지체장애인 대법관…김용준 전 헌재소장 별세",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-28T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568602?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "대만 지방선거 개표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대만 지방선거…격전지 타이베이서 국민당 장완안 시장 재선 성공",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T13:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014350934?sid=104"
-    },
-    {
-     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
-    },
-    {
-     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
+     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
+     "publishedAt": "2026-11-28T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930884?sid=100"
+    },
+    {
+     "title": "'친중' 공세에 입 연 강금실…\"박근혜 정부 때 무보수 명예직\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-28T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359367?sid=100"
     }
    ]
   },
   {
-   "keyword": "주가",
+   "keyword": "사랑이 온다",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 4,
    "press": 3,
-   "firstArticleAt": "2026-11-28T12:18:00.000Z",
+   "firstArticleAt": "2026-11-28T13:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[마켓 뷰] 주가는 반토막, 기업 이익은 증가…코스피는 정말 바닥을 다...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-28T13:07:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8954"
+     "title": "[사랑이 온다] 흔들리는 안희연에 든든한 위로 전하는 하석진, “우린 ...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082469"
     },
     {
-     "title": "[월가 영수증] 마이크론(MU) 주가 38.71% 털렸다…사상 최대 실적에도 왜",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-11-28T12:28:00.000Z",
-     "link": "http://coinreaders.com/274221"
+     "title": "'사랑이 온다' 하석진 “결이는 내 아들”…35화 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-28T13:30:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611280126"
     },
     {
-     "title": "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수...",
-     "press": "pressian.com",
-     "publishedAt": "2026-11-28T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468035?sid=101"
+     "title": "[사랑이 온다] “내 아들 돌려줘” 윤하빈 친모 뻔뻔한 요구에 분노 폭...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082468"
     }
    ]
   },
@@ -273,12 +277,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-28T11:56:00.000Z",
+   "firstArticleAt": "2026-11-28T12:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "포스코 노사 임금 교섭 최종 타결…조합원 65.01% 찬성",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-28T13:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766254"
+    },
     {
      "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
      "press": "nocutnews.co.kr",
@@ -290,12 +300,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-11-28T12:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
-    },
-    {
-     "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코, 결국 도장 찍었...",
-     "press": "viva100.com",
-     "publishedAt": "2026-11-28T11:56:00.000Z",
-     "link": "https://www.viva100.com/article/20261128500211"
     }
    ]
   },
@@ -334,10 +338,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2061,
+  "flagged": 2060,
   "matched": 1010,
-  "avgLeadMin": 691,
+  "avgLeadMin": 700,
   "recent": [
+   {
+    "keyword": "라면",
+    "hitKeyword": "솔라 바퀴벌레 라면",
+    "hitAt": "2026-11-28T22:30:00+09:00",
+    "leadMin": 8129
+   },
+   {
+    "keyword": "이해욱 회장",
+    "hitKeyword": "DL그룹 이해욱 회장",
+    "hitAt": "2026-11-28T22:30:00+09:00",
+    "leadMin": 529
+   },
+   {
+    "keyword": "이해욱 회장 질책",
+    "hitKeyword": "DL그룹 이해욱 회장",
+    "hitAt": "2026-11-28T22:30:00+09:00",
+    "leadMin": 358
+   },
    {
     "keyword": "롯데카드 과징금",
     "hitKeyword": "동행복권 과징금 적법",
@@ -379,24 +401,6 @@
     "hitKeyword": "동행복권 과징금 적법",
     "hitAt": "2026-11-28T22:00:00+09:00",
     "leadMin": 4430
-   },
-   {
-    "keyword": "나는 솔로",
-    "hitKeyword": "나는 솔로 34기",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 3656
-   },
-   {
-    "keyword": "과징금",
-    "hitKeyword": "동행복권 과징금 적법",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 779
-   },
-   {
-    "keyword": "1252회 로또 당첨 번호",
-    "hitKeyword": "로또 1252회",
-    "hitAt": "2026-11-28T22:00:00+09:00",
-    "leadMin": 57
    }
   ]
  }
