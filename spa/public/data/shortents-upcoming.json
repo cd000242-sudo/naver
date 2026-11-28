@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T16:55:07.256Z",
+ "builtAt": "2026-11-28T17:05:10.313Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,11 +16,11 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 3,
+   "articles90": 3,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-11-28T15:35:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-11-28T16:40:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -50,7 +50,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T16:24:00.000Z",
    "exclusive": false,
@@ -79,9 +79,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2064,
-  "matched": 1012,
-  "avgLeadMin": 695,
+  "flagged": 2063,
+  "matched": 1011,
+  "avgLeadMin": 696,
   "recent": [
    {
     "keyword": "홍민기 배우",
