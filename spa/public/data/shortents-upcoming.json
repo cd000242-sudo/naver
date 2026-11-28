@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T17:55:26.176Z",
+ "builtAt": "2026-11-28T18:05:29.068Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,12 +8,11 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 30,
  "candidates": [
   {
    "keyword": "맨유 경기",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 6,
@@ -44,41 +43,41 @@
    ]
   },
   {
-   "keyword": "바이에른 뮌헨",
+   "keyword": "우크라이나 러시아 정유시설 공격",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-28T16:29:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-28T16:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'뮌헨 돌파 1위, 킬패스 1위' 모두 김민재! 함부르크전 하드캐리, 받아먹...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-11-28T16:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115353"
+     "title": "우크라, 러 정유시설 3곳 또 타격…에너지 수급 불안 가중",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-28T17:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980312?sid=104"
     },
     {
-     "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-28T16:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005646650"
+     "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 '불안'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T17:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930891?sid=104"
     },
     {
-     "title": "'오늘 부상자 2명 추가' 최악의 불운 뮌헨, 김민재 맹활약 덕분에 무실...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-11-28T16:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115352"
+     "title": "러 ‘약한 고리’ 때리는 우크라이나…러 정유시설 3곳 타격",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-28T16:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303241?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2063,
+  "flagged": 2064,
   "matched": 1010,
   "avgLeadMin": 696,
   "recent": [
