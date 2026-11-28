@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T13:03:46.366Z",
+ "builtAt": "2026-11-28T13:13:51.800Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "로또 당첨번호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 30,
+   "recent20": 0,
+   "press": 25,
+   "firstArticleAt": "2026-11-28T11:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또 1252회 1등 16명 17억 원씩…청주 1명",
+     "press": "jbnews.com",
+     "publishedAt": "2026-11-28T12:48:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517110"
+    },
+    {
+     "title": "제1252회 로또 당첨번호 '9·19·23·28·33·44'…1등 16명, 각 17억5909만...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T12:30:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96146"
+    },
+    {
+     "title": "[오늘 로또] 1,252회 추첨 서울 52억·강원 35억…'잭팟' 터졌나",
+     "press": "namdonews.com",
+     "publishedAt": "2026-11-28T12:24:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=930698"
+    }
+   ]
+  },
+  {
    "keyword": "신지아, 시니어 그랑프리 첫 금메달!",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-11-28T11:35:00.000Z",
+   "firstArticleAt": "2026-11-28T11:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신지아 금빛 역전·유영 값진 동메달…한국 여자 피겨, 일본서 동반 시...",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-28T13:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848761"
+    },
+    {
+     "title": "신지아, NHK 트로피서 시니어 그랑프리 생애 첫 금메달…유영 동메달로...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-11-28T13:06:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1140840"
+    },
     {
      "title": "피겨 신지아, 시니어 그랑프리 첫 금메달…日에 역전 우승",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-11-28T12:57:00.000Z",
      "link": "https://m.sports.naver.com/general/article/016/0002729846"
-    },
-    {
-     "title": "일본서 대형사고! 韓 신지아 金메달 도둑 맞을 뻔…219.02점→220.84점 \"I...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T12:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002085080"
-    },
-    {
-     "title": "1.81점 뒤집었다…‘인간 토끼’ 신지아, 시니어 그랑프리 첫 우승",
-     "press": "donga.com",
-     "publishedAt": "2026-11-28T12:34:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/020/0003765923"
     }
    ]
   },
@@ -46,15 +78,22 @@
    "keyword": "트럼프 이라크 지지",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
    "articles90": 11,
    "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-11-28T11:40:00.000Z",
+   "firstArticleAt": "2026-11-28T11:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T13:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014350933?sid=104"
+    },
     {
      "title": "트럼프, 이라크 중앙정부 지지 표명…쿠르드 자치지역과 갈등 고조",
      "press": "ikbc.co.kr",
@@ -66,12 +105,38 @@
      "press": "sedaily.com",
      "publishedAt": "2026-11-28T12:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004687188?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "곽시양 유지애 결혼",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-28T11:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'아츄' 울리고 신랑 입장.. 곽시양♥유지애, 결혼식 현장 공개→러블리...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-28T13:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001409959"
     },
     {
-     "title": "트럼프, 쿠르드·친이란과 대립한 이라크 중앙정부 공개지지",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-28T12:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261128212505023"
+     "title": "유지애 곽시양♥결혼…입맞춤 나눈 웨딩 영상 공개",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-28T12:34:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631645"
+    },
+    {
+     "title": "곽시양♥유지애 결혼식 현장 공개, ‘아츄’에 신랑 입장→러블리즈 멤...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-28T12:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192150"
     }
    ]
   },
@@ -81,10 +146,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T11:38:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-28T12:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,66 +174,34 @@
    ]
   },
   {
-   "keyword": "포스코 임금교섭 타결",
+   "keyword": "대만 지방선거 개표",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T11:34:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-28T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
+     "title": "대만 지방선거…격전지 타이베이서 국민당 장완안 시장 재선 성공",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014350934?sid=104"
     },
     {
-     "title": "포스코 노사 임금 교섭 5개월 만에 타결",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T12:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
+     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
     },
     {
-     "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코, 결국 도장 찍었...",
-     "press": "viva100.com",
-     "publishedAt": "2026-11-28T11:56:00.000Z",
-     "link": "https://www.viva100.com/article/20261128500211"
-    }
-   ]
-  },
-  {
-   "keyword": "유지애 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T11:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유지애 곽시양♥결혼…입맞춤 나눈 웨딩 영상 공개",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-28T12:34:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631645"
-    },
-    {
-     "title": "곽시양♥유지애 결혼식 현장 공개, ‘아츄’에 신랑 입장→러블리즈 멤...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-28T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192150"
-    },
-    {
-     "title": "곽시양♥유지애, 오늘(28일) 백년가약…러블리즈 특급 의리 빛났다[셀럽...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-28T12:20:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795866216531705005"
+     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
     }
    ]
   },
@@ -177,10 +210,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T11:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T11:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,34 +238,98 @@
    ]
   },
   {
-   "keyword": "대만 지방선거 개표",
+   "keyword": "포스코 임금교섭 타결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T11:37:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대만 지방선거…민진당 후보 승복, 국민당 타이베이시장 승리 선언",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315516?sid=104"
+     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-28T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
     },
     {
-     "title": "대만 지방선거 양당 접전…국민당 11곳·민진당 10곳 우세",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-28T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014350930?sid=104"
+     "title": "포스코 노사 임금 교섭 5개월 만에 타결",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-28T12:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303197?sid=101"
     },
     {
-     "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930887?sid=104"
+     "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코, 결국 도장 찍었...",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-28T11:56:00.000Z",
+     "link": "https://www.viva100.com/article/20261128500211"
+    }
+   ]
+  },
+  {
+   "keyword": "수지 제니",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-28T13:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490849"
+    },
+    {
+     "title": "‘와 이 조합 뭐지?’ 수지X제니, 함께 운동하고 와인 마시는 사이였다",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-28T13:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128875"
+    },
+    {
+     "title": "수지X제니, 역대급 투샷 떴다..취기 오른 '와인 친목 데이트' 훈훈",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T13:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470524"
+    }
+   ]
+  },
+  {
+   "keyword": "주가",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T12:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[마켓 뷰] 주가는 반토막, 기업 이익은 증가…코스피는 정말 바닥을 다...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-28T13:07:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8954"
+    },
+    {
+     "title": "[월가 영수증] 마이크론(MU) 주가 38.71% 털렸다…사상 최대 실적에도 왜",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-11-28T12:28:00.000Z",
+     "link": "http://coinreaders.com/274221"
+    },
+    {
+     "title": "[속보] 이 주장 맞나...\"악재 쌓이면 삼성전자 주가 4만원까지 내려갈수...",
+     "press": "pressian.com",
+     "publishedAt": "2026-11-28T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468035?sid=101"
     }
    ]
   },
@@ -242,7 +339,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T11:58:00.000Z",
    "exclusive": false,
@@ -267,45 +364,13 @@
      "link": "https://www.ajunews.com/view/20261128205617004"
     }
    ]
-  },
-  {
-   "keyword": "서경석 홍석천 친구 고백",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T12:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "72년생 서경석 연예계 족보 파괴자 \"70년생 홍석천과 친구\".. 이수근 \"사...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-28T12:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494229"
-    },
-    {
-     "title": "서경석, '2세 연상' 홍석천과 친구 사이 고백했다가…이수근 \"둘이 사귀...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-28T12:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085077"
-    },
-    {
-     "title": "서경석, 홍석천과 나이차 뛰어넘은 친구 고백에 이수근 “사귀었어?” ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-28T12:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192143"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2060,
-  "matched": 1012,
-  "avgLeadMin": 690,
+  "matched": 1010,
+  "avgLeadMin": 691,
   "recent": [
    {
     "keyword": "롯데카드 과징금",
