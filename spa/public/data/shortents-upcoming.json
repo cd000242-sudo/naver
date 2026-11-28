@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T14:54:23.628Z",
+ "builtAt": "2026-11-28T15:04:26.537Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "러시아 캄차카 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T13:32:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T13:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,47 +43,46 @@
    ]
   },
   {
-   "keyword": "최민정 4대회 금메달!",
+   "keyword": "로또 당첨번호",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T13:28:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최민정, 쇼트트랙 월드투어 4차 대회 또 金… 1000m 4연속 정상",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-28T14:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/009/0005770317"
+     "title": "로또 당첨번호 지역 1252회",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611280121"
     },
     {
-     "title": "최민정, 상하이서 시즌 4번째 금빛 질주…김길리 동메달로 한국 쇼트트...",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-28T14:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848766"
+     "title": "연금복권 720+ 343회 당첨번호 조회 1조 574169 1등 2명",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084561"
     },
     {
-     "title": "쇼트트랙 최민정, 월드투어 1,000m 4개 대회 연속 금메달",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-28T14:13:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/052/0002439481"
+     "title": "로또 1252회 번호, 1등 당첨금 총 281억",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T15:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288601"
     }
    ]
   },
   {
    "keyword": "사랑이 온다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T13:26:00.000Z",
+   "firstArticleAt": "2026-11-28T13:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,14 +105,64 @@
      "link": "https://m.entertain.naver.com/article/438/0000082473"
     }
    ]
+  },
+  {
+   "keyword": "굿파트너2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T13:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지승현, 딸 유나 대신 문서연 옆에…장나라 '분노'('굿파트너2')[종합]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-11-28T14:28:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1795875604531708006"
+    },
+    {
+     "title": "'굿파트너2' 김혜윤, 섣부른 의욕 속에 거듭된 실패... 그러나 착실히 성...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-28T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494245"
+    },
+    {
+     "title": "장나라·김혜윤, 박해진과 상대편 변호사로 만났다(굿파트너2) [TV캡처]",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-28T13:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110135417291"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2058,
-  "matched": 1011,
-  "avgLeadMin": 696,
+  "flagged": 2059,
+  "matched": 1014,
+  "avgLeadMin": 695,
   "recent": [
+   {
+    "keyword": "홍민기 배우",
+    "hitKeyword": "홍민기 전 연인",
+    "hitAt": "2026-11-29T00:00:00+09:00",
+    "leadMin": 237
+   },
+   {
+    "keyword": "트럼프 이라크 지지",
+    "hitKeyword": "트럼프 이란 전쟁",
+    "hitAt": "2026-11-29T00:00:00+09:00",
+    "leadMin": 146
+   },
+   {
+    "keyword": "주가",
+    "hitKeyword": "삼성전자 주가 전망",
+    "hitAt": "2026-11-29T00:00:00+09:00",
+    "leadMin": 106
+   },
    {
     "keyword": "남경필 아들 스토킹 혐의",
     "hitKeyword": "불륜 조사 스토킹",
@@ -155,24 +204,6 @@
     "hitKeyword": "수지 제니 투샷",
     "hitAt": "2026-11-28T23:00:00+09:00",
     "leadMin": 46
-   },
-   {
-    "keyword": "곽시양♥유지애 결혼식 현장 공개",
-    "hitKeyword": "곽시양 유지애 결혼식",
-    "hitAt": "2026-11-28T23:00:00+09:00",
-    "leadMin": 16
-   },
-   {
-    "keyword": "라면",
-    "hitKeyword": "솔라 바퀴벌레 라면",
-    "hitAt": "2026-11-28T22:30:00+09:00",
-    "leadMin": 8129
-   },
-   {
-    "keyword": "이해욱 회장",
-    "hitKeyword": "DL그룹 이해욱 회장",
-    "hitAt": "2026-11-28T22:30:00+09:00",
-    "leadMin": 529
    }
   ]
  }
