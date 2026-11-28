@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T21:06:23.989Z",
+ "builtAt": "2026-11-28T21:26:29.735Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,41 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
- "candidates": [],
+ "measured": 23,
+ "candidates": [
+  {
+   "keyword": "산불 대응 발령",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-28T20:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북 경주 양남면서 산불‥대응 1단계 발령",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-28T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538705?sid=102"
+    },
+    {
+     "title": "인천 십리포해수욕장 인근 산불‥대응 1단계 발령",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-28T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538704?sid=102"
+    },
+    {
+     "title": "강풍주의보 속 경주 양남 야산 심야 산불… 소방 '대응 1단계' 발령",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-28T21:12:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731412"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 2065,
