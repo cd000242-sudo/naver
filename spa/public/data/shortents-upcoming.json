@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T23:07:06.641Z",
+ "builtAt": "2026-11-28T23:17:10.186Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T21:45:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-28T22:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 美 LA 인근 5.0 강진 발생",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-28T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611076?sid=104"
+    },
+    {
+     "title": "미 캘리포니아주, 규모 5.0 지진…여객기 착륙 중단",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-28T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001165990?sid=104"
+    },
     {
      "title": "미 LA 인근 해상 규모 5.0 지진…비행기 재이륙 소동",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-28T22:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000930898?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "신인감독 김연경 2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T23:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김연경, 시즌2 첫 패배 위기…베트남 반격에 ‘흔들’ (신인감독 김연경...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-28T23:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307304"
     },
     {
-     "title": "美 LA 인근 해상 규모 5.0 지진… 12년 만에 최대 규모",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-28T22:20:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3452977"
+     "title": "'신인감독 김연경2' 필승 원더독스, 3연속 질주 중 첫 패배 위기",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-28T23:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785612"
     },
     {
-     "title": "착륙하던 항공기 재이륙했다…LA 앞바다 규모 5.0 지진",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-28T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406610?sid=104"
+     "title": "김연경, 3전 3승 무패 행진…팀 생존 결정지을 운명적 맞대결 (신인감독...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-28T23:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494260"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T21:39:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오산 타이어 가게서 불…한때 '대응 1단계'",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315656?sid=102"
+    },
     {
      "title": "경주 양남면 산불 '대응 1단계'…산세 험해 진화 난항(종합)",
      "press": "news1.kr",
@@ -65,12 +103,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-11-28T23:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003704119?sid=102"
-    },
-    {
-     "title": "경주 양남면 산불 '대응 1단계'…헬기 10대 투입",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315647?sid=102"
     }
    ]
   },
@@ -107,41 +139,73 @@
    ]
   },
   {
-   "keyword": "대만 지방선거 국민당 신승",
+   "keyword": "2026년 11월 29일 운세",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-11-28T21:45:00.000Z",
+   "firstArticleAt": "2026-11-28T22:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대만 지방선거 야당 신승…국민당 11곳·민진당 10곳 차지",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-28T23:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546456?sid=104"
+     "title": "[11월 29일 오늘의 별자리 운세] 인내와 신중함 속에 찾아오는 새로운 기...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T23:10:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96153"
     },
     {
-     "title": "대만 지방선거서 야당 국민당 '11대10' 신승",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-28T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359377?sid=104"
+     "title": "2026년 11월 29일, 오늘의 띠별 운세 [인포그래픽]",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-11-28T23:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250115"
     },
     {
-     "title": "대만 지방선거 제1야당 국민당 辛勝…집권 민진당 ‘절반의 성공’",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-28T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160540?sid=104"
+     "title": "[오늘의 운세] 2026년 11월 29일 일요일 띠별 운세… 말띠 '대길', 소띠·...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-28T22:20:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084645"
+    }
+   ]
+  },
+  {
+   "keyword": "곽시양 결혼식 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "곽시양 유지애 결혼식 현장 공개됐다",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-28T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014351068"
+    },
+    {
+     "title": "광시양-유지애 결혼식 공개-무릎 꿇고 부케 전달",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T22:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96149"
+    },
+    {
+     "title": "노브레인 이성우, 러블리즈 팬심 여전하네…곽시양♥유지애 결혼식서 축...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-28T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085136"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
+  "flagged": 2067,
   "matched": 1028,
   "avgLeadMin": 693,
   "recent": [
