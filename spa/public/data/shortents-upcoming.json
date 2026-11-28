@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T14:04:07.815Z",
+ "builtAt": "2026-11-28T14:14:11.228Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T13:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-28T14:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152197"
+    },
+    {
+     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 하석진, “7년 전에 아...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082473"
+    },
+    {
+     "title": "[사랑이 온다] “낳는 건 아무나 해도 키우는 건 아무나 못해” 의젓한...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-28T13:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082471"
+    }
+   ]
+  },
   {
    "keyword": "트럼프 이라크 지지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T12:36:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T12:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,35 +76,34 @@
    ]
   },
   {
-   "keyword": "사랑이 온다",
+   "keyword": "포스코 임금교섭 타결",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-28T13:06:00.000Z",
+   "firstArticleAt": "2026-11-28T12:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사랑이 온다] 진경에 안희연 아픈 과거 털어놓는 하석진, “7년 전에 아...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-28T13:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082473"
+     "title": "포스코 노사, 5개월만 임금교섭 마침표…2차 합의안 가결",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-28T14:06:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088855"
     },
     {
-     "title": "[사랑이 온다] “낳는 건 아무나 해도 키우는 건 아무나 못해” 의젓한...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-28T13:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082471"
-    },
-    {
-     "title": "[사랑이 온다] 흔들리는 안희연에 든든한 위로 전하는 하석진, “우린 ...",
-     "press": "kstar.kbs.co.kr",
+     "title": "포스코 노사 임금 교섭 최종 타결…조합원 65.01% 찬성",
+     "press": "gukjenews.com",
      "publishedAt": "2026-11-28T13:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082469"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766254"
+    },
+    {
+     "title": "포항시의회, 포스코 임금협상 최종 타결 환영…\"경제 회복 기대\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-28T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214868?sid=102"
     }
    ]
   },
@@ -143,7 +175,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2058,
+  "flagged": 2057,
   "matched": 1014,
   "avgLeadMin": 695,
   "recent": [
