@@ -14,14 +14,14 @@ const OPTIONS = { maxItems: BOARD_MAX_ITEMS, genreCap: GENRE_CAP, genreFloor: GE
 
 test('genre floor: the fastest 50 of a slow genre stay on a full board, and the board is still fastest first', () => {
   const chart = Array.from({ length: 1200 }, (_, n) => item(id('c', n), 1_000_000 - n * 100, ''));
-  const history = Array.from({ length: 80 }, (_, n) => item(id('h', n), 8_000 - n * 100, 'story'));
+  const history = Array.from({ length: 80 }, (_, n) => item(id('h', n), 8_000 - n * 100, 'web-drama'));
   const built = buildRisingBoard([...chart, ...history], null, NOW, OPTIONS);
   assert.deepEqual([GENRE_FLOOR, GENRE_CAP, BOARD_MAX_ITEMS], [50, 50, 1000], 'everything a genre search found (up to the cap) is kept');
   const all = boardItems(built);
   assert.equal(all.length, BOARD_MAX_ITEMS);
-  const kept = all.filter((entry) => entry.genre === 'story');
+  const kept = all.filter((entry) => entry.genre === 'web-drama');
   assert.deepEqual(kept.map((entry) => entry.videoId), history.slice(0, 50).map((entry) => entry.videoId));
-  assert.deepEqual(built.genres, [{ id: 'story', name: '사연·썰', count: 50 }]);
+  assert.deepEqual(built.genres, [{ id: 'web-drama', name: '웹드라마', count: 50 }]);
   const speeds = all.map((entry) => entry.viewsPerHour);
   assert.deepEqual(speeds, [...speeds].sort((a, b) => b - a));
 });

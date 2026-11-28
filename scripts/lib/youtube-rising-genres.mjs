@@ -1,7 +1,8 @@
 /**
  * Genre table and limits for the per-genre search of the "떡상 영상 보드" (2026-11-10; rows reworked 2026-11-27 toward
  * entertainment / issue / funny / drama / movie videos that are longer than a Short; 2026-11-28: movie and comedy search
- * by Korean text instead of a category number, two long rows added, everything a search found is kept, board 1,000).
+ * by Korean text instead of a category number, two long rows added, everything a search found is kept, board 1,000;
+ * 2026-11-29: re-edit and news rows dropped, web drama / web entertainment rows added = 9 rows; originals come from the channel table).
  * One data list: add, rename or drop a genre here only — the search, the board header (genres, genresKey) and the
  * per-genre cap all read this table.
  *
@@ -9,14 +10,16 @@
  * category (videoCategoryId), `duration` is 'short' (under 4 min) | 'medium' (4-20 min) | 'long' (over 20 min) and
  * defaults to 'short'. A row needs q or categoryId or both. The table is validated once, when this module loads.
  *
- * Quota (YouTube Data API, 10,000 units/day shared with other features): search.list costs 100 units, so one search
- * round = 15 genres x 100 = 1,500. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
- * 6,000 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 15 search-id calls
- * (15 genres x 50 ids = 750 ids = 15 calls) = 29 units, and a rebuild needs a previous board older than 25 minutes
- * (<= 57 a day) -> at most 1,653 units.
- * Worst case 7,653 units/day (6,000 + 1,653); a normal day with a handful of deploys is ~6,100.
- * A changed table (genresKey) searches at once: one extra round, +1,500 units on the day of the change, so that
- * day's worst case is 9,153 — still under 10,000, but it leaves only about 847 units for the other features.
+ * Quota (YouTube Data API, 10,000 units/day shared with other features): search.list costs 100 units, so one genre
+ * search = 9 genres x 100 = 900. The original-channel table (youtube-rising-channels.mjs) is collected in the same round:
+ * playlistItems.list is 1 unit a channel and the newest 50 uploads of a channel are one videos.list call, so
+ * 29 channels x 2 = 58. One round = 958 units. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
+ * 3,832 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 9 search-id calls
+ * (9 genres x 50 ids = 450 ids) + at most 9 channel-id calls (29 channels x 15 videos = 435 ids) = 32 units, and a
+ * rebuild needs a previous board older than 25 minutes (<= 57 a day) -> at most 1,824 units.
+ * Worst case 5,656 units/day (3,832 + 1,824); a normal day with a handful of deploys is ~4,000.
+ * A changed table (genresKey) searches at once: one extra round, +958 units on the day of the change, so that
+ * day's worst case is 6,614 — still under 10,000, and it leaves about 3,386 units for the other features.
  */
 import { createHash } from 'node:crypto';
 
@@ -59,21 +62,17 @@ export function normalizeGenres(rows) {
   });
 }
 
+/* 2026-11-29: rows that searched for re-edits and news are gone (드라마 몰아보기, 영화 리뷰 / 결말포함, 이슈 정리, 사건 사고,
+   연예 이슈, 웃긴 영상 모음, 사연 썰); web drama and web entertainment rows are in. */
 export const GENRES = Object.freeze(normalizeGenres([
-  { id: 'ent-issue', name: '연예 이슈', q: '연예 이슈', duration: 'medium' },
   { id: 'ent', name: '연예·예능', categoryId: '24', duration: 'medium' },
   { id: 'ent-long', name: '연예·예능 긴 영상', categoryId: '24', duration: 'long' },
   { id: 'variety', name: '예능 레전드', q: '예능 레전드', duration: 'medium' },
+  { id: 'web-ent', name: '웹예능', q: '웹예능', duration: 'medium' },
   { id: 'drama', name: '드라마', q: '드라마', duration: 'medium' },
-  { id: 'drama-long', name: '드라마 몰아보기', q: '드라마 몰아보기', duration: 'long' },
-  { id: 'movie', name: '영화', q: '영화 리뷰', duration: 'medium' },
-  { id: 'movie-long', name: '영화 결말포함', q: '영화 결말포함', duration: 'long' },
-  { id: 'issue', name: '사건·이슈', q: '이슈 정리', duration: 'medium' },
-  { id: 'case', name: '사건·사고', q: '사건 사고', duration: 'medium' },
+  { id: 'web-drama', name: '웹드라마', q: '웹드라마', duration: 'medium' },
   { id: 'comedy', name: '개그·코미디', q: '개그 코미디', duration: 'medium' },
-  { id: 'funny', name: '웃긴 영상 모음', q: '웃긴 영상 모음', duration: 'medium' },
   { id: 'prank', name: '몰래카메라', q: '몰래카메라', duration: 'medium' },
-  { id: 'story', name: '사연·썰', q: '사연 썰', duration: 'medium' },
   /* Unchanged on purpose: another screen of the app takes its house topics from this row. */
   { id: 'house', name: '집·건축', q: '집 인테리어 #shorts', duration: 'short' },
 ]));

@@ -14,10 +14,14 @@
  *   already installed reads at most 200 items and reports every further one as "dropped". The rest goes into the new
  *   `more` array (items first, then more = one fastest-first order). Anything that reads a previous board must read both
  *   (boardItems); a board without `more` (old format) reads as items only.
+ * - 2026-11-29: every item gets `kind` ('news' | 'rework' | '': youtube-rising-rework.mjs) and `original` (true = it came from the
+ *   original-channel table; `source` is then 'channel'). Additions only; news and rework items are sorted behind all the others
+ *   (so they land in `more`), never dropped. A reader that does not know the two fields ignores them.
  * - 2026-11-27: the board header gets `genresKey` (fingerprint of the genre table of the last search round; an addition,
  *   schemaVersion stays 1). A previous board with another or no key makes the search run at once (youtube-rising-search.mjs).
  */
 import { GENRES } from './youtube-rising-genres.mjs';
+import { reworkKind } from './youtube-rising-rework.mjs';
 
 export const BOARD_SCHEMA_VERSION = 1;
 export const MAX_ITEMS = 200;
@@ -145,11 +149,13 @@ export function summarizeGenres(items) {
 /**
  * Keeps at most `genreCap` items per genre (items are already fastest first), then at most `maxItems` overall.
  * The first `genreFloor` items of each genre are reserved: they stay even when faster chart items would fill the board
- * (a slow genre must not vanish). The result keeps the fastest-first order.
+ * (a slow genre must not vanish). The result keeps the fastest-first order. An item of the original-channel table
+ * (source 'channel', at most 15 a channel) is outside the genre cap: it counts for no genre and is always reserved.
  */
 function capItems(sorted, maxItems, genreCap, genreFloor) {
   const used = new Map();
   const ranked = sorted.map((item) => {
+    if (item.source === 'channel') return { item, rank: 0 };
     if (!item.genre) return { item, rank: Infinity };
     used.set(item.genre, (used.get(item.genre) || 0) + 1);
     return { item, rank: used.get(item.genre) };
@@ -171,9 +177,11 @@ export function buildRisingBoard(rawItems, previous, now, options = {}) {
   const previousAt = prior ? Date.parse(prior.builtAt) : NaN;
   const previousById = new Map(boardItems(prior).map((item) => [item.videoId, item]));
   const seen = new Set();
-  const sorted = rawItems.filter((item) => item && !seen.has(item.videoId) && seen.add(item.videoId))
-    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now) }))
+  const fastestFirst = rawItems.filter((item) => item && !seen.has(item.videoId) && seen.add(item.videoId))
+    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now), kind: reworkKind(item), original: item.original === true }))
     .sort((a, b) => (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1));
+  /* News and re-edits go behind everything else (still fastest first inside each group), before the caps, so they take the last slots. */
+  const sorted = [...fastestFirst.filter((item) => item.kind === ''), ...fastestFirst.filter((item) => item.kind !== '')];
   const all = capItems(sorted, maxItems, genreCap, genreFloor);
   return {
     schemaVersion: BOARD_SCHEMA_VERSION,

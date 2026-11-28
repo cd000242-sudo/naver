@@ -36,19 +36,28 @@ export function boardOptionsOf(search, previous) {
   };
 }
 
-/** Search ids kept on a previous board (`items` and `more`): items with a known genre (an old-format board has none). */
+/**
+ * Search ids kept on a previous board (`items` and `more`): items with a known genre (an old-format board has none).
+ * An item of the original-channel table (source 'channel') is not a search id: it has its own carry (youtube-rising-channel-search.mjs).
+ */
 export function carriedEntries(previous) {
   return boardItems(previous)
-    .filter((item) => item && VIDEO_ID.test(String(item.videoId)) && KNOWN_GENRES.has(item.genre))
+    .filter((item) => item && item.source !== 'channel' && VIDEO_ID.test(String(item.videoId)) && KNOWN_GENRES.has(item.genre))
     .map((item) => ({ videoId: item.videoId, genre: item.genre }));
 }
 
-/** Chart items first (a video found by both keeps its chart data and gains the genre), then search-only items. */
-export function mergeSources(chartItems, searchItems) {
+/**
+ * Original-channel items first (the channel table is the trusted source: a video it also holds from the chart or the search is
+ * that channel item), then chart items (a video found by both chart and search keeps its chart data and gains the genre),
+ * then search-only items. `channelItems` is optional (the two-argument call is the old behavior).
+ */
+export function mergeSources(chartItems, searchItems, channelItems = []) {
+  const channel = channelItems.filter(Boolean);
+  const owned = new Set(channel.map((item) => item.videoId));
   const genreById = new Map(searchItems.filter(Boolean).map((item) => [item.videoId, item.genre || '']));
-  const chart = chartItems.filter(Boolean).map((item) => ({ ...item, genre: genreById.get(item.videoId) || '', source: 'chart' }));
-  const charted = new Set(chart.map((item) => item.videoId));
-  return [...chart, ...searchItems.filter((item) => item && !charted.has(item.videoId)).map((item) => ({ ...item, source: 'search' }))];
+  const chart = chartItems.filter((item) => item && !owned.has(item.videoId)).map((item) => ({ ...item, genre: genreById.get(item.videoId) || '', source: 'chart' }));
+  const taken = new Set([...owned, ...chart.map((item) => item.videoId)]);
+  return [...channel, ...chart, ...searchItems.filter((item) => item && !taken.has(item.videoId)).map((item) => ({ ...item, source: 'search' }))];
 }
 
 /** Ids → fresh numbers, each item tagged with its genre and source 'search'. */

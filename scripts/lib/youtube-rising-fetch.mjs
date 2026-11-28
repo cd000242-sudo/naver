@@ -4,11 +4,12 @@
  * status, the API's error reason and the error name.
  *
  * Time: requests run one after another, each with its own timeout (REQUEST_TIMEOUT_MS) and all of them share one run
- * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 15 search + up to 16
- * videos.list calls (~45 x 0.3-0.5 s = 14-23 s); when the budget is spent the remaining calls are skipped, so the
+ * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 9 search + 29 uploads + up to 39
+ * videos.list calls (~91 x 0.3-0.5 s = 27-46 s); when the budget is spent the remaining calls are skipped, so the
  * script always ends inside the workflow's `timeout 120`.
  */
 import { normalizeVideo } from './youtube-rising-core.mjs';
+import { UPLOADS_PAGE } from './youtube-rising-channels.mjs';
 import { DEFAULT_DURATION } from './youtube-rising-genres.mjs';
 
 export const RUN_BUDGET_MS = 100_000;
@@ -27,6 +28,7 @@ export function createBudget(totalMs, clock = Date.now) {
 const encode = (value) => encodeURIComponent(value).replace(/%2C/g, ',');
 const queryOf = (params) => Object.entries(params).map(([name, value]) => `${name}=${encode(value)}`).join('&');
 const videosOf = (items) => (items || []).map((item) => normalizeVideo(item)).filter(Boolean);
+const isoTime = (value) => (Number.isFinite(Date.parse(value)) ? new Date(Date.parse(value)).toISOString() : '');
 
 export function createYoutubeClient({ key, fetchImpl = fetch, log = () => {}, budget = createBudget(RUN_BUDGET_MS) }) {
   /** Resource list of one call, or null when the call failed (the reason is logged under `label`). */
@@ -73,6 +75,16 @@ export function createYoutubeClient({ key, fetchImpl = fetch, log = () => {}, bu
       });
       if (items === null) return null;
       return [...new Set(items.map((item) => String(item?.id?.videoId || '')).filter((id) => VIDEO_ID.test(id)))];
+    },
+    /**
+     * Newest uploads of a channel (its "uploads" playlist, one call = 1 unit) → [{ videoId, publishedAt }] newest first, or null
+     * when the call failed. `publishedAt` is '' when the API gave none or an unreadable one.
+     */
+    async fetchUploads(playlistId) {
+      const items = await request(`업로드 ${playlistId}`, 'playlistItems', { part: 'contentDetails', playlistId, maxResults: UPLOADS_PAGE });
+      if (items === null) return null;
+      return items.map((item) => ({ videoId: String(item?.contentDetails?.videoId || ''), publishedAt: isoTime(item?.contentDetails?.videoPublishedAt) }))
+        .filter((upload) => VIDEO_ID.test(upload.videoId));
     },
     /** Fresh numbers for known ids, 50 per call (1 unit each) → normalized items; ids that were not returned are absent. */
     async fetchVideos(ids) {
