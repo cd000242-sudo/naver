@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T20:16:08.401Z",
+ "builtAt": "2026-11-28T20:26:11.513Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,41 +11,73 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "맨유 경기",
+   "keyword": "이강인 시즌 3호골",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T18:50:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-28T19:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "맨유 팬 수천 명 일찍 떠났다, 남은 이들은 분노의 외침 \"너희는 이 유니...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-28T20:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003490866"
-    },
-    {
-     "title": "\"너희는 맨유 유니폼 입을 자격 없어\" 분노의 떼창 터졌다...포체티노, ...",
+     "title": "대한민국 국가대표 품격 미쳤다...73일 만의 3호골에도 겸손한 이강인 ...",
      "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-11-28T19:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000090626"
+     "publishedAt": "2026-11-28T20:25:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090628"
     },
     {
-     "title": "\"솔직히 말하면\" 89년 만에 올드 트래포드에서 맨유 잡고 신났다! 브렌트...",
+     "title": "\"득점 감각 되찾았다\"...'대한민국 국가대표' 이강인, 바르셀로나전 앞...",
      "press": "interfootball.co.kr",
-     "publishedAt": "2026-11-28T19:40:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227317"
+     "publishedAt": "2026-11-28T20:20:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227319"
+    },
+    {
+     "title": "\"바르셀로나전? 승리하도록 준비하겠다\" 리그 3호골→엘체전 3-2 승리 폭...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-28T20:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005646663"
+    }
+   ]
+  },
+  {
+   "keyword": "2026년 11월 29일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-11-28T19:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 2026년 11월 29일(일) ♣띠별 운세♣",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-11-28T20:00:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=217968"
+    },
+    {
+     "title": "오늘의 MBTI 운세 11월 29일 일요일",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-28T19:02:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=412950"
+    },
+    {
+     "title": "오늘의 별자리 운세 11월 29일 일요일",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-28T19:00:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=412949"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2063,
+  "flagged": 2065,
   "matched": 1010,
   "avgLeadMin": 696,
   "recent": [
