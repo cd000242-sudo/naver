@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T15:54:44.996Z",
+ "builtAt": "2026-11-28T16:04:48.562Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,12 +13,13 @@
   {
    "keyword": "정수빈",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T14:25:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +44,34 @@
    ]
   },
   {
-   "keyword": "최민정, 월드투어 1000M 4연속 금메달",
+   "keyword": "신지아 그랑프리 첫 우승",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T14:35:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T14:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[쇼트트랙] 최민정, 여자 1000m 월드투어 4연속 금메달",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-28T15:36:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3452967"
-    },
-    {
-     "title": "쇼트트랙 최민정, 월드투어 1000ｍ 4연속 金… 배서찬 첫 우승",
+     "title": "피겨 신지아, 시니어 그랑프리 첫 우승… 유영 3위",
      "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-28T15:10:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888294"
+     "publishedAt": "2026-11-28T15:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888295"
     },
     {
-     "title": "최민정, 쇼트트랙 월드투어 4차 대회 또 金… 1000m 4연속 정상",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-28T14:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/009/0005770317"
+     "title": "'피겨 샛별' 신지아, 쇼트 2위 뒤집는 역전 드라마로 시니어 그랑프리 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-28T15:08:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436058"
+    },
+    {
+     "title": "김연아→김예림 이어 韓피겨 역대 세 번째 쾌거!…신지아 커리어 첫 시...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-28T15:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/468/0001284045"
     }
    ]
   },
