@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T22:36:56.835Z",
+ "builtAt": "2026-11-28T22:47:00.309Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "전국 아침 영하권 추위",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-11-28T21:14:00.000Z",
+   "firstArticleAt": "2026-11-28T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 다시 영하권, 서울 체감 -5℃...중부 일부 한파특보",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-28T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439531?sid=103"
+    },
     {
      "title": "[날씨] 오늘 아침 반짝 추위…동해안 건조특보 주의",
      "press": "news.sbs.co.kr",
@@ -33,23 +39,16 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-11-28T22:12:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288672"
-    },
-    {
-     "title": "[7시 날씨] 휴일, 영하권 추위…체감온도 더 낮아",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-28T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303254?sid=103"
     }
    ]
   },
   {
    "keyword": "대만 국민당 11대10 승리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-11-28T21:45:00.000Z",
    "exclusive": false,
@@ -74,13 +73,45 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003160540?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "곽시양 유지애 결혼식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T21:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "광시양-유지애 결혼식 공개-무릎 꿇고 부케 전달",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T22:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96149"
+    },
+    {
+     "title": "노브레인 이성우, 러블리즈 팬심 여전하네…곽시양♥유지애 결혼식서 축...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-28T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085136"
+    },
+    {
+     "title": "곽시양♥유지애 결혼식, 러블리즈 멤버부터 팬까지..특별한 축가 라인업...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-28T21:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490875"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2063,
-  "matched": 1028,
-  "avgLeadMin": 692,
+  "flagged": 2062,
+  "matched": 1026,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "정부",
