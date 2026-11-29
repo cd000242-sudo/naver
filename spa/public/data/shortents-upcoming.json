@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T21:24:27.785Z",
+ "builtAt": "2026-11-29T21:34:32.287Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "스페인 극우 과반 가능",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 7,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T19:57:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-11-29T20:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인도 우향우…51년 만에 극우 연정 참여 가능성",
-     "press": "edaily.co.kr",
+     "title": "스페인 총선, 보수·극우 과반 가능성… 산체스 8년 집권 끝나나",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208072?sid=104"
+    },
+    {
+     "title": "스페인도 우향우…“총선서 보수·극우 연합 과반 전망”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T21:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730046?sid=104"
+    },
+    {
+     "title": "스페인 우파 정권교체 눈앞…보수당·극우당, 안정적 과반 전망(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352107?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 법관대표회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T20:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'조희대 탄핵' 대응 안건 상정되나…오늘 전국법관대표회의",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359670?sid=102"
+    },
+    {
+     "title": "오늘 법관대표회의…'조희대 탄핵' 입장 낼까",
+     "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417252?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/055/0001406753?sid=102"
     },
     {
-     "title": "스페인 총선 우파 진영 과반 가능성…산체스 총리 실각 위기",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160698?sid=104"
-    },
-    {
-     "title": "스페인 RTVE \"보수·극우 연합 하원 과반 예상\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546525?sid=101"
+     "title": "‘대법원장 탄핵 추진’에 법관들 움직이나…오늘 전국법관대표회의",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770633?sid=102"
     }
    ]
   },
@@ -47,63 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 12,
    "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T20:03:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-11-29T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨황 증언 벼르는 美의회 대중 매파…與의원 \"황, 신뢰 없어\"",
+     "title": "트럼프, 밴스와 이례적 골프 회동…'젠슨황 청문회' 앞 주목",
      "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016470064?sid=104"
+     "publishedAt": "2026-11-29T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470067?sid=104"
     },
     {
-     "title": "美의회 청문회 서는 젠슨 황…트럼프 행정부에도 불똥? [글로벌 뉴스픽...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546522?sid=104"
+     "title": "젠슨 황, 이번 주 잇따라 의회에…발언 '촉각'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406754?sid=104"
     },
     {
-     "title": "돌아온 젠슨 황, GTC 대신 美의회 증언대 선다",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546521?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "스위스 무기수출 규제 완화",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T20:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘중립국’ 스위스, 무기 수출 규제 완화된다…국민투표서 찬성 과반",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179108?sid=104"
-    },
-    {
-     "title": "'중립국' 스위스, 무기 수출규제 완화…국민투표서 과반 찬성",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654137?sid=104"
-    },
-    {
-     "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931132?sid=104"
+     "title": "젠슨 황 의회 증언·11월 미 고용 ‘운명의 주간’…반등한 뉴욕증시, 4...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-11-29T21:24:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561504969590"
     }
    ]
   },
@@ -112,41 +112,72 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T20:35:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T21:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "李 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져\"[간추린 주말 뉴스]",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352109?sid=100"
+    },
+    {
+     "title": "\"하도 오래 신어서\" 李대통령, 등산화 밑창이 '덜렁'...골프 실력엔 \"백...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274369?sid=100"
+    },
     {
      "title": "\"백돌이\"도 밝힌 李대통령 산행…조희대 탄핵에 관해선 \"노 코멘트\"",
      "press": "dailian.co.kr",
      "publishedAt": "2026-11-29T21:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003160696?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서인영 12월 재혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T20:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서인영 \"예비 남편 입술 내밀기에 키스 빡\"-초혼이라",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-29T21:32:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96193"
     },
     {
-     "title": "장동혁, 李대통령 향해 “주인 무는 종 해고하는 방법은 탄핵” [투데이...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179119?sid=100"
+     "title": "미우새 서인영, 초혼 예비신랑에 미안",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T21:26:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300011"
     },
     {
-     "title": "北·中 회담설 부상에 李대통령 “가능성은 있지만 확정된 건 아냐…담...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179109?sid=100"
+     "title": "돌싱 서인영 “6살 연상 초혼 예비남편과 첫 만남에 키스‥날 살려준 사...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T21:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192486"
     }
    ]
   },
   {
    "keyword": "후티",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-29T20:23:00.000Z",
    "exclusive": false,
@@ -173,130 +204,67 @@
    ]
   },
   {
-   "keyword": "김정은 방중 임박",
+   "keyword": "스위스 무기수출 규제 완화",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T20:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘중립국’ 스위스, 무기 수출 규제 완화된다…국민투표서 찬성 과반",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179108?sid=104"
+    },
+    {
+     "title": "'중립국' 스위스, 무기 수출규제 완화…국민투표서 과반 찬성",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T20:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654137?sid=104"
+    },
+    {
+     "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931132?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "스마트 안경",
+   "sources": [
+    "daum"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-11-29T20:03:00.000Z",
+   "firstArticleAt": "2026-11-29T20:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "압록강변 가림막 설치했다 철거…김정은 방중에 무슨 변수?",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T21:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303457?sid=104"
+     "title": "‘커닝 논란’ 빚은 스마트 안경…美서도 불법·사생활 침해 우려 확대",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568818?sid=104"
     },
     {
-     "title": "김정은 방중 임박 신호 포착...\"한때 철로 가림막·호텔 예약 중단\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439805?sid=104"
+     "title": "스마트안경, 美기업·공공기관서도 발등의 불 됐다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611356?sid=104"
     },
     {
-     "title": "김정은 방중 임박 징후‥단둥 호텔 \"예약 중단\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538814?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "서인영 12월 재혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T20:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "돌싱 서인영 “6살 연상 초혼 예비남편과 첫 만남에 키스‥날 살려준 사...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T21:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192486"
-    },
-    {
-     "title": "서인영, 꽃장식만 1억 쓴 첫 결혼식 후회 “이번엔 스몰 웨딩” (‘미우...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-29T21:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795986000531730010"
-    },
-    {
-     "title": "서인영, 초혼 예비남편 배려에 감동…\"결혼·이혼 경험 오히려 고맙다고...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T20:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009316510"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 집값 하락 대책",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T21:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"핵심지역 부동산, 놀라울 정도로 하락\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406752?sid=100"
-    },
-    {
-     "title": "[박근종 칼럼] 서울 아파트값 하락 추세 확산, 전월세 안정에도 만전 기...",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-11-29T21:06:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771055"
-    },
-    {
-     "title": "이 대통령 “집값 하락에 매물 늘어…충격 대비해야”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303452?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 분수령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T20:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오늘 법관대표회의‥'조희대 탄핵' 입장 밝힐까",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538820?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 정국 분수령…여야, 전국법관대표회의 결과에 촉각",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316553?sid=100"
-    },
-    {
-     "title": "전국 법관대표 오늘 모인다…'조희대 탄핵 반발' 입장 의결 주목",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352067?sid=102"
+     "title": "\"저 사람 혹시? 불안하네\"...스마트안경, 美서도 골치",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274368?sid=104"
     }
    ]
   },
@@ -306,12 +274,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T20:03:00.000Z",
+   "firstArticleAt": "2026-11-29T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 이번 주 잇따라 의회에…발언 '촉각'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406754?sid=104"
+    },
     {
      "title": "“중국에 넘어가도 곧 구형”…젠슨 황 감싸는 백악관",
      "press": "news.kbs.co.kr",
@@ -323,24 +297,83 @@
      "press": "bntnews.co.kr",
      "publishedAt": "2026-11-29T21:10:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202611300009"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수 임지호 묘소",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜수, 임지호 묘소 또 찾아-5년째 방랑식객 추모",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-29T21:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96192"
     },
     {
-     "title": "청문회 앞둔 젠슨 황…美 의회, 어떤 질문 던질까",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T20:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130045514382"
+     "title": "김혜수, 방랑식객 임지호 4주기 추모 사진 공개",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T21:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087853"
+    },
+    {
+     "title": "故최불암 장례식 내내 지킨 김혜수, '심장마비 사망' 故임지호 묘소 방...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T21:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491002"
+    }
+   ]
+  },
+  {
+   "keyword": "김장훈 전 재산 6300만원",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T20:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "64세 김장훈 전 재산 6300만원‥결정사 가입비 비싸 깜짝 “女 나이+직업...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T21:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192488"
+    },
+    {
+     "title": "'64세' 김장훈, 시원하게 전 재산 공개했다…\"6천 3백만원 있어\" 결정사...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T21:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085263"
+    },
+    {
+     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T20:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014352048"
     }
    ]
   },
   {
    "keyword": "배당",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-11-29T20:02:00.000Z",
+   "firstArticleAt": "2026-11-29T20:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -367,10 +400,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2050,
+  "flagged": 2051,
   "matched": 1002,
   "avgLeadMin": 767,
   "recent": [
+   {
+    "keyword": "신인감독 김연경 2",
+    "hitKeyword": "신인감독 김연경2 황연주",
+    "hitAt": "2026-11-30T06:30:00+09:00",
+    "leadMin": 1333
+   },
+   {
+    "keyword": "논술",
+    "hitKeyword": "논술 AI 커닝 방지",
+    "hitAt": "2026-11-30T06:30:00+09:00",
+    "leadMin": 1132
+   },
    {
     "keyword": "단둥 철로 가림막 설치",
     "hitKeyword": "압록강 가림막 설치 철거",
@@ -418,18 +463,6 @@
     "hitKeyword": "택시 보행자 충돌 사고",
     "hitAt": "2026-11-29T22:00:00+09:00",
     "leadMin": 1768
-   },
-   {
-    "keyword": "인천 어선 충돌 사고 발생",
-    "hitKeyword": "택시 보행자 충돌 사고",
-    "hitAt": "2026-11-29T22:00:00+09:00",
-    "leadMin": 622
-   },
-   {
-    "keyword": "인천 어선 충돌 사고",
-    "hitKeyword": "택시 보행자 충돌 사고",
-    "hitAt": "2026-11-29T22:00:00+09:00",
-    "leadMin": 612
    }
   ]
  }
