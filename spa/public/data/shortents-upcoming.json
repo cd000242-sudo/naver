@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T09:00:33.290Z",
+ "builtAt": "2026-11-29T09:10:36.177Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,165 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 대통령 출입기자단과 산행",
+   "keyword": "출입기자단과 이재명 대통령",
    "sources": [
     "nate"
    ],
-   "articles90": 81,
+   "articles90": 79,
    "recent20": 23,
-   "press": 47,
-   "firstArticleAt": "2026-11-29T07:41:00.000Z",
+   "press": 51,
+   "firstArticleAt": "2026-11-29T08:08:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "[속보] 李대통령, 집값 문제에 \"쉬쉬하고 있을 뿐 수십억씩 떨어진다\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042983?sid=100"
+     "title": "李대통령, 골프 실력 묻자 “난 백돌이…잘 안 된다”",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765988?sid=100"
     },
     {
-     "title": "李대통령 \"집값 급락 대비 공공매입 검토…전월세 대책도 준비 중\"(종합...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T08:56:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447104"
+     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770593?sid=100"
     },
     {
-     "title": "李대통령 “핵심지역 수십억 떨어져도 쉬쉬…매입임대 검토”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687357?sid=100"
+     "title": "李대통령 \"증안펀드 효과에 의문\"…공적자금 투입엔 “김용범 결정 따를...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T09:06:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654367"
     }
    ]
   },
   {
-   "keyword": "한동훈 의원 기자회견",
+   "keyword": "핵심지 전월세 안정",
    "sources": [
     "nate"
    ],
    "articles90": 27,
-   "recent20": 0,
-   "press": 22,
-   "firstArticleAt": "2026-11-29T07:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈, '기획 제명' 법적 대응 예고…다음 주 무효 소송 제기",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-11-29T08:40:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261129500035"
-    },
-    {
-     "title": "한동훈, '조작제명 의혹' 법적대응…\"법원에 공정한 판단 구할 것\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-11-29T08:38:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321194"
-    },
-    {
-     "title": "한동훈 \"제명 무효소송 낼것\"… 野 '조작 징계' 수렁으로",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770573?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "라이온즈 우승 카퍼레이드",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T07:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“삼성 왕조 부활”…대구 도심 수놓은 프로야구 삼성라이온즈 우승 카...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179004?sid=102"
-    },
-    {
-     "title": "'기적의 업셋' 삼성, 20년 만에 우승 퍼레이드…그런데 구자욱·원태인...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T08:42:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005646838"
-    },
-    {
-     "title": "푸른빛으로 물든 대구 도심…삼성라이온즈 V9 기념 카퍼레이드",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160675?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성화재 5연승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
    "recent20": 1,
-   "press": 16,
+   "press": 25,
    "firstArticleAt": "2026-11-29T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성화재배 우승 기세 탄 변상일, 농심배 거침없는 4연승 행진",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T08:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/028/0002834466"
+     "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469922?sid=100"
     },
     {
-     "title": "'명가 부활' 삼성화재, 라이벌 현대캐피탈과 풀세트 혈투 끝 3-2 승리…...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-29T08:40:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436073"
+     "title": "李 \"서울 핵심지 황당할 정도로 떨어져…진폭 최소한 줄여야\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011233"
     },
     {
-     "title": "'지난 시즌 6승 꼴찌' 삼성화재, 8경기 만에 6승 거두며 선두 질주",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T08:38:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/469/0000968425"
+     "title": "이 대통령, 전월세 대책 지시…\"집값 폭락 대비 공공매입 검토\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-29T08:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166034?sid=100"
     }
    ]
   },
   {
-   "keyword": "이용철 법무장관, 형사사법체계 안착 최우선",
+   "keyword": "한동훈 제명 무효소송",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T07:32:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-11-29T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이용철, 내일 법무장관 취임…\"새 형사사법체계 안착 최우선 과제\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654104?sid=102"
+     "title": "[데일리안 오늘뉴스 종합] 한동훈, 국민의힘 제명 징계에 “내주 중 무...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160677?sid=100"
     },
     {
-     "title": "이용철 신임 법무부 장관, \"새 형사사법체계 안착 최우선 삼을 것\"",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-11-29T08:30:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218935"
+     "title": "“문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568711?sid=100"
     },
     {
-     "title": "이용철 법무부 장관 30일 취임 \"새 형사사법체계 안착 최우선\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770552?sid=102"
+     "title": "한동훈, '기획 제명' 법적 대응 예고…다음 주 무효 소송 제기",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-11-29T08:40:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261129500035"
     }
    ]
   },
@@ -176,30 +112,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-11-29T07:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "대구 도심은 온통 푸른 물결… 삼성 라이온즈 우승 카퍼레이드",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-29T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012360?sid=102"
+    },
+    {
+     "title": "“삼성 팬이라 자랑스럽다”…대구 도심 푸르게 물들인 삼성 V9 카퍼레이...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704211?sid=102"
+    },
+    {
      "title": "“삼성 왕조 부활”…대구 도심 수놓은 프로야구 삼성라이온즈 우승 카...",
      "press": "segye.com",
      "publishedAt": "2026-11-29T08:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179004?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "하정우 차정원 결혼식 사회 주지훈 김남길",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T08:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T09:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646850"
     },
     {
-     "title": "추위도 녹인 ‘V9 함성’… 삼성 라이온즈, 라팍서 팬들과 우승 기쁨 나...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-11-29T08:46:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129021563538"
+     "title": "하정우♥차정원 결혼식, 김남길 이어 주지훈도 합류…초호화 '공동 사회...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410030"
     },
     {
-     "title": "20년 만에 푸르게 물든 대구...삼성 라이온즈, 대구 도심서 감격의 ‘V9...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-11-29T08:42:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129029493649"
+     "title": "\"'재혼황후' 충격에 FM대로\" 주지훈, 김남길과 '하정우♥차정원 결혼식...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T08:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128998"
     }
    ]
   },
@@ -236,13 +204,109 @@
    ]
   },
   {
-   "keyword": "이영표, 히딩크 90세 파티",
+   "keyword": "전북, 울산 2-1 승리",
    "sources": [
     "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T07:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'울산전 4연승' 정정용 감독…\"승리 분위기 그대로 가져가야, 남은 2경기...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T08:35:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002085211"
+    },
+    {
+     "title": "울산, 전북과 현대가 더비서 1-2 패...K리그1 2위 싸움, 마지막까지 간다",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-29T08:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000227361"
+    },
+    {
+     "title": "‘9위 악몽’ 씻어낸 울산 김현석 감독의 마지막 홈경기 “내년엔 충분...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T08:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152316"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무장관 새 형사사법체계 안착",
+   "sources": [
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
+   "firstArticleAt": "2026-11-29T07:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철, 내일 법무장관 취임…\"새 형사사법체계 안착 최우선 과제\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654104?sid=102"
+    },
+    {
+     "title": "이용철 신임 법무부 장관, \"새 형사사법체계 안착 최우선 삼을 것\"",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-11-29T08:30:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218935"
+    },
+    {
+     "title": "이용철 법무부 장관 30일 취임 \"새 형사사법체계 안착 최우선\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770552?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "가격",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T08:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "매출 부진·원자재 가격 상승… 中企 경기전망 석달째 하락",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611255?sid=101"
+    },
+    {
+     "title": "오징어·고등어 어획 부진에 가격 상승…장바구니 부담 커져",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-11-29T09:02:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092462"
+    },
+    {
+     "title": "급락장에 벌어진 목표가 격차… 시총 톱10 괴리율 90% 넘어",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611236?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "히딩크 90세 건강 근황",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
    "firstArticleAt": "2026-11-29T07:59:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -254,149 +318,117 @@
      "link": "https://m.entertain.naver.com/article/109/0005646831"
     },
     {
-     "title": "'히딩크 팔순잔치 참석' 이영표 \"걱정됐는데 90세 파티도 가능할 듯\" (사...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T08:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085207"
-    },
-    {
      "title": "이영표, 히딩크 근황 공개 \"팔순잔치…건강 걱정했는데 90세 파티 가능\"...",
      "press": "tvreport.co.kr",
      "publishedAt": "2026-11-29T08:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001410025"
-    }
-   ]
-  },
-  {
-   "keyword": "압록강 가림막 설치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T07:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "단둥 호텔예약 중단·철도 가림막…김정은 방중 임박 조짐 곳곳 포착",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770582?sid=100"
     },
     {
-     "title": "단둥 철로에 등장한 가림막…김정은, 내달 초 시진핑 만나나",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417145?sid=100"
-    },
-    {
-     "title": "압록강변 호텔 예약 중단…“12월 초 북중 정상회담 가능성”",
-     "press": "news.kbs.co.kr",
+     "title": "히딩크 팔순잔치에 이영표 박지성 참석 “90세 파티도 할 정도로 건강”...",
+     "press": "newsen.com",
      "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303322?sid=104"
+     "link": "https://m.entertain.naver.com/article/609/0001192386"
     }
    ]
   },
   {
-   "keyword": "클라라 허리 부상",
+   "keyword": "동맹",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-11-29T07:33:00.000Z",
+   "firstArticleAt": "2026-11-29T07:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국내 예능 복귀 앞둔 클라라, 허리 부상…휠체어 타고 행사장으로 [왓I...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544104"
+     "title": "한미동맹은 지금이 비정상적인 상황이다",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-29T08:30:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084664"
     },
     {
-     "title": "클라라, 10년 만의 국내 예능 복귀 앞두고 날벼락…휠체어 신세 \"걸을 수...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T07:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085204"
+     "title": "대구 온 김문수, ‘한미동맹 대강연회’…“대한민국 번영과 안보의 핵...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-11-29T08:26:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261129500650"
     },
     {
-     "title": "이혼 클라라, 휠체어 타고 등장…10년만 韓 예능 복귀 앞두고 허리 부상",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T07:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192379"
+     "title": "쿠팡 제재 공정위가 한미동맹 위협? 민주당 \"법 어기면 책임져야\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-11-29T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139015?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2074,
-  "matched": 1009,
-  "avgLeadMin": 763,
+  "flagged": 2080,
+  "matched": 1019,
+  "avgLeadMin": 772,
   "recent": [
    {
-    "keyword": "수원 fc",
-    "hitKeyword": "수원FC 승격 확정",
-    "hitAt": "2026-11-29T17:30:00+09:00",
-    "leadMin": 9037
+    "keyword": "휴머노이드",
+    "hitKeyword": "삼성전자 휴머노이드 공개",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 7554
    },
    {
-    "keyword": "dl그룹",
-    "hitKeyword": "DL그룹 이해욱 회장 논란",
-    "hitAt": "2026-11-29T17:30:00+09:00",
-    "leadMin": 291
+    "keyword": "GS칼텍스 5연승",
+    "hitKeyword": "삼성화재 5연승 선두",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 2673
    },
    {
-    "keyword": "고속도로 만취 역주행",
-    "hitKeyword": "중앙고속도로 만취 역주행",
-    "hitAt": "2026-11-29T17:30:00+09:00",
+    "keyword": "30점 GS칼텍스 5연승",
+    "hitKeyword": "삼성화재 5연승 선두",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 2653
+   },
+   {
+    "keyword": "실바 30점으로 5연승 질주",
+    "hitKeyword": "삼성화재 5연승 선두",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 2633
+   },
+   {
+    "keyword": "실바 30점 GS칼텍스 5연승",
+    "hitKeyword": "삼성화재 5연승 선두",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 2552
+   },
+   {
+    "keyword": "배우",
+    "hitKeyword": "일본 배우 적발",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 502
+   },
+   {
+    "keyword": "삼성 라이온즈 우승 카퍼레이드",
+    "hitKeyword": "삼성라이온즈 카퍼레이드",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 110
+   },
+   {
+    "keyword": "삼성 우승 카퍼레이드",
+    "hitKeyword": "삼성라이온즈 카퍼레이드",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 90
+   },
+   {
+    "keyword": "삼성 라이온즈 카퍼레이드",
+    "hitKeyword": "삼성라이온즈 카퍼레이드",
+    "hitAt": "2026-11-29T18:00:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "라이온즈 우승 카퍼레이드",
+    "hitKeyword": "삼성라이온즈 카퍼레이드",
+    "hitAt": "2026-11-29T18:00:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "베트남 당 중앙정책전략위원장",
-    "hitKeyword": "박재현 베트남 새출발",
-    "hitAt": "2026-11-29T17:00:00+09:00",
-    "leadMin": 2694
-   },
-   {
-    "keyword": "AI 반등에 증시 상승",
-    "hitKeyword": "개인 증시 상승 기대",
-    "hitAt": "2026-11-29T17:00:00+09:00",
-    "leadMin": 2050
-   },
-   {
-    "keyword": "la 지진",
-    "hitKeyword": "LA 해상 지진 발생",
-    "hitAt": "2026-11-29T17:00:00+09:00",
-    "leadMin": 191
-   },
-   {
-    "keyword": "남다름, 김남길 품으로",
-    "hitKeyword": "하정우 김남길 당부",
-    "hitAt": "2026-11-29T16:30:00+09:00",
-    "leadMin": 7605
-   },
-   {
-    "keyword": "도로",
-    "hitKeyword": "중앙고속도로 만취 역주행",
-    "hitAt": "2026-11-29T16:30:00+09:00",
-    "leadMin": 1747
-   },
-   {
-    "keyword": "고속도로 만취 역주행",
-    "hitKeyword": "중앙고속도로 만취 역주행",
-    "hitAt": "2026-11-29T16:30:00+09:00",
-    "leadMin": 292
-   },
-   {
-    "keyword": "홍창기 선수",
-    "hitKeyword": "박동원 홍창기 팬 인사",
-    "hitAt": "2026-11-29T16:00:00+09:00",
-    "leadMin": 51
    }
   ]
  }
