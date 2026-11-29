@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T09:40:45.368Z",
+ "builtAt": "2026-11-29T09:50:48.942Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
@@ -16,46 +16,83 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 22,
-   "press": 43,
-   "firstArticleAt": "2026-11-29T08:40:00.000Z",
+   "articles90": 72,
+   "recent20": 15,
+   "press": 42,
+   "firstArticleAt": "2026-11-29T08:48:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져...전월세 장기적 안정\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439700?sid=100"
+    },
+    {
+     "title": "李 대통령 \"용인·평택 전력·용수 조달 어려워…준비된 호남으로 가라...",
+     "press": "namdonews.com",
+     "publishedAt": "2026-11-29T09:48:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=930787"
+    },
+    {
+     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351928?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "SOOP 창단 첫 승!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-11-29T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"부동산 핵심지 놀랄 정도로 하락...폭락에 대비\"",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162538?sid=100"
+     "title": "창단 첫 승에도 배고픈 김세진 SOOP 수퍼스 감독…\"아직 갈 길이 멀다\"",
+     "press": "namdonews.com",
+     "publishedAt": "2026-11-29T09:46:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=930788"
     },
     {
-     "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523001?sid=100"
+     "title": "'마침내 첫승' SOOP 수퍼스, 도공 꺾고 창단 첫승 쐈다",
+     "press": "jndn.com",
+     "publishedAt": "2026-11-29T09:42:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1795945081444012189"
     },
     {
-     "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T09:36:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447107"
+     "title": "막내 구단 SOOP, 6연승 달리던 한국도로공사 상대로 7연패 끊고 드디어 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T09:40:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/144/0001152322"
     }
    ]
   },
   {
    "keyword": "한동훈 기자회견 국민의힘",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 14,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T08:11:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-11-29T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한동훈 “제명 무효 가처분 신청… 정치적 해법 기대 어려워”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888088?sid=100"
+    },
     {
      "title": "한동훈 “장동혁 대표, 제명 기획 드러나”… 張 “韓, 보수 궤멸 중심...",
      "press": "segye.com",
@@ -67,76 +104,38 @@
      "press": "hankyung.com",
      "publishedAt": "2026-11-29T09:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005359597?sid=100"
-    },
-    {
-     "title": "한동훈 \"조작제명 바로잡겠다…내주 법적 대응\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-11-29T09:12:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545346"
     }
    ]
   },
   {
-   "keyword": "핵심지 부동산 전월세 안정",
+   "keyword": "핵심지 전월세 안정",
    "sources": [
     "nate"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-11-29T08:12:00.000Z",
+   "firstArticleAt": "2026-11-29T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져...전월세 장기적 안정\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439700?sid=100"
+    },
+    {
+     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351928?sid=100"
+    },
     {
      "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
      "press": "goodnews1.com",
      "publishedAt": "2026-11-29T09:16:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=466784"
-    },
-    {
-     "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469922?sid=100"
-    },
-    {
-     "title": "李 \"서울 핵심지 황당할 정도로 떨어져…진폭 최소한 줄여야\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011233"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성화재 현대캐피탈 5연승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T08:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대역전패' 위기 속 '깜짝' 코트 돌진, 결국 5연승+선두 질주...틸리카이...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T09:32:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/117/0004129007"
-    },
-    {
-     "title": "삼성화재, 현대캐피탈 꺾고 꺾고 5연승…선두 질주",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T09:27:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/055/0001406707"
-    },
-    {
-     "title": "삼성화재, 현대캐피탈 꺾고 5연승…선두 수성",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T09:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/005/0001888080"
     }
    ]
   },
@@ -145,57 +144,56 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T08:13:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-11-29T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령 \"외교·안보 인사, 자주파든 동맹파든 무슨 관계있나\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556564?sid=100"
+    },
+    {
+     "title": "李대통령 \"한미동맹 중요하지만 자주성도 지켜야\"…부동산·증시엔 선제...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-29T09:42:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8967"
+    },
     {
      "title": "李대통령 \"나는 동맹파이면서 자주파\"…김정은 방중 가능성엔 \"확정된 ...",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-11-29T09:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005849262?sid=100"
-    },
-    {
-     "title": "李 \"김정은 방중 가능성 있어…한미동맹·자주성 모두 중요\"",
-     "press": "g-enews.com",
-     "publishedAt": "2026-11-29T09:30:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202611291827014404153ddfb15a_1"
-    },
-    {
-     "title": "李대통령 \"한미 얽매여 타국 관계 포기 안돼…난 동맹파이자 자주파\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447956?sid=100"
     }
    ]
   },
   {
    "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T08:18:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T08:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T09:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085217"
-    },
     {
      "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
      "press": "stoo.com",
      "publishedAt": "2026-11-29T09:20:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110143585556"
+    },
+    {
+     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T09:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085217"
     },
     {
      "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
@@ -238,46 +236,14 @@
    ]
   },
   {
-   "keyword": "조국혁신당 제2창당 선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T08:33:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\"",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-11-29T09:08:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316499"
-    },
-    {
-     "title": "조국혁신당 창당 1000일, 제2의 창당 선언",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T09:00:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087816"
-    },
-    {
-     "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-11-29T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053726?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "가격",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T08:52:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-11-29T09:01:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -300,77 +266,13 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005611236?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "40대 영포티 금지!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T08:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "40대는 성수동·후드티 금지…‘영포티’ 조롱밈 나왔다 [자막뉴스]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-29T09:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369050?sid=102"
-    },
-    {
-     "title": "\"40대는 후드티·아이폰 쓰지마\"…'영포티 금지 목록'에 조롱 논란 확산",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968427?sid=102"
-    },
-    {
-     "title": "\"40대는 후드티 금지\" 성수동도 출입 불가?...'영포티' 겨냥 글 갑론을박",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447945?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "증안펀드 규모 확충",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T08:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770593?sid=100"
-    },
-    {
-     "title": "증안펀드 규모 확충 힘실은 李 \"그 정도로 효과 있을지 모르겠다\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770588?sid=100"
-    },
-    {
-     "title": "'증안펀드 20조원론' 부상⋯5대 금융 최대 2조원씩 출자 검토",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T08:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654325"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2082,
-  "matched": 1023,
-  "avgLeadMin": 784,
+  "flagged": 2078,
+  "matched": 1020,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "김민석 취임 100일, 당청 안정 필요",
