@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T17:33:17.902Z",
+ "builtAt": "2026-11-29T18:23:28.887Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
- "candidates": [],
+ "measured": 26,
+ "candidates": [
+  {
+   "keyword": "2026년 30일",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T16:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "메타바이오메드, 30일 기관투자자 대상 IR 개최",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-29T18:22:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413583"
+    },
+    {
+     "title": "유비온 보통주 30일 배당락…기준가격 4645원",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-29T18:10:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413577"
+    },
+    {
+     "title": "[김동완의 오늘의 운세] 2026년 11월 30일",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T17:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704236?sid=103"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 2045,
+  "flagged": 2046,
   "matched": 1005,
   "avgLeadMin": 764,
   "recent": [
