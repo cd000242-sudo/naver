@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T21:54:39.985Z",
+ "builtAt": "2026-11-29T22:04:43.844Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "조희대 탄핵 법관대표회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-11-29T20:30:00.000Z",
+   "articles90": 23,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-11-29T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오늘 전국법관대표회의...'曺 탄핵추진'에 공동 입장 나오나",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-29T21:52:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785704"
+     "title": "與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079402?sid=100"
     },
     {
-     "title": "일주일 당겨 열리는 전국법관대표회의…'조희대 탄핵 중단' vs '신중론'",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122484?sid=100"
+     "title": "오늘 모이는 전국 법관대표들…‘曺 탄핵 추진’ 공동입장 나오나",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766130?sid=102"
     },
     {
-     "title": "'조희대 탄핵' 문제 외에 법관대표들이 논의해야 할 것",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-29T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537635?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "스페인 극우 과반 가능",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T20:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
+     "title": "[AM-PM] 전국법관회의, '조희대 탄핵' 공동 입장 주목 外",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931150?sid=104"
-    },
-    {
-     "title": "스페인 \"우파 과반\"…극우 연립정부 꾸려지나",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406758?sid=104"
-    },
-    {
-     "title": "스페인 총선, 보수·극우 과반 가능성… 산체스 8년 집권 끝나나",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-29T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208072?sid=104"
+     "publishedAt": "2026-11-29T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931152?sid=102"
     }
    ]
   },
@@ -79,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 13,
+   "articles90": 27,
+   "recent20": 12,
+   "press": 17,
    "firstArticleAt": "2026-11-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 출석 앞두고 美의회 초당적 압박…엄호 나선 백악관",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T21:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849301?sid=104"
-    },
-    {
-     "title": "트럼프, 이번 주 ‘젠슨 황 청문회’ 앞두고 밴스와 이례적 골프 회동",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T21:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303472?sid=104"
-    },
-    {
-     "title": "\"황, 신뢰 없어\"…청문회서 젠슨황 벼르는 미국 의회 대중 매파",
+     "title": "'젠슨황 청문회' 앞 두고… 트럼프, 밴스와 이례적 골프 회동",
      "press": "hankyung.com",
-     "publishedAt": "2026-11-29T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359676?sid=104"
+     "publishedAt": "2026-11-29T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359678?sid=104"
+    },
+    {
+     "title": "미국 민주당 \"젠슨 황, 어떤 정보 넘겼는지 확인할 것\"...공화당 내부서...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439814?sid=104"
+    },
+    {
+     "title": "트럼프·밴스, 주말 골프 회동…젠슨 황 의회 증언 앞두고 주목",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849305?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "엔비디아",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성·SK는 낸드 고적층 경쟁…日 키옥시아·엔비디아는 HBM 보완",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079400?sid=105"
+    },
+    {
+     "title": "엔비디아 '젠슨 황 리스크'…ESG는 알고 있었나",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=140966"
+    },
+    {
+     "title": "백악관 \"엔비디아, 중국 AI 칩 확보 도왔을 가능성\"...젠슨 황, 개발자 ...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439813?sid=104"
     }
    ]
   },
@@ -112,11 +112,11 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-11-29T21:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "“주가 반토막 나면 집 수요 없어져” 송희구가 본 부동산 시장 ‘멈춤...",
@@ -139,49 +139,121 @@
    ]
   },
   {
-   "keyword": "엔비디아",
+   "keyword": "스페인 총선 우파 과반 전망",
    "sources": [
-    "google"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T21:01:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T20:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[MUST KNOW5]엔비디아, 젠슨 황 복귀에도 남은 리스크…“이전과 같지 않...",
+     "title": "스페인 \"우파 과반\"…극우 연립정부 꾸려지나",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406758?sid=104"
+    },
+    {
+     "title": "스페인 우파 정권교체 눈앞…보수당·극우당, 안정적 과반 전망(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352107?sid=104"
+    },
+    {
+     "title": "스페인도 우향우…51년 만에 극우 연정 참여 가능성",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417256?sid=101"
+     "publishedAt": "2026-11-29T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417252?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스분석] 김정은 방중 임박 징후 구체화...북·중 정상 무슨 대화 나눌...",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130000026"
     },
     {
-     "title": "[뉴욕 주간전망] 엔비디아 불확실성 해소 여부에 주목",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-11-29T21:40:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147639"
+     "title": "김정은 방중 임박 신호 곳곳서 포착…내달 초 가능성",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546535?sid=101"
     },
     {
-     "title": "이번 주 엔비디아 사태 청문회‥\"초점은 엘리스 황\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538817?sid=104"
+     "title": "단둥 호텔 예약 막혔다…김정은 방중 임박했나",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406755?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "검사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T20:50:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] HD현대 수빅 2호선 '오리온 스타' 검사 완료…생산 착수 1년여에...",
+     "press": "the-today.com",
+     "publishedAt": "2026-11-29T21:56:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94269"
+    },
+    {
+     "title": "선박검사·안전교육으로 사고 예방…해양안전관리 거점으로",
+     "press": "aflnews.co.kr",
+     "publishedAt": "2026-11-29T21:56:00.000Z",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332698"
+    },
+    {
+     "title": "인하대·시냅스이미징, 반도체 검사장비 인공지능 기술 개발",
+     "press": "naeil.com",
+     "publishedAt": "2026-11-29T21:42:00.000Z",
+     "link": "https://www.naeil.com/news/read/610466?ref=naver"
     }
    ]
   },
   {
    "keyword": "승리",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 7,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T20:25:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T21:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'티아고 멀티골' 전북, '김현석 감독 홈 고별전' 울산에 2-1 승리...현대...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-11-29T22:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/472/0000042674"
+    },
     {
      "title": "\"스페인 총선, 보수 국민당 승리 전망…극우 복스와 연정 불가피\"",
      "press": "joseilbo.com",
@@ -193,18 +265,45 @@
      "press": "imaeil.com",
      "publishedAt": "2026-11-29T21:30:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/088/0001043002"
+    }
+   ]
+  },
+  {
+   "keyword": "투자",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 6,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T22:01:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[Invest]기업 지배엔 예외, 실물 투자엔 규제…공정위의 뒤틀린 PEF 잣대",
+     "press": "investchosun.com",
+     "publishedAt": "2026-11-29T22:02:00.000Z",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880042.html"
     },
     {
-     "title": "\"승리, 승리, 승리\" 세징야의 마지막 각오 \"다른 목표는 없다\" [케터뷰]",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-11-29T21:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115376"
+     "title": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진",
+     "press": "theviewers.co.kr",
+     "publishedAt": "2026-11-29T22:02:00.000Z",
+     "link": "https://theviewers.co.kr/View.aspx?No=4328386"
+    },
+    {
+     "title": "[더벨][한투파 출범 40년] 상하이서 실리콘밸리까지…해외 투자 1.5조 '개...",
+     "press": "thebell.co.kr",
+     "publishedAt": "2026-11-29T22:02:00.000Z",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261015088720105231"
     }
    ]
   },
   {
    "keyword": "2026년 11월 30일 운세",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
@@ -227,10 +326,10 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=104289"
     },
     {
-     "title": "[오늘의 운세] 2026년 11월 30일 별자리 운세",
+     "title": "[오늘의 운세] 2026년 11월 30일 띠별 운세",
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417248?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/018/0006417246?sid=103"
     }
    ]
   },
@@ -265,142 +364,26 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96192"
     }
    ]
-  },
-  {
-   "keyword": "스위스 무기수출 규제 완화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T20:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스위스, 무기 수출 규제 완화…중립국 위상 흔들리나",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546529?sid=101"
-    },
-    {
-     "title": "‘중립국’ 스위스, 무기 수출 규제 완화된다…국민투표서 찬성 과반",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179108?sid=104"
-    },
-    {
-     "title": "'중립국' 스위스, 무기 수출규제 완화…국민투표서 과반 찬성",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654137?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "검사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T20:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인하대·시냅스이미징, 반도체 검사장비 인공지능 기술 개발",
-     "press": "naeil.com",
-     "publishedAt": "2026-11-29T21:42:00.000Z",
-     "link": "https://www.naeil.com/news/read/610466?ref=naver"
-    },
-    {
-     "title": "약은 급여인데 검사는 비급여… 정밀암 환자 울리는 '진단 장벽'",
-     "press": "hitnews.co.kr",
-     "publishedAt": "2026-11-29T21:12:00.000Z",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81088"
-    },
-    {
-     "title": "\"검사도 시술도 빨리 시작\"…확 달라진 난임치료[인터뷰]",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352100?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "투자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T21:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "\"학원비로 차라리 주식 투자\"…20대 운전면허 취득 4년 새 42% 뚝",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316571?sid=102"
-    },
-    {
-     "title": "글로벌 헬스케어 투자 회복 기대…K-바이오, 사업화 역량 시험대 [문대...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316565?sid=103"
-    },
-    {
-     "title": "제약회사 투자부동산 1조원 돌파… 2년 새 30% 늘었다",
-     "press": "hitnews.co.kr",
-     "publishedAt": "2026-11-29T21:12:00.000Z",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81197"
-    }
-   ]
-  },
-  {
-   "keyword": "배당",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T20:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "풀크럼 테라퓨틱스, 합병 전 최대 3.6095달러 특별배당",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-29T21:16:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413666"
-    },
-    {
-     "title": "[MMM]연 10% 월배당의 함정…분배율 말고 '총수익률'을 봐야",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448027?sid=101"
-    },
-    {
-     "title": "프랩재팬, 30일 1억5000만엔 배당 수령",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-29T20:36:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413646"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2052,
   "matched": 997,
-  "avgLeadMin": 767,
+  "avgLeadMin": 764,
   "recent": [
+   {
+    "keyword": "경찰",
+    "hitKeyword": "맨유 훈련장 경찰 출동",
+    "hitAt": "2026-11-30T07:00:00+09:00",
+    "leadMin": 5334
+   },
+   {
+    "keyword": "SAT 시행기관 해킹",
+    "hitKeyword": "미국 SAT 시행기관 해킹",
+    "hitAt": "2026-11-30T07:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "신인감독 김연경 2",
     "hitKeyword": "신인감독 김연경2 황연주",
@@ -448,18 +431,6 @@
     "hitKeyword": "문무 김강우 고뇌",
     "hitAt": "2026-11-29T23:00:00+09:00",
     "leadMin": 1516
-   },
-   {
-    "keyword": "증안펀드 10조 납입 결정",
-    "hitKeyword": "증시안정펀드 10조 납입",
-    "hitAt": "2026-11-29T22:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "사고",
-    "hitKeyword": "택시 보행자 충돌 사고",
-    "hitAt": "2026-11-29T22:00:00+09:00",
-    "leadMin": 1768
    }
   ]
  }
