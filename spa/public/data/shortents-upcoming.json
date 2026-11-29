@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T01:58:03.957Z",
+ "builtAt": "2026-11-29T02:08:07.225Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,130 +11,66 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "LG전자, 멕시코 대학 캠퍼스 개관",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG전자, 브랜드 체험공간 '어나더 캠퍼스' 해외 간다…멕시코 대학에 첫...",
-     "press": "it-b.co.kr",
-     "publishedAt": "2026-11-29T01:50:00.000Z",
-     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90900"
-    },
-    {
-     "title": "LG전자, 멕시코 캠퍼스서 미래 고객 만난다…‘어나더 캠퍼스’ 해외 첫...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417001?sid=101"
-    },
-    {
-     "title": "LG전자 멕시코 명문대로…'어나더 캠퍼스' 첫 해외 개관",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T01:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003490931?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "인천 선박 충돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 9,
-   "press": 17,
+   "articles90": 28,
+   "recent20": 10,
+   "press": 21,
    "firstArticleAt": "2026-11-29T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해수부장관, 인천 대초지도 선박 충돌에 \"인명 구조 최선\" 지시",
+     "title": "인천 대초지도 해상서 선박 충돌 사고…실종자 선원 1명 수색 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729923?sid=102"
+    },
+    {
+     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 긴급지시",
      "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T01:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469319?sid=101"
+     "publishedAt": "2026-11-29T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469338?sid=100"
     },
     {
-     "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명 구조\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T01:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406637?sid=102"
-    },
-    {
-     "title": "인천 대초지도 인근 선박 충돌 사고…해경, 인명 피해 확인 중",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160591?sid=102"
+     "title": "행안장관 “인천 대초지도 인근 선박 충돌사고 신속 인명구조”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303270?sid=102"
     }
    ]
   },
   {
-   "keyword": "예산",
+   "keyword": "단둥 철로 가림막 설치",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T01:04:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "예산안 처리 시한 임박…탄핵 등 맞물려 여야 협상 난항",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-29T01:56:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088950"
-    },
-    {
-     "title": "국회, 내달 1일 본회의 순연…與, 오후 예산안 보고 의총 소집",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315788?sid=100"
-    },
-    {
-     "title": "고성군 내년 예산안 4,933억원 편성... 올해보다 618억원 증가",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-11-29T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234084?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사고",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T01:22:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명 구조\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T01:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406637?sid=102"
+     "title": "\"12월 초 북중 정상회담 가능성\"…단둥서 사전 준비 작업 정황",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-29T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980319?sid=104"
     },
     {
-     "title": "인천 대초지도 인근 선박 충돌 사고…해경, 인명 피해 확인 중",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160591?sid=102"
+     "title": "\"시진핑·김정은, 12월 초 중국서 정상회담 가능성…단둥 철로 가림막 설...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315767?sid=104"
     },
     {
-     "title": "사람 치고 도주하다 추가 사고 낸 음주운전 차량…7명 부상·1명 위중",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122447?sid=102"
+     "title": "김정은 내달 초 방중설…단둥 호텔 예약 돌연 중단",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849167?sid=104"
     }
    ]
   },
@@ -144,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 11,
    "firstArticleAt": "2026-11-29T00:46:00.000Z",
    "exclusive": false,
@@ -171,17 +107,56 @@
    ]
   },
   {
-   "keyword": "현대차 시험장 100배 길이",
+   "keyword": "사고",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T01:47:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "하하, ♥별과 결혼 결심한 이유 “父, 의료 사고로 10년 투병…착하고 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T02:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192265"
+    },
+    {
+     "title": "인천 대초지도 해상서 선박 충돌 사고…실종자 선원 1명 수색 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729923?sid=102"
+    },
+    {
+     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 긴급지시",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469338?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차, 美 100배 돌파",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차그룹, 美 사막서 지구 883바퀴 달리며 품질 검증",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T01:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001207988?sid=101"
+    },
     {
      "title": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로...",
      "press": "worktoday.co.kr",
@@ -193,121 +168,18 @@
      "press": "fnnews.com",
      "publishedAt": "2026-11-29T01:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005611112?sid=103"
-    },
-    {
-     "title": "현대차그룹, 모하비 사막 주행 시험장 3540만㎞ 달렸다…'40년 질주'로 글...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-11-29T01:06:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120666"
-    }
-   ]
-  },
-  {
-   "keyword": "배우",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T00:49:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "배우 이병욱 '2027 골드문 글로벌 아이콘 어워'즈 진행",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-11-29T01:52:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328974"
-    },
-    {
-     "title": "'여배우는 다르네' 김혜윤 여행 가방 속 귀마개, 가격 보니 입이 떡 [RE:...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T01:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409980"
-    },
-    {
-     "title": "만석인 지하철에 비어 있던 임산부석... 쌍둥이 임신한 배우 박하나가 ...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-11-29T01:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/583991"
-    }
-   ]
-  },
-  {
-   "keyword": "현대글로비스 세계 최대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"한번에 車 1만800대 운송\"…현대글로비스, '세계 최대' 운반선 도입",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T01:52:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129104412262"
-    },
-    {
-     "title": "현대글로비스, 세계 최대급 1만800대 운반선 '나비스'호 투입…중국 車...",
-     "press": "greened.kr",
-     "publishedAt": "2026-11-29T01:36:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=355850"
-    },
-    {
-     "title": "현대글로비스, 車 1만 800대 싣는 세계 최대 운반선 투입",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-29T01:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3452988"
-    }
-   ]
-  },
-  {
-   "keyword": "김용범 단독 위원장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T01:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임광현 “李대통령, 금융위 공동위원장안 단박 거절…김용범 원톱, 대통...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T01:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002729920?sid=100"
-    },
-    {
-     "title": "李, 자본시장 대전환위 '공동위원장'안 단박에 \"노\"…김용범 '원톱' 지시",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T01:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042862?sid=100"
-    },
-    {
-     "title": "임광현 \"李대통령, 금융위 공동위원장안 단박에 거절…김용범 '원톱' 지...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-29T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395043?sid=100"
     }
    ]
   },
   {
    "keyword": "공매도",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T00:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,26 +206,27 @@
   {
    "keyword": "골프",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-29T01:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 울산 동구 파크골프대회ㆍ 마을공동체 은빛 놀.배.움 발표회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766374"
-    },
-    {
      "title": "[포토뉴스]정승은 한국주니어골프협회장, 태백시에 고향사랑기부금 100...",
      "press": "kwnews.co.kr",
      "publishedAt": "2026-11-29T01:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001234062?sid=102"
+    },
+    {
+     "title": "[포토] 울산 동구 파크골프대회ㆍ 마을공동체 은빛 놀.배.움 발표회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T01:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766374"
     },
     {
      "title": "[포토뉴스]화천군-서울 송파구 친선 파크골프대회",
@@ -366,134 +239,101 @@
   {
    "keyword": "연금",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "firstArticleAt": "2026-11-29T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민연금, 국내주식 66% 수익이 실적 이끌어..3분기 적립금 1664조원",
+     "press": "kpenews.com",
+     "publishedAt": "2026-11-29T02:04:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4334311"
+    },
+    {
+     "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-11-29T02:00:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212196"
+    },
     {
      "title": "국민연금 출산 크레딧 단계별 확대... 신청·수급 계산법 정리",
      "press": "gukjenews.com",
      "publishedAt": "2026-11-29T01:04:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766349"
-    },
-    {
-     "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-11-29T00:48:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327890"
-    },
-    {
-     "title": "‘문무’ 비담, 김춘추 연금 틈타 전령 암살 계략…옥문곡 노린 속내 있...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T00:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178707"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T00:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사랑이 온다, 시청률…토요일 1위",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T00:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611290030"
-    },
-    {
-     "title": "‘사랑이 온다’ 배윤규, 뜻밖의 상견례 프리패스",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284080"
-    },
-    {
-     "title": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T00:38:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305921"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
-  "matched": 1016,
-  "avgLeadMin": 697,
+  "flagged": 2059,
+  "matched": 1022,
+  "avgLeadMin": 704,
   "recent": [
    {
-    "keyword": "세무사 수석 구속 신청",
-    "hitKeyword": "세무사 시험 정답 오류 소송",
-    "hitAt": "2026-11-29T10:30:00+09:00",
-    "leadMin": 3500
+    "keyword": "박채은·양호준 금메달",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 9412
    },
    {
-    "keyword": "사우디 정유시설 공격",
-    "hitKeyword": "우크라 러 정유시설 공격",
-    "hitAt": "2026-11-29T10:30:00+09:00",
-    "leadMin": 3018
+    "keyword": "남자 계주 금메달 획득",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 9381
    },
    {
-    "keyword": "우크라이나 러시아 정유시설 공격",
-    "hitKeyword": "우크라 러 정유시설 공격",
-    "hitAt": "2026-11-29T10:30:00+09:00",
-    "leadMin": 445
+    "keyword": "dl 이앤씨",
+    "hitKeyword": "DL이앤씨 야간 호출",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 1138
    },
    {
-    "keyword": "황희찬 교체, 샬케 대패!",
-    "hitKeyword": "황희찬 샬케 1-8 대패",
-    "hitAt": "2026-11-29T10:30:00+09:00",
-    "leadMin": 52
+    "keyword": "최민정 4대회 금메달",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 736
    },
    {
-    "keyword": "여자배구",
-    "hitKeyword": "정관장 여자배구 부진",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 9653
+    "keyword": "최민정 4대회 금메달!",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 686
    },
    {
-    "keyword": "이재근 KB금융 글로벌 플랫폼 전환",
-    "hitKeyword": "이규복 글로벌 물류 전략",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 8618
+    "keyword": "최민정, 월드투어 1000M 4연속 금메달",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 635
    },
    {
-    "keyword": "추미애 산불 대응",
-    "hitKeyword": "경주 산불 대응 1단계",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 2636
+    "keyword": "전국 아침 영하권 추위",
+    "hitKeyword": "전국 반짝 추위 강풍",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 263
    },
    {
-    "keyword": "대구 수성구 아파트 화재 발생",
-    "hitKeyword": "이윤진 압구정 아파트 매입",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 2414
+    "keyword": "장나라 통쾌한 역습 성공!",
+    "hitKeyword": "굿파트너2 장나라",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 133
    },
    {
-    "keyword": "대구 아파트 화재 5명 경상",
-    "hitKeyword": "이윤진 압구정 아파트 매입",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 2394
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 장나라",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 113
    },
    {
-    "keyword": "산불 대응 발령",
-    "hitKeyword": "경주 산불 대응 1단계",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 214
+    "keyword": "신지아 시니어 그랑프리",
+    "hitKeyword": "신지아 그랑프리 금메달",
+    "hitAt": "2026-11-29T11:00:00+09:00",
+    "leadMin": 82
    }
   ]
  }
