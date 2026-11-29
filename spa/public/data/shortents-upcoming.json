@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T11:21:21.264Z",
+ "builtAt": "2026-11-29T11:31:24.448Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T09:52:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,46 @@
    ]
   },
   {
+   "keyword": "봉화 산불 진화",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T10:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북 봉화 야산서 불…129명 투입해 43분 만에 진화",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T11:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730021?sid=102"
+    },
+    {
+     "title": "봉화 서천리 야산서 산불 43분만에 주불진화",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T11:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000161"
+    },
+    {
+     "title": "봉화 소천면 야산서 산불…43분 만에 진화·임야 500㎡ 소실",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-29T11:08:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731591"
+    }
+   ]
+  },
+  {
    "keyword": "철도노조 준법투쟁 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T09:59:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-11-29T10:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447966"
+    },
     {
      "title": "김종국, ♥9세연하 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\"",
      "press": "mydaily.co.kr",
@@ -97,12 +135,6 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-11-29T11:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001284171"
-    },
-    {
-     "title": "'런닝맨' 김종국, 유령신부설 또…\"웨딩사진도 안 찍었다\" [TV캡처]",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T10:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110143977984"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T10:00:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T10:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,6 +199,38 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-11-29T11:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002085228"
+    }
+   ]
+  },
+  {
+   "keyword": "남경필 아들 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T10:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경필 장남, 출소 1년 만에 또 구속…전 연인 폭행·스토킹 혐의",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-29T11:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731599"
+    },
+    {
+     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439726?sid=102"
+    },
+    {
+     "title": "'스토킹 혐의' 남경필 아들 구속...\"증거 인멸 우려\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439715?sid=102"
     }
    ]
   },
@@ -201,45 +265,13 @@
      "link": "https://m.entertain.naver.com/article/108/0003490966"
     }
    ]
-  },
-  {
-   "keyword": "남경필 아들 구속",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T09:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439726?sid=102"
-    },
-    {
-     "title": "'스토킹 혐의' 남경필 아들 구속...\"증거 인멸 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439715?sid=102"
-    },
-    {
-     "title": "스토킹 등 혐의 남경필 장남 구속",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303351?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2070,
-  "matched": 1011,
-  "avgLeadMin": 773,
+  "flagged": 2065,
+  "matched": 1007,
+  "avgLeadMin": 771,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
