@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T04:08:43.541Z",
+ "builtAt": "2026-11-29T04:18:47.203Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "반도체 초과 소득 576조",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 30,
+   "articles90": 32,
    "recent20": 3,
-   "press": 30,
+   "press": 32,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
+    },
+    {
+     "title": "반도체 호황 '초과 부가가치' 576조원…가계 몫은 7%",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-29T04:10:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042467"
+    },
+    {
      "title": "반도체 호황이 만든 576조원 경제 효과…기업에 328조원, 가계 몫은 7%",
      "press": "jemin.com",
      "publishedAt": "2026-11-29T04:00:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=848818"
-    },
-    {
-     "title": "반도체 호황에 늘어난 부가가치 576조…가계 몫은 7%",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-29T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061699?sid=101"
-    },
-    {
-     "title": "한은 \"올해 반도체 초과 부가가치 576조원 기대\"",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-11-29T03:52:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316496"
     }
    ]
   },
@@ -49,12 +48,18 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 2,
+   "recent20": 3,
    "press": 22,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "진옥동 신한금융 회장, 사회연대경제 발전 유공 대통령표창",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-11-29T04:16:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=141959"
+    },
     {
      "title": "진옥동 신한금융 회장, '사회연대경제 발전' 대통령 표창 수상",
      "press": "smarttimes.co.kr",
@@ -66,12 +71,6 @@
      "press": "seoultimes.news",
      "publishedAt": "2026-11-29T04:00:00.000Z",
      "link": "https://www.seoultimes.news/news/article.html?no=2000102848"
-    },
-    {
-     "title": "3억 기부·100시간 봉사…진옥동의 '나눔', 지역경제를 키우다",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-11-29T03:46:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5059454"
     }
    ]
   },
@@ -80,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 17,
    "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T02:44:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-11-29T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천 대초지도 인근 해상서 예인선·어선 충돌…어선 승선원 1명 구조 중",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-29T04:16:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042473"
+    },
+    {
+     "title": "인천 대초지도 해상서 예인선·어선 충돌…실종자 1명 수색",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931000?sid=102"
+    },
     {
      "title": "인천 대초지도 해상서 어선 침몰…승선원 1명 실종(종합)",
      "press": "newsis.com",
      "publishedAt": "2026-11-29T03:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014351440?sid=102"
-    },
-    {
-     "title": "인천 대초지도 어선, 예인선이 끈 부선과 충돌 후 침몰",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-11-29T03:50:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338067"
-    },
-    {
-     "title": "韓 총리, 인천 옹진 어선 침몰 사고에 \"인명구조 최우선\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556528?sid=100"
     }
    ]
   },
@@ -112,18 +111,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T02:48:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "발언하는 김형연 조국혁신당 조희대 대법원장 탄핵추진단장",
+     "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장",
      "press": "gukjenews.com",
      "publishedAt": "2026-11-29T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766456"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766457"
     },
     {
      "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회",
@@ -132,10 +131,10 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766458"
     },
     {
-     "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장",
+     "title": "발언하는 김형연 조국혁신당 조희대 대법원장 탄핵추진단장",
      "press": "gukjenews.com",
      "publishedAt": "2026-11-29T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766457"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766456"
     }
    ]
   },
@@ -144,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 출산가구 전월세 지원에…'주거비 과부담' 줄었다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447880?sid=102"
+    },
     {
      "title": "서울시, 무주택 출산가구 주거비 지원…설문조사서 93% \"주거비 부담 덜...",
      "press": "dailian.co.kr",
@@ -162,12 +167,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-11-29T03:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002439606?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "진달래 아나운서",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T03:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현역 최장수 스포츠 아나, SBS 스포츠 진달래 결혼",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T04:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152273"
     },
     {
-     "title": "서울시 주거비 지원 출산가구, ‘월세 100만원 이상’ 비중 17%→34%",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-11-29T03:50:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261129500127"
+     "title": "진달래 아나운서, 오늘(29일) 깜짝 결혼 발표…\"든든하고 선한 사람 만나...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T04:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001409997"
+    },
+    {
+     "title": "SBS 진달래 아나, 오늘(29일) 깜짝 결혼…예식 당일 직접 발표 \"아직도 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T04:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470632"
     }
    ]
   },
@@ -176,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -232,70 +263,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-11-29T02:52:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=848813"
-    }
-   ]
-  },
-  {
-   "keyword": "서울광장 스케이트장 12월 개장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"1000원으로 덕수궁 야경 보며 스케이트\"…서울광장 스케이트장 12월 18일...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-11-29T03:13:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114281"
-    },
-    {
-     "title": "서울광장 스케이트장 내달 18일 개장…금·토 자정 넘어 운영",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160611?sid=102"
-    },
-    {
-     "title": "서울광장 스케이트장 금ㆍ토요일 자정 넘어까지 즐긴다",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-11-29T02:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290940331030063"
-    }
-   ]
-  },
-  {
-   "keyword": "재혼 황후 53개국 1위 기록",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T02:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘재혼 황후’, 유럽·중남미 등 전 세계 53개국 1위…종영 후 더 뜨겁다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-11-29T03:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762277"
-    },
-    {
-     "title": "주연 배우도 “시즌2 나와야” 기대감… 전 세계 53개국 1위 휩쓸고 있는...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T03:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178719"
-    },
-    {
-     "title": "‘안색 논란’ 딛고 밈 대박 주지훈…‘재혼 황후’ 종영 후 최고시청 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T02:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646722"
     }
    ]
   },
@@ -334,7 +301,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2073,
+  "flagged": 2074,
   "matched": 1028,
   "avgLeadMin": 769,
   "recent": [
