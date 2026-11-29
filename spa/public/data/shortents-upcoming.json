@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T22:24:50.686Z",
+ "builtAt": "2026-11-29T22:34:53.686Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 법관대표회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오늘 전국법관대표회의…'조희대 탄핵' 분수령",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-11-29T22:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980393?sid=102"
-    },
-    {
-     "title": "조희대 탄핵 추진에 법관들 공동 입장 내나",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T22:18:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261130500016"
-    },
-    {
-     "title": "조희대 탄핵 놓고 심상찮은 분위기…오늘 전국법관대표회의 개최",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T22:18:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178841"
-    }
-   ]
-  },
-  {
    "keyword": "젠슨 황 의회 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-11-29T21:01:00.000Z",
+   "articles90": 33,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-11-29T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨황 증언 벼르는 美의회 대중 매파…여야, 청문회 앞두고 협공",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730072?sid=104"
+     "title": "이번 주 '젠슨 황 청문회'…'칩 밀반입·CEO 복귀' 쟁점",
+     "press": "newstomato.com",
+     "publishedAt": "2026-11-29T22:32:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322296&inflow=N"
     },
     {
-     "title": "젠슨 황, 미 의회 청문회 잇따라 출석...여야, 국가안보 의혹 집중 추궁...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-11-29T22:18:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73731"
+     "title": "“젠슨황 신뢰 못해”…美의회 대중 강경파, 고강도 추궁 예고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417265?sid=101"
     },
     {
-     "title": "\"젠슨황, 신뢰 없어\"...청문회 앞두고 벼르는 美의회 매파",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-29T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274372?sid=104"
+     "title": "\"황, 답해야 할 질문 많다\" 젠슨황 벼르는 美의회…여야 초당적 움직임",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215016?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 법관대표회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 26,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-11-29T21:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[이슈 직썰] 조희대 대법원장 탄핵소추 정면충돌…전국법관대표회의 오...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-29T22:32:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155062"
+    },
+    {
+     "title": "전국 법관대표들 오늘 집결…조희대 탄핵 중단 촉구안 나올까",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-29T22:30:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244556"
+    },
+    {
+     "title": "오늘 전국법관대표회의…조희대 탄핵 입장 여부 촉각",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-29T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369084?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "스페인 총선 보수 극우 과반",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 11,
+   "press": 20,
+   "firstArticleAt": "2026-11-29T21:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스페인 8년 만에 정권교체 확실시‥보수 야당·극우당 과반 달성",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538853?sid=104"
+    },
+    {
+     "title": "스페인 총선 보수 승리 유력…내년 유럽 '극우 돌풍' 신호탄 되나",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448042?sid=104"
+    },
+    {
+     "title": "스페인 8년 만에 정권교체 확실시…보수 야당·극우당 과반 달성",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303485?sid=104"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
+   "articles90": 12,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T21:01:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-29T21:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[서학개미 레이더] 엔비디아(NVDA) 주가 31% 폭등…머스크가 반긴 황의 ...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-11-29T22:28:00.000Z",
+     "link": "http://coinreaders.com/274372"
+    },
     {
      "title": "금·비트코인·엔비디아 다 꺾일 때 홀로 89% 폭등… 월가 뒤집은 '구멍...",
      "press": "pinpointnews.co.kr",
@@ -97,44 +135,70 @@
      "press": "jemin.com",
      "publishedAt": "2026-11-29T22:22:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=848916"
-    },
-    {
-     "title": "트럼프·밴스, 약 11개월 만 골프 회동…엔비디아 청문회 대비?",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352122?sid=104"
     }
    ]
   },
   {
-   "keyword": "스페인 보수 극우 연합 과반",
+   "keyword": "승리",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T21:14:00.000Z",
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T21:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인 8년 만에 정권교체 확실시…보수 야당·극우당 과반 달성",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016470092?sid=104"
+     "title": "'승리 아내'라며 퍼진 만삭 사진…실제 아내가 아니었다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359681?sid=102"
     },
     {
-     "title": "스페인 총선서 보수ㆍ극우 연합 과반⋯총리 패배 인정",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T22:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654393"
+     "title": "스페인 총선 보수 승리 유력…내년 유럽 '극우 돌풍' 신호탄 되나",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448042?sid=104"
     },
     {
-     "title": "스페인 정권교체 눈앞...보수·극우 연합 과반 확보",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439815?sid=104"
+     "title": "승리 아내 얼굴 공개? 온라인 떠돈 만삭 사진, 실제 인물과 무관",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005448041"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수 임지호 묘소 추모",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜수, 방랑식객 故임지호 묘소 찾았다…여전한 그리움",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T22:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009316589"
+    },
+    {
+     "title": "김혜수, 방랑식객 임지호 묘소 찾아 추모…여전한 그리움",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T22:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192529"
+    },
+    {
+     "title": "‘밥정’ 상영관까지 빌렸다던 김혜수, 말없이 올린 故임지호 묘소 사진...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T22:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001148675"
     }
    ]
   },
@@ -144,12 +208,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T21:04:00.000Z",
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'북핵 3종' 공개한 김정은, 이번엔 G20 앞두고 방중 임박설...의도는?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T22:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439817?sid=104"
+    },
     {
      "title": "\"김정은, 중국 내 여러 도시 방문 검토\"…김주애 이번에도 동행하나?",
      "press": "mbn.co.kr",
@@ -161,45 +231,6 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-11-29T22:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980388?sid=100"
-    },
-    {
-     "title": "[뉴스분석] 김정은 방중 임박 징후 구체화...북·중 정상 무슨 대화 나눌...",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000026"
-    }
-   ]
-  },
-  {
-   "keyword": "승리",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T21:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스페인 보수 국민당 총선 승리 선언·진보 산체스 패배 인정…트럼프 \"...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316583?sid=104"
-    },
-    {
-     "title": "'티아고 멀티골' 전북, '김현석 감독 홈 고별전' 울산에 2-1 승리...현대...",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/472/0000042674"
-    },
-    {
-     "title": "\"스페인 총선, 보수 국민당 승리 전망…극우 복스와 연정 불가피\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-29T21:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395063?sid=104"
     }
    ]
   },
@@ -209,10 +240,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 3,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T21:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,46 +268,14 @@
    ]
   },
   {
-   "keyword": "김혜수 임지호 묘소 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T21:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘밥정’ 상영관까지 빌렸다던 김혜수, 말없이 올린 故임지호 묘소 사진...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T22:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001148675"
-    },
-    {
-     "title": "김혜수, 故임지호 5년째 추모",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T21:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300014"
-    },
-    {
-     "title": "김혜수, '방랑식객' 故 임지호 묘소 찾아 변함없는 추모",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014352113"
-    }
-   ]
-  },
-  {
    "keyword": "투수",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T21:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T21:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,10 +302,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2050,
-  "matched": 994,
-  "avgLeadMin": 750,
+  "flagged": 2049,
+  "matched": 995,
+  "avgLeadMin": 752,
   "recent": [
+   {
+    "keyword": "금리인상",
+    "hitKeyword": "주담대 금리 인상 영끌족",
+    "hitAt": "2026-11-30T07:30:00+09:00",
+    "leadMin": 4197
+   },
+   {
+    "keyword": "보현 결혼 발표",
+    "hitKeyword": "마크 결혼 발표",
+    "hitAt": "2026-11-30T07:30:00+09:00",
+    "leadMin": 3614
+   },
+   {
+    "keyword": "스마트 안경",
+    "hitKeyword": "스마트안경 커닝 미국",
+    "hitAt": "2026-11-30T07:30:00+09:00",
+    "leadMin": 55
+   },
    {
     "keyword": "경찰",
     "hitKeyword": "맨유 훈련장 경찰 출동",
@@ -348,24 +365,6 @@
     "hitKeyword": "압록강 가림막 설치 철거",
     "hitAt": "2026-11-30T06:00:00+09:00",
     "leadMin": 729
-   },
-   {
-    "keyword": "해외 의약품 밀반입 적발",
-    "hitKeyword": "엔비디아 칩 중국 밀반입",
-    "hitAt": "2026-11-30T00:00:00+09:00",
-    "leadMin": 5035
-   },
-   {
-    "keyword": "연금",
-    "hitKeyword": "국민연금 202조 손실",
-    "hitAt": "2026-11-29T23:30:00+09:00",
-    "leadMin": 812
-   },
-   {
-    "keyword": "문무",
-    "hitKeyword": "문무 김강우 고뇌",
-    "hitAt": "2026-11-29T23:00:00+09:00",
-    "leadMin": 1516
    }
   ]
  }
