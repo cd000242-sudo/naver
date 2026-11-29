@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T03:28:31.570Z",
+ "builtAt": "2026-11-29T03:38:34.250Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,155 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "인천 어선 충돌 사고",
+   "keyword": "반도체 초과 소득 576조",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 0,
-   "press": 36,
-   "firstArticleAt": "2026-11-29T01:59:00.000Z",
+   "articles90": 26,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611148?sid=101"
+    },
+    {
+     "title": "‘반도체 초과이익’ 어디로?...“77%가 금융자산, 민간 소비론 1%만”",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-29T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012315?sid=101"
+    },
+    {
+     "title": "“반도체發 초과 부가가치 576조… 기업 57%·정부 31%·가계 7% 귀속”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208005?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "시총 미달 상폐 기준 완화",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'시총 미달해도 상폐 면한다' 일정 이익 충족 등 거래소 퇴출기준 완화",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-11-29T03:28:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191570"
+    },
+    {
+     "title": "일정 이익 충족하면 시총 미달해도 상폐 면한다…퇴출 기준 완화 [종합...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359417?sid=101"
+    },
+    {
+     "title": "[속보] 상폐 제도 손질…시총 미달해도 이익 내면 퇴출 면한다",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556522?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "진옥동 대통령표창 수상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "진옥동 신한금융 회장, '사회연대경제 발전 기여' 대통령 표창",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T03:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968357?sid=101"
+    },
+    {
+     "title": "신한금융 진옥동, 사회연대경제 공로 대통령표창",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-11-29T03:32:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316495"
+    },
+    {
+     "title": "진옥동 신한금융 회장, 대통령표창 수상…\"봉사하면 다시 나로 돌아가\"",
+     "press": "todayeconomic.com",
+     "publishedAt": "2026-11-29T03:32:00.000Z",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33039"
+    }
+   ]
+  },
+  {
+   "keyword": "중소기업 경기전망 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중기 경기전망 3개월째 하락…12월 지수 79.8",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-29T03:04:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042439"
+    },
+    {
+     "title": "한파 몰아치는 中企…경기전망 3개월 연속 후퇴",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417052?sid=101"
+    },
+    {
+     "title": "12월 중소기업 경기전망지수 79.8...전월 대비 1.7p 하락, 체감경기 위축",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T03:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129112326419"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 어선 충돌 실종 발생",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T02:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대치동 아파트 불, 노부부 사망...인천 선박 충돌",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439597?sid=102"
+    },
     {
      "title": "인천 대초지도 해상 선박 충돌…수색 작업",
      "press": "news.kbs.co.kr",
@@ -29,16 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012303295?sid=102"
     },
     {
-     "title": "인천 대초지도 해상서 선박 충돌‥선원 1명 실종",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538733?sid=102"
-    },
-    {
-     "title": "인천해역서 선박 충돌…한 총리 \"인명구조 최우선\" 긴급지시",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000522972?sid=102"
+     "title": "인천해역 선박 충돌사고로 1명 실종…韓총리 \"인명구조 최우선\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T02:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904819"
     }
    ]
   },
@@ -48,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
@@ -75,49 +204,23 @@
    ]
   },
   {
-   "keyword": "고속도로 만취 역주행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T02:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새벽 2시 불법 유턴하더니…만취 SUV, 고속도로 역주행 7.2㎞ [사건수첩...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004178946?sid=102"
-    },
-    {
-     "title": "만취 상태로 고속도로 7㎞ 역주행한 20대 남성 검거",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
-    },
-    {
-     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T02:50:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261129500301"
-    }
-   ]
-  },
-  {
    "keyword": "휴대전화 공범 수사",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-11-29T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 경찰, '리트 만점' 故이진우 휴대전화 확보…AI 사용 여부 조사",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274333?sid=102"
+    },
     {
      "title": "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
      "press": "slist.kr",
@@ -129,12 +232,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-11-29T03:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005359416?sid=102"
-    },
-    {
-     "title": "경찰, '리트 만점자' 故이진우 휴대전화 확보…공범 여부 추적",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351402?sid=102"
     }
    ]
   },
@@ -143,30 +240,95 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
+   "articles90": 17,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-11-29T01:59:00.000Z",
+   "firstArticleAt": "2026-11-29T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의서 의결하자...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351417?sid=100"
+    },
+    {
+     "title": "혁신당 \"진보 5당 조희대 탄핵추진단 구성…12월3일 의결해야\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-11-29T03:32:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322229&inflow=N"
+    },
     {
      "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\"",
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T03:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006417066?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "SSG 이와시타 영입",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T02:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이름값보다 기량...SSG 랜더스, 새 아시아쿼터 투수 이와시타 다이키 영...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T03:14:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544070"
     },
     {
-     "title": "혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의 의결을\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315901?sid=100"
+     "title": "SSG, 일본 독립리그 2관왕 이와시타 영입…새 시즌 허리 강화",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-29T02:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848813"
     },
     {
-     "title": "혁신당 “조희대 탄핵안 ‘2일 국회 보고’·‘3일 의결’해야…마지노...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687249?sid=100"
+     "title": "'日 독립리그 MVP, SSG 온다' 최고 153km 우완 이와시타, 15만 달러 계약",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T02:49:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004214906"
+    }
+   ]
+  },
+  {
+   "keyword": "mls",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T02:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'돌아온' 손흥민, 371일 만에 멀티골...LAFC 4-1 勝, MLS컵 '기사회생'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T03:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/629/0000556525"
+    },
+    {
+     "title": "'손흥민 멀티골' LAFC, 1R 2차전 4-1 승리...최종 3차전 간다[MLS PO]",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-11-29T03:36:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944399"
+    },
+    {
+     "title": "[MLS 리뷰] '누가 나보고 못한대?' 손흥민 대폭발! 2골 맹활약으로 4-1 승...",
+     "press": null,
+     "publishedAt": "2026-11-29T03:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144048"
     }
    ]
   },
@@ -175,10 +337,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T02:08:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,44 +365,56 @@
    ]
   },
   {
-   "keyword": "mls",
+   "keyword": "dl그룹",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T02:02:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "MLS St Louis LAFC Soccer",
-     "press": null,
-     "publishedAt": "2026-11-29T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007252414?sid=104"
+     "title": "DL그룹, 심야 직원 소집에 '주주가치 제고' 해명…오너의 경영 책임은",
+     "press": "ppss.kr",
+     "publishedAt": "2026-11-29T03:19:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323646"
     },
     {
-     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
+     "title": "이해욱 DL그룹 회장 '한밤 직원호출' 갑질 논란… 무슨 일?",
+     "press": "the-biz.co.kr",
+     "publishedAt": "2026-11-29T02:28:00.000Z",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732352"
     },
     {
-     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
+     "title": "이해욱 DL그룹 회장 '심야 집합'…10년 반성·청문회 다짐 무색",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-11-29T02:12:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303805"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2067,
-  "matched": 1011,
-  "avgLeadMin": 698,
+  "flagged": 2071,
+  "matched": 1010,
+  "avgLeadMin": 696,
   "recent": [
+   {
+    "keyword": "재혼 황후 이세영의 여러 이야기",
+    "hitKeyword": "재혼황후 이세영",
+    "hitAt": "2026-11-29T12:30:00+09:00",
+    "leadMin": 4194
+   },
+   {
+    "keyword": "박세미 필러 부작용",
+    "hitKeyword": "박세미 성형 고백",
+    "hitAt": "2026-11-29T12:30:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "투수 박동규 영입",
     "hitKeyword": "메츠 다저스 투수 영입",
@@ -288,18 +462,6 @@
     "hitKeyword": "DL이앤씨 야간 호출",
     "hitAt": "2026-11-29T11:00:00+09:00",
     "leadMin": 1138
-   },
-   {
-    "keyword": "최민정 4대회 금메달",
-    "hitKeyword": "신지아 그랑프리 금메달",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 736
-   },
-   {
-    "keyword": "최민정 4대회 금메달!",
-    "hitKeyword": "신지아 그랑프리 금메달",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 686
    }
   ]
  }
