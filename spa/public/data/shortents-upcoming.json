@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T08:40:26.867Z",
+ "builtAt": "2026-11-29T08:50:30.361Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "이 대통령 부동산 하락",
+   "keyword": "이재명 대통령 출입기자단과 산행",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 45,
-   "recent20": 12,
-   "press": 40,
-   "firstArticleAt": "2026-11-29T07:31:00.000Z",
+   "articles90": 78,
+   "recent20": 22,
+   "press": 43,
+   "firstArticleAt": "2026-11-29T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 “핵심지 부동산 놀랄 정도로 하락”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-11-29T08:38:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261129023286253"
+     "title": "이재명 대통령 \"김정은 방중 가능성 있지만 미확정…전작권 조기 환수 ...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631715"
     },
     {
-     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-11-29T08:38:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042522"
+     "title": "‘난 백돌이’ 고백에 등산화 밑창 해프닝까지…李대통령의 북악산 간담...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730003?sid=100"
     },
     {
-     "title": "李대통령 “현 집값은 폭탄돌리기…급락 땐 정부가 매입”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-29T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061762?sid=100"
+     "title": "李대통령 \"정년 연장, 길게 보면 필요…논의·조정 필요\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T08:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129174307111"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 5,
-   "press": 30,
-   "firstArticleAt": "2026-11-29T07:11:00.000Z",
+   "articles90": 31,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-11-29T07:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한동훈, '기획 제명' 법적 대응 예고…다음 주 무효 소송 제기",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-11-29T08:40:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261129500035"
+    },
     {
      "title": "한동훈, '조작제명 의혹' 법적대응…\"법원에 공정한 판단 구할 것\"",
      "press": "wolyo.co.kr",
@@ -65,58 +71,50 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-11-29T08:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005770573?sid=100"
-    },
-    {
-     "title": "한동훈 “징계 무효소송·가처분 신청”…장동혁에 선전포고",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687321?sid=100"
     }
    ]
   },
   {
    "keyword": "라이온즈 우승 카퍼레이드",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-11-29T07:11:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-11-29T07:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성라이온즈 우승 기념 카퍼레이드, 시민 수만 명 운집해 환호",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556556?sid=102"
+     "title": "“삼성 왕조 부활”…대구 도심 수놓은 프로야구 삼성라이온즈 우승 카...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179004?sid=102"
     },
     {
-     "title": "대구에 활력 더한 삼성 라이온즈…도심 카퍼레이드로 지역민들에 큰 위...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T08:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042980?sid=102"
+     "title": "'기적의 업셋' 삼성, 20년 만에 우승 퍼레이드…그런데 구자욱·원태인...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T08:42:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005646838"
     },
     {
-     "title": "‘12년 만의 우승’ 삼성 라이온즈, 대구 도심서 카퍼레이드",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417150?sid=100"
+     "title": "20년 만에 푸르게 물든 대구...삼성 라이온즈, 대구 도심서 감격의 ‘V9...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-11-29T08:42:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261129029493649"
     }
    ]
   },
   {
    "keyword": "이용철 법무장관, 형사사법체계 안착 최우선",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T07:11:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-11-29T07:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,114 +139,56 @@
    ]
   },
   {
-   "keyword": "왕빈 삼성화재 5연승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T07:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'지난 시즌 6승 꼴찌' 삼성화재, 8경기 만에 6승 거두며 선두 질주",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T08:38:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/469/0000968425"
-    },
-    {
-     "title": "32점 장추안 위에 33점 호키…삼성화재 5연승 선두 질주",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T08:37:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/011/0004687328"
-    },
-    {
-     "title": "왕빈·호키 신들린 하이볼 처리...삼성화재, 라이벌 현캐 꺾고 리그 1위...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T08:23:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/241/0003544105"
-    }
-   ]
-  },
-  {
    "keyword": "인사하는 삼성 선수단",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 5,
+   "press": 10,
    "firstArticleAt": "2026-11-29T07:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성라이온즈 우승 기념 카퍼레이드, 시민 수만 명 운집해 환호",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556556?sid=102"
+     "title": "“삼성 왕조 부활”…대구 도심 수놓은 프로야구 삼성라이온즈 우승 카...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179004?sid=102"
     },
     {
-     "title": "대구에 활력 더한 삼성 라이온즈…도심 카퍼레이드로 지역민들에 큰 위...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T08:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042980?sid=102"
+     "title": "추위도 녹인 ‘V9 함성’… 삼성 라이온즈, 라팍서 팬들과 우승 기쁨 나...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-11-29T08:46:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261129021563538"
     },
     {
-     "title": "'카퍼레이드'와 '블루웨이브' V9 삼성라이온즈…푸른 물결 가득했던 대...",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-11-29T08:07:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/657/0000057977"
+     "title": "20년 만에 푸르게 물든 대구...삼성 라이온즈, 대구 도심서 감격의 ‘V9...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-11-29T08:42:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261129029493649"
     }
    ]
   },
   {
-   "keyword": "건강",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T07:59:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "\"초보 엄마·아기 건강, 찾아가 챙긴다\"…경주시, 맞춤형 돌봄 호응",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T08:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766542"
-    },
-    {
-     "title": "'74세' 박정수, 건강검진 결과에 울컥 \"나 자신에게 화가 나\" ('유퀴즈')",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T08:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470724"
-    },
-    {
-     "title": "이영표, '80세' 히딩크 감독 근황 공개 \"건강 걱정했는데..90세 파티도 가...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T08:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646831"
-    }
-   ]
-  },
-  {
-   "keyword": "압록강 가림막",
+   "keyword": "압록강 가림막 설치",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-11-29T07:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "단둥 호텔예약 중단·철도 가림막…김정은 방중 임박 조짐 곳곳 포착",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770582?sid=100"
+    },
     {
      "title": "단둥 철로에 등장한 가림막…김정은, 내달 초 시진핑 만나나",
      "press": "edaily.co.kr",
@@ -260,12 +200,102 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-11-29T08:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012303322?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이영표, 히딩크 90세 파티",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T07:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이영표, '80세' 히딩크 감독 근황 공개 \"건강 걱정했는데..90세 파티도 가...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T08:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646831"
     },
     {
-     "title": "\"김정은·시진핑, 12월 회담 가능성\"…단둥 호텔 예약 막고 가림막도(종...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351833?sid=104"
+     "title": "'히딩크 팔순잔치 참석' 이영표 \"걱정됐는데 90세 파티도 가능할 듯\" (사...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T08:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085207"
+    },
+    {
+     "title": "이영표, 히딩크 근황 공개 \"팔순잔치…건강 걱정했는데 90세 파티 가능\"...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T08:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410025"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지인 독박 육아 공황",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'13년차 기러기 가족' 엄지인, 독박육아에 공황장애까지..\"숨 안쉬어져\"...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T08:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646839"
+    },
+    {
+     "title": "엄지인, '日 교수♥'와 13년째 기러기…\"독박육아에 공황 와, 숨 안 쉬어...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T08:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470726"
+    },
+    {
+     "title": "엄지인 아나운서 \"한국서 1남 1녀 홀로 키우다 자다가 숨 안 쉬어져\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T08:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766582"
+    }
+   ]
+  },
+  {
+   "keyword": "클라라 허리 부상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T07:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국내 예능 복귀 앞둔 클라라, 허리 부상…휠체어 타고 행사장으로 [왓I...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T08:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544104"
+    },
+    {
+     "title": "클라라, 10년 만의 국내 예능 복귀 앞두고 날벼락…휠체어 신세 \"걸을 수...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T07:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085204"
+    },
+    {
+     "title": "이혼 클라라, 휠체어 타고 등장…10년만 韓 예능 복귀 앞두고 허리 부상",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T07:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192379"
     }
    ]
   },
@@ -275,7 +305,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-29T07:48:00.000Z",
    "exclusive": false,
@@ -300,75 +330,11 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288946"
     }
    ]
-  },
-  {
-   "keyword": "장동혁 대표의 규탄 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T07:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 문경에서 '조희대 탄핵' 맞불…\"국민에 대드는 李 탄핵해야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316376?sid=100"
-    },
-    {
-     "title": "[뉴스1 PICK] '주인 무는 종 탄핵해야' 문경서 목소리 높인 장동혁",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316371?sid=100"
-    },
-    {
-     "title": "장동혁 \"주인 물고 대드는 종 해고해야…방법은 바로 탄핵\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T07:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316369?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지인 독박 육아 공황",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T07:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지인, '日 교수♥'와 13년째 기러기…\"독박육아에 공황 와, 숨 안 쉬어...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T08:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470726"
-    },
-    {
-     "title": "엄지인 아나운서 \"한국서 1남 1녀 홀로 키우다 자다가 숨 안 쉬어져\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T08:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766582"
-    },
-    {
-     "title": "'사당귀' 엄지인 아나운서, 자녀 위한 한옥카페→박물관 투어 준비",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T07:40:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305932"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2070,
+  "flagged": 2073,
   "matched": 1009,
   "avgLeadMin": 763,
   "recent": [
