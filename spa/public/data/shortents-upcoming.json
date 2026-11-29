@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T14:02:12.696Z",
+ "builtAt": "2026-11-29T14:12:16.039Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "군산 도시통합센터 화재",
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-11-29T12:34:00.000Z",
+   "firstArticleAt": "2026-11-29T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "군산 도시통합센터 화재…교통신호·CCTV 작동 장애",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-29T14:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122481?sid=102"
+    },
     {
      "title": "군산 도시통합센터 화재…CCTV·버스정보 오류",
      "press": "yonhapnewstv.co.kr",
@@ -33,44 +39,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T13:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006417210?sid=102"
-    },
-    {
-     "title": "군산 도시통합센터 전산실 화재···CCTV 화면 끊기고, 버스정보시스템...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T13:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485812?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "서인영 예비 남편",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T12:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서인영, 재혼 결심한 이유 있었다…\"♥예비 남편이 날 살려줘, 너무 고...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T13:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085237"
-    },
-    {
-     "title": "'12월 재혼' 서인영 \"예비남편 초혼…왠지 모를 미안함 있다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T13:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523023"
-    },
-    {
-     "title": "'12월 재혼' 서인영, 또 성급했네…\"♥최지훈과 연락 끊으려다 키스 빡...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T13:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129027"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-29T13:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘전 연인 스토킹·폭행 혐의’ 남경필 장남 구속",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T14:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836316?sid=102"
+    },
     {
      "title": "'폭행·스토킹' 주장 엇갈렸지만…남경필 장남 '구속'",
      "press": "news.jtbc.co.kr",
@@ -97,12 +71,38 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-11-29T13:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003704231?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김장훈 전재산 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T13:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'64세 초혼' 김장훈, 결정사서 6천3백만원 전재산 공개…\"매칭 안될 수도...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T13:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786703"
     },
     {
-     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T13:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439742?sid=102"
+     "title": "영탁, 김장훈과 실버영화관·결혼정보회사 체험",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T13:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087848"
+    },
+    {
+     "title": "'미우새' 김장훈, 영탁과 실버영화관→바둑 성지 방문…결혼정보회사 상...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T13:04:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305940"
     }
    ]
   },
@@ -112,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 4,
+   "articles90": 5,
+   "recent20": 2,
    "press": 2,
-   "firstArticleAt": "2026-11-29T12:42:00.000Z",
+   "firstArticleAt": "2026-11-29T13:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,9 +143,15 @@
  "hitRate": {
   "days": 7,
   "flagged": 2051,
-  "matched": 1008,
-  "avgLeadMin": 757,
+  "matched": 1009,
+  "avgLeadMin": 758,
   "recent": [
+   {
+    "keyword": "문무",
+    "hitKeyword": "문무 김강우 고뇌",
+    "hitAt": "2026-11-29T23:00:00+09:00",
+    "leadMin": 1516
+   },
    {
     "keyword": "증안펀드 10조 납입 결정",
     "hitKeyword": "증시안정펀드 10조 납입",
@@ -199,12 +205,6 @@
     "hitKeyword": "재혼 황후 K로판 시대",
     "hitAt": "2026-11-29T21:30:00+09:00",
     "leadMin": 2240
-   },
-   {
-    "keyword": "신민아, 재혼 황후 이야기",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 2220
    }
   ]
  }
