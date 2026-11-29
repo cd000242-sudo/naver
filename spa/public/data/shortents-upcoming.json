@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T02:58:22.880Z",
+ "builtAt": "2026-11-29T03:08:25.956Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "인천 어선 충돌 사고",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 70,
-   "recent20": 11,
-   "press": 49,
-   "firstArticleAt": "2026-11-29T01:30:00.000Z",
+   "articles90": 65,
+   "recent20": 7,
+   "press": 46,
+   "firstArticleAt": "2026-11-29T01:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천해역서 선박 충돌…한 총리 \"인명구조 최우선\" 긴급지시",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000522972?sid=102"
+    },
     {
      "title": "인천 옹진군 해상서 예인선과 어선 충돌해 1명 실종…해경, 수색에 주력",
      "press": "kyeongin.com",
@@ -33,91 +39,27 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-11-29T02:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004214909?sid=100"
-    },
-    {
-     "title": "韓총리, 인천 선박 충돌사고에 \"인명 구조 최우선\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546479?sid=101"
     }
    ]
   },
   {
-   "keyword": "KT 소상공인 AI 마케팅 소마AI 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-11-29T01:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시…매출리포트 개편",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T02:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904829"
-    },
-    {
-     "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시…매출분석도 업그레이드",
-     "press": "livebiz.today",
-     "publishedAt": "2026-11-29T02:24:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207026"
-    },
-    {
-     "title": "KT, 소상공인 경영 지원 강화… AI 마케팅 서비스 '소마AI' 정식 출시",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-11-29T02:22:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159565"
-    }
-   ]
-  },
-  {
-   "keyword": "SSG 이와시타 영입",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T01:29:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SSG, 일본 독립리그 2관왕 이와시타 영입…새 시즌 허리 강화",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-29T02:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848813"
-    },
-    {
-     "title": "'日 독립리그 MVP, SSG 온다' 최고 153km 우완 이와시타, 15만 달러 계약",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-29T02:49:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/079/0004214906"
-    },
-    {
-     "title": "SSG, 日 독립리그 'MVP' 이와시타 영입 … 총액 2억",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-29T02:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950055.html"
-    }
-   ]
-  },
-  {
-   "keyword": "LG전자, 멕시코 대학 체험공간",
+   "keyword": "LG전자, 멕시코 대학에 체험공간",
    "sources": [
     "nate"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-11-29T01:34:00.000Z",
+   "firstArticleAt": "2026-11-29T01:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-11-29T03:00:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
+    },
     {
      "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
      "press": "econovill.com",
@@ -129,44 +71,6 @@
      "press": "sidae.com",
      "publishedAt": "2026-11-29T02:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166011?sid=101"
-    },
-    {
-     "title": "LG전자, 멕시코에 해외 첫 '어나더 캠퍼스' 개관…대학생 일상 파고든다",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849180?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "고속도로 만취 역주행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T01:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "만취 상태로 고속도로 7㎞ 역주행한 20대 남성 검거",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
-    },
-    {
-     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T02:50:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261129500301"
-    },
-    {
-     "title": "만취 상태로 고속도로 7.2㎞ 역주행한 20대 운전자 검거",
-     "press": "donga.com",
-     "publishedAt": "2026-11-29T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
     }
    ]
   },
@@ -176,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 4,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
@@ -203,34 +107,66 @@
    ]
   },
   {
-   "keyword": "캘리포니아 테스트 거리 돌파",
+   "keyword": "고속도로 만취 역주행",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T01:34:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T01:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차그룹, 美 모하비 사막서 3540만km 주행시험…지구 883바퀴 거리",
-     "press": "seoultimes.news",
+     "title": "만취 상태로 고속도로 7㎞ 역주행한 20대 남성 검거",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
+    },
+    {
+     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-11-29T02:50:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261129500301"
+    },
+    {
+     "title": "만취 상태로 고속도로 7.2㎞ 역주행한 20대 운전자 검거",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조국혁신당 조희대 대법원장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T01:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의 의결을\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315901?sid=100"
+    },
+    {
+     "title": "혁신당 “조희대 탄핵안 ‘2일 국회 보고’·‘3일 의결’해야…마지노...",
+     "press": "sedaily.com",
      "publishedAt": "2026-11-29T02:48:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000102842"
+     "link": "https://n.news.naver.com/mnews/article/011/0004687249?sid=100"
     },
     {
-     "title": "현대차, 미국 품질 테스트 3540만km 돌파…지구 883바퀴 돌았다",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-11-29T02:20:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315367"
-    },
-    {
-     "title": "현대차그룹 美사막서 주행시험 지구 883바퀴 돌았다..3540만㎞ 돌파",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447842?sid=101"
+     "title": "혁신당 \"개혁진보 5당 조희대 탄핵추진단 구성…3일 본회의 의결을\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315862?sid=100"
     }
    ]
   },
@@ -249,8 +185,8 @@
     {
      "title": "MLS St Louis LAFC Soccer",
      "press": null,
-     "publishedAt": "2026-11-29T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007252413?sid=104"
+     "publishedAt": "2026-11-29T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007252414?sid=104"
     },
     {
      "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
@@ -265,14 +201,76 @@
      "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
     }
    ]
+  },
+  {
+   "keyword": "박세미 필러 부작용",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박세미, '턱 필러' 시술한지 7년 지났는데 '부작용' 충격..\"턱 부어올라...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T02:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646719"
+    },
+    {
+     "title": "박세미, 깜짝 '성형 고백'… \"10년 전 턱 끝 필러\"→\"음주 뒤 갑자기 부...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T02:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001409984"
+    },
+    {
+     "title": "박세미, 필러 맞고 7년 뒤 날벼락..\"얼굴 갑자기 퉁퉁 부어\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T01:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470599"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2071,
-  "matched": 1013,
-  "avgLeadMin": 700,
+  "matched": 1015,
+  "avgLeadMin": 701,
   "recent": [
+   {
+    "keyword": "투수 박동규 영입",
+    "hitKeyword": "메츠 다저스 투수 영입",
+    "hitAt": "2026-11-29T12:00:00+09:00",
+    "leadMin": 2675
+   },
+   {
+    "keyword": "의사",
+    "hitKeyword": "폐암 놓친 의사 배상",
+    "hitAt": "2026-11-29T12:00:00+09:00",
+    "leadMin": 1489
+   },
+   {
+    "keyword": "박민재 사망 2주기",
+    "hitKeyword": "박민재 심정지 사망",
+    "hitAt": "2026-11-29T12:00:00+09:00",
+    "leadMin": 122
+   },
+   {
+    "keyword": "SSG 이와시타 영입",
+    "hitKeyword": "SSG 이와시타 영입",
+    "hitAt": "2026-11-29T12:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "이강인, 73일 만에 3호골!",
+    "hitKeyword": "이강인 대폭발",
+    "hitAt": "2026-11-29T12:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "박채은·양호준 금메달",
     "hitKeyword": "신지아 그랑프리 금메달",
@@ -302,36 +300,6 @@
     "hitKeyword": "신지아 그랑프리 금메달",
     "hitAt": "2026-11-29T11:00:00+09:00",
     "leadMin": 686
-   },
-   {
-    "keyword": "최민정, 월드투어 1000M 4연속 금메달",
-    "hitKeyword": "신지아 그랑프리 금메달",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 635
-   },
-   {
-    "keyword": "전국 아침 영하권 추위",
-    "hitKeyword": "전국 반짝 추위 강풍",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 263
-   },
-   {
-    "keyword": "장나라 통쾌한 역습 성공!",
-    "hitKeyword": "굿파트너2 장나라",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 133
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 장나라",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "신지아 시니어 그랑프리",
-    "hitKeyword": "신지아 그랑프리 금메달",
-    "hitAt": "2026-11-29T11:00:00+09:00",
-    "leadMin": 82
    }
   ]
  }
