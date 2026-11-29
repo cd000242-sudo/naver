@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T00:26:37.683Z",
+  "generatedAt": "2026-11-29T03:25:33.803Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -217,76 +217,6 @@
           "views": 65,
           "answers": 1,
           "askedAt": "2026.11.15"
-        }
-      ]
-    },
-    {
-      "id": "dba8de785792f098",
-      "urls": [
-        "https://piwpiw.tistory.com/entry/%EC%A2%85%EB%B6%80%EC%84%B8-12%EC%9B%94-115%EC%9D%BC-%EB%82%A9%EB%B6%80-250%EB%A7%8C-%EC%9B%90-%EB%84%98%EC%9C%BC%EB%A9%B4-6%EA%B0%9C%EC%9B%94-%EB%B6%84%EB%82%A9",
-        "https://financialfragrance.com/%ec%a2%85%eb%b6%80%ec%84%b8-%ec%b9%b4%eb%93%9c-%eb%82%a9%eb%b6%80-%ec%88%98%ec%88%98%eb%a3%8c-%ec%8b%a0%ec%9a%a9%ec%b9%b4%eb%93%9c-%ec%b2%b4%ed%81%ac%ec%b9%b4%eb%93%9c-%ea%b3%84%ec%a2%8c%ec%9d%b4/",
-        "https://moneynotediary.tistory.com/55",
-        "https://droom.tistory.com/entry/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8-%EB%82%A9%EB%B6%80-%EA%B8%B0%EA%B0%84%EA%B3%BC-%EB%B0%A9%EB%B2%95-%EB%B6%84%EB%82%A9-%EA%B0%80%EB%8A%A5%ED%95%9C-%EA%B8%B0%EC%A4%80-%EC%A0%95%EB%A6%AC-2026",
-        "https://ire-estate.com/%ec%a2%85%eb%b6%80%ec%84%b8-%ec%b9%b4%eb%93%9c-%eb%82%a9%eb%b6%80-%ec%88%98%ec%88%98%eb%a3%8c-%eb%82%b4%ea%b3%a0-%ea%b2%b0%ec%a0%9c%ed%95%b4%eb%8f%84-%ec%9c%a0%eb%a6%ac%ed%95%a0%ea%b9%8c/"
-      ],
-      "guide": {
-        "direction": "'종부세 납부유예가 가능할까요'(고령자 부모님)와 '고지세액이 많아 보일 때' 질문은 250만원 분납 기준 말고도 유예 자격·이의신청 절차를 몰라서 나온다. 고수 블로그들은 카드납부 수수료·분납 기준 비교에 머물러 '유예 신청 요건'과 '유예 중 매도·사망 시 처리'는 비워뒀다. 이 글은 납부기간·분납 기준·유예 자격·신청 순서를 조건표로 정리해 검색자가 자신의 상황에 맞는 선택을 바로 끝내게 한다.",
-        "searchTargets": [
-          "종부세 납부기간",
-          "종부세 납부유예",
-          "종부세 납부기한",
-          "종부세 납부 고지서"
-        ],
-        "mustInclude": [
-          "납부기간 12월 1~15일",
-          "분납 기준 250만원 초과, 분납 기한 6개월",
-          "납부유예 요건(1세대1주택·고령자·공적연금 소득 등) (확인 필요: 국세청/종합부동산세법 제20조의2)",
-          "유예 중 주택 매도·사망 시 유예 종료 및 납부 시점 (확인 필요: 국세청 공지)",
-          "고지세액 이의신청 절차·기한 (확인 필요: 국세기본법 제45조의2)"
-        ],
-        "mustAvoid": [
-          "종합소득세 신고와 종부세 납부를 같은 절차처럼 혼동하지 않기",
-          "재산세 납부기간과 종부세 납부기간을 혼동하지 않기",
-          "일반 납세자도 유예 대상인 것처럼 과장하지 않기(고령자·1주택자 등 요건 한정)"
-        ],
-        "checkBefore": [
-          "올해 종부세 고지서 발송·납부기한이 12/1~15인지 국세청 공지로 확인",
-          "분납 기준 250만원, 유예 요건이 올해도 동일한지 국세청/세무서 공지 재확인"
-        ],
-        "solves": [
-          "종부세 납부유예가 가능할까요(고령자 부모님) → 1세대1주택·고령자 요건과 신청 방법 정리",
-          "고지세액이 많아 보일 때 직접 이의할 수 있나 → 국세기본법 이의신청 절차·기한 정리",
-          "납부유예 중 집을 팔거나 사망하면 어떻게 되나 → 유예 종료 시점과 납부 처리 정리"
-        ],
-        "actionTitles": [
-          "종부세 납부유예 신청 조건, 고령자·1주택자 확인하기",
-          "종부세 납부기한 놓쳤을 때 분납·유예 신청 순서 정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "임대사업자가 종합소득세 신고시 납부한 종....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40305&docId=493509142&answerNo=6&qb=7KKF67aA7IS464Kp67aA",
-          "views": 317,
-          "answers": 6,
-          "askedAt": "2026.11.12"
-        },
-        {
-          "title": "종부세 납부유예가 가능할까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40305&docId=494593588&answerNo=1&qb=7KKF67aA7IS464Kp67aA",
-          "views": 221,
-          "answers": 5,
-          "askedAt": "2026.08.04"
-        },
-        {
-          "title": "종합부동산세 고지세액이 많아 보일 때, 직접....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40309&docId=495916870&answerNo=1&qb=7KKF67aA7IS464Kp67aA",
-          "views": 52,
-          "answers": 1,
-          "askedAt": "2026.11.11"
         }
       ]
     },
@@ -2142,65 +2072,6 @@
       "provider": "claude"
     },
     {
-      "id": "de8c8612b20ec6b7",
-      "urls": [
-        "https://recreation.comingmoney.com/entry/%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84-%ED%98%90%EC%9D%98-%EC%A1%B0%EC%82%AC-%EA%B3%A0%EA%B2%BD%ED%91%9C-%EA%B2%BD%EC%B0%B0-%EC%B6%9C%EC%84%9D-%EC%82%AC%EA%B3%A0-%EB%B0%A9%EC%86%A1-%ED%8E%B8%EC%A7%91",
-        "https://insuranceplant.tistory.com/639"
-      ],
-      "guide": {
-        "direction": "검색자는 고경표 사고 소식을 보고 면허취소 수준 음주 혐의가 어떤 절차로 이어지는지 궁금해하면서, 동시에 자신이 음주운전 사고를 내면 보험처리가 어디까지 되는지 함께 궁금해한다. 고수 제목은 사고 소식만 다루고 보험 사고부담금 한도를 수치로 안 보여준다. 이 글은 경찰 조사 절차 구분과 음주운전 사고 시 사고부담금 한도표를 함께 정리해 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "사고 개요: 11월 14일 마포구 청소차 충돌(확인 필요: 원문 기사)",
-          "음주운전 사고 시 보험사 사고부담금 대인·대물 한도(확인 필요: 보험사 공시자료)",
-          "음주운전 혐의와 살인미수 혐의 적용 기준의 차이 설명",
-          "경찰 조사 절차: 음주측정부터 송치까지 단계"
-        ],
-        "mustAvoid": [
-          "살인미수 적용 여부를 수사 중인 사안인데도 단정적으로 예단",
-          "피해 직원·가족의 사생활을 추측해서 서술",
-          "비슷한 다른 연예인 음주운전 사건과 혼동해서 서술"
-        ],
-        "checkBefore": [
-          "경찰·소속사의 공식 입장과 혐의 내용(조사 진행 상황)",
-          "보험사 사고부담금 기준(금융감독원 또는 보험사 공시자료)"
-        ],
-        "solves": [
-          "'고경표 몇 년 동안 못 나오나요?' → 음주운전 혐의의 법적 절차·처분 단계를 구분해 설명",
-          "'음주운전 사고 나면 보험처리 내 부담은?' → 사고부담금 한도와 보험 처리 범위 정리"
-        ],
-        "actionTitles": [
-          "고경표 음주운전 혐의 조사 절차, 처분 단계 확인"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "고경표 예비살인인 음주운전 면허취소 수준 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110302&docId=495951390&answerNo=11&qb=7J2M7KO87Jq07KCEIO2YkOydmCDsobDsgqwg6rOg6rK97ZGcIOqyveywsA==",
-          "views": 544,
-          "answers": 11,
-          "askedAt": "2026.11.23"
-        },
-        {
-          "title": "고경표 몇년동안 못 나오겠죠?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=495962291&answerNo=7&qb=7J2M7KO87Jq07KCEIO2YkOydmCDsobDsgqwg6rOg6rK97ZGcIOqyveywsA==",
-          "views": 224,
-          "answers": 9,
-          "askedAt": "2026.11.16"
-        },
-        {
-          "title": "고경표 살인미수인 음주운전 면허취소 수준 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110302&docId=495952614&answerNo=4&qb=7J2M7KO87Jq07KCEIO2YkOydmCDsobDsgqwg6rOg6rK97ZGcIOqyveywsA==",
-          "views": 350,
-          "answers": 8,
-          "askedAt": "2026.11.14"
-        }
-      ]
-    },
-    {
       "id": "84a480ac6b83e493",
       "urls": [
         "https://cogone.tistory.com/901",
@@ -2258,40 +2129,6 @@
           "askedAt": "2026.09.14"
         }
       ]
-    },
-    {
-      "id": "8c6fb0c8cfe19866",
-      "urls": [
-        "https://axles.kr/entry/%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%EB%9E%80-%EC%A6%9D%EA%B6%8C%EC%8B%9C%EC%9E%A5%EC%95%88%EC%A0%95%ED%8E%80%EB%93%9C-%EA%B0%80%EB%8F%99-%EC%A4%80%EB%B9%84-%ED%88%AC%EC%9E%85-%EC%8B%9C%EA%B8%B0-%ED%9A%A8%EA%B3%BC",
-        "https://muramara.com/entry/%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C-18%EB%85%84-%EB%A7%8C%EC%97%90-%EC%9E%AC%EA%B0%80%EB%8F%99-%EC%A4%80%EB%B9%84-10%EC%A1%B0%EC%9B%90-%ED%88%AC%EC%9E%85-%EC%A1%B0%EA%B1%B4"
-      ],
-      "guide": {
-        "direction": "검색자는 '가동 준비'라는 뉴스 표현만 보고 실제로 언제 자금이 들어오는지, 내 보유 종목에 영향이 있는지를 몰라 막혀 있다. 고수 글은 10조원 투입 조건까지 짚었지만 과거 가동 사례와 비교한 실제 효과·집행 시점은 비워뒀다. 2008년·2020년 과거 가동 사례와 이번 10조원 규모·조건을 비교표로 정리해 '가동 준비'와 '가동 집행'의 차이를 기준으로 판단하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "과거 가동 사례(2008년 글로벌금융위기, 2020년 코로나19) 투입 시점·규모 비교",
-          "이번 10조원 규모와 가동 조건 (확인 필요: 금융위원회 발표)",
-          "'가동 준비'와 '가동 집행'의 차이(자금이 실제로 시장에 들어오는 시점)",
-          "18년 만 재가동이 의미하는 시간차(2008년 이후 처음)"
-        ],
-        "mustAvoid": [],
-        "checkBefore": [
-          "금융위원회·금융감독원 공식 발표에서 가동 조건과 10조원 규모 확정 여부",
-          "과거 가동 시점의 실제 집행 규모(공식 자료로 재확인)"
-        ],
-        "solves": [
-          "증안펀드가 언제 실제로 들어오는지 궁금함 → '가동 준비'와 '가동 집행' 차이로 시점 판단 기준 제공",
-          "10조원이 얼마나 효과 있는지 궁금함 → 과거 가동 사례 대비 규모·효과 비교표 제공"
-        ],
-        "actionTitles": [
-          "증안펀드란? 가동 조건과 투입 시점 바로 확인",
-          "증권시장안정펀드 10조원 효과 과거 사례 비교",
-          "증안펀드 18년 만 재가동, 언제 들어오나 확인하기"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
     },
     {
       "id": "b41415207e55093e",
@@ -2430,76 +2267,6 @@
       ]
     },
     {
-      "id": "695a62155bf883e2",
-      "urls": [
-        "https://spylab.tistory.com/837",
-        "https://happy-life88.tistory.com/1146",
-        "https://happy-life88.tistory.com/1145",
-        "https://happy-life88.tistory.com/1144"
-      ],
-      "guide": {
-        "direction": "KODEX 레버리지가 지수보다 왜 덜 오르는지, 팔 때 세금이 얼마나 나오는지 몰라 매수를 망설이는 사람이 많다. 고수 블로그들은 급락 수치만 강조했지 매수 전 계산해야 할 항목은 구체적으로 안 보여줬다. 복리효과·추적오차·배당소득세 계산 예시와 체크리스트로 매수 전 판단을 이 글에서 끝내게 한다.",
-        "searchTargets": [
-          "kodex 레버리지 세금",
-          "kodex 레버리지 뜻",
-          "kodex 레버리지 isa",
-          "kodex 레버리지 배당금"
-        ],
-        "mustInclude": [
-          "매매차익과 과표증분 중 작은 금액에 15.4% 배당소득세를 적용하는 방식",
-          "코스피200 1년 +34%인데 KODEX 레버리지는 +19%인 이유(복리효과·추적오차)",
-          "ISA 계좌에 KODEX 레버리지 편입 가능 여부(확인 필요: 운용사 공시)",
-          "KODEX 레버리지 배당금 지급 여부와 주기(확인 필요: KODEX 공시)",
-          "배우자에게 증여 후 매도 시 발생하는 세금 처리 방식"
-        ],
-        "mustAvoid": [
-          "'지금 사라'는 식의 매수 권유로 비치는 표현",
-          "레버리지와 인버스 상품을 같은 흐름으로 섞어 설명해 혼동 주는 것",
-          "지수 추종형 레버리지와 SK하이닉스 등 단일종목 레버리지를 혼동하는 것"
-        ],
-        "checkBefore": [
-          "현재 주가·최근 급락폭 수치는 네이버금융·KODEX 공시에서 최신값 확인",
-          "세금·ISA 편입 규정은 운용사 공시·국세청 자료로 최신 여부 확인"
-        ],
-        "solves": [
-          "'레버리지가 지수보다 왜 덜 오르는지 모르겠다' → 복리효과·추적오차 계산 예시로 설명",
-          "'매도할 때 세금이 얼마나 나오는지 모르겠다' → 매매차익 vs 과표증분 비교 계산 제공",
-          "'ISA에 담아도 되는지 모르겠다' → 편입 가능 여부 정리(확인 필요)"
-        ],
-        "actionTitles": [
-          "KODEX 레버리지 세금 계산법, 매수 전 꼭 확인하기",
-          "KODEX 레버리지 뜻부터 추적오차까지, 매수 전 체크리스트",
-          "KODEX 레버리지 ISA 편입 가능할까, 조건 확인하기"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "KODEX 레버리지 KODEX인버스 투자에 대해서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=167842202&answerNo=2&qb=a29kZXjroIjrsoTrpqzsp4A=",
-          "views": 4888,
-          "answers": 2,
-          "askedAt": "2026.08.15"
-        },
-        {
-          "title": "KODEX 레버리지 ETF 매수후 부부 증여시 세금문....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40303&docId=487176236&answerNo=5&qb=a29kZXjroIjrsoTrpqzsp4A=",
-          "views": 1084,
-          "answers": 6,
-          "askedAt": "2026.07.26"
-        },
-        {
-          "title": "KODEX 레버리지 스샷인데요 2배수익 어떻게된....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=490373489&answerNo=2&qb=a29kZXjroIjrsoTrpqzsp4A=",
-          "views": 647,
-          "answers": 3,
-          "askedAt": "2026.07.30"
-        }
-      ]
-    },
-    {
       "id": "a33b3f2df7652ff8",
       "urls": [
         "https://sy1s.tistory.com/entry/%EB%9D%BC%EC%9D%B4%EC%96%B4-8%ED%9A%8C-%EA%B2%B0%EB%A7%90-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EB%AF%BC%EC%A4%80%ED%98%B8-%EC%B2%B4%ED%8F%AC-%EB%92%A4-%EC%84%9C%ED%98%84%EC%A7%84-%EB%82%A9%EC%B9%98%EC%9C%84%EA%B8%B0%EA%B9%8C%EC%A7%80",
@@ -2629,70 +2396,6 @@
       ]
     },
     {
-      "id": "ff147c00decf6ad0",
-      "urls": [
-        "https://supercoms.tistory.com/entry/%EB%B6%80%EB%8F%99%EC%82%B0-%ED%88%AC%EC%9E%90-%EC%8B%AC%ED%99%94-%EC%A0%84%EB%9E%B5-%EB%8B%A8%EC%88%9C-%ED%88%AC%EC%9E%90-%EB%84%98%EC%96%B4%EC%84%9C-%EC%84%B8%EA%B8%88-%EC%A0%88%EC%84%B8-%EC%88%98%EC%9D%B5-%EA%B7%B9%EB%8C%80%ED%99%94-%EB%B0%A9%EB%B2%95",
-        "https://learnjoy.tistory.com/entry/%EA%B8%88-%ED%88%AC%EC%9E%90-%EC%B0%A8%EC%9D%B5-1000%EB%A7%8C-%EC%9B%90-%EC%84%B8%EA%B8%88-%EB%B9%84%EA%B5%90-0%EC%9B%90%EB%B6%80%ED%84%B0-165%EB%A7%8C-%EC%9B%90%EA%B9%8C%EC%A7%80-%EA%B0%88%EB%A6%AC%EB%8A%94-%EC%9D%B4%EC%9C%A0"
-      ],
-      "guide": {
-        "direction": "지식인 질문들은 지역 추천이나 투자 시작 시점을 묻지만 실제 수익을 가르는 건 취득세·보유세·양도세 같은 세금 구조이며 검색자는 바로 여기서 막힌다. 고수 블로그의 '심화 전략' 제목은 개념만 나열해 구체적 비교표 없이 끝까지 읽을 이유를 주지 못한다. 이 글은 개인 명의·법인·리츠(부동산투자회사법) 구조별 세금 비교표와 선택 체크리스트로 글을 끝낸다.",
-        "searchTargets": [
-          "부동산투자회사법",
-          "부동산 투자 방법",
-          "부동산투자신탁",
-          "부동산 투자회사"
-        ],
-        "mustInclude": [
-          "개인 명의 vs 법인(리츠) 명의 보유세·양도세 비교표(확인 필요: 국세청 홈택스)",
-          "부동산투자회사법상 리츠 설립·운용 요건 요약(확인 필요: 리츠협회 공시)",
-          "임대사업자 등록 시 세제혜택 조건과 유지기간(확인 필요: 국토부 공고)"
-        ],
-        "mustAvoid": [
-          "특정 지역(대구 등) 투자처를 확정 추천 — 지식인 답변처럼 비용·조건이 지역보다 우선임을 흐리지 말 것",
-          "해외부동산 투자금 미반환·사기 사례와 국내 리츠·법인투자 구조를 혼동해 서술",
-          "리츠(부동산투자신탁)를 무조건 저위험 고수익으로 과장"
-        ],
-        "checkBefore": [
-          "부동산투자회사법상 리츠 설립 요건·최소자본금은 리츠협회·국토교통부 공식자료에서 확인"
-        ],
-        "solves": [
-          "지역 추천만 찾다가 취득세·보유세 비용을 놓치는 문제 → 구조별 세금 비교표로 실제 수익 계산법 제공",
-          "부동산 투자 공부가 늦었다고 느끼는 입문자 → 개인/리츠/법인 중 자신에 맞는 진입 구조 체크리스트 제공",
-          "해외부동산 투자 사기 불안 → 국내 리츠·부동산투자회사 구조와 비교해 리스크 구분법 제공"
-        ],
-        "actionTitles": [
-          "부동산 투자 방법별 세금 차이 비교 - 개인 vs 리츠",
-          "부동산투자신탁(리츠) 가입 전 꼭 확인할 세금 체크리스트"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "경기도 남부 부동산투자 추천지역",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=402&docId=433645720&answerNo=11&qb=67aA64+Z7IKw7Yis7J6Q",
-          "views": 512,
-          "answers": 11,
-          "askedAt": "2026.11.20"
-        },
-        {
-          "title": "일본 부동산 투자",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60202&docId=495280616&answerNo=1&qb=67aA64+Z7IKw7Yis7J6Q",
-          "views": 397,
-          "answers": 6,
-          "askedAt": "2026.09.23"
-        },
-        {
-          "title": "요즘 부동산투자 ?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=494873039&answerNo=1&qb=67aA64+Z7IKw7Yis7J6Q",
-          "views": 294,
-          "answers": 2,
-          "askedAt": "2026.08.24"
-        }
-      ]
-    },
-    {
       "id": "5146b3647038944e",
       "urls": [
         "https://talk.ttobak.com/entry/%EA%B2%A8%EC%9A%B8%EC%B2%A0-%EB%AC%B4%EC%9A%B0%EB%B3%B4%EA%B4%80%EB%B2%95",
@@ -2749,69 +2452,6 @@
           "views": 5791,
           "answers": 6,
           "askedAt": "2003.01.29"
-        }
-      ]
-    },
-    {
-      "id": "d8208007c22edf88",
-      "urls": [
-        "https://ssoyoung1.com/entry/%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C-%EA%B0%80%EB%8F%99-%EC%A4%80%EB%B9%84-%EC%B0%A9%EC%88%98-%EA%B7%9C%EB%AA%A8-10%EC%A1%B07600%EC%96%B5%EC%9B%90%EA%B3%BC-%ED%88%AC%EC%9E%85-%EC%8B%9C%EC%A0%90-2026%EB%85%84-11%EC%9B%94",
-        "https://avatar72.tistory.com/entry/%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4-adc-%EA%B3%B5%EC%9E%A5-%EC%A3%BC%EC%86%8C-%EA%B0%80%EB%8F%99-%EC%8B%9C%EC%A0%90%EA%B3%BC-500L-%EA%B7%9C%EB%AA%A8%EC%9D%98-%EC%9D%98%EB%AF%B8%EB%8A%94"
-      ],
-      "guide": {
-        "direction": "지식인에서는 삼성바이오로직스 ADC 사업을 바이오 관련주·주가전망·CDMO 포트폴리오 맥락에서 묻지만 ADC 공장 자체의 위치·가동시점·500L 규모가 뜻하는 생산능력은 설명이 없다. 고수 블로그 제목은 '500L 규모의 의미는?'이라고 질문만 던지고 답을 비워둔다. 이 글은 공장 정보와 CDMO/ADC 생산 규모 비교표, 관련주 연결고리를 정리해 그 질문에 답으로 끝낸다.",
-        "searchTargets": [
-          "삼성바이오로직스 adc공장"
-        ],
-        "mustInclude": [
-          "삼성바이오로직스 ADC 전용 공장 위치·주소(확인 필요: 삼성바이오로직스 공식 발표)",
-          "공장 가동 시점(확인 필요: 삼성바이오로직스 IR 자료)",
-          "500L 규모가 의미하는 생산 배치 규모 비교(확인 필요: 업계 자료)",
-          "CDMO/CRO 포트폴리오 확장과 ADC 신약시장 연관성(지식인 답변 근거)",
-          "관련 바이오 관련주(셀트리온·리가켐바이오·에이비엘바이오 등 ADC/CDMO, 지식인 답변 근거)"
-        ],
-        "mustAvoid": [
-          "증안펀드(시장안정화펀드) 같은 전혀 다른 금융정책 소재와 섞어 혼동 유발하지 않기",
-          "목표가·배당금 등 확정적 수치로 주가를 예측해 투자 조언처럼 과장하지 않기",
-          "ADC 공장 가동과 무관한 다른 바이오주 호재를 끌어와 낚시성으로 연결하지 않기"
-        ],
-        "checkBefore": [
-          "ADC 공장 주소·가동 시점·500L 규모는 삼성바이오로직스 공식 발표·IR 자료에서 확인",
-          "관련주 언급 시 각 종목의 ADC/CDMO 사업 현황은 각사 공시·뉴스로 재확인"
-        ],
-        "solves": [
-          "바이오 관련주를 찾다가 ADC/CDMO 구조를 몰라 헷갈리는 문제 → 삼성바이오로직스 ADC 공장과 500L 규모의 의미를 정리해 해결",
-          "삼성바이오로직스 주가 전망 근거가 부족한 문제 → ADC 공장 가동시점과 CDMO 포트폴리오 확장 현황으로 판단 근거 제공",
-          "CDMO·ADC·CRO 용어가 헷갈리는 문제 → 사업 확장 구조를 표로 정리해 해결"
-        ],
-        "actionTitles": [
-          "삼성바이오로직스 ADC공장 주소·가동시점 확인 정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "바이오 관련주 좋은거 있을까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=385957690&answerNo=7&qb=7IK87ISx67CU7J207Jik66Gc7KeB7IqkYWRj",
-          "views": 19927,
-          "answers": 12,
-          "askedAt": "2025.06.18"
-        },
-        {
-          "title": "삼성바이오로직스 주가 전망과 배당금이 어....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=476610635&answerNo=10&qb=7IK87ISx67CU7J207Jik66Gc7KeB7IqkYWRj",
-          "views": 4404,
-          "answers": 11,
-          "askedAt": "2025.10.12"
-        },
-        {
-          "title": "K-바이오가 글로벌 시장에서 인정받는 주요 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40607&docId=490319982&answerNo=1&qb=7IK87ISx67CU7J207Jik66Gc7KeB7IqkYWRj",
-          "views": 306,
-          "answers": 1,
-          "askedAt": "2025.11.25"
         }
       ]
     },
@@ -3592,66 +3232,6 @@
       ]
     },
     {
-      "id": "fe6e17bd03197183",
-      "urls": [
-        "https://wealti.tistory.com/entry/GTA-6-%EA%B6%8C%EC%9E%A5%EC%82%AC%EC%96%91-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95%EF%BD%9C%EA%B3%B5%EC%8B%9D-PC-%EC%82%AC%EC%96%91-%EB%B0%9C%ED%91%9C-%EC%A0%84-%EB%82%B4-%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A0%90%EA%B2%80",
-        "https://acecomm.tistory.com/entry/GTA6-PC-%EB%B2%84%EC%A0%84-%EC%98%88%EC%83%81-%EA%B6%8C%EC%9E%A5%EC%82%AC%EC%96%91%EA%B3%BC-%EC%B6%9C%EC%8B%9C%EC%9D%BC-%EC%A0%95%EB%B3%B4-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D"
-      ],
-      "guide": {
-        "direction": "검색자는 'GTA6가 아직 출시도 안 됐는데 내 PC로 돌아갈지'를 판단하지 못해 질문한다. 고수 글 제목은 '권장사양 확인'을 걸었지만 실제론 공식 사양이 없다는 사실만 반복해 자가진단을 끝내지 못한다. 이 글은 지식인 답변에 나온 기준(최소사양 통과 여부, VRAM 부족시 소옵 조정)을 체크리스트로 묶어 독자가 자기 PC를 바로 대입해 결론 내게 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "공식 PC 권장사양·출시일 모두 미발표라는 점 명시",
-          "최소사양 통과 여부와 VRAM 부족시 소옵 전환 기준(지식인 답변 근거)",
-          "중옵 플레이 가능 여부 판단 기준(지식인 답변 근거)",
-          "GTA5 사양 대비 예상 상승폭 비교(확인 필요: 공식 발표 또는 유출 벤치마크)"
-        ],
-        "mustAvoid": [
-          "유출·루머 사양을 공식 권장사양처럼 단정",
-          "사양 미달이면 무조건 실행 불가라고 과장",
-          "출시일 미확정 상태를 확정 일정처럼 서술"
-        ],
-        "checkBefore": [
-          "Rockstar Games 공식 홈페이지/트위터에 PC 사양 발표 여부 확인"
-        ],
-        "solves": [
-          "'이 사양으로 GTA6 돌아갈까' → 최소/중옵 기준 자가진단 체크리스트 제공",
-          "'권장사양 충족하나요' → VRAM·CPU 기준으로 직접 대입 가능한 표 제공"
-        ],
-        "actionTitles": [
-          "GTA6 권장사양 확인법, 공식 발표 전 내 PC 점검",
-          "GTA6 PC 사양 발표 전 최소/중옵 기준 비교하기",
-          "GTA6 출시일 전 내 컴퓨터 자가진단 체크리스트"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "Gta6 이 출시한다면 이정도 사양으로 돌아갈까....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50302&docId=420391597&answerNo=1&qb=Z3Rh6raM7J6l7IKs7JaR",
-          "views": 2707,
-          "answers": 1,
-          "askedAt": "2022.05.27"
-        },
-        {
-          "title": "컴퓨터 사양 이정도면 gta6돌아가나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=20410&docId=480565351&answerNo=1&qb=Z3Rh6raM7J6l7IKs7JaR",
-          "views": 1144,
-          "answers": 2,
-          "askedAt": "2025.01.17"
-        },
-        {
-          "title": "Gta 권장 사양",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=20410&docId=348301736&answerNo=1&qb=Z3Rh6raM7J6l7IKs7JaR",
-          "views": 144,
-          "answers": 1,
-          "askedAt": "2020.02.26"
-        }
-      ]
-    },
-    {
       "id": "faa08034e090bdad",
       "urls": [
         "https://vanillahai.com/653",
@@ -3720,66 +3300,6 @@
       ]
     },
     {
-      "id": "7d85b8ee6042fecb",
-      "urls": [
-        "https://sagyejeolhealthcare.com/entry/%EA%B2%A8%EC%9A%B8%EC%B2%A0-%EC%B0%BD%EB%AC%B8-%EA%B2%B0%EB%A1%9C-%EB%AC%BC%EB%B0%A9%EC%9A%B8-%EB%8B%A6%EC%95%84%EB%8F%84-%EB%8B%A4%EC%8B%9C-%EC%83%9D%EA%B8%B4%EB%8B%A4%EB%A9%B4-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EB%A7%89%EB%8A%94-%ED%99%98%EA%B8%B0-%EA%B8%B0%EC%A4%80",
-        "https://living-master.tistory.com/entry/winter-mold-prevention-ventilation-guide-2026"
-      ],
-      "guide": {
-        "direction": "검색자는 뽁뽁이·환기를 해도 결로가 계속되거나 창틀에 물이 고이는 상황에서, 단순 환기로 끝나지 않는 원인(단창 구조, 창틀 기밀·배수구 문제)을 찾지 못해 막혀 있다. 고수 글은 '환기 시간 기준'만 다뤄 단창·이중창 구조 차이와 결로가 심할 때의 점검 포인트까지는 다루지 못했다. 기상 직후·취침 전 환기 체크리스트와 결로 지속 시 확인할 창틀·배수구 점검 순서를 표로 정리해 바로 행동하게 한다.",
-        "searchTargets": [
-          "겨울철 창문 결로 방지",
-          "겨울철창문결로없애는법"
-        ],
-        "mustInclude": [
-          "기상 직후·취침 전 환기 타이밍 체크리스트",
-          "단창(단일창) vs 이중창 구조별 결로 발생 차이 비교",
-          "결로 지속 시 확인할 창틀 기밀·배수구 점검 순서",
-          "뽁뽁이 등 단열 보조재가 줄이는 결로와 줄이지 못하는 결로 구분"
-        ],
-        "mustAvoid": [
-          "창틀 하자(구조적 문제) 가능성을 빼고 환기 부족만 원인으로 단정",
-          "임차인이 할 수 없는 창틀 교체·단열 공사를 쉬운 해법처럼 과장",
-          "여름철 결로(에어컨 등) 원인과 겨울철 결로를 혼동"
-        ],
-        "checkBefore": [
-          "결로 발생 원리(실내 습한 공기와 차가운 유리창 온도차) 설명 근거 확인",
-          "창틀 배수구 구조와 기밀 점검 방법 관련 정확한 설명 확인"
-        ],
-        "solves": [
-          "뽁뽁이 붙였는데도 결로가 생기는 이유 → 보조재 한계와 환기 병행 필요성 설명",
-          "결로가 심해서 창틀에 물이 고이는데 괜찮은가 → 기밀·배수구 점검 체크리스트 제공",
-          "단창이라 결로가 더 심한데 어떻게 하나 → 단창·이중창 구조별 대처법 구분"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "겨울철 창문결로",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=286442031&answerNo=1&qb=6rKo7Jq47LKg7LC966y46rKw66Gc",
-          "views": 3338,
-          "answers": 1,
-          "askedAt": "2017.10.14"
-        },
-        {
-          "title": "겨울철 창문 결로현상 해결방법 단열재등 질....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=317631248&answerNo=5&qb=6rKo7Jq47LKg7LC966y46rKw66Gc",
-          "views": 2480,
-          "answers": 5,
-          "askedAt": "2026.10.09"
-        },
-        {
-          "title": "겨울철 창문결로 질문입니다 내공 50드립니다",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=410077419&answerNo=5&qb=6rKo7Jq47LKg7LC966y46rKw66Gc",
-          "views": 1162,
-          "answers": 5,
-          "askedAt": "2026.10.30"
-        }
-      ]
-    },
-    {
       "id": "7b45712ff87ded75",
       "urls": [
         "https://insuranceplant.tistory.com/652",
@@ -3840,67 +3360,6 @@
           "views": 35,
           "answers": 1,
           "askedAt": "2026.11.10"
-        }
-      ]
-    },
-    {
-      "id": "0e81d4bb751394ca",
-      "urls": [
-        "https://angju.tistory.com/1055",
-        "https://snappick.tistory.com/entry/kimjang-seasoning-shopping-list"
-      ],
-      "guide": {
-        "direction": "검색자는 절임배추가 10kg뿐 아니라 20kg·30kg으로도 사는데 양념 비율을 어떻게 늘려야 하는지, 과일을 얼마나 넣어야 물러지지 않는지를 몰라 막힌다. 고수 글 제목은 '10kg 기준'만 제시해 다른 용량을 사는 사람은 직접 환산해야 한다. 이 글은 10·20·30kg별 양념 환산표와 과일 황금비율, 1~2인가구 소량 레시피까지 표로 정리해 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "절임배추 10kg·20kg·30kg별 양념 비율 환산표",
-          "배 등 과일 황금비율(절임배추 20kg 기준 중간 크기 배 1개 약 500~600g)",
-          "양념 버무리기 전 배추 물기 빼는 시간(1시간)",
-          "1~2인 가구용 소량 김장 레시피",
-          "처음 김장하는 사람을 위한 단계별 순서"
-        ],
-        "mustAvoid": [
-          "종가집 김치 등 특정 브랜드 레시피와 자체 비율을 혼동해서 설명하는 것",
-          "과일을 '많이 넣을수록 좋다'는 식으로 적정량 없이 과장하는 것"
-        ],
-        "checkBefore": [
-          "배추 10kg당 포기수 환산 기준을 재확인",
-          "과일 적정량 수치를 지식인 답변 외 추가 근거로 재검증"
-        ],
-        "solves": [
-          "절임배추 20kg·30kg 사면 양념비율을 어떻게 늘려야 하는지 모른다 → kg별 환산표 제공",
-          "과일 많이 넣으면 김치가 물러진다는데 적정량이 궁금하다 → 황금비율 수치 제시",
-          "처음 김장이라 망칠까 두렵다 → 단계별 순서로 체크리스트 정리"
-        ],
-        "actionTitles": [
-          "절임배추 10·20·30kg 양념 비율 계산법 정리",
-          "1~2인 가구 소량 김장, 양념 비율 간단 계산하기"
-        ]
-      },
-      "at": "2026-11-24T03:56:52.583Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "김장 양념, 과일 많이 넣으면 김치가 물러지....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020112&docId=495746183&answerNo=6&qb=6rmA7J6l6rmA7LmY7Zmp6riI66CI7Iuc7ZS8",
-          "views": 612,
-          "answers": 9,
-          "askedAt": "2026.11.03"
-        },
-        {
-          "title": "김장 배추김치 10KG 황금레시피에서 절임배추 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020112&docId=490537915&answerNo=1&qb=6rmA7J6l6rmA7LmY7Zmp6riI66CI7Iuc7ZS8",
-          "views": 379,
-          "answers": 2,
-          "askedAt": "2025.12.02"
-        },
-        {
-          "title": "김장 김치 양념, 처음 시도하는데 재료 비율 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020112&docId=495885184&answerNo=3&qb=6rmA7J6l6rmA7LmY7Zmp6riI66CI7Iuc7ZS8",
-          "views": 179,
-          "answers": 5,
-          "askedAt": "2026.11.12"
         }
       ]
     },
@@ -5512,74 +4971,6 @@
       ]
     },
     {
-      "id": "fb12155214ce0b8b",
-      "urls": [
-        "https://limetree00.tistory.com/333",
-        "https://info.mhb-blog.com/donation-tax-credit-2026-limits-checklist/"
-      ],
-      "guide": {
-        "direction": "①'결정세액이 얼마 이상이어야 전액 공제받는지', '퇴사 후 기부해도 공제되는지' 처럼 결정세액과 공제액의 관계에서 검색자가 막혀 있다. ②고수 글은 20만원까지 44% 공제율 상향 사실은 다루지만 결정세액이 적으면 차액을 못 돌려받는 계산 예시가 빠져 있다. ③결정세액 확인 방법과 10만원·20만원 구간별 공제율 계산 예시표로 12월 31일 전 결정을 돕는다.",
-        "searchTargets": [
-          "고향사랑기부 세액공제 확인",
-          "고향사랑기부 세액공제 금액",
-          "고향사랑기부 세액공제 환급",
-          "고향사랑 기부 세액공제 한도"
-        ],
-        "mustInclude": [
-          "결정세액 확인 방법(홈택스 연말정산 미리보기 조회 경로)",
-          "10만원 이하 구간 공제율과 한도 (확인 필요: 국세청 고시)",
-          "10만원 초과~20만원 구간 44% 공제율 적용 시점 (확인 필요: 행안부 공지)",
-          "10만원·20만원 기부시 결정세액별 실제 환급액 계산 예시표",
-          "기부금 한도는 기부액의 30%라는 점"
-        ],
-        "mustAvoid": [
-          "결정세액 0원인데도 세액공제로 환급받는다고 서술",
-          "고향사랑기부제를 일반 지정기부금·종교기부금 공제와 혼동",
-          "답례품 혜택을 세액공제 혜택처럼 섞어서 서술"
-        ],
-        "checkBefore": [
-          "2026년 20만원 구간 44% 공제율의 정확한 시행일과 구간 (행안부 고향사랑e음 또는 국세청 공지)",
-          "10만원 이하 전액공제(환급 한도) 유지 여부"
-        ],
-        "solves": [
-          "결정세액이 얼마 이상이어야 전액 공제받는지 → 결정세액 기준선과 계산 예시 제공",
-          "퇴사 후 소득 없어도 기부하면 공제되는지 → 결정세액 0원이면 환급 안 됨을 설명",
-          "10만원·20만원 기부시 공제 차이 → 구간별 공제율 비교표로 정리"
-        ],
-        "actionTitles": [
-          "고향사랑기부 세액공제 확인, 결정세액부터 계산하는 법",
-          "고향사랑기부 세액공제 한도 20만원 44%, 환급 조건",
-          "고향사랑기부 세액공제액 계산, 10만원·20만원 비교"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "고향사랑기부제 세액공제 관련 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=490693787&answerNo=1&qb=6rOg7Zal7IKs656R6riw67aAIOyEuOyVoeqzteygnCDsoITsl5Ag6rKw7KCV7IS47JWh",
-          "views": 952,
-          "answers": 6,
-          "askedAt": "2025.12.10"
-        },
-        {
-          "title": "퇴사한 후에 고향사랑기부제 10만원 기부해도....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=494543444&answerNo=1&qb=6rOg7Zal7IKs656R6riw67aAIOyEuOyVoeqzteygnCDsoITsl5Ag6rKw7KCV7IS47JWh",
-          "views": 393,
-          "answers": 6,
-          "askedAt": "2026.07.31"
-        },
-        {
-          "title": "고향사랑기부제 세액공제, 정말 이득일까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=493560398&answerNo=4&qb=6rOg7Zal7IKs656R6riw67aAIOyEuOyVoeqzteygnCDsoITsl5Ag6rKw7KCV7IS47JWh",
-          "views": 240,
-          "answers": 5,
-          "askedAt": "2026.08.12"
-        }
-      ]
-    },
-    {
       "id": "477c11ef0677ce2d",
       "urls": [
         "https://spylab.tistory.com/840",
@@ -5880,70 +5271,6 @@
           "views": 936,
           "answers": 3,
           "askedAt": "2026.10.15"
-        }
-      ]
-    },
-    {
-      "id": "085a5af0208abf10",
-      "urls": [
-        "https://maruara-story.tistory.com/entry/%ED%9D%AC%EA%B7%80%C2%B7%EC%A4%91%EC%A6%9D%EB%82%9C%EC%B9%98%EC%A7%88%ED%99%98-%EB%B3%B8%EC%9D%B8%EB%B6%80%EB%8B%B4-10%E2%86%927-%EC%9D%B8%ED%95%98-12%EC%9B%94-1%EC%9D%BC-%EC%A0%81%EC%9A%A9"
-      ],
-      "guide": {
-        "direction": "검색자는 12월 1일부터 본인부담이 7%로 줄었을 때 내 질환이 '희귀중증난치질환' 산정특례 대상인지, 실제 진료비가 얼마 줄어드는지 궁금해한다. 고수 블로그 제목은 인하 소식만 전할 뿐 대상 질환 확인법과 적용 전후 계산은 비워뒀다. 이 글은 정의·대상 확인법과 10%→7% 적용 전후 진료비 계산표로 끝낸다.",
-        "searchTargets": [
-          "희귀중증난치질환 본인부담금",
-          "희귀중증난치질환뜻"
-        ],
-        "mustInclude": [
-          "적용 시행일 12월 1일 (확인 필요: 보건복지부 공지)",
-          "본인부담률 10%→7% 변경 전후 진료비 계산 예시",
-          "희귀중증난치질환 산정특례 대상 질환 정의 및 확인 방법",
-          "기존 산정특례 등록자 소급적용 여부·재등록 필요 여부 (확인 필요: 건강보험공단)"
-        ],
-        "mustAvoid": [
-          "희귀질환 전체 목록을 임의로 단정해 나열하기 (실제 목록은 질병관리청 고시로 확인 필요)",
-          "4대 중증질환 등 일반 산정특례와 혼동해서 설명하기",
-          "실손보험 비급여 자기부담률과 섞어 오해를 주는 계산"
-        ],
-        "checkBefore": [
-          "보건복지부·건강보험공단 공식 공지에서 시행일자와 대상 확인",
-          "질병관리청 희귀질환 헬프라인에서 대상 질환 목록 확인"
-        ],
-        "solves": [
-          "희귀중증난치질환 산정특례 대상인지 모르겠다 → 질환 정의와 확인 방법 안내",
-          "본인부담이 얼마나 줄어드는지 체감이 안 된다 → 10%→7% 적용 전후 진료비 계산표 제공",
-          "기존 환자도 소급 적용되는지 궁금하다 → 적용일과 대상자 조건 정리"
-        ],
-        "actionTitles": [
-          "희귀중증난치질환 본인부담금 10%→7% 계산 확인하기",
-          "희귀중증난치질환뜻과 산정특례 대상 조회하는 법",
-          "12월1일 희귀난치질환 본인부담금 인하 적용 확인"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "산정특례(희귀난치병질환,중증환자,감염병,DR....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=709&docId=252905478&answerNo=0&qb=7Z2s6reAIOykkeymneuCnOy5mOyniO2ZmCDrs7jsnbjrtoDri7Qg7J247ZWYIOyggeyaqQ==",
-          "views": 44142,
-          "answers": 1,
-          "askedAt": "2016.05.23"
-        },
-        {
-          "title": "4세대 실손보험 비급여 계산 요청",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=492131099&answerNo=3&qb=7Z2s6reAIOykkeymneuCnOy5mOyniO2ZmCDrs7jsnbjrtoDri7Qg7J247ZWYIOyggeyaqQ==",
-          "views": 2675,
-          "answers": 5,
-          "askedAt": "2026.03.10"
-        },
-        {
-          "title": "희귀난치성, 중증환자의 본인 부담률",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8050105&docId=337054841&answerNo=1&qb=7Z2s6reAIOykkeymneuCnOy5mOyniO2ZmCDrs7jsnbjrtoDri7Qg7J247ZWYIOyggeyaqQ==",
-          "views": 617,
-          "answers": 1,
-          "askedAt": "2019.11.01"
         }
       ]
     },
@@ -7281,129 +6608,6 @@
       ]
     },
     {
-      "id": "c6f248986133bae7",
-      "urls": [
-        "https://hanbre.tistory.com/2036",
-        "https://yjfreelifestyle.tistory.com/entry/%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5-%EC%9E%84%EA%B8%88%ED%94%BC%ED%81%AC%EC%A0%9C-%EC%A0%81%EC%9A%A9-%EC%A1%B0%EA%B1%B4-%EC%B4%9D%EC%A0%95%EB%A6%AC-2026%EB%85%84-11%EC%9B%94-%EA%B8%B0%EC%A4%80-%EB%8C%80%EC%83%81%C2%B7%EA%B0%90%EC%95%A1-%EA%B8%B0%EC%A4%80%C2%B7%EC%9C%A0%ED%9A%A8-%EC%9A%94%EA%B1%B4"
-      ],
-      "guide": {
-        "direction": "검색자는 68년생 등 자신의 출생연도가 정년연장 65세 대상인지, 시행이 확정인지 추정인지 구분을 못해 불안해한다. 고수 글 제목은 '시행 시기·적용 대상'을 다루지만 공무원과 민간 사업장 정년연장을 구분하지 않아 혼란을 그대로 남긴다. 이 글은 공무원/민간을 나눈 출생연도별 적용표와 확정·논의 단계를 명시해 그 혼란을 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "출생연도별 적용구간 표(68년생 등 질문 많은 연도 포함)(확인 필요: 고용노동부·국회 자료)",
-          "공무원 정년연장과 민간 사업장 정년연장을 구분한 별도 표시",
-          "시행시기가 확정이 아닌 논의 단계임을 명시(2029년 단계적 상향안 등)(확인 필요: 최신 법안 진행 상황)",
-          "임금피크제 연계 시 감액 기준(확인 필요: 2026년 11월 기준 공식 자료)",
-          "국민연금 수령개시연령과 정년연장의 연계 여부(확인 필요: 어디서)"
-        ],
-        "mustAvoid": [
-          "국회 통과 전인 법안을 확정 시행처럼 단정해서 서술",
-          "공무원 정년연장과 민간 정년연장을 같은 표에 섞어 출생연도 적용을 혼동시킴",
-          "정치적 논쟁(특정 정당·정책 비판)으로 글을 확장"
-        ],
-        "checkBefore": [
-          "정년연장 65세 법안이 실제 국회를 통과했는지, 출생연도별 적용구간이 확정됐는지 고용노동부·국회 공식 자료로 확인",
-          "2026년 11월 기준 임금피크제 감액 기준이 최신 자료인지 확인"
-        ],
-        "solves": [
-          "68년생인데 대상 여부를 몰라 불안함 → 출생연도별 적용구간 표로 바로 확인",
-          "공무원 정년연장과 민간 정년연장을 헷갈려 잘못 판단함 → 둘을 구분한 비교표 제공",
-          "시행시기가 확정인지 추정인지 몰라 혼란함 → 법안 진행 단계와 확정 여부를 명확히 구분"
-        ],
-        "actionTitles": [
-          "정년연장 65세 출생연도별 적용 대상 표로 확인하기",
-          "정년연장 임금피크제 적용 조건과 감액 기준 확인하기"
-        ]
-      },
-      "at": "2026-11-25T09:37:33.944Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "공무원 정년 연장",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110704&docId=482246141&answerNo=14&qb=7KCV64WE7Jew7J6l7Lac7IOd7Jew64+E67OE",
-          "views": 5212,
-          "answers": 14,
-          "askedAt": "2026.11.04"
-        },
-        {
-          "title": "정년연장 68년생은 어찌되는건가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=493781971&answerNo=17&qb=7KCV64WE7Jew7J6l7Lac7IOd7Jew64+E67OE",
-          "views": 3301,
-          "answers": 18,
-          "askedAt": "2026.11.04"
-        },
-        {
-          "title": "정년연장곧시행합니까",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=492693142&answerNo=20&qb=7KCV64WE7Jew7J6l7Lac7IOd7Jew64+E67OE",
-          "views": 1577,
-          "answers": 21,
-          "askedAt": "2026.11.03"
-        }
-      ]
-    },
-    {
-      "id": "6da173fde356bf7c",
-      "urls": [
-        "https://coolmool-economy.tistory.com/entry/2027-senior-jobs-selection-criteria-interview-tips",
-        "https://happycoiner.tistory.com/entry/2027-%EB%85%B8%EC%9D%B8%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%8B%A0%EC%B2%AD-%EC%9B%94-29%EB%A7%8C-%EC%9B%90-11%EA%B0%9C%EC%9B%94%EC%9D%B4%EB%A9%B4-319%EB%A7%8C-%EC%9B%90"
-      ],
-      "guide": {
-        "direction": "지식인에는 '점수 환산 방법이 공개 안 됨'이라는 답변이 반복되는데, 실제 검색자는 내가 신청 가능한 유형인지와 떨어지는 이유를 먼저 알고 싶어 한다. 고수 글은 선발기준과 수당 금액(월 29만원 11개월 319만원)은 짚었지만 유형별 선발 제외 조건을 한 표로 정리하진 않았다. 이 글은 유형별 신청자격과 선발 제외 대상을 체크리스트로 정리해 신청 전 바로 확인하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "사업유형 4가지(공공형·사회서비스형·시장형 등)별 신청기준 비교표(확인 필요: 2027년 공고문)",
-          "선발 제외 대상: 국민기초생활보장법 생계급여 수급자 등 구체 조건",
-          "월 활동비 29만원 11개월 수령 시 총 319만원 계산(확인 필요: 2027년 금액 고시)",
-          "거주지 노인일자리 수행기관(시니어클럽·종합사회복지관) 문의처 확인 안내"
-        ],
-        "mustAvoid": [
-          "특정 지자체(하남시 등) 기준·문의처를 전국 공통 기준처럼 일반화하기",
-          "점수 환산 방법이 비공개인데 임의로 구체 배점을 지어내기"
-        ],
-        "checkBefore": [
-          "복지로/보건복지부 2027년 노인일자리 공고문에서 유형별 신청기준 확정 여부 확인",
-          "거주지 시군구 노인일자리 수행기관에 선발기준·일정 재확인"
-        ],
-        "solves": [
-          "점수 환산 방법이 비공개라 막막함 → 유형별 신청기준·선발제외 조건으로 가능 여부 대신 판단하게 함",
-          "유형이 여러 개라 뭐가 나한테 맞는지 모름 → 유형별 비교표로 한눈에 정리",
-          "탈락 사유를 몰라 불안함 → 선발 제외 대상 체크리스트로 사전 확인"
-        ],
-        "actionTitles": [
-          "노인일자리 선발기준 유형별 신청자격 한눈에 확인",
-          "노인일자리 탈락 사유 되는 선발제외 대상 체크리스트",
-          "노인일자리 신청 전 유형별 점수·수당 계산 정리"
-        ]
-      },
-      "at": "2026-11-25T09:37:33.944Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "노인 일자리 공익형 참여자 선발기준 점수 환....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100103&docId=459977709&answerNo=1&qb=64W47J247J287J6Q66as7ISg67Cc6riw7KSA",
-          "views": 1032,
-          "answers": 5,
-          "askedAt": "2023.12.08"
-        },
-        {
-          "title": "공공근로 노인일자리 선정기준이 어떻게 되....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100103&docId=491760900&answerNo=1&qb=64W47J247J287J6Q66as7ISg67Cc6riw7KSA",
-          "views": 299,
-          "answers": 17,
-          "askedAt": "2026.02.04"
-        },
-        {
-          "title": "노인일자리 및 사회활동 지원사업?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=492396986&answerNo=1&qb=64W47J247J287J6Q66as7ISg67Cc6riw7KSA",
-          "views": 1629,
-          "answers": 1,
-          "askedAt": "2026.03.10"
-        }
-      ]
-    },
-    {
       "id": "b0e6ff89cfb088e6",
       "urls": [
         "https://reviewer77.tistory.com/375",
@@ -7688,68 +6892,6 @@
       "at": "2026-11-25T09:37:33.944Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "84fb0055e36fc006",
-      "urls": [
-        "https://heyjoyworld.com/entry/%EC%B2%9C%EC%97%B0%EA%B0%80%EC%8A%A4-%EA%B0%80%EA%B2%A9-%ED%8F%AD%EB%93%B1-%EA%B2%A8%EC%9A%B8-%EB%82%9C%EB%B0%A9%EB%B9%84-%EB%8C%80%EB%B9%84-%EB%B0%A9%EB%B2%95",
-        "https://hangain.tistory.com/entry/12%EC%9B%94-31%EC%9D%BC%EA%B9%8C%EC%A7%80-%EC%8B%A0%EC%B2%AD%ED%95%98%EC%84%B8%EC%9A%94-%EA%B2%A8%EC%9A%B8-%EB%82%9C%EB%B0%A9%EB%B9%84-%EC%A7%80%EC%9B%90-65%EC%84%B8-%EC%9D%B4%EC%83%81%EC%9D%B4%EB%A9%B4-%EB%AA%A8%EB%91%90-%EB%B0%9B%EC%9D%84%EA%B9%8C"
-      ],
-      "guide": {
-        "direction": "검색자는 가스요금이 전월보다 유난히 많이 나왔을 때 이게 정상적 인상인지 계량기 오류인지 판단이 안 되고, '65세 이상이면 지원받는다'는 말만 보고 본인이 실제 대상인지 못 가린다. 고수 글들은 12월 31일 마감일과 65세 조건만 언급하고 소득·거주형태별 세부 자격, 계량기 검침으로 직접 사용량을 비교하는 법은 다루지 않았다. 이 글은 지원 대상 조건표와 검침 비교법, 절감 체크리스트를 묶어 신청 가능 여부와 요금 이상 여부를 글 하나로 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "난방비 지원 신청 마감일 12월 31일(확인 필요: 지자체·복지로 공고)",
-          "65세 이상 외 소득·거주형태별 대상 조건표(확인 필요: 지자체 복지 공고)",
-          "가스 계량기 검침숫자로 전월 대비 사용량 비교하는 법",
-          "가스요금 인상 원인(계절별 요금제·원료비 연동제)(확인 필요: 한국가스공사 공지)"
-        ],
-        "mustAvoid": [
-          "지역별 난방비 지원사업과 전국 공통 지원사업을 혼동해서 서술",
-          "고지서 요금 급등을 검침 확인 없이 무조건 '폭등'으로 단정",
-          "임차인·임대인 간 가스비 분쟁 개별 사례를 일반 상황처럼 서술"
-        ],
-        "checkBefore": [
-          "난방비 지원 마감일·대상 조건(지자체 복지 공고, 복지로)",
-          "올겨울 가스요금 실제 인상률(한국가스공사 공식 발표)"
-        ],
-        "solves": [
-          "가스요금이 갑자기 많이 나왔는데 정상인가 → 검침숫자로 전월 대비 사용량 직접 비교하는 법 제공",
-          "65세 이상이면 난방비 지원 무조건 받나 → 소득·거주형태별 조건표로 대상 여부 바로 판단",
-          "난방비를 어떻게 줄이나 → 바로 실천 가능한 절감 체크리스트 제시"
-        ],
-        "actionTitles": [
-          "난방비 지원 신청 마감일과 65세 조건 한눈에 확인",
-          "도시가스 요금 갑자기 올랐을 때 검침으로 비교하는 법",
-          "천연가스 가격 폭등 겨울 난방비 줄이는 체크리스트"
-        ]
-      },
-      "at": "2026-11-25T09:37:33.944Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "겨울 난방비 사용요금 (도시가스)",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=438244913&answerNo=1&qb=7LKc7Jew6rCA7IqkIO2PreuTsSDqsqjsmrgg64Kc67Cp67mEIOuMgOu5hA==",
-          "views": 714,
-          "answers": 4,
-          "askedAt": "2023.01.30"
-        },
-        {
-          "title": "도시 가스 관련해서 문의드립니다.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=406129954&answerNo=1&qb=7LKc7Jew6rCA7IqkIO2PreuTsSDqsqjsmrgg64Kc67Cp67mEIOuMgOu5hA==",
-          "views": 707,
-          "answers": 1,
-          "askedAt": "2021.11.29"
-        },
-        {
-          "title": "최근에 가스요금이 올랐나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=479327908&answerNo=1&qb=7LKc7Jew6rCA7IqkIO2PreuTsSDqsqjsmrgg64Kc67Cp67mEIOuMgOu5hA==",
-          "views": 295,
-          "answers": 1,
-          "askedAt": "2024.12.19"
-        }
-      ]
     },
     {
       "id": "41b4c4c5b6148778",
@@ -8361,69 +7503,6 @@
           "views": 167,
           "answers": 1,
           "askedAt": "2025.12.01"
-        }
-      ]
-    },
-    {
-      "id": "111149cdcb3ff483",
-      "urls": [
-        "https://sweetonion1005.tistory.com/entry/%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95%EB%B3%B4%ED%97%98-vs-%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95%ED%8E%80%EB%93%9C-%EC%A0%88%EC%84%B8-%EC%A0%84%EB%9E%B5%EC%9C%BC%EB%A1%9C-%EB%85%B8%ED%9B%84%EC%9E%90%EA%B8%88-1%EC%96%B5-%EB%A7%8C%EB%93%A4%EA%B8%B0",
-        "https://jio-chol.tistory.com/411"
-      ],
-      "guide": {
-        "direction": "지식인 질문은 변액연금·ISA와 헷갈려 막혀 있고, 자동완성 '연금저축보험 vs s&p500'은 보험 수익률이 지수보다 낮을까 걱정하는 지점을 보여준다. 고수 글들은 세액공제 한도만 정리했지 보험 확정형과 S&P500 추종 펀드의 실제 노후자금 차이는 숫자로 안 보여줬다. 독자는 세액공제·수수료·중도해지·수령세율을 한 표로 비교하고 본인 상황에 맞는 선택 체크리스트로 글을 끝낸다.",
-        "searchTargets": [
-          "연금저축보험 vs s&p500"
-        ],
-        "mustInclude": [
-          "연금저축보험 세액공제 한도(확인 필요: 국세청 공시자료)",
-          "연금저축펀드 S&P500 추종 상품 예상 수익률 비교(확인 필요: 운용사 공시)",
-          "중도해지 시 보험 환급률 vs 펀드 환매 수수료 비교표",
-          "ISA 계좌와 건강보험료 영향 차이 비교"
-        ],
-        "mustAvoid": [
-          "특정 보험사·운용사 상품명을 추천처럼 단정하는 서술",
-          "연금저축보험과 변액연금을 같은 상품으로 혼동해서 쓰는 것",
-          "과거 S&P500 수익률을 미래 보장처럼 서술"
-        ],
-        "checkBefore": [
-          "연금저축 세액공제 한도·세율은 국세청 최신 공시로 확인",
-          "S&P500 추종 연금저축펀드 실제 수익률은 해당 운용사 공시자료로 확인"
-        ],
-        "solves": [
-          "연금저축보험 vs 변액연금 중 뭐가 유리한가 → 세제혜택·수수료 차이를 표로 비교해 답한다",
-          "ISA vs 연금저축펀드, 같은 돈·같은 종목이면 뭐가 나은가 → 건보료·의무보유기간 차이로 답한다",
-          "연금저축보험 수익률이 S&P500보다 낮을까 걱정 → 확정형과 지수추종 구조 차이를 설명해 답한다"
-        ],
-        "actionTitles": [
-          "연금저축보험 vs s&p500 수익률 비교, 노후자금 어디에 넣을까",
-          "연금저축보험 vs 연금저축펀드 세액공제 한도 비교 총정리"
-        ]
-      },
-      "at": "2026-11-25T20:04:30.843Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "연금저축보험 ）（",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80504&docId=138375992&answerNo=1&qb=7Jew6riI7KCA7LaV67O07ZeYIHZzIOyXsOq4iOyggOy2le2OgOuTnCDsoIjshLgg64W47ZuE7J6Q6riI",
-          "views": 7344,
-          "answers": 6,
-          "askedAt": "2011.10.11"
-        },
-        {
-          "title": "연금저축 VS 변액연금 중 고민????",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=108824208&answerNo=6&qb=7Jew6riI7KCA7LaV67O07ZeYIHZzIOyXsOq4iOyggOy2le2OgOuTnCDsoIjshLgg64W47ZuE7J6Q6riI",
-          "views": 2740,
-          "answers": 6,
-          "askedAt": "2010.04.26"
-        },
-        {
-          "title": "개인연금 저축, 보험 추천",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010301&docId=480302899&answerNo=12&qb=7Jew6riI7KCA7LaV67O07ZeYIHZzIOyXsOq4iOyggOy2le2OgOuTnCDsoIjshLgg64W47ZuE7J6Q6riI",
-          "views": 2678,
-          "answers": 14,
-          "askedAt": "2025.01.21"
         }
       ]
     },
