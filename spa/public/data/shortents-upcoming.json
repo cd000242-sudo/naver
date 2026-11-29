@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T08:10:16.196Z",
+ "builtAt": "2026-11-29T08:20:19.981Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "한동훈 가처분 신청",
+   "keyword": "북악산 이재명 대통령",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 51,
-   "recent20": 6,
-   "press": 34,
-   "firstArticleAt": "2026-11-29T06:42:00.000Z",
+   "articles90": 69,
+   "recent20": 25,
+   "press": 39,
+   "firstArticleAt": "2026-11-29T07:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈, 제명 무효 소송·가처분 예고…\"국민의힘 반드시 돌아올 것\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556552?sid=100"
+     "title": "李대통령 \"집값, 황당할 정도로 떨어져...전월세 안정될 것\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274347?sid=100"
     },
     {
-     "title": "한동훈 “조작 제명 의혹 바로잡겠다…무효소송·가처분 신청”",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-29T08:02:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921663"
+     "title": "이재명 대통령, 집값 급락 대비 ‘공공 매입임대 확대’ 검토 지시",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134273?sid=100"
     },
     {
-     "title": "한동훈 \"제명 무효 소송 낼 것\"…국민의힘 복귀 의지",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-11-29T08:02:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261129500248"
+     "title": "李대통령 \"서울 핵심 지역 집값 놀라울 정도로 하락\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-11-29T08:16:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316981"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 의원 기자회견",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 57,
+   "recent20": 9,
+   "press": 34,
+   "firstArticleAt": "2026-11-29T06:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈, 결국 법적 대응 나서…\"장동혁, 군사작전하듯 제명 기획\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-11-29T08:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063439?sid=100"
+    },
+    {
+     "title": "한동훈, 제명 10개월만에 법적 대응 “당게에 가입한 적도 글을 쓴 적도...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485714?sid=100"
+    },
+    {
+     "title": "이호선 국민의힘 당무감사위원장 \"68년생 한동훈은 없다\" 못박아",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-11-29T08:12:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401379"
     }
    ]
   },
@@ -47,11 +79,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 34,
-   "firstArticleAt": "2026-11-29T06:42:00.000Z",
-   "exclusive": true,
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-11-29T06:58:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -75,66 +107,130 @@
    ]
   },
   {
-   "keyword": "북악산 이재명 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 71,
-   "recent20": 25,
-   "press": 32,
-   "firstArticleAt": "2026-11-29T07:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “핵심 지역 집값 놀라울 정도로 떨어져”…급락 땐 공공 매입...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T08:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654356"
-    },
-    {
-     "title": "이 대통령 \"핵심지 집값 놀랄 정도 하락…폭락 대비 공공 매입 검토\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-11-29T08:08:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1140927"
-    },
-    {
-     "title": "李대통령 \"북중정상회담 전망 어려워…남북 긴장 완화가 중요\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447942?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "삼성 라이온즈 카퍼레이드",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 4,
+   "articles90": 26,
+   "recent20": 5,
    "press": 20,
-   "firstArticleAt": "2026-11-29T06:43:00.000Z",
+   "firstArticleAt": "2026-11-29T06:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구 도심서 열린 삼성 라이온즈 우승 카퍼레이드 [뉴시스Pic]",
-     "press": "newsis.com",
+     "title": "[포토뉴스] 12년 만의 우승, 20년 만의 카퍼레이드",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042978?sid=102"
+    },
+    {
+     "title": "[포토뉴스] 20년 만의 카퍼레이드…푸르게 물든 대구",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042979?sid=102"
+    },
+    {
+     "title": "20년 만에 돌아온 '왕조의 귀환', 대구 도심 가득 채운, 삼성 카퍼레이...",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-11-29T08:16:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771030"
+    }
+   ]
+  },
+  {
+   "keyword": "핵심지 부동산 가격 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T07:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 시장 장기적 안정...",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-29T08:12:00.000Z",
+     "link": "https://www.viva100.com/article/20261129500645"
+    },
+    {
+     "title": "李대통령 \"핵심지 놀라울 정도로 떨어져…전월세 장기적 안정\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611229?sid=100"
+    },
+    {
+     "title": "李대통령 “핵심지 부동산 놀랄 정도로 떨어져…전월세 장기적 안정”",
+     "press": "lawissue.co.kr",
      "publishedAt": "2026-11-29T08:08:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014351838"
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261129170628694267191f6c6e_12"
+    }
+   ]
+  },
+  {
+   "keyword": "건강",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T07:47:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "이영표, '80세' 히딩크 감독 근황 공개 \"건강 걱정했는데..90세 파티도 가...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T08:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646831"
     },
     {
-     "title": "'카퍼레이드'와 '블루웨이브' V9 삼성라이온즈…푸른 물결 가득했던 대...",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-11-29T08:07:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/657/0000057977"
+     "title": "[건강꿀팁] 변비 2주째 '계절 탓'으로 넘기지 마세요, 메모가 먼저입니...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T08:14:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178780"
     },
     {
-     "title": "대구시, 삼성라이온즈 우승 기념 카퍼레이드 실시",
-     "press": "kbsm.net",
-     "publishedAt": "2026-11-29T07:52:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=543800"
+     "title": "이영표, 히딩크 근황 공개 \"팔순잔치…건강 걱정했는데 90세 파티 가능\"...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T08:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410025"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대표의 규탄과 구호",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T07:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁, 문경에서 '조희대 탄핵' 맞불…\"국민에 대드는 李 탄핵해야\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316376?sid=100"
+    },
+    {
+     "title": "장동혁 \"주인을 물려고 대드는 종 이재명, 탄핵으로 해고\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-11-29T08:10:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368175"
+    },
+    {
+     "title": "장동혁 “李 당장 해고해야“…국힘, 문경서 ‘조작기소 특검법’ 반대...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208026?sid=100"
     }
    ]
   },
@@ -143,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T06:43:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T06:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,70 +263,6 @@
      "press": "idaegu.com",
      "publishedAt": "2026-11-29T07:46:00.000Z",
      "link": "https://www.idaegu.com/news/articleView.html?idxno=667354"
-    }
-   ]
-  },
-  {
-   "keyword": "건강",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T07:26:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "히딩크 팔순잔치에 이영표 박지성 참석 “90세 파티도 할 정도로 건강”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192386"
-    },
-    {
-     "title": "'살던 곳에서 건강하게, 함께 살피는 의왕'…의왕시, 통합돌봄 강화",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567366"
-    },
-    {
-     "title": "햄 없으면 밥 안 먹는 '초딩 입맛'인데…혈관 건강이 위험하다고?",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063437?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표의 규탄과 구호",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T07:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 “李 당장 해고해야“…국힘, 문경서 ‘조작기소 특검법’ 반대...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-29T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208026?sid=100"
-    },
-    {
-     "title": "장동혁 \"독재의 검은 그림자 뒤덮어…李 탄핵해야\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-29T07:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193888?sid=100"
-    },
-    {
-     "title": "장동혁 \"이재명 탄핵하자\" … 국힘, 대전 이어 문경서 장외투쟁",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-29T07:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950109.html"
     }
    ]
   },
@@ -265,43 +297,11 @@
      "link": "https://n.news.naver.com/mnews/article/016/0002729986?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "충남 아산 fc 대 부산",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T07:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울이랜드 대 부산, 대구 대 화성… 마지막 다이렉트 승격 기회, K리그...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115375"
-    },
-    {
-     "title": "'최종전서 요동친 대진표' 서울 이랜드 최종 3위, 준PO에서 부산과 격돌...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T07:44:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004470714"
-    },
-    {
-     "title": "대구FC, K리그2 정규시즌 마지막 경기 무승부로 마무리",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T07:13:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/088/0001042966"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2067,
+  "flagged": 2069,
   "matched": 1012,
   "avgLeadMin": 762,
   "recent": [
