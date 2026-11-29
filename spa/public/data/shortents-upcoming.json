@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T16:33:01.809Z",
+ "builtAt": "2026-11-29T16:43:04.607Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,73 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
- "candidates": [
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T15:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'사랑이 온다' 안희연, 하석진 프러포즈 수락[종합]",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T16:20:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305943"
-    },
-    {
-     "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
-    },
-    {
-     "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329522"
-    }
-   ]
-  },
-  {
-   "keyword": "김유정 광복",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T15:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘100일의 거짓말’, 죄수 번호 ‘815’ 광복 엔딩에도 엇갈린 시선",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T16:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152353"
-    },
-    {
-     "title": "‘100일의 거짓말’ 진선규 처단한 김유정, 박진영·김현주 희생 속 지켜...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152347"
-    },
-    {
-     "title": "'100일의 거짓말' 김유정, 박진영·김현주 잃고 되찾은 조국…눈물의 \"대...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085243"
-    }
-   ]
-  }
- ],
+ "measured": 27,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 2045,
