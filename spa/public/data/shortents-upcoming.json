@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-28T23:57:23.316Z",
+ "builtAt": "2026-11-29T00:07:26.290Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "산불 대응 1단계 발령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-11-28T22:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
-    },
-    {
-     "title": "경주 양남리 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000010"
-    },
-    {
-     "title": "경주 양남면 산불, 헬기 13대 투입…진화율 80%(종합2보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315670?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "경주 산불",
+   "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T22:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경주 양남리 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000010"
-    },
-    {
-     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
-    },
-    {
-     "title": "경주 양남면 산불, 헬기 13대 투입…진화율 80%(종합2보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315670?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "장나라 통쾌한 역습 성공!",
-   "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 19,
    "recent20": 2,
-   "press": 9,
+   "press": 16,
    "firstArticleAt": "2026-11-28T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 기막힌 반격 불구..시청률 8%대로 하락 [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-11-29T00:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021352"
+    },
     {
      "title": "'굿파트너2' 김혜윤 실책 딛고 장나라 역습 성공",
      "press": "gukjenews.com",
@@ -98,151 +40,210 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-11-28T23:42:00.000Z",
      "link": "https://m.entertain.naver.com/article/009/0005770330"
-    },
-    {
-     "title": "'굿파트너2' 이혼테크, 김혜윤 실책→장나라 통쾌 역습⋯시청률 8.9%",
-     "press": "joynews24.com",
-     "publishedAt": "2026-11-28T23:12:00.000Z",
-     "link": "http://www.joynews24.com/view/2031533"
     }
    ]
   },
   {
-   "keyword": "소방재정 지원 확대 필요",
+   "keyword": "경주 산불",
    "sources": [
-    "signal.bz",
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-11-28T22:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경주 양남면 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000010"
+    },
+    {
+     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
+    },
+    {
+     "title": "경주 양남면 산불, 헬기 13대 투입…진화율 80%(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315670?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "1만800대 세계 최대",
+   "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-11-28T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대글로비스, 세계 최대 자동차운반선 도입…한 번에 1만800대 운송",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-28T23:44:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088866"
+    },
+    {
+     "title": "자동차 1만800대 싣는 ‘바다 위 주차타워’…세계 최대 글로비스 나비...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-28T23:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654175"
+    },
+    {
+     "title": "\"해운은 장비빨\"…현대글로비스 세계 최대 車운반선 타보니 [르포]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416934?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "국민 소방재정 확대 필요",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
    "recent20": 5,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2026-11-28T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "추미애 표 ‘소방재정 국가부담 확대’ 공감대 확산, 국민 96% 찬성",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704125?sid=102"
+    },
+    {
+     "title": "경기도 여론조사…국민 10명 중 9명 이상 소방재정 국가 지원 확대 공감",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-29T00:02:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447876"
+    },
+    {
      "title": "국민 10명 중 9명 이상, 소방재정 국가 지원 확대 공감...경기도 여론조...",
      "press": "paxetv.com",
      "publishedAt": "2026-11-28T23:50:00.000Z",
      "link": "http://www.paxetv.com/news/articleView.html?idxno=288162"
+    }
+   ]
+  },
+  {
+   "keyword": "장나라 통쾌한 역습 성공!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-28T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 기막힌 반격 불구..시청률 8%대로 하락 [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-11-29T00:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021352"
     },
     {
-     "title": "경기도 \"국민 96% 소방재정 국가지원 확대 필요성 공감 응답\"...여론조사...",
+     "title": "'굿파트너2' 김혜윤 실책 딛고 장나라 역습 성공",
      "press": "gukjenews.com",
      "publishedAt": "2026-11-28T23:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766271"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766297"
     },
     {
-     "title": "국민 96% “소방재정 국가책임 확대해야”…인건비도 \"국가가 더 부담\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-28T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315668?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정수빈 당구선수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T22:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신성' 정수빈, LPBA 결승서 김가영 꺾고 시즌 2승…랭킹 1위 등극",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T23:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288737"
-    },
-    {
-     "title": "정수빈, 김가영 꺾고 시즌 2승…뱅크샷 12방으로 LPBA 6차 투어 정상",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436061"
-    },
-    {
-     "title": "LPBA 정수빈 시대 활짝…'여제' 김가영 꺾고 시즌 2승째",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-28T23:49:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016469203"
-    }
-   ]
-  },
-  {
-   "keyword": "곽시양과 유지애 결혼식 현장 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T22:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "곽시양♥유지애 결혼식 현장 공개…‘아츄’ 입장·눈물 축사에 노브레...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-28T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544049"
-    },
-    {
-     "title": "곽시양·유지애 결혼식 포착…설렘 속 꿀 떨어지는 부부",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-28T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000522955"
-    },
-    {
-     "title": "곽시양♥유지애 동화 같은 결혼식 현장…러블리즈도 축하",
+     "title": "‘굿파트너2’ 장나라, ‘이혼 테크’ 남편에 통쾌한 역습…최고 12.2%",
      "press": "mk.co.kr",
-     "publishedAt": "2026-11-28T23:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005770329"
+     "publishedAt": "2026-11-28T23:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005770330"
     }
    ]
   },
   {
-   "keyword": "전국 아침 영하권 추위",
+   "keyword": "대치동 아파트 화재",
    "sources": [
     "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469225?sid=102"
+    },
+    {
+     "title": "서울 강남구 대치동 아파트 화재…2명 심정지 이송",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-28T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568630?sid=102"
+    },
+    {
+     "title": "서울 대치동 아파트 화재…일가족 2명 사망·2명 부상",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-28T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406618?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스: 둠스데이",
+   "sources": [
+    "signal.bz",
+    "google"
    ],
    "articles90": 4,
-   "recent20": 3,
-   "press": 3,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘날씨] 아침 영하권 추위에 곳곳 한파특보…낮 최고 12도",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088864"
+     "title": "CJ ONE, '어벤져스: 둠스데이' 연계 문화 혜택…회원 초청 행사 진행",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-11-29T00:02:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328866"
     },
     {
-     "title": "[일요와이드] 휴일 반짝 영하권 추위…내일은 때아닌 봄 날씨",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930923?sid=103"
+     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006416931"
     },
     {
-     "title": "오늘 영하권 반짝 추위…중부 일부 한파주의보",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930909?sid=103"
+     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-28T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307303"
     }
    ]
   },
   {
    "keyword": "토익",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T23:00:00.000Z",
    "exclusive": false,
@@ -269,12 +270,76 @@
    ]
   },
   {
+   "keyword": "마약 남경필 또 구속기로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경필 장남, 마약 출소 1년여 만에 또 구속 기로…이번엔 스토킹 혐의",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-28T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654024?sid=102"
+    },
+    {
+     "title": "남경필 \"마약 중독 아들 살리려 구속 요청\"-그런데 폭행·스토킹",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T23:42:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96161"
+    },
+    {
+     "title": "남경필 장남, 마약 출소 1년여 만에 또 구속 기로…오늘(29일) 영장심사...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T22:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470549"
+    }
+   ]
+  },
+  {
+   "keyword": "서프라이즈 150만원 카페서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'서프라이즈' 박재현, 50세에 베트남서 새출발",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-28T23:36:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96159"
+    },
+    {
+     "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-28T23:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447798"
+    },
+    {
+     "title": "'서프라이즈' 박재현, 월수입 150만원→반백살에 베트남서 신입 된 근황",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-28T23:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470552"
+    }
+   ]
+  },
+  {
    "keyword": "1252회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-28T22:48:00.000Z",
    "exclusive": false,
@@ -287,7 +352,7 @@
      "link": "https://n.news.naver.com/mnews/article/655/0000033740?sid=102"
     },
     {
-     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 ‘대박’’",
+     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 로또 ‘대박’’",
      "press": "joongang.co.kr",
      "publishedAt": "2026-11-28T23:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003568626?sid=101"
@@ -299,78 +364,26 @@
      "link": "https://www.kbsm.net/news/view.php?idx=543700"
     }
    ]
-  },
-  {
-   "keyword": "어벤져스: 둠스데이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T22:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006416931"
-    },
-    {
-     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-28T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307303"
-    },
-    {
-     "title": "\"로다주는 미끼였다\"…'어벤져스: 둠스데이' 진짜 닥터 둠은 '킬리언 머...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-28T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128918"
-    }
-   ]
-  },
-  {
-   "keyword": "신발",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T22:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"메리제인도 뮬도 겨울 신발로\"... 계절의 경계 허문다 [최기자의 패션...",
-     "press": "meconomynews.com",
-     "publishedAt": "2026-11-28T23:28:00.000Z",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204269"
-    },
-    {
-     "title": "부주상골 통증, 신발 압박과 반복 자극이 원인",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-28T22:36:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413054"
-    },
-    {
-     "title": "봄·여름에 신던 신발에 털 달았더니…매출이 뛰기 시작했다",
-     "press": "segye.com",
-     "publishedAt": "2026-11-28T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004178890?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2072,
+  "flagged": 2075,
   "matched": 1026,
   "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "LA 규모 5.0 지진",
+    "hitKeyword": "LA 해상 5.0 지진",
+    "hitAt": "2026-11-29T09:00:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "맨유",
+    "hitKeyword": "맨유 89년 만 패배",
+    "hitAt": "2026-11-29T09:00:00+09:00",
+    "leadMin": 23
+   },
    {
     "keyword": "바이에른 뮌헨",
     "hitKeyword": "김민재 바이에른 최고 평점",
@@ -418,18 +431,6 @@
     "hitKeyword": "신지아 4년 만 우승",
     "hitAt": "2026-11-29T07:30:00+09:00",
     "leadMin": 566
-   },
-   {
-    "keyword": "신지아 피겨 그랑프리 우승",
-    "hitKeyword": "신지아 4년 만 우승",
-    "hitAt": "2026-11-29T07:30:00+09:00",
-    "leadMin": 415
-   },
-   {
-    "keyword": "신지아 그랑프리 첫 우승",
-    "hitKeyword": "신지아 4년 만 우승",
-    "hitAt": "2026-11-29T07:30:00+09:00",
-    "leadMin": 385
    }
   ]
  }
