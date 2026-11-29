@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T05:49:20.745Z",
+ "builtAt": "2026-11-29T05:59:24.132Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "한동훈 제명 무효 소송",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 34,
+   "recent20": 17,
+   "press": 31,
+   "firstArticleAt": "2026-11-29T05:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈, “제명결의 무효확인 소송 하겠다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770421?sid=100"
+    },
+    {
+     "title": "한동훈 \"조작 제명 바로잡겠다…다음주 법원에 무효 소송·가처분 신청...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-29T05:58:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244536"
+    },
+    {
+     "title": "한동훈 \"처음부터 기획된 조작 제명…무효 소송·가처분 신청\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417101?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 임명안 재가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 16,
+   "press": 31,
+   "firstArticleAt": "2026-11-29T05:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 이용철 법무부 장관 후보자 임명안 재가",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-11-29T05:58:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218923"
+    },
+    {
+     "title": "[속보] 李대통령, 이용철 법무장관 임명안 재가",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214937?sid=100"
+    },
+    {
+     "title": "李대통령, 법무장관 임명 재가⋯정성호 이임 3개월 만",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079357?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "정부, 고 명진스님 무궁화장 추서",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-11-29T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"불교 개혁·약자 보호에 헌신”…故 명진 스님에 국민훈장 무궁화장 추...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417100?sid=103"
+    },
     {
      "title": "“한국 불교 신뢰 높여” 정부, 고 명진스님에 무궁화장",
      "press": "munhwa.com",
@@ -34,76 +104,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-11-29T05:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005770394?sid=103"
-    },
-    {
-     "title": "정부, 고(故) 명진스님에 국민훈장 무궁화장 추서",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568668?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 가자 서안 공격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T04:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘군, 가자·서안지구 공격 지속…국제 구호단체도 피해",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160650?sid=104"
-    },
-    {
-     "title": "이스라엘군 가자지구 진료소 경비원 등 3명 사살",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T05:31:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087708"
-    },
-    {
-     "title": "네타냐후 실권 위기에도 가자·서안 무차별 공격",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439619?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "고등어·오징어 가격 상승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'국민 생선' 고등어 한손 1만 2천원…오징어·명태도 가격 '껑충'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T05:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546490?sid=101"
-    },
-    {
-     "title": "고등어·오징어 가격 증가…서민 장바구니 부담↑",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-29T04:40:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089014"
-    },
-    {
-     "title": "가격 상승한 국민생선 고등어",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315992?sid=101"
     }
    ]
   },
@@ -140,41 +140,105 @@
    ]
   },
   {
-   "keyword": "충청남도",
+   "keyword": "이스라엘 가자 서안 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T04:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘군, 가자·서안지구 공격 지속…국제 구호단체도 피해",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160650?sid=104"
+    },
+    {
+     "title": "이스라엘군 가자지구 진료소 경비원 등 3명 사살",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T05:31:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087708"
+    },
+    {
+     "title": "네타냐후 실권 위기에도 가자·서안 무차별 공격",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439619?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "고등어·오징어 가격 상승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T04:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'국민 생선' 고등어 한손 1만 2천원…오징어·명태도 가격 '껑충'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546490?sid=101"
+    },
+    {
+     "title": "고등어·오징어 가격 증가…서민 장바구니 부담↑",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-29T04:40:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089014"
+    },
+    {
+     "title": "가격 상승한 국민생선 고등어",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T04:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315992?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김용범",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T04:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충남 당진 생활개선연합회, 단체 부문 충청남도지사 표창 수상",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-11-29T05:26:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114125"
+     "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T05:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447901?sid=100"
     },
     {
-     "title": "충남교육청-충청남도-14개 교육지원청-15개 지자체, 업무협약으로 충남...",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-11-29T05:06:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114074"
+     "title": "임광현 “이 대통령, 금융위 공동위원장안에 ‘노’… 김용범 원톱 지시...",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-29T05:00:00.000Z",
+     "link": "https://www.viva100.com/article/20261129500476"
     },
     {
-     "title": "[동정] 조철기 충남도의회 의장 30일 제46회 충청남도 4-H대상 시상식 참...",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-11-29T04:36:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923656"
+     "title": "레버리지 주도, 국민 노후자금 박살냈는데 … 李 \"김용범 증시개혁 원톱...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-11-29T04:56:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950079.html"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2074,
+  "flagged": 2076,
   "matched": 1023,
   "avgLeadMin": 756,
   "recent": [
