@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T05:39:14.815Z",
+ "builtAt": "2026-11-29T05:49:20.745Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "정부, 고 명진스님 무궁화장 추서",
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T04:10:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,113 +44,23 @@
    ]
   },
   {
-   "keyword": "진옥동 회장 대통령표창 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T04:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신한금융 진옥동 회장, 기부·지역 상생 공로로 대통령표창 수상",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-29T05:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567357"
-    },
-    {
-     "title": "진옥동 신한금융 회장, 사회연대경제 발전에 대통령표창 수상",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-11-29T05:20:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134385"
-    },
-    {
-     "title": "'3억 기부' 진옥동 신한금융 회장, 대통령 표창 받았다",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-11-29T05:10:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005972562"
-    }
-   ]
-  },
-  {
-   "keyword": "한동훈 기자회견",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 6,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T05:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다”",
-     "press": "donga.com",
-     "publishedAt": "2026-11-29T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003765957?sid=100"
-    },
-    {
-     "title": "[속보]한동훈, \"제명결의 무효확인 소송 하겠다\"",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T05:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162523?sid=100"
-    },
-    {
-     "title": "[속보] 한동훈 \"국힘 돌아갈 것…제명 결의 무효 확인 소송 제기\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-29T05:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193848?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "소비자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금감원, PB 단기성과 영업 개선 가이드라인 검토…소비자 보호 교육 강...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611206?sid=101"
-    },
-    {
-     "title": "금감원, 금융상품 설계부터 소비자 보호 강화 표준설명자료 마련",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-29T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214929?sid=101"
-    },
-    {
-     "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-29T04:58:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123"
-    }
-   ]
-  },
-  {
    "keyword": "이스라엘 가자 서안 공격",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-11-29T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘군, 가자·서안지구 공격 지속…국제 구호단체도 피해",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160650?sid=104"
+    },
     {
      "title": "이스라엘군 가자지구 진료소 경비원 등 3명 사살",
      "press": "jnilbo.com",
@@ -162,91 +72,27 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-11-29T04:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002439619?sid=104"
-    },
-    {
-     "title": "이스라엘군, 가자·서안 공격 계속…네타냐후는 연정 협상 난항",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162520?sid=104"
     }
    ]
   },
   {
-   "keyword": "재혼 황후 53개국 1위 흥행",
+   "keyword": "고등어·오징어 가격 상승",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 8,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T04:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'재혼 황후', 종영 후에도 뜨겁다…디즈니+ 글로벌 1위 '53개국 정상 석...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T05:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129142816693"
-    },
-    {
-     "title": "'재혼 황후', 종영해도 신드롬ing..디즈니+ 글로벌 1위 달성",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T05:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490932"
-    },
-    {
-     "title": "‘재혼 황후' 53개국 1위…글로벌 흥행 계속",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T04:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128973"
-    }
-   ]
-  },
-  {
-   "keyword": "서울시 출산가구 주거비 지원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T04:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울시 주거비 지원받은 출산가구 94% \"부담 줄었다\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611195?sid=102"
-    },
-    {
-     "title": "서울시, 주거비 지원 효과…무주택 출산가구 '부담 완화'",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-11-29T04:24:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261129500048"
-    },
-    {
-     "title": "서울 출산가구 전월세 지원에…'주거비 과부담' 줄었다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447880?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고등어 가격 상승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 3,
    "firstArticleAt": "2026-11-29T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'국민 생선' 고등어 한손 1만 2천원…오징어·명태도 가격 '껑충'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546490?sid=101"
+    },
     {
      "title": "고등어·오징어 가격 증가…서민 장바구니 부담↑",
      "press": "shinailbo.co.kr",
@@ -258,12 +104,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009315992?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T04:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도상우, ‘굿파트너2’ 이혼테크 빌런…뻔뻔한 두 얼굴 ‘분노 유발자’",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T05:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284127"
     },
     {
-     "title": "국민생선 고등어, 어획량 감소 등 영향으로 가격 상승",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315990?sid=101"
+     "title": "‘굿파트너2’ 유나, 밝은 에너지부터 숨긴 눈물까지…‘연기 신동’의...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T05:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284125"
+    },
+    {
+     "title": "[SC리뷰] 장나라, 또 해냈다…'굿파트너2', 순간 최고 시청률 12.2% 기록",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T05:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470654"
     }
    ]
   },
@@ -273,7 +145,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-11-29T04:36:00.000Z",
    "exclusive": false,
@@ -302,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2073,
-  "matched": 1024,
-  "avgLeadMin": 760,
+  "flagged": 2074,
+  "matched": 1023,
+  "avgLeadMin": 756,
   "recent": [
    {
     "keyword": "김영광, 보복운전 한 달 만 복귀",
