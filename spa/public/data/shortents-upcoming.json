@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T23:15:07.097Z",
+ "builtAt": "2026-11-29T23:25:10.730Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "젠슨 황 의회 청문회",
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 34,
-   "recent20": 8,
-   "press": 28,
-   "firstArticleAt": "2026-11-29T21:48:00.000Z",
+   "recent20": 10,
+   "press": 30,
+   "firstArticleAt": "2026-11-29T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 의회, '불륜·스파이 연루 의혹' 젠슨 황 정조준…이번 주 청문회",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-11-29T23:12:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611300004"
+     "title": "美 의회, 젠슨 황 청문회 예고…안보 위험 집중 추궁",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T23:23:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087860"
     },
     {
-     "title": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주...",
+     "title": "美의회, 젠슨 황 집중 추궁 예고 … 공화당 의원도 \"신뢰할 수 없다\"",
      "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-29T23:12:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050019.html"
+     "publishedAt": "2026-11-29T23:20:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050020.html"
     },
     {
-     "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T23:12:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447134"
+     "title": "‘젠슨황 청문회’ 이틀 앞두고…트럼프, 밴스와 10개월 만에 골프 회동...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730095?sid=104"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T21:52:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-29T22:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,49 +75,23 @@
    ]
   },
   {
-   "keyword": "김혜수, 임지호 묘소 추모",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 김혜수, 故 임지호 5년째 추모",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T22:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289326"
-    },
-    {
-     "title": "김혜수, 고 임지호 셰프 추모…오랜 인연 묵묵히 지켜",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T22:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/417/0001166064"
-    },
-    {
-     "title": "고 최불암 떠나 보낸 김혜수, 또 마음 먹먹하다…故임지호 묘소 '5년째'...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T22:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786725"
-    }
-   ]
-  },
-  {
    "keyword": "한국, 사우디에 역전패",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-11-29T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'종료 2초 전 실점'…한국, 농구 월드컵 예선 사우디에 역전패",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T23:18:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/421/0009316617"
+    },
     {
      "title": "'문유현 29점 분전' 男 농구대표팀, 사우디에 84-85 역전패...월드컵 본선...",
      "press": "newspim.com",
@@ -129,12 +103,38 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-11-29T22:51:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/119/0003160712"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수, 임지호 묘소 추모",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T22:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜수, 또 전해진 먹먹한 근황…5년 전 떠난 故 임지호 잊지 않았다",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129073"
     },
     {
-     "title": "한국 남자농구, 월드컵 예선서 사우디에 통한의 역전패",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T22:44:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014352141"
+     "title": "배우 김혜수, 故 임지호 5년째 추모",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T22:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289326"
+    },
+    {
+     "title": "김혜수, 고 임지호 셰프 추모…오랜 인연 묵묵히 지켜",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-29T22:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/417/0001166064"
     }
    ]
   },
@@ -146,10 +146,16 @@
    "articles90": 7,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-11-29T21:49:00.000Z",
+   "firstArticleAt": "2026-11-29T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 15개월 만의 '베이징행' 가능성…北 대사관 이달 초 공사 정황",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654161?sid=100"
+    },
     {
      "title": "김정은 방중 임박했나…단둥 곳곳서 포착된 움직임",
      "press": "news.jtbc.co.kr",
@@ -161,12 +167,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-11-29T22:38:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1178849"
+    }
+   ]
+  },
+  {
+   "keyword": "정준하",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T22:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정준하 아들 로하, 지드래곤도 반응…“기획사 러브콜” (미우새)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-29T23:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307443"
     },
     {
-     "title": "'북핵 3종' 공개한 김정은, 이번엔 G20 앞두고 방중 임박설...의도는?",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T22:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439817?sid=104"
+     "title": "정준하, 4개 국어 아들에 기획사 연락 쇄도…GD도 반응 (미우새)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-29T23:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307439"
+    },
+    {
+     "title": "정준하, 요거트 비싸단 지적에 美 본사행…\"양 더 드려\" (미우새)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-11-29T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329538"
     }
    ]
   },
@@ -175,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-11-29T22:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘, 가자 국제안정화군 진입 승인…하마스 무장해제 추진",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-11-29T23:22:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
+    },
     {
      "title": "가자에 '국제안정화군' 첫발…이스라엘 \"무장해제 전 재건 없다\"",
      "press": "edaily.co.kr",
@@ -193,12 +231,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-11-29T22:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000556598?sid=104"
-    },
-    {
-     "title": "이스라엘, 가자 평화유지군 시범배치 승인…\"하마스 무장해제 목표\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316588?sid=104"
     }
    ]
   },
@@ -231,70 +263,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-11-29T22:44:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289312"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 11월 30일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T22:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2026년 11월 30일, 오늘의 띠별 운세 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-11-29T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250119"
-    },
-    {
-     "title": "이번 주 별자리운세 '11월 30일~12월 06일' [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-11-29T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=249973"
-    },
-    {
-     "title": "[오늘의 띠별 운세] 2026년 11월 30일 월요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-11-29T22:44:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771053"
-    }
-   ]
-  },
-  {
-   "keyword": "투수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정해영 최악의 시즌이었지만 150SV 투수…이 공백 누가 메우나, 꽃범호...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T23:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004129068"
-    },
-    {
-     "title": "[락앤피플] 한용택 이노블록 대표 “투수블록은 도깨비방망이가 아니다...",
-     "press": "lak.co.kr",
-     "publishedAt": "2026-11-29T22:50:00.000Z",
-     "link": "http://www.lak.co.kr/news/boardview.php?id=24432"
-    },
-    {
-     "title": "“최대 40조” 전망까지 나왔다…‘구원투수’ 증안펀드 등판할까 [한강...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179121?sid=101"
     }
    ]
   },
@@ -333,9 +301,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2044,
-  "matched": 989,
-  "avgLeadMin": 744,
+  "flagged": 2043,
+  "matched": 988,
+  "avgLeadMin": 745,
   "recent": [
    {
     "keyword": "스페인 극우 과반 가능",
