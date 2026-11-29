@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T02:48:19.993Z",
+ "builtAt": "2026-11-29T02:58:22.880Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "인천 어선 충돌 사고",
    "sources": [
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 8,
-   "press": 47,
-   "firstArticleAt": "2026-11-29T01:19:00.000Z",
+   "articles90": 70,
+   "recent20": 11,
+   "press": 49,
+   "firstArticleAt": "2026-11-29T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓 총리, 인천 옹진군 해상 선박 충돌에 \"인명구조 최우선\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T02:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129112558421"
+     "title": "인천 옹진군 해상서 예인선과 어선 충돌해 1명 실종…해경, 수색에 주력",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-11-29T02:56:00.000Z",
+     "link": "https://www.kyeongin.com/article/1775567"
     },
     {
-     "title": "인천해역 선박 충돌사고로 1명 실종…韓총리 \"인명구조 최우선\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T02:46:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904819"
+     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 지시",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214909?sid=100"
     },
     {
-     "title": "대초지도 해상서 예인선·어선 충돌…50대 선장 실종",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704148?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "광주 자율주행 실증 첫 운행",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-11-29T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "광주 자율주행 실증 본격화... 과학도시 대전은 어디까지 왔나",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-11-29T02:38:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923647"
-    },
-    {
-     "title": "전남광주 도심 달리는 자율주행차 '1호'…30일 첫 운행",
-     "press": "namdonews.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=930710"
-    },
-    {
-     "title": "광주 도로 달리는 자율주행차… 연말까지 120대 투입",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447851?sid=101"
+     "title": "韓총리, 인천 선박 충돌사고에 \"인명 구조 최우선\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546479?sid=101"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T01:20:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-11-29T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시…매출리포트 개편",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T02:56:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904829"
+    },
     {
      "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시…매출분석도 업그레이드",
      "press": "livebiz.today",
@@ -97,12 +71,6 @@
      "press": "koreaittimes.com",
      "publishedAt": "2026-11-29T02:22:00.000Z",
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159565"
-    },
-    {
-     "title": "KT, 소상공인 플랫폼 ‘사장이지’에 ‘소마AI’ 출시…마케팅부터 매출...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001284096?sid=105"
     }
    ]
   },
@@ -112,29 +80,29 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 4,
+   "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-11-29T01:20:00.000Z",
+   "firstArticleAt": "2026-11-29T01:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "SSG, 일본 독립리그 2관왕 이와시타 영입…새 시즌 허리 강화",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-29T02:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848813"
+    },
+    {
+     "title": "'日 독립리그 MVP, SSG 온다' 최고 153km 우완 이와시타, 15만 달러 계약",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T02:49:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004214906"
+    },
     {
      "title": "SSG, 日 독립리그 'MVP' 이와시타 영입 … 총액 2억",
      "press": "newdaily.co.kr",
      "publishedAt": "2026-11-29T02:40:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950055.html"
-    },
-    {
-     "title": "[오피셜]이름값에 투자했다 폭망한 SSG 아시아쿼터…거품 뺀 독립리그 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T02:38:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000494304"
-    },
-    {
-     "title": "SSG, 일본 독립리그 MVP 이와시타 영입… 다케다 쇼타와는 결별",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436067"
     }
    ]
   },
@@ -143,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T01:20:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
+   "articles90": 11,
+   "recent20": 4,
    "press": 10,
-   "firstArticleAt": "2026-11-29T01:22:00.000Z",
+   "firstArticleAt": "2026-11-29T01:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "만취 상태로 고속도로 7.2㎞ 역주행…20대 검거",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930990?sid=102"
-    },
-    {
-     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행…20대 검거",
+     "title": "만취 상태로 고속도로 7㎞ 역주행한 20대 남성 검거",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406649?sid=102"
+     "publishedAt": "2026-11-29T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
     },
     {
-     "title": "경북경찰, 고속도로 7.2㎞ 역주행 만취 운전자 검거…일제 음주단속",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556507?sid=102"
+     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-11-29T02:50:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261129500301"
+    },
+    {
+     "title": "만취 상태로 고속도로 7.2㎞ 역주행한 20대 운전자 검거",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
     }
    ]
   },
@@ -207,62 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울시 월 30만원 지원에…'주거비 과부담' 출산가구 40% 감소",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546478?sid=101"
+    },
+    {
+     "title": "출산 무주택 가구 93.9% “서울시 지원에 주거비 부담 덜었다”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485665?sid=102"
+    },
+    {
      "title": "월 29만원 지원 반영하니…주거비 과부담 40%↓",
      "press": "jnilbo.com",
      "publishedAt": "2026-11-29T02:44:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087664"
-    },
-    {
-     "title": "치솟는 전월세 속 서울시 주거비 지원 ‘주목’…부담 큰 출산가구 40% ...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-11-29T02:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290934257790061"
-    },
-    {
-     "title": "서울시 월 30만원 지원…월세·이자 부담 큰 '무주택 출산가구' 41% 줄어",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417025?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "mls",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
-    },
-    {
-     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
-    },
-    {
-     "title": "[속보] '살아난' 손흥민, 371일 만에 '멀티골'...MLS PO 2차전 '원맨쇼'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T02:12:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/629/0000556502"
     }
    ]
   },
@@ -271,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-11-29T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차그룹, 美 모하비 사막서 3540만km 주행시험…지구 883바퀴 거리",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-11-29T02:48:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102842"
+    },
     {
      "title": "현대차, 미국 품질 테스트 3540만km 돌파…지구 883바퀴 돌았다",
      "press": "m.skyedaily.com",
@@ -289,54 +231,47 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-11-29T02:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005447842?sid=101"
-    },
-    {
-     "title": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-11-29T01:54:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92844"
     }
    ]
   },
   {
-   "keyword": "안정환 성시경 마음의 빚",
+   "keyword": "mls",
    "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 3,
+   "articles90": 8,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T01:26:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "일면식도 없는데…안정환 결혼식서 축가 불렀다는 뜻밖의 '톱가수'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178722"
+     "title": "MLS St Louis LAFC Soccer",
+     "press": null,
+     "publishedAt": "2026-11-29T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007252413?sid=104"
     },
     {
-     "title": "성시경, 안정환 결혼식 축가 부른 사연 \"얼굴도 몰랐는데 마음의 빚\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-29T01:50:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96174"
+     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
     },
     {
-     "title": "안정환, 성시경에 \"마음의 빚 있어\"..뒤늦게 고백한 사연은? [냉부해]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T01:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490901"
+     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2072,
-  "matched": 1014,
-  "avgLeadMin": 701,
+  "flagged": 2071,
+  "matched": 1013,
+  "avgLeadMin": 700,
   "recent": [
    {
     "keyword": "박채은·양호준 금메달",
