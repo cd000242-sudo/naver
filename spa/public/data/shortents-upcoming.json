@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T05:09:04.116Z",
+ "builtAt": "2026-11-29T05:19:07.927Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-11-29T03:46:00.000Z",
+   "firstArticleAt": "2026-11-29T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'3억 기부' 진옥동 신한금융 회장, 대통령 표창 받았다",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-11-29T05:10:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005972562"
+    },
     {
      "title": "진옥동 신한금융 회장, 사회연대경제 발전 공로로 대통령표창 수상",
      "press": "news.bbsi.co.kr",
@@ -33,12 +39,6 @@
      "press": "beyondpost.co.kr",
      "publishedAt": "2026-11-29T04:56:00.000Z",
      "link": "http://www.beyondpost.co.kr/view.php?ud=202611291334037254be44c0aacd_30"
-    },
-    {
-     "title": "진옥동 신한금융 회장, '사회연대경제 발전' 대통령 표창",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931025?sid=101"
     }
    ]
   },
@@ -50,10 +50,16 @@
    "articles90": 10,
    "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-11-29T03:42:00.000Z",
+   "firstArticleAt": "2026-11-29T03:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘SBS 스포츠’ 진달래 아나운서, 오늘(29일) 결혼…품절녀 대열 합류",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-11-29T05:10:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1795928905531722006"
+    },
     {
      "title": "'야구 여신' 진달래 아나운서, 예식 당일에 깜짝 결혼 발표…훈남 신랑...",
      "press": "mhnse.com",
@@ -65,12 +71,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-11-29T04:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002085178"
-    },
-    {
-     "title": "진달래 아나운서, 결혼식 당일 결혼 발표…\"든든하고 선한 사람\"",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-11-29T04:34:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628314"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T03:42:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T03:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T03:42:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-29T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,38 +139,6 @@
    ]
   },
   {
-   "keyword": "거짓말의 로맨스 100일",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T04:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'100일의 거짓말' 김유정부터 박진영까지, 경성역에서 펼칠 마지막 작전",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009316007"
-    },
-    {
-     "title": "[오늘종영] '100일의 거짓말' 결말 뭐길래 \"연기 폭발하는 장관, 감동의...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-11-29T04:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2031585"
-    },
-    {
-     "title": "‘100일의 거짓말’ 최종회 결말 비극일까? 격돌하고 폭발한다 “감동의...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T04:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192275"
-    }
-   ]
-  },
-  {
    "keyword": "소비자",
    "sources": [
     "google"
@@ -178,10 +146,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T04:02:00.000Z",
+   "firstArticleAt": "2026-11-29T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금감원, 금융상품 설계부터 소비자 보호 강화 표준설명자료 마련",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004214929?sid=101"
+    },
     {
      "title": "美블프에 지갑 연 소비자…삼성, 연말 스마트폰·가전 판매 기대",
      "press": "asiatoday.co.kr",
@@ -193,12 +167,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T04:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001406673?sid=101"
-    },
-    {
-     "title": "종근당, 올해 온라인 소비자 호감도 상승…실적개선·신제품 소식등 긍...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-11-29T04:38:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611281607078887fdcde0ec8c_23"
     }
    ]
   },
@@ -235,17 +203,55 @@
    ]
   },
   {
+   "keyword": "거짓말의 로맨스 100일",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T04:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'100일의 거짓말' 김유정부터 박진영까지, 경성역에서 펼칠 마지막 작전",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T04:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009316007"
+    },
+    {
+     "title": "[오늘종영] '100일의 거짓말' 결말 뭐길래 \"연기 폭발하는 장관, 감동의...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-11-29T04:26:00.000Z",
+     "link": "http://www.joynews24.com/view/2031585"
+    },
+    {
+     "title": "‘100일의 거짓말’ 최종회 결말 비극일까? 격돌하고 폭발한다 “감동의...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T04:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192275"
+    }
+   ]
+  },
+  {
    "keyword": "la 지진",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-11-29T03:41:00.000Z",
+   "firstArticleAt": "2026-11-29T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687277?sid=104"
+    },
     {
      "title": "美 LA 인근 해상서 규모 5.0 지진…착륙 항공기 재이륙 소동",
      "press": "segye.com",
@@ -257,12 +263,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-11-29T04:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000654067?sid=104"
-    },
-    {
-     "title": "美 LA 해상에 규모 5.0 지진…착륙하려던 여객기 잇따라 재이륙",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351499?sid=104"
     }
    ]
   },
@@ -311,7 +311,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "[속보] \"무능한 가장이 빚내서 명품 사고 스포츠카\"…장동혁, 미래대응...",
+     "title": "\"무능한 가장이 빚내서 명품 사고 스포츠카\"…장동혁, 미래대응기금 폐...",
      "press": "imaeil.com",
      "publishedAt": "2026-11-29T04:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001042912?sid=100"
@@ -375,31 +375,31 @@
    "capped": false,
    "samples": [
     {
-     "title": "밀리터리 전문 전시 제38회 플래툰 컨벤션",
+     "title": "'밀리터리 덕후 다 모여라' 플래툰 컨벤션",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315960?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315964?sid=102"
     },
     {
-     "title": "밀리터리 축제, 제38회 플래툰 컨벤션",
+     "title": "밀리터리 복장 입고 총기류 살펴보는 관람객들",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315956?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315958?sid=102"
     },
     {
-     "title": "제38회 플래툰 컨벤션",
+     "title": "밀리터리 덕후들의 축제 플래툰 컨벤션",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315961?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315959?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2080,
-  "matched": 1032,
-  "avgLeadMin": 766,
+  "flagged": 2078,
+  "matched": 1030,
+  "avgLeadMin": 760,
   "recent": [
    {
     "keyword": "곽시양 유지애 결혼식",
