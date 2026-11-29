@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T03:38:34.250Z",
+ "builtAt": "2026-11-29T03:48:37.776Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "반도체 초과 소득 576조",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 26,
+   "articles90": 27,
+   "recent20": 2,
+   "press": 27,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "반도체 초호황으로 인한 초과 부가가치 576조원",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T03:42:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087675"
+    },
     {
      "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\"",
      "press": "fnnews.com",
@@ -33,44 +39,38 @@
      "press": "chosun.com",
      "publishedAt": "2026-11-29T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004012315?sid=101"
-    },
-    {
-     "title": "“반도체發 초과 부가가치 576조… 기업 57%·정부 31%·가계 7% 귀속”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-29T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208005?sid=101"
     }
    ]
   },
   {
-   "keyword": "시총 미달 상폐 기준 완화",
+   "keyword": "거래소 상폐 기준 완화",
    "sources": [
     "daum"
    ],
-   "articles90": 23,
+   "articles90": 27,
    "recent20": 5,
-   "press": 22,
+   "press": 26,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'시총 미달해도 상폐 면한다' 일정 이익 충족 등 거래소 퇴출기준 완화",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-11-29T03:28:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191570"
+     "title": "거래소, 시총 상폐 요건 완화…이익 내면 관리종목 제외",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T03:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904837"
     },
     {
-     "title": "일정 이익 충족하면 시총 미달해도 상폐 면한다…퇴출 기준 완화 [종합...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359417?sid=101"
+     "title": "여론 수렴...한국거래소, '상폐 퇴출'기준 결국 완화 결론",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-11-29T03:42:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303812"
     },
     {
-     "title": "[속보] 상폐 제도 손질…시총 미달해도 이익 내면 퇴출 면한다",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556522?sid=101"
+     "title": "시총 기준 미달해도 이익 내면 상폐 관리종목 제외",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-11-29T03:39:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644259"
     }
    ]
   },
@@ -79,159 +79,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 19,
+   "articles90": 21,
+   "recent20": 5,
+   "press": 21,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "3억 기부·100시간 봉사…진옥동의 '나눔', 지역경제를 키우다",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-11-29T03:46:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5059454"
+    },
+    {
+     "title": "[남기두의 눈] 금융권 수장의 대통령표창…나눔이 금융권 문화 되려면",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-11-29T03:38:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35494"
+    },
     {
      "title": "진옥동 신한금융 회장, '사회연대경제 발전 기여' 대통령 표창",
      "press": "hankookilbo.com",
      "publishedAt": "2026-11-29T03:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000968357?sid=101"
-    },
-    {
-     "title": "신한금융 진옥동, 사회연대경제 공로 대통령표창",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-11-29T03:32:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316495"
-    },
-    {
-     "title": "진옥동 신한금융 회장, 대통령표창 수상…\"봉사하면 다시 나로 돌아가\"",
-     "press": "todayeconomic.com",
-     "publishedAt": "2026-11-29T03:32:00.000Z",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33039"
     }
    ]
   },
   {
-   "keyword": "중소기업 경기전망 하락",
+   "keyword": "인천 예인선 어선 충돌 실종",
    "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중기 경기전망 3개월째 하락…12월 지수 79.8",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-11-29T03:04:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042439"
-    },
-    {
-     "title": "한파 몰아치는 中企…경기전망 3개월 연속 후퇴",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417052?sid=101"
-    },
-    {
-     "title": "12월 중소기업 경기전망지수 79.8...전월 대비 1.7p 하락, 체감경기 위축",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T03:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129112326419"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 어선 충돌 실종 발생",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T02:11:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천 대초지도 해상 예인선·어선 충돌…50대 남성 실종",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406662?sid=102"
+    },
+    {
+     "title": "[자막뉴스] 인천 앞바다서 뱃길 돌리다 '쿵' 선원 실종…\"구조 최우선\" ...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406659?sid=102"
+    },
     {
      "title": "대치동 아파트 불, 노부부 사망...인천 선박 충돌",
      "press": "ytn.co.kr",
      "publishedAt": "2026-11-29T03:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002439597?sid=102"
-    },
-    {
-     "title": "인천 대초지도 해상 선박 충돌…수색 작업",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303295?sid=102"
-    },
-    {
-     "title": "인천해역 선박 충돌사고로 1명 실종…韓총리 \"인명구조 최우선\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T02:46:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904819"
-    }
-   ]
-  },
-  {
-   "keyword": "서울시 출산가구 주거비 지원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T02:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이 낳은 무주택가구에 월 최대 30만원…서울시 지원에 주거비 과부담...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-11-29T03:17:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114282"
-    },
-    {
-     "title": "서울시 월 30만원 지원에…'주거비 과부담' 출산가구 40% 감소",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546478?sid=101"
-    },
-    {
-     "title": "출산 무주택 가구 93.9% “서울시 지원에 주거비 부담 덜었다”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485665?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "휴대전화 공범 수사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 경찰, '리트 만점' 故이진우 휴대전화 확보…AI 사용 여부 조사",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-29T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274333?sid=102"
-    },
-    {
-     "title": "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-29T03:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785651"
-    },
-    {
-     "title": "\"지쳤다\" 글 남긴 리트 만점자…경찰, 휴대전화 들여다본다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359416?sid=102"
     }
    ]
   },
@@ -241,12 +144,18 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 2,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-11-29T02:16:00.000Z",
+   "firstArticleAt": "2026-11-29T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조국혁신당 \"曺, 사법 정치화로 독립성 훼손…다음달 3일 소추안 의결해...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-29T03:42:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2024641"
+    },
     {
      "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의서 의결하자...",
      "press": "newsis.com",
@@ -258,12 +167,6 @@
      "press": "newstomato.com",
      "publishedAt": "2026-11-29T03:32:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322229&inflow=N"
-    },
-    {
-     "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417066?sid=100"
     }
    ]
   },
@@ -301,23 +204,49 @@
    ]
   },
   {
-   "keyword": "mls",
+   "keyword": "서울광장스케이트장 12월 18일 개장",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T02:12:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'돌아온' 손흥민, 371일 만에 멀티골...LAFC 4-1 勝, MLS컵 '기사회생'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T03:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/629/0000556525"
+     "title": "\"1000원으로 덕수궁 야경 보며 스케이트\"…서울광장 스케이트장 12월 18일...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-11-29T03:13:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114281"
     },
+    {
+     "title": "서울광장 스케이트장 내달 18일 개장…금·토 자정 넘어 운영",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160611?sid=102"
+    },
+    {
+     "title": "서울광장 스케이트장 금ㆍ토요일 자정 넘어까지 즐긴다",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-11-29T02:40:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290940331030063"
+    }
+   ]
+  },
+  {
+   "keyword": "mls",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T02:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "'손흥민 멀티골' LAFC, 1R 2차전 4-1 승리...최종 3차전 간다[MLS PO]",
      "press": "sports.hankooki.com",
@@ -329,79 +258,53 @@
      "press": null,
      "publishedAt": "2026-11-29T03:36:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/216/0000144048"
+    },
+    {
+     "title": "'돌아온' 손흥민, 371일 만에 멀티골...LAFC 4-1 勝, MLS컵 '기사회생'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T03:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/629/0000556525"
     }
    ]
   },
   {
-   "keyword": "LG전자, 멕시코 대학에 체험공간 마련",
+   "keyword": "서울시 출산가구 주거비 지원",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T02:18:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개소",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-11-29T03:18:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141258"
+     "title": "아이 낳은 무주택가구에 월 최대 30만원…서울시 지원에 주거비 과부담...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-11-29T03:17:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114282"
     },
     {
-     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-11-29T03:00:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
+     "title": "서울시 월 30만원 지원에…'주거비 과부담' 출산가구 40% 감소",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546478?sid=101"
     },
     {
-     "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
-     "press": "econovill.com",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758788"
-    }
-   ]
-  },
-  {
-   "keyword": "dl그룹",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "DL그룹, 심야 직원 소집에 '주주가치 제고' 해명…오너의 경영 책임은",
-     "press": "ppss.kr",
-     "publishedAt": "2026-11-29T03:19:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323646"
-    },
-    {
-     "title": "이해욱 DL그룹 회장 '한밤 직원호출' 갑질 논란… 무슨 일?",
-     "press": "the-biz.co.kr",
-     "publishedAt": "2026-11-29T02:28:00.000Z",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732352"
-    },
-    {
-     "title": "이해욱 DL그룹 회장 '심야 집합'…10년 반성·청문회 다짐 무색",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-11-29T02:12:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303805"
+     "title": "출산 무주택 가구 93.9% “서울시 지원에 주거비 부담 덜었다”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485665?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2071,
-  "matched": 1010,
-  "avgLeadMin": 696,
+  "flagged": 2070,
+  "matched": 1008,
+  "avgLeadMin": 697,
   "recent": [
    {
     "keyword": "재혼 황후 이세영의 여러 이야기",
