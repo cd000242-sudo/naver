@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T15:52:49.423Z",
+ "builtAt": "2026-11-29T16:02:52.396Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,14 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "출입기자단과 이재명 대통령",
+   "keyword": "이재명 대통령 간담회",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T15:04:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -46,6 +45,7 @@
   {
    "keyword": "사랑이 온다",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -56,16 +56,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
-    },
-    {
      "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
      "press": "enews.imbc.com",
      "publishedAt": "2026-11-29T15:08:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000329522"
+    },
+    {
+     "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T15:08:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
     },
     {
      "title": "'사랑이 온다' 하석진, 안희연 청혼 수락에 눈물…윤하빈 \"왕대문자 F예...",
@@ -78,7 +78,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2046,
+  "flagged": 2047,
   "matched": 1007,
   "avgLeadMin": 763,
   "recent": [
