@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T00:27:33.554Z",
+ "builtAt": "2026-11-29T00:37:36.628Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "경주 산불",
+   "keyword": "대치동 아파트 화재",
    "sources": [
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T23:02:00.000Z",
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-11-28T23:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경주 산불, 진화율 58분 만에 30→80%…주민 23명 대피",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T00:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288749"
+     "title": "대치동 아파트서 불...2명 심정지 이송",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611103?sid=102"
     },
     {
-     "title": "경주 야산서 한밤중 산불…헬기 13대 투입, 진화율 80%",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447814?sid=102"
+     "title": "서울 대치동 아파트 화재…2명 심정지·2명 화상 이송",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-29T00:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785639"
     },
     {
-     "title": "경주서 산불 발생 헬기 10대 투입…\"접근 금지\"재난안전문자",
-     "press": "busan.com",
-     "publishedAt": "2026-11-29T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409388?sid=102"
+     "title": "서울 대치동 아파트서 화재…주민 2명 심정지 등 4명 병원 이송",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162504?sid=102"
     }
    ]
   },
@@ -48,107 +48,108 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-11-28T23:04:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-11-28T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009315706"
+    },
+    {
+     "title": "'굿파트너2' 시청률 8.9%…장나라·김혜윤 2049 정상, 박해진과 악연의 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288753"
+    },
     {
      "title": "'굿파트너2' 시청률 다소 주춤, 동시간대 1위 유지",
      "press": "enter.etoday.co.kr",
      "publishedAt": "2026-11-29T00:24:00.000Z",
      "link": "https://enter.etoday.co.kr/news/view/305920"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라, 이혼 테크 남편 결국 걸려들었다…자회사 역제안...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T00:16:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178706"
-    },
-    {
-     "title": "이혼해도 지승현이 또…장나라, 딸 유나 아픔 목격 (‘굿파트너2’)",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T00:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544054"
-    }
-   ]
-  },
-  {
-   "keyword": "대치동 아파트 화재",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-11-28T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대치동 아파트서 불…70대 2명 사망·2명 부상",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654027?sid=102"
-    },
-    {
-     "title": "대치동 아파트 1층서 불…70대 부부 숨지고 40대 아들 2명 다쳐",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002729903?sid=102"
-    },
-    {
-     "title": "서울 대치동 아파트 1층서 불…70대 부부 숨져",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351141?sid=102"
     }
    ]
   },
   {
    "keyword": "예산",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T23:00:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-11-28T23:38:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[현장에서]무인택시 3000원에 타는 중국, 미래차 예산 깎는 한국",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166001?sid=110"
+     "title": "전남광주 빚으로 채우는 재난기금…시민 안전예산 뒷전 우려 목소리",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-11-29T00:36:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=770997"
+    },
+    {
+     "title": "충남도, 예산·서산 소나무재선충병 방제 현장 점검",
+     "press": "cc.newdaily.co.kr",
+     "publishedAt": "2026-11-29T00:32:00.000Z",
+     "link": "https://cc.newdaily.co.kr/site/data/html/2026/11/29/2026112950011.html"
     },
     {
      "title": "김미연 전남광주특별시의원 “도로·교량 유지관리 예산 급감…안정적...",
      "press": "kmib.co.kr",
      "publishedAt": "2026-11-29T00:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001887993?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T00:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 내일 '마약범죄 전면전 전략회의' 주재…범정부적 대응강화...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351177?sid=100"
     },
     {
-     "title": "충남도의회, 복지예산 실효성·편성 적정성 집중 질타",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721865"
+     "title": "이 대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T00:26:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904801"
+    },
+    {
+     "title": "李대통령, '마약범죄' 때려잡기 나섰다…30일 회의 직접 주재",
+     "press": "etnews.com",
+     "publishedAt": "2026-11-29T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003490914?sid=100"
     }
    ]
   },
   {
    "keyword": "국민 96% 소방재정 지원 확대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-11-28T22:58:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-11-28T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,49 +174,23 @@
    ]
   },
   {
-   "keyword": "정수빈 당구선수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T23:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"마음 비웠었는데...\" '미녀스타' 정수빈 시대 활짝, 또 다시 '여제' 김...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T00:24:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004470571"
-    },
-    {
-     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:22:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014351154"
-    },
-    {
-     "title": "한국 당구의 미래 이어 여제까지 꺾었다…정수빈, 시즌 2승 우뚝",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/081/0003704126"
-    }
-   ]
-  },
-  {
    "keyword": "곽시양 유지애 결혼식 현장 공개",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-28T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "곽시양·유지애 결혼식, '아츄' 입장에 러블리즈 눈물 축사까지",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T00:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000968319"
+    },
     {
      "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
      "press": "wikitree.co.kr",
@@ -227,44 +202,38 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-11-29T00:01:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001307314"
-    },
-    {
-     "title": "곽시양♥유지애 결혼식 현장 공개…‘아츄’ 입장·눈물 축사에 노브레...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-28T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544049"
     }
    ]
   },
   {
-   "keyword": "장나라 통쾌한 역습 성공!",
+   "keyword": "배우",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-28T23:12:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T23:44:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284065"
+     "title": "[부고] 조유행(전 하동군수)씨 배우자상",
+     "press": "public25.com",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59274"
     },
     {
-     "title": "'굿파트너2' 장나라, 기막힌 반격 불구..시청률 8%대로 하락 [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-11-29T00:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021352"
+     "title": "부음-조유행 전 하동군수 배우자상",
+     "press": "gndomin.com",
+     "publishedAt": "2026-11-29T00:32:00.000Z",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=498654"
     },
     {
-     "title": "'굿파트너2' 김혜윤 실책 딛고 장나라 역습 성공",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-28T23:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766297"
+     "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T00:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178702"
     }
    ]
   },
@@ -273,13 +242,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-11-28T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LPBA '라이징 스타' 정수빈, '여제' 김가영 꺾고 통산 2승",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T00:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009315707"
+    },
     {
      "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
      "press": "newsis.com",
@@ -291,44 +266,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-11-28T23:56:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288737"
-    },
-    {
-     "title": "정수빈, 김가영 꺾고 시즌 2승…뱅크샷 12방으로 LPBA 6차 투어 정상",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436061"
     }
    ]
   },
   {
-   "keyword": "포스코 임금교섭 타결",
+   "keyword": "황희찬 교체, 샬케 대패!",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T23:40:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포스코, 5개월 만에 임금협상 최종 타결…기본급 2.6% 인상",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T00:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129091319092"
+     "title": "'황희찬 교체로 21분' 이렇게 처참할수가...리그에서 6골 넣은 샬케, 한...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T00:10:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005646690"
     },
     {
-     "title": "포항시의회, 포스코 노사 임금협상 최종 타결 환영",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261128500039"
+     "title": "'황희찬 교체 출전' 샬케, 파더보른 원정서 1-8 참패",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-28T23:57:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000012"
     },
     {
-     "title": "포항시의회, 포스코 임금협상 타결 환영…지역경제 안정 기대",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827"
+     "title": "대한민국 국대들 초비상이다...분데스리가 옌스부터 황희찬까지 줄줄이...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-11-28T23:55:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090636"
     }
    ]
   },
@@ -338,7 +307,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-11-28T23:58:00.000Z",
    "exclusive": false,
@@ -365,51 +334,23 @@
    ]
   },
   {
-   "keyword": "토익",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "토익도 AI 커닝 방지…\"안경에 보안 스티커\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930922?sid=102"
-    },
-    {
-     "title": "“AI 안경 쓰고 토익·텝스 만점?”…부정행위 사후 검증 ‘깜깜이’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-28T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770331?sid=102"
-    },
-    {
-     "title": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-28T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469172?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "어벤져스: 둠스데이",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-28T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "영화 '어벤져스: 둠스데이', 국내 아이맥스 상영 불발…'듄: 파트 3' 특별...",
+     "press": "lecturernews.com",
+     "publishedAt": "2026-11-29T00:28:00.000Z",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214698"
+    },
     {
      "title": "CJ ONE, '어벤져스: 둠스데이' 연계 문화 혜택…회원 초청 행사 진행",
      "press": "thepublic.kr",
@@ -421,12 +362,38 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-28T23:24:00.000Z",
      "link": "https://m.entertain.naver.com/article/018/0006416931"
+    }
+   ]
+  },
+  {
+   "keyword": "대만 지방선거 개표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대만 지방선거, 타이베이는 지켰는데 타이중은 왜 내줬나?",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T00:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766311"
     },
     {
-     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-28T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307303"
+     "title": "대만 지방선거, 국민당 타이베이 수성…민진당 타이중 탈환",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416943?sid=104"
+    },
+    {
+     "title": "대만, '탈원전 폐기' 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
+     "press": "etnews.com",
+     "publishedAt": "2026-11-28T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003490896?sid=100"
     }
    ]
   },
@@ -461,14 +428,64 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96161"
     }
    ]
+  },
+  {
+   "keyword": "신지아 시니어 그랑프리",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 4,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T00:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시니어 그랑프리 6차, 태극기 두른 신지아와 유영",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351143"
+    },
+    {
+     "title": "시니어 그랑프리 6차, 시상대 중앙에 선 신지아",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351144"
+    },
+    {
+     "title": "신지아, 시니어 그랑프리 첫 금메달",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351142"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2076,
-  "matched": 1022,
-  "avgLeadMin": 693,
+  "flagged": 2077,
+  "matched": 1025,
+  "avgLeadMin": 692,
   "recent": [
+   {
+    "keyword": "은가은 母 연락 두절",
+    "hitKeyword": "은가은 모 연락두절",
+    "hitAt": "2026-11-29T09:30:00+09:00",
+    "leadMin": 606
+   },
+   {
+    "keyword": "경주 산불",
+    "hitKeyword": "경주 야간 산불",
+    "hitAt": "2026-11-29T09:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "정수빈 당구선수",
+    "hitKeyword": "정수빈 시즌 2승",
+    "hitAt": "2026-11-29T09:30:00+09:00",
+    "leadMin": 33
+   },
    {
     "keyword": "LA 규모 5.0 지진",
     "hitKeyword": "LA 해상 5.0 지진",
@@ -510,24 +527,6 @@
     "hitKeyword": "신지아 4년 만 우승",
     "hitAt": "2026-11-29T07:30:00+09:00",
     "leadMin": 2063
-   },
-   {
-    "keyword": "신지아 시니어 그랑프리",
-    "hitKeyword": "신지아 4년 만 우승",
-    "hitAt": "2026-11-29T07:30:00+09:00",
-    "leadMin": 647
-   },
-   {
-    "keyword": "신지아 그랑프리 금메달",
-    "hitKeyword": "신지아 4년 만 우승",
-    "hitAt": "2026-11-29T07:30:00+09:00",
-    "leadMin": 596
-   },
-   {
-    "keyword": "신지아, 시니어 그랑프리 첫 금메달!",
-    "hitKeyword": "신지아 4년 만 우승",
-    "hitAt": "2026-11-29T07:30:00+09:00",
-    "leadMin": 566
    }
   ]
  }
