@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:21:01.437Z",
+ "builtAt": "2026-11-29T10:31:04.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 72,
-   "recent20": 20,
-   "press": 42,
-   "firstArticleAt": "2026-11-29T09:17:00.000Z",
+   "articles90": 70,
+   "recent20": 11,
+   "press": 43,
+   "firstArticleAt": "2026-11-29T09:20:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李 대통령, 조작기소 특검 직접 임명 시사…“권한 행사하고 책임져야”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-11-29T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134290?sid=100"
+     "title": "이재명 대통령 \"핵심지 부동산 하락…전월세 장기적 안정\"",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T10:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289006"
     },
     {
-     "title": "李대통령 \"김용범 자본시장개혁위원장에 전권…직접 만나볼까 한다\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T10:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129191506203"
+     "title": "[종합] 李대통령 \"집값 폭락하면 공공이 매입\"…특검 직접 임명도 시사",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:22:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000153"
     },
     {
-     "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-11-29T10:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240002"
+     "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-11-29T10:22:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092520"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 26,
+   "articles90": 30,
+   "recent20": 2,
+   "press": 27,
    "firstArticleAt": "2026-11-29T09:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남경필 장남, 출소 1년 만에 '구속'…'전 연인 폭행·스토킹 혐의'",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654124?sid=102"
+    },
     {
      "title": "남경필 장남, 전 연인 스토킹·폭행 혐의로 구속",
      "press": "mt.co.kr",
@@ -65,12 +71,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-11-29T10:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012303351?sid=102"
-    },
-    {
-     "title": "'전 연인 폭행·스토킹' 남경필 전 경기지사 아들 구속",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-11-29T10:04:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545368"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 28,
+   "articles90": 29,
    "recent20": 5,
    "press": 23,
-   "firstArticleAt": "2026-11-29T08:53:00.000Z",
+   "firstArticleAt": "2026-11-29T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"김정은, 내달 초 방중 가능성\"…단둥 호텔 예약 제한 등 동향 포착",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-29T10:30:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261129192639770153ddfb15a_1"
+    },
+    {
+     "title": "김정은 12월 초 訪中 가능성…단둥 접경지역 호텔 예약 제한",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T10:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129192254210"
+    },
     {
      "title": "\"김정은·시진핑 12월 초 정상회담 검토\" 日 보도 이어져…김정은 방중...",
      "press": "imaeil.com",
      "publishedAt": "2026-11-29T10:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001042986?sid=104"
-    },
-    {
-     "title": "李대통령 \"김정은 방중 가능성 있지만 미확정...양쪽 모두 대비\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-29T10:16:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567369"
-    },
-    {
-     "title": "압록강철교에 가림막… 김정은 ‘방중 열차’ 출발 신호",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T10:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888107?sid=104"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "nate"
    ],
    "articles90": 15,
-   "recent20": 2,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-11-29T09:06:00.000Z",
    "exclusive": true,
@@ -143,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T09:01:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,12 +176,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-11-29T08:53:00.000Z",
+   "firstArticleAt": "2026-11-29T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령 \"핵심지 부동산 하락…전월세 장기적 안정\"",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T10:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289006"
+    },
     {
      "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
      "press": "viewsnnews.com",
@@ -193,12 +199,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-11-29T10:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012303347?sid=100"
-    },
-    {
-     "title": "이 대통령 \"집값 하락 대비 공공매입 검토\"…핵심지 하락에 전월세 대책...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T09:54:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631721"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T08:56:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,9 +269,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2077,
-  "matched": 1020,
-  "avgLeadMin": 779,
+  "flagged": 2075,
+  "matched": 1018,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "삼성화재 5연승",
