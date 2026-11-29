@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T06:59:48.482Z",
+ "builtAt": "2026-11-29T07:09:52.254Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,86 +8,124 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "이용철 임명안 재가",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 78,
-   "recent20": 14,
-   "press": 62,
-   "firstArticleAt": "2026-11-29T05:32:00.000Z",
+   "articles90": 76,
+   "recent20": 9,
+   "press": 63,
+   "firstArticleAt": "2026-11-29T05:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이용철 신임 법무장관 “새로운 형사사법체계 안착 최우선 과제”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687302?sid=102"
+     "title": "법무부 수장 공백 끝났다…방사청장 출신 이용철, 사법개편 시험대",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-29T07:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395053?sid=100"
     },
     {
-     "title": "이용철 신임 법무장관 임명 재가…공백 3개월 만",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770434?sid=102"
+     "title": "李 대통령, 이용철 법무장관 임명 재가…3개월 만에 공백 해소",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T07:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556546?sid=100"
     },
     {
-     "title": "이용철 법무부 장관 ″새 형사사법체계 안착 최우선″",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611214?sid=102"
+     "title": "이재명 대통령, 이용철 법무부 장관 임명안 재가",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134253?sid=100"
     }
    ]
   },
   {
-   "keyword": "한동훈 제명 무효 가처분 신청",
+   "keyword": "한동훈 제명 가처분 신청",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 63,
-   "recent20": 11,
-   "press": 58,
-   "firstArticleAt": "2026-11-29T05:31:00.000Z",
+   "recent20": 14,
+   "press": 51,
+   "firstArticleAt": "2026-11-29T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"제명 무효하라\" 한동훈, 장동혁에 법적 대응",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-29T06:58:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089109"
+     "title": "기자회견하는 한동훈 무소속 의원",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T07:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766556"
     },
     {
-     "title": "한동훈, 국민의힘 제명에 법적 대응…“기획 숙청 바로잡겠다”",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003491012?sid=100"
+     "title": "국민의힘의 제명 결의 효력정지 가처분 신청 관련 기자회견하는 한동훈",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T07:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766555"
     },
     {
-     "title": "한동훈 \"법원에 '조작 제명' 무효소송·가처분 신청…반드시 돌아온다\"",
-     "press": "newsworks.co.kr",
+     "title": "한동훈, ‘조작 제명’ 법적 대응 예고…“내주 무효소송·가처분 신청...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-11-29T07:06:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261129160348652067191f6c6e_12"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성 라이온즈 우승 카퍼레이드",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 46,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T06:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 도심 수놓은 '푸른 함성'…삼성라이온즈 통산 9번째 한국시리즈 우...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-11-29T07:06:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=562579"
+    },
+    {
+     "title": "우승 기념행사에 몰린 인파",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T07:04:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/001/0016469770"
+    },
+    {
+     "title": "팬들과 인사 나누는 삼성 선수단",
+     "press": "yna.co.kr",
      "publishedAt": "2026-11-29T06:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904850"
+     "link": "https://m.sports.naver.com/kbaseball/article/001/0016469761"
     }
    ]
   },
   {
    "keyword": "건강",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T06:18:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T06:32:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "\"암 아니랬는데\"…건강검진서 폐암 놓친 의사에 법원 '3.5억 배상' 판결",
+     "press": "pressian.com",
+     "publishedAt": "2026-11-29T07:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468074?sid=102"
+    },
     {
      "title": "의성군 가음면, 주민이 직접 만드는 건강복지 계획 1차 워크숍 열었다",
      "press": "dkilbo.com",
@@ -99,44 +137,38 @@
      "press": "dkilbo.com",
      "publishedAt": "2026-11-29T06:46:00.000Z",
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=562545"
-    },
-    {
-     "title": "대구 달서구, 금연·절주 정책 두 분야서 성과...건강한 생활환경 조성...",
-     "press": "pressian.com",
-     "publishedAt": "2026-11-29T06:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468063?sid=102"
     }
    ]
   },
   {
-   "keyword": "중소기업 경기전망지수",
+   "keyword": "진달래 아나운서 오늘 결혼",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T05:50:00.000Z",
+   "firstArticleAt": "2026-11-29T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중소기업 경기전망지수 석 달 연속 하락…12월 지수 79.8",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-29T06:44:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96191"
+     "title": "진달래 아나, 훈남 남편과 오늘(29일) 결혼 기습 발표 “이런 날이 올 줄...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T06:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192344"
     },
     {
-     "title": "중소기업 경기전망지수 79.8…석달째 뒷걸음질",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546495?sid=101"
+     "title": "진달래 SBS스포츠 아나운서, 오늘(29일) 백년가약…“따뜻한 시선 부탁...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-11-29T06:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762301"
     },
     {
-     "title": "내수·수출 전망 함께 하락…중소기업 체감경기 80선 아래로",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-29T06:16:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921540"
+     "title": "진달래 아나운서, 오늘 결혼…\"든든하고 선한 신랑 만나\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T06:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447912"
     }
    ]
   },
@@ -173,44 +205,50 @@
    ]
   },
   {
-   "keyword": "조작기소 특검법 규탄하는 장동혁",
+   "keyword": "장동혁 대표 규탄 발언",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 15,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-11-29T05:52:00.000Z",
+   "firstArticleAt": "2026-11-29T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연단 향하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469716?sid=100"
+    },
+    {
+     "title": "인사하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469717?sid=100"
+    },
     {
      "title": "문경새재서 '조작기소 특검법' 규탄 발언하는 장동혁 대표",
      "press": "yna.co.kr",
      "publishedAt": "2026-11-29T06:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016469714?sid=100"
-    },
-    {
-     "title": "참석자들에게 인사하는 장동혁",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316207?sid=100"
-    },
-    {
-     "title": "장동혁 대표, 조작기소 특검법 규탄대회",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316206?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2068,
-  "matched": 1017,
-  "avgLeadMin": 765,
+  "flagged": 2066,
+  "matched": 1015,
+  "avgLeadMin": 766,
   "recent": [
+   {
+    "keyword": "홍창기 선수",
+    "hitKeyword": "박동원 홍창기 팬 인사",
+    "hitAt": "2026-11-29T16:00:00+09:00",
+    "leadMin": 51
+   },
    {
     "keyword": "휴대전화 공범 수사",
     "hitKeyword": "이진우 휴대전화 확보",
@@ -264,12 +302,6 @@
     "hitKeyword": "김영광 복귀",
     "hitAt": "2026-11-29T14:30:00+09:00",
     "leadMin": 1228
-   },
-   {
-    "keyword": "김영광, 보복운전 한 달 만에 복귀",
-    "hitKeyword": "김영광 복귀",
-    "hitAt": "2026-11-29T14:30:00+09:00",
-    "leadMin": 1187
    }
   ]
  }
