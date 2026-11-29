@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T05:29:11.398Z",
+ "builtAt": "2026-11-29T05:39:14.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "정부, 고 명진스님 무궁화장 추서",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-11-29T04:00:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T04:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,10 +36,10 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005770394?sid=103"
     },
     {
-     "title": "고 명진 스님에 국민훈장 무궁화장 추서…“한국 불교 신뢰 높여”",
-     "press": "hani.co.kr",
+     "title": "정부, 고(故) 명진스님에 국민훈장 무궁화장 추서",
+     "press": "joongang.co.kr",
      "publishedAt": "2026-11-29T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834436?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/025/0003568668?sid=103"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T04:00:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-29T04:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신한금융 진옥동 회장, 기부·지역 상생 공로로 대통령표창 수상",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-11-29T05:36:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567357"
+    },
     {
      "title": "진옥동 신한금융 회장, 사회연대경제 발전에 대통령표창 수상",
      "press": "efnews.co.kr",
@@ -65,108 +72,38 @@
      "press": "mbnmoney.mbn.co.kr",
      "publishedAt": "2026-11-29T05:10:00.000Z",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005972562"
-    },
-    {
-     "title": "진옥동 신한금융 회장, 사회연대경제 발전 공로로 대통령표창 수상",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-11-29T04:58:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121674"
     }
    ]
   },
   {
-   "keyword": "진달래 아나운서, 든든하고 선한 결혼식",
+   "keyword": "한동훈 기자회견",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘SBS 스포츠’ 진달래 아나운서, 오늘(29일) 결혼…품절녀 대열 합류",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-29T05:10:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795928905531722006"
-    },
-    {
-     "title": "'야구 여신' 진달래 아나운서, 예식 당일에 깜짝 결혼 발표…훈남 신랑...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T05:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494327"
-    },
-    {
-     "title": "'미스코리아 출신' 진달래 아나운서, 오늘(29일) 깜짝 결혼…\"실감 안 나...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T04:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085178"
-    }
-   ]
-  },
-  {
-   "keyword": "조국혁신당 조희대 대법원장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 6,
    "press": 7,
-   "firstArticleAt": "2026-11-29T04:04:00.000Z",
+   "firstArticleAt": "2026-11-29T05:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "혁신당, 조희대 탄핵 사유 4가지 제시…\"12월 3일 의결하자\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T05:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000522980?sid=100"
+     "title": "[속보]한동훈 “제명 징계 무효 소송·가처분 신청하겠다”",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T05:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765957?sid=100"
     },
     {
-     "title": "내홍 시달리는 여야…'조희대 탄핵' 설전 계속",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931032?sid=100"
+     "title": "[속보]한동훈, \"제명결의 무효확인 소송 하겠다\"",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T05:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162523?sid=100"
     },
     {
-     "title": "혁신당, 민주당에 '3일 조희대 탄핵안 처리' 촉구‥\"각하 우려\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538743?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "반도체 초과 소득 576조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체발 '576조원' 초과 부가가치…내년부터 내수에 '온기'",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-11-29T05:02:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261129500063"
-    },
-    {
-     "title": "반도체 초호황이 만든 576조 … 가계 몫은 고작 7%, 그마저도 'IT 성과급...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-11-29T04:40:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950081.html"
-    },
-    {
-     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
+     "title": "[속보] 한동훈 \"국힘 돌아갈 것…제명 결의 무효 확인 소송 제기\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-11-29T05:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000193848?sid=100"
     }
    ]
   },
@@ -175,13 +112,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-11-29T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금감원, PB 단기성과 영업 개선 가이드라인 검토…소비자 보호 교육 강...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T05:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611206?sid=101"
+    },
     {
      "title": "금감원, 금융상품 설계부터 소비자 보호 강화 표준설명자료 마련",
      "press": "nocutnews.co.kr",
@@ -193,12 +136,70 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-11-29T04:58:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011123"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘 가자 서안 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T04:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘군 가자지구 진료소 경비원 등 3명 사살",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T05:31:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087708"
     },
     {
-     "title": "금감원, 금융상품 설계 단계부터 소비자 보호 강화",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406673?sid=101"
+     "title": "네타냐후 실권 위기에도 가자·서안 무차별 공격",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439619?sid=104"
+    },
+    {
+     "title": "이스라엘군, 가자·서안 공격 계속…네타냐후는 연정 협상 난항",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162520?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "재혼 황후 53개국 1위 흥행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T04:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'재혼 황후', 종영 후에도 뜨겁다…디즈니+ 글로벌 1위 '53개국 정상 석...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T05:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129142816693"
+    },
+    {
+     "title": "'재혼 황후', 종영해도 신드롬ing..디즈니+ 글로벌 1위 달성",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T05:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490932"
+    },
+    {
+     "title": "‘재혼 황후' 53개국 1위…글로벌 흥행 계속",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T04:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128973"
     }
    ]
   },
@@ -207,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T04:07:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T04:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,66 +236,34 @@
    ]
   },
   {
-   "keyword": "재혼 황후 53개국 1위",
+   "keyword": "고등어 가격 상승",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
+   "articles90": 7,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-29T04:21:00.000Z",
+   "firstArticleAt": "2026-11-29T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'재혼 황후', 종영해도 신드롬ing..디즈니+ 글로벌 1위 달성",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T05:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490932"
+     "title": "고등어·오징어 가격 증가…서민 장바구니 부담↑",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-29T04:40:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089014"
     },
     {
-     "title": "‘재혼 황후' 53개국 1위…글로벌 흥행 계속",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T04:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128973"
+     "title": "가격 상승한 국민생선 고등어",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T04:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315992?sid=101"
     },
     {
-     "title": "‘재혼 황후’, 전 세계가 과몰입…53개국 1위 글로벌 흥행 질주",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-29T04:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307354"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 미래대응기금 비판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"무능한 가장이 빚내서 명품 사고 스포츠카\"…장동혁, 미래대응기금 폐...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042912?sid=100"
-    },
-    {
-     "title": "장동혁 \"미래대응기금 폐지해야…미래세대에 빚 떠넘겨\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-29T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193836?sid=100"
-    },
-    {
-     "title": "장동혁 “162조 미래대응기금, 총선용 재정 저수지…폐지해야”",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004178950?sid=100"
+     "title": "국민생선 고등어, 어획량 감소 등 영향으로 가격 상승",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315990?sid=101"
     }
    ]
   },
@@ -329,46 +298,32 @@
      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923656"
     }
    ]
-  },
-  {
-   "keyword": "플래툰 컨벤션",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "밀리터리 전문 전시 제38회 플래툰 컨벤션",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315960?sid=102"
-    },
-    {
-     "title": "밀리터리 축제, 제38회 플래툰 컨벤션",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315956?sid=102"
-    },
-    {
-     "title": "제38회 플래툰 컨벤션",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315961?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2077,
-  "matched": 1028,
+  "flagged": 2073,
+  "matched": 1024,
   "avgLeadMin": 760,
   "recent": [
+   {
+    "keyword": "김영광, 보복운전 한 달 만 복귀",
+    "hitKeyword": "김영광 복귀",
+    "hitAt": "2026-11-29T14:30:00+09:00",
+    "leadMin": 1228
+   },
+   {
+    "keyword": "김영광, 보복운전 한 달 만에 복귀",
+    "hitKeyword": "김영광 복귀",
+    "hitAt": "2026-11-29T14:30:00+09:00",
+    "leadMin": 1187
+   },
+   {
+    "keyword": "반도체 초과 소득 576조",
+    "hitKeyword": "반도체 초과이익 배분",
+    "hitAt": "2026-11-29T14:30:00+09:00",
+    "leadMin": 111
+   },
    {
     "keyword": "곽시양 유지애 결혼식",
     "hitKeyword": "곽시양 유지애 결혼",
@@ -410,24 +365,6 @@
     "hitKeyword": "상장폐지 기준 완화",
     "hitAt": "2026-11-29T13:30:00+09:00",
     "leadMin": 1
-   },
-   {
-    "keyword": "김정은",
-    "hitKeyword": "김정은 시진핑 회담 검토",
-    "hitAt": "2026-11-29T13:00:00+09:00",
-    "leadMin": 9884
-   },
-   {
-    "keyword": "김정은, 10개국 신임장 접수",
-    "hitKeyword": "김정은 시진핑 회담 검토",
-    "hitAt": "2026-11-29T13:00:00+09:00",
-    "leadMin": 8979
-   },
-   {
-    "keyword": "김정은 대사 신임장 접수",
-    "hitKeyword": "김정은 시진핑 회담 검토",
-    "hitAt": "2026-11-29T13:00:00+09:00",
-    "leadMin": 8959
    }
   ]
  }
