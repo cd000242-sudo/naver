@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T21:44:36.098Z",
+ "builtAt": "2026-11-29T21:54:39.985Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 16,
+   "articles90": 22,
+   "recent20": 5,
+   "press": 20,
    "firstArticleAt": "2026-11-29T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오늘 전국법관대표회의…'조희대 탄핵 추진'에 입장 내나",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523025?sid=102"
+     "title": "오늘 전국법관대표회의...'曺 탄핵추진'에 공동 입장 나오나",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-29T21:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785704"
     },
     {
-     "title": "'조희대 탄핵 추진' 입장 내나…오늘 전국법관대표회의",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654140?sid=102"
+     "title": "일주일 당겨 열리는 전국법관대표회의…'조희대 탄핵 중단' vs '신중론'",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-29T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122484?sid=100"
     },
     {
-     "title": "'조희대 탄핵' 대응 안건 상정되나…오늘 전국법관대표회의",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T21:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359670?sid=102"
+     "title": "'조희대 탄핵' 문제 외에 법관대표들이 논의해야 할 것",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-29T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537635?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 4,
+   "articles90": 15,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-11-29T20:23:00.000Z",
+   "firstArticleAt": "2026-11-29T20:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931150?sid=104"
+    },
     {
      "title": "스페인 \"우파 과반\"…극우 연립정부 꾸려지나",
      "press": "news.sbs.co.kr",
@@ -65,12 +71,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-11-29T21:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001208072?sid=104"
-    },
-    {
-     "title": "스페인도 우향우…“총선서 보수·극우 연합 과반 전망”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T21:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730046?sid=104"
     }
    ]
   },
@@ -79,62 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T20:22:00.000Z",
+   "articles90": 19,
+   "recent20": 8,
+   "press": 13,
+   "firstArticleAt": "2026-11-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨황 청문회 벼르는 미 의회 대중국 강경파 의원들",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546532?sid=101"
+     "title": "젠슨 황 출석 앞두고 美의회 초당적 압박…엄호 나선 백악관",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849301?sid=104"
     },
     {
-     "title": "젠슨황 증언 벼르는 미국 의회 대중 매파…여당 의원 “황, 신뢰 없어”",
+     "title": "트럼프, 이번 주 ‘젠슨 황 청문회’ 앞두고 밴스와 이례적 골프 회동",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303464?sid=104"
+     "publishedAt": "2026-11-29T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303472?sid=104"
     },
     {
-     "title": "젠슨 황 의회 청문회 줄줄이 예정‥\"앨리스 황에 더 관심\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T21:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538825?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "SAT 시행기관 해킹",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T20:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 SAT 시행 기관, 해킹에 일부 개인 정보 노출...중국어 기반 AI 이용...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T21:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439808?sid=104"
-    },
-    {
-     "title": "美 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T21:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003491089?sid=105"
-    },
-    {
-     "title": "미 SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406751?sid=104"
+     "title": "\"황, 신뢰 없어\"…청문회서 젠슨황 벼르는 미국 의회 대중 매파",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359676?sid=104"
     }
    ]
   },
@@ -144,7 +112,7 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-11-29T21:00:00.000Z",
    "exclusive": false,
@@ -171,12 +139,76 @@
    ]
   },
   {
+   "keyword": "엔비디아",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[MUST KNOW5]엔비디아, 젠슨 황 복귀에도 남은 리스크…“이전과 같지 않...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417256?sid=101"
+    },
+    {
+     "title": "[뉴욕 주간전망] 엔비디아 불확실성 해소 여부에 주목",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-11-29T21:40:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147639"
+    },
+    {
+     "title": "이번 주 엔비디아 사태 청문회‥\"초점은 엘리스 황\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538817?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "승리",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T20:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"스페인 총선, 보수 국민당 승리 전망…극우 복스와 연정 불가피\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-29T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395063?sid=104"
+    },
+    {
+     "title": "\"끝까지 집중력 가져가면서 팀 승리에 기여하겠다\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/088/0001043002"
+    },
+    {
+     "title": "\"승리, 승리, 승리\" 세징야의 마지막 각오 \"다른 목표는 없다\" [케터뷰]",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-11-29T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115376"
+    }
+   ]
+  },
+  {
    "keyword": "2026년 11월 30일 운세",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-29T21:00:00.000Z",
    "exclusive": false,
@@ -203,14 +235,46 @@
    ]
   },
   {
+   "keyword": "김혜수 임지호 추모",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜수, 故임지호 5년째 추모",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T21:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300014"
+    },
+    {
+     "title": "김혜수, '방랑식객' 故 임지호 묘소 찾아 변함없는 추모",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014352113"
+    },
+    {
+     "title": "김혜수, 임지호 묘소 또 찾아-5년째 방랑식객 추모",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-29T21:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96192"
+    }
+   ]
+  },
+  {
    "keyword": "스위스 무기수출 규제 완화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T20:21:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T20:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,14 +299,46 @@
    ]
   },
   {
+   "keyword": "검사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T20:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인하대·시냅스이미징, 반도체 검사장비 인공지능 기술 개발",
+     "press": "naeil.com",
+     "publishedAt": "2026-11-29T21:42:00.000Z",
+     "link": "https://www.naeil.com/news/read/610466?ref=naver"
+    },
+    {
+     "title": "약은 급여인데 검사는 비급여… 정밀암 환자 울리는 '진단 장벽'",
+     "press": "hitnews.co.kr",
+     "publishedAt": "2026-11-29T21:12:00.000Z",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81088"
+    },
+    {
+     "title": "\"검사도 시술도 빨리 시작\"…확 달라진 난임치료[인터뷰]",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352100?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "투자",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T21:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T21:10:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -267,42 +363,9 @@
    ]
   },
   {
-   "keyword": "김혜수 임지호 묘소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T21:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김혜수, 임지호 묘소 또 찾아-5년째 방랑식객 추모",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-29T21:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96192"
-    },
-    {
-     "title": "김혜수, 방랑식객 임지호 4주기 추모 사진 공개",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T21:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087853"
-    },
-    {
-     "title": "故최불암 장례식 내내 지킨 김혜수, '심장마비 사망' 故임지호 묘소 방...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T21:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491002"
-    }
-   ]
-  },
-  {
    "keyword": "배당",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -334,9 +397,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2050,
-  "matched": 999,
-  "avgLeadMin": 765,
+  "flagged": 2052,
+  "matched": 997,
+  "avgLeadMin": 767,
   "recent": [
    {
     "keyword": "신인감독 김연경 2",
