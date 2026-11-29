@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:00:52.186Z",
+ "builtAt": "2026-11-29T10:10:56.518Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 73,
-   "recent20": 19,
-   "press": 41,
-   "firstArticleAt": "2026-11-29T08:54:00.000Z",
+   "articles90": 72,
+   "recent20": 22,
+   "press": 43,
+   "firstArticleAt": "2026-11-29T09:08:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李대통령 “핵심 지역 집값 놀랄 정도로 떨어져…폭락 대비해야”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836296?sid=100"
+     "title": "李대통령, 초광역특구 노동규제 완화 신중…\"52시간 특례, 기업도 실익...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-29T10:10:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447109"
     },
     {
-     "title": "李대통령, 북악산 산행 중 등산화 밑창 ‘뚝’…20년 된 낡은 등산화",
-     "press": "jjan.kr",
-     "publishedAt": "2026-11-29T09:58:00.000Z",
-     "link": "https://www.jjan.kr/article/20261129500524"
+     "title": "이 대통령 “핵심지 부동산 황당할 정도로 떨어져”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-29T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369076?sid=100"
     },
     {
-     "title": "李대통령 \"김용범에 자본시장대전환위 전권…조만간 직접 만나겠다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316423?sid=100"
+     "title": "李대통령 \"책임지고 권한 행사가 정상\"…조작기소 특검 직접 임명 시사",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:08:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000150"
     }
    ]
   },
   {
-   "keyword": "SOOP 창단 첫 승!",
+   "keyword": "김정은 방중 가능성",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 30,
-   "recent20": 4,
-   "press": 18,
+   "articles90": 29,
+   "recent20": 5,
+   "press": 23,
    "firstArticleAt": "2026-11-29T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[AI상보] '창단 첫 승' SOOP, 한국도로공사 3-0 완파…개막 7연패 탈출",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T09:54:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000143"
+     "title": "김정은, 시진핑 만나면 트럼프에 무슨 메시지…핵 문제 쟁점",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351943?sid=104"
     },
     {
-     "title": "마침내 ‘연패의 숲’에서 벗어난 SOOP...도로공사 꺾고 창단 첫 승 달성",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:52:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/410/0001148664"
+     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931087?sid=100"
     },
     {
-     "title": "창단 첫 승에도 배고픈 김세진 SOOP 수퍼스 감독…\"아직 갈 길이 멀다\"",
-     "press": "namdonews.com",
-     "publishedAt": "2026-11-29T09:46:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=930788"
+     "title": "김정은 15개월 만의 '베이징행' 가능성…北 대사관 이달 초 공사 정황",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654113?sid=100"
     }
    ]
   },
   {
-   "keyword": "한동훈 무효 소송",
+   "keyword": "한동훈 제명 무효 소송",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T08:36:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T09:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'법적 대응' 나선 한동훈 \"무효 소송 내겠다\"…당권파 \"재징계 입장 변...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654114?sid=100"
+    },
     {
      "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나",
      "press": "newscj.com",
@@ -98,27 +103,27 @@
      "press": "ichannela.com",
      "publishedAt": "2026-11-29T09:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369064?sid=100"
-    },
-    {
-     "title": "한동훈 “제명 무효 가처분 신청… 정치적 해법 기대 어려워”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888088?sid=100"
     }
    ]
   },
   {
    "keyword": "핵심지 전월세 안정",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T08:37:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T08:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 “핵심지 부동산 하락 놀라워”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303347?sid=100"
+    },
     {
      "title": "이 대통령 \"집값 하락 대비 공공매입 검토\"…핵심지 하락에 전월세 대책...",
      "press": "cbci.co.kr",
@@ -130,59 +135,27 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-11-29T09:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002439700?sid=100"
-    },
-    {
-     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351928?sid=100"
     }
    ]
   },
   {
-   "keyword": "동맹",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T09:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"자주파·동맹파 무슨 상관? 국익 잘 챙기면 돼\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-29T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537626?sid=100"
-    },
-    {
-     "title": "‘동맹 저주론’의 진실과 허구 [문정인 칼럼]",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834490?sid=110"
-    },
-    {
-     "title": "李 대통령 \"외교·안보 인사, 자주파든 동맹파든 무슨 관계있나\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T09:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556564?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
+   "keyword": "하정우·차정원 결혼식 공동사회",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T08:37:00.000Z",
+   "firstArticleAt": "2026-11-29T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하정우♥차정원 결혼식, 김남길·주지훈 공동 사회…“FM대로 진행”",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T10:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544115"
+    },
     {
      "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
      "press": "stoo.com",
@@ -194,118 +167,46 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-11-29T09:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002085217"
-    },
-    {
-     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T09:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646850"
-    }
-   ]
-  },
-  {
-   "keyword": "역주행",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T08:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경북경찰, 만취상태로 고속도로 역주행한 20대 검거",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-11-29T08:50:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261129105631AE09290&id=213900"
-    },
-    {
-     "title": "만취 상태로 고속도로 역주행…20대 경찰에 덜미",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836287?sid=102"
-    },
-    {
-     "title": "[속보] 만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 운전자 검거",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-11-29T08:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234190?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "증안펀드 규모 확충",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T09:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘증안펀드’ 확충에 힘 실은 이 대통령…“수급 효과 있겠나”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834493?sid=101"
-    },
-    {
-     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770593?sid=100"
-    },
-    {
-     "title": "증안펀드 규모 확충 힘실은 李 \"그 정도로 효과 있을지 모르겠다\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770588?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "가격",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T09:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "매출 부진·원자재 가격 상승… 中企 경기전망 석달째 하락",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611255?sid=101"
-    },
-    {
-     "title": "오징어·고등어 어획 부진에 가격 상승…장바구니 부담 커져",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092462"
-    },
-    {
-     "title": "급락장에 벌어진 목표가 격차… 시총 톱10 괴리율 90% 넘어",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T09:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611236?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2077,
-  "matched": 1019,
-  "avgLeadMin": 781,
+  "flagged": 2074,
+  "matched": 1020,
+  "avgLeadMin": 779,
   "recent": [
+   {
+    "keyword": "삼성화재 5연승",
+    "hitKeyword": "삼성화재 배구 선두 질주",
+    "hitAt": "2026-11-29T19:00:00+09:00",
+    "leadMin": 59
+   },
+   {
+    "keyword": "40대 영포티 금지!",
+    "hitKeyword": "영포티 금지 목록",
+    "hitAt": "2026-11-29T19:00:00+09:00",
+    "leadMin": 39
+   },
+   {
+    "keyword": "역주행",
+    "hitKeyword": "중앙고속도로 만취 역주행",
+    "hitAt": "2026-11-29T19:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "삼성화재 현대캐피탈 5연승",
+    "hitKeyword": "삼성화재 배구 선두 질주",
+    "hitAt": "2026-11-29T19:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "SOOP 창단 첫 승!",
+    "hitKeyword": "SOOP 창단 첫 승",
+    "hitAt": "2026-11-29T19:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "김민석 취임 100일, 당청 안정 필요",
     "hitKeyword": "100일 거짓말 최종회",
@@ -335,36 +236,6 @@
     "hitKeyword": "미스코리아 진달래 결혼",
     "hitAt": "2026-11-29T18:30:00+09:00",
     "leadMin": 271
-   },
-   {
-    "keyword": "거짓말의 로맨스 100일",
-    "hitKeyword": "100일 거짓말 최종회",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 261
-   },
-   {
-    "keyword": "진달래 아나운서 오늘 결혼",
-    "hitKeyword": "미스코리아 진달래 결혼",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 140
-   },
-   {
-    "keyword": "휴머노이드",
-    "hitKeyword": "삼성전자 휴머노이드 공개",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 7554
-   },
-   {
-    "keyword": "GS칼텍스 5연승",
-    "hitKeyword": "삼성화재 5연승 선두",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 2673
-   },
-   {
-    "keyword": "30점 GS칼텍스 5연승",
-    "hitKeyword": "삼성화재 5연승 선두",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 2653
    }
   ]
  }
