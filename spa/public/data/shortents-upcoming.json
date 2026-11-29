@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T09:30:42.424Z",
+ "builtAt": "2026-11-29T09:40:45.368Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,51 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 79,
-   "recent20": 26,
-   "press": 47,
-   "firstArticleAt": "2026-11-29T08:30:00.000Z",
+   "articles90": 73,
+   "recent20": 22,
+   "press": 43,
+   "firstArticleAt": "2026-11-29T08:40:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"호남 반도체 팹 유치에 정치적 운명 걸 것…수도권 전력·용...",
+     "title": "이 대통령 \"부동산 핵심지 놀랄 정도로 하락...폭락에 대비\"",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162538?sid=100"
+    },
+    {
+     "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523001?sid=100"
+    },
+    {
+     "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\"",
      "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T09:28:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447106"
-    },
-    {
-     "title": "李대통령 “기업을 선수로 내세우는 국가 경쟁 시대”…호남 투자 권유...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T09:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654374"
-    },
-    {
-     "title": "李대통령 \"김용범 위원장에 자본시장 개혁 전권 위임\"…KRX 이사장직도 ...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849261?sid=100"
+     "publishedAt": "2026-11-29T09:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447107"
     }
    ]
   },
   {
    "keyword": "한동훈 기자회견 국민의힘",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-11-29T08:01:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-11-29T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +81,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T08:03:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +109,34 @@
    ]
   },
   {
-   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
+   "keyword": "삼성화재 현대캐피탈 5연승",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T08:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T09:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110143585556"
-    },
-    {
-     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T09:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085217"
-    },
-    {
-     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T09:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646850"
-    }
-   ]
-  },
-  {
-   "keyword": "인사하는 삼성 선수단",
-   "sources": [
-    "signal.bz"
-   ],
    "articles90": 9,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T08:07:00.000Z",
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T08:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성 우승 기념 카퍼레이드 찾은 시민들…“라이온즈와 하나돼 행복했다...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-11-29T09:28:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129023543656"
+     "title": "'대역전패' 위기 속 '깜짝' 코트 돌진, 결국 5연승+선두 질주...틸리카이...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T09:32:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004129007"
     },
     {
-     "title": "대구 도심은 온통 푸른 물결… 삼성 라이온즈 우승 카퍼레이드",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012360?sid=102"
+     "title": "삼성화재, 현대캐피탈 꺾고 꺾고 5연승…선두 질주",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T09:27:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/055/0001406707"
     },
     {
-     "title": "“삼성 팬이라 자랑스럽다”…대구 도심 푸르게 물들인 삼성 V9 카퍼레이...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704211?sid=102"
+     "title": "삼성화재, 현대캐피탈 꺾고 5연승…선두 수성",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T09:16:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/005/0001888080"
     }
    ]
   },
@@ -175,62 +145,63 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 8,
    "recent20": 3,
-   "press": 6,
+   "press": 8,
    "firstArticleAt": "2026-11-29T08:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李대통령 \"나는 동맹파이면서 자주파\"…김정은 방중 가능성엔 \"확정된 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849262?sid=100"
+    },
+    {
+     "title": "李 \"김정은 방중 가능성 있어…한미동맹·자주성 모두 중요\"",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-29T09:30:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202611291827014404153ddfb15a_1"
+    },
+    {
      "title": "李대통령 \"한미 얽매여 타국 관계 포기 안돼…난 동맹파이자 자주파\"",
      "press": "mt.co.kr",
      "publishedAt": "2026-11-29T09:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005447956?sid=100"
-    },
-    {
-     "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…나는 동맹파면서 자주...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546502?sid=101"
-    },
-    {
-     "title": "李대통령 “김정은 방중 가능성 있지만 확정 아냐…난 동맹파이면서 자...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704212?sid=100"
     }
    ]
   },
   {
-   "keyword": "이용철 법무장관 새 형사사법체계 안착",
+   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 7,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T08:19:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-29T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이용철, 내일 법무장관 취임…\"새 형사사법체계 안착 최우선 과제\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654104?sid=102"
+     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T09:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085217"
     },
     {
-     "title": "이용철 신임 법무부 장관, \"새 형사사법체계 안착 최우선 삼을 것\"",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-11-29T08:30:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=218935"
+     "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T09:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110143585556"
     },
     {
-     "title": "이용철 법무부 장관 30일 취임 \"새 형사사법체계 안착 최우선\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770552?sid=102"
+     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T09:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646850"
     }
    ]
   },
@@ -263,6 +234,38 @@
      "press": "kwnews.co.kr",
      "publishedAt": "2026-11-29T08:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001234190?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조국혁신당 제2창당 선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T08:33:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조국혁신당 창당 1000일, 당명 변경 공식화…\"민주당과 경쟁할 것\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-11-29T09:08:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316499"
+    },
+    {
+     "title": "조국혁신당 창당 1000일, 제2의 창당 선언",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T09:00:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087816"
+    },
+    {
+     "title": "창당 1000일 조국혁신당…문재인은 ‘연대와 통합’, 신장식은 ‘민주당...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-11-29T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053726?sid=100"
     }
    ]
   },
@@ -329,14 +332,88 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005447945?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "증안펀드 규모 확충",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T08:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770593?sid=100"
+    },
+    {
+     "title": "증안펀드 규모 확충 힘실은 李 \"그 정도로 효과 있을지 모르겠다\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770588?sid=100"
+    },
+    {
+     "title": "'증안펀드 20조원론' 부상⋯5대 금융 최대 2조원씩 출자 검토",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T08:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654325"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2083,
-  "matched": 1018,
-  "avgLeadMin": 773,
+  "flagged": 2082,
+  "matched": 1023,
+  "avgLeadMin": 784,
   "recent": [
+   {
+    "keyword": "김민석 취임 100일, 당청 안정 필요",
+    "hitKeyword": "100일 거짓말 최종회",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 7684
+   },
+   {
+    "keyword": "김민석 취임 100일",
+    "hitKeyword": "100일 거짓말 최종회",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 7604
+   },
+   {
+    "keyword": "진달래 아나운서",
+    "hitKeyword": "미스코리아 진달래 결혼",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 311
+   },
+   {
+    "keyword": "진달래 결혼",
+    "hitKeyword": "미스코리아 진달래 결혼",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 281
+   },
+   {
+    "keyword": "진달래 아나운서, 든든하고 선한 결혼식",
+    "hitKeyword": "미스코리아 진달래 결혼",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 271
+   },
+   {
+    "keyword": "거짓말의 로맨스 100일",
+    "hitKeyword": "100일 거짓말 최종회",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 261
+   },
+   {
+    "keyword": "진달래 아나운서 오늘 결혼",
+    "hitKeyword": "미스코리아 진달래 결혼",
+    "hitAt": "2026-11-29T18:30:00+09:00",
+    "leadMin": 140
+   },
    {
     "keyword": "휴머노이드",
     "hitKeyword": "삼성전자 휴머노이드 공개",
@@ -354,48 +431,6 @@
     "hitKeyword": "삼성화재 5연승 선두",
     "hitAt": "2026-11-29T18:00:00+09:00",
     "leadMin": 2653
-   },
-   {
-    "keyword": "실바 30점으로 5연승 질주",
-    "hitKeyword": "삼성화재 5연승 선두",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 2633
-   },
-   {
-    "keyword": "실바 30점 GS칼텍스 5연승",
-    "hitKeyword": "삼성화재 5연승 선두",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 2552
-   },
-   {
-    "keyword": "배우",
-    "hitKeyword": "일본 배우 적발",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 502
-   },
-   {
-    "keyword": "삼성 라이온즈 우승 카퍼레이드",
-    "hitKeyword": "삼성라이온즈 카퍼레이드",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 110
-   },
-   {
-    "keyword": "삼성 우승 카퍼레이드",
-    "hitKeyword": "삼성라이온즈 카퍼레이드",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 90
-   },
-   {
-    "keyword": "삼성 라이온즈 카퍼레이드",
-    "hitKeyword": "삼성라이온즈 카퍼레이드",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "라이온즈 우승 카퍼레이드",
-    "hitKeyword": "삼성라이온즈 카퍼레이드",
-    "hitAt": "2026-11-29T18:00:00+09:00",
-    "leadMin": 20
    }
   ]
  }
