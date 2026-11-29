@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T13:32:02.681Z",
+ "builtAt": "2026-11-29T13:42:05.646Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "알바니아 반정부 시위",
+   "keyword": "서인영 예비 남편",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T12:04:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 사위 개발 사업에 성난 알바니아…수만명 총리 퇴진 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T13:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406740?sid=104"
+     "title": "서인영, 재혼 결심한 이유 있었다…\"♥예비 남편이 날 살려줘, 너무 고...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T13:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085237"
     },
     {
-     "title": "트럼프 사위 연루된 리조트 개발에 반발…알바니아 수만명 “총리 퇴진...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417203?sid=104"
+     "title": "'12월 재혼' 서인영 \"예비남편 초혼…왠지 모를 미안함 있다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T13:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523023"
     },
     {
-     "title": "트럼프 사위 개발사업에 알바니아 반정부 시위…30명 부상",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122478?sid=104"
+     "title": "'12월 재혼' 서인영, 또 성급했네…\"♥최지훈과 연락 끊으려다 키스 빡...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T13:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129027"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-29T12:28:00.000Z",
    "exclusive": false,
@@ -71,70 +71,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-11-29T13:15:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005646912"
-    }
-   ]
-  },
-  {
-   "keyword": "한동훈 제명 무효 소송",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T12:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈의 '귀환 오디세이'…국민의힘 3가지 시나리오",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-11-29T13:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143257?sid=100"
-    },
-    {
-     "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T13:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439743?sid=100"
-    },
-    {
-     "title": "한동훈 \"제명 결의 무효 확인 소송·가처분 신청\"",
-     "press": "ulsanpress.net",
-     "publishedAt": "2026-11-29T12:43:00.000Z",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587902"
-    }
-   ]
-  },
-  {
-   "keyword": "서인영 예비 남편 초혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T12:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'재혼' 서인영, 예비 남편은 초혼에 노빠꾸…\"첫 만남에 입술 내밀어\" (...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786698"
-    },
-    {
-     "title": "서인영, ♥6세 연상 예비 남편 결혼 결심한 이유..\"오히려 재혼이라 고...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T12:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490984"
-    },
-    {
-     "title": "서인영 \"'초혼' 예비신랑, 재혼인 내게 결혼·이혼 경험 있어 고맙다고...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T12:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410047"
     }
    ]
   },
@@ -174,15 +110,21 @@
   {
    "keyword": "이용철 법무부 장관 재가",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-29T12:10:00.000Z",
+   "firstArticleAt": "2026-11-29T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이용철 법무장관, 30일 첫 출근…\"새 형사사법체계 안착이 최우선\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-11-29T13:32:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321201"
+    },
     {
      "title": "이용철 법무장관 \"새 형사사법체계 안착 최우선\"… 공소취소 논란 숙제",
      "press": "newscj.com",
@@ -194,12 +136,38 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-11-29T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566818"
+    }
+   ]
+  },
+  {
+   "keyword": "알바니아 반정부 시위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T12:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 사위 개발 사업에 성난 알바니아…수만명 총리 퇴진 시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T13:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406740?sid=104"
     },
     {
-     "title": "이 대통령, 이용철 법무부 장관 임명안 재가",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T12:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303367?sid=100"
+     "title": "트럼프 사위 연루된 리조트 개발에 반발…알바니아 수만명 “총리 퇴진...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417203?sid=104"
+    },
+    {
+     "title": "트럼프 사위 개발사업에 알바니아 반정부 시위…30명 부상",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-29T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122478?sid=104"
     }
    ]
   }
@@ -208,8 +176,14 @@
   "days": 7,
   "flagged": 2051,
   "matched": 1010,
-  "avgLeadMin": 766,
+  "avgLeadMin": 757,
   "recent": [
+   {
+    "keyword": "증안펀드 10조 납입 결정",
+    "hitKeyword": "증시안정펀드 10조 납입",
+    "hitAt": "2026-11-29T22:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "사고",
     "hitKeyword": "택시 보행자 충돌 사고",
@@ -263,12 +237,6 @@
     "hitKeyword": "재혼 황후 K로판 시대",
     "hitAt": "2026-11-29T21:30:00+09:00",
     "leadMin": 2220
-   },
-   {
-    "keyword": "재혼 황후 53개국 1위 기록",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 501
    }
   ]
  }
