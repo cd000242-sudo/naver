@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T15:22:40.084Z",
+ "builtAt": "2026-11-29T15:32:43.228Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T13:54:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대통령 강릉행에 '숨은 의미' 찾기 분주… 보선 여론 촉각",
-     "press": "kado.net",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214130?sid=100"
+     "title": "[포토뉴스] 이재명 대통령, 출입기자단과 '6시간 30분 마라톤 소통'…북...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-11-29T15:30:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2611300022426da1"
     },
     {
      "title": "이 대통령 \"강릉 국가산단 예타 면제 해서라도 신속 조성해야\"",
@@ -35,82 +36,18 @@
      "link": "https://n.news.naver.com/mnews/article/654/0000214133?sid=100"
     },
     {
-     "title": "이재명 대통령 \"공공기관 이전, 지역별 나눠주기 배제\"",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-11-29T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073863"
-    }
-   ]
-  },
-  {
-   "keyword": "이용철 법무부 장관 임명안 재가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 임명안 대통령 재가, 석달만에 법무장관 공백 해소",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-11-29T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073869"
-    },
-    {
-     "title": "이 대통령, 이용철 법무부 장관 임명안 재가",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-11-29T15:01:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498440"
-    },
-    {
-     "title": "새 형사사법체계 첫 법무부 장관…총장 인선·공소취소 시험대",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556583?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김장훈 결정사 방문",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T13:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[TVis] 김장훈, 64세 ‘최고령 초혼’ 도전…전 재산 6300만원 고백에 결...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T14:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544132"
-    },
-    {
-     "title": "'64세' 김장훈, 결정사 상담 받았다 \"전재산 6300만원, 일하는 여자 좋아...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T14:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641457"
-    },
-    {
-     "title": "'64세 초혼' 김장훈, 결정사서 6천3백만원 전재산 공개…\"매칭 안될 수도...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T13:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786703"
+     "title": "대통령 강릉행에 '숨은 의미' 찾기 분주… 보선 여론 촉각",
+     "press": "kado.net",
+     "publishedAt": "2026-11-29T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214130?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2047,
-  "matched": 1008,
+  "flagged": 2046,
+  "matched": 1007,
   "avgLeadMin": 763,
   "recent": [
    {
