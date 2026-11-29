@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T16:22:58.745Z",
+ "builtAt": "2026-11-29T16:33:01.809Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
-  {
-   "keyword": "출입기자단과 이재명 대통령",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T15:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “핵심지 집값 수십억씩 떨어져”",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-29T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012442?sid=100"
-    },
-    {
-     "title": "산행, 오찬, 간담회까지…이 대통령의 6시간 30분 '끝장 소통'",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-11-29T15:34:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177339?division=NAVER"
-    },
-    {
-     "title": "[사진] 청와대 출입기자단과 북악산행 간담회",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568794?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "사랑이 온다",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-29T14:54:00.000Z",
+   "firstArticleAt": "2026-11-29T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -62,24 +29,56 @@
      "link": "https://enter.etoday.co.kr/news/view/305943"
     },
     {
-     "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329522"
-    },
-    {
      "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-11-29T15:08:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
+    },
+    {
+     "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-11-29T15:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329522"
+    }
+   ]
+  },
+  {
+   "keyword": "김유정 광복",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T15:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘100일의 거짓말’, 죄수 번호 ‘815’ 광복 엔딩에도 엇갈린 시선",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T16:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152353"
+    },
+    {
+     "title": "‘100일의 거짓말’ 진선규 처단한 김유정, 박진영·김현주 희생 속 지켜...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152347"
+    },
+    {
+     "title": "'100일의 거짓말' 김유정, 박진영·김현주 잃고 되찾은 조국…눈물의 \"대...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085243"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2046,
-  "matched": 1006,
+  "flagged": 2045,
+  "matched": 1005,
   "avgLeadMin": 764,
   "recent": [
    {
