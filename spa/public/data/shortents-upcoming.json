@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T09:10:36.177Z",
+ "builtAt": "2026-11-29T09:20:39.465Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
    "sources": [
     "nate"
    ],
-   "articles90": 79,
-   "recent20": 23,
+   "articles90": 80,
+   "recent20": 22,
    "press": 51,
-   "firstArticleAt": "2026-11-29T08:08:00.000Z",
+   "firstArticleAt": "2026-11-29T08:17:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李대통령, 골프 실력 묻자 “난 백돌이…잘 안 된다”",
-     "press": "donga.com",
-     "publishedAt": "2026-11-29T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003765988?sid=100"
+     "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…나는 동맹파면서 자주...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546502?sid=101"
     },
     {
-     "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770593?sid=100"
+     "title": "李대통령 \"전력수요 폭증…기존 계획 외 원전 추가 건설도 검토해야\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-29T09:18:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447105"
     },
     {
-     "title": "李대통령 \"증안펀드 효과에 의문\"…공적자금 투입엔 “김용범 결정 따를...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T09:06:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654367"
+     "title": "李대통령 “핵심 지역 집값 많이 떨어져”…급락 대비 공공매입 재강조",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-29T09:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611290036"
     }
    ]
   },
   {
-   "keyword": "핵심지 전월세 안정",
+   "keyword": "핵심지 부동산 전월세 안정",
    "sources": [
     "nate"
    ],
-   "articles90": 27,
+   "articles90": 24,
    "recent20": 1,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T07:42:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-11-29T07:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-11-29T09:16:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466784"
+    },
     {
      "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
      "press": "yna.co.kr",
@@ -65,57 +71,50 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-11-29T08:48:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011233"
-    },
-    {
-     "title": "이 대통령, 전월세 대책 지시…\"집값 폭락 대비 공공매입 검토\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166034?sid=100"
     }
    ]
   },
   {
-   "keyword": "한동훈 제명 무효소송",
+   "keyword": "한동훈 기자회견 국민의힘",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-11-29T07:42:00.000Z",
+   "articles90": 24,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-11-29T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[데일리안 오늘뉴스 종합] 한동훈, 국민의힘 제명 징계에 “내주 중 무...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160677?sid=100"
+     "title": "한동훈 \"제명 무효소송, 국힘 복귀할 것\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359597?sid=100"
     },
     {
-     "title": "“문 따고 들어가야” 가처분 나선 한동훈 …장동혁 “당게 사건 드러날...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T09:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568711?sid=100"
+     "title": "한동훈 \"조작제명 바로잡겠다…내주 법적 대응\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-11-29T09:12:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545346"
     },
     {
-     "title": "한동훈, '기획 제명' 법적 대응 예고…다음 주 무효 소송 제기",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-11-29T08:40:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261129500035"
+     "title": "한동훈 “당 대표 정치적 욕심 위한 십자가 처형” 법적 대응",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834478?sid=100"
     }
    ]
   },
   {
    "keyword": "인사하는 삼성 선수단",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T07:46:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T07:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,12 +139,44 @@
    ]
   },
   {
-   "keyword": "하정우 차정원 결혼식 사회 주지훈 김남길",
+   "keyword": "동맹",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T07:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…나는 동맹파면서 자주...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546502?sid=101"
+    },
+    {
+     "title": "李대통령 “김정은 방중 가능성 있지만 확정 아냐…난 동맹파이면서 자...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704212?sid=100"
+    },
+    {
+     "title": "한미동맹은 지금이 비정상적인 상황이다",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-29T08:30:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084664"
+    }
+   ]
+  },
+  {
+   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-29T08:18:00.000Z",
    "exclusive": false,
@@ -168,70 +199,6 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-11-29T08:37:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004128998"
-    }
-   ]
-  },
-  {
-   "keyword": "인기가요",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“가수도 없는데”…릴스 속 AI 노래, 아이돌 제치고 ‘인기가요’ 1위...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704210?sid=103"
-    },
-    {
-     "title": "인기가요 1위…'꿈꾸던 어른이 되었나요?' 머무르 AI 노래",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T08:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611290068"
-    },
-    {
-     "title": "AI 노래가 ‘인기가요’ 1위를? “시대 변화” vs “순위 제외해야” 갑...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152313"
-    }
-   ]
-  },
-  {
-   "keyword": "전북, 울산 2-1 승리",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T07:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'울산전 4연승' 정정용 감독…\"승리 분위기 그대로 가져가야, 남은 2경기...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T08:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/311/0002085211"
-    },
-    {
-     "title": "울산, 전북과 현대가 더비서 1-2 패...K리그1 2위 싸움, 마지막까지 간다",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-11-29T08:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227361"
-    },
-    {
-     "title": "‘9위 악몽’ 씻어낸 울산 김현석 감독의 마지막 홈경기 “내년엔 충분...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T08:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001152316"
     }
    ]
   },
@@ -273,7 +240,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 4,
+   "recent20": 3,
    "press": 4,
    "firstArticleAt": "2026-11-29T08:44:00.000Z",
    "exclusive": false,
@@ -300,73 +267,41 @@
    ]
   },
   {
-   "keyword": "히딩크 90세 건강 근황",
+   "keyword": "40대 영포티 금지!",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T07:59:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이영표, '80세' 히딩크 감독 근황 공개 \"건강 걱정했는데..90세 파티도 가...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T08:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646831"
+     "title": "40대는 성수동·후드티 금지…‘영포티’ 조롱밈 나왔다 [자막뉴스]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-29T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369050?sid=102"
     },
     {
-     "title": "이영표, 히딩크 근황 공개 \"팔순잔치…건강 걱정했는데 90세 파티 가능\"...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T08:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410025"
+     "title": "\"40대는 후드티·아이폰 쓰지마\"…'영포티 금지 목록'에 조롱 논란 확산",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968427?sid=102"
     },
     {
-     "title": "히딩크 팔순잔치에 이영표 박지성 참석 “90세 파티도 할 정도로 건강”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192386"
-    }
-   ]
-  },
-  {
-   "keyword": "동맹",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T07:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미동맹은 지금이 비정상적인 상황이다",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-11-29T08:30:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084664"
-    },
-    {
-     "title": "대구 온 김문수, ‘한미동맹 대강연회’…“대한민국 번영과 안보의 핵...",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T08:26:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261129500650"
-    },
-    {
-     "title": "쿠팡 제재 공정위가 한미동맹 위협? 민주당 \"법 어기면 책임져야\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-11-29T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139015?sid=100"
+     "title": "\"40대는 후드티 금지\" 성수동도 출입 불가?...'영포티' 겨냥 글 갑론을박",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447945?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2080,
+  "flagged": 2083,
   "matched": 1019,
   "avgLeadMin": 772,
   "recent": [
