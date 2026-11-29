@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T02:38:16.391Z",
+ "builtAt": "2026-11-29T02:48:19.993Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "인천 어선 충돌 사고 발생",
+   "keyword": "인천 어선 충돌 사고",
    "sources": [
     "nate"
    ],
-   "articles90": 41,
+   "articles90": 69,
    "recent20": 8,
-   "press": 31,
-   "firstArticleAt": "2026-11-29T01:09:00.000Z",
+   "press": 47,
+   "firstArticleAt": "2026-11-29T01:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인천 대초지도 해상서 예인선·어선 충돌…1명 실종",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888011?sid=102"
+     "title": "韓 총리, 인천 옹진군 해상 선박 충돌에 \"인명구조 최우선\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T02:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129112558421"
     },
     {
-     "title": "인천 대초지도 인근서 선박 충돌…행안부 장관 “인명구조 총력”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770365?sid=102"
+     "title": "인천해역 선박 충돌사고로 1명 실종…韓총리 \"인명구조 최우선\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T02:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904819"
     },
     {
-     "title": "인천해경, 어선-예인선 충돌 사고 현장서 승선원 수색",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351317?sid=102"
+     "title": "대초지도 해상서 예인선·어선 충돌…50대 선장 실종",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704148?sid=102"
     }
    ]
   },
   {
-   "keyword": "광주 자율주행 실증 운행",
+   "keyword": "광주 자율주행 실증 첫 운행",
    "sources": [
     "daum"
    ],
    "articles90": 25,
-   "recent20": 3,
-   "press": 20,
+   "recent20": 2,
+   "press": 21,
    "firstArticleAt": "2026-11-29T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주 자율주행 실증 본격화... 과학도시 대전은 어디까지 왔나",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-11-29T02:38:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923647"
+    },
     {
      "title": "전남광주 도심 달리는 자율주행차 '1호'…30일 첫 운행",
      "press": "namdonews.com",
@@ -65,24 +71,18 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-11-29T02:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005447851?sid=101"
-    },
-    {
-     "title": "송정·평동·첨단 달린다…광주 자율주행 실증도시 30일 시동",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122449?sid=102"
     }
    ]
   },
   {
-   "keyword": "KT, 소상공인 AI 마케팅 출시",
+   "keyword": "KT 소상공인 AI 마케팅 소마AI 출시",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-11-29T01:09:00.000Z",
+   "articles90": 18,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-11-29T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,77 +109,44 @@
   {
    "keyword": "SSG 이와시타 영입",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T01:11:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-11-29T01:20:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "SSG, 日 독립리그 'MVP' 이와시타 영입 … 총액 2억",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-11-29T02:40:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950055.html"
+    },
+    {
+     "title": "[오피셜]이름값에 투자했다 폭망한 SSG 아시아쿼터…거품 뺀 독립리그 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-29T02:38:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000494304"
+    },
     {
      "title": "SSG, 일본 독립리그 MVP 이와시타 영입… 다케다 쇼타와는 결별",
      "press": "dailysportshankook.co.kr",
      "publishedAt": "2026-11-29T02:32:00.000Z",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436067"
-    },
-    {
-     "title": "[공식발표] '아쿼 악몽 끝내나?' 日 독립 리그 MVP 품었다...SSG, '최고 구...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004128959"
-    },
-    {
-     "title": "SSG, 일본 독립리그 MVP 투수 이와시타 영입",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:05:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/055/0001406645"
     }
    ]
   },
   {
-   "keyword": "이강인, 73일 만에 3호골!",
+   "keyword": "LG전자, 멕시코 대학 체험공간",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T01:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘시메오네의 색깔이 담긴 골’…이강인의 시즌 3호골은 왜 찬사를 받았...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T02:26:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001152259"
-    },
-    {
-     "title": "[축구] 이강인, 73일 만에 시즌 3호골… 아틀레티코, 엘체에 3-2 승리",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-29T02:26:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453007"
-    },
-    {
-     "title": "'73일 만의 짜릿한 골' 이강인, 시즌 3호 득점포로 3-2 승리 견인",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-29T02:24:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/079/0004214901"
-    }
-   ]
-  },
-  {
-   "keyword": "LG전자, 멕시코 대학 체험공간 마련",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T01:14:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-11-29T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -196,10 +163,10 @@
      "link": "https://n.news.naver.com/mnews/article/417/0001166011?sid=101"
     },
     {
-     "title": "LG전자, 멕시코 몬테레이 공대에 첫 해외 '어나더 캠퍼스' 개소",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-11-29T02:08:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303801"
+     "title": "LG전자, 멕시코에 해외 첫 '어나더 캠퍼스' 개관…대학생 일상 파고든다",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849180?sid=101"
     }
    ]
   },
@@ -209,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-11-29T01:22:00.000Z",
    "exclusive": false,
@@ -240,30 +207,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "월 29만원 지원 반영하니…주거비 과부담 40%↓",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T02:44:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087664"
+    },
+    {
+     "title": "치솟는 전월세 속 서울시 주거비 지원 ‘주목’…부담 큰 출산가구 40% ...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-11-29T02:40:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290934257790061"
+    },
+    {
      "title": "서울시 월 30만원 지원…월세·이자 부담 큰 '무주택 출산가구' 41% 줄어",
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T02:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006417025?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "mls",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T01:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
     },
     {
-     "title": "서울시 출산가구 주거비 지원 효과…‘주거비 과부담’ 40% 넘게 줄었다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T02:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654225"
+     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
     },
     {
-     "title": "서울시 주거비 지원에…소득 30% 넘게 쓰는 출산가구 40% 감소",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469352?sid=102"
+     "title": "[속보] '살아난' 손흥민, 371일 만에 '멀티골'...MLS PO 2차전 '원맨쇼'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T02:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/629/0000556502"
+    }
+   ]
+  },
+  {
+   "keyword": "캘리포니아 테스트 거리 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T01:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차, 미국 품질 테스트 3540만km 돌파…지구 883바퀴 돌았다",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-11-29T02:20:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315367"
+    },
+    {
+     "title": "현대차그룹 美사막서 주행시험 지구 883바퀴 돌았다..3540만㎞ 돌파",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447842?sid=101"
+    },
+    {
+     "title": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-11-29T01:54:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92844"
     }
    ]
   },
@@ -273,10 +304,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T01:15:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,142 +330,13 @@
      "link": "https://m.entertain.naver.com/article/108/0003490901"
     }
    ]
-  },
-  {
-   "keyword": "서영교 박홍근 설전",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당, 법사위發 내전 계속…서영교, 박홍근에 \"경고한다…허위사실 유...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160608?sid=100"
-    },
-    {
-     "title": "“법사위 상원처럼 군림” “허위사실 유포말라”…박홍근·서영교 2라...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770356?sid=100"
-    },
-    {
-     "title": "\"민생법안 법사위서 발목\" \"허위사실\"…박홍근·서영교 설전 2라운드",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T01:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654034?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "논술",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T01:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충북·서울·울산교육청, 서·논술형 평가 활성화 맞손",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-11-29T02:34:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196088"
-    },
-    {
-     "title": "부산대 논술고사서 전자기기 2건 적발",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303272?sid=102"
-    },
-    {
-     "title": "금속탐지기 동원, 경북대 논술고사 부정행위 방지 강화…적발은?",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836230?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "박민재 사망 2주기",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T01:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘고려거란전쟁’ 故 박민재, 오늘(29일) 사망 2주기",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-29T02:34:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795919585531719006"
-    },
-    {
-     "title": "중국 여행 중 심정지 사망했다…지병도 없었는데 32세에 비보, 故 박민재...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T01:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786641"
-    },
-    {
-     "title": "'고려거란전쟁' 故 박민재, 중국 여행 중 심정지 사망…오늘(29일) 2주기",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T01:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128947"
-    }
-   ]
-  },
-  {
-   "keyword": "안형일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T01:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "35년간 오페라 주역, 원로 테너 안형일 별세…향년 101세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417008?sid=103"
-    },
-    {
-     "title": "1958년 데뷔한 '한국 성악가 대부'…안형일 테너 별세",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351264?sid=103"
-    },
-    {
-     "title": "90세 넘어서도 무대 선 원로 테너 안형일 별세… 향년 100세",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968329?sid=103"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2071,
-  "matched": 1018,
-  "avgLeadMin": 703,
+  "flagged": 2072,
+  "matched": 1014,
+  "avgLeadMin": 701,
   "recent": [
    {
     "keyword": "박채은·양호준 금메달",
