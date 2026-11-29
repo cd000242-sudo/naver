@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T21:04:19.773Z",
+ "builtAt": "2026-11-29T21:14:22.697Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-11-29T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘조희대 탄핵추진 중단’ 행동 나설까… 오늘 전국법관대표회의",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888184?sid=102"
+    },
     {
      "title": "전국 법관 대표들 오늘 한자리에…‘조희대 탄핵’ 입장 밝힐까",
      "press": "etoday.co.kr",
@@ -33,44 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-11-29T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014352067?sid=102"
-    },
-    {
-     "title": "[출근길 브리핑-11월 30일] '대법원장 탄핵' 맞서 법관대표 오늘 집결·...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904857"
-    }
-   ]
-  },
-  {
-   "keyword": "대통령",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T20:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[아경-리얼미터 여론조사]李대통령 국정수행 지지율 36.3%…3주만에 하락",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849290?sid=100"
-    },
-    {
-     "title": "[출근길 포인트] 이대통령 \"주택 매입임대 확대 검토중\", 메모리반도체...",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327924"
-    },
-    {
-     "title": "이 대통령, 골프실력 질문에 \"난 백돌이…연습해도 소용없어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T20:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931136?sid=100"
     }
    ]
   },
@@ -80,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 3,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-11-29T19:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-29T21:10:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202611300549193685fda4f5ab74_1"
+    },
     {
      "title": "사우디 vs 후티 '충돌 격화'...리알화 가치 또 사상 최저",
      "press": "ytn.co.kr",
@@ -98,12 +72,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-11-29T20:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005611345?sid=104"
-    },
-    {
-     "title": "후티 반군, 사우디 연합군에 휴전 제의…\"공항·항만 공격 중단\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654136?sid=104"
     }
    ]
   },
@@ -112,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-29T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘중립국’ 스위스, 무기 수출 규제 완화된다…국민투표서 찬성 과반",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179108?sid=104"
+    },
     {
      "title": "'중립국' 스위스, 무기 수출규제 완화…국민투표서 과반 찬성",
      "press": "news.tvchosun.com",
@@ -130,12 +104,38 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-29T20:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000931132?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "대통령",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T20:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁, 李대통령 향해 “주인 무는 종 해고하는 방법은 탄핵” [투데이...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T21:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179119?sid=100"
     },
     {
-     "title": "'중립국' 스위스, 무기 수출 규제 완화…국민투표 통과",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546516?sid=101"
+     "title": "조작기소특검 임명 앞둔 李대통령 “종합적으로 봐야…단일한 기준 따라...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179107?sid=100"
+    },
+    {
+     "title": "北·中 회담설 부상에 李대통령 “가능성은 있지만 확정된 건 아냐…담...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179109?sid=100"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 3,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-11-29T20:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨황 美 의회 출석…中 기밀 유출 추궁",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T21:10:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300009"
+    },
     {
      "title": "트럼프가 강조한 '초지능' 띄우는 엔비디아…젠슨 황은 美 의회로",
      "press": "inews24.com",
@@ -162,12 +168,38 @@
      "press": "sedaily.com",
      "publishedAt": "2026-11-29T21:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004687418?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 임박",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T20:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 방중 임박 신호 포착...\"한때 철로 가림막·호텔 예약 중단\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T21:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439805?sid=104"
     },
     {
-     "title": "미국 민주당 \"젠슨 황 청문회에서 진실 규명\"...중간선거 참패 이후 공화...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T20:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439802?sid=104"
+     "title": "김정은 방중 임박 징후‥단둥 호텔 \"예약 중단\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538814?sid=100"
+    },
+    {
+     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931121?sid=100"
     }
    ]
   },
@@ -176,9 +208,9 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 2,
+   "articles90": 4,
+   "recent20": 4,
+   "press": 3,
    "firstArticleAt": "2026-11-29T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -196,10 +228,10 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006417246?sid=103"
     },
     {
-     "title": "[백운산 오늘의 운세] 2026년 11월 30일",
-     "press": "asiatoday.co.kr",
+     "title": "[재미있는 오늘의 운세] 2026년 11월 30일",
+     "press": "newspim.com",
      "publishedAt": "2026-11-29T21:00:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20260917001407515"
+     "link": "https://www.newspim.com/news/view/20261126000329"
     }
    ]
   }
