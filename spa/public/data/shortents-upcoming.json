@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T09:20:39.465Z",
+ "builtAt": "2026-11-29T09:30:42.424Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
    "sources": [
     "nate"
    ],
-   "articles90": 80,
-   "recent20": 22,
-   "press": 51,
-   "firstArticleAt": "2026-11-29T08:17:00.000Z",
+   "articles90": 79,
+   "recent20": 26,
+   "press": 47,
+   "firstArticleAt": "2026-11-29T08:30:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…나는 동맹파면서 자주...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546502?sid=101"
-    },
-    {
-     "title": "李대통령 \"전력수요 폭증…기존 계획 외 원전 추가 건설도 검토해야\"",
+     "title": "李대통령 \"호남 반도체 팹 유치에 정치적 운명 걸 것…수도권 전력·용...",
      "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T09:18:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447105"
+     "publishedAt": "2026-11-29T09:28:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447106"
     },
     {
-     "title": "李대통령 “핵심 지역 집값 많이 떨어져”…급락 대비 공공매입 재강조",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-29T09:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611290036"
+     "title": "李대통령 “기업을 선수로 내세우는 국가 경쟁 시대”…호남 투자 권유...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T09:28:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654374"
+    },
+    {
+     "title": "李대통령 \"김용범 위원장에 자본시장 개혁 전권 위임\"…KRX 이사장직도 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849261?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 기자회견 국민의힘",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T08:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈 “장동혁 대표, 제명 기획 드러나”… 張 “韓, 보수 궤멸 중심...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179017?sid=100"
+    },
+    {
+     "title": "한동훈 \"제명 무효소송, 국힘 복귀할 것\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359597?sid=100"
+    },
+    {
+     "title": "한동훈 \"조작제명 바로잡겠다…내주 법적 대응\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-11-29T09:12:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545346"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 18,
    "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-11-29T07:51:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-11-29T08:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,34 +107,34 @@
    ]
   },
   {
-   "keyword": "한동훈 기자회견 국민의힘",
+   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-11-29T07:54:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈 \"제명 무효소송, 국힘 복귀할 것\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T09:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359597?sid=100"
+     "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T09:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110143585556"
     },
     {
-     "title": "한동훈 \"조작제명 바로잡겠다…내주 법적 대응\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-11-29T09:12:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545346"
+     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T09:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085217"
     },
     {
-     "title": "한동훈 “당 대표 정치적 욕심 위한 십자가 처형” 법적 대응",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834478?sid=100"
+     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T09:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646850"
     }
    ]
   },
@@ -113,11 +145,17 @@
    ],
    "articles90": 9,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T07:52:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-29T08:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성 우승 기념 카퍼레이드 찾은 시민들…“라이온즈와 하나돼 행복했다...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-11-29T09:28:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261129023543656"
+    },
     {
      "title": "대구 도심은 온통 푸른 물결… 삼성 라이온즈 우승 카퍼레이드",
      "press": "chosun.com",
@@ -129,12 +167,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-11-29T09:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003704211?sid=102"
-    },
-    {
-     "title": "“삼성 왕조 부활”…대구 도심 수놓은 프로야구 삼성라이온즈 우승 카...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179004?sid=102"
     }
    ]
   },
@@ -144,12 +176,18 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-11-29T07:58:00.000Z",
+   "firstArticleAt": "2026-11-29T08:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"한미 얽매여 타국 관계 포기 안돼…난 동맹파이자 자주파\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447956?sid=100"
+    },
     {
      "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…나는 동맹파면서 자주...",
      "press": "biz.sbs.co.kr",
@@ -161,44 +199,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-11-29T09:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003704212?sid=100"
-    },
-    {
-     "title": "한미동맹은 지금이 비정상적인 상황이다",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-11-29T08:30:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084664"
-    }
-   ]
-  },
-  {
-   "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T08:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"개비에슈 충격에 FM대로\" 주지훈X김남길, 하정우♥︎차정원 결혼식 공...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T09:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646850"
-    },
-    {
-     "title": "하정우♥차정원 결혼식, 김남길 이어 주지훈도 합류…초호화 '공동 사회...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T08:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410030"
-    },
-    {
-     "title": "\"'재혼황후' 충격에 FM대로\" 주지훈, 김남길과 '하정우♥차정원 결혼식...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T08:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128998"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T07:54:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T08:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,16 +235,48 @@
    ]
   },
   {
+   "keyword": "역주행",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T08:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북경찰, 만취상태로 고속도로 역주행한 20대 검거",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-11-29T08:50:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261129105631AE09290&id=213900"
+    },
+    {
+     "title": "만취 상태로 고속도로 역주행…20대 경찰에 덜미",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T08:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836287?sid=102"
+    },
+    {
+     "title": "[속보] 만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 운전자 검거",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-11-29T08:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001234190?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "가격",
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T08:44:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T08:52:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "매출 부진·원자재 가격 상승… 中企 경기전망 석달째 하락",
@@ -272,7 +304,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T08:20:00.000Z",
    "exclusive": false,
@@ -302,8 +334,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2083,
-  "matched": 1019,
-  "avgLeadMin": 772,
+  "matched": 1018,
+  "avgLeadMin": 773,
   "recent": [
    {
     "keyword": "휴머노이드",
