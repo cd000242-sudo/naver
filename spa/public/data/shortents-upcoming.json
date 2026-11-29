@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T14:52:29.820Z",
+ "builtAt": "2026-11-29T15:02:33.032Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "한동훈 제명 무효 소송 제기",
+   "keyword": "김장훈 결정사 방문",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-11-29T13:25:00.000Z",
+   "firstArticleAt": "2026-11-29T13:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[TVis] 김장훈, 64세 ‘최고령 초혼’ 도전…전 재산 6300만원 고백에 결...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T14:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544132"
+    },
+    {
+     "title": "'64세' 김장훈, 결정사 상담 받았다 \"전재산 6300만원, 일하는 여자 좋아...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T14:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641457"
+    },
+    {
+     "title": "'64세 초혼' 김장훈, 결정사서 6천3백만원 전재산 공개…\"매칭 안될 수도...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T13:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786703"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 제명 무효 소송 제기",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T13:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,11 +73,43 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004179062?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "남경필 스토킹 혐의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T13:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경필 장남, ‘스토킹·폭행 혐의’ 구속",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888117?sid=102"
+    },
+    {
+     "title": "‘전 연인 스토킹·폭행 혐의’ 남경필 장남 구속",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T14:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836316?sid=102"
+    },
+    {
+     "title": "'폭행·스토킹' 주장 엇갈렸지만…남경필 장남 '구속'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T13:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523024?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2047,
+  "flagged": 2048,
   "matched": 1007,
   "avgLeadMin": 759,
   "recent": [
