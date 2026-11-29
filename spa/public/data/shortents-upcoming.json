@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T07:40:04.664Z",
+ "builtAt": "2026-11-29T07:50:09.151Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,128 +16,126 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 9,
-   "press": 52,
-   "firstArticleAt": "2026-11-29T06:12:00.000Z",
+   "articles90": 47,
+   "recent20": 6,
+   "press": 46,
+   "firstArticleAt": "2026-11-29T06:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 이용철 법무장관 임명안 재가…3개월여 공백 해소",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-11-29T07:48:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261129164636431467191f6c6e_12"
+    },
+    {
+     "title": "이용철 법무장관 30일 취임식...\"78년 만의 형사사법 대전환, 막중한 책...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-11-29T07:40:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567365"
+    },
     {
      "title": "李대통령, 이용철 법무부장관 임명…3개월여 수장 공백 해소",
      "press": "polinews.co.kr",
      "publishedAt": "2026-11-29T07:37:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749542"
-    },
-    {
-     "title": "이재명 대통령, 이용철 법무부장관 임명안 재가",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-11-29T07:36:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230263"
-    },
-    {
-     "title": "이용철 신임 법무장관 \"새 형사사법체계 안착이 최우선 과제\"... 30일 취...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968411?sid=102"
     }
    ]
   },
   {
    "keyword": "한동훈 제명 효력정지 가처분",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 63,
+   "articles90": 60,
    "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-11-29T06:11:00.000Z",
+   "press": 38,
+   "firstArticleAt": "2026-11-29T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈, 제명 10개월 만에 국민의힘 상대 소송 … 장동혁 \"다시 징계할 ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-29T07:36:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950097.html"
+     "title": "'조작제명 의혹' 법적대응 나서는 한동훈…당권파와 '전면전' 예고",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469876?sid=100"
     },
     {
-     "title": "국민의힘, 한동훈 '제명 무효 소송' 예고에 갑론을박",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T07:34:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129160220908"
+     "title": "한동훈 \"조작 제명 무효\"···소송·가처분 칼 뽑았다",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-11-29T07:42:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93822"
     },
     {
-     "title": "열 달 참은 한동훈의 선전포고... \"법원 판단 구하겠다\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-29T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537614?sid=100"
+     "title": "[자막뉴스] \"소수의 당권파가\" 되치기 나선 한동훈…\"반드시 돌아온다\"...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T07:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406701?sid=100"
     }
    ]
   },
   {
    "keyword": "삼성 우승 카퍼레이드",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 8,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T06:25:00.000Z",
+   "articles90": 52,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-11-29T06:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성라이온즈 통산 9번째 우승 축하 카퍼레이드…대구 도심 뜨겁게 달궜...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968412?sid=102"
+     "title": "대구시, 삼성라이온즈 한국시리즈 우승 카퍼레이드 개최",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729993?sid=102"
     },
     {
-     "title": "대구 도심 물들인 푸른 물결…라이온즈 우승 카퍼레이드(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469861?sid=102"
+     "title": "‘삼성 왕조’ 부활, 카퍼레이드 대구 도심서 진행",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836277?sid=102"
     },
     {
-     "title": "‘삼성왕조의 부활’…대구도심서 열린 우승 카퍼레이드",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351778?sid=102"
+     "title": "대구 도심 수놓은 'V9' 푸른 함성...삼성라이온즈 우승 카퍼레이드 성료",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-11-29T07:48:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888826"
     }
    ]
   },
   {
-   "keyword": "인사하는 삼성 선수단",
+   "keyword": "문재인 민주개혁 진영",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T06:20:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구 도심 가득 메운 푸른 물결… 삼성라이온즈 우승 기념 카퍼레이드",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359501?sid=102"
+     "title": "文 “민주개혁 진영 하나 돼야” 혁신당 1000일 서면축사",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836276?sid=100"
     },
     {
-     "title": "삼성 라이온즈, 20년 만에 우승 카퍼레이드…대구 시민·팬들 환호",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-29T07:27:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/057/0001980350"
+     "title": "문재인, 혁신당 창당 1,000일 맞아 “민주개혁 진영 하나 돼야”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303318?sid=100"
     },
     {
-     "title": "[르포] 12년 만의 한국시리즈 우승…삼성라이온즈, 대구 시내를 '환희'로...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T07:26:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731566"
+     "title": "문 前 대통령 \"민주개혁 진영 하나 돼야…정권 재창출 힘 모아달라\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849242?sid=100"
     }
    ]
   },
@@ -146,30 +144,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-11-29T07:07:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "건강검진서 폐암 놓친 의사…法 “동료 의사에 3억5000만원 배상해야”",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765977?sid=102"
+    },
+    {
+     "title": "건강검진서 폐암 놓친 의사…法 “3억5869만원 배상해야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568696?sid=102"
+    },
+    {
      "title": "'록 전설' 비치 보이스 지킨 원년 멤버, 건강 악화 끝 별세…향년 85세 ...",
      "press": "tvreport.co.kr",
      "publishedAt": "2026-11-29T07:26:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001410021"
-    },
-    {
-     "title": "\"노령동물 단백질 제한은 오해\"…수의영양학회가 전한 건강 비결",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316308?sid=101"
-    },
-    {
-     "title": "건강검진 믿었는데 폐암이 뼈까지 전이…법원 '단호한' 판결",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T07:24:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178763"
     }
    ]
   },
@@ -178,10 +176,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T06:11:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T06:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,14 +204,47 @@
    ]
   },
   {
+   "keyword": "장동혁 대표의 규탄 발언",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T06:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁, 경북 장외집회서 “李 재판 재개해야”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T07:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654350"
+    },
+    {
+     "title": "장동혁, 대전 장외집회서 \"대법원장 탄핵 전에 이재명 먼저 탄핵해야\"…...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-29T07:15:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749540"
+    },
+    {
+     "title": "장동혁, 경북 장외집회서 李대통령 향해 \"범죄자 탄핵해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469800?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "중소기업 경기전망지수",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T06:16:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,44 +267,11 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96191"
     }
    ]
-  },
-  {
-   "keyword": "장동혁 대표의 규탄 발언",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T06:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 대전 장외집회서 \"대법원장 탄핵 전에 이재명 먼저 탄핵해야\"…...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-29T07:15:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749540"
-    },
-    {
-     "title": "장동혁, 경북 장외집회서 李대통령 향해 \"범죄자 탄핵해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T07:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469800?sid=100"
-    },
-    {
-     "title": "인사하는 장동혁 대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469717?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2063,
+  "flagged": 2064,
   "matched": 1012,
   "avgLeadMin": 767,
   "recent": [
