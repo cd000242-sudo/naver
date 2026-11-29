@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T01:17:49.749Z",
+ "builtAt": "2026-11-29T01:27:53.114Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "마약범죄 전면전 회의",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 1,
    "press": 18,
    "firstArticleAt": "2026-11-29T00:10:00.000Z",
    "exclusive": false,
@@ -47,62 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 23,
-   "recent20": 11,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T00:01:00.000Z",
-   "exclusive": false,
+   "articles90": 21,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-11-29T00:18:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "예산안 처리 시한 사흘 앞…162조 미래대응기금 놓고 與 '원안 사수'·野...",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003490928?sid=100"
+     "title": "대구시, 장애인 복지예산 6300억 원으로 확대…돌봄 지원 강화",
+     "press": "tk.newdaily.co.kr",
+     "publishedAt": "2026-11-29T01:26:00.000Z",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/29/2026112950032.html"
     },
     {
-     "title": "장성군, 2027년 예산안 6422억 원 제출",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-11-29T01:16:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509243"
+     "title": "예산안 처리 D-3, 미래대응기금 놓고 여야 대치…與 단독 처리 가능성도",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-29T01:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731423"
     },
     {
-     "title": "추경호 대구광역시장, 내년 장애인 복지 예산 6300억 편성...전년보다 1...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T01:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766356"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차 캘리포니아 100배 돌파",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지구 883바퀴 달린 현대차그룹…美 3000만대 판매 이끈 '품질 경영'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611112?sid=103"
-    },
-    {
-     "title": "현대차그룹, 모하비 사막 주행 시험장 3540만㎞ 달렸다…'40년 질주'로 글...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-11-29T01:06:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120666"
-    },
-    {
-     "title": "현대차그룹, 美 주행시험장서 3540만km 주행…차량 5천대 혹독한 검증",
-     "press": "press9.kr",
-     "publishedAt": "2026-11-29T01:02:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87197"
+     "title": "법정 시한 D-3…민주당, 1일 의원총회 열고 내년도 예산안 보고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416987?sid=100"
     }
    ]
   },
@@ -111,30 +79,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
    "firstArticleAt": "2026-11-29T00:26:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "故 박민재, 오늘(29일) 사망 2주기…32세에 멈춘 배우의 꿈",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005770351"
+     "title": "[법정24] SK그룹 경영권도 흔들릴까…영풍제지 창업주 '35세 연하 배우자...",
+     "press": "cfnews.kr",
+     "publishedAt": "2026-11-29T01:22:00.000Z",
+     "link": "https://www.cfnews.kr/news/article.html?no=113803"
     },
     {
-     "title": "'제자 성폭행 혐의' 뮤지컬 배우 남경주…내일 1심 선고",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654032?sid=102"
+     "title": "배우 셋이 그린 마을 하나…양손프로젝트가 다시 읽은 입센 [헬로스테이...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160583?sid=103"
     },
     {
-     "title": "故 박민재, 32세에 멈춘 배우의 꿈…오늘(29일) 사망 2주기",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T00:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085152"
+     "title": "【부고】조유행 전 하동군수 배우자상",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-29T01:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261129500246"
+    }
+   ]
+  },
+  {
+   "keyword": "1만800대 세계 최대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대글로비스, 車 1만 800대 싣는 세계 최대 운반선 투입",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-29T01:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3452988"
+    },
+    {
+     "title": "현대글로비스, 세계 최대 車 운반선 'GLOVIS NAVIS'호 도입",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556498?sid=101"
+    },
+    {
+     "title": "현대글로비스, 세계 최대 車운반선 올해 7척째 도입…국내 수출 지원",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-11-29T01:20:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065575897724774"
+    }
+   ]
+  },
+  {
+   "keyword": "공매도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10조원대 증안펀드 가동 준비 속도…공매도 금지는 신중",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-29T01:10:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155047"
+    },
+    {
+     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416979?sid=101"
+    },
+    {
+     "title": "금융권, 10.7조 증안펀드 납입 논의…당국, 공매도 금지엔 신중",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/326804/?sc=Naver"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-11-28T23:58:00.000Z",
    "exclusive": false,
@@ -171,111 +203,78 @@
    ]
   },
   {
-   "keyword": "최민희 징계",
+   "keyword": "휴온스 pba 챔피언십",
    "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T23:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석, 최민희 중징계 의결에 \"특별히 더 드릴 말씀이 없다\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T01:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766358"
-    },
-    {
-     "title": "최민희 중징계에 친청계 반발…민주당 갈등 확산",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T00:48:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261129500043"
-    },
-    {
-     "title": "친청계, '崔 중징계'에 전방위 투쟁 돌입…與내전 '악화일로'",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-29T00:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785640"
-    }
-   ]
-  },
-  {
-   "keyword": "1만800대 세계 최대",
-   "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "firstArticleAt": "2026-11-29T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "車 1만 800대 싣는 ‘바다 위 주차장’… 선복난 속 3년 전 투자 빛났다...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004178922?sid=101"
+     "title": "정수빈, 김가영 꺾고 LPBA 2승째…“정상급 선수로 평가받도록”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T01:13:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/025/0003568639"
     },
     {
-     "title": "현대글로비스, 세계 최대 자동차 운반선 투입..2030년 선대 128척 확대",
-     "press": "kpenews.com",
-     "publishedAt": "2026-11-29T01:00:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4334271"
+     "title": "'여제 아성 무너뜨렸다'…'LPBA 차세대 스타' 정수빈, 김가영 꺾고 시즌...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-11-29T01:08:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944393"
     },
     {
-     "title": "현대글로비스, 세계 최대 車운반선 투입…1만800대 싣는다",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160574?sid=101"
+     "title": "'라이징 스타' 정수빈, '당구 여제' 김가영 누르고 LPBA 시즌 2승...랭킹...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-11-29T00:45:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/472/0000042663"
     }
    ]
   },
   {
-   "keyword": "장나라 통쾌 역습 성공",
+   "keyword": "캘리포니아 100배 돌파",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 10,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-11-28T23:50:00.000Z",
+   "firstArticleAt": "2026-11-29T00:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T00:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009315706"
+     "title": "현대차그룹 캘리포니아 주행시험장, 누적 테스트 3540만km 돌파…미국 간...",
+     "press": "nextdaily.co.kr",
+     "publishedAt": "2026-11-29T01:00:00.000Z",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255439"
     },
     {
-     "title": "장나라, 전남편에 제대로 분노했다…파격엔딩에도 시청률 '9.8%→8.9%' 기...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786637"
-    },
-    {
-     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
+     "title": "‘지구 883바퀴 달린’ 현대차, 美 주행시험장 누적 3540만㎞ 돌파",
      "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284065"
+     "publishedAt": "2026-11-29T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001284078?sid=101"
+    },
+    {
+     "title": "현대차그룹, 美 캘리포니아 주행시험장 누적 시험거리 3540만km 돌파",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-29T00:40:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447883"
     }
    ]
   },
   {
-   "keyword": "수도 가스 종량제봉투까지",
+   "keyword": "택시 수도 가스 요금 인상",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-11-28T23:56:00.000Z",
+   "firstArticleAt": "2026-11-29T00:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -292,10 +291,10 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087634"
     },
     {
-     "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770342?sid=101"
+     "title": "공공요금 줄줄이 인상에 생활비 압박",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-11-29T00:32:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366758"
     }
    ]
   },
@@ -306,7 +305,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-29T00:19:00.000Z",
    "exclusive": false,
@@ -333,34 +332,34 @@
    ]
   },
   {
-   "keyword": "서현진 집 유연석 침입",
+   "keyword": "장나라 통쾌 역습 성공",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-11-28T23:48:00.000Z",
+   "firstArticleAt": "2026-11-29T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'라이어' 유연석, 두 얼굴의 민준호 완성",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T01:08:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288771"
+     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009315706"
     },
     {
-     "title": "‘라이어’ 유연석, 사망 직전 서현진 집 몰래 침입…비명보다 서늘한 ...",
+     "title": "장나라, 전남편에 제대로 분노했다…파격엔딩에도 시청률 '9.8%→8.9%' 기...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T00:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786637"
+    },
+    {
+     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
      "press": "sportsseoul.com",
      "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284064"
-    },
-    {
-     "title": "'라이어' 주범 몰린 서현진, 죽기 전 침입한 유연석 '충격'⋯시청률 4%",
-     "press": "joynews24.com",
-     "publishedAt": "2026-11-28T23:56:00.000Z",
-     "link": "http://www.joynews24.com/view/2031539"
+     "link": "https://m.entertain.naver.com/article/468/0001284065"
     }
    ]
   },
@@ -400,8 +399,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2072,
-  "matched": 1026,
+  "flagged": 2070,
+  "matched": 1022,
   "avgLeadMin": 697,
   "recent": [
    {
