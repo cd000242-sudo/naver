@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T12:11:37.050Z",
+ "builtAt": "2026-11-29T12:21:40.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-11-29T10:42:00.000Z",
+   "articles90": 28,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-11-29T10:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "군산도시통합센터 무정전 전원장치실서 불…방범용 CCTV 등 운영 차질",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316446?sid=102"
+     "title": "경북 봉화서 산불 43분 만에 진화… 강풍 예고에 화재 주의",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-29T12:20:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453137"
     },
     {
-     "title": "봉화 소천면 산불 발생…43분 만에 진화 완료",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-11-29T12:06:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564101"
+     "title": "“불 끄고 밥을 섞어요”…남인도식 레몬밥",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-29T12:18:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413430"
     },
     {
-     "title": "군산 도시통합센터 건물서 불…관련 시스템 일부 장애",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T11:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351972?sid=102"
+     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-11-29T12:18:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
    "firstArticleAt": "2026-11-29T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-11-29T12:18:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
+    },
+    {
+     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
+    },
+    {
      "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
      "press": "news.lghellovision.net",
      "publishedAt": "2026-11-29T12:02:00.000Z",
      "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
-    },
-    {
-     "title": "경산 식품가공공장 불…2시간 21분 만에 초진",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-11-29T11:48:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261129500720"
-    },
-    {
-     "title": "경북 경산 식품 가공 공장서 불…2시간여 만에 초진",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303359?sid=102"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "google"
    ],
    "articles90": 15,
-   "recent20": 3,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-11-29T11:00:00.000Z",
    "exclusive": false,
@@ -108,44 +108,12 @@
    ]
   },
   {
-   "keyword": "이용철 법무부 재가",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T10:52:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 청문보고서 채택 직후 임명…수사·기소 분리 후 첫 법무장관",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485795?sid=100"
-    },
-    {
-     "title": "이용철 법무부 장관, 임명 재가 93일 만에 수장 공백 해소…공소청 안착...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T11:56:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631728"
-    },
-    {
-     "title": "이용철 법무장관 임명…\"새 형사사법체계 안착 최우선\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406728?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "유지애",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-29T11:20:00.000Z",
    "exclusive": false,
@@ -172,34 +140,34 @@
    ]
   },
   {
-   "keyword": "문재인 혁신당 창당",
+   "keyword": "사랑이 온다",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T11:06:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문재인 전 대통령, 혁신당 창당 1000일 축사…\"민주당과 연대·통합에 주...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T11:46:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631727"
+     "title": "'사랑이 온다' 하석진, ♥안희연에 결혼식 사흘 전 청혼…\"내 아내가 돼...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T12:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410044"
     },
     {
-     "title": "문재인 전 대통령, \"혁신당, 민주당과의 연대에 주저하지 않아야\" 민주...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T11:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087836"
+     "title": "안희연, 하석진 청혼 수락…초고속 결혼식 (‘사랑이 온다’)[셀럽캡처...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-11-29T11:42:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1795952507531729006"
     },
     {
-     "title": "文 “혁신당, 민주당과 연대·통합에 주저하지 말라”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888111?sid=100"
+     "title": "'사랑이 온다' 하석진, 안희연 청혼 수락에 눈물…윤하빈 \"왕대문자 F\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-29T11:40:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785686"
     }
    ]
   },
@@ -237,38 +205,6 @@
    ]
   },
   {
-   "keyword": "최병찬 해트트릭으로 강원 4위!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T10:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정경호 \"마음속 최고의 경기\"…강원FC, 인천 4-1 꺾고 4위 도약",
-     "press": "kado.net",
-     "publishedAt": "2026-11-29T10:57:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/654/0000214037"
-    },
-    {
-     "title": "강원의 ‘미친’ 전방 압박과 높은 ‘에너지 레벨’…정경호 감독 “내...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T10:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001284169"
-    },
-    {
-     "title": "[프로축구] '최병찬 해트트릭' 강원, 인천에 4-1 압승",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T10:47:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000151"
-    }
-   ]
-  },
-  {
    "keyword": "철도노조 준법투쟁 지연",
    "sources": [
     "signal.bz"
@@ -299,11 +235,43 @@
      "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "남경필 장남 스토킹 혐의 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "출소 1년 만에 또…남경필 장남 스토킹 혐의 구속",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931097?sid=102"
+    },
+    {
+     "title": "남경필 장남, 출소 1년 만에 또 구속…전 연인 폭행·스토킹 혐의",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-29T11:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731599"
+    },
+    {
+     "title": "남경필 장남, 전 연인 '스토킹·폭행' 혐의로 구속(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316433?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2062,
+  "flagged": 2063,
   "matched": 1010,
   "avgLeadMin": 759,
   "recent": [
