@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T19:53:57.101Z",
+ "builtAt": "2026-11-29T20:04:00.226Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,10 +9,76 @@
   "minPress": 2
  },
  "measured": 26,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "자산",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T19:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부실 계열사 대신 알짜 자산 판다…달라진 대기업 구조조정 공식",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T20:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2653842"
+    },
+    {
+     "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T19:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546513?sid=104"
+    },
+    {
+     "title": "흔들려도 사는 美 개미...가계 금융자산 중 주식 비중 최고",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T19:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546510?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 가능성",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T19:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "단둥 호텔 “4일까지 예약 불가”… 김정은 열차 방중에 무게",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766096?sid=104"
+    },
+    {
+     "title": "김정은-시진핑 초밀착… 올해 두번째 회담 임박",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T19:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766081?sid=100"
+    },
+    {
+     "title": "김정은 방중 임박설에… \"확정된 것 아냐, 모든 시나리오 대비\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T19:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447998?sid=100"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 2044,
+  "flagged": 2045,
   "matched": 1003,
   "avgLeadMin": 764,
   "recent": [
