@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T04:18:47.203Z",
+ "builtAt": "2026-11-29T04:28:50.479Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,32 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "반도체 초과 소득 576조",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
    "articles90": 32,
-   "recent20": 3,
+   "recent20": 2,
    "press": 32,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
-    },
-    {
      "title": "반도체 호황 '초과 부가가치' 576조원…가계 몫은 7%",
      "press": "kihoilbo.co.kr",
      "publishedAt": "2026-11-29T04:10:00.000Z",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042467"
+    },
+    {
+     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
     },
     {
      "title": "반도체 호황이 만든 576조원 경제 효과…기업에 328조원, 가계 몫은 7%",
@@ -43,12 +44,12 @@
    ]
   },
   {
-   "keyword": "진옥동 회장 대통령 표창 수상",
+   "keyword": "진옥동 회장 대통령표창 수상",
    "sources": [
     "nate"
    ],
    "articles90": 22,
-   "recent20": 3,
+   "recent20": 1,
    "press": 22,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
@@ -75,22 +76,119 @@
    ]
   },
   {
-   "keyword": "인천 어선 충돌 사고",
+   "keyword": "저축은행 3분기 순익 8856억",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T02:50:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인천 대초지도 인근 해상서 예인선·어선 충돌…어선 승선원 1명 구조 중",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-11-29T04:16:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042473"
+     "title": "저축은행, 3분기 누적 순익 8856억…4분기 수익성 둔화 전망",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160633?sid=101"
+    },
+    {
+     "title": "저축은행 업권, 누적 순익 8856억 원…3분기 연속 흑자 달성",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-11-29T03:06:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=141894"
+    },
+    {
+     "title": "저축은행, 3분기 누적 순익 8856억…3개 분기 연속 흑자",
+     "press": "fetv.co.kr",
+     "publishedAt": "2026-11-29T03:06:00.000Z",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314476"
+    }
+   ]
+  },
+  {
+   "keyword": "공공기관 온도 기준 완화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-11-29T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "30일부터 공공기관 실내 냉·난방 온도 제한 2도씩 완화",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134206?sid=102"
+    },
+    {
+     "title": "공공기관 '28℃ 사무실' 46년 만에 끝…냉방 26℃ㆍ난방 20℃",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-11-29T04:00:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291240586470082"
+    },
+    {
+     "title": "공무원들 올 겨울부터 따뜻한 사무실서 일한다... 실내온도 기준 2도 완...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968359?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조국혁신당 조희대 대법원장",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "혁신당 \"조희대 탄핵, 사법권 독립 바로 세우고 국민의 신뢰 회복하는 ...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T04:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129132105596"
+    },
+    {
+     "title": "與野, 조희대 탄핵 공방... 전국법관대표회의 공동 입장 나올까",
+     "press": "siminilbo.co.kr",
+     "publishedAt": "2026-11-29T04:22:00.000Z",
+     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160279543690679"
+    },
+    {
+     "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T04:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766457"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 예인선 어선 충돌 실종",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T03:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 대초지도 해상서 선박 충돌로 어선 침몰…1명 실종(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469478?sid=102"
     },
     {
      "title": "인천 대초지도 해상서 예인선·어선 충돌…실종자 1명 수색",
@@ -107,81 +205,23 @@
    ]
   },
   {
-   "keyword": "조국혁신당 조희대 대법원장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기자간담회 갖는 김형연 조국혁신당 대법원장 탄핵추진단장",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766457"
-    },
-    {
-     "title": "조국혁신당, 조희대 대법원장 탄핵추진단 기자간담회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766458"
-    },
-    {
-     "title": "발언하는 김형연 조국혁신당 조희대 대법원장 탄핵추진단장",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766456"
-    }
-   ]
-  },
-  {
-   "keyword": "서울시 출산가구 주거비 지원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T02:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 출산가구 전월세 지원에…'주거비 과부담' 줄었다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447880?sid=102"
-    },
-    {
-     "title": "서울시, 무주택 출산가구 주거비 지원…설문조사서 93% \"주거비 부담 덜...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160639?sid=102"
-    },
-    {
-     "title": "서울시 주거비 지원에 '주거비 과부담' 40% 감소",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439606?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "진달래 아나운서",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-29T03:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘결혼식 당일 깜짝 발표’ 진달래 아나운서 “실감 안 나, 든든한 사람...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T04:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544079"
+    },
     {
      "title": "현역 최장수 스포츠 아나, SBS 스포츠 진달래 결혼",
      "press": "sports.khan.co.kr",
@@ -193,12 +233,38 @@
      "press": "tvreport.co.kr",
      "publishedAt": "2026-11-29T04:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001409997"
+    }
+   ]
+  },
+  {
+   "keyword": "서울시 출산가구 주거비 지원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T03:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울시, 주거비 지원 효과…무주택 출산가구 '부담 완화'",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-11-29T04:24:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261129500048"
     },
     {
-     "title": "SBS 진달래 아나, 오늘(29일) 깜짝 결혼…예식 당일 직접 발표 \"아직도 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T04:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470632"
+     "title": "서울 출산가구 전월세 지원에…'주거비 과부담' 줄었다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447880?sid=102"
+    },
+    {
+     "title": "서울시, 무주택 출산가구 주거비 지원…설문조사서 93% \"주거비 부담 덜...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160639?sid=102"
     }
    ]
   },
@@ -210,10 +276,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T02:54:00.000Z",
+   "firstArticleAt": "2026-11-29T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 장동혁 \"미래대응기금 폐지해야…미래세대에 빚 떠넘겨\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-11-29T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000193836?sid=100"
+    },
     {
      "title": "장동혁 “162조 미래대응기금, 총선용 재정 저수지…폐지해야”",
      "press": "segye.com",
@@ -225,12 +297,38 @@
      "press": "pressian.com",
      "publishedAt": "2026-11-29T03:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/002/0002468052?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "보행자 친 택시와 차량 충돌",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T03:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보행자 친 뒤 달아난 택시, 또 들이받아…부상자 속출",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274335?sid=102"
     },
     {
-     "title": "장동혁 \"미래대응기금은 '李 쌈짓돈'…돈 못풀어서 환장한 정권\"",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-11-29T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134201?sid=100"
+     "title": "보행자 치고 달아난 택시, 차량 2대 연쇄충돌…7명 부상",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568654?sid=102"
+    },
+    {
+     "title": "보행자 치고 도주하다 잇단 추돌사고…택시기사 심정지",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406658?sid=102"
     }
    ]
   },
@@ -240,61 +338,93 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-11-29T02:49:00.000Z",
+   "firstArticleAt": "2026-11-29T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SSG랜더스, 2027시즌 아시아쿼터로 우완 투수 이와시타 다이키 영입",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-29T04:22:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042486"
+    },
+    {
+     "title": "SSG 랜더스, 일본 출신 우완 이와시타 영입…아시아쿼터 15만 달러 계약",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T04:18:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/666/0000134207"
+    },
     {
      "title": "SSG, 불펜 보강에 15만 달러 투자…日 독립리그 MVP 이와시타 영입",
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-11-29T04:02:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628308"
-    },
-    {
-     "title": "이름값보다 기량...SSG 랜더스, 새 아시아쿼터 투수 이와시타 다이키 영...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T03:14:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544070"
-    },
-    {
-     "title": "SSG, 일본 독립리그 2관왕 이와시타 영입…새 시즌 허리 강화",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-29T02:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848813"
     }
    ]
   },
   {
-   "keyword": "결함으로 공연 중단",
+   "keyword": "소비자",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T02:57:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔믹스, 오프닝 무대 리프트 결함 아찔 사고…30분간 중단 사태→JYP \"책...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T03:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409994"
+     "title": "한국소비자원, 상생협력·내부통제 성과 잇따라 인정",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-11-29T04:24:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=939540"
     },
     {
-     "title": "엔믹스 콘서트, 리프트 오작동으로 공연 중단·JYP “무거운 책임감 통...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T03:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544069"
+     "title": "[청년발언대] \"해지 버튼은 어디에?\"…온라인 다크패턴, 소비자 선택권...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-11-29T04:02:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230462"
     },
     {
-     "title": "엔믹스, 무대 장치 오작동으로 공연 중단… \"긴급 안전 점검 진행 후 재...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T02:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968347"
+     "title": "금감원, 금융상품 설계 단계부터 소비자 보호…표준설명자료 마련",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T03:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315936?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "재혼 황후 53개국 1위 기록",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T03:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘재혼 황후’, 전 세계가 과몰입…53개국 1위 글로벌 흥행 질주",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-29T04:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307354"
+    },
+    {
+     "title": "‘재혼 황후’, 유럽·중남미 등 전 세계 53개국 1위…종영 후 더 뜨겁다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-11-29T03:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762277"
+    },
+    {
+     "title": "주연 배우도 “시즌2 나와야” 기대감… 전 세계 53개국 1위 휩쓸고 있는...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T03:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178719"
     }
    ]
   }
@@ -302,7 +432,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2074,
-  "matched": 1028,
+  "matched": 1026,
   "avgLeadMin": 769,
   "recent": [
    {
