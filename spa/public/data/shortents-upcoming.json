@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T20:34:09.901Z",
+ "builtAt": "2026-11-29T20:44:13.045Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "대통령",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T19:10:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T19:31:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "이 대통령, 골프실력 질문에 \"난 백돌이…연습해도 소용없어\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931136?sid=100"
+    },
     {
      "title": "[사설] 대통령 셀프 지명… 누가 됐든 공정성 우려 심각한 특검",
      "press": "seoul.co.kr",
@@ -34,12 +40,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-29T20:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000931122?sid=100"
-    },
-    {
-     "title": "李대통령, AI발 고용 감소에 공공일자리 확대…‘복지적 대출’ 제시",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-29T20:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061790?sid=100"
     }
    ]
   },
@@ -50,23 +50,23 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-11-29T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'중립국' 스위스, 무기 수출 규제 완화…국민투표 통과",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546516?sid=101"
-    },
-    {
      "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-29T20:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000931132?sid=104"
+    },
+    {
+     "title": "'중립국' 스위스, 무기 수출 규제 완화…국민투표 통과",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546516?sid=101"
     },
     {
      "title": "'중립국' 스위스, 무기 수출 빗장 푼다…국민투표 통과",
@@ -109,12 +109,44 @@
    ]
   },
   {
+   "keyword": "김정은 방중 임박",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T19:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931121?sid=100"
+    },
+    {
+     "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704239?sid=100"
+    },
+    {
+     "title": "단둥 호텔 “4일까지 예약 불가”… 김정은 열차 방중에 무게",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766096?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "한동훈 제명 무효 소송",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-29T19:32:00.000Z",
    "exclusive": false,
