@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T08:23:02.977Z",
+  "generatedAt": "2026-11-29T13:40:08.268Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -217,140 +217,6 @@
           "views": 65,
           "answers": 1,
           "askedAt": "2026.11.15"
-        }
-      ]
-    },
-    {
-      "id": "f51a442c6d6b0420",
-      "urls": [
-        "https://techtrends.kr/%ec%a0%84%ea%b8%b0%ec%b0%a8-%eb%8b%a4%ec%9e%90%eb%85%80-%eb%b3%b4%ec%a1%b0%ea%b8%88/",
-        "https://moncar.tistory.com/307",
-        "https://astrowise.tistory.com/entry/%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%A0%88%EC%B0%A8%EC%99%80-%ED%95%84%EC%9A%94-%EC%84%9C%EB%A5%98-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%A1%B0%EA%B1%B4%EA%B9%8C%EC%A7%80",
-        "https://bwjj.tistory.com/61"
-      ],
-      "guide": {
-        "direction": "검색자는 다자녀 가구가 전기차 보조금을 '몇 자녀부터 얼마나 더' 받는지, 2026·2027 지침 개편으로 금액이 바뀌는지 헷갈려 한다. 고수 블로그 제목들은 신청 방법·조건을 통째로 나열할 뿐 다자녀만의 추가지원금액과 자녀 수 기준은 구체적으로 안 짚는다. 이 글은 다자녀 기준표와 추가지원금, 일반 보조금을 합친 실구매가 계산, 지자체별 물량 조회 경로까지 줘야 끝난다.",
-        "searchTargets": [
-          "2026 전기차 보조금 조회",
-          "전기차 보조금 조회",
-          "2027년 전기차 보조금"
-        ],
-        "mustInclude": [
-          "다자녀 기준 자녀 수(확인 필요: 지자체 공고)",
-          "다자녀 추가지원금액(확인 필요: 2026년 전기자동차 보조금 업무처리지침)",
-          "실구매가 계산 예시(차량가 2,850만원-보조금 700만원=실구매가 약 2,150만원)",
-          "무공해차 통합누리집(ev.or.kr) 구매보조금 지급현황→지자체별 보조금 조회 경로",
-          "필요 서류(가족관계증명서 등, 확인 필요: 지자체 공고)"
-        ],
-        "mustAvoid": [
-          "아직 확정 안 된 2027년 개편안 수치를 확정 금액처럼 쓰기",
-          "전기이륜차·소상공인 지원 조건과 전기승용차 다자녀 지원을 섞어 안내하기",
-          "지자체마다 다른 다자녀 조건을 전국 공통인 것처럼 일반화하기"
-        ],
-        "checkBefore": [
-          "환경부·무공해차 통합누리집 공고에서 다자녀 추가지원금 정확한 금액과 자녀 수 기준 확인",
-          "거주 지자체 공고문에서 다자녀 추가 조건·중복지원 여부 확인",
-          "2027년 개편 여부는 확정 공지 전인지 최신 게시일 확인"
-        ],
-        "solves": [
-          "다자녀 가구는 전기차 보조금을 얼마나 더 받나 → 자녀 수 기준별 추가지원금 정리(확인 필요)",
-          "보조금 받으면 실제 구매가가 얼마인지 모르겠다 → 차량가-보조금 실구매가 계산 예시 제공",
-          "내 지역 물량이 남아있는지 어떻게 확인하나 → ev.or.kr 지자체별 지급현황 조회 경로 안내"
-        ],
-        "actionTitles": [
-          "전기차 다자녀 보조금 조건과 추가지원금 한눈에 확인하기",
-          "2026 전기차 보조금 조회로 다자녀 추가지원금 계산하기",
-          "다자녀 전기차 보조금 신청 서류와 실구매가 계산하는 법"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "2027년 전기차 보조금 개편, 테슬라 모델 Y는 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020104&docId=495554536&answerNo=6&qb=7KCE6riw7LCo67O07KGw6riI",
-          "views": 373,
-          "answers": 7,
-          "askedAt": "2026.11.22"
-        },
-        {
-          "title": "전기차 보조금 실구매가",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110104&docId=494682787&answerNo=5&qb=7KCE6riw7LCo67O07KGw6riI",
-          "views": 212,
-          "answers": 7,
-          "askedAt": "2026.11.03"
-        },
-        {
-          "title": "포터ev 전기차 보조금 질문 드립니다.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110104&docId=495891204&answerNo=3&qb=7KCE6riw7LCo67O07KGw6riI",
-          "views": 167,
-          "answers": 9,
-          "askedAt": "2026.11.10"
-        }
-      ]
-    },
-    {
-      "id": "290775c123f51516",
-      "urls": [
-        "https://wvnco.co.kr/entry/%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C-%EA%B0%80%EB%8F%99-%EC%A4%80%EB%B9%84-%EB%9C%BB%EC%9D%80-%EC%A0%95%EB%B6%80%EA%B0%80-%EA%BA%BC%EB%82%B8-%EC%A6%9D%EC%8B%9C-%EB%8C%80%EC%B1%85-4%EA%B0%80%EC%A7%80%EC%99%80-%EA%B0%9C%EC%9D%B8%ED%88%AC%EC%9E%90%EC%9E%90-%EC%B2%B4%ED%81%AC%ED%8F%AC%EC%9D%B8%ED%8A%B8",
-        "https://yoarc.tistory.com/1853",
-        "https://hanbre.tistory.com/2019",
-        "https://honeypencil.tistory.com/entry/%EC%A0%95%EB%B6%80-%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C-%EA%B0%80%EB%8F%99-%EC%A4%80%EB%B9%84-%EC%B0%A9%EC%88%98-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "검색자는 하이닉스·삼성전자 등 보유 종목이 급락하는 중 증안펀드가 뭔지, 가동되면 언제·얼마나 시장이 받쳐지는지 막혀 있다. 고수 블로그 제목들은 뜻·효과·대책 4가지를 나열할 뿐 과거 가동 사례의 실제 효과와 지금 개인이 뭘 체크해야 하는지는 안 짚는다. 이 글은 증안펀드 정의, 정부 증시대책 4가지, 과거 가동 시점·효과, 개인투자자 체크포인트를 표로 정리해야 끝난다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "증안펀드(증권시장안정펀드) 정의 — 금융회사·증권 유관기관 공동 조성",
-          "정부가 꺼낸 증시 대책 4가지 항목(확인 필요: 원문 기사)",
-          "과거 증안펀드 가동 사례와 투입 규모(확인 필요: 금융위 공지)",
-          "하이닉스·삼성전자 등 주요 종목 언급 시 투자 권유 아님 명시"
-        ],
-        "mustAvoid": [
-          "지식인 질문자들의 특정 평단가(예: 하이닉스 260만원)를 근거로 매수·매도를 권유하는 투자조언처럼 쓰기",
-          "공매도 금지 등 다른 증시 안정 조치와 증안펀드를 같은 조치처럼 뒤섞기",
-          "과거 가동 시 효과를 '이번에도 오른다'처럼 확정적으로 단정하기"
-        ],
-        "checkBefore": [
-          "정부가 '가동 준비' 단계인지 '가동' 단계인지 원문 기사·금융위 발표 시점 확인",
-          "증시 대책 4가지의 정확한 항목(공매도·세제 등) 원문 기사에서 확인",
-          "최근 코스피 급락 원인(미국 증시·블랙먼데이 우려 등)과 날짜 확인"
-        ],
-        "solves": [
-          "증안펀드가 뭔지, 가동되면 뭐가 달라지는지 모르겠다 → 정의와 과거 가동 시 효과 정리",
-          "하이닉스·삼성전자 주가가 계속 떨어지는데 정부가 뭘 하는지 모르겠다 → 증시대책 4가지 정리",
-          "지금 개인투자자가 뭘 체크하고 대응해야 하는지 모르겠다 → 체크포인트 제시"
-        ],
-        "actionTitles": [
-          "증안펀드 가동 준비란? 개인투자자가 꼭 체크할 포인트",
-          "코스피 급락 증안펀드 효과와 과거 가동 사례 확인하기"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "하이닉스 100만원 아래로갈까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=495622034&answerNo=3&qb=7KCV67aA7Kad7JWI7Y6A65Oc",
-          "views": 1864,
-          "answers": 26,
-          "askedAt": "2026.10.20"
-        },
-        {
-          "title": "주식이 폭락 중인데",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=494291472&answerNo=5&qb=7KCV67aA7Kad7JWI7Y6A65Oc",
-          "views": 428,
-          "answers": 11,
-          "askedAt": "2026.07.13"
-        },
-        {
-          "title": "하이닉스 260만원 평단인데",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=495760077&answerNo=4&qb=7KCV67aA7Kad7JWI7Y6A65Oc",
-          "views": 306,
-          "answers": 10,
-          "askedAt": "2026.10.30"
         }
       ]
     },
@@ -748,74 +614,6 @@
           "views": 191,
           "answers": 1,
           "askedAt": "2025.10.14"
-        }
-      ]
-    },
-    {
-      "id": "31d9a9547d9d53ac",
-      "urls": [
-        "https://mimmi.co.kr/%ed%94%bc%ed%81%b4-%ec%95%b1-%ec%82%ac%ec%9a%a9%eb%b2%95-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%a0%84%ed%99%94/",
-        "https://danielnamy.tistory.com/entry/%EC%9E%90%EC%9C%A8-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-3%ED%8C%8C%EC%A0%84-%EC%8B%A4%EC%82%AC-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EB%93%80%EC%97%A3-vs-%EC%98%A4%ED%94%88AI-%EB%8B%B7%EC%B8%A0-vs-%EB%A9%94%ED%83%80-%EB%AE%A4%EC%A6%88%EC%9D%98-%EB%9F%B0%ED%83%80%EC%9E%84-%EC%8B%A0%EB%A2%B0%EC%84%B1-%EB%B0%8F-%EB%B0%B1%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EB%B9%84%EA%B5%90",
-        "https://mimmi.co.kr/ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%b9%84%ea%b5%90-%ec%96%b4%ec%82%ac%ec%9d%b4%eb%93%9c-%ed%94%bc%ed%81%b4/",
-        "https://moneyinftong.tistory.com/entry/2026-AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-4%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%98%A4%ED%94%88AI-%EB%8B%B7%EC%B8%A0-%EB%A9%94%ED%83%80-%EB%AE%A4%EC%A6%88-%EA%B7%B8%EB%A1%9D-%EB%B4%87-%ED%94%BC%ED%81%B4"
-      ],
-      "guide": {
-        "direction": "검색자는 '개인 AI 구축·쓰는 방법'을 찾지만 비교글들은 런타임 신뢰성·백오피스 커버리지 같은 전문 비교에 머물러 실제 가입 화면이나 전화 대행 설정법은 안 보여준다. 이 글은 피클 앱 가입부터 전화 대행 켜는 법, 하루 한도까지 화면 단계별로 정리해 끝낸다. 다른 에이전트(어사이드·코멧·뮤즈·오픈클로)와는 기능표로만 구분한다.",
-        "searchTargets": [
-          "개인 ai 구축 방법",
-          "개인 ai쓰는 방법",
-          "개인 ai 비교"
-        ],
-        "mustInclude": [
-          "피클 앱 가입 절차 단계별 화면",
-          "전화 대행 기능 설정 방법",
-          "하루 사용 한도 수치(확인 필요: 피클 공식 안내)",
-          "어사이드·코멧·피클·뮤즈·오픈클로 기능 비교표"
-        ],
-        "mustAvoid": [
-          "피클을 오픈AI 닷츠·메타 뮤즈와 같은 기능인 것처럼 섞어 설명",
-          "써보지 않은 전화 대행 기능을 1인칭 체험처럼 서술",
-          "AI 에이전트의 이메일·전화 접근을 근거 없이 위험하게 과장"
-        ],
-        "checkBefore": [
-          "피클 앱 공식 설명에서 가입 절차·하루 한도 수치 확인",
-          "전화 대행 기능이 실제 지원되는지 공식 공지 확인"
-        ],
-        "solves": [
-          "피클 앱이 뭔지, 가입을 어떻게 하는지 모르겠다 → 가입 화면 단계별 캡처로 정리",
-          "전화 대행이 되는지, 하루에 몇 번 쓸 수 있는지 궁금하다 → 설정법과 하루 한도 정리",
-          "다른 개인 AI 에이전트와 뭐가 다른지 비교하고 싶다 → 기능 비교표로 정리"
-        ],
-        "actionTitles": [
-          "개인 AI 쓰는 방법, 피클 앱 가입·전화대행·한도 정리",
-          "개인 AI 비교, 피클·오픈클로·뮤즈 중 뭘 써야 할까",
-          "개인 AI 구축 방법 찾기 전 보는 피클 앱 사용법"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "ai 일러스트 생성 앱",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1060113&docId=495530890&answerNo=4&qb=6rCc7J24YWk=",
-          "views": 357,
-          "answers": 6,
-          "askedAt": "2026.10.19"
-        },
-        {
-          "title": "ai 기술 발전의 장단점 궁금해요!",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1133&docId=495626858&answerNo=3&qb=6rCc7J24YWk=",
-          "views": 99,
-          "answers": 3,
-          "askedAt": "2026.11.13"
-        },
-        {
-          "title": "AI기반 약물",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=410&docId=495608312&answerNo=1&qb=6rCc7J24YWk=",
-          "views": 66,
-          "answers": 1,
-          "askedAt": "2026.10.19"
         }
       ]
     },
@@ -2647,67 +2445,6 @@
       ]
     },
     {
-      "id": "32dc3bb5ff49d6bc",
-      "urls": [
-        "https://salespeople.tistory.com/entry/%EA%B0%90%EB%A7%88%EC%A7%80%ED%8B%B0%ED%94%BC-%EB%86%92%EC%9C%BC%EB%A9%B4",
-        "https://brainhackers.kr/entry/%EA%B0%90%EB%A7%88%EC%A7%80%ED%8B%B0%ED%94%BC-%EB%86%92%EC%9C%BC%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EB%AA%B8%EC%9D%98-%EC%8B%A0%ED%98%B8-%EA%BC%AD-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94"
-      ],
-      "guide": {
-        "direction": "검색자는 AST·ALT는 정상인데 감마지티피만 높게 나왔을 때 이게 음주 때문인지, 간이 진짜 나쁜지 구분을 못해 막혀 있다. 고수 글은 '몸의 신호'라는 포괄적 제목만 달고 동반 수치별 원인 구분과 추가검사 기준을 안 준다. 이 글은 동반 수치 유무로 원인을 가르는 기준표와 추가검사가 필요한 상황을 정리해 읽고 바로 병원 재검 여부를 판단하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "감마지티피 정상범위 수치(확인 필요: 대한진단검사의학회 기준)",
-          "AST·ALT 동반 이상 여부에 따른 원인 구분표",
-          "음주 외 원인(지방간·비만·대사증후군·특정 약물·담도질환) 목록",
-          "지속 상승 시 추가검사가 필요한 기준"
-        ],
-        "mustAvoid": [
-          "수치만 보고 '알코올 문제'로 단정 짓는 표현",
-          "전문의 상담 없이 자가진단으로 결론 내리는 톤"
-        ],
-        "checkBefore": [
-          "대한간학회·질병관리청 자료에서 감마지티피 정상수치 범위 확인",
-          "건강보험공단·의학 자료에서 원인별 비율 확인"
-        ],
-        "solves": [
-          "감마지티피만 높아도 간 손상인지 모르겠다 → AST·ALT 동반여부로 구분하는 기준표 제공",
-          "감마지티피 높으면 무조건 술 때문인지 헷갈린다 → 음주 외 원인 정리",
-          "감마지티피 높으면 추가 검사가 필요한지 모르겠다 → 추가검사 필요 기준 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "감마지티피만 높으면 간 손상인지 확인하는 법",
-          "감마지티피 높은 원인, 음주 아닐 수도 있다 체크",
-          "감마지티피 높으면 추가 검사 필요한지 바로 확인"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "감마지티피만 높아도 술로 간이 손상됐다는 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010102&docId=495858458&answerNo=2&qb=6rCQ66eI7KeA7Yuw7ZS864aS7Jy866m0",
-          "views": 474,
-          "answers": 5,
-          "askedAt": "2026.11.07"
-        },
-        {
-          "title": "감마지티피만 높으면 간질환 검사가 필요한....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010102&docId=496069141&answerNo=2&qb=6rCQ66eI7KeA7Yuw7ZS864aS7Jy866m0",
-          "views": 21,
-          "answers": 2,
-          "askedAt": "2026.11.23"
-        },
-        {
-          "title": "감마지티피 (γ-GTP)가 높으면 뭐가 안좋은가요....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70101&docId=493356615&answerNo=1&qb=6rCQ66eI7KeA7Yuw7ZS864aS7Jy866m0",
-          "views": 4999,
-          "answers": 3,
-          "askedAt": "2026.05.12"
-        }
-      ]
-    },
-    {
       "id": "18dd0240c35872ce",
       "urls": [
         "https://x10.noonetv.com/150",
@@ -3321,68 +3058,6 @@
       ]
     },
     {
-      "id": "c4aaa70a2c0b2b5f",
-      "urls": [
-        "https://mimmi.co.kr/%ea%b1%b4%ea%b0%95%eb%b3%b4%ed%97%98%eb%82%a9%eb%b6%80%eb%82%b4%ec%97%ad%ec%84%9c%eb%b0%9c%ea%b8%89-%ec%84%b8%eb%ac%b4-%ec%8b%a0%ea%b3%a0/"
-      ],
-      "guide": {
-        "direction": "검색자는 건보료 조정이나 세무 신고를 위해 어떤 서류를 어디서 발급받아 어디에 내야 하는지 혼동한다. 고수 블로그 제목은 '발급·신고·제출 절차 정리'라 하지만 공단 발급 경로와 홈택스 제출용 서류가 구분 없이 섞이면 실제 지식인 질문처럼 또 헤맨다. 이 글은 발급 경로·필요 서류·신청 타이밍을 체크리스트로 분리해 한 번에 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "건강보험공단에서 납부내역서 발급받는 경로 (확인 필요: 공단 홈페이지/EDI)",
-          "세무서·홈택스 제출용 소득금액증명원, 과세표준확정신고 및 납부계산서",
-          "소득조정신청 시 추가로 필요한 해지확인서 등 서류",
-          "납부확인서는 고지 마감 후 2~3일 뒤 발급 가능 (지식인 사례 기준)",
-          "분할납부 가능 여부 확인 절차"
-        ],
-        "mustAvoid": [
-          "건강보험 '납부확인서'와 '납부내역서'를 같은 서류처럼 혼용하는 것",
-          "건강보험공단 발급 절차와 홈택스 발급 절차를 구분 없이 섞어 안내하는 것",
-          "특정 질문자의 개인 소득 사례를 일반 규칙처럼 단정하는 것"
-        ],
-        "checkBefore": [
-          "국민건강보험공단 홈페이지에서 발급 메뉴·소요 기간 확인",
-          "홈택스에서 소득금액증명원 발급 가능 여부 확인"
-        ],
-        "solves": [
-          "건강보험료 폭탄 맞아 조정신청 서류를 모름 → 발급 서류와 신청 절차를 순서대로 정리",
-          "서류를 어디서 발급받아 어디에 내야 하는지 모름 → 공단·홈택스 발급 경로와 제출처를 구분해 안내",
-          "납부확인서가 언제 나오는지 모름 → 고지·마감 후 발급 가능 시점을 안내"
-        ],
-        "actionTitles": [
-          "건강보험납부내역서발급 방법, 세무신고 서류까지 정리",
-          "건강보험료 소득조정신청 서류 발급부터 제출까지 정리",
-          "건강보험 납부확인서 발급 시점과 제출 서류 체크리스트"
-        ]
-      },
-      "at": "2026-11-24T03:56:52.583Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국민연금 건보료 폭탄맞은 29살 입니다",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495718863&answerNo=7&qb=6rG06rCV67O07ZeY64Kp67aA64K07Jet7ISc67Cc6riJIOyEuOustCDsi6Dqs6Ag7KCc7Lac",
-          "views": 470,
-          "answers": 7,
-          "askedAt": "2026.10.29"
-        },
-        {
-          "title": "배민라이더 고용보험 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080506&docId=494285902&answerNo=2&qb=6rG06rCV67O07ZeY64Kp67aA64K07Jet7ISc67Cc6riJIOyEuOustCDsi6Dqs6Ag7KCc7Lac",
-          "views": 296,
-          "answers": 3,
-          "askedAt": "2026.07.13"
-        },
-        {
-          "title": "건강보험 납부확인서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=482444794&answerNo=1&qb=6rG06rCV67O07ZeY64Kp67aA64K07Jet7ISc67Cc6riJIOyEuOustCDsi6Dqs6Ag7KCc7Lac",
-          "views": 253,
-          "answers": 3,
-          "askedAt": "2025.02.27"
-        }
-      ]
-    },
-    {
       "id": "2a3880f95f8ae909",
       "urls": [
         "https://pension.life-infoworld.com/entry/%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EB%AA%A8%EC%9D%98%EA%B3%84%EC%82%B0-%EC%98%88%EC%83%81-%EC%88%98%EA%B8%89%EC%95%A1-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95"
@@ -3505,73 +3180,6 @@
           "views": 27259,
           "answers": 1,
           "askedAt": "2012.04.26"
-        }
-      ]
-    },
-    {
-      "id": "e106739dcafadbf2",
-      "urls": [
-        "https://wealti.tistory.com/entry/%EC%9C%A0%ED%8A%9C%EB%B8%8C-TV-%EC%95%B1-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%95%88-%EB%90%A0-%EB%95%8C%EF%BD%9CWi%E2%80%91Fi%C2%B7%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "검색자는 TV 화면의 인증 코드를 입력해도 연결이 안 되거나, 휴대폰과 TV가 서로 다른 Wi-Fi에 잡혀 있어 인증이 끊기는 지점에서 막힌다. 고수 블로그 제목은 '코드 확인 방법'까지만 짚고, TV 재부팅 후 계정 인증이 풀리는 경우나 동일 네트워크 확인 순서는 다루지 않는다. 휴대폰·TV 네트워크 이름 비교→코드 재발급→로그아웃 후 재로그인 순서를 체크리스트로 주면 이 글에서 끝낼 수 있다.",
-        "searchTargets": [
-          "유튜브 tv 로그인",
-          "유튜브 tv 코드로 연결",
-          "유튜브 tv연결 설정",
-          "유튜브 tv 오류"
-        ],
-        "mustInclude": [
-          "휴대폰과 TV가 동일 Wi-Fi 네트워크에 연결됐는지 먼저 비교하는 확인 순서",
-          "TV 재부팅 후 계정 인증이 끊기는 경우 재연결 절차",
-          "youtube.com/tv 접속 시 표시되는 인증 코드 재발급 방법",
-          "로그인 코드가 만료됐을 때 로그아웃 후 재시도하는 절차",
-          "(확인 필요: 인증 코드 유효시간 - 유튜브 TV 공식 고객센터)"
-        ],
-        "mustAvoid": [
-          "특정 TV 모델(예: KU40T5510AFXKR) 전용 삼성 계정 오류를 유튜브 TV 전체 오류로 일반화하지 않기",
-          "넷플릭스 등 다른 OTT 앱 연결 오류와 섞어서 설명하지 않기",
-          "블루투스 스피커 연결 문제처럼 무관한 증상을 끌어오지 않기"
-        ],
-        "checkBefore": [
-          "유튜브 TV 앱 공식 고객센터에서 인증 코드 유효시간·재발급 절차 확인",
-          "TV 제조사(삼성·LG 등) 공식 지원 페이지에서 재부팅 후 계정 인증 끊김 현상 공지 여부 확인"
-        ],
-        "solves": [
-          "TV 화면 코드를 입력해도 연결이 안 됨 → 휴대폰·TV 동일 네트워크 확인 순서로 원인 짚기",
-          "TV 재부팅 후 로그인이 풀림 → 재로그인 체크리스트 제공",
-          "코드가 만료돼 입력이 안 됨 → 코드 재발급 받는 순서 안내"
-        ],
-        "actionTitles": [
-          "유튜브 TV 로그인 코드 안 될 때 연결 설정 확인하는 법",
-          "유튜브 TV연결 설정, 코드로 연결 안 되면 확인하는 법",
-          "유튜브 tv 오류, 로그인 코드 재발급받는 법 정리"
-        ]
-      },
-      "at": "2026-11-24T03:56:52.583Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "KU40T5510AFXKR 스마트TV 동의 오류",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=107040201&docId=452555604&answerNo=6&qb=7Jyg7Yqc67iMIHR2IOuVjHdpZmkg7J247Kad",
-          "views": 1067,
-          "answers": 6,
-          "askedAt": "2025.12.05"
-        },
-        {
-          "title": "Tv 블루투스 스피커 연결",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=501&docId=417418588&answerNo=1&qb=7Jyg7Yqc67iMIHR2IOuVjHdpZmkg7J247Kad",
-          "views": 802,
-          "answers": 1,
-          "askedAt": "2022.04.17"
-        },
-        {
-          "title": "TV로 연결 된 YouTube 가 메인은 뜨는데 화면 재....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=10901&docId=492248483&answerNo=1&qb=7Jyg7Yqc67iMIHR2IOuVjHdpZmkg7J247Kad",
-          "views": 137,
-          "answers": 1,
-          "askedAt": "2026.03.02"
         }
       ]
     },
@@ -3831,67 +3439,6 @@
           "views": 89,
           "answers": 2,
           "askedAt": "2026.11.10"
-        }
-      ]
-    },
-    {
-      "id": "9c89ac706f493191",
-      "urls": [
-        "https://abalsqq.tistory.com/107",
-        "https://cogone.tistory.com/902"
-      ],
-      "guide": {
-        "direction": "검색자는 '이성민 배우 10kg 감량 비결'을 실제로 따라 할 수 있는지, 식단·운동을 구체적으로 알고 싶어 막힌다. 고수 글은 '50대는 얼마나 빼야 하나' 일반론만 다뤄 배우의 구체적 다이어트 음식은 못 짚었다. 알려진 감량 계기·식단 방향과 지식인 속 동명이인 한의사 혼동까지 정리해 끝낸다.",
-        "searchTargets": [
-          "배우 이성민 다이어트",
-          "이성민 다이어트 음식"
-        ],
-        "mustInclude": [
-          "배우 이성민 10kg 감량 계기와 식단·운동 방향 (확인 필요: 관련 인터뷰 기사)",
-          "지식인 답변 속 '상담한의사 이성민'은 배우와 무관한 동명이인임을 명시",
-          "50대 안전 체중감량 속도 기준 (확인 필요: 의학 가이드라인)"
-        ],
-        "mustAvoid": [
-          "배우 이성민의 건강 상태나 사생활을 추측해서 서술",
-          "한의사 이성민의 다이어트 한약 처방을 배우의 감량법으로 오인 서술",
-          "50대 전체에게 기저질환 고려 없이 동일한 감량법 권장"
-        ],
-        "checkBefore": [
-          "배우 이성민 10kg 감량 관련 원문 인터뷰·기사에서 식단·운동 내용 확인",
-          "지식인 속 '한의사 이성민'이 배우와 무관한 동명이인인지 재확인"
-        ],
-        "solves": [
-          "이성민 배우 10kg 감량 비결 궁금함 → 알려진 식단·운동 방향 정리(확인 필요)",
-          "50대가 따라해도 되는지 궁금함 → 50대 안전 감량 기준과 비교"
-        ],
-        "actionTitles": [
-          "배우 이성민 다이어트 음식, 50대도 따라도 되는지 확인"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "이성민 배우의 10kg 감량 비결, 따라 할 수 있....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50803&docId=494317760&answerNo=1&qb=7J207ISx66+864uk7J207Ja07Yq4",
-          "views": 112,
-          "answers": 1,
-          "askedAt": "2026.07.16"
-        },
-        {
-          "title": "한약 다이어트 부작용",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70306&docId=495469345&answerNo=1&qb=7J207ISx66+864uk7J207Ja07Yq4",
-          "views": 191,
-          "answers": 2,
-          "askedAt": "2026.10.08"
-        },
-        {
-          "title": "다이어트 한약 먹기시작했는데",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70308&docId=491462188&answerNo=3&qb=7J207ISx66+864uk7J207Ja07Yq4",
-          "views": 167,
-          "answers": 3,
-          "askedAt": "2026.01.20"
         }
       ]
     },
@@ -4329,66 +3876,6 @@
       ]
     },
     {
-      "id": "5d0b67046be13f51",
-      "urls": [
-        "https://talk.ttobak.com/entry/%EB%B0%B0%EC%B6%94%EC%A0%84-%EB%A7%8C%EB%93%9C%EB%8A%94%EB%B2%95",
-        "https://sooahealth.com/entry/%EB%B0%B0%EC%B6%94%EC%A0%84-%EB%A7%8C%EB%93%9C%EB%8A%94%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "'배추전 만드는법' 검색자는 반죽 농도(요거트 정도 비유), 알배기·일반 배추 차이, 다진마늘 필수 여부에서 실제로 막힌다. 기존 '배추전 만드는법' 글들은 레시피만 나열해 반죽 비율과 배추 종류별 손질 차이를 구체적으로 짚지 못한다. 반죽 농도 비유표, 배추 종류별 손질·물기제거 순서, 마늘 생략 가능 여부를 한 글에서 정리해 반죽 실패 없이 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "반죽 농도를 '요거트 정도'로 맞추는 기준 (확인 필요: 성시경 배추전 원 레시피)",
-          "알배기 배추 vs 일반 배추 손질·물기 제거 차이",
-          "다진 마늘 없이도 되는 경상도식 전통 배추전 방식",
-          "절임배추 20kg 기준 보관법과 소비기한"
-        ],
-        "mustAvoid": [
-          "김치전과 배추전 레시피를 같은 요리처럼 섞어 쓰기",
-          "성시경 레시피를 원문 확인 없이 방송 그대로라고 단정하기"
-        ],
-        "checkBefore": [
-          "성시경 배추전 반죽 비율이 실제 방송/레시피에 어떻게 나왔는지 확인",
-          "경상도식 전통 배추전에 마늘이 들어가는지 지역 레시피 확인"
-        ],
-        "solves": [
-          "반죽이 너무 되거나 묽어 실패하는 문제 → 요거트 농도 기준으로 해결",
-          "다진마늘 꼭 넣어야 하는지 헷갈림 → 경상도식 전통 방식으로 해결",
-          "알배기 배추로 처음 도전할 때 농도 못 맞추는 문제 → 손질·물기제거 순서 제공"
-        ],
-        "actionTitles": [
-          "알배기 배추전 반죽 농도 실패 없이 맞추는 황금방법",
-          "배추전 다진마늘 안 넣고도 맛있게 만드는 황금 방법"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "김치전요리법 영어로 해석좀...ㅜ",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110812&docId=53900921&answerNo=2&qb=67Cw7LaU7KCEIOunjOuTnOuKlOuylQ==",
-          "views": 1797,
-          "answers": 2,
-          "askedAt": "2026.11.20"
-        },
-        {
-          "title": "김장철 절임배추 20kg의 적정 보관법과 준비 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020112&docId=490434261&answerNo=6&qb=67Cw7LaU7KCEIOunjOuTnOuKlOuylQ==",
-          "views": 316,
-          "answers": 6,
-          "askedAt": "2026.11.03"
-        },
-        {
-          "title": "성시경 배추전, 반죽 묽기 조절 어떻게 해야 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50502&docId=495939769&answerNo=1&qb=67Cw7LaU7KCEIOunjOuTnOuKlOuylQ==",
-          "views": 53,
-          "answers": 3,
-          "askedAt": "2026.11.13"
-        }
-      ]
-    },
-    {
       "id": "f13f932eab52af0c",
       "urls": [
         "https://nikita20224.maelyeogtamheom.com/304",
@@ -4437,47 +3924,6 @@
           "askedAt": "2008.03.02"
         }
       ]
-    },
-    {
-      "id": "73b2a670ca5b45db",
-      "urls": [
-        "https://sy1s.tistory.com/entry/SSG-%EA%B5%AC%EC%9E%90%EC%9A%B1-4%EB%85%84-210%EC%96%B5-%EC%A0%9C%EC%8B%9C%EC%84%A4-FA-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%EA%B7%9C%EC%A0%95-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://acecomm.tistory.com/entry/%EA%B5%AC%EC%9E%90%EC%9A%B1-SSG-%EC%A0%9C%EC%95%88%EC%84%A4-4%EB%85%84-210%EC%96%B5-%EB%85%BC%EB%9E%80%EA%B3%BC-%EC%82%BC%EC%84%B1%C2%B7%EB%91%90%EC%82%B0-FA-3%ED%8C%8C%EC%A0%84-%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "'구자욱 ssg' 검색자는 4년 210억 제시설이 진짜 계약인지, SSG·삼성·두산 중 어디로 갈지, 보상선수가 누가 될지를 궁금해한다. 고수 글 제목은 '제안설'과 '3파전'을 언급하지만 FA 보상선수 규정을 숫자로 풀어주지 않아 여전히 헷갈린다. 보상선수 규정(보호선수·보상금 기준)과 삼성·두산·SSG 3파전 비교표를 정리해 설과 규정을 한 글에서 끝내게 한다.",
-        "searchTargets": [
-          "구자욱 ssg"
-        ],
-        "mustInclude": [
-          "구자욱 소속팀(삼성 라이온즈)과 FA 신청 여부 (확인 필요: KBO 공식 발표)",
-          "SSG '4년 210억 제시설'이 보도인지 추측인지 출처 명시",
-          "FA보상선수 규정 수치(보호선수 20인, 보상금·보상선수 기준) (확인 필요: KBO 규약)",
-          "삼성·두산·SSG 3구단 제시 조건 비교표"
-        ],
-        "mustAvoid": [
-          "'제시설'을 확정 계약처럼 단정해서 쓰기",
-          "구자욱 개인 연봉·사생활을 추측성으로 다루기",
-          "비슷한 시기 다른 FA 선수와 혼동해서 섞어 쓰기"
-        ],
-        "checkBefore": [
-          "구자욱 FA 계약이 실제로 체결됐는지 KBO·구단 공식 발표 확인",
-          "'4년 210억' 수치와 '제시설'의 원문 보도 출처 확인"
-        ],
-        "solves": [
-          "제시설이 진짜 계약인지 헷갈리는 문제 → 보도 여부와 진행 상황 정리로 해결",
-          "FA보상선수 규정을 몰라 헷갈리는 문제 → 보호선수·보상금 기준표 제공",
-          "삼성·두산·SSG 중 어디로 갈지 비교가 안 되는 문제 → 3파전 조건 비교표 제공"
-        ],
-        "actionTitles": [
-          "구자욱 ssg 이적설 4년 210억 진짜인지 확인하기",
-          "구자욱 ssg FA보상선수 규정 총정리로 한눈에 확인",
-          "구자욱 ssg 삼성 두산 3파전 조건 비교 정리하기"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
     },
     {
       "id": "85184d6e4e0101b2",
@@ -5794,71 +5240,6 @@
       ]
     },
     {
-      "id": "85f34e6af3caf3a3",
-      "urls": [
-        "https://anotherdifference.tistory.com/2655",
-        "https://info-idea114.co.kr/entry/%EC%99%84%EB%8F%84-%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3-%EB%B2%A0%EC%8A%A4%ED%8A%B810-%EC%B4%9D%EC%A0%95%EB%A6%AC-%ED%9E%90%EB%A7%81-%EC%97%AC%ED%96%89-%EC%BD%94%EC%8A%A4%EB%B6%80%ED%84%B0-%ED%95%84%EC%88%98-%EB%AA%85%EC%86%8C%EA%B9%8C%EC%A7%80",
-        "https://stephan-review.tistory.com/4831"
-      ],
-      "guide": {
-        "direction": "인천 등 타지역에서 산청까지 직통 버스가 없어 이동법을 못 찾는 검색자가 많다. 고수 글들은 명소만 나열해 숙소·카페·글램핑과 이어지는 동선을 짚지 못했다. 이 글은 환승 경로와 명소·카페·숙소를 묶은 코스표로 계획을 한 번에 끝내게 한다.",
-        "searchTargets": [
-          "경남 산청 가볼만한곳",
-          "경남 산청 맛집",
-          "경남 산청 숙소",
-          "경남 산청 수선사 절"
-        ],
-        "mustInclude": [
-          "수선사 절과 주변 명소를 잇는 동선 코스 (확인 필요: 산청군 관광 홈페이지)",
-          "숙소·펜션·글램핑 지역별·가격대 비교표 (확인 필요: 예약 플랫폼)",
-          "인천 등 타지역에서 시외버스 환승으로 산청 가는 경로 (확인 필요: 버스 노선 안내)",
-          "산청 맛집·카페 지역별 정리 (확인 필요: 지도 앱/현지 안내)"
-        ],
-        "mustAvoid": [
-          "지리산 자락 특성상 없는 대형 상업시설·24시 찜질방을 있는 것처럼 쓰지 않기",
-          "남사면·단성면 등 인근 지역을 혼동해 명소 위치를 잘못 안내하지 않기"
-        ],
-        "checkBefore": [
-          "수선사 등 명소 운영시간·입장료는 산청군 공식 관광 홈페이지에서 확인",
-          "숙소·글램핑 최신 가격과 예약 가능 여부는 예약 플랫폼에서 확인"
-        ],
-        "solves": [
-          "인천 등 타지역에서 대중교통으로 산청 가기 어렵다는 질문 → 환승 경로를 노선별로 정리해 답한다",
-          "명소만 나열된 글이 아쉬웠다는 독자 → 명소·카페·숙소(글램핑·펜션)를 잇는 동선표로 답한다",
-          "주변에 24시 찜질방이 있는지 궁금한 질문 → 숙소 대안(펜션·글램핑) 비교로 답한다"
-        ],
-        "actionTitles": [
-          "경남 산청 숙소·펜션·글램핑 비교, 가볼만한곳과 함께 보기"
-        ]
-      },
-      "at": "2026-11-25T09:37:33.944Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "인천에서 경남 산청까지 대중교통을 이용하....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=12040603&docId=178913537&answerNo=1&qb=6rK964Ko7IKw7LKt",
-          "views": 1564,
-          "answers": 1,
-          "askedAt": "2013.08.19"
-        },
-        {
-          "title": "경남 산청군 단성면 남사라는 곳을 가려구 하....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=12101402&docId=20343615&answerNo=1&qb=6rK964Ko7IKw7LKt",
-          "views": 1248,
-          "answers": 1,
-          "askedAt": "2007.09.03"
-        },
-        {
-          "title": "경상남도 산청군 시천면 동당리 37번지를 영....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130106&docId=110604835&answerNo=1&qb=6rK964Ko7IKw7LKt",
-          "views": 825,
-          "answers": 1,
-          "askedAt": "2010.05.26"
-        }
-      ]
-    },
-    {
       "id": "8f444eedc8508678",
       "urls": [
         "https://smart-lifetips.tistory.com/151",
@@ -6178,69 +5559,6 @@
           "views": 302,
           "answers": 1,
           "askedAt": "2026.10.30"
-        }
-      ]
-    },
-    {
-      "id": "b0e6ff89cfb088e6",
-      "urls": [
-        "https://reviewer77.tistory.com/375",
-        "https://pryra.tistory.com/entry/%EB%82%98%EC%9D%B8-%ED%88%AC-%EC%8B%9D%EC%8A%A4-%EC%B6%9C%EC%97%B0%EC%A7%84-%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC-%EC%9D%B8%EB%AC%BC%EA%B4%80%EA%B3%84%EB%8F%84-%EC%A4%84%EA%B1%B0%EB%A6%AC-%EA%B8%B0%EB%B3%B8%EC%A0%95%EB%B3%B4-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "지식인 질문은 강이지·한선우 캐릭터 관계와 성격 차이에 몰려 있지만, 동시에 뜨는 '나인식스뉴욕' 자동완성은 드라마명과 비슷한 의류 브랜드라 혼동하기 쉬운 지점이다. 고수 글은 출연진·OTT·기본정보는 다뤘지만 이 브랜드 검색이 실제 드라마 속 착용 아이템(PPL)인지는 확인·정리하지 않았다. 이 글은 캐릭터 정보와 나인식스뉴욕 품목을 PPL 여부 확인 전제로 구분해 혼동 없이 정리한다.",
-        "searchTargets": [
-          "나인식스뉴욕",
-          "나인식스뉴욕 니트",
-          "나인식스뉴욕 코트",
-          "나인식스뉴욕 매장"
-        ],
-        "mustInclude": [
-          "강이지(박민영)·한선우(육성재) 캐릭터 설명 및 관계(지식인 질문 반영)",
-          "나인식스뉴욕 니트·코트·패딩·바지·무스탕 등 품목별 PPL 여부(확인 필요: 공식 발표·방송 확인)",
-          "나인식스뉴욕 매장·구매처 정보(확인 필요: 브랜드 공식 채널)"
-        ],
-        "mustAvoid": [
-          "드라마명과 브랜드명이 비슷하다는 이유만으로 무관한 정보를 연결해 낚시성으로 섞기"
-        ],
-        "checkBefore": [
-          "나인식스뉴욕 공식 홈페이지·SNS에서 실제 협찬·PPL 품목명 확인",
-          "방송 다시보기로 몇 회차에서 착용했는지 확인",
-          "SBS 공식 편성 계정에서 방영일·줄거리 확정 여부 확인"
-        ],
-        "solves": [
-          "강이지·한선우 성격 차이가 궁금함 → 캐릭터별 성격과 갈등 포인트 정리",
-          "나인식스뉴욕이 드라마와 무슨 관계인지 헷갈림 → PPL 여부 확인 후 명확히 구분해 설명",
-          "나인식스뉴욕 니트·코트 등을 어디서 사는지 모름 → 매장·구매처 정보 정리"
-        ],
-        "actionTitles": [
-          "나인식스뉴욕 니트·코트 나인투식스 PPL 여부 확인"
-        ]
-      },
-      "at": "2026-11-25T09:37:33.944Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "나인투식스는 어떤 드라마인가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3010101&docId=495999282&answerNo=1&qb=64KY7J247Iud7Iqk",
-          "views": 63,
-          "answers": 2,
-          "askedAt": "2026.11.18"
-        },
-        {
-          "title": "나인 투 식스 첫 방송, 두 주인공 성격 차이 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30704&docId=495743232&answerNo=2&qb=64KY7J247Iud7Iqk",
-          "views": 62,
-          "answers": 3,
-          "askedAt": "2026.10.29"
-        },
-        {
-          "title": "드라마 '나인 투 식스'에서 박민영과 육성재....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30301&docId=495834259&answerNo=1&qb=64KY7J247Iud7Iqk",
-          "views": 59,
-          "answers": 1,
-          "askedAt": "2026.11.06"
         }
       ]
     },
