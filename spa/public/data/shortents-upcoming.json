@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T12:01:33.920Z",
+ "builtAt": "2026-11-29T12:11:37.050Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "불",
    "sources": [
     "google"
    ],
-   "articles90": 28,
+   "articles90": 27,
    "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-11-29T10:32:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-11-29T10:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "산불·사찰 화재에 고속도로 추돌…휴일 사고 잇따라",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T11:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931106?sid=161"
+     "title": "군산도시통합센터 무정전 전원장치실서 불…방범용 CCTV 등 운영 차질",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316446?sid=102"
+    },
+    {
+     "title": "봉화 소천면 산불 발생…43분 만에 진화 완료",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-11-29T12:06:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564101"
     },
     {
      "title": "군산 도시통합센터 건물서 불…관련 시스템 일부 장애",
      "press": "newsis.com",
      "publishedAt": "2026-11-29T11:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014351972?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경산 식품 가공 공장 불",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T11:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-11-29T12:02:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
     },
     {
-     "title": "[날씨] 내일 4월 초순 날씨…동해안 건조한 강풍, 불조심",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931102?sid=103"
+     "title": "경산 식품가공공장 불…2시간 21분 만에 초진",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-11-29T11:48:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261129500720"
+    },
+    {
+     "title": "경북 경산 식품 가공 공장서 불…2시간여 만에 초진",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303359?sid=102"
     }
    ]
   },
   {
    "keyword": "박보검",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 7,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T10:41:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,12 +113,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 4,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-11-29T10:40:00.000Z",
+   "firstArticleAt": "2026-11-29T10:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이용철 청문보고서 채택 직후 임명…수사·기소 분리 후 첫 법무장관",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485795?sid=100"
+    },
     {
      "title": "이용철 법무부 장관, 임명 재가 93일 만에 수장 공백 해소…공소청 안착...",
      "press": "cbci.co.kr",
@@ -97,92 +136,27 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T11:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001406728?sid=100"
-    },
-    {
-     "title": "이용철 신임 법무부 장관 “새 형사사법체계 안착 최우선”…공소취소...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T11:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704224?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 조작기소 특검 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T10:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 법무장관 공식 임명…공소취소 논란 본격화",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931092?sid=161"
-    },
-    {
-     "title": "이 대통령 \"조작기소 특검 임명, 책임지고 권한 행사가 정상\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538775?sid=100"
-    },
-    {
-     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-11-29T10:56:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
-    }
-   ]
-  },
-  {
-   "keyword": "보검 매직컬 시즌2",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T10:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[TVis] 박보검, 입대 앞둔 곽동연 삭발 직접 다듬었다…10년 우정 ‘뭉클...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T11:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544122"
-    },
-    {
-     "title": "입대 곽동연, 거침없는 셀프 삭발에 박보검 섬세한 마무리 “멋있어” ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T11:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192437"
-    },
-    {
-     "title": "\"고경표 지우느라 제작진 피땀 흘렸네\"…'보검 매직컬2' 첫방송, 통편집...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T11:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494371"
     }
    ]
   },
   {
    "keyword": "유지애",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-11-29T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "곽시양♥유지애, 결혼 하루 만에 웨딩 영상 공개…\"서로 아끼고 예쁘게...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T12:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470750"
+    },
     {
      "title": "'유지애♥' 곽시양, 직접 전한 결혼 소감 \"아끼며 예쁘게 살 것\"",
      "press": "spotvnews.co.kr",
@@ -194,54 +168,49 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-11-29T11:56:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005646896"
-    },
-    {
-     "title": "‘러블리즈 유지애♥’ 곽시양, 직접 전한 결혼 소감…“서로 아끼며 잘...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T11:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544121"
     }
    ]
   },
   {
-   "keyword": "철도노조 준법투쟁 지연",
+   "keyword": "문재인 혁신당 창당",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T10:35:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "철도노조 준법투쟁 12월4일까지…월요일 출근길도 차질 우려",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-29T11:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611290045"
+     "title": "문재인 전 대통령, 혁신당 창당 1000일 축사…\"민주당과 연대·통합에 주...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-29T11:46:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631727"
     },
     {
-     "title": "철도노조 준법투쟁 나흘째⋯수도권 광역전철 157대 지연",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T11:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654382"
+     "title": "문재인 전 대통령, \"혁신당, 민주당과의 연대에 주저하지 않아야\" 민주...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T11:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087836"
     },
     {
-     "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-11-29T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
+     "title": "文 “혁신당, 민주당과 연대·통합에 주저하지 말라”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T11:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888111?sid=100"
     }
    ]
   },
   {
    "keyword": "조국혁신당 1000일 기념식",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T11:04:00.000Z",
    "exclusive": false,
@@ -268,103 +237,135 @@
    ]
   },
   {
-   "keyword": "남경필 아들 구속",
+   "keyword": "최병찬 해트트릭으로 강원 4위!",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T10:44:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남경필 장남, 출소 1년 만에 또 구속…전 연인 폭행·스토킹 혐의",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T11:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731599"
+     "title": "정경호 \"마음속 최고의 경기\"…강원FC, 인천 4-1 꺾고 4위 도약",
+     "press": "kado.net",
+     "publishedAt": "2026-11-29T10:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/654/0000214037"
     },
     {
-     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439726?sid=102"
+     "title": "강원의 ‘미친’ 전방 압박과 높은 ‘에너지 레벨’…정경호 감독 “내...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001284169"
     },
     {
-     "title": "'스토킹 혐의' 남경필 아들 구속...\"증거 인멸 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439715?sid=102"
+     "title": "[프로축구] '최병찬 해트트릭' 강원, 인천에 4-1 압승",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000151"
+    }
+   ]
+  },
+  {
+   "keyword": "철도노조 준법투쟁 지연",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도노조 준법투쟁 12월4일까지…월요일 출근길도 차질 우려",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-29T11:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611290045"
+    },
+    {
+     "title": "철도노조 준법투쟁 나흘째⋯수도권 광역전철 157대 지연",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T11:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654382"
+    },
+    {
+     "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T10:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
-  "matched": 1003,
-  "avgLeadMin": 769,
+  "flagged": 2062,
+  "matched": 1010,
+  "avgLeadMin": 759,
   "recent": [
    {
-    "keyword": "서울 이랜드 3위 탈환",
-    "hitKeyword": "서울 이랜드 3위 확정",
-    "hitAt": "2026-11-29T19:30:00+09:00",
-    "leadMin": 120
+    "keyword": "재혼 황후 신민아 시즌2 기대!",
+    "hitKeyword": "보검 매직컬 시즌2",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 3135
    },
    {
-    "keyword": "인기가요",
-    "hitKeyword": "인기가요 AI 1위",
-    "hitAt": "2026-11-29T19:30:00+09:00",
-    "leadMin": 120
+    "keyword": "성시경 안정환 결혼식 축가",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 612
    },
    {
-    "keyword": "가격",
-    "hitKeyword": "도루묵 가격 급등",
-    "hitAt": "2026-11-29T19:30:00+09:00",
+    "keyword": "핵심지 부동산 가격 하락",
+    "hitKeyword": "고가 아파트 가격 하락",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 220
+   },
+   {
+    "keyword": "하정우 차정원 결혼식 사회 주지훈 김남길",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 169
+   },
+   {
+    "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 159
+   },
+   {
+    "keyword": "증안펀드 규모 확충",
+    "hitKeyword": "증안펀드 가동 채비",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 139
+   },
+   {
+    "keyword": "하정우·차정원 결혼식 공동사회",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "하정우 차정원 결혼식 공동 사회",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
     "leadMin": 79
    },
    {
-    "keyword": "카리나, 이모로 조카 너무 예뻐",
-    "hitKeyword": "카리나 산타걸",
-    "hitAt": "2026-11-29T19:30:00+09:00",
-    "leadMin": 9
+    "keyword": "차정원 결혼식 공동 사회",
+    "hitKeyword": "하정우 결혼식 공동사회",
+    "hitAt": "2026-11-29T21:00:00+09:00",
+    "leadMin": 49
    },
    {
-    "keyword": "삼성화재 5연승",
-    "hitKeyword": "삼성화재 배구 선두 질주",
-    "hitAt": "2026-11-29T19:00:00+09:00",
-    "leadMin": 59
-   },
-   {
-    "keyword": "40대 영포티 금지!",
-    "hitKeyword": "영포티 금지 목록",
-    "hitAt": "2026-11-29T19:00:00+09:00",
+    "keyword": "보검 매직컬 시즌2",
+    "hitKeyword": "보검 매직컬 시즌2",
+    "hitAt": "2026-11-29T21:00:00+09:00",
     "leadMin": 39
-   },
-   {
-    "keyword": "역주행",
-    "hitKeyword": "중앙고속도로 만취 역주행",
-    "hitAt": "2026-11-29T19:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "삼성화재 현대캐피탈 5연승",
-    "hitKeyword": "삼성화재 배구 선두 질주",
-    "hitAt": "2026-11-29T19:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "SOOP 창단 첫 승!",
-    "hitKeyword": "SOOP 창단 첫 승",
-    "hitAt": "2026-11-29T19:00:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "김민석 취임 100일, 당청 안정 필요",
-    "hitKeyword": "100일 거짓말 최종회",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 7684
    }
   ]
  }
