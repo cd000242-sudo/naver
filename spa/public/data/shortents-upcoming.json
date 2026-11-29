@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T02:08:07.225Z",
+ "builtAt": "2026-11-29T02:18:11.021Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "인천 선박 충돌",
+   "keyword": "예인선 어선 충돌",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 28,
-   "recent20": 10,
-   "press": 21,
+   "articles90": 43,
+   "recent20": 13,
+   "press": 31,
    "firstArticleAt": "2026-11-29T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천 대초지도 해상서 예인선·어선 충돌…어선 선원 1명 실종",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162512?sid=102"
+    },
+    {
+     "title": "[속보] 인천 옹진군 해상서 예인선·어선 충돌…한성숙 “인명 구조 최...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000109971?sid=102"
+    },
+    {
+     "title": "인천 대초지도 해상서 예인선·어선 충돌…승선원 1명 구조 중",
+     "press": "incheonilbo.com",
+     "publishedAt": "2026-11-29T02:14:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338055"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 선박 충돌",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T00:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한성숙 총리, 인천 선박 충돌사고에 긴급 구조 지시",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-11-29T02:12:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611290014"
+    },
     {
      "title": "인천 대초지도 해상서 선박 충돌 사고…실종자 선원 1명 수색 [세상&]",
      "press": "biz.heraldcorp.com",
@@ -33,12 +71,71 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-11-29T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016469338?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 사법권 독립 성명서",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T00:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법관대표회의 D-1, 여 \"조희대 지키기 안돼\"…야 \"재판 독립 침해 맞...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000522968?sid=100"
     },
     {
-     "title": "행안장관 “인천 대초지도 인근 선박 충돌사고 신속 인명구조”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303270?sid=102"
+     "title": "정점식 “‘조희대 탄핵’은 법관에 대한 공격…사법부 지키는 성명서 ...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001207990?sid=100"
+    },
+    {
+     "title": "정점식 \"조희대 탄핵 다음은 전국 법관\"…사법부 수호 위한 집단 대응 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160604?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "사고",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 7,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T01:51:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "한성숙 총리, 인천 선박 충돌사고에 긴급 구조 지시",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-11-29T02:12:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611290014"
+    },
+    {
+     "title": "한 총리, 인천 옹진 어선 침몰사고에 \"인명구조 최우선…가능한 모든 조...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351305?sid=100"
+    },
+    {
+     "title": "하하, ♥별과 결혼 결심한 이유 “父, 의료 사고로 10년 투병…착하고 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T02:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192265"
     }
    ]
   },
@@ -47,30 +144,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T00:40:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북 김정은, 12월 초 방중 가능성…\"단둥 철로 주변에 가림막\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930986?sid=104"
+    },
+    {
+     "title": "\"김정은·시진핑, 12월 초 회담 가능성\"…단둥 압록강변 호텔 예약 중단",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406646?sid=104"
+    },
     {
      "title": "\"12월 초 북중 정상회담 가능성\"…단둥서 사전 준비 작업 정황",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-11-29T01:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980319?sid=104"
-    },
-    {
-     "title": "\"시진핑·김정은, 12월 초 중국서 정상회담 가능성…단둥 철로 가림막 설...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315767?sid=104"
-    },
-    {
-     "title": "김정은 내달 초 방중설…단둥 호텔 예약 돌연 중단",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849167?sid=104"
     }
    ]
   },
@@ -79,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T00:46:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +204,14 @@
    ]
   },
   {
-   "keyword": "사고",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 8,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T01:47:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "하하, ♥별과 결혼 결심한 이유 “父, 의료 사고로 10년 투병…착하고 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T02:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192265"
-    },
-    {
-     "title": "인천 대초지도 해상서 선박 충돌 사고…실종자 선원 1명 수색 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002729923?sid=102"
-    },
-    {
-     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 긴급지시",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469338?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "현대차, 美 100배 돌파",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T00:40:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,13 +240,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T00:41:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "증안펀드 10조원대 출자 논의…공매도 종목별 쏠림 점검",
+     "press": "mediapen.com",
+     "publishedAt": "2026-11-29T02:10:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1140899"
+    },
     {
      "title": "코스피 반 토막에 촛불 든 개미들…\"공매도 금지하라\"",
      "press": "weekly.chosun.com",
@@ -194,12 +264,6 @@
      "press": "ziksir.com",
      "publishedAt": "2026-11-29T01:10:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=155047"
-    },
-    {
-     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416979?sid=101"
     }
    ]
   },
@@ -271,7 +335,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2059,
+  "flagged": 2061,
   "matched": 1022,
   "avgLeadMin": 704,
   "recent": [
