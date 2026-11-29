@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T04:38:53.872Z",
+ "builtAt": "2026-11-29T04:48:57.297Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "진옥동 회장 대통령표창 수상",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
    "firstArticleAt": "2026-11-29T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "진옥동 신한금융회장, 개인 자격으로 '사회연대경제 발전 유공' 대통령...",
-     "press": "webeconomy.co.kr",
+     "title": "진옥동 신한금융 회장, '사회연대경제 발전' 대통령 표창",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931025?sid=101"
+    },
+    {
+     "title": "진옥동 신한금융 회장, 사회연대경제 유공 대통령표창",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T04:44:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129134013614"
+    },
+    {
+     "title": "진옥동 신한금융그룹 회장, 사회연대경제 발전 공로 대통령표창 수상",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-29T04:42:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155056"
+    }
+   ]
+  },
+  {
+   "keyword": "진달래 결혼",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T03:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SBS스포츠 진달래 아나운서 오늘 결혼 \"모든 분께 감사\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T04:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014351512"
+    },
+    {
+     "title": "열애설도 없었는데… 오늘(29일) 갑자기 결혼 소식 발표한 ‘여자 아나...",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-11-29T04:38:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395695"
+     "link": "https://www.wikitree.co.kr/articles/1178733"
     },
     {
-     "title": "진옥동 신한금융 회장, 사회연대경제 유공 대통령표창…민관 상생사업...",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-11-29T04:32:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026112913291344117cc35ccc5c_29"
+     "title": "진달래 아나운서, 결혼식 당일 결혼 발표…\"든든하고 선한 사람\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-11-29T04:34:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628314"
+    }
+   ]
+  },
+  {
+   "keyword": "반도체 초과 소득 576조",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T03:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "반도체 초호황이 만든 576조 … 가계 몫은 고작 7%, 그마저도 'IT 성과급...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-29T04:40:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950081.html"
     },
     {
-     "title": "진옥동 신한금융 회장, 사회연대경제 발전 유공 대통령표창",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-11-29T04:16:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=141959"
+     "title": "반도체 호황 '초과 부가가치' 576조원…가계 몫은 7%",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-29T04:10:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042467"
+    },
+    {
+     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "대초지도 어선 충돌 실종",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T03:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 해상서 모래채취 부선과 어선 충돌…1명 실종(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315999?sid=102"
+    },
+    {
+     "title": "인천 대초지도 인근서 어선·무동력 부선 충돌…어선 침몰· 50대 선장 실...",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T04:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000076"
+    },
+    {
+     "title": "인천 대초지도 앞바다서 어선, 예인선이 끄는 부선과 충돌해 침몰…50대...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T04:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836260?sid=102"
     }
    ]
   },
@@ -48,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T03:11:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,67 +172,34 @@
    ]
   },
   {
-   "keyword": "반도체 초과 소득 576조",
+   "keyword": "소비자",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T03:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체 호황 '초과 부가가치' 576조원…가계 몫은 7%",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042467"
-    },
-    {
-     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
-    },
-    {
-     "title": "반도체 호황이 만든 576조원 경제 효과…기업에 328조원, 가계 몫은 7%",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-29T04:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848818"
-    }
-   ]
-  },
-  {
-   "keyword": "대초지도 어선 충돌 실종",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T03:31:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T03:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인천 대초지도 앞바다서 어선, 예인선이 끄는 부선과 충돌해 침몰…50대...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T04:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836260?sid=102"
+     "title": "금감원, 금융상품 설계 단계부터 소비자 보호 강화",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406673?sid=101"
     },
     {
-     "title": "인천 대초지도 해상서 선박 충돌로 어선 침몰…1명 실종(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469478?sid=102"
+     "title": "종근당, 올해 온라인 소비자 호감도 상승…실적개선·신제품 소식등 긍...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-11-29T04:38:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611281607078887fdcde0ec8c_23"
     },
     {
-     "title": "인천 대초지도 해상서 예인선·어선 충돌…실종자 1명 수색",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931000?sid=102"
+     "title": "한국소비자원, 상생협력·내부통제 성과 잇따라 인정",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-11-29T04:24:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=939540"
     }
    ]
   },
@@ -145,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T03:17:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T03:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,98 +236,34 @@
    ]
   },
   {
-   "keyword": "최민희 징계",
+   "keyword": "재혼 황후 53개국 1위 기록",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T03:29:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'최민희 징계' 갈등 최고조… 민주, 사실상 내전상태 돌입",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-11-29T04:30:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315376"
+     "title": "‘재혼 황후' 53개국 1위…글로벌 흥행 계속",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T04:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128973"
     },
     {
-     "title": "[일요와이드] '징계 갈등' 격화…내홍 휩싸인 여야",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931008?sid=100"
+     "title": "‘재혼 황후’, 전 세계가 과몰입…53개국 1위 글로벌 흥행 질주",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-29T04:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307354"
     },
     {
-     "title": "최민희 '당원 자격 2년 정지' 중징계에 당내 갈등 증폭",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042468"
-    }
-   ]
-  },
-  {
-   "keyword": "소비자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "종근당, 올해 온라인 소비자 호감도 상승…실적개선·신제품 소식등 긍...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-11-29T04:38:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611281607078887fdcde0ec8c_23"
-    },
-    {
-     "title": "한국소비자원, 상생협력·내부통제 성과 잇따라 인정",
-     "press": "cctimes.kr",
-     "publishedAt": "2026-11-29T04:24:00.000Z",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=939540"
-    },
-    {
-     "title": "[청년발언대] \"해지 버튼은 어디에?\"…온라인 다크패턴, 소비자 선택권...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-11-29T04:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230462"
-    }
-   ]
-  },
-  {
-   "keyword": "보행자 친 택시와 차량 충돌",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "보행자 친 뒤 달아난 택시, 또 들이받아…부상자 속출",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-29T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274335?sid=102"
-    },
-    {
-     "title": "보행자 치고 달아난 택시, 차량 2대 연쇄충돌…7명 부상",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568654?sid=102"
-    },
-    {
-     "title": "보행자 치고 도주하다 잇단 추돌사고…택시기사 심정지",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406658?sid=102"
+     "title": "‘재혼 황후’, 유럽·중남미 등 전 세계 53개국 1위…종영 후 더 뜨겁다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-11-29T03:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762277"
     }
    ]
   },
@@ -274,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-11-29T03:29:00.000Z",
    "exclusive": false,
@@ -301,74 +300,41 @@
    ]
   },
   {
-   "keyword": "재혼 황후 53개국 1위 기록",
+   "keyword": "la 지진",
    "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-11-29T03:30:00.000Z",
+   "firstArticleAt": "2026-11-29T03:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘재혼 황후’, 전 세계가 과몰입…53개국 1위 글로벌 흥행 질주",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-29T04:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307354"
+     "title": "[영상]\"착륙 중단, 다시 올라가라\"…LA 앞바다 규모 5.0 지진에 항공기 ...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654067?sid=104"
     },
     {
-     "title": "‘재혼 황후’, 유럽·중남미 등 전 세계 53개국 1위…종영 후 더 뜨겁다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-11-29T03:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762277"
+     "title": "美 LA 해상에 규모 5.0 지진…착륙하려던 여객기 잇따라 재이륙",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351499?sid=104"
     },
     {
-     "title": "주연 배우도 “시즌2 나와야” 기대감… 전 세계 53개국 1위 휩쓸고 있는...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T03:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178719"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 사퇴 집회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"최민희 당원권 정지 2년이면 김민석 영구제명해야\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-11-29T04:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=239998"
-    },
-    {
-     "title": "김민석사퇴 장외집회…MBC 주말앵커 \"당내 갈등 최고조 치달아\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-11-29T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139010?sid=100"
-    },
-    {
-     "title": "“노무현 정신으로 쓸어내자” 민주당내 김민석 사퇴 집회…장성민 “...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-29T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061696?sid=100"
+     "title": "[영상] \"착륙 중단, 고도 올려!\"…LA 앞바다 5.0 지진에 비행기 재이륙",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T03:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469434?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2075,
+  "flagged": 2077,
   "matched": 1028,
   "avgLeadMin": 767,
   "recent": [
