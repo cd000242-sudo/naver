@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T03:18:29.043Z",
+ "builtAt": "2026-11-29T03:28:31.570Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "인천 어선 충돌 사고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 3,
-   "press": 41,
-   "firstArticleAt": "2026-11-29T01:50:00.000Z",
+   "articles90": 46,
+   "recent20": 0,
+   "press": 36,
+   "firstArticleAt": "2026-11-29T01:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이 낳은 무주택가구에 월 최대 30만원…서울시 지원에 주거비 과부담...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-11-29T03:17:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114282"
+    },
     {
      "title": "서울시 월 30만원 지원에…'주거비 과부담' 출산가구 40% 감소",
      "press": "biz.sbs.co.kr",
@@ -65,44 +71,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-11-29T02:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003485665?sid=102"
-    },
-    {
-     "title": "월 29만원 지원 반영하니…주거비 과부담 40%↓",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T02:44:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087664"
-    }
-   ]
-  },
-  {
-   "keyword": "LG전자, 멕시코 대학에 체험공간",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T01:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-11-29T03:00:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
-    },
-    {
-     "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
-     "press": "econovill.com",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758788"
-    },
-    {
-     "title": "LG전자, 멕시코 대학에 가전 브랜드 체험공간 마련",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166011?sid=101"
     }
    ]
   },
@@ -111,24 +79,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "새벽 2시 불법 유턴하더니…만취 SUV, 고속도로 역주행 7.2㎞ [사건수첩...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004178946?sid=102"
+    },
+    {
      "title": "만취 상태로 고속도로 7㎞ 역주행한 20대 남성 검거",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T02:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
-    },
-    {
-     "title": "불법 유턴 후 고속도로 7.2㎞ 역주행…‘만취 운전’ 20대男 검거",
-     "press": "donga.com",
-     "publishedAt": "2026-11-29T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
     },
     {
      "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
@@ -139,12 +107,44 @@
    ]
   },
   {
+   "keyword": "휴대전화 공범 수사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T02:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-29T03:24:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785651"
+    },
+    {
+     "title": "\"지쳤다\" 글 남긴 리트 만점자…경찰, 휴대전화 들여다본다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359416?sid=102"
+    },
+    {
+     "title": "경찰, '리트 만점자' 故이진우 휴대전화 확보…공범 여부 추적",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351402?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "조국혁신당 조희대 대법원장",
    "sources": [
     "nate"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-11-29T01:59:00.000Z",
    "exclusive": false,
@@ -171,14 +171,46 @@
    ]
   },
   {
+   "keyword": "LG전자, 멕시코 대학에 체험공간 마련",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T02:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개소",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-11-29T03:18:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141258"
+    },
+    {
+     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-11-29T03:00:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
+    },
+    {
+     "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
+     "press": "econovill.com",
+     "publishedAt": "2026-11-29T02:32:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758788"
+    }
+   ]
+  },
+  {
    "keyword": "mls",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T01:54:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -189,25 +221,25 @@
      "link": "https://n.news.naver.com/mnews/article/077/0007252414?sid=104"
     },
     {
-     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
-    },
-    {
      "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
      "press": "sportschosun.com",
      "publishedAt": "2026-11-29T02:30:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
+    },
+    {
+     "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2069,
-  "matched": 1014,
-  "avgLeadMin": 700,
+  "flagged": 2067,
+  "matched": 1011,
+  "avgLeadMin": 698,
   "recent": [
    {
     "keyword": "투수 박동규 영입",
