@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:41:07.907Z",
+ "builtAt": "2026-11-29T10:51:11.339Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,78 +11,46 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "김정은 방중 가능성",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T09:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"김정은, 중국 내 여러 도시 방문 검토\"…김주애 이번에도 동행하나?",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-11-29T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980369?sid=100"
-    },
-    {
-     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐‥담담히 대응\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538767?sid=100"
-    },
-    {
-     "title": "단둥 철길에 가림막·호텔은 예약 중단…김정은 방중 임박",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-11-29T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980368?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 조작기소 특검 임명",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
    "firstArticleAt": "2026-11-29T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 조작기소 특검 직접 임명 시사…언론 4법엔 \"타당한 제도\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T10:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129193741230"
+     "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-29T10:48:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749549"
     },
     {
-     "title": "[종합] 李대통령 \"집값 폭락하면 공공이 매입\"…특검 직접 임명도 시사",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T10:22:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000153"
+     "title": "李 대통령 ‘조작기소 특검’ 임명 기준 “종합적으로 봐야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568719?sid=100"
     },
     {
-     "title": "李, 조작기소 특검 직접 임명 시사…조희대 탄핵 질문엔 \"노코멘트\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-29T10:22:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011258"
+     "title": "이 대통령 \"책임지고 권한 행사\"…조작기소 특검 직접 임명 시사",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-11-29T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980371?sid=100"
     }
    ]
   },
   {
-   "keyword": "남경필 장남 폭행 혐의 구속",
+   "keyword": "남경필 장남 구속",
    "sources": [
     "daum"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T09:18:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T09:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T09:18:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-29T09:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -139,46 +107,14 @@
    ]
   },
   {
-   "keyword": "동맹",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T09:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 “난 동맹파면서 자주파, 국익이 중요…인사 갈수록 어려워져...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T10:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834495?sid=100"
-    },
-    {
-     "title": "李대통령 \"나는 동맹파이면서 자주파\"…전작권 조기 환수 의지 재확인",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T10:02:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000149"
-    },
-    {
-     "title": "이 대통령 \"자주파·동맹파 무슨 상관? 국익 잘 챙기면 돼\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-29T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537626?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "철도노조 준법투쟁 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T09:21:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T09:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T09:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,9 +173,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2071,
-  "matched": 1018,
-  "avgLeadMin": 779,
+  "flagged": 2070,
+  "matched": 1017,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
