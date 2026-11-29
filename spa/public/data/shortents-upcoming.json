@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T22:04:43.844Z",
+ "builtAt": "2026-11-29T22:14:46.855Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "조희대 탄핵 법관대표회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 21,
+   "articles90": 24,
+   "recent20": 3,
+   "press": 22,
    "firstArticleAt": "2026-11-29T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조희대 탄핵 추진' 입장 낼까… 오늘 전국법관대표회의",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968485?sid=102"
+    },
     {
      "title": "與, 조희대 탄핵 '안갯속'…예산·여론 부담에 지연되나[여의뷰]",
      "press": "inews24.com",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/031/0001079402?sid=100"
     },
     {
-     "title": "오늘 모이는 전국 법관대표들…‘曺 탄핵 추진’ 공동입장 나오나",
+     "title": "오늘 전국법관대표회의…‘사법부 독립 위협 중단’ 안건 상정될 듯",
      "press": "donga.com",
      "publishedAt": "2026-11-29T21:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003766130?sid=102"
-    },
-    {
-     "title": "[AM-PM] 전국법관회의, '조희대 탄핵' 공동 입장 주목 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931152?sid=102"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 12,
-   "press": 17,
+   "articles90": 28,
+   "recent20": 9,
+   "press": 18,
    "firstArticleAt": "2026-11-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'젠슨황 청문회' 앞 두고… 트럼프, 밴스와 이례적 골프 회동",
+     "title": "트럼프, 밴스와 이례적 골프 회동…'젠슨 황 청문회' 앞 주목",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406764?sid=104"
+    },
+    {
+     "title": "트럼프·밴스, 약 11개월 만 골프 회동…엔비디아 청문회 대비?",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352122?sid=104"
+    },
+    {
+     "title": "\"젠슨 황 청문회 코앞인데 왜\"…트럼프의 이례적 행보",
      "press": "hankyung.com",
      "publishedAt": "2026-11-29T22:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005359678?sid=104"
-    },
-    {
-     "title": "미국 민주당 \"젠슨 황, 어떤 정보 넘겼는지 확인할 것\"...공화당 내부서...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439814?sid=104"
-    },
-    {
-     "title": "트럼프·밴스, 주말 골프 회동…젠슨 황 의회 증언 앞두고 주목",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849305?sid=104"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 5,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-11-29T21:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프·밴스, 약 11개월 만 골프 회동…엔비디아 청문회 대비?",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352122?sid=104"
+    },
     {
      "title": "삼성·SK는 낸드 고적층 경쟁…日 키옥시아·엔비디아는 HBM 보완",
      "press": "inews24.com",
@@ -97,77 +103,38 @@
      "press": "e-science.co.kr",
      "publishedAt": "2026-11-29T22:00:00.000Z",
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=140966"
-    },
-    {
-     "title": "백악관 \"엔비디아, 중국 AI 칩 확보 도왔을 가능성\"...젠슨 황, 개발자 ...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439813?sid=104"
     }
    ]
   },
   {
-   "keyword": "부동산",
+   "keyword": "스마트 안경",
    "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T21:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "“주가 반토막 나면 집 수요 없어져” 송희구가 본 부동산 시장 ‘멈춤...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836324?sid=101"
-    },
-    {
-     "title": "AI로 3분만에 수능 만점?…'8학군 불패' 종말과 부동산 대격변 [더 머니...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359671?sid=101"
-    },
-    {
-     "title": "李 대통령 \"핵심지역 부동산 놀라울 정도로 떨어져\"[간추린 주말 뉴스]",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352109?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "스페인 총선 우파 과반 전망",
-   "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T20:41:00.000Z",
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T21:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인 \"우파 과반\"…극우 연립정부 꾸려지나",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406758?sid=104"
+     "title": "안경 하나에 직장 동료도 못 믿는다?…美 기업들 ‘AI 안경 금지령’",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T22:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134313?sid=104"
     },
     {
-     "title": "스페인 우파 정권교체 눈앞…보수당·극우당, 안정적 과반 전망(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352107?sid=104"
+     "title": "한국서 ‘커닝 논란’ 촉발한 스마트 안경, 미국서도 착용 금지 확산",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834528?sid=104"
     },
     {
-     "title": "스페인도 우향우…51년 만에 극우 연정 참여 가능성",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417252?sid=104"
+     "title": "“안경 낀 동료 앞에선 말조심”… 美 일터에 번진 스마트안경 주의령",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208074?sid=104"
     }
    ]
   },
@@ -176,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-11-29T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"김정은, 중국 내 여러 도시 방문 검토\"…김주애 이번에도 동행하나?",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-11-29T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980389?sid=100"
+    },
+    {
+     "title": "김정은 방중 임박?…호텔 '임시 휴업'·가림막 하루 만에 철거",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-11-29T22:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980388?sid=100"
+    },
+    {
      "title": "[뉴스분석] 김정은 방중 임박 징후 구체화...북·중 정상 무슨 대화 나눌...",
      "press": "newspim.com",
      "publishedAt": "2026-11-29T22:00:00.000Z",
      "link": "https://www.newspim.com/news/view/20261130000026"
-    },
-    {
-     "title": "김정은 방중 임박 신호 곳곳서 포착…내달 초 가능성",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546535?sid=101"
-    },
-    {
-     "title": "단둥 호텔 예약 막혔다…김정은 방중 임박했나",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406755?sid=104"
     }
    ]
   },
@@ -208,18 +175,18 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-11-29T20:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[단독] HD현대 수빅 2호선 '오리온 스타' 검사 완료…생산 착수 1년여에...",
-     "press": "the-today.com",
-     "publishedAt": "2026-11-29T21:56:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94269"
+     "title": "판사 장동혁 vs 검사 한동훈 ‘법정 충돌’ 초읽기…윤상현 “정치로 풀...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-29T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369083?sid=100"
     },
     {
      "title": "선박검사·안전교육으로 사고 예방…해양안전관리 거점으로",
@@ -228,10 +195,10 @@
      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332698"
     },
     {
-     "title": "인하대·시냅스이미징, 반도체 검사장비 인공지능 기술 개발",
-     "press": "naeil.com",
-     "publishedAt": "2026-11-29T21:42:00.000Z",
-     "link": "https://www.naeil.com/news/read/610466?ref=naver"
+     "title": "[단독] HD현대 수빅 2호선 '오리온 스타' 검사 완료…생산 착수 1년여에...",
+     "press": "the-today.com",
+     "publishedAt": "2026-11-29T21:56:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94269"
     }
    ]
   },
@@ -241,13 +208,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-29T21:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "스페인 보수 국민당 총선 승리 선언·진보 산체스 패배 인정…트럼프 \"...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316583?sid=104"
+    },
     {
      "title": "'티아고 멀티골' 전북, '김현석 감독 홈 고별전' 울산에 2-1 승리...현대...",
      "press": "thesportstimes.co.kr",
@@ -259,44 +232,71 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-11-29T21:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395063?sid=104"
-    },
-    {
-     "title": "\"끝까지 집중력 가져가면서 팀 승리에 기여하겠다\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T21:30:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/088/0001043002"
     }
    ]
   },
   {
-   "keyword": "투자",
+   "keyword": "스페인 총선 우파 과반 전망",
    "sources": [
-    "google"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T22:01:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T20:50:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[Invest]기업 지배엔 예외, 실물 투자엔 규제…공정위의 뒤틀린 PEF 잣대",
-     "press": "investchosun.com",
-     "publishedAt": "2026-11-29T22:02:00.000Z",
-     "link": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880042.html"
+     "title": "스페인 보수 국민당 총선 승리 선언·진보 산체스 패배 인정…트럼프 \"...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316583?sid=104"
     },
     {
-     "title": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진",
-     "press": "theviewers.co.kr",
-     "publishedAt": "2026-11-29T22:02:00.000Z",
-     "link": "https://theviewers.co.kr/View.aspx?No=4328386"
+     "title": "스페인 \"우파 과반\"…극우 연립정부 꾸려지나",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406758?sid=104"
     },
     {
-     "title": "[더벨][한투파 출범 40년] 상하이서 실리콘밸리까지…해외 투자 1.5조 '개...",
-     "press": "thebell.co.kr",
-     "publishedAt": "2026-11-29T22:02:00.000Z",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261015088720105231"
+     "title": "스페인 우파 정권교체 눈앞…보수당·극우당, 안정적 과반 전망(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352107?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수 임지호 추모",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘밥정’ 상영관까지 빌렸다던 김혜수, 말없이 올린 故임지호 묘소 사진...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T22:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001148675"
+    },
+    {
+     "title": "김혜수, 故임지호 5년째 추모",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T21:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300014"
+    },
+    {
+     "title": "김혜수, '방랑식객' 故 임지호 묘소 찾아 변함없는 추모",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T21:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014352113"
     }
    ]
   },
@@ -326,51 +326,19 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=104289"
     },
     {
-     "title": "[오늘의 운세] 2026년 11월 30일 띠별 운세",
+     "title": "[오늘의 운세] 2026년 11월 30일 별자리 운세",
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417246?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "김혜수 임지호 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T21:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김혜수, 故임지호 5년째 추모",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T21:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300014"
-    },
-    {
-     "title": "김혜수, '방랑식객' 故 임지호 묘소 찾아 변함없는 추모",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T21:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014352113"
-    },
-    {
-     "title": "김혜수, 임지호 묘소 또 찾아-5년째 방랑식객 추모",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-29T21:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96192"
+     "link": "https://n.news.naver.com/mnews/article/018/0006417248?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2052,
-  "matched": 997,
-  "avgLeadMin": 764,
+  "flagged": 2048,
+  "matched": 995,
+  "avgLeadMin": 758,
   "recent": [
    {
     "keyword": "경찰",
