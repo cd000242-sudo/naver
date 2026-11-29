@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T15:42:46.235Z",
+ "builtAt": "2026-11-29T15:52:49.423Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 3,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-11-29T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “핵심지 집값 수십억씩 떨어져”",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-29T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012442?sid=100"
+    },
     {
      "title": "산행, 오찬, 간담회까지…이 대통령의 6시간 30분 '끝장 소통'",
      "press": "news.cpbc.co.kr",
@@ -34,12 +40,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-11-29T15:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003568794?sid=100"
-    },
-    {
-     "title": "[포토뉴스] 이재명 대통령, 출입기자단과 '6시간 30분 마라톤 소통'…북...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-11-29T15:30:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2611300022426da1"
     }
    ]
   },
