@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T14:12:16.039Z",
+ "builtAt": "2026-11-29T14:22:19.570Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,46 +11,14 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "군산 도시통합센터 화재",
+   "keyword": "남경필 장남 구속 혐의",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 3,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T12:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "군산 도시통합센터 화재…교통신호·CCTV 작동 장애",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T14:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122481?sid=102"
-    },
-    {
-     "title": "군산 도시통합센터 화재…CCTV·버스정보 오류",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T13:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931112?sid=102"
-    },
-    {
-     "title": "군산 도시통합센터 전산실 `불`…CCTV 끊기고 교통신호 지연",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T13:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417210?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "남경필 스토킹 혐의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T13:01:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T13:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,45 +43,12 @@
    ]
   },
   {
-   "keyword": "김장훈 전재산 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T13:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'64세 초혼' 김장훈, 결정사서 6천3백만원 전재산 공개…\"매칭 안될 수도...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T13:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786703"
-    },
-    {
-     "title": "영탁, 김장훈과 실버영화관·결혼정보회사 체험",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T13:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087848"
-    },
-    {
-     "title": "'미우새' 김장훈, 영탁과 실버영화관→바둑 성지 방문…결혼정보회사 상...",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T13:04:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305940"
-    }
-   ]
-  },
-  {
    "keyword": "사랑이 온다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-11-29T13:05:00.000Z",
    "exclusive": false,
@@ -142,9 +77,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2051,
-  "matched": 1009,
-  "avgLeadMin": 758,
+  "flagged": 2049,
+  "matched": 1008,
+  "avgLeadMin": 759,
   "recent": [
    {
     "keyword": "문무",
