@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T00:47:40.359Z",
+ "builtAt": "2026-11-29T00:57:43.423Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "대치동 아파트 화재",
@@ -16,30 +16,62 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-11-28T23:27:00.000Z",
+   "articles90": 21,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-11-28T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122442?sid=102"
+     "title": "대치동 아파트 1층서 불…70대 노부부 숨지고 아들 2명 이송",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001887997?sid=102"
+    },
+    {
+     "title": "서울 대치동 아파트 화재…70대 부부 심정지",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834407?sid=102"
     },
     {
      "title": "오늘 아침 서울 대치동 아파트 현장… 주민 2명 심정지",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-11-29T00:44:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1178705"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T00:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 마약범죄 범정부 전략회의 주재…치료·예방까지 논의",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T00:54:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766341"
     },
     {
-     "title": "휴일 아침 서울 대치동 아파트 1층서 화재…70대 부부 사망",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-11-29T00:44:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244520"
+     "title": "李대통령, 내일 '마약범죄 전면전' 범정부 전략회의 주재",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-29T00:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088883"
+    },
+    {
+     "title": "이 대통령, '마약범죄' 전면전…30일 전략회의 주재",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2024615"
     }
    ]
   },
@@ -49,18 +81,12 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 4,
+   "recent20": 2,
    "press": 14,
    "firstArticleAt": "2026-11-28T23:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "박소진, ‘굿파트너2’ 단단한 워킹맘에 프로페셔널까지",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284079"
-    },
     {
      "title": "'굿파트너' 차은경, 돈 노린 남편의 계략 무너뜨렸다…18억 요구에 반전...",
      "press": "jemin.com",
@@ -68,10 +94,16 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=848798"
     },
     {
-     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
-     "press": "news1.kr",
+     "title": "박소진, ‘굿파트너2’ 단단한 워킹맘에 프로페셔널까지",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284079"
+    },
+    {
+     "title": "'굿파트너2' 시청률 8.9%…장나라·김혜윤 2049 정상, 박해진과 악연의 ...",
+     "press": "topstarnews.net",
      "publishedAt": "2026-11-29T00:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009315706"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288753"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 2,
-   "press": 13,
+   "press": 14,
    "firstArticleAt": "2026-11-28T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대글로비스, 세계 최대 車운반선 투입…1만800대 싣는다",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160574?sid=101"
+    },
     {
      "title": "현대글로비스, 車 1만800대 싣는 '글로비스 나비스' 투입",
      "press": "hansbiz.co.kr",
@@ -98,44 +136,38 @@
      "press": "viva100.com",
      "publishedAt": "2026-11-29T00:30:00.000Z",
      "link": "https://www.viva100.com/article/20261129500191"
-    },
-    {
-     "title": "현대글로비스, 세계 최대 자동차운반선 도입…한 번에 1만800대 운송",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-28T23:44:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088866"
     }
    ]
   },
   {
-   "keyword": "마약범죄 전면전 회의",
+   "keyword": "국민 96% 소방재정 지원 확대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T00:10:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-11-28T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, '마약과의 전면전'…30일 범정부 전략회의 첫 주재",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T00:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000026"
+     "title": "경기도, 국민 10명 중 9명 소방재정 국가 지원 확대 공감",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001284083?sid=102"
     },
     {
-     "title": "이 대통령, 내일 '마약범죄 전면전 전략회의' 주재…범정부적 대응강화...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351177?sid=100"
+     "title": "국민 96% “소방재정 국비 지원 대폭 확대해야”…경기도 여론조사",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026112909331970904c878f8fa1_30"
     },
     {
-     "title": "이 대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T00:26:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904801"
+     "title": "추미애 표 ‘소방재정 국가부담 확대’ 공감대 확산, 국민 96% 찬성",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704125?sid=102"
     }
    ]
   },
@@ -145,13 +177,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 2,
+   "articles90": 17,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-11-28T23:38:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "'미성년자 성매수' 시의원 사퇴로 보궐선거…청주시 예산 4.6억 소요",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351190?sid=102"
+    },
     {
      "title": "전남광주 빚으로 채우는 재난기금…시민 안전예산 뒷전 우려 목소리",
      "press": "mhns.co.kr",
@@ -163,44 +201,6 @@
      "press": "cc.newdaily.co.kr",
      "publishedAt": "2026-11-29T00:32:00.000Z",
      "link": "https://cc.newdaily.co.kr/site/data/html/2026/11/29/2026112950011.html"
-    },
-    {
-     "title": "김미연 전남광주특별시의원 “도로·교량 유지관리 예산 급감…안정적...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001887993?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "국민 96% 소방재정 지원 확대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T23:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "추미애 표 ‘소방재정 국가부담 확대’ 공감대 확산, 국민 96% 찬성",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704125?sid=102"
-    },
-    {
-     "title": "국민 96% “소방재정 국가가 더 부담해야”…경기도 요구에 힘 실렸다",
-     "press": "viva100.com",
-     "publishedAt": "2026-11-29T00:04:00.000Z",
-     "link": "https://www.viva100.com/article/20261129500126"
-    },
-    {
-     "title": "경기도 여론조사…국민 10명 중 9명 이상 소방재정 국가 지원 확대 공감",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-11-29T00:02:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447876"
     }
    ]
   },
@@ -210,7 +210,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-11-28T23:36:00.000Z",
    "exclusive": false,
@@ -242,7 +242,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-28T23:42:00.000Z",
    "exclusive": false,
@@ -275,28 +275,28 @@
    ],
    "articles90": 6,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T23:44:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T00:09:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "배우 복귀 언제 하나했더니 역대급 특별출연, 송지효도 밀정이었다(100일...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T00:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192254"
+    },
+    {
+     "title": "\"멈출 수 없다, 인간이기에\" '왕겜' 배우 리암 커닝햄 가자지구 연대",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-11-29T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139007?sid=103"
+    },
     {
      "title": "[부고] 조유행(전 하동군수)씨 배우자상",
      "press": "public25.com",
      "publishedAt": "2026-11-29T00:34:00.000Z",
      "link": "https://www.public25.com/news/articleView.html?idxno=59274"
-    },
-    {
-     "title": "부음-조유행 전 하동군수 배우자상",
-     "press": "gndomin.com",
-     "publishedAt": "2026-11-29T00:32:00.000Z",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=498654"
-    },
-    {
-     "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T00:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178702"
     }
    ]
   },
@@ -333,51 +333,25 @@
    ]
   },
   {
-   "keyword": "어벤져스: 둠스데이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-28T23:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'어벤져스: 둠스데이', 국내 아이맥스 상영 안 한다…'듄: 파트 3' 독점",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T00:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000930958"
-    },
-    {
-     "title": "영화 '어벤져스: 둠스데이', 국내 아이맥스 상영 불발…'듄: 파트 3' 특별...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-11-29T00:28:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214698"
-    },
-    {
-     "title": "CJ ONE, '어벤져스: 둠스데이' 연계 문화 혜택…회원 초청 행사 진행",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-11-29T00:02:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328866"
-    }
-   ]
-  },
-  {
    "keyword": "사랑이 온다",
    "sources": [
     "signal.bz",
     "nate",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
    "firstArticleAt": "2026-11-28T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사랑이 온다, 시청률…토요일 1위",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611290030"
+    },
     {
      "title": "‘사랑이 온다’ 배윤규, 뜻밖의 상견례 프리패스",
      "press": "sportsseoul.com",
@@ -389,51 +363,109 @@
      "press": "enter.etoday.co.kr",
      "publishedAt": "2026-11-29T00:38:00.000Z",
      "link": "https://enter.etoday.co.kr/news/view/305921"
-    },
-    {
-     "title": "'사랑이 온다' 배윤규, 장모 마음 사로잡은 진심",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T23:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288726"
     }
    ]
   },
   {
-   "keyword": "대만 지방선거 개표",
+   "keyword": "연금",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-28T23:24:00.000Z",
+   "firstArticleAt": "2026-11-29T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대만 지방선거, 타이베이는 지켰는데 타이중은 왜 내줬나?",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T00:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766311"
+     "title": "[부고] 임문택(IBK연금보험 사장)씨 모친상",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-11-29T00:48:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327890"
     },
     {
-     "title": "대만 지방선거, 국민당 타이베이 수성…민진당 타이중 탈환",
+     "title": "‘문무’ 비담, 김춘추 연금 틈타 전령 암살 계략…옥문곡 노린 속내 있...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T00:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178707"
+    },
+    {
+     "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416943?sid=104"
+     "publishedAt": "2026-11-29T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416955?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "박민재 사망 2주기",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'고려 거란 전쟁' 故 박민재, 오늘(29일) 2주기…中 여행 중 심정지 사망",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110140171616"
     },
     {
-     "title": "대만, '탈원전 폐기' 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-28T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003490896?sid=100"
+     "title": "\"아주 긴 여행 떠나게 됐다\" 故 박민재, 사망 2주기…'작은 아씨들'·'고...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-11-29T00:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054519"
+    },
+    {
+     "title": "‘고려거란전쟁’ 박민재, 中 여행 중 심정지 사망…오늘(29일) 2주기",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-28T23:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192243"
+    }
+   ]
+  },
+  {
+   "keyword": "신지아 시니어 그랑프리",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T00:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시니어 그랑프리 6차, 시상대 중앙에 선 신지아",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351144"
+    },
+    {
+     "title": "유영과 마주 보며 웃음 짓는 신지아",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351146"
+    },
+    {
+     "title": "신지아, 시니어 그랑프리 첫 금메달",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351142"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2073,
+  "flagged": 2075,
   "matched": 1021,
   "avgLeadMin": 682,
   "recent": [
