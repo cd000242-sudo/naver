@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T12:41:46.476Z",
+ "builtAt": "2026-11-29T12:51:49.959Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 2,
+   "articles90": 14,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-11-29T11:14:00.000Z",
+   "firstArticleAt": "2026-11-29T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,49 +43,23 @@
    ]
   },
   {
-   "keyword": "경산 식품 가공 공장 불",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-11-29T12:18:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
-    },
-    {
-     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
-    },
-    {
-     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-11-29T12:02:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
-    }
-   ]
-  },
-  {
    "keyword": "한동훈 제명 무효 소송",
    "sources": [
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-11-29T11:12:00.000Z",
+   "firstArticleAt": "2026-11-29T11:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한동훈 \"제명 결의 무효 확인 소송·가처분 신청\"",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-11-29T12:43:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=587902"
+    },
     {
      "title": "[현장] 한동훈 의원, 제명 10개월 만에 법적 대응 공식화...정당민주주의...",
      "press": "news2day.co.kr",
@@ -97,12 +71,39 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-11-29T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566806"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T12:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152333"
     },
     {
-     "title": "“지금껏 충분히 인내…이제는 행동하겠다”…한동훈, 국힘 제명 10개월...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485797?sid=100"
+     "title": "하석진x안희연 결혼 임박, 子 윤하빈 지킬 수 있을까(사랑이 온다) [종합...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-11-29T12:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054542"
+    },
+    {
+     "title": "'사랑이 온다' 막장 시작... 하석진X안희연 웨딩, 그런데 하석진 母 진경...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-29T12:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494375"
     }
    ]
   },
@@ -112,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-29T12:04:00.000Z",
    "exclusive": false,
@@ -139,14 +140,46 @@
    ]
   },
   {
-   "keyword": "인천 강화 구제역 추가 발생",
+   "keyword": "경산 식품 가공 공장 불",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-11-29T11:12:00.000Z",
+   "firstArticleAt": "2026-11-29T11:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-11-29T12:18:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
+    },
+    {
+     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
+    },
+    {
+     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-11-29T12:02:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 강화 구제역 추가 발생",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T11:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,50 +204,23 @@
    ]
   },
   {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하석진x안희연 결혼 임박, 子 윤하빈 지킬 수 있을까(사랑이 온다) [종합...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-11-29T12:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054542"
-    },
-    {
-     "title": "'사랑이 온다' 막장 시작... 하석진X안희연 웨딩, 그런데 하석진 母 진경...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494375"
-    },
-    {
-     "title": "'사랑이 온다' 하석진, ♥안희연에 결혼식 사흘 전 청혼…\"내 아내가 돼...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T12:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410044"
-    }
-   ]
-  },
-  {
    "keyword": "유지애",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T11:20:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T11:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"꿈인가?\" 러블리즈 멤버들, 유지애♥곽시양 결혼식 눈물로 축하",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T12:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646908"
+    },
     {
      "title": "곽시양♥유지애, 결혼 하루 만에 웨딩 영상 공개…\"서로 아끼고 예쁘게...",
      "press": "sportschosun.com",
@@ -226,12 +232,38 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-11-29T11:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000641450"
+    }
+   ]
+  },
+  {
+   "keyword": "김종국 웨딩사진 안 찍었다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T11:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T12:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002730027"
     },
     {
-     "title": "[전문] 곽시양, '6살 연하' ♥유지애와 결혼 하루 만에..\"아끼고 존중하...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T11:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646896"
+     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T11:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641449"
+    },
+    {
+     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447966"
     }
    ]
   },
@@ -266,45 +298,13 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=731599"
     }
    ]
-  },
-  {
-   "keyword": "김종국 웨딩사진 안 찍었다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T11:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T11:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641449"
-    },
-    {
-     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T11:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005447966"
-    },
-    {
-     "title": "'9세 연하♥' 김종국, 진짜 결혼한 거 맞나…\"웨딩사진도 안 찍어\" ('런닝...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T11:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786690"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2062,
-  "matched": 1016,
-  "avgLeadMin": 768,
+  "flagged": 2058,
+  "matched": 1015,
+  "avgLeadMin": 769,
   "recent": [
    {
     "keyword": "우크라이나",
