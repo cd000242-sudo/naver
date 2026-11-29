@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T06:29:36.449Z",
+ "builtAt": "2026-11-29T06:39:39.876Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,114 +8,147 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "이용철 임명안 재가",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 66,
-   "recent20": 25,
-   "press": 53,
-   "firstArticleAt": "2026-11-29T05:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 이재명 대통령, 이용철 법무부장관 임명안 재가",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-11-29T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139013?sid=100"
-    },
-    {
-     "title": "李대통령, '결국' 이용철 임명안 재가...\"이미 27일 재가, 뒤늦게 알려져...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-11-29T06:26:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244541"
-    },
-    {
-     "title": "李대통령, 이용철 법무장관 임명…3개월여 수장 공백 해소",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-29T06:26:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888358"
-    }
-   ]
-  },
   {
    "keyword": "한동훈 제명 무효 가처분 신청",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 55,
-   "recent20": 14,
-   "press": 51,
+   "articles90": 62,
+   "recent20": 13,
+   "press": 57,
    "firstArticleAt": "2026-11-29T05:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈, 제명 10개월 만에 법적 대응…\"정치적 해법 기대 어려워\"",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-11-29T06:28:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316497"
+     "title": "한동훈 \"국민의힘 제명 무효소송·효력정지 가처분 신청\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-11-29T06:38:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121684"
     },
     {
-     "title": "韓 '징계 무효' 소송 예고…정성국 \"정당한 권리, 장동혁 물러나야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T06:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556543?sid=100"
+     "title": "[포토] 한동훈 '제명 10개월 만에 법적 대응...제명 징계 무효 소송·가...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-11-29T06:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011181"
     },
     {
-     "title": "[속보] 결국 법정 가나…한동훈 \"조작징계 원천무효, 제명무효 소송 제...",
-     "press": "pressian.com",
-     "publishedAt": "2026-11-29T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468059?sid=100"
+     "title": "한동훈, 제명 무효 소송 예고…장동혁 \"직접 변론\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-11-29T06:32:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368174"
     }
    ]
   },
   {
-   "keyword": "삼성 V9 기념 기부",
+   "keyword": "이용철 임명안 재가",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T05:00:00.000Z",
+   "articles90": 68,
+   "recent20": 17,
+   "press": 56,
+   "firstArticleAt": "2026-11-29T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "V9에 기부금도 9배… 삼성라이온즈, 20억 기부한다",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T06:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687290?sid=101"
+     "title": "이용철 신임 법무장관 \"새 형사사법체계 안착이 최우선 과제\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079363?sid=100"
     },
     {
-     "title": "한국시리즈 우승을 사회 공헌까지…삼성, 20억원 기부한다",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T06:09:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001152292"
+     "title": "이용철 법무부 장관 임명 재가…정성호 이임 3개월여 만에 수장 공백 해...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004178986?sid=100"
     },
     {
-     "title": "12년 만에 V9 달성한 삼성, 기부는 9배로...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T06:06:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/081/0003704179"
+     "title": "이 대통령, 이용철 법무부 장관 임명 재가…3개월 만에 공백 해소",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-29T06:36:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731538"
     }
    ]
   },
   {
-   "keyword": "정부, 고 명진스님 무궁화장 추서",
+   "keyword": "건강",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T06:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "건강검진 ‘정상’ 1년 뒤 폐암 4기…법원, 의사에게 “3억 6천만 원 배...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-29T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369041?sid=102"
+    },
+    {
+     "title": "비살균 우유, 건강상 추가 이점 근거 부족…세균 감염 위험 주의",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-11-29T06:34:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628298"
+    },
+    {
+     "title": "건강검진서 폐암 놓친 의사에…법원 “3억5천만원 배상”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834444?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고속도로 만취 역주행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T05:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 새벽 중앙고속도로 공포의 7.2㎞ 역주행… 만취 20대 운전자 결국...",
+     "press": "busan.com",
+     "publishedAt": "2026-11-29T06:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409451?sid=102"
+    },
+    {
+     "title": "만취상태로 고속도로 역주행한 20대 남성 검거",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654081?sid=102"
+    },
+    {
+     "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행…20대 운전자 검거",
+     "press": "kado.net",
+     "publishedAt": "2026-11-29T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000213974?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고 명진 스님 무궁화장 추서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T05:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,34 +173,34 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "중소기업 경기전망지수",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T05:08:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뻔뻔한 남편 도상우, 분노 유발자 등극 [굿파트너2]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T06:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128982"
+     "title": "중소기업 경기전망지수 79.8…석달째 뒷걸음질",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546495?sid=101"
     },
     {
-     "title": "도상우, ‘굿파트너2’ 이혼테크 빌런…뻔뻔한 두 얼굴 ‘분노 유발자’",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T05:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284127"
+     "title": "내수·수출 전망 함께 하락…중소기업 체감경기 80선 아래로",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-11-29T06:16:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=921540"
     },
     {
-     "title": "‘굿파트너2’ 유나, 밝은 에너지부터 숨긴 눈물까지…‘연기 신동’의...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T05:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284125"
+     "title": "연말 중소기업 경기전망 '먹구름'…3개월 연속 하락",
+     "press": "namdonews.com",
+     "publishedAt": "2026-11-29T05:52:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=930719"
     }
    ]
   },
@@ -208,8 +241,20 @@
   "days": 7,
   "flagged": 2072,
   "matched": 1022,
-  "avgLeadMin": 768,
+  "avgLeadMin": 764,
   "recent": [
+   {
+    "keyword": "휴대전화 공범 수사",
+    "hitKeyword": "이진우 휴대전화 확보",
+    "hitAt": "2026-11-29T15:30:00+09:00",
+    "leadMin": 181
+   },
+   {
+    "keyword": "삼성 V9 기념 기부",
+    "hitKeyword": "삼성 우승 기부",
+    "hitAt": "2026-11-29T15:30:00+09:00",
+    "leadMin": 0
+   },
    {
     "keyword": "한동훈 수사자료 압수수색",
     "hitKeyword": "이진우 자택 압수수색",
@@ -257,18 +302,6 @@
     "hitKeyword": "김영광 복귀",
     "hitAt": "2026-11-29T14:30:00+09:00",
     "leadMin": 1187
-   },
-   {
-    "keyword": "반도체 초과 소득 576조",
-    "hitKeyword": "반도체 초과이익 배분",
-    "hitAt": "2026-11-29T14:30:00+09:00",
-    "leadMin": 111
-   },
-   {
-    "keyword": "곽시양 유지애 결혼식",
-    "hitKeyword": "곽시양 유지애 결혼",
-    "hitAt": "2026-11-29T14:00:00+09:00",
-    "leadMin": 373
    }
   ]
  }
