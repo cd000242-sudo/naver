@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:51:11.339Z",
+ "builtAt": "2026-11-29T11:01:14.399Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,31 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "이재명 조작기소 특검 임명",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 19,
    "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-11-29T09:24:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-11-29T09:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-11-29T10:56:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
+    },
     {
      "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
      "press": "polinews.co.kr",
      "publishedAt": "2026-11-29T10:48:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749549"
-    },
-    {
-     "title": "李 대통령 ‘조작기소 특검’ 임명 기준 “종합적으로 봐야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568719?sid=100"
     },
     {
      "title": "이 대통령 \"책임지고 권한 행사\"…조작기소 특검 직접 임명 시사",
@@ -43,49 +43,23 @@
    ]
   },
   {
-   "keyword": "남경필 장남 구속",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T09:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남경필 장남, 출소 1년여 만에 다시 구속⋯전 연인 폭행·스토킹 혐의",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T10:34:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654380"
-    },
-    {
-     "title": "남경필 장남, 출소 1년 만에 '구속'…'전 연인 폭행·스토킹 혐의'",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654124?sid=102"
-    },
-    {
-     "title": "남경필 장남, 전 연인 스토킹·폭행 혐의로 구속",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T10:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447961?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "BNK, 삼성생명 3위!",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T09:24:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-11-29T09:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'5명 두 자릿수 득점' BNK, 리그 3위 도약",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/052/0002439719"
+    },
     {
      "title": "여자농구 BNK, 삼성생명 84-72 격파…이소희 더블더블 활약",
      "press": "newsis.com",
@@ -97,12 +71,6 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-11-29T10:06:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/658/0000162553"
-    },
-    {
-     "title": "[BK 플레이어] 필리핀 ‘1호’ 아시아쿼터 BNK 바네사의 목표",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-11-29T10:03:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089649"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-11-29T09:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T10:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
+    },
     {
      "title": "철도노조 준법투쟁 나흘째…광역전철 157대 20분 이상 지연",
      "press": "yonhapnewstv.co.kr",
@@ -129,12 +103,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T10:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006417193?sid=102"
-    },
-    {
-     "title": "수도권 '전철 지연' 52대 증가…노조, 4일까지 준법투쟁",
-     "press": "g-enews.com",
-     "publishedAt": "2026-11-29T10:20:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202611291915308455153ddfb15a_1"
     }
    ]
   },
@@ -144,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T10:02:00.000Z",
    "exclusive": false,
@@ -173,8 +141,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2070,
-  "matched": 1017,
+  "flagged": 2068,
+  "matched": 1016,
   "avgLeadMin": 780,
   "recent": [
    {
