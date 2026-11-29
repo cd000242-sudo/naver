@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T11:01:14.399Z",
+ "builtAt": "2026-11-29T11:11:17.454Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,23 +11,49 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "이재명 조작기소 특검 임명",
+   "keyword": "이재명 집값 하락 대책",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T09:39:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-11-29T10:56:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
+     "title": "李대통령 \"집값 급락 대비 공공매입 검토\"…추가 원전 건설 가능성도 열...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749551"
     },
+    {
+     "title": "\"핵심지, 놀라울 정도로 하락…위험한 폭탄 돌리기\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406714?sid=100"
+    },
+    {
+     "title": "\"부동산 핵심지, 수십억씩 하락\"…급락 땐 또 '공공매입' 임대",
+     "press": "newstomato.com",
+     "publishedAt": "2026-11-29T11:02:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322290&inflow=N"
+    }
+   ]
+  },
+  {
+   "keyword": "조작기소 특검 임명 시사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T09:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
      "press": "polinews.co.kr",
@@ -39,38 +65,12 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-11-29T10:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980371?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "BNK, 삼성생명 3위!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T09:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'5명 두 자릿수 득점' BNK, 리그 3위 도약",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T10:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/052/0002439719"
     },
     {
-     "title": "여자농구 BNK, 삼성생명 84-72 격파…이소희 더블더블 활약",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T10:39:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014351958"
-    },
-    {
-     "title": "부산 BNK, 주전 고른 득점력 앞세워 승리…바네사 20점 맹활약",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T10:06:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/658/0000162553"
+     "title": "李대통령, 조작기소 특검 직접 임명 시사…언론 4법엔 \"타당한 제도\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T10:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129193741230"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-11-29T09:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "철도노조 준법투쟁 나흘째…수도권 광역전철 157대 지연",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T11:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654382"
+    },
     {
      "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
      "press": "inews24.com",
@@ -97,17 +103,75 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-29T10:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000931088?sid=101"
-    },
-    {
-     "title": "철도노조 준법투쟁 나흘째…수도권 전철 10대 중 1대 20분 이상 지연",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417193?sid=102"
     }
    ]
   },
   {
-   "keyword": "하정우 차정원 결혼식 공동 사회",
+   "keyword": "BNK 삼성생명 3위 도약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T09:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'5명 두 자릿수 득점' BNK, 리그 3위 도약",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/052/0002439719"
+    },
+    {
+     "title": "부산 BNK, 주전 고른 득점력 앞세워 승리…바네사 20점 맹활약",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T10:06:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/658/0000162553"
+    },
+    {
+     "title": "[AI상보] '5명 두 자릿수 득점' BNK, 삼성생명 꺾고 3위 도약",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T09:55:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000145"
+    }
+   ]
+  },
+  {
+   "keyword": "조국혁신당 1000일 기념식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T09:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T11:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129200539267"
+    },
+    {
+     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
+    },
+    {
+     "title": "[포토] '조국혁신당 창당 1000일 기념식' 참석한 최인호·조국",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T11:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129200226253"
+    }
+   ]
+  },
+  {
+   "keyword": "차정원 결혼식 공동 사회",
    "sources": [
     "signal.bz"
    ],
@@ -141,9 +205,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2068,
-  "matched": 1016,
-  "avgLeadMin": 780,
+  "flagged": 2067,
+  "matched": 1012,
+  "avgLeadMin": 772,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
