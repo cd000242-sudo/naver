@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T20:24:07.024Z",
+ "builtAt": "2026-11-29T20:34:09.901Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,92 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "대통령",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T19:10:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[사설] 대통령 셀프 지명… 누가 됐든 공정성 우려 심각한 특검",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704312?sid=110"
+    },
+    {
+     "title": "이 대통령 \"부동산 고평가…핵심지 놀라울 정도로 떨어져\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931122?sid=100"
+    },
+    {
+     "title": "李대통령, AI발 고용 감소에 공공일자리 확대…‘복지적 대출’ 제시",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-29T20:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061790?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "스위스 무기수출 규제 완화",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-11-29T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'중립국' 스위스, 무기 수출 규제 완화…국민투표 통과",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-29T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546516?sid=101"
+    },
+    {
+     "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931132?sid=104"
+    },
+    {
      "title": "'중립국' 스위스, 무기 수출 빗장 푼다…국민투표 통과",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-11-29T20:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004215009?sid=104"
-    },
-    {
-     "title": "'영세중립국' 스위스, 무기 수출 규제 완화 국민투표 가결…54.3% 찬성",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T20:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316495?sid=104"
-    },
-    {
-     "title": "스위스, 무기 수출 빗장 푼다...흔들리는 '중립국' 위상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439794?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중 확정 아냐",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T19:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T20:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931121?sid=100"
-    },
-    {
-     "title": "이재명 “김정은 방중 가능성 있지만 확정 아냐”",
-     "press": "voakorea.com",
-     "publishedAt": "2026-11-29T19:27:00.000Z",
-     "link": "https://www.voakorea.com/a/8229196.html"
-    },
-    {
-     "title": "김정은 방중 임박설에… \"확정된 것 아냐, 모든 시나리오 대비\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005447998?sid=100"
     }
    ]
   },
   {
    "keyword": "자산",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-29T19:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "미국인 가계 금융자산 중 주식 비중 40% 돌파…역대 최고",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687414?sid=104"
+    },
     {
      "title": "부실 계열사 대신 알짜 자산 판다…달라진 대기업 구조조정 공식",
      "press": "etoday.co.kr",
@@ -98,12 +105,38 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-11-29T19:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000546513?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 제명 무효 소송",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T19:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[정가 왕래] 한동훈, '조작제명' 법적 대응…장동혁과 정면충돌, 복당 승...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-29T20:18:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8968"
     },
     {
-     "title": "흔들려도 사는 美 개미...가계 금융자산 중 주식 비중 최고",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T19:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546510?sid=104"
+     "title": "“더 이상 인내할 권리 없다”… 한동훈, 10개월 만에 ‘제명 무효 소송...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704243?sid=100"
+    },
+    {
+     "title": "[관풍루] 무소속 한동훈 의원 29일 \"국힘·중앙윤리위의 (자신에 대한) ...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042995?sid=110"
     }
    ]
   }
@@ -111,8 +144,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2045,
-  "matched": 1002,
-  "avgLeadMin": 764,
+  "matched": 1001,
+  "avgLeadMin": 765,
   "recent": [
    {
     "keyword": "해외 의약품 밀반입 적발",
