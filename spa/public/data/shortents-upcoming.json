@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T23:05:03.912Z",
+ "builtAt": "2026-11-29T23:15:07.097Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황 의회 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T21:36:00.000Z",
+   "articles90": 34,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-11-29T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “젠슨 황, 양키스의 베이브루스 같은 인물이자 애국자”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303508?sid=104"
+     "title": "美 의회, '불륜·스파이 연루 의혹' 젠슨 황 정조준…이번 주 청문회",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-11-29T23:12:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611300004"
     },
     {
-     "title": "젠슨 황, 이번 주 美 의회 출석…'대중 칩 유출·수출통제' 집중 추궁 예...",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003491094?sid=105"
+     "title": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-11-29T23:12:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050019.html"
     },
     {
-     "title": "트럼프 \"젠슨황, 양키스의 베이브루스 같은 인물이자 애국자\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016470109?sid=104"
+     "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-29T23:12:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447134"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 입장 주목",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-11-29T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국법관대표회의 오늘 개최…조희대 탄핵 중단 촉구안 상정 주목",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179130?sid=102"
+    },
     {
      "title": "전국법관대표회의 '조희대 탄핵' 입장 주목…조작기소 특검 임명 전망",
      "press": "news.tvchosun.com",
@@ -66,23 +71,16 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-11-29T22:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523028?sid=102"
-    },
-    {
-     "title": "조희대 탄핵 추진에 전국 법관들 오늘 모인다",
-     "press": "the-today.com",
-     "publishedAt": "2026-11-29T22:46:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94271"
     }
    ]
   },
   {
    "keyword": "김혜수, 임지호 묘소 추모",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-11-29T21:48:00.000Z",
    "exclusive": false,
@@ -105,6 +103,38 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-11-29T22:45:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000786725"
+    }
+   ]
+  },
+  {
+   "keyword": "한국, 사우디에 역전패",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'문유현 29점 분전' 男 농구대표팀, 사우디에 84-85 역전패...월드컵 본선...",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T23:11:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130000066"
+    },
+    {
+     "title": "한국 남자농구, 사우디에 통한의 역전패…종료 2초 전 실점",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T22:51:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/119/0003160712"
+    },
+    {
+     "title": "한국 남자농구, 월드컵 예선서 사우디에 통한의 역전패",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T22:44:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014352141"
     }
    ]
   },
@@ -141,46 +171,14 @@
    ]
   },
   {
-   "keyword": "김장훈 전 재산 6300만원",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T21:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "결혼 상담 받으러 간 64세 김장훈, '전 재산' 공개했다... 결정사 대표가...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-11-29T22:54:00.000Z",
-     "link": "https://www.insight.co.kr/news/584024"
-    },
-    {
-     "title": "전 재산은 6300만 원인데…64세 김장훈, ‘연하·커리어우먼’ 원하자 결...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T22:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646965"
-    },
-    {
-     "title": "64세 김장훈, 결정사 간 날 3300만원 정산받았는데…“쉽지는 않을 것 같...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T22:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001148676"
-    }
-   ]
-  },
-  {
    "keyword": "이스라엘 국제안정화군 가자지구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T21:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T22:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,6 +199,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-11-29T22:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009316588?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘사랑이 온다’ 시청률 17.0%, 자체 최고 기록",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T23:08:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305953"
+    },
+    {
+     "title": "\"하루 2,500명 온다\"…지금 한국에서 가장 핫한 산 [운악산구름길 르포...",
+     "press": "san.chosun.com",
+     "publishedAt": "2026-11-29T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/094/0000013988?sid=103"
+    },
+    {
+     "title": "'사랑이 온다' 시청률 17.0% 자체 최고…하석진♥안희연 결혼 앞두고 양...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T22:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289312"
     }
    ]
   },
@@ -237,38 +267,6 @@
    ]
   },
   {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"하루 2,500명 온다\"…지금 한국에서 가장 핫한 산 [운악산구름길 르포...",
-     "press": "san.chosun.com",
-     "publishedAt": "2026-11-29T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/094/0000013988?sid=103"
-    },
-    {
-     "title": "'사랑이 온다' 시청률 17.0% 자체 최고…하석진♥안희연 결혼 앞두고 양...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T22:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289312"
-    },
-    {
-     "title": "‘꿈꾸던 작곡가가 되었나요?’…AI와 손잡은 음악가 [Ro동이온다]",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303479?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "투수",
    "sources": [
     "google"
@@ -276,10 +274,16 @@
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-29T21:36:00.000Z",
+   "firstArticleAt": "2026-11-29T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정해영 최악의 시즌이었지만 150SV 투수…이 공백 누가 메우나, 꽃범호...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T23:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004129068"
+    },
     {
      "title": "[락앤피플] 한용택 이노블록 대표 “투수블록은 도깨비방망이가 아니다...",
      "press": "lak.co.kr",
@@ -291,12 +295,6 @@
      "press": "segye.com",
      "publishedAt": "2026-11-29T22:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179121?sid=101"
-    },
-    {
-     "title": "“콩에서 수수로”…논 대체 작물, ‘구원투수’ 될까?",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T21:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303470?sid=102"
     }
    ]
   },
@@ -335,9 +333,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2046,
-  "matched": 992,
-  "avgLeadMin": 742,
+  "flagged": 2044,
+  "matched": 989,
+  "avgLeadMin": 744,
   "recent": [
    {
     "keyword": "스페인 극우 과반 가능",
