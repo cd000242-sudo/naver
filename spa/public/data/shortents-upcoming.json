@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T11:41:27.488Z",
+ "builtAt": "2026-11-29T11:51:30.936Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 조작기소 특검 임명",
+   "keyword": "불",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T10:12:00.000Z",
+   "articles90": 29,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"조작기소 특검 임명, 책임지고 권한 행사가 정상\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538775?sid=100"
+     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T11:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641449"
     },
     {
-     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-11-29T10:56:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
+     "title": "경산 식품가공공장 불…2시간 21분 만에 초진",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-11-29T11:48:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261129500720"
     },
     {
-     "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-29T10:48:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749549"
+     "title": "TK 핵심 현안 국비 확보 ‘빨간불’…지역 정치권 막판 정치력 절실",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-11-29T11:40:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261129020313596"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "daum"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-11-29T10:30:00.000Z",
    "exclusive": false,
@@ -75,17 +75,55 @@
    ]
   },
   {
+   "keyword": "이재명 조작기소 특검 임명",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T10:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 법무장관 공식 임명…공소취소 논란 본격화",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931092?sid=161"
+    },
+    {
+     "title": "이 대통령 \"조작기소 특검 임명, 책임지고 권한 행사가 정상\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T11:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538775?sid=100"
+    },
+    {
+     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-11-29T10:56:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
+    }
+   ]
+  },
+  {
    "keyword": "김종국 웨딩사진 안 찍었다",
    "sources": [
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-11-29T10:18:00.000Z",
+   "firstArticleAt": "2026-11-29T10:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T11:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641449"
+    },
     {
      "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
      "press": "mt.co.kr",
@@ -97,12 +135,38 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-11-29T11:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000786690"
+    }
+   ]
+  },
+  {
+   "keyword": "보검 매직컬 시즌2",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T10:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[TVis] 박보검, 입대 앞둔 곽동연 삭발 직접 다듬었다…10년 우정 ‘뭉클...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T11:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544122"
     },
     {
-     "title": "김종국, ♥9세연하 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T11:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129018"
+     "title": "입대 곽동연, 거침없는 셀프 삭발에 박보검 섬세한 마무리 “멋있어” ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-29T11:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192437"
+    },
+    {
+     "title": "\"고경표 지우느라 제작진 피땀 흘렸네\"…'보검 매직컬2' 첫방송, 통편집...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-29T11:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494371"
     }
    ]
   },
@@ -111,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T10:17:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,66 +203,34 @@
    ]
   },
   {
-   "keyword": "최병찬 해트트릭으로 강원 4위!",
+   "keyword": "조국혁신당 1000일 기념식",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T10:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정경호 \"마음속 최고의 경기\"…강원FC, 인천 4-1 꺾고 4위 도약",
-     "press": "kado.net",
-     "publishedAt": "2026-11-29T10:57:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/654/0000214037"
-    },
-    {
-     "title": "강원의 ‘미친’ 전방 압박과 높은 ‘에너지 레벨’…정경호 감독 “내...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T10:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001284169"
-    },
-    {
-     "title": "[프로축구] '최병찬 해트트릭' 강원, 인천에 4-1 압승",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T10:47:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000151"
-    }
-   ]
-  },
-  {
-   "keyword": "보검 매직컬 시즌2",
-   "sources": [
-    "daum"
-   ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T10:41:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T11:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"고경표 지우느라 제작진 피땀 흘렸네\"…'보검 매직컬2' 첫방송, 통편집...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T11:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494371"
+     "title": "문재인 전 대통령, 혁신당 창당 1000일 축사…\"민주당과 연대·통합에 주...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-29T11:46:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631727"
     },
     {
-     "title": "‘보검 매직컬2’ 밥은 3명분인데 화면엔 2명…고경표 분량 최소화 [셀...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-29T11:14:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795950777531728010"
+     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T11:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129200539267"
     },
     {
-     "title": "박보검, 군대 가는 곽동연 위해 가위 들었다…\"시즌1 마지막 손님이자 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T11:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085228"
+     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
     }
    ]
   },
@@ -208,7 +240,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T10:31:00.000Z",
    "exclusive": false,
@@ -235,43 +267,43 @@
    ]
   },
   {
-   "keyword": "조국혁신당 1000일 기념식",
+   "keyword": "최병찬 해트트릭으로 강원 4위!",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T11:04:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T11:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129200539267"
+     "title": "정경호 \"마음속 최고의 경기\"…강원FC, 인천 4-1 꺾고 4위 도약",
+     "press": "kado.net",
+     "publishedAt": "2026-11-29T10:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/654/0000214037"
     },
     {
-     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
+     "title": "강원의 ‘미친’ 전방 압박과 높은 ‘에너지 레벨’…정경호 감독 “내...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001284169"
     },
     {
-     "title": "[포토] '조국혁신당 창당 1000일 기념식' 참석한 최인호·조국",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T11:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129200226253"
+     "title": "[프로축구] '최병찬 해트트릭' 강원, 인천에 4-1 압승",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000151"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2064,
-  "matched": 1005,
-  "avgLeadMin": 768,
+  "flagged": 2062,
+  "matched": 1003,
+  "avgLeadMin": 769,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
