@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T01:48:00.942Z",
+ "builtAt": "2026-11-29T01:58:03.957Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 25,
    "recent20": 4,
-   "press": 24,
+   "press": 25,
    "firstArticleAt": "2026-11-29T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LG전자, 브랜드 체험공간 '어나더 캠퍼스' 해외 간다…멕시코 대학에 첫...",
+     "press": "it-b.co.kr",
+     "publishedAt": "2026-11-29T01:50:00.000Z",
+     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90900"
+    },
     {
      "title": "LG전자, 멕시코 캠퍼스서 미래 고객 만난다…‘어나더 캠퍼스’ 해외 첫...",
      "press": "edaily.co.kr",
@@ -33,12 +39,38 @@
      "press": "etnews.com",
      "publishedAt": "2026-11-29T01:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003490931?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 선박 충돌",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 9,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T00:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "해수부장관, 인천 대초지도 선박 충돌에 \"인명 구조 최선\" 지시",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T01:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469319?sid=101"
     },
     {
-     "title": "LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 개관",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-11-29T01:44:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509251"
+     "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명 구조\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T01:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406637?sid=102"
+    },
+    {
+     "title": "인천 대초지도 인근 선박 충돌 사고…해경, 인명 피해 확인 중",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160591?sid=102"
     }
    ]
   },
@@ -48,61 +80,29 @@
     "google"
    ],
    "articles90": 23,
-   "recent20": 10,
+   "recent20": 6,
    "press": 17,
-   "firstArticleAt": "2026-11-29T01:02:00.000Z",
+   "firstArticleAt": "2026-11-29T01:04:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "경기도, 내년 지역화폐 예산 194억 줄여…시군 대책 강구 '부산'",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-11-29T01:44:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/326808/?sc=Naver"
-    },
-    {
-     "title": "제천시, 2028년 정부예산 5427억원 확보 목표…선제 대응 돌입",
+     "title": "예산안 처리 시한 임박…탄핵 등 맞물려 여야 협상 난항",
      "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088627"
+     "publishedAt": "2026-11-29T01:56:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088950"
     },
     {
-     "title": "경주시, 2027년 예산 2조2200억 편성...지방채 없이 5.7% 증액",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731432"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 선박 충돌",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 9,
-   "press": 16,
-   "firstArticleAt": "2026-11-29T00:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 대초지도 인근서 예인선·어선 충돌…해경, 구조작전 돌입",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T01:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687237?sid=102"
+     "title": "국회, 내달 1일 본회의 순연…與, 오후 예산안 보고 의총 소집",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009315788?sid=100"
     },
     {
-     "title": "인천 옹진군 해상서 예인선·어선 충돌…한 총리 긴급지시",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000522965?sid=102"
-    },
-    {
-     "title": "행안부 장관, 인천 옹진군 선박 충돌사고에 가용 인력·장비 총동원 긴...",
-     "press": "public25.com",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59278"
+     "title": "고성군 내년 예산안 4,933억원 편성... 올해보다 618억원 증가",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-11-29T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001234084?sid=102"
     }
    ]
   },
@@ -111,94 +111,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 12,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T01:16:00.000Z",
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T01:22:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명 구조\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T01:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406637?sid=102"
+    },
+    {
+     "title": "인천 대초지도 인근 선박 충돌 사고…해경, 인명 피해 확인 중",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-29T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160591?sid=102"
+    },
     {
      "title": "사람 치고 도주하다 추가 사고 낸 음주운전 차량…7명 부상·1명 위중",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-11-29T01:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122447?sid=102"
-    },
-    {
-     "title": "서산시, 대산공단 지역 주민 화학사고 역량 강화",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-29T01:44:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088908"
-    },
-    {
-     "title": "행안부 장관, 인천 옹진군 선박 충돌사고에 가용 인력·장비 총동원 긴...",
-     "press": "public25.com",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59278"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차 시험장 100배 길이",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지구 883바퀴 달린 현대차그룹…美 3000만대 판매 이끈 '품질 경영'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611112?sid=103"
-    },
-    {
-     "title": "현대차그룹, 모하비 사막 주행 시험장 3540만㎞ 달렸다…'40년 질주'로 글...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-11-29T01:06:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120666"
-    },
-    {
-     "title": "현대차그룹, 美 주행시험장서 3540만km 주행…차량 5천대 혹독한 검증",
-     "press": "press9.kr",
-     "publishedAt": "2026-11-29T01:02:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87197"
-    }
-   ]
-  },
-  {
-   "keyword": "성시경 안정환 결혼식 축가",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안정환, 성시경에 \"마음의 빚 있어\"..뒤늦게 고백한 사연은? [냉부해]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T01:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490901"
-    },
-    {
-     "title": "친분 없으면 축가 안 한다던 성시경, 안정환 결혼식엔 왜?",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T01:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284087"
-    },
-    {
-     "title": "안정환 \"성시경에 마음의 빚 있다\" 고백",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T01:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004128945"
     }
    ]
   },
@@ -207,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-11-29T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[증시전망대] 증안펀드에 4900선 되찾은 코스피…젠슨 황 청문회·美 고...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-29T01:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061668?sid=101"
+    },
     {
      "title": "(주간증시전망)젠슨황 청문회·미 고용 앞두고 바닥 시험대",
      "press": "newstomato.com",
@@ -225,12 +167,38 @@
      "press": "economist.co.kr",
      "publishedAt": "2026-11-29T01:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/243/0000106437?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차 시험장 100배 길이",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-11-29T01:54:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92844"
     },
     {
-     "title": "[마켓 ING]낙폭 만회 코스피, 젠슨황 청문회 주목",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849170?sid=101"
+     "title": "지구 883바퀴 달린 현대차그룹…美 3000만대 판매 이끈 '품질 경영'",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611112?sid=103"
+    },
+    {
+     "title": "현대차그룹, 모하비 사막 주행 시험장 3540만㎞ 달렸다…'40년 질주'로 글...",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-11-29T01:06:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120666"
     }
    ]
   },
@@ -239,13 +207,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-11-29T00:49:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "배우 이병욱 '2027 골드문 글로벌 아이콘 어워'즈 진행",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-11-29T01:52:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328974"
+    },
     {
      "title": "'여배우는 다르네' 김혜윤 여행 가방 속 귀마개, 가격 보니 입이 떡 [RE:...",
      "press": "tvreport.co.kr",
@@ -257,12 +231,6 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-11-29T01:28:00.000Z",
      "link": "https://www.insight.co.kr/news/583991"
-    },
-    {
-     "title": "[법정24] SK그룹 경영권도 흔들릴까…영풍제지 창업주 '35세 연하 배우자...",
-     "press": "cfnews.kr",
-     "publishedAt": "2026-11-29T01:22:00.000Z",
-     "link": "https://www.cfnews.kr/news/article.html?no=113803"
     }
    ]
   },
@@ -271,13 +239,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-11-29T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"한번에 車 1만800대 운송\"…현대글로비스, '세계 최대' 운반선 도입",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T01:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129104412262"
+    },
     {
      "title": "현대글로비스, 세계 최대급 1만800대 운반선 '나비스'호 투입…중국 車...",
      "press": "greened.kr",
@@ -289,12 +263,38 @@
      "press": "newscj.com",
      "publishedAt": "2026-11-29T01:24:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3452988"
+    }
+   ]
+  },
+  {
+   "keyword": "김용범 단독 위원장",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T01:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임광현 “李대통령, 금융위 공동위원장안 단박 거절…김용범 원톱, 대통...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729920?sid=100"
     },
     {
-     "title": "현대글로비스, 세계 최대 車 운반선 'GLOVIS NAVIS'호 도입",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T01:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556498?sid=101"
+     "title": "李, 자본시장 대전환위 '공동위원장'안 단박에 \"노\"…김용범 '원톱' 지시",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042862?sid=100"
+    },
+    {
+     "title": "임광현 \"李대통령, 금융위 공동위원장안 단박에 거절…김용범 '원톱' 지...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-29T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395043?sid=100"
     }
    ]
   },
@@ -305,12 +305,18 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-11-29T00:20:00.000Z",
+   "firstArticleAt": "2026-11-29T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피 반 토막에 촛불 든 개미들…\"공매도 금지하라\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-11-29T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063435?sid=102"
+    },
     {
      "title": "10조원대 증안펀드 가동 준비 속도…공매도 금지는 신중",
      "press": "ziksir.com",
@@ -322,12 +328,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-29T01:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006416979?sid=101"
-    },
-    {
-     "title": "금융권, 10.7조 증안펀드 납입 논의…당국, 공매도 금지엔 신중",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-11-29T00:48:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/326804/?sc=Naver"
     }
    ]
   },
@@ -337,23 +337,23 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-11-29T01:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토뉴스]정승은 한국주니어골프협회장, 태백시에 고향사랑기부금 100...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-11-29T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234062?sid=102"
-    },
-    {
      "title": "[포토] 울산 동구 파크골프대회ㆍ 마을공동체 은빛 놀.배.움 발표회",
      "press": "gukjenews.com",
      "publishedAt": "2026-11-29T01:40:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766374"
+    },
+    {
+     "title": "[포토뉴스]정승은 한국주니어골프협회장, 태백시에 고향사랑기부금 100...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-11-29T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001234062?sid=102"
     },
     {
      "title": "[포토뉴스]화천군-서울 송파구 친선 파크골프대회",
@@ -369,10 +369,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T00:19:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -431,9 +431,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2066,
-  "matched": 1018,
-  "avgLeadMin": 696,
+  "flagged": 2065,
+  "matched": 1016,
+  "avgLeadMin": 697,
   "recent": [
    {
     "keyword": "세무사 수석 구속 신청",
