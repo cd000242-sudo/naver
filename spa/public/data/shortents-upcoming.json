@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T06:19:32.645Z",
+ "builtAt": "2026-11-29T06:29:36.449Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,99 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "한동훈 제명 가처분 신청",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 53,
-   "recent20": 14,
-   "press": 47,
-   "firstArticleAt": "2026-11-29T05:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈 \"조작 아닌 '청부 징계'\"…제명 무효 소송·가처분 제기 맞불",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T06:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129145525755"
-    },
-    {
-     "title": "한동훈 \"제명 징계 무효 소송·가처분 신청하겠다\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-11-29T06:16:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2024672"
-    },
-    {
-     "title": "한동훈 의원, 제명 10개월 만에 법적 대응…\"무효 소송·가처분 신청할...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316175?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이용철 임명안 재가",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 52,
-   "recent20": 21,
-   "press": 46,
+   "articles90": 66,
+   "recent20": 25,
+   "press": 53,
    "firstArticleAt": "2026-11-29T05:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부 장관 공백 93일 만에 해소…이용철 임명",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-29T06:18:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921644"
+     "title": "[속보] 이재명 대통령, 이용철 법무부장관 임명안 재가",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-11-29T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139013?sid=100"
     },
     {
-     "title": "이용철 신임 법무부 장관 \"새 형사사법체계 안착, 최우선 과제\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351621?sid=102"
+     "title": "李대통령, '결국' 이용철 임명안 재가...\"이미 27일 재가, 뒤늦게 알려져...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-29T06:26:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244541"
     },
     {
-     "title": "李대통령, 이용철 법무장관 임명안 재가…공백 3개월여만 해소",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-29T06:16:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785666"
+     "title": "李대통령, 이용철 법무장관 임명…3개월여 수장 공백 해소",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-29T06:26:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888358"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 제명 무효 가처분 신청",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 55,
+   "recent20": 14,
+   "press": 51,
+   "firstArticleAt": "2026-11-29T05:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈, 제명 10개월 만에 법적 대응…\"정치적 해법 기대 어려워\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-11-29T06:28:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316497"
+    },
+    {
+     "title": "韓 '징계 무효' 소송 예고…정성국 \"정당한 권리, 장동혁 물러나야\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556543?sid=100"
+    },
+    {
+     "title": "[속보] 결국 법정 가나…한동훈 \"조작징계 원천무효, 제명무효 소송 제...",
+     "press": "pressian.com",
+     "publishedAt": "2026-11-29T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468059?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성 V9 기념 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "V9에 기부금도 9배… 삼성라이온즈, 20억 기부한다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T06:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687290?sid=101"
+    },
+    {
+     "title": "한국시리즈 우승을 사회 공헌까지…삼성, 20억원 기부한다",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/144/0001152292"
+    },
+    {
+     "title": "12년 만에 V9 달성한 삼성, 기부는 9배로...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T06:06:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/081/0003704179"
     }
    ]
   },
@@ -112,12 +145,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-29T04:51:00.000Z",
+   "firstArticleAt": "2026-11-29T05:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뻔뻔한 남편 도상우, 분노 유발자 등극 [굿파트너2]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T06:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004128982"
+    },
     {
      "title": "도상우, ‘굿파트너2’ 이혼테크 빌런…뻔뻔한 두 얼굴 ‘분노 유발자’",
      "press": "sportsseoul.com",
@@ -129,12 +168,38 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-11-29T05:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001284125"
+    }
+   ]
+  },
+  {
+   "keyword": "라이즈, 메이시스 퍼레이드 참여",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T05:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "라이즈, 美 메이시스 퍼레이드 달궜다…K팝 그룹 유일",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-29T06:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307375"
     },
     {
-     "title": "[SC리뷰] 장나라, 또 해냈다…'굿파트너2', 순간 최고 시청률 12.2% 기록",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T05:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470654"
+     "title": "뉴욕 맨해튼 홀린 K팝…라이즈, 美 100회 메이시스 퍼레이드 빛냈다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770399?sid=103"
+    },
+    {
+     "title": "라이즈, 美대형 추수감사설 행사 참가 ‘K팝 그룹 유일’…맨해튼 들썩...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T05:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641417"
     }
    ]
   }
@@ -142,8 +207,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2072,
-  "matched": 1024,
-  "avgLeadMin": 767,
+  "matched": 1022,
+  "avgLeadMin": 768,
   "recent": [
    {
     "keyword": "한동훈 수사자료 압수수색",
