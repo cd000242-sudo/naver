@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T14:32:22.815Z",
+ "builtAt": "2026-11-29T14:42:26.020Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,79 +8,53 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "남경필 장남 구속 혐의",
+   "keyword": "한동훈 제명 무효 소송 제기",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-29T13:29:00.000Z",
+   "firstArticleAt": "2026-11-29T13:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘전 연인 스토킹·폭행 혐의’ 남경필 장남 구속",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T14:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836316?sid=102"
+     "title": "한동훈 \"조작징계, 법적 대응\"...특검 자동임명 가능성?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T13:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439756?sid=100"
     },
     {
-     "title": "'폭행·스토킹' 주장 엇갈렸지만…남경필 장남 '구속'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T13:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523024?sid=102"
+     "title": "열 달 참은 한동훈 “오랜 인내 끝에 결정…제명 결의 무효 확인 소송 ...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T13:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179062?sid=100"
     },
     {
-     "title": "‘전 연인 폭행·스토킹 혐의’ 남경필 장남 구속…“도망 염려”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T13:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704231?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T13:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사랑이 온다] 관계 정리 선언한 류승수에 돌직구 고백하는 진경, “너...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-29T14:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082489"
-    },
-    {
-     "title": "[사랑이 온다] 안희연, 하석진이 선물한 화분에서 프러포즈 반지와 쪽지...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-29T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082488"
-    },
-    {
-     "title": "[사랑이 온다] “엄마라고 하지 마요” 안희연 가게에서 친모 심이영 끌...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-29T13:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082487"
+     "title": "한동훈의 '귀환 오디세이'…국민의힘 3가지 시나리오",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-11-29T13:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143257?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2049,
+  "flagged": 2048,
   "matched": 1008,
   "avgLeadMin": 759,
   "recent": [
+   {
+    "keyword": "연금",
+    "hitKeyword": "국민연금 202조 손실",
+    "hitAt": "2026-11-29T23:30:00+09:00",
+    "leadMin": 812
+   },
    {
     "keyword": "문무",
     "hitKeyword": "문무 김강우 고뇌",
@@ -134,12 +108,6 @@
     "hitKeyword": "재혼 황후 K로판 시대",
     "hitAt": "2026-11-29T21:30:00+09:00",
     "leadMin": 3225
-   },
-   {
-    "keyword": "신민아 재혼 황후 이야기",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 2240
    }
   ]
  }
