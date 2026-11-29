@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T03:48:37.776Z",
+ "builtAt": "2026-11-29T03:58:40.667Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "반도체 초과 소득 576조",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 27,
+   "articles90": 29,
+   "recent20": 3,
+   "press": 29,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "반도체 호황에 늘어난 부가가치 576조…가계 몫은 7%",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-29T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061699?sid=101"
+    },
+    {
+     "title": "한은 \"올해 반도체 초과 부가가치 576조원 기대\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-11-29T03:52:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316496"
+    },
+    {
      "title": "반도체 초호황으로 인한 초과 부가가치 576조원",
      "press": "jnilbo.com",
      "publishedAt": "2026-11-29T03:42:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087675"
-    },
-    {
-     "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611148?sid=101"
-    },
-    {
-     "title": "‘반도체 초과이익’ 어디로?...“77%가 금융자산, 민간 소비론 1%만”",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-29T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012315?sid=101"
     }
    ]
   },
@@ -47,62 +48,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 27,
+   "articles90": 29,
    "recent20": 5,
-   "press": 26,
+   "press": 28,
    "firstArticleAt": "2026-11-29T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[인사이트 뉴스] 시총 미달해도 이익 내면 상폐 면한다…거래소, 퇴출 ...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-29T03:51:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8966"
+    },
+    {
+     "title": "거래소, 시총 미달 상폐요건 완화…흑자기업 퇴출 면제·이의신청 허용",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-11-29T03:50:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430067"
+    },
     {
      "title": "거래소, 시총 상폐 요건 완화…이익 내면 관리종목 제외",
      "press": "newsworks.co.kr",
      "publishedAt": "2026-11-29T03:46:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904837"
-    },
-    {
-     "title": "여론 수렴...한국거래소, '상폐 퇴출'기준 결국 완화 결론",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-11-29T03:42:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303812"
-    },
-    {
-     "title": "시총 기준 미달해도 이익 내면 상폐 관리종목 제외",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-11-29T03:39:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644259"
-    }
-   ]
-  },
-  {
-   "keyword": "진옥동 대통령표창 수상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-11-29T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "3억 기부·100시간 봉사…진옥동의 '나눔', 지역경제를 키우다",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-11-29T03:46:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5059454"
-    },
-    {
-     "title": "[남기두의 눈] 금융권 수장의 대통령표창…나눔이 금융권 문화 되려면",
-     "press": "rightknow.co.kr",
-     "publishedAt": "2026-11-29T03:38:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35494"
-    },
-    {
-     "title": "진옥동 신한금융 회장, '사회연대경제 발전 기여' 대통령 표창",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T03:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968357?sid=101"
     }
    ]
   },
@@ -111,30 +80,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-11-29T02:21:00.000Z",
+   "firstArticleAt": "2026-11-29T02:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천 대초지도 해상서 어선 침몰…승선원 1명 실종(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351440?sid=102"
+    },
+    {
+     "title": "인천 대초지도 어선, 예인선이 끈 부선과 충돌 후 침몰",
+     "press": "incheonilbo.com",
+     "publishedAt": "2026-11-29T03:50:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338067"
+    },
     {
      "title": "인천 대초지도 해상 예인선·어선 충돌…50대 남성 실종",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T03:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001406662?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "mls",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T02:30:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[MLS] 손흥민, 371일 만에 멀티골 폭발…시즌 10·11호골",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T03:55:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000075"
     },
     {
-     "title": "[자막뉴스] 인천 앞바다서 뱃길 돌리다 '쿵' 선원 실종…\"구조 최우선\" ...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406659?sid=102"
+     "title": "손흥민 멀티골 폭발…LAFC, 세인트루이스 4-1 격파하고 MLS PO 3차전행",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T03:54:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288817"
     },
     {
-     "title": "대치동 아파트 불, 노부부 사망...인천 선박 충돌",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439597?sid=102"
+     "title": "[MLS REVIEW] 'SON톱 완벽 적중!' 슈퍼스타는 위기에서 빛난다...'흥부듀...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-29T03:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227341"
     }
    ]
   },
@@ -144,12 +145,18 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-11-29T02:26:00.000Z",
+   "firstArticleAt": "2026-11-29T02:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵·검수완박 반대한 이임성…조작기소특검 임명 변수되나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469444?sid=102"
+    },
     {
      "title": "조국혁신당 \"曺, 사법 정치화로 독립성 훼손…다음달 3일 소추안 의결해...",
      "press": "m-i.kr",
@@ -157,16 +164,42 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2024641"
     },
     {
-     "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의서 의결하자...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351417?sid=100"
-    },
-    {
      "title": "혁신당 \"진보 5당 조희대 탄핵추진단 구성…12월3일 의결해야\"",
      "press": "newstomato.com",
      "publishedAt": "2026-11-29T03:32:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322229&inflow=N"
+    }
+   ]
+  },
+  {
+   "keyword": "서울시 출산가구 주거비 지원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T02:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울시 주거비 지원에 '주거비 과부담' 40% 감소",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439606?sid=102"
+    },
+    {
+     "title": "서울시 주거비 지원 출산가구, ‘월세 100만원 이상’ 비중 17%→34%",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-11-29T03:50:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261129500127"
+    },
+    {
+     "title": "아이 낳은 무주택가구에 월 최대 30만원…서울시 지원에 주거비 과부담...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-11-29T03:17:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114282"
     }
    ]
   },
@@ -208,10 +241,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T02:24:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T02:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,73 +269,41 @@
    ]
   },
   {
-   "keyword": "mls",
+   "keyword": "어벤져스 둠스데이",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T02:30:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T02:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'손흥민 멀티골' LAFC, 1R 2차전 4-1 승리...최종 3차전 간다[MLS PO]",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-11-29T03:36:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944399"
+     "title": "어벤져스: 둠스데이, 아이맥스 상영 없이 관객 만난다",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-29T03:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087679"
     },
     {
-     "title": "[MLS 리뷰] '누가 나보고 못한대?' 손흥민 대폭발! 2골 맹활약으로 4-1 승...",
-     "press": null,
-     "publishedAt": "2026-11-29T03:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/216/0000144048"
+     "title": "iM뱅크, ‘어벤져스:둠스데이’ 개봉일 고객 초청 시사회 개최",
+     "press": "tk.newdaily.co.kr",
+     "publishedAt": "2026-11-29T03:26:00.000Z",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/29/2026112950063.html"
     },
     {
-     "title": "'돌아온' 손흥민, 371일 만에 멀티골...LAFC 4-1 勝, MLS컵 '기사회생'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T03:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/629/0000556525"
-    }
-   ]
-  },
-  {
-   "keyword": "서울시 출산가구 주거비 지원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이 낳은 무주택가구에 월 최대 30만원…서울시 지원에 주거비 과부담...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-11-29T03:17:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114282"
-    },
-    {
-     "title": "서울시 월 30만원 지원에…'주거비 과부담' 출산가구 40% 감소",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-29T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546478?sid=101"
-    },
-    {
-     "title": "출산 무주택 가구 93.9% “서울시 지원에 주거비 부담 덜었다”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485665?sid=102"
+     "title": "'어벤져스: 둠스데이' 아이맥스 불발…'듄3'에 밀렸다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-29T02:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004214911"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2070,
+  "flagged": 2071,
   "matched": 1008,
   "avgLeadMin": 697,
   "recent": [
