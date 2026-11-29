@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T18:43:35.911Z",
+ "builtAt": "2026-11-29T18:53:39.447Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-11-29T17:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AF그루펜, 30일부터 자사주 최대 20만주 매입",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-29T18:42:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413593"
+    },
     {
      "title": "[지윤철학원의 오늘의 운세] 2026년 11월 30일 월요일 띠별 운세",
      "press": "news2day.co.kr",
@@ -33,12 +39,6 @@
      "press": "vegannews.co.kr",
      "publishedAt": "2026-11-29T18:22:00.000Z",
      "link": "https://www.vegannews.co.kr/news/article.html?no=413583"
-    },
-    {
-     "title": "유비온 보통주 30일 배당락…기준가격 4645원",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-29T18:10:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413577"
     }
    ]
   }
