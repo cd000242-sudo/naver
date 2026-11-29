@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T00:37:36.628Z",
+ "builtAt": "2026-11-29T00:47:40.359Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "대치동 아파트 화재",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 16,
+   "articles90": 20,
    "recent20": 7,
-   "press": 16,
+   "press": 20,
    "firstArticleAt": "2026-11-28T23:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대치동 아파트서 불...2명 심정지 이송",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-29T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611103?sid=102"
+     "title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122442?sid=102"
     },
     {
-     "title": "서울 대치동 아파트 화재…2명 심정지·2명 화상 이송",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-29T00:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785639"
+     "title": "오늘 아침 서울 대치동 아파트 현장… 주민 2명 심정지",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178705"
     },
     {
-     "title": "서울 대치동 아파트서 화재…주민 2명 심정지 등 4명 병원 이송",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162504?sid=102"
+     "title": "휴일 아침 서울 대치동 아파트 1층서 화재…70대 부부 사망",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244520"
     }
    ]
   },
   {
    "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T23:08:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-11-28T23:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박소진, ‘굿파트너2’ 단단한 워킹맘에 프로페셔널까지",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284079"
+    },
+    {
+     "title": "'굿파트너' 차은경, 돈 노린 남편의 계략 무너뜨렸다…18억 요구에 반전...",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-29T00:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848798"
+    },
     {
      "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T00:34:00.000Z",
      "link": "https://m.entertain.naver.com/article/421/0009315706"
+    }
+   ]
+  },
+  {
+   "keyword": "1만800대 세계 최대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-11-28T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대글로비스, 車 1만800대 싣는 '글로비스 나비스' 투입",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-29T00:40:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888310"
     },
     {
-     "title": "'굿파트너2' 시청률 8.9%…장나라·김혜윤 2049 정상, 박해진과 악연의 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T00:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288753"
+     "title": "현대글로비스, 세계 최대 자동차 운반선 도입… 해상운송 경쟁력 강화",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-29T00:30:00.000Z",
+     "link": "https://www.viva100.com/article/20261129500191"
     },
     {
-     "title": "'굿파트너2' 시청률 다소 주춤, 동시간대 1위 유지",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T00:24:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305920"
+     "title": "현대글로비스, 세계 최대 자동차운반선 도입…한 번에 1만800대 운송",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-28T23:44:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088866"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T00:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, '마약과의 전면전'…30일 범정부 전략회의 첫 주재",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T00:36:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000026"
+    },
+    {
+     "title": "이 대통령, 내일 '마약범죄 전면전 전략회의' 주재…범정부적 대응강화...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351177?sid=100"
+    },
+    {
+     "title": "이 대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-29T00:26:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904801"
     }
    ]
   },
@@ -82,11 +146,11 @@
     "google"
    ],
    "articles90": 16,
-   "recent20": 5,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-11-28T23:38:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "전남광주 빚으로 채우는 재난기금…시민 안전예산 뒷전 우려 목소리",
@@ -109,47 +173,14 @@
    ]
   },
   {
-   "keyword": "마약범죄 전면전 회의",
+   "keyword": "국민 96% 소방재정 지원 확대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 내일 '마약범죄 전면전 전략회의' 주재…범정부적 대응강화...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351177?sid=100"
-    },
-    {
-     "title": "이 대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-29T00:26:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904801"
-    },
-    {
-     "title": "李대통령, '마약범죄' 때려잡기 나섰다…30일 회의 직접 주재",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-29T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003490914?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국민 96% 소방재정 지원 확대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-28T23:11:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-11-28T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,34 +205,66 @@
    ]
   },
   {
-   "keyword": "곽시양 유지애 결혼식 현장 공개",
+   "keyword": "휴온스 pba 챔피언십",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-11-28T23:10:00.000Z",
+   "firstArticleAt": "2026-11-28T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "곽시양·유지애 결혼식, '아츄' 입장에 러블리즈 눈물 축사까지",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T00:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968319"
+     "title": "'라이징 스타' 정수빈, '당구 여제' 김가영 누르고 LPBA 시즌 2승...랭킹...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-11-29T00:45:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/472/0000042663"
     },
     {
-     "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T00:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178702"
+     "title": "LPBA '라이징 스타' 정수빈, '여제' 김가영 꺾고 통산 2승",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T00:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009315707"
     },
     {
-     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-29T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307314"
+     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:22:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351154"
+    }
+   ]
+  },
+  {
+   "keyword": "장나라 통쾌 역습 성공",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T00:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009315706"
+    },
+    {
+     "title": "장나라, 전남편에 제대로 분노했다…파격엔딩에도 시청률 '9.8%→8.9%' 기...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T00:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786637"
+    },
+    {
+     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T00:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284065"
     }
    ]
   },
@@ -211,7 +274,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-11-28T23:44:00.000Z",
    "exclusive": false,
@@ -238,81 +301,23 @@
    ]
   },
   {
-   "keyword": "휴온스 pba 챔피언십",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T23:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LPBA '라이징 스타' 정수빈, '여제' 김가영 꺾고 통산 2승",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T00:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009315707"
-    },
-    {
-     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:22:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014351154"
-    },
-    {
-     "title": "'신성' 정수빈, LPBA 결승서 김가영 꺾고 시즌 2승…랭킹 1위 등극",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-28T23:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288737"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬 교체, 샬케 대패!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-28T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'황희찬 교체로 21분' 이렇게 처참할수가...리그에서 6골 넣은 샬케, 한...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005646690"
-    },
-    {
-     "title": "'황희찬 교체 출전' 샬케, 파더보른 원정서 1-8 참패",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-28T23:57:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000012"
-    },
-    {
-     "title": "대한민국 국대들 초비상이다...분데스리가 옌스부터 황희찬까지 줄줄이...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-11-28T23:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000090636"
-    }
-   ]
-  },
-  {
    "keyword": "순찰",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-11-28T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "순찰 시간에 족구했다가 중징계 받은 경찰…불복 소송 냈다가 패소",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406625?sid=102"
+    },
     {
      "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 처분 불복 소송 패소",
      "press": "kwnews.co.kr",
@@ -324,12 +329,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-11-29T00:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002729901?sid=102"
-    },
-    {
-     "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485638?sid=102"
     }
    ]
   },
@@ -339,12 +338,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-11-28T23:14:00.000Z",
+   "firstArticleAt": "2026-11-28T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'어벤져스: 둠스데이', 국내 아이맥스 상영 안 한다…'듄: 파트 3' 독점",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000930958"
+    },
     {
      "title": "영화 '어벤져스: 둠스데이', 국내 아이맥스 상영 불발…'듄: 파트 3' 특별...",
      "press": "lecturernews.com",
@@ -356,12 +361,40 @@
      "press": "thepublic.kr",
      "publishedAt": "2026-11-29T00:02:00.000Z",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=328866"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘사랑이 온다’ 배윤규, 뜻밖의 상견례 프리패스",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T00:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284080"
     },
     {
-     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006416931"
+     "title": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T00:38:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305921"
+    },
+    {
+     "title": "'사랑이 온다' 배윤규, 장모 마음 사로잡은 진심",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-28T23:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288726"
     }
    ]
   },
@@ -396,77 +429,13 @@
      "link": "https://n.news.naver.com/mnews/article/030/0003490896?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "남경필 아들 폭행·스토킹 혐의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남경필 장남, 마약 출소 1년여 만에 또 구속 기로…이번엔 스토킹 혐의",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-28T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654024?sid=102"
-    },
-    {
-     "title": "'스토킹 혐의' 남경필 장남 다시 구속기로…오늘 심사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-28T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930912?sid=102"
-    },
-    {
-     "title": "남경필 \"마약 중독 아들 살리려 구속 요청\"-그런데 폭행·스토킹",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T23:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96161"
-    }
-   ]
-  },
-  {
-   "keyword": "신지아 시니어 그랑프리",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 2,
-   "firstArticleAt": "2026-11-29T00:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시니어 그랑프리 6차, 태극기 두른 신지아와 유영",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014351143"
-    },
-    {
-     "title": "시니어 그랑프리 6차, 시상대 중앙에 선 신지아",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014351144"
-    },
-    {
-     "title": "신지아, 시니어 그랑프리 첫 금메달",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T00:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014351142"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2077,
-  "matched": 1025,
-  "avgLeadMin": 692,
+  "flagged": 2073,
+  "matched": 1021,
+  "avgLeadMin": 682,
   "recent": [
    {
     "keyword": "은가은 母 연락 두절",
