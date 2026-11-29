@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T23:45:16.946Z",
+ "builtAt": "2026-11-29T23:55:20.725Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 50,
-   "recent20": 14,
-   "press": 43,
+   "articles90": 51,
+   "recent20": 4,
+   "press": 44,
    "firstArticleAt": "2026-11-29T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "10월 산업생산 2.1%↓…소비·투자까지 '트리플 감소'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-11-29T23:48:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230486"
+    },
     {
      "title": "10월 생산·소비·투자 두 달 만에 '트리플 감소'…광공업 3.6%↓(종합)",
      "press": "news.einfomax.co.kr",
@@ -34,44 +40,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-11-29T23:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001406794?sid=101"
-    },
-    {
-     "title": "'반도체 7.4%↓' 생산 1년만 최대폭 감소…소비·투자까지 '트리플 감소...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T23:40:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654438"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 의회 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 32,
-   "recent20": 8,
-   "press": 29,
-   "firstArticleAt": "2026-11-29T22:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 젠슨 황 옹호 \"반도체 업계의 베이브 루스\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849378?sid=104"
-    },
-    {
-     "title": "젠슨 황 방어막 치는 백악관…美 의회 공세 넘을까",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-11-29T23:42:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173615"
-    },
-    {
-     "title": "젠슨 황 '신뢰 없다'는 美의회…대중 강경파, 엔비디아 추궁 예고",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556606?sid=104"
     }
    ]
   },
@@ -80,30 +48,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 9,
-   "press": 22,
-   "firstArticleAt": "2026-11-29T22:20:00.000Z",
+   "articles90": 33,
+   "recent20": 15,
+   "press": 31,
+   "firstArticleAt": "2026-11-29T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"지지율에 연연해 할 일 못 하면 국가 손실\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T23:42:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766860"
+     "title": "[리얼미터] \"오차범위 밖 열세\"...민주당 지지율 31.8%로 3.8%p↓",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-11-29T23:54:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230489"
     },
     {
-     "title": "이재명 대통령 긍정 36.3%·부정 60.6%…3주 만에 꺾인 국정 지지율 [리얼...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-11-29T23:41:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114288"
+     "title": "이 대통령 지지율 36.3%…3주 만에 하락전환 [리얼미터]",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-29T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980422?sid=100"
     },
     {
-     "title": "이 대통령 지지율 36.3％…민주 31.8%·국힘 42.6% 오차범위 밖",
-     "press": "busan.com",
-     "publishedAt": "2026-11-29T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409520?sid=100"
+     "title": "李 대통령 지지율 36.3%…민주당 지지도 “4년 10개월만 최저” [리얼미...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T23:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704332?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 의회 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 8,
+   "press": 30,
+   "firstArticleAt": "2026-11-29T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316702?sid=101"
+    },
+    {
+     "title": "iM證 “젠슨 황 청문회가 연말 증시 분수령…엔비디아 추가 급락 가능성...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-29T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208095?sid=101"
+    },
+    {
+     "title": "의회 출석 줄줄이 앞둔 젠슨 황…트럼프까지 불똥 튀나",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523042?sid=104"
     }
    ]
   },
@@ -113,7 +113,7 @@
     "daum"
    ],
    "articles90": 13,
-   "recent20": 5,
+   "recent20": 2,
    "press": 13,
    "firstArticleAt": "2026-11-29T22:27:00.000Z",
    "exclusive": false,
@@ -145,30 +145,95 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 2,
-   "press": 9,
+   "press": 11,
    "firstArticleAt": "2026-11-29T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "문유현 29점에도 웃지 못한 마줄스호…종료 2초 전 사우디에 역전패",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-29T23:50:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611300011"
+    },
+    {
+     "title": "'통한의 역전패' 韓 남자 농구, 사우디아라비아에 84-85 역전패…'결국...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T23:45:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004470801"
+    },
+    {
      "title": "남자농구, 종료 2초 전 실점…사우디에 84-85 역전패",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-29T23:32:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/422/0000931167"
+    }
+   ]
+  },
+  {
+   "keyword": "정준하",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T22:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘미우새’ 정준하, 아들 4개 국어 자랑 \"유전자는 엄마 닮았다\"",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T23:52:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305963"
     },
     {
-     "title": "종료 직전 통한의 역전패…한국 농구, 사우디에 1점 차 패배",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-29T23:30:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/023/0004012465"
+     "title": "정준하, '미우새'서 아들 로하 언급…\"지드래곤이 SNS에 좋아요\"",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-11-29T23:48:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603425"
     },
     {
-     "title": "'종료 2초 전 실점'…한국, 농구 월드컵 예선 사우디에 역전패",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T23:18:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009316617"
+     "title": "정준하子 로하 근황, GD도 '좋아요' 누른 아이돌 재능+4개국어까지 \"기획...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T23:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641493"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T22:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'사랑이 온다' 배윤규, \"희나가 생각나서\"…이별 후에도 남은 마음",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-11-29T23:52:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149156"
+    },
+    {
+     "title": "'사랑이 온다' 배윤규, 헤어진 연인 가족까지 챙겼다",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T23:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289372"
+    },
+    {
+     "title": "사랑이 온다 배윤규, 정보민 순애보",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T23:34:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300103"
     }
    ]
   },
@@ -177,10 +242,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T22:22:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T22:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,103 +266,6 @@
      "press": "newsroad.co.kr",
      "publishedAt": "2026-11-29T23:22:00.000Z",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
-    }
-   ]
-  },
-  {
-   "keyword": "정준하",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T22:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정준하子 로하 근황, GD도 '좋아요' 누른 아이돌 재능+4개국어까지 \"기획...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T23:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641493"
-    },
-    {
-     "title": "정준하 아들 로하, 지드래곤도 반응…“기획사 러브콜” (미우새)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-29T23:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307443"
-    },
-    {
-     "title": "정준하, 4개 국어 아들에 기획사 연락 쇄도…GD도 반응 (미우새)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-29T23:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307439"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T22:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'사랑이 온다' 배윤규, 헤어진 연인 가족까지 챙겼다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T23:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289372"
-    },
-    {
-     "title": "사랑이 온다 배윤규, 정보민 순애보",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T23:34:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300103"
-    },
-    {
-     "title": "‘사랑이 온다’ 시청률 17.0%, 자체 최고 기록",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-29T23:08:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305953"
-    }
-   ]
-  },
-  {
-   "keyword": "그래픽 처리 장치",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T23:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민감한 정보도 내 기기 안에서 처리…AI 답변 속도 높이는 기술 개발",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316666?sid=102"
-    },
-    {
-     "title": "KAIST, SSD에서 AI 연산 처리하는 기술 개발…개인정보 보호·속도 두 마...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-11-29T23:30:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92865"
-    },
-    {
-     "title": "\"저장장치서 AI 연산 수행\"…온디바이스 AI 속도·개인정보 보호 강화",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849348?sid=105"
     }
    ]
   },
@@ -336,9 +304,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2043,
-  "matched": 988,
-  "avgLeadMin": 738,
+  "flagged": 2041,
+  "matched": 987,
+  "avgLeadMin": 729,
   "recent": [
    {
     "keyword": "골프",
