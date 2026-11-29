@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T03:08:25.956Z",
+ "builtAt": "2026-11-29T03:18:29.043Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "인천 어선 충돌 사고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 65,
-   "recent20": 7,
-   "press": 46,
-   "firstArticleAt": "2026-11-29T01:39:00.000Z",
+   "articles90": 57,
+   "recent20": 3,
+   "press": 41,
+   "firstArticleAt": "2026-11-29T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천 대초지도 해상 선박 충돌…수색 작업",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303295?sid=102"
+    },
+    {
+     "title": "인천 대초지도 해상서 선박 충돌‥선원 1명 실종",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538733?sid=102"
+    },
     {
      "title": "인천해역서 선박 충돌…한 총리 \"인명구조 최우선\" 긴급지시",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-11-29T02:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000522972?sid=102"
-    },
-    {
-     "title": "인천 옹진군 해상서 예인선과 어선 충돌해 1명 실종…해경, 수색에 주력",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-11-29T02:56:00.000Z",
-     "link": "https://www.kyeongin.com/article/1775567"
-    },
-    {
-     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 지시",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-29T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004214909?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "LG전자, 멕시코 대학에 체험공간",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T01:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-11-29T03:00:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
-    },
-    {
-     "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
-     "press": "econovill.com",
-     "publishedAt": "2026-11-29T02:32:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758788"
-    },
-    {
-     "title": "LG전자, 멕시코 대학에 가전 브랜드 체험공간 마련",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166011?sid=101"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
@@ -107,14 +75,46 @@
    ]
   },
   {
+   "keyword": "LG전자, 멕시코 대학에 체험공간",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T01:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-11-29T03:00:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23"
+    },
+    {
+     "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
+     "press": "econovill.com",
+     "publishedAt": "2026-11-29T02:32:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758788"
+    },
+    {
+     "title": "LG전자, 멕시코 대학에 가전 브랜드 체험공간 마련",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-29T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166011?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "고속도로 만취 역주행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T01:41:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,16 +125,16 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001406654?sid=102"
     },
     {
+     "title": "불법 유턴 후 고속도로 7.2㎞ 역주행…‘만취 운전’ 20대男 검거",
+     "press": "donga.com",
+     "publishedAt": "2026-11-29T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
+    },
+    {
      "title": "만취 상태로 중앙고속도로 7.2㎞ 역주행한 20대 경찰에 검거",
      "press": "kbmaeil.com",
      "publishedAt": "2026-11-29T02:50:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261129500301"
-    },
-    {
-     "title": "만취 상태로 고속도로 7.2㎞ 역주행한 20대 운전자 검거",
-     "press": "donga.com",
-     "publishedAt": "2026-11-29T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003765937?sid=102"
     }
    ]
   },
@@ -143,13 +143,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-29T01:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조국혁신당 \"진보5당 曺 탄핵추진단 구성…3일 소추안 의결하자\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417066?sid=100"
+    },
     {
      "title": "혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 본회의 의결을\"(종합)",
      "press": "news1.kr",
@@ -161,12 +167,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-11-29T02:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004687249?sid=100"
-    },
-    {
-     "title": "혁신당 \"개혁진보 5당 조희대 탄핵추진단 구성…3일 본회의 의결을\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315862?sid=100"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T01:48:00.000Z",
+   "firstArticleAt": "2026-11-29T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -189,57 +189,25 @@
      "link": "https://n.news.naver.com/mnews/article/077/0007252414?sid=104"
     },
     {
-     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
-    },
-    {
      "title": "역시 韓 대표팀 캡틴! 손흥민, 22분 만에 왼발 멀티골… LA FC, MLS컵 PO 전...",
      "press": "besteleven.com",
      "publishedAt": "2026-11-29T02:30:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/343/0000149374"
-    }
-   ]
-  },
-  {
-   "keyword": "박세미 필러 부작용",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박세미, '턱 필러' 시술한지 7년 지났는데 '부작용' 충격..\"턱 부어올라...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T02:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646719"
     },
     {
-     "title": "박세미, 깜짝 '성형 고백'… \"10년 전 턱 끝 필러\"→\"음주 뒤 갑자기 부...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T02:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001409984"
-    },
-    {
-     "title": "박세미, 필러 맞고 7년 뒤 날벼락..\"얼굴 갑자기 퉁퉁 부어\"",
+     "title": "손흥민 제대로 폭발했다…MLS PO 1~2호골→드니 부앙가 추가골 LA FC, 세인...",
      "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T01:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470599"
+     "publishedAt": "2026-11-29T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470612"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2071,
-  "matched": 1015,
-  "avgLeadMin": 701,
+  "flagged": 2069,
+  "matched": 1014,
+  "avgLeadMin": 700,
   "recent": [
    {
     "keyword": "투수 박동규 영입",
