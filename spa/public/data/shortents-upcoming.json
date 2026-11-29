@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T15:02:33.032Z",
+ "builtAt": "2026-11-29T15:12:36.511Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -43,6 +43,38 @@
    ]
   },
   {
+   "keyword": "이용철 법무부 장관 임명안 재가",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 임명안 대통령 재가, 석달만에 법무장관 공백 해소",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-11-29T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073869"
+    },
+    {
+     "title": "이 대통령, 이용철 법무부 장관 임명안 재가",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-11-29T15:01:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498440"
+    },
+    {
+     "title": "새 형사사법체계 첫 법무부 장관…총장 인선·공소취소 시험대",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-29T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556583?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "한동훈 제명 무효 소송 제기",
    "sources": [
     "signal.bz"
@@ -73,46 +105,20 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004179062?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "남경필 스토킹 혐의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T13:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남경필 장남, ‘스토킹·폭행 혐의’ 구속",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-29T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888117?sid=102"
-    },
-    {
-     "title": "‘전 연인 스토킹·폭행 혐의’ 남경필 장남 구속",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-29T14:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836316?sid=102"
-    },
-    {
-     "title": "'폭행·스토킹' 주장 엇갈렸지만…남경필 장남 '구속'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T13:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523024?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2048,
-  "matched": 1007,
-  "avgLeadMin": 759,
+  "flagged": 2047,
+  "matched": 1008,
+  "avgLeadMin": 763,
   "recent": [
+   {
+    "keyword": "해외 의약품 밀반입 적발",
+    "hitKeyword": "엔비디아 칩 중국 밀반입",
+    "hitAt": "2026-11-30T00:00:00+09:00",
+    "leadMin": 5035
+   },
    {
     "keyword": "연금",
     "hitKeyword": "국민연금 202조 손실",
@@ -166,12 +172,6 @@
     "hitKeyword": "재혼 황후 K로판 시대",
     "hitAt": "2026-11-29T21:30:00+09:00",
     "leadMin": 3255
-   },
-   {
-    "keyword": "재혼 황후 신민아 김우빈 반응",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 3225
    }
   ]
  }
