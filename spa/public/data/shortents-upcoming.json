@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T00:17:30.175Z",
+ "builtAt": "2026-11-29T00:27:33.554Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "경주 산불",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-11-28T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경주 산불, 진화율 58분 만에 30→80%…주민 23명 대피",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T00:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288749"
+    },
+    {
+     "title": "경주 야산서 한밤중 산불…헬기 13대 투입, 진화율 80%",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447814?sid=102"
+    },
+    {
+     "title": "경주서 산불 발생 헬기 10대 투입…\"접근 금지\"재난안전문자",
+     "press": "busan.com",
+     "publishedAt": "2026-11-29T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409388?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 16,
    "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-11-28T22:48:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-11-28T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 시청률 다소 주춤, 동시간대 1위 유지",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T00:24:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305920"
+    },
     {
      "title": "‘굿파트너2’ 장나라, 이혼 테크 남편 결국 걸려들었다…자회사 역제안...",
      "press": "wikitree.co.kr",
@@ -34,87 +72,82 @@
      "press": "isplus.com",
      "publishedAt": "2026-11-29T00:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003544054"
-    },
-    {
-     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284065"
     }
    ]
   },
   {
-   "keyword": "경주 산불",
+   "keyword": "대치동 아파트 화재",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-11-28T22:54:00.000Z",
+   "articles90": 13,
+   "recent20": 6,
+   "press": 12,
+   "firstArticleAt": "2026-11-28T22:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경주서 산불 발생 헬기 10대 투입…\"접근 금지\"재난안전문자",
-     "press": "busan.com",
-     "publishedAt": "2026-11-29T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409388?sid=102"
+     "title": "대치동 아파트서 불…70대 2명 사망·2명 부상",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654027?sid=102"
     },
     {
-     "title": "경주 양남면 산불 오전 8시 기준 진화율 80%....진화헬기 13대 투입",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000010"
+     "title": "대치동 아파트 1층서 불…70대 부부 숨지고 40대 아들 2명 다쳐",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-29T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002729903?sid=102"
     },
     {
-     "title": "경주 산불 '대응 1단계'… 산세 험해 진화 난항",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-28T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369017?sid=102"
+     "title": "서울 대치동 아파트 1층서 불…70대 부부 숨져",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014351141?sid=102"
     }
    ]
   },
   {
-   "keyword": "1만800대 세계 최대",
+   "keyword": "예산",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-11-28T23:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[현장에서]무인택시 3000원에 타는 중국, 미래차 예산 깎는 한국",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-29T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166001?sid=110"
+    },
+    {
+     "title": "김미연 전남광주특별시의원 “도로·교량 유지관리 예산 급감…안정적...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001887993?sid=102"
+    },
+    {
+     "title": "충남도의회, 복지예산 실효성·편성 적정성 집중 질타",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721865"
+    }
+   ]
+  },
+  {
+   "keyword": "국민 96% 소방재정 지원 확대",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 0,
    "press": 11,
-   "firstArticleAt": "2026-11-28T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대글로비스, 세계 최대 자동차운반선 도입…한 번에 1만800대 운송",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-28T23:44:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088866"
-    },
-    {
-     "title": "자동차 1만800대 싣는 ‘바다 위 주차타워’…세계 최대 글로비스 나비...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-28T23:32:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654175"
-    },
-    {
-     "title": "\"해운은 장비빨\"…현대글로비스 세계 최대 車운반선 타보니 [르포]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416934?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "국민 소방재정 확대 필요",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
    "firstArticleAt": "2026-11-28T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -126,48 +159,80 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003704125?sid=102"
     },
     {
+     "title": "국민 96% “소방재정 국가가 더 부담해야”…경기도 요구에 힘 실렸다",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-29T00:04:00.000Z",
+     "link": "https://www.viva100.com/article/20261129500126"
+    },
+    {
      "title": "경기도 여론조사…국민 10명 중 9명 이상 소방재정 국가 지원 확대 공감",
      "press": "econonews.co.kr",
      "publishedAt": "2026-11-29T00:02:00.000Z",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447876"
-    },
-    {
-     "title": "국민 10명 중 9명 이상, 소방재정 국가 지원 확대 공감...경기도 여론조...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-11-28T23:50:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288162"
     }
    ]
   },
   {
-   "keyword": "대치동 아파트 화재",
+   "keyword": "정수빈 당구선수",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T22:59:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-28T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대치동 아파트서 화재…주민 2명 심정지 등 4명 병원 이송",
+     "title": "\"마음 비웠었는데...\" '미녀스타' 정수빈 시대 활짝, 또 다시 '여제' 김...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T00:24:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004470571"
+    },
+    {
+     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:22:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351154"
+    },
+    {
+     "title": "한국 당구의 미래 이어 여제까지 꺾었다…정수빈, 시즌 2승 우뚝",
      "press": "seoul.co.kr",
-     "publishedAt": "2026-11-29T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704127?sid=102"
+     "publishedAt": "2026-11-29T00:10:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/081/0003704126"
+    }
+   ]
+  },
+  {
+   "keyword": "곽시양 유지애 결혼식 현장 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-28T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무릎 꿇더니…연예인 하객 총출동한 '배우♥가수' 결혼식",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T00:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178702"
     },
     {
-     "title": "서울 대치동 아파트서 화재…주민 2명 심정지 이송",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-29T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980313?sid=102"
-    },
-    {
-     "title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송(종합)",
-     "press": "yna.co.kr",
+     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
+     "press": "sports.donga.com",
      "publishedAt": "2026-11-29T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469225?sid=102"
+     "link": "https://m.entertain.naver.com/article/382/0001307314"
+    },
+    {
+     "title": "곽시양♥유지애 결혼식 현장 공개…‘아츄’ 입장·눈물 축사에 노브레...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-28T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544049"
     }
    ]
   },
@@ -176,10 +241,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-28T22:48:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-28T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,13 +273,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-11-28T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:22:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351154"
+    },
     {
      "title": "'신성' 정수빈, LPBA 결승서 김가영 꺾고 시즌 2승…랭킹 1위 등극",
      "press": "topstarnews.net",
@@ -226,12 +297,38 @@
      "press": "dailysportshankook.co.kr",
      "publishedAt": "2026-11-28T23:52:00.000Z",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436061"
+    }
+   ]
+  },
+  {
+   "keyword": "포스코 임금교섭 타결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-28T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포스코, 5개월 만에 임금협상 최종 타결…기본급 2.6% 인상",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T00:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129091319092"
     },
     {
-     "title": "LPBA 정수빈 시대 활짝…'여제' 김가영 꺾고 시즌 2승째",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-28T23:49:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016469203"
+     "title": "포항시의회, 포스코 노사 임금협상 최종 타결 환영",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261128500039"
+    },
+    {
+     "title": "포항시의회, 포스코 임금협상 타결 환영…지역경제 안정 기대",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-28T23:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827"
     }
    ]
   },
@@ -240,13 +337,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-11-28T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 처분 불복 소송 패소",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-11-29T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001233998?sid=102"
+    },
     {
      "title": "“순찰차 세워두고 족구한다” 112 신고…중징계 불복 경찰관 패소 [세...",
      "press": "biz.heraldcorp.com",
@@ -258,45 +361,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-11-29T00:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003485638?sid=102"
-    },
-    {
-     "title": "순찰하랬더니 족구 35분…정직 불복도 패소",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-28T23:58:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087617"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스: 둠스데이",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T23:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "CJ ONE, '어벤져스: 둠스데이' 연계 문화 혜택…회원 초청 행사 진행",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-11-29T00:02:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328866"
-    },
-    {
-     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-28T23:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006416931"
-    },
-    {
-     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-11-28T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001307303"
     }
    ]
   },
@@ -334,14 +398,47 @@
    ]
   },
   {
-   "keyword": "마약 남경필 또 구속기로",
+   "keyword": "어벤져스: 둠스데이",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-28T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "CJ ONE, '어벤져스: 둠스데이' 연계 문화 혜택…회원 초청 행사 진행",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-11-29T00:02:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328866"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’, 결국 국내서도 아이맥스 상영 불발",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-28T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006416931"
+    },
+    {
+     "title": "‘듄3’ 드니 빌뇌브 감독 “‘둠스데이’와 개봉일 맞대결에 깊은 실망...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-11-28T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307303"
+    }
+   ]
+  },
+  {
+   "keyword": "남경필 아들 폭행·스토킹 혐의",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-28T22:59:00.000Z",
+   "firstArticleAt": "2026-11-28T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -352,89 +449,25 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000654024?sid=102"
     },
     {
+     "title": "'스토킹 혐의' 남경필 장남 다시 구속기로…오늘 심사",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-28T23:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000930912?sid=102"
+    },
+    {
      "title": "남경필 \"마약 중독 아들 살리려 구속 요청\"-그런데 폭행·스토킹",
      "press": "mediafine.co.kr",
      "publishedAt": "2026-11-28T23:42:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96161"
-    },
-    {
-     "title": "남경필 장남, 마약 출소 1년여 만에 또 구속 기로…오늘(29일) 영장심사...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-28T22:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470549"
-    }
-   ]
-  },
-  {
-   "keyword": "서프라이즈 150만원 카페서",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T23:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'서프라이즈' 박재현, 50세에 베트남서 새출발",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-28T23:36:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96159"
-    },
-    {
-     "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-28T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005447798"
-    },
-    {
-     "title": "'서프라이즈' 박재현, 월수입 150만원→반백살에 베트남서 신입 된 근황",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-28T23:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470552"
-    }
-   ]
-  },
-  {
-   "keyword": "1252회 로또 당첨 번호",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-28T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1252회 로또 1등 각 17억씩…자동 7명·수동 8명·반자동 1명",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-11-28T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033740?sid=102"
-    },
-    {
-     "title": "강원 횡성 1곳서 수동 2명 당첨…“동일인이면 35억 로또 ‘대박’’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-28T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568626?sid=101"
-    },
-    {
-     "title": "1252회 로또, 1등 16명 17억씩…대박 판매점은 어디?",
-     "press": "kbsm.net",
-     "publishedAt": "2026-11-28T22:48:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=543700"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2075,
-  "matched": 1024,
-  "avgLeadMin": 694,
+  "flagged": 2076,
+  "matched": 1022,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "LA 규모 5.0 지진",
