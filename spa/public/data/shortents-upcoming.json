@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T13:42:05.646Z",
+ "builtAt": "2026-11-29T13:52:09.544Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -43,67 +43,35 @@
    ]
   },
   {
-   "keyword": "박보검",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T12:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'음주운전' 고경표, 목소리·실루엣만 남았다.. 어차피 주인공은 박보검...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-11-29T13:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410048"
-    },
-    {
-     "title": "'보검매직컬2' 곽동연, 박보검 미용 실력 인증",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T13:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289180"
-    },
-    {
-     "title": "고경표 논란에도 '착한 도파민' 빛났다..박보검x이상이 첫 영업 '성공' ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T13:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646912"
-    }
-   ]
-  },
-  {
    "keyword": "사랑이 온다",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-11-29T12:16:00.000Z",
+   "firstArticleAt": "2026-11-29T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사랑이 온다] “엄마라고 하지 마요” 안희연 가게에서 친모 심이영 끌...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-29T13:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082487"
+    },
+    {
+     "title": "[사랑이 온다] 친모 연락에도 단호한 윤하빈 태도, “저 엄마도 있고 아...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-29T13:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082486"
+    },
     {
      "title": "‘사랑이 온다’ 류승수, “AI도 네가 나 갖고 논 거래” 이별 선언에 진...",
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-11-29T13:05:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001152336"
-    },
-    {
-     "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T12:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152333"
-    },
-    {
-     "title": "하석진x안희연 결혼 임박, 子 윤하빈 지킬 수 있을까(사랑이 온다) [종합...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-11-29T12:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054542"
     }
    ]
   },
@@ -113,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T12:24:00.000Z",
    "exclusive": false,
@@ -174,8 +142,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2051,
-  "matched": 1010,
+  "flagged": 2049,
+  "matched": 1008,
   "avgLeadMin": 757,
   "recent": [
    {
