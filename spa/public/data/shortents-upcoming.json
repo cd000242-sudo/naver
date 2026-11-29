@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T12:31:43.487Z",
+ "builtAt": "2026-11-29T12:41:46.476Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "박보검",
+   "sources": [
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T11:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박보검, 미용실 오픈 첫날부터 진땀..\"돈 벌려면 빨리해야\" [보검매직컬...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490981"
+    },
+    {
+     "title": "'보검 매직컬 시즌2' 박보검, 통영서 첫 파마 도전…첫 손님 주문에 진...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-29T12:28:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631730"
+    },
+    {
+     "title": "'보검 매직컬2' 고경표 흔적 최소화…박보검·이상이 영업 시작 [TV캡처...",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T12:00:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110144475216"
+    }
+   ]
+  },
   {
    "keyword": "경산 식품 가공 공장 불",
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T11:06:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +75,109 @@
    ]
   },
   {
-   "keyword": "박보검",
+   "keyword": "한동훈 제명 무효 소송",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T11:14:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T11:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장] 한동훈 의원, 제명 10개월 만에 법적 대응 공식화...정당민주주의...",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-11-29T12:26:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261129500039"
+    },
+    {
+     "title": "한동훈 \"정치적 해법 기대 어려워 제명 무효 소송 제기\"",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-11-29T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566806"
+    },
+    {
+     "title": "“지금껏 충분히 인내…이제는 행동하겠다”…한동훈, 국힘 제명 10개월...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485797?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "알바니아 반정부 시위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T12:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'보검 매직컬 시즌2' 박보검, 통영서 첫 파마 도전…첫 손님 주문에 진...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T12:28:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631730"
+     "title": "트럼프 사위 연루된 리조트 개발에 반발…알바니아 수만명 “총리 퇴진...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417203?sid=104"
     },
     {
-     "title": "'보검 매직컬2' 고경표 흔적 최소화…박보검·이상이 영업 시작 [TV캡처...",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T12:00:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110144475216"
+     "title": "트럼프 사위 개발사업에 알바니아 반정부 시위…30명 부상",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-29T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122478?sid=104"
     },
     {
-     "title": "[TVis] 박보검, 피 나는 노력 끝 미용사 자격증 최종 합격…“이제 파마...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T11:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544124"
+     "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931110?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 강화 구제역 추가 발생",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T11:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931109?sid=101"
+    },
+    {
+     "title": "강화 소 사육농장 4곳 구제역 발생…올해 전국 20번째",
+     "press": "nongmin.com",
+     "publishedAt": "2026-11-29T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/662/0000109535?sid=101"
+    },
+    {
+     "title": "인천 강화 소 농장서 구제역 추가 확인…올해 20건 발생",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849279?sid=102"
     }
    ]
   },
   {
    "keyword": "사랑이 온다",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-11-29T11:40:00.000Z",
    "exclusive": false,
@@ -143,10 +238,10 @@
   {
    "keyword": "남경필 장남 스토킹 혐의 구속",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T11:24:00.000Z",
    "exclusive": false,
@@ -173,35 +268,34 @@
    ]
   },
   {
-   "keyword": "조국혁신당 1000일 기념식",
+   "keyword": "김종국 웨딩사진 안 찍었다",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-29T11:04:00.000Z",
+   "firstArticleAt": "2026-11-29T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문재인 전 대통령, 혁신당 창당 1000일 축사…\"민주당과 연대·통합에 주...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T11:46:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631727"
+     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T11:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641449"
     },
     {
-     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T11:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129200539267"
+     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447966"
     },
     {
-     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
+     "title": "'9세 연하♥' 김종국, 진짜 결혼한 거 맞나…\"웨딩사진도 안 찍어\" ('런닝...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T11:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786690"
     }
    ]
   }
@@ -209,9 +303,57 @@
  "hitRate": {
   "days": 7,
   "flagged": 2062,
-  "matched": 1010,
-  "avgLeadMin": 759,
+  "matched": 1016,
+  "avgLeadMin": 768,
   "recent": [
+   {
+    "keyword": "우크라이나",
+    "hitKeyword": "우크라이나 위장결혼",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 3949
+   },
+   {
+    "keyword": "김우빈 재혼 황후 팬",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 3255
+   },
+   {
+    "keyword": "재혼 황후 신민아 김우빈 반응",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 3225
+   },
+   {
+    "keyword": "신민아 재혼 황후 이야기",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 2240
+   },
+   {
+    "keyword": "신민아, 재혼 황후 이야기",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 2220
+   },
+   {
+    "keyword": "재혼 황후 53개국 1위 기록",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 501
+   },
+   {
+    "keyword": "재혼 황후 53개국 1위",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 441
+   },
+   {
+    "keyword": "재혼 황후 53개국 1위 흥행",
+    "hitKeyword": "재혼 황후 K로판 시대",
+    "hitAt": "2026-11-29T21:30:00+09:00",
+    "leadMin": 411
+   },
    {
     "keyword": "재혼 황후 신민아 시즌2 기대!",
     "hitKeyword": "보검 매직컬 시즌2",
@@ -223,54 +365,6 @@
     "hitKeyword": "하정우 결혼식 공동사회",
     "hitAt": "2026-11-29T21:00:00+09:00",
     "leadMin": 612
-   },
-   {
-    "keyword": "핵심지 부동산 가격 하락",
-    "hitKeyword": "고가 아파트 가격 하락",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 220
-   },
-   {
-    "keyword": "하정우 차정원 결혼식 사회 주지훈 김남길",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 169
-   },
-   {
-    "keyword": "하정우·차정원 결혼식 사회 주지훈·김남길",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 159
-   },
-   {
-    "keyword": "증안펀드 규모 확충",
-    "hitKeyword": "증안펀드 가동 채비",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 139
-   },
-   {
-    "keyword": "하정우·차정원 결혼식 공동사회",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 109
-   },
-   {
-    "keyword": "하정우 차정원 결혼식 공동 사회",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "차정원 결혼식 공동 사회",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "보검 매직컬 시즌2",
-    "hitKeyword": "보검 매직컬 시즌2",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 39
    }
   ]
  }
