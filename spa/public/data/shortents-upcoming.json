@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T16:02:52.396Z",
+ "builtAt": "2026-11-29T16:12:55.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-11-29T15:02:00.000Z",
    "exclusive": false,
@@ -56,16 +56,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329522"
-    },
-    {
      "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-11-29T15:08:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
+    },
+    {
+     "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-11-29T15:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329522"
     },
     {
      "title": "'사랑이 온다' 하석진, 안희연 청혼 수락에 눈물…윤하빈 \"왕대문자 F예...",
@@ -78,9 +78,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2047,
-  "matched": 1007,
-  "avgLeadMin": 763,
+  "flagged": 2046,
+  "matched": 1006,
+  "avgLeadMin": 764,
   "recent": [
    {
     "keyword": "해외 의약품 밀반입 적발",
