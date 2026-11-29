@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:40:08.268Z",
+  "generatedAt": "2026-11-29T18:42:12.064Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -350,72 +350,6 @@
           "views": 1648,
           "answers": 7,
           "askedAt": "2026.01.10"
-        }
-      ]
-    },
-    {
-      "id": "1ca72ed759662022",
-      "urls": [
-        "https://jjyiu.tistory.com/entry/%EB%8C%80%EC%B6%9C-%EC%97%B0%EC%B2%B4-%EC%8B%9C%EC%9E%91%EB%90%90%EB%8B%A4%EB%A9%B4-%EC%8B%A0%EC%9A%A9%ED%9A%8C%EB%B3%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%B1%84%EB%AC%B4%EC%A1%B0%EC%A0%95-3%EA%B0%80%EC%A7%80-%EC%8B%A0%EC%B2%AD-%EC%9E%90%EA%B2%A9%EA%B3%BC-%EC%A0%88%EC%B0%A8-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://info-247.kr/blog/loan-insurance/quick-debt-adjustment-conditions/",
-        "https://jjyiu.tistory.com/entry/%EB%8C%80%EC%B6%9C-%EC%9D%B4%EC%9E%90-%EC%97%B0%EC%B2%B4-%EC%9C%84%EA%B8%B0%EB%9D%BC%EB%A9%B4-%EC%8B%A0%EC%9A%A9%ED%9A%8C%EB%B3%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%B1%84%EB%AC%B4%EC%A1%B0%EC%A0%95-3%EA%B0%80%EC%A7%80-%EC%A2%85%EB%A5%98%EC%99%80-%EC%8B%A0%EC%B2%AD%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://onsum.kr/entry/%EB%8C%80%EC%B6%9C-%EC%97%B0%EC%B2%B4-%EC%A0%84-%EC%B1%84%EB%AC%B4%EC%A1%B0%EC%A0%95-%EC%8B%A0%EC%B2%AD%EB%B0%A9%EB%B2%95-2026%EF%BD%9C%EC%8B%A0%EC%86%8D%EC%B1%84%EB%AC%B4%EC%A1%B0%EC%A0%95-%EC%A1%B0%EA%B1%B4%C2%B7%ED%95%84%EC%9A%94%EC%84%9C%EB%A5%98%C2%B7%EC%9D%B4%EC%9E%90%EC%9C%A8-%EC%A1%B0%EC%A0%95-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "①검색자는 연체가 시작된 뒤 신용회복위원회 채무조정을 신청할 소득·연체기간 조건을 충족하는지, 개인회생과 뭐가 다른지 헷갈려 검색한다. ②'3가지 종류'나 '신청방법'을 나열한 고수 글들은 지식인에 실제로 올라오는 소득조건별 적용 여부, 채무 추가편입 기준, 채무발생일과 연체시작일 구분까지는 짚지 않는다. ③독자는 연체일수별 조정 종류 비교표와 소득·협약가입 체크리스트, 개인회생과의 차이표로 글을 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "연체 30일 이하=신속채무조정 등 연체일수별 종류 구분표(확인 필요: 신용회복위원회 공식 자료)",
-          "신청 전 협약 가입 금융회사 여부 확인 절차(지식인 답변 사례)",
-          "일용직 등 근로형태별 소득조건 적용 체크리스트(지식인 질문 사례)",
-          "채무 추가편입 가능 여부는 카드사·연체기간별로 다르다는 점(지식인 답변 사례)",
-          "채무발생일과 연체시작일은 다른 개념이라는 구분 설명(지식인 답변 사례)"
-        ],
-        "mustAvoid": [
-          "신용회복위원회 채무조정과 개인회생을 같은 절차처럼 섞어서 서술하는 것",
-          "신청만 하면 무조건 연체가 해소된다는 식으로 결과를 과장하는 것",
-          "특정 금융사·카드사의 협약 가입 여부를 확인 없이 단정적으로 명시하는 것"
-        ],
-        "checkBefore": [
-          "신용회복위원회 공식 홈페이지의 채무조정 종류·연체일수 기준 확인",
-          "신청 대상 금융회사의 협약 가입 여부는 신용회복위원회 상담으로 확인",
-          "소득조건·추가편입 기준의 최신 공지사항 확인"
-        ],
-        "solves": [
-          "연체 전인데 어떤 조정을 신청해야 할지 모름 → 연체일수·상황별 조정 종류 비교표로 바로 판단하게 한다",
-          "일용직 등 소득이 일정치 않아 신청 가능한지 궁금함 → 소득조건 체크리스트로 해당 여부를 확인하게 한다",
-          "채무발생일과 연체시작일을 혼동함 → 두 개념의 차이를 구분해 신청 기준일을 짚어준다"
-        ],
-        "actionTitles": [
-          "신용회복위원회 채무조정 신청 자격, 연체일수로 바로 확인",
-          "신속채무조정 조건과 신청방법부터 소득조건까지 한번에 정리",
-          "신용회복위원회와 개인회생의 차이, 신청방법까지 총정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "신용회복위원회",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60203&docId=495939390&answerNo=11&qb=7Jew7LK0IOyLnOyekeuQkOuLpOuptCDsi6Dsmqntmozrs7XsnITsm5Dtmowg7LGE66y07KGw7KCV",
-          "views": 229,
-          "answers": 14,
-          "askedAt": "2026.11.15"
-        },
-        {
-          "title": "신용회복위원회 추가편입",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40106&docId=495742246&answerNo=5&qb=7Jew7LK0IOyLnOyekeuQkOuLpOuptCDsi6Dsmqntmozrs7XsnITsm5Dtmowg7LGE66y07KGw7KCV",
-          "views": 214,
-          "answers": 9,
-          "askedAt": "2026.10.29"
-        },
-        {
-          "title": "신용회복위원회 소득조건",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=495931299&answerNo=3&qb=7Jew7LK0IOyLnOyekeuQkOuLpOuptCDsi6Dsmqntmozrs7XsnITsm5Dtmowg7LGE66y07KGw7KCV",
-          "views": 155,
-          "answers": 7,
-          "askedAt": "2026.11.12"
         }
       ]
     },
@@ -880,72 +814,6 @@
           "views": 142,
           "answers": 1,
           "askedAt": "2026.10.09"
-        }
-      ]
-    },
-    {
-      "id": "8efca44f6b529de2",
-      "urls": [
-        "https://bongbong200.com/entry/2026-%EC%9E%A0%EC%8B%A4-%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%A7%88%EC%BC%93-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9A%B4%EC%98%81%EC%A0%95%EB%B3%B4%C2%B7%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EB%B0%A9%EB%B2%95%C2%B7%EC%9E%85%EC%9E%A5-%ED%9A%8C%EC%B0%A8%C2%B7%ED%8C%A8%EC%8A%A4%ED%8A%B8%ED%8C%A8%EC%8A%A4-%ED%98%9C%ED%83%9D-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
-        "https://sisachang.tistory.com/3021",
-        "https://sy1s.tistory.com/entry/%EC%9E%A0%EC%8B%A4-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%A7%88%EC%BC%93-2026-%EC%98%88%EC%95%BD-%EB%86%93%EC%B3%A4%EC%9D%84-%EB%95%8C%EB%8F%84-%EC%9E%85%EC%9E%A5-%EA%B0%80%EB%8A%A5%ED%95%A0%EA%B9%8C-%EC%9E%85%EC%9E%A5%EB%A3%8C%C2%B7%EC%9D%BC%EC%A0%95-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "검색자는 네이버 사전예약을 놓쳤을 때 현장에서 입장 가능한지, 패스트패스를 받으려면 얼마를 써야 하는지에서 막힌다. 고수 글들은 예약 방법과 입장 혜택을 따로 다뤄 현장대기 QR 절차와 패스트패스 조건을 한 글에서 연결하지 못했다. 사전예약 시간대·현장대기 방법·패스트패스 조건·운영기간을 한 표로 정리해 예약을 놓친 사람도 끝까지 읽게 한다.",
-        "searchTargets": [
-          "잠실 크리스마스 마켓 사전예약",
-          "잠실 크리스마스 마켓 패스트패스",
-          "잠실 크리스마스 마켓 현장대기",
-          "잠실 크리스마스 마켓 시간"
-        ],
-        "mustInclude": [
-          "운영기간 11월 19일~1월 3일, 매일 11:30~22:00 (확인 필요: 공식 공지로 연도·시간 재확인)",
-          "패스트패스는 마켓 내 3만원 이상 구매 영수증으로 받는 방식 (확인 필요: 정확한 금액·장소 공식 공지)",
-          "사전예약 놓친 경우 현장 입구 QR코드 스캔 후 현장대기 가능",
-          "행사 장소는 롯데월드타워 월드파크 잔디광장 (확인 필요: 공식 위치 안내)"
-        ],
-        "mustAvoid": [
-          "작년 운영정보와 혼동해 날짜·시간을 다르게 적는 서술",
-          "롯데월드(놀이공원)와 롯데월드몰 마켓 행사장을 혼동하는 서술",
-          "패스트패스 조건을 확정된 금액처럼 단정하는 서술"
-        ],
-        "checkBefore": [
-          "롯데월드몰 공식 채널에서 최신 운영기간·시간·장소 확인",
-          "네이버 예약 페이지에서 회차별 사전예약 가능 여부 확인"
-        ],
-        "solves": [
-          "네이버 예약을 놓쳤는데 현장 입장 가능한가 → QR코드 현장대기 절차 정리",
-          "패스트패스는 어떻게 받나 → 구매 영수증 조건 안내",
-          "운영시간과 기간이 언제까지인가 → 전체 일정표 정리"
-        ],
-        "actionTitles": [
-          "잠실 크리스마스 마켓 사전예약 놓쳤을 때 현장대기 방법"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "잠실 크리스마스 마켓 네이버 예약",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=12013211&docId=490906852&answerNo=1&qb=7J6g7Iuk7YGs66as7Iqk66eI7Iqk66eI7LyT",
-          "views": 400,
-          "answers": 2,
-          "askedAt": "2025.12.22"
-        },
-        {
-          "title": "잠실 크리스마스마켓",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130202&docId=495540937&answerNo=4&qb=7J6g7Iuk7YGs66as7Iqk66eI7Iqk66eI7LyT",
-          "views": 305,
-          "answers": 8,
-          "askedAt": "2026.11.09"
-        },
-        {
-          "title": "잠실 롯데월드몰 크리스마스 마켓의 회전목....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=90105&docId=491121541&answerNo=1&qb=7J6g7Iuk7YGs66as7Iqk66eI7Iqk66eI7LyT",
-          "views": 143,
-          "answers": 1,
-          "askedAt": "2026.01.03"
         }
       ]
     },
@@ -2706,74 +2574,6 @@
       ]
     },
     {
-      "id": "faa08034e090bdad",
-      "urls": [
-        "https://vanillahai.com/653",
-        "https://kjw6633.tistory.com/entry/1%C2%B72%EC%84%B8%EB%8C%80-%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98-%ED%95%A0%EC%9D%B8-2026%EF%BD%9C%EC%84%A0%ED%83%9D%ED%98%95-%ED%8A%B9%EC%95%BD-vs-5%EC%84%B8%EB%8C%80-%EC%A0%84%ED%99%98-50-%EB%B9%84%EA%B5%90%C2%B7%EB%8C%80%EC%83%81-%ED%99%95%EC%9D%B8%C2%B7%EC%B2%A0%ED%9A%8C-%EC%A1%B0%EA%B1%B4-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "지식인 질문들은 전환해야 할지보다 '내 특약이 몇 세대인지, 특약만 따로 전환 가능한지, 잘못 전환했을 때 철회가 되는지'에서 막혀 있다. 고수 글들은 50% 할인과 세대별 비교표는 다루지만 특약 종류·보는법·만기 체크 같은 실행 단계는 비워둔다. 이 글은 특약 확인→전환 가능 여부→할인 조건→철회 기한까지 순서대로 짚어 끝까지 읽히게 한다.",
-        "searchTargets": [
-          "실손보험 특약 종류",
-          "실손보험 특약 보는법",
-          "실손보험 특약만기",
-          "실손보험 특약 삭제 방법"
-        ],
-        "mustInclude": [
-          "전환 후 3년간 보험료 50% 할인 적용 조건(확인 필요: 보험사·금감원 공지)",
-          "1·2세대, 선택형 특약, 5세대 전환 비교표(보장범위·보험료·할인기간)",
-          "무심사 전환 시 청약철회권 기간과 되돌리는 방법",
-          "내 실손특약이 몇 세대·어떤 종류인지 보는법(보험사 앱/계약서)",
-          "실손특약만 단독으로 전환 가능한지 여부"
-        ],
-        "mustAvoid": [
-          "특정 보험사 상품을 추천하거나 전환이 무조건 유리하다고 단정",
-          "실손 특약과 종신·건강보험 등 다른 보장성보험 특약을 혼동해서 서술",
-          "전환 시점·할인율을 모든 보험사에 동일하게 적용되는 것처럼 과장"
-        ],
-        "checkBefore": [
-          "금융감독원·해당 보험사 공식 공지에서 50% 할인 적용 대상 세대와 기간 확인",
-          "청약철회 가능 기한(전환 후 며칠 이내)을 보험사 약관으로 확인"
-        ],
-        "solves": [
-          "내 특약이 몇 세대인지 모르겠다 → 특약 보는법으로 확인하는 순서 제공",
-          "특약만 따로 전환하고 싶다 → 단독 전환 가능 여부와 조건 정리",
-          "잘못 전환했는데 되돌리고 싶다 → 철회 기한과 삭제 방법 안내"
-        ],
-        "actionTitles": [
-          "실손보험 특약 보는법｜5세대 전환 전 꼭 확인할 3가지",
-          "실손보험 특약 삭제 방법과 전환 후 철회 조건 총정리",
-          "실손보험 특약만기 체크하고 5세대 전환 여부 결정하기"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "종신보험을 갱신형 건강보험으로 전환했는데....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=300546297&answerNo=6&qb=7Iuk7IaQ67O07ZeYIO2KueyVvSB2cyDsoITtmZgg7LKg7ZqM",
-          "views": 1652,
-          "answers": 7,
-          "askedAt": "2018.05.02"
-        },
-        {
-          "title": "현대해상 실비보험(실손보험) 4세대 5세대",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030203&docId=494331765&answerNo=1&qb=7Iuk7IaQ67O07ZeYIO2KueyVvSB2cyDsoITtmZgg7LKg7ZqM",
-          "views": 817,
-          "answers": 15,
-          "askedAt": "2026.07.16"
-        },
-        {
-          "title": "5세대 실손보험 전환여부 문의",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030203&docId=493469302&answerNo=19&qb=7Iuk7IaQ67O07ZeYIO2KueyVvSB2cyDsoITtmZgg7LKg7ZqM",
-          "views": 604,
-          "answers": 20,
-          "askedAt": "2026.08.20"
-        }
-      ]
-    },
-    {
       "id": "7b45712ff87ded75",
       "urls": [
         "https://insuranceplant.tistory.com/652",
@@ -3311,66 +3111,6 @@
           "views": 138,
           "answers": 1,
           "askedAt": "2026.05.15"
-        }
-      ]
-    },
-    {
-      "id": "34c63cd399b00183",
-      "urls": [
-        "https://life.sano.co.kr/%ec%84%9c%ec%9a%b8-12%ec%9b%94-%ec%a0%84%ec%8b%9c%ed%9a%8c-%ec%9d%bc%ec%a0%95%ea%b3%bc-%ec%98%88%eb%a7%a4-%ea%bf%80%ed%8c%81%ec%9d%84-%ed%95%9c%eb%88%88%ec%97%90-%ed%99%95%ec%9d%b8%ed%95%98%ec%84%b8/",
-        "https://insight3429.tistory.com/entry/2026-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%99%84%EC%A0%84%EC%A0%95%EB%A6%AC-%EC%84%9C%EC%9A%B8%C2%B7%EC%A0%84%EA%B5%AD-%EB%A7%88%EC%BC%93-BEST-15-%EC%9C%A0%EB%9F%BD-%EB%A7%88%EC%BC%93-TOP-7%EF%BD%9C%EC%9D%BC%EC%A0%95%C2%B7%EC%9C%84%EC%B9%98%C2%B7%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5-%ED%95%9C%EB%88%88%EC%97%90",
-        "https://queenohora.tistory.com/874"
-      ],
-      "guide": {
-        "direction": "지식인 질문들을 보면 연말에 '가족들이랑 가볼만한 축제'나 '크리스마스 마켓'을 찾는 수요는 크지만, '전시회' 자체를 묻는 질문은 거의 없어 검색자가 마켓·트리와 전시회 사이에서 뭘 찾는지조차 헷갈려한다. 고수 블로그들도 대부분 크리스마스 마켓·트리 명소로 방향을 틀어, 정작 '전시회' 일정과 예매 정보를 한곳에 모은 글은 비어 있다. 이 글은 서울 12월 전시회명·장소·기간·예매처·할인 정보를 표로 정리해 마켓과 헷갈리지 않게 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "서울 12월 주요 전시회명·장소·기간 정리표(확인 필요: 각 전시 공식 홈페이지·티켓 플랫폼)",
-          "예매처별(인터파크 등) 할인·얼리버드 정보(확인 필요: 각 예매처 공지)",
-          "전시별 무료입장 여부·운영시간·휴무일(확인 필요: 전시 주최 공지)",
-          "크리스마스 마켓과 구분되는 '전시회'만의 리스트임을 명시"
-        ],
-        "mustAvoid": [
-          "크리스마스 마켓·트리 명소와 전시회를 섞어 혼동을 주는 서술"
-        ],
-        "checkBefore": [
-          "각 전시회 공식 홈페이지·예매 플랫폼에서 12월 운영 기간과 휴무일 확인",
-          "무료입장·할인 정보는 주최 측 공식 공지로 최신 여부 확인"
-        ],
-        "solves": [
-          "12월에 서울에서 뭘 볼지 모름 → 전시회 일정·장소를 한 번에 정리한 표 제공",
-          "예매를 어떻게 싸게 하는지 모름 → 예매처별 할인·얼리버드 정보 안내",
-          "마켓·트리 말고 전시회 정보가 없음 → 전시회만 따로 모은 리스트 제공"
-        ],
-        "actionTitles": [
-          "서울 12월 전시회 일정 한눈에 확인하고 예매까지 모으기",
-          "서울 12월 가볼만한 전시회 리스트와 예매 방법 총정리"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "시사, 정치 관련 공부를 하고 싶은 학생인데, ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61301&docId=294012934&answerNo=2&qb=7YGs66as7Iqk66eI7IqkIOyZhOyghOygleumrCDshJzsmrgg7KCE6rWtIOuniOy8kw==",
-          "views": 73680,
-          "answers": 10,
-          "askedAt": "2018.02.03"
-        },
-        {
-          "title": "브라질의 유명한 관광지...(내공 겁니다.)",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=90202&docId=73859283&answerNo=5&qb=7YGs66as7Iqk66eI7IqkIOyZhOyghOygleumrCDshJzsmrgg7KCE6rWtIOuniOy8kw==",
-          "views": 58356,
-          "answers": 8,
-          "askedAt": "2008.03.17"
-        },
-        {
-          "title": "브라질의 정보",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=90202&docId=74750406&answerNo=3&qb=7YGs66as7Iqk66eI7IqkIOyZhOyghOygleumrCDshJzsmrgg7KCE6rWtIOuniOy8kw==",
-          "views": 22107,
-          "answers": 3,
-          "askedAt": "2007.11.22"
         }
       ]
     },
@@ -3922,58 +3662,6 @@
           "views": 88277,
           "answers": 11,
           "askedAt": "2008.03.02"
-        }
-      ]
-    },
-    {
-      "id": "85184d6e4e0101b2",
-      "urls": [
-        "https://www.uptoinfo.com/feeds/4600796317349335438/comments/default",
-        "https://jseolbl.tistory.com/70"
-      ],
-      "guide": {
-        "direction": "지식인에는 라텍스·메모리폼 침대나 패밀리침대 위에 깔 '딱딱한' 전기매트를 찾는 질문이 반복되지만, 분리난방 여부와 전자파 걱정을 함께 묻는다. 고수 블로그는 TOP5 상품 비교만 하고 침대 종류별 사이즈·고정 방법·소재별 주의점은 다루지 않는다. 이 글은 싱글·패밀리·라텍스·메모리폼 침대별 적합 사이즈표와 분리난방 유무, 고정법, 전기세 계산까지 한 번에 정리해 선택을 끝낸다.",
-        "searchTargets": [
-          "침대 전기장판 고정",
-          "라텍스침대 전기장판",
-          "패밀리침대 전기장판",
-          "메모리폼 침대 전기장판"
-        ],
-        "mustInclude": [
-          "침대 종류별(싱글/패밀리/야전침대) 적합 전기장판 사이즈 표",
-          "라텍스·메모리폼 침대에 전기장판 사용 시 열 축적 주의사항(확인 필요: 제조사 공식 안내)",
-          "분리난방 기능 유무 비교(제품별 확인 필요: 공식몰)",
-          "침대 위 전기장판 밀림 방지 고정 방법",
-          "하루 사용 시간 기준 전기세 계산 예시(확인 필요: 한전 요금표)"
-        ],
-        "mustAvoid": [
-          "라텍스·메모리폼 매트리스에 전기장판을 직접 깔아도 안전하다고 단정하는 서술(화재·변형 위험 축소)",
-          "전기요·온수매트 등 다른 침구 제품과 혼동해서 소개"
-        ],
-        "checkBefore": [
-          "라텍스·메모리폼 침대 제조사의 전기장판 사용 경고 여부(제조사 공식 안내)",
-          "제품별 분리난방 기능 유무(제조사 공식몰 상세페이지)"
-        ],
-        "solves": [
-          "침대 위에 깔 딱딱한 전기매트 추천받고 싶어요 → 침대 종류별 사이즈 추천표로 해결",
-          "라텍스/메모리폼 침대에 전기장판 깔아도 되나요 → 소재별 주의사항과 분리난방 여부 정리",
-          "침대 전기장판이 자꾸 밀려요 → 고정 방법 비교로 해결"
-        ],
-        "actionTitles": [
-          "라텍스침대 전기장판, 분리난방 되는 제품 확인하는 법",
-          "침대 전기장판 고정, 밀림 없이 설치하는 방법 정리"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "침대위에 쓸 딱딱한 전기매트 추천받습니다[1....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50802&docId=406654788&answerNo=6&qb=7Lmo64yAIOyghOq4sOyepe2MkCB0b3Ag7IKs7J207KaIIOu2hOumrOuCnOuwqQ==",
-          "views": 2034,
-          "answers": 21,
-          "askedAt": "2021.12.14"
         }
       ]
     },
