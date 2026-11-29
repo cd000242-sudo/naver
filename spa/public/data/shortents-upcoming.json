@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T13:01:53.015Z",
+ "builtAt": "2026-11-29T13:11:56.016Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "한동훈 제명 무효 소송",
@@ -19,10 +19,16 @@
    "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-11-29T11:36:00.000Z",
+   "firstArticleAt": "2026-11-29T11:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "민주 '계파 충돌'·국힘 '한동훈 징계'...여야 내홍 계속",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T13:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439743?sid=100"
+    },
     {
      "title": "한동훈 \"제명 결의 무효 확인 소송·가처분 신청\"",
      "press": "ulsanpress.net",
@@ -34,12 +40,6 @@
      "press": "news2day.co.kr",
      "publishedAt": "2026-11-29T12:26:00.000Z",
      "link": "https://www.news2day.co.kr/article/20261129500039"
-    },
-    {
-     "title": "한동훈 \"정치적 해법 기대 어려워 제명 무효 소송 제기\"",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-11-29T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566806"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T11:32:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -72,39 +72,6 @@
      "press": "stoo.com",
      "publishedAt": "2026-11-29T12:00:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110144475216"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T12:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152333"
-    },
-    {
-     "title": "하석진x안희연 결혼 임박, 子 윤하빈 지킬 수 있을까(사랑이 온다) [종합...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-11-29T12:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054542"
-    },
-    {
-     "title": "'사랑이 온다' 막장 시작... 하석진X안희연 웨딩, 그런데 하석진 母 진경...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-29T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494375"
     }
    ]
   },
@@ -141,66 +108,35 @@
    ]
   },
   {
-   "keyword": "증안펀드 10조 납입 결정",
+   "keyword": "사랑이 온다",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T11:34:00.000Z",
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5대 금융지주·산업은행 등 10.7조 증안펀드 납입 추진",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-11-29T12:20:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065615234089822"
+     "title": "‘사랑이 온다’ 류승수, “AI도 네가 나 갖고 논 거래” 이별 선언에 진...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T13:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152336"
     },
     {
-     "title": "금융권, 10조원대 증안펀드 납입에 뜻 모아…발동 요건도 재논의",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417201?sid=101"
+     "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-11-29T12:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152333"
     },
     {
-     "title": "개미 다 죽겠다는데 \"증안펀드 일주일째 논의만\"…머리 맞댄 금융권 '초...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-29T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274363?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 강화 구제역 추가 발생",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T11:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931109?sid=101"
-    },
-    {
-     "title": "강화 소 사육농장 4곳 구제역 발생…올해 전국 20번째",
-     "press": "nongmin.com",
-     "publishedAt": "2026-11-29T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/662/0000109535?sid=101"
-    },
-    {
-     "title": "인천 강화 소 농장서 구제역 추가 확인…올해 20건 발생",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849279?sid=102"
+     "title": "하석진x안희연 결혼 임박, 子 윤하빈 지킬 수 있을까(사랑이 온다) [종합...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-11-29T12:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054542"
     }
    ]
   },
@@ -235,14 +171,70 @@
      "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
     }
    ]
+  },
+  {
+   "keyword": "인천 강화 구제역 추가 발생",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T11:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931109?sid=101"
+    },
+    {
+     "title": "강화 소 사육농장 4곳 구제역 발생…올해 전국 20번째",
+     "press": "nongmin.com",
+     "publishedAt": "2026-11-29T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/662/0000109535?sid=101"
+    },
+    {
+     "title": "인천 강화 소 농장서 구제역 추가 확인…올해 20건 발생",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849279?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2058,
+  "flagged": 2054,
   "matched": 1014,
-  "avgLeadMin": 770,
+  "avgLeadMin": 763,
   "recent": [
+   {
+    "keyword": "사고",
+    "hitKeyword": "택시 보행자 충돌 사고",
+    "hitAt": "2026-11-29T22:00:00+09:00",
+    "leadMin": 1768
+   },
+   {
+    "keyword": "인천 어선 충돌 사고 발생",
+    "hitKeyword": "택시 보행자 충돌 사고",
+    "hitAt": "2026-11-29T22:00:00+09:00",
+    "leadMin": 622
+   },
+   {
+    "keyword": "인천 어선 충돌 사고",
+    "hitKeyword": "택시 보행자 충돌 사고",
+    "hitAt": "2026-11-29T22:00:00+09:00",
+    "leadMin": 612
+   },
+   {
+    "keyword": "보행자 친 택시와 차량 충돌",
+    "hitKeyword": "택시 보행자 충돌 사고",
+    "hitAt": "2026-11-29T22:00:00+09:00",
+    "leadMin": 511
+   },
    {
     "keyword": "우크라이나",
     "hitKeyword": "우크라이나 위장결혼",
@@ -278,30 +270,6 @@
     "hitKeyword": "재혼 황후 K로판 시대",
     "hitAt": "2026-11-29T21:30:00+09:00",
     "leadMin": 501
-   },
-   {
-    "keyword": "재혼 황후 53개국 1위",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 441
-   },
-   {
-    "keyword": "재혼 황후 53개국 1위 흥행",
-    "hitKeyword": "재혼 황후 K로판 시대",
-    "hitAt": "2026-11-29T21:30:00+09:00",
-    "leadMin": 411
-   },
-   {
-    "keyword": "재혼 황후 신민아 시즌2 기대!",
-    "hitKeyword": "보검 매직컬 시즌2",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 3135
-   },
-   {
-    "keyword": "성시경 안정환 결혼식 축가",
-    "hitKeyword": "하정우 결혼식 공동사회",
-    "hitAt": "2026-11-29T21:00:00+09:00",
-    "leadMin": 612
    }
   ]
  }
