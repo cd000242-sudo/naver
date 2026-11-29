@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T05:19:07.927Z",
+ "builtAt": "2026-11-29T05:29:11.398Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "정부, 고 명진스님 무궁화장 추서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-11-29T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“한국 불교 신뢰 높여” 정부, 고 명진스님에 무궁화장",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-29T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836265?sid=103"
+    },
+    {
+     "title": "故명진스님 무궁화장 추서…“평등과 자비 실천”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770394?sid=103"
+    },
+    {
+     "title": "고 명진 스님에 국민훈장 무궁화장 추서…“한국 불교 신뢰 높여”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834436?sid=103"
+    }
+   ]
+  },
   {
    "keyword": "진옥동 회장 대통령표창 수상",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-11-29T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "진옥동 신한금융 회장, 사회연대경제 발전에 대통령표창 수상",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-11-29T05:20:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134385"
+    },
     {
      "title": "'3억 기부' 진옥동 신한금융 회장, 대통령 표창 받았다",
      "press": "mbnmoney.mbn.co.kr",
@@ -33,12 +71,6 @@
      "press": "news.bbsi.co.kr",
      "publishedAt": "2026-11-29T04:58:00.000Z",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121674"
-    },
-    {
-     "title": "신한금융 진옥동 회장, 사회연대경제 발전 유공 대통령표창…지역 상생...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-11-29T04:56:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202611291334037254be44c0aacd_30"
     }
    ]
   },
@@ -47,11 +79,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T03:58:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T04:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T03:55:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "혁신당, 조희대 탄핵 사유 4가지 제시…\"12월 3일 의결하자\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000522980?sid=100"
+    },
     {
      "title": "내홍 시달리는 여야…'조희대 탄핵' 설전 계속",
      "press": "yonhapnewstv.co.kr",
@@ -97,12 +135,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-11-29T05:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001538743?sid=100"
-    },
-    {
-     "title": "조국혁신당 \"조희대 탄핵소추안 12월 2일 보고·3일 표결하자!\"",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-11-29T04:52:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=456751"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T03:52:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -131,10 +163,10 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950081.html"
     },
     {
-     "title": "반도체 호황 '초과 부가가치' 576조원…가계 몫은 7%",
-     "press": "kihoilbo.co.kr",
+     "title": "반도체 호황 ‘열매’ 7%만 가계로…그마저도 IT업종 성과급에 쏠려",
+     "press": "hani.co.kr",
      "publishedAt": "2026-11-29T04:10:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042467"
+     "link": "https://n.news.naver.com/mnews/article/028/0002834427?sid=101"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-29T04:24:00.000Z",
    "exclusive": false,
@@ -175,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T03:50:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T04:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울시 주거비 지원받은 출산가구 94% \"부담 줄었다\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611195?sid=102"
+    },
     {
      "title": "서울시, 주거비 지원 효과…무주택 출산가구 '부담 완화'",
      "press": "asiatime.co.kr",
@@ -193,76 +231,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-11-29T04:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005447880?sid=102"
-    },
-    {
-     "title": "서울시, 무주택 출산가구 주거비 지원…설문조사서 93% \"주거비 부담 덜...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160639?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "거짓말의 로맨스 100일",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T04:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'100일의 거짓말' 김유정부터 박진영까지, 경성역에서 펼칠 마지막 작전",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T04:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009316007"
-    },
-    {
-     "title": "[오늘종영] '100일의 거짓말' 결말 뭐길래 \"연기 폭발하는 장관, 감동의...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-11-29T04:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2031585"
-    },
-    {
-     "title": "‘100일의 거짓말’ 최종회 결말 비극일까? 격돌하고 폭발한다 “감동의...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-29T04:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192275"
-    }
-   ]
-  },
-  {
-   "keyword": "la 지진",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T04:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-29T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687277?sid=104"
-    },
-    {
-     "title": "美 LA 인근 해상서 규모 5.0 지진…착륙 항공기 재이륙 소동",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004178977?sid=104"
-    },
-    {
-     "title": "[영상] \"착륙 중단, 다시 올라가라\"…LA 앞바다 규모 5.0 지진에 항공기...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654067?sid=104"
     }
    ]
   },
@@ -272,7 +240,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T04:21:00.000Z",
    "exclusive": false,
@@ -336,23 +304,23 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-11-29T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "충남 당진 생활개선연합회, 단체 부문 충청남도지사 표창 수상",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-11-29T05:26:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114125"
+    },
+    {
      "title": "충남교육청-충청남도-14개 교육지원청-15개 지자체, 업무협약으로 충남...",
      "press": "ccdn.co.kr",
      "publishedAt": "2026-11-29T05:06:00.000Z",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114074"
-    },
-    {
-     "title": "충남 당진 생활개선연합회, 단체 부문 충청남도지사 표창 수상",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-11-29T05:06:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114081"
     },
     {
      "title": "[동정] 조철기 충남도의회 의장 30일 제46회 충청남도 4-H대상 시상식 참...",
@@ -363,11 +331,11 @@
    ]
   },
   {
-   "keyword": "밀리터리 플래툰 컨벤션",
+   "keyword": "플래툰 컨벤션",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 12,
    "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-11-29T04:04:00.000Z",
@@ -375,30 +343,30 @@
    "capped": false,
    "samples": [
     {
-     "title": "'밀리터리 덕후 다 모여라' 플래툰 컨벤션",
+     "title": "밀리터리 전문 전시 제38회 플래툰 컨벤션",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315964?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315960?sid=102"
     },
     {
-     "title": "밀리터리 복장 입고 총기류 살펴보는 관람객들",
+     "title": "밀리터리 축제, 제38회 플래툰 컨벤션",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315958?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315956?sid=102"
     },
     {
-     "title": "밀리터리 덕후들의 축제 플래툰 컨벤션",
+     "title": "제38회 플래툰 컨벤션",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009315959?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009315961?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2078,
-  "matched": 1030,
+  "flagged": 2077,
+  "matched": 1028,
   "avgLeadMin": 760,
   "recent": [
    {
