@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T11:11:17.454Z",
+ "builtAt": "2026-11-29T11:21:21.264Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "이재명 집값 하락 대책",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T09:45:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-11-29T09:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,78 @@
    ]
   },
   {
+   "keyword": "철도노조 준법투쟁 지연",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T09:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도노조 준법투쟁 12월4일까지…월요일 출근길도 차질 우려",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-29T11:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611290045"
+    },
+    {
+     "title": "철도노조 준법투쟁 나흘째⋯수도권 광역전철 157대 지연",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T11:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654382"
+    },
+    {
+     "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-29T10:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김종국 웨딩사진 유재석 의심",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T10:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김종국, ♥9세연하 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T11:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129018"
+    },
+    {
+     "title": "“결혼 진짜 한 거 맞지?”…김종국, 웨딩사진 미촬영에 쏟아진 의심",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284171"
+    },
+    {
+     "title": "'런닝맨' 김종국, 유령신부설 또…\"웨딩사진도 안 찍었다\" [TV캡처]",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T10:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110143977984"
+    }
+   ]
+  },
+  {
    "keyword": "조작기소 특검 임명 시사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T09:45:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-29T10:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,113 +139,55 @@
    ]
   },
   {
-   "keyword": "철도노조 준법투쟁 지연",
+   "keyword": "보검 매직컬 시즌2",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T09:59:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "철도노조 준법투쟁 나흘째…수도권 광역전철 157대 지연",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-29T11:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654382"
+     "title": "\"고경표 지우느라 제작진 피땀 흘렸네\"…'보검 매직컬2' 첫방송, 통편집...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-29T11:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494371"
     },
     {
-     "title": "[속보] 철도노조 준법 투쟁 나흘째⋯\"전철 157대 20분 이상 지연\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-11-29T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079386?sid=102"
+     "title": "‘보검 매직컬2’ 밥은 3명분인데 화면엔 2명…고경표 분량 최소화 [셀...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-11-29T11:14:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1795950777531728010"
     },
     {
-     "title": "철도노조 준법투쟁 나흘째…광역전철 157대 20분 이상 지연",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T10:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931088?sid=101"
+     "title": "박보검, 군대 가는 곽동연 위해 가위 들었다…\"시즌1 마지막 손님이자 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T11:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085228"
     }
    ]
   },
   {
-   "keyword": "BNK 삼성생명 3위 도약",
+   "keyword": "하정우 결혼식 사회 김남길·주지훈",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T09:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'5명 두 자릿수 득점' BNK, 리그 3위 도약",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T10:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/052/0002439719"
-    },
-    {
-     "title": "부산 BNK, 주전 고른 득점력 앞세워 승리…바네사 20점 맹활약",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T10:06:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/658/0000162553"
-    },
-    {
-     "title": "[AI상보] '5명 두 자릿수 득점' BNK, 삼성생명 꺾고 3위 도약",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T09:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000145"
-    }
-   ]
-  },
-  {
-   "keyword": "조국혁신당 1000일 기념식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T09:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T11:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129200539267"
-    },
-    {
-     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
-    },
-    {
-     "title": "[포토] '조국혁신당 창당 1000일 기념식' 참석한 최인호·조국",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T11:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129200226253"
-    }
-   ]
-  },
-  {
-   "keyword": "차정원 결혼식 공동 사회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
    "firstArticleAt": "2026-11-29T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"옆에 분 주무심\" 김남길 '8시간' 공연 어땠나..피해자 속출에도 \"진심 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T11:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646887"
+    },
     {
      "title": "김남길, '개비에슈 논란' 주지훈과 하정우 결혼 공동사회 \"길게 하지 말...",
      "press": "spotvnews.co.kr",
@@ -193,21 +199,47 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-11-29T10:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003490966"
+    }
+   ]
+  },
+  {
+   "keyword": "남경필 아들 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T09:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439726?sid=102"
     },
     {
-     "title": "하정우♥차정원 결혼식, 김남길·주지훈 공동 사회…“FM대로 진행”",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T10:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544115"
+     "title": "'스토킹 혐의' 남경필 아들 구속...\"증거 인멸 우려\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439715?sid=102"
+    },
+    {
+     "title": "스토킹 등 혐의 남경필 장남 구속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303351?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2067,
-  "matched": 1012,
-  "avgLeadMin": 772,
+  "flagged": 2070,
+  "matched": 1011,
+  "avgLeadMin": 773,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
