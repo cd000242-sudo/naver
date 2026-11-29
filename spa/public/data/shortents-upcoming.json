@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:10:56.518Z",
+ "builtAt": "2026-11-29T10:21:01.437Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "출입기자단과 이재명 대통령",
@@ -16,29 +16,61 @@
     "signal.bz"
    ],
    "articles90": 72,
-   "recent20": 22,
-   "press": 43,
-   "firstArticleAt": "2026-11-29T09:08:00.000Z",
+   "recent20": 20,
+   "press": 42,
+   "firstArticleAt": "2026-11-29T09:17:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李대통령, 초광역특구 노동규제 완화 신중…\"52시간 특례, 기업도 실익...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-29T10:10:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447109"
+     "title": "李 대통령, 조작기소 특검 직접 임명 시사…“권한 행사하고 책임져야”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T10:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134290?sid=100"
     },
     {
-     "title": "이 대통령 “핵심지 부동산 황당할 정도로 떨어져”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-29T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369076?sid=100"
+     "title": "李대통령 \"김용범 자본시장개혁위원장에 전권…직접 만나볼까 한다\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T10:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129191506203"
     },
     {
-     "title": "李대통령 \"책임지고 권한 행사가 정상\"…조작기소 특검 직접 임명 시사",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T10:08:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261129000150"
+     "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-11-29T10:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240002"
+    }
+   ]
+  },
+  {
+   "keyword": "스토킹 혐의 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-11-29T09:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경필 장남, 전 연인 스토킹·폭행 혐의로 구속",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005447961?sid=102"
+    },
+    {
+     "title": "스토킹 등 혐의 남경필 장남 구속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303351?sid=102"
+    },
+    {
+     "title": "'전 연인 폭행·스토킹' 남경필 전 경기지사 아들 구속",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-11-29T10:04:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545368"
     }
    ]
   },
@@ -47,30 +79,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 29,
+   "articles90": 28,
    "recent20": 5,
    "press": 23,
-   "firstArticleAt": "2026-11-29T08:43:00.000Z",
+   "firstArticleAt": "2026-11-29T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 시진핑 만나면 트럼프에 무슨 메시지…핵 문제 쟁점",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-29T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014351943?sid=104"
+     "title": "\"김정은·시진핑 12월 초 정상회담 검토\" 日 보도 이어져…김정은 방중...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T10:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042986?sid=104"
     },
     {
-     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931087?sid=100"
+     "title": "李대통령 \"김정은 방중 가능성 있지만 미확정...양쪽 모두 대비\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-11-29T10:16:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567369"
     },
     {
-     "title": "김정은 15개월 만의 '베이징행' 가능성…北 대사관 이달 초 공사 정황",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654113?sid=100"
+     "title": "압록강철교에 가림막… 김정은 ‘방중 열차’ 출발 신호",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-29T10:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888107?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "BNK, 삼성생명 3위!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-11-29T09:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 BNK, 주전 고른 득점력 앞세워 승리…바네사 20점 맹활약",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-29T10:06:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/658/0000162553"
+    },
+    {
+     "title": "[BK 플레이어] 필리핀 ‘1호’ 아시아쿼터 BNK 바네사의 목표",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-11-29T10:03:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089649"
+    },
+    {
+     "title": "여자농구 김소니아 ‘마스크 투혼’…BNK 승부욕 깨어났다",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T10:00:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/028/0002834494"
     }
    ]
   },
@@ -79,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-11-29T09:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스더] 제명 10개월 만에 '사법적 복당' 선택 배경은?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654118?sid=100"
+    },
     {
      "title": "'법적 대응' 나선 한동훈 \"무효 소송 내겠다\"…당권파 \"재징계 입장 변...",
      "press": "news.tvchosun.com",
@@ -97,12 +167,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-11-29T10:00:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453054"
-    },
-    {
-     "title": "한동훈 “가처분 신청” vs 국힘 당권파 “인용해도 재징계”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-29T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369064?sid=100"
     }
    ]
   },
@@ -111,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T08:44:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-11-29T10:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240002"
+    },
     {
      "title": "이 대통령 “핵심지 부동산 하락 놀라워”",
      "press": "news.kbs.co.kr",
@@ -129,12 +199,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-11-29T09:54:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631721"
-    },
-    {
-     "title": "이 대통령 \"핵심지 부동산 놀랄정도 떨어져...전월세 장기적 안정\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439700?sid=100"
     }
    ]
   },
@@ -143,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-11-29T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'차정원♥' 하정우, 결혼식 걱정..공동 사회 김남길·주지훈에 \"父 친구...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T10:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490966"
+    },
     {
      "title": "하정우♥차정원 결혼식, 김남길·주지훈 공동 사회…“FM대로 진행”",
      "press": "isplus.com",
@@ -161,19 +231,45 @@
      "press": "stoo.com",
      "publishedAt": "2026-11-29T09:20:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110143585556"
+    }
+   ]
+  },
+  {
+   "keyword": "카리나, 이모로 조카 너무 예뻐",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T09:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에스파 카리나, 이모 됐다…\"조카 너무 예뻐, 콩깍지 아냐\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T09:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009316424"
     },
     {
-     "title": "김남길, 하정우♥차정원 결혼식 스포…\"주지훈과 공동 사회, 개비에슈 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T09:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085217"
+     "title": "에스파 카리나, 이모 됐다…“조카 예뻐 죽겠어”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T09:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005770595"
+    },
+    {
+     "title": "에스파 카리나, 친언니 출산으로 이모 됐다",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T09:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288963"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2074,
+  "flagged": 2077,
   "matched": 1020,
   "avgLeadMin": 779,
   "recent": [
