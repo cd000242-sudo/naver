@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T19:33:50.537Z",
+ "builtAt": "2026-11-29T19:43:53.601Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,13 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
- "candidates": [
-  {
-   "keyword": "스위스 무기수출 규제 완화",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T18:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스위스 무기수출 규제완화 국민투표 가결",
-     "press": "voakorea.com",
-     "publishedAt": "2026-11-29T18:41:00.000Z",
-     "link": "https://www.voakorea.com/a/8229188.html"
-    },
-    {
-     "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T18:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303442?sid=104"
-    },
-    {
-     "title": "중립국 스위스 무기수출 규제 완화‥국민투표 통과",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T18:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538806?sid=104"
-    }
-   ]
-  }
- ],
+ "measured": 26,
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 2047,
-  "matched": 1005,
-  "avgLeadMin": 764,
+  "flagged": 2046,
+  "matched": 1004,
+  "avgLeadMin": 763,
   "recent": [
    {
     "keyword": "해외 의약품 밀반입 적발",
