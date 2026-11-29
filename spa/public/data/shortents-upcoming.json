@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T01:27:53.114Z",
+ "builtAt": "2026-11-29T01:37:56.334Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "마약범죄 전면전 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 30일 ‘마약범죄 전면전 전략회의 주재…현 정부 처음",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003568638?sid=100"
-    },
-    {
-     "title": "李대통령, 내일 '마약범죄 전면전 범정부 전략회의' 주재",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-29T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016469274?sid=100"
-    },
-    {
-     "title": "이 대통령, 내일 마약범죄 전면전 범정부 전략회의 주재",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000930967?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "예산",
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 7,
-   "press": 16,
-   "firstArticleAt": "2026-11-29T00:18:00.000Z",
+   "articles90": 24,
+   "recent20": 12,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T00:48:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "대구시, 장애인 복지예산 6300억 원으로 확대…돌봄 지원 강화",
-     "press": "tk.newdaily.co.kr",
-     "publishedAt": "2026-11-29T01:26:00.000Z",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/11/29/2026112950032.html"
+     "title": "제천시, 2028년 정부예산 5427억 원 확보 목표",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-11-29T01:36:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196101"
     },
     {
-     "title": "예산안 처리 D-3, 미래대응기금 놓고 여야 대치…與 단독 처리 가능성도",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T01:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731423"
+     "title": "인천시의원 예산안 심사 앞서 소방공무원에게 ‘놈’ 발언…소방노조 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834413?sid=102"
     },
     {
-     "title": "법정 시한 D-3…민주당, 1일 의원총회 열고 내년도 예산안 보고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006416987?sid=100"
+     "title": "홍천군의회, 내달 1~14일 제376회 임시회…2027년도 예산안 심사",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-29T01:34:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088924"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 선박 충돌",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 7,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T00:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명구조\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-29T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016469298?sid=100"
+    },
+    {
+     "title": "행안장관 “인천 예인선·어선 충돌 사고, 인명구조 총력 대응” 긴급 ...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485645?sid=102"
+    },
+    {
+     "title": "인천 대초지도 인근 해상 예인선-어선 충돌, 긴급 구조나서",
+     "press": "incheonin.com",
+     "publishedAt": "2026-11-29T01:32:00.000Z",
+     "link": "http://www.incheonin.com/news/articleView.html?idxno=122655"
     }
    ]
   },
@@ -80,40 +80,73 @@
     "google"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 5,
    "press": 11,
-   "firstArticleAt": "2026-11-29T00:26:00.000Z",
+   "firstArticleAt": "2026-11-29T00:34:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "'여배우는 다르네' 김혜윤 여행 가방 속 귀마개, 가격 보니 입이 떡 [RE:...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-11-29T01:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001409980"
+    },
+    {
+     "title": "만석인 지하철에 비어 있던 임산부석... 쌍둥이 임신한 배우 박하나가 ...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-11-29T01:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/583991"
+    },
     {
      "title": "[법정24] SK그룹 경영권도 흔들릴까…영풍제지 창업주 '35세 연하 배우자...",
      "press": "cfnews.kr",
      "publishedAt": "2026-11-29T01:22:00.000Z",
      "link": "https://www.cfnews.kr/news/article.html?no=113803"
-    },
-    {
-     "title": "배우 셋이 그린 마을 하나…양손프로젝트가 다시 읽은 입센 [헬로스테이...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160583?sid=103"
-    },
-    {
-     "title": "【부고】조유행 전 하동군수 배우자상",
-     "press": "viva100.com",
-     "publishedAt": "2026-11-29T01:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261129500246"
     }
    ]
   },
   {
-   "keyword": "1만800대 세계 최대",
+   "keyword": "젠슨 황 의회 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-11-29T00:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[마켓 ING]낙폭 만회 코스피, 젠슨황 청문회 주목",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849170?sid=101"
+    },
+    {
+     "title": "젠슨 황, 이번주 美의회 나선다…트럼프도 '정치적 시험대'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006416989?sid=104"
+    },
+    {
+     "title": "돌아온 젠슨 황, 이번엔 美 의회 시험대…엔비디아 위기 지속",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-11-29T01:08:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261129500020"
+    }
+   ]
+  },
+  {
+   "keyword": "현대글로비스 세계 최대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-11-29T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -141,12 +174,13 @@
   {
    "keyword": "공매도",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T00:00:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,70 +201,6 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-11-29T00:48:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/326804/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "순찰",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-28T23:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 불복 소송서 ‘패소’",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-11-29T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134198?sid=102"
-    },
-    {
-     "title": "양산시 소주동지역치안협의회, 야간 합동순찰",
-     "press": "idomin.com",
-     "publishedAt": "2026-11-29T01:06:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2020744"
-    },
-    {
-     "title": "순찰 시간에 족구했다가 중징계 받은 경찰…불복 소송 냈다가 패소",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406625?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "휴온스 pba 챔피언십",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T00:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정수빈, 김가영 꺾고 LPBA 2승째…“정상급 선수로 평가받도록”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-29T01:13:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/025/0003568639"
-    },
-    {
-     "title": "'여제 아성 무너뜨렸다'…'LPBA 차세대 스타' 정수빈, 김가영 꺾고 시즌...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-11-29T01:08:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944393"
-    },
-    {
-     "title": "'라이징 스타' 정수빈, '당구 여제' 김가영 누르고 LPBA 시즌 2승...랭킹...",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-11-29T00:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/472/0000042663"
     }
    ]
   },
@@ -299,6 +269,70 @@
    ]
   },
   {
+   "keyword": "휴온스 pba 챔피언십",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T00:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정수빈, 김가영 꺾고 LPBA 2승째…“정상급 선수로 평가받도록”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-29T01:13:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/025/0003568639"
+    },
+    {
+     "title": "'여제 아성 무너뜨렸다'…'LPBA 차세대 스타' 정수빈, 김가영 꺾고 시즌...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-11-29T01:08:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944393"
+    },
+    {
+     "title": "'라이징 스타' 정수빈, '당구 여제' 김가영 누르고 LPBA 시즌 2승...랭킹...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-11-29T00:45:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/472/0000042663"
+    }
+   ]
+  },
+  {
+   "keyword": "순찰",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "순찰 중 근무지 벗어나 족구한 경찰관…정직 불복 소송서 ‘패소’",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-29T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134198?sid=102"
+    },
+    {
+     "title": "양산시 소주동지역치안협의회, 야간 합동순찰",
+     "press": "idomin.com",
+     "publishedAt": "2026-11-29T01:06:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2020744"
+    },
+    {
+     "title": "순찰 시간에 족구했다가 중징계 받은 경찰…불복 소송 냈다가 패소",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406625?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "연금",
    "sources": [
     "signal.bz",
@@ -332,41 +366,40 @@
    ]
   },
   {
-   "keyword": "장나라 통쾌 역습 성공",
+   "keyword": "dl 이앤씨",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T00:06:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라, 이혼 테크 만행에 통쾌한 반격…8.9% 기록 [N시청률...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T00:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009315706"
+     "title": "이해욱 DL그룹 회장 직원 집합에 10년전 일 꺼낸 언론들",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-29T01:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084652"
     },
     {
-     "title": "장나라, 전남편에 제대로 분노했다…파격엔딩에도 시청률 '9.8%→8.9%' 기...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-29T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786637"
+     "title": "이해욱 DL그룹 회장, 밤 10시 직원 수백명 호출 논란",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-11-29T01:34:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261129500033"
     },
     {
-     "title": "장나라, 사이다 이혼 시작→“유나 아빠” 지승현에 분노…‘굿파트너...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284065"
+     "title": "이해욱 DL 회장, 실적 부진 질책하며 설계실 직원 400명 금요일 밤 호출",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687223?sid=101"
     }
    ]
   },
   {
    "keyword": "사랑이 온다",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -395,14 +428,70 @@
      "link": "https://enter.etoday.co.kr/news/view/305921"
     }
    ]
+  },
+  {
+   "keyword": "신지아 시니어 그랑프리 6차",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "피겨 신지아, 시니어 그랑프리 개인 최고 기록 ‘금’…유영은 ‘동’",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T01:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/028/0002834409"
+    },
+    {
+     "title": "시니어 그랑프리 6차, 태극기 두른 신지아와 유영",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351143"
+    },
+    {
+     "title": "신지아, 시니어 그랑프리 첫 금메달",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014351142"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2070,
-  "matched": 1022,
-  "avgLeadMin": 697,
+  "flagged": 2066,
+  "matched": 1020,
+  "avgLeadMin": 696,
   "recent": [
+   {
+    "keyword": "세무사 수석 구속 신청",
+    "hitKeyword": "세무사 시험 정답 오류 소송",
+    "hitAt": "2026-11-29T10:30:00+09:00",
+    "leadMin": 3500
+   },
+   {
+    "keyword": "사우디 정유시설 공격",
+    "hitKeyword": "우크라 러 정유시설 공격",
+    "hitAt": "2026-11-29T10:30:00+09:00",
+    "leadMin": 3018
+   },
+   {
+    "keyword": "우크라이나 러시아 정유시설 공격",
+    "hitKeyword": "우크라 러 정유시설 공격",
+    "hitAt": "2026-11-29T10:30:00+09:00",
+    "leadMin": 445
+   },
+   {
+    "keyword": "황희찬 교체, 샬케 대패!",
+    "hitKeyword": "황희찬 샬케 1-8 대패",
+    "hitAt": "2026-11-29T10:30:00+09:00",
+    "leadMin": 52
+   },
    {
     "keyword": "여자배구",
     "hitKeyword": "정관장 여자배구 부진",
@@ -438,30 +527,6 @@
     "hitKeyword": "경주 산불 대응 1단계",
     "hitAt": "2026-11-29T10:00:00+09:00",
     "leadMin": 214
-   },
-   {
-    "keyword": "산불 대응 1단계 발령",
-    "hitKeyword": "경주 산불 대응 1단계",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 193
-   },
-   {
-    "keyword": "대응 1단계 발령",
-    "hitKeyword": "경주 산불 대응 1단계",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "1252회 로또 당첨 번호",
-    "hitKeyword": "로또 51억원 번호 조작",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 83
-   },
-   {
-    "keyword": "대치동 아파트 화재",
-    "hitKeyword": "이윤진 압구정 아파트 매입",
-    "hitAt": "2026-11-29T10:00:00+09:00",
-    "leadMin": 53
    }
   ]
  }
