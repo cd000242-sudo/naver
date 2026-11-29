@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T10:31:04.538Z",
+ "builtAt": "2026-11-29T10:41:07.907Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,57 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "출입기자단과 이재명 대통령",
+   "keyword": "김정은 방중 가능성",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 31,
+   "recent20": 5,
+   "press": 25,
+   "firstArticleAt": "2026-11-29T09:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"김정은, 중국 내 여러 도시 방문 검토\"…김주애 이번에도 동행하나?",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-11-29T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980369?sid=100"
+    },
+    {
+     "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐‥담담히 대응\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T10:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538767?sid=100"
+    },
+    {
+     "title": "단둥 철길에 가림막·호텔은 예약 중단…김정은 방중 임박",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-11-29T10:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980368?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 조작기소 특검 임명",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 70,
-   "recent20": 11,
-   "press": 43,
-   "firstArticleAt": "2026-11-29T09:20:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-11-29T09:24:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"핵심지 부동산 하락…전월세 장기적 안정\"",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T10:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289006"
+     "title": "李대통령, 조작기소 특검 직접 임명 시사…언론 4법엔 \"타당한 제도\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T10:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129193741230"
     },
     {
      "title": "[종합] 李대통령 \"집값 폭락하면 공공이 매입\"…특검 직접 임명도 시사",
@@ -35,25 +67,31 @@
      "link": "https://www.newspim.com/news/view/20261129000153"
     },
     {
-     "title": "이재명 대통령, 2차 공공기관 지방 이전에 집중 배치 강조",
-     "press": "kyongbuk.co.kr",
+     "title": "李, 조작기소 특검 직접 임명 시사…조희대 탄핵 질문엔 \"노코멘트\"",
+     "press": "asiatoday.co.kr",
      "publishedAt": "2026-11-29T10:22:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092520"
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011258"
     }
    ]
   },
   {
-   "keyword": "스토킹 혐의 구속",
+   "keyword": "남경필 장남 폭행 혐의 구속",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 30,
+   "articles90": 17,
    "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-11-29T09:14:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-11-29T09:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남경필 장남, 출소 1년여 만에 다시 구속⋯전 연인 폭행·스토킹 혐의",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T10:34:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654380"
+    },
     {
      "title": "남경필 장남, 출소 1년 만에 '구속'…'전 연인 폭행·스토킹 혐의'",
      "press": "news.tvchosun.com",
@@ -65,59 +103,27 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-11-29T10:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005447961?sid=102"
-    },
-    {
-     "title": "스토킹 등 혐의 남경필 장남 구속",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303351?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중 가능성",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-11-29T09:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"김정은, 내달 초 방중 가능성\"…단둥 호텔 예약 제한 등 동향 포착",
-     "press": "g-enews.com",
-     "publishedAt": "2026-11-29T10:30:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261129192639770153ddfb15a_1"
-    },
-    {
-     "title": "김정은 12월 초 訪中 가능성…단둥 접경지역 호텔 예약 제한",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T10:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129192254210"
-    },
-    {
-     "title": "\"김정은·시진핑 12월 초 정상회담 검토\" 日 보도 이어져…김정은 방중...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-29T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001042986?sid=104"
     }
    ]
   },
   {
    "keyword": "BNK, 삼성생명 3위!",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T09:06:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T09:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "여자농구 BNK, 삼성생명 84-72 격파…이소희 더블더블 활약",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T10:39:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014351958"
+    },
     {
      "title": "부산 BNK, 주전 고른 득점력 앞세워 승리…바네사 20점 맹활약",
      "press": "kookje.co.kr",
@@ -129,91 +135,91 @@
      "press": "basketkorea.com",
      "publishedAt": "2026-11-29T10:03:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/351/0000089649"
-    },
-    {
-     "title": "여자농구 김소니아 ‘마스크 투혼’…BNK 승부욕 깨어났다",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-29T10:00:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/028/0002834494"
     }
    ]
   },
   {
-   "keyword": "한동훈 제명 무효 소송",
+   "keyword": "동맹",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 11,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T09:02:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-11-29T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스더] 제명 10개월 만에 '사법적 복당' 선택 배경은?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654118?sid=100"
+     "title": "이 대통령 “난 동맹파면서 자주파, 국익이 중요…인사 갈수록 어려워져...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834495?sid=100"
     },
     {
-     "title": "'법적 대응' 나선 한동훈 \"무효 소송 내겠다\"…당권파 \"재징계 입장 변...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654114?sid=100"
+     "title": "李대통령 \"나는 동맹파이면서 자주파\"…전작권 조기 환수 의지 재확인",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:02:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000149"
     },
     {
-     "title": "한동훈, 제명 불복 법정행 예고… 국힘 내홍 격화 계속되나",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-29T10:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453054"
+     "title": "이 대통령 \"자주파·동맹파 무슨 상관? 국익 잘 챙기면 돼\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-29T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537626?sid=100"
     }
    ]
   },
   {
-   "keyword": "핵심지 전월세 안정",
+   "keyword": "철도노조 준법투쟁 지연",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-11-29T09:16:00.000Z",
+   "firstArticleAt": "2026-11-29T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"핵심지 부동산 하락…전월세 장기적 안정\"",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T10:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289006"
+     "title": "철도노조 준법투쟁 나흘째…광역전철 157대 20분 이상 지연",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T10:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931088?sid=101"
     },
     {
-     "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-11-29T10:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240002"
+     "title": "철도노조 준법투쟁 나흘째…수도권 전철 10대 중 1대 20분 이상 지연",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417193?sid=102"
     },
     {
-     "title": "이 대통령 “핵심지 부동산 하락 놀라워”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303347?sid=100"
+     "title": "수도권 '전철 지연' 52대 증가…노조, 4일까지 준법투쟁",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-29T10:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202611291915308455153ddfb15a_1"
     }
    ]
   },
   {
-   "keyword": "하정우·차정원 결혼식 공동사회",
+   "keyword": "하정우 차정원 결혼식 공동 사회",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T09:07:00.000Z",
+   "firstArticleAt": "2026-11-29T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김남길, '개비에슈 논란' 주지훈과 하정우 결혼 공동사회 \"길게 하지 말...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-29T10:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641444"
+    },
     {
      "title": "'차정원♥' 하정우, 결혼식 걱정..공동 사회 김남길·주지훈에 \"父 친구...",
      "press": "starnewskorea.com",
@@ -225,54 +231,40 @@
      "press": "isplus.com",
      "publishedAt": "2026-11-29T10:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003544115"
-    },
-    {
-     "title": "김남길·주지훈, 12월 하정우·차정원 결혼식 공동 사회 맡는다",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T09:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110143585556"
-    }
-   ]
-  },
-  {
-   "keyword": "카리나, 이모로 조카 너무 예뻐",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T09:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "에스파 카리나, 이모 됐다…\"조카 너무 예뻐, 콩깍지 아냐\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T09:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009316424"
-    },
-    {
-     "title": "에스파 카리나, 이모 됐다…“조카 예뻐 죽겠어”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T09:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005770595"
-    },
-    {
-     "title": "에스파 카리나, 친언니 출산으로 이모 됐다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T09:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288963"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2075,
+  "flagged": 2071,
   "matched": 1018,
-  "avgLeadMin": 780,
+  "avgLeadMin": 779,
   "recent": [
+   {
+    "keyword": "서울 이랜드 3위 탈환",
+    "hitKeyword": "서울 이랜드 3위 확정",
+    "hitAt": "2026-11-29T19:30:00+09:00",
+    "leadMin": 120
+   },
+   {
+    "keyword": "인기가요",
+    "hitKeyword": "인기가요 AI 1위",
+    "hitAt": "2026-11-29T19:30:00+09:00",
+    "leadMin": 120
+   },
+   {
+    "keyword": "가격",
+    "hitKeyword": "도루묵 가격 급등",
+    "hitAt": "2026-11-29T19:30:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "카리나, 이모로 조카 너무 예뻐",
+    "hitKeyword": "카리나 산타걸",
+    "hitAt": "2026-11-29T19:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "삼성화재 5연승",
     "hitKeyword": "삼성화재 배구 선두 질주",
@@ -308,30 +300,6 @@
     "hitKeyword": "100일 거짓말 최종회",
     "hitAt": "2026-11-29T18:30:00+09:00",
     "leadMin": 7684
-   },
-   {
-    "keyword": "김민석 취임 100일",
-    "hitKeyword": "100일 거짓말 최종회",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 7604
-   },
-   {
-    "keyword": "진달래 아나운서",
-    "hitKeyword": "미스코리아 진달래 결혼",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 311
-   },
-   {
-    "keyword": "진달래 결혼",
-    "hitKeyword": "미스코리아 진달래 결혼",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 281
-   },
-   {
-    "keyword": "진달래 아나운서, 든든하고 선한 결혼식",
-    "hitKeyword": "미스코리아 진달래 결혼",
-    "hitAt": "2026-11-29T18:30:00+09:00",
-    "leadMin": 271
    }
   ]
  }
