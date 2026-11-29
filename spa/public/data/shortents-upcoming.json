@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T08:50:30.361Z",
+ "builtAt": "2026-11-29T09:00:33.290Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 78,
-   "recent20": 22,
-   "press": 43,
-   "firstArticleAt": "2026-11-29T07:38:00.000Z",
+   "articles90": 81,
+   "recent20": 23,
+   "press": 47,
+   "firstArticleAt": "2026-11-29T07:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"김정은 방중 가능성 있지만 미확정…전작권 조기 환수 ...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631715"
+     "title": "[속보] 李대통령, 집값 문제에 \"쉬쉬하고 있을 뿐 수십억씩 떨어진다\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-29T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001042983?sid=100"
     },
     {
-     "title": "‘난 백돌이’ 고백에 등산화 밑창 해프닝까지…李대통령의 북악산 간담...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730003?sid=100"
+     "title": "李대통령 \"집값 급락 대비 공공매입 검토…전월세 대책도 준비 중\"(종합...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-29T08:56:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447104"
     },
     {
-     "title": "李대통령 \"정년 연장, 길게 보면 필요…논의·조정 필요\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T08:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129174307111"
+     "title": "李대통령 “핵심지역 수십억 떨어져도 쉬쉬…매입임대 검토”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687357?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T07:21:00.000Z",
+   "articles90": 27,
+   "recent20": 0,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-11-29T07:26:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-11-29T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,10 +99,42 @@
      "link": "https://m.sports.naver.com/kbaseball/article/109/0005646838"
     },
     {
-     "title": "20년 만에 푸르게 물든 대구...삼성 라이온즈, 대구 도심서 감격의 ‘V9...",
-     "press": "yeongnam.com",
+     "title": "푸른빛으로 물든 대구 도심…삼성라이온즈 V9 기념 카퍼레이드",
+     "press": "dailian.co.kr",
      "publishedAt": "2026-11-29T08:42:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261129029493649"
+     "link": "https://n.news.naver.com/mnews/article/119/0003160675?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성화재 5연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-11-29T07:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성화재배 우승 기세 탄 변상일, 농심배 거침없는 4연승 행진",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-29T08:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/028/0002834466"
+    },
+    {
+     "title": "'명가 부활' 삼성화재, 라이벌 현대캐피탈과 풀세트 혈투 끝 3-2 승리…...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-29T08:40:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436073"
+    },
+    {
+     "title": "'지난 시즌 6승 꼴찌' 삼성화재, 8경기 만에 6승 거두며 선두 질주",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T08:38:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/469/0000968425"
     }
    ]
   },
@@ -111,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-11-29T07:24:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이용철, 내일 법무장관 취임…\"새 형사사법체계 안착 최우선 과제\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654104?sid=102"
+    },
     {
      "title": "이용철 신임 법무부 장관, \"새 형사사법체계 안착 최우선 삼을 것\"",
      "press": "srtimes.kr",
@@ -129,12 +167,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-11-29T08:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005770552?sid=102"
-    },
-    {
-     "title": "李 대통령, 이용철 임명안 재가…‘공소 취소 지휘권’ 논란 속 시험대",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-29T08:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061757?sid=100"
     }
    ]
   },
@@ -144,10 +176,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T07:26:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T07:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,34 +204,34 @@
    ]
   },
   {
-   "keyword": "압록강 가림막 설치",
+   "keyword": "인기가요",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T07:24:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "단둥 호텔예약 중단·철도 가림막…김정은 방중 임박 조짐 곳곳 포착",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770582?sid=100"
+     "title": "“가수도 없는데”…릴스 속 AI 노래, 아이돌 제치고 ‘인기가요’ 1위...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704210?sid=103"
     },
     {
-     "title": "단둥 철로에 등장한 가림막…김정은, 내달 초 시진핑 만나나",
-     "press": "edaily.co.kr",
+     "title": "인기가요 1위…'꿈꾸던 어른이 되었나요?' 머무르 AI 노래",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T08:28:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611290068"
+    },
+    {
+     "title": "AI 노래가 ‘인기가요’ 1위를? “시대 변화” vs “순위 제외해야” 갑...",
+     "press": "sports.khan.co.kr",
      "publishedAt": "2026-11-29T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417145?sid=100"
-    },
-    {
-     "title": "압록강변 호텔 예약 중단…“12월 초 북중 정상회담 가능성”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303322?sid=104"
+     "link": "https://m.entertain.naver.com/article/144/0001152313"
     }
    ]
   },
@@ -236,34 +268,34 @@
    ]
   },
   {
-   "keyword": "엄지인 독박 육아 공황",
+   "keyword": "압록강 가림막 설치",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
+   "articles90": 5,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T07:40:00.000Z",
+   "firstArticleAt": "2026-11-29T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'13년차 기러기 가족' 엄지인, 독박육아에 공황장애까지..\"숨 안쉬어져\"...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T08:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646839"
+     "title": "단둥 호텔예약 중단·철도 가림막…김정은 방중 임박 조짐 곳곳 포착",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770582?sid=100"
     },
     {
-     "title": "엄지인, '日 교수♥'와 13년째 기러기…\"독박육아에 공황 와, 숨 안 쉬어...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T08:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470726"
+     "title": "단둥 철로에 등장한 가림막…김정은, 내달 초 시진핑 만나나",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417145?sid=100"
     },
     {
-     "title": "엄지인 아나운서 \"한국서 1남 1녀 홀로 키우다 자다가 숨 안 쉬어져\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-29T08:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766582"
+     "title": "압록강변 호텔 예약 중단…“12월 초 북중 정상회담 가능성”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303322?sid=104"
     }
    ]
   },
@@ -298,43 +330,11 @@
      "link": "https://m.entertain.naver.com/article/609/0001192379"
     }
    ]
-  },
-  {
-   "keyword": "인기가요",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인기가요 1위…'꿈꾸던 어른이 되었나요?' 머무르 AI 노래",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T08:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611290068"
-    },
-    {
-     "title": "AI 노래가 ‘인기가요’ 1위를? “시대 변화” vs “순위 제외해야” 갑...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152313"
-    },
-    {
-     "title": "AI 노래가 '인기가요' 1위…머무르 '꿈꾸던 어른이 되었나요?'",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T08:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16288946"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2073,
+  "flagged": 2074,
   "matched": 1009,
   "avgLeadMin": 763,
   "recent": [
