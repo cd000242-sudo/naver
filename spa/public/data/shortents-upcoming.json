@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T16:12:55.538Z",
+ "builtAt": "2026-11-29T16:22:58.745Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 대통령 간담회",
+   "keyword": "출입기자단과 이재명 대통령",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 7,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T15:02:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,18 +48,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2026-11-29T14:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T15:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
+     "title": "'사랑이 온다' 안희연, 하석진 프러포즈 수락[종합]",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-11-29T16:20:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/305943"
     },
     {
      "title": "'사랑이 온다' 안희연, 윤하빈 지킬 수 있을까 \"소장 하나 갈 거야\"",
@@ -68,10 +68,10 @@
      "link": "https://m.entertain.naver.com/article/408/0000329522"
     },
     {
-     "title": "'사랑이 온다' 하석진, 안희연 청혼 수락에 눈물…윤하빈 \"왕대문자 F예...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-29T14:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329521"
+     "title": "사랑이 온다, 하석진♥안희연 결혼…36화 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T15:08:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300002"
     }
    ]
   }
