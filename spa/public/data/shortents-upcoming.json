@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T11:31:24.448Z",
+ "builtAt": "2026-11-29T11:41:27.488Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 집값 하락 대책",
+   "keyword": "이재명 조작기소 특검 임명",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T10:02:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-29T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"집값 급락 대비 공공매입 검토\"…추가 원전 건설 가능성도 열...",
+     "title": "이 대통령 \"조작기소 특검 임명, 책임지고 권한 행사가 정상\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T11:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538775?sid=100"
+    },
+    {
+     "title": "李 대통령 \"조작기소 특검 임명 기준은 종합적으로 판단해야\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-11-29T10:56:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321196"
+    },
+    {
+     "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
      "press": "polinews.co.kr",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749551"
-    },
-    {
-     "title": "\"핵심지, 놀라울 정도로 하락…위험한 폭탄 돌리기\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T11:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406714?sid=100"
-    },
-    {
-     "title": "\"부동산 핵심지, 수십억씩 하락\"…급락 땐 또 '공공매입' 임대",
-     "press": "newstomato.com",
-     "publishedAt": "2026-11-29T11:02:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322290&inflow=N"
+     "publishedAt": "2026-11-29T10:48:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749549"
     }
    ]
   },
@@ -55,6 +55,12 @@
    "capped": false,
    "samples": [
     {
+     "title": "경북 봉화 야산서 불…43분 만에 진화",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-29T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849278?sid=102"
+    },
+    {
      "title": "경북 봉화 야산서 불…129명 투입해 43분 만에 진화",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-11-29T11:23:00.000Z",
@@ -65,12 +71,38 @@
      "press": "newspim.com",
      "publishedAt": "2026-11-29T11:17:00.000Z",
      "link": "https://www.newspim.com/news/view/20261129000161"
+    }
+   ]
+  },
+  {
+   "keyword": "김종국 웨딩사진 안 찍었다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T10:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005447966"
     },
     {
-     "title": "봉화 소천면 야산서 산불…43분 만에 진화·임야 500㎡ 소실",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T11:08:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731591"
+     "title": "'9세 연하♥' 김종국, 진짜 결혼한 거 맞나…\"웨딩사진도 안 찍어\" ('런닝...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T11:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786690"
+    },
+    {
+     "title": "김종국, ♥9세연하 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-29T11:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129018"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T10:02:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T10:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +139,34 @@
    ]
   },
   {
-   "keyword": "김종국 웨딩사진 유재석 의심",
+   "keyword": "최병찬 해트트릭으로 강원 4위!",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T10:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T11:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005447966"
-    },
-    {
-     "title": "김종국, ♥9세연하 얼마나 숨기고 싶으면…\"웨딩사진 안 찍었다\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-29T11:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129018"
-    },
-    {
-     "title": "“결혼 진짜 한 거 맞지?”…김종국, 웨딩사진 미촬영에 쏟아진 의심",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-29T11:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284171"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 임명 시사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T10:08:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-29T10:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"특검 임명권 행사하는 게 정상\"…조희대 탄핵엔 \"의견 없다\"",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-11-29T10:48:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749549"
+     "title": "정경호 \"마음속 최고의 경기\"…강원FC, 인천 4-1 꺾고 4위 도약",
+     "press": "kado.net",
+     "publishedAt": "2026-11-29T10:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/654/0000214037"
     },
     {
-     "title": "이 대통령 \"책임지고 권한 행사\"…조작기소 특검 직접 임명 시사",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-11-29T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980371?sid=100"
+     "title": "강원의 ‘미친’ 전방 압박과 높은 ‘에너지 레벨’…정경호 감독 “내...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-29T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001284169"
     },
     {
-     "title": "李대통령, 조작기소 특검 직접 임명 시사…언론 4법엔 \"타당한 제도\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T10:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261129193741230"
+     "title": "[프로축구] '최병찬 해트트릭' 강원, 인천에 4-1 압승",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-29T10:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261129000151"
     }
    ]
   },
@@ -176,7 +176,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-29T10:41:00.000Z",
    "exclusive": false,
@@ -205,12 +205,12 @@
   {
    "keyword": "남경필 아들 구속",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T10:04:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T10:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,43 +235,43 @@
    ]
   },
   {
-   "keyword": "하정우 결혼식 사회 김남길·주지훈",
+   "keyword": "조국혁신당 1000일 기념식",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T10:02:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T11:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"옆에 분 주무심\" 김남길 '8시간' 공연 어땠나..피해자 속출에도 \"진심 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T11:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646887"
+     "title": "[포토] 환영사하는 김준형 조국혁신당 원내대표",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T11:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129200539267"
     },
     {
-     "title": "김남길, '개비에슈 논란' 주지훈과 하정우 결혼 공동사회 \"길게 하지 말...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T10:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641444"
+     "title": "문재인, 조국혁신당 창당 1000일 축사…\"민주개혁 진영 단결해야\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-29T11:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766669"
     },
     {
-     "title": "'차정원♥' 하정우, 결혼식 걱정..공동 사회 김남길·주지훈에 \"父 친구...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T10:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490966"
+     "title": "[포토] '조국혁신당 창당 1000일 기념식' 참석한 최인호·조국",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-29T11:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261129200226253"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2065,
-  "matched": 1007,
-  "avgLeadMin": 771,
+  "flagged": 2064,
+  "matched": 1005,
+  "avgLeadMin": 768,
   "recent": [
    {
     "keyword": "서울 이랜드 3위 탈환",
