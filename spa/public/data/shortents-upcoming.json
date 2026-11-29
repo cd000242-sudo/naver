@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T13:11:56.016Z",
+ "builtAt": "2026-11-29T13:21:59.536Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "박보검",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'보검매직컬2' 곽동연, 박보검 미용 실력 인증",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-29T13:18:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289180"
+    },
+    {
+     "title": "고경표 논란에도 '착한 도파민' 빛났다..박보검x이상이 첫 영업 '성공' ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T13:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646912"
+    },
+    {
+     "title": "박보검, 미용실 오픈 첫날부터 진땀..\"돈 벌려면 빨리해야\" [보검매직컬...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490981"
+    }
+   ]
+  },
   {
    "keyword": "한동훈 제명 무효 소송",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-29T11:44:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-29T11:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -44,49 +75,23 @@
    ]
   },
   {
-   "keyword": "박보검",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T11:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박보검, 미용실 오픈 첫날부터 진땀..\"돈 벌려면 빨리해야\" [보검매직컬...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490981"
-    },
-    {
-     "title": "'보검 매직컬 시즌2' 박보검, 통영서 첫 파마 도전…첫 손님 주문에 진...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T12:28:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631730"
-    },
-    {
-     "title": "'보검 매직컬2' 고경표 흔적 최소화…박보검·이상이 영업 시작 [TV캡처...",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T12:00:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110144475216"
-    }
-   ]
-  },
-  {
    "keyword": "알바니아 반정부 시위",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-29T12:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 사위 개발 사업에 성난 알바니아…수만명 총리 퇴진 시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T13:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406740?sid=104"
+    },
     {
      "title": "트럼프 사위 연루된 리조트 개발에 반발…알바니아 수만명 “총리 퇴진...",
      "press": "edaily.co.kr",
@@ -98,12 +103,38 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-11-29T12:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122478?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무부 장관 재가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 법무장관 \"새 형사사법체계 안착 최우선\"… 공소취소 논란 숙제",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-29T12:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453141"
     },
     {
-     "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931110?sid=104"
+     "title": "李 대통령, 이용철 법무장관 임명안 재가",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-11-29T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566818"
+    },
+    {
+     "title": "이 대통령, 이용철 법무부 장관 임명안 재가",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-29T12:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303367?sid=100"
     }
    ]
   },
@@ -113,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T11:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,73 +172,41 @@
    ]
   },
   {
-   "keyword": "경산 식품 가공 공장 불",
+   "keyword": "서인영 예비 남편 초혼",
    "sources": [
     "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T11:48:00.000Z",
+   "firstArticleAt": "2026-11-29T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-11-29T12:18:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
+     "title": "'재혼' 서인영, 예비 남편은 초혼에 노빠꾸…\"첫 만남에 입술 내밀어\" (...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-29T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786698"
     },
     {
-     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
+     "title": "서인영, ♥6세 연상 예비 남편 결혼 결심한 이유..\"오히려 재혼이라 고...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T12:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490984"
     },
     {
-     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-11-29T12:02:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 강화 구제역 추가 발생",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T11:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 강화서 구제역 추가 확인…내달 6일까지 집중소독 주간",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931109?sid=101"
-    },
-    {
-     "title": "강화 소 사육농장 4곳 구제역 발생…올해 전국 20번째",
-     "press": "nongmin.com",
-     "publishedAt": "2026-11-29T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/662/0000109535?sid=101"
-    },
-    {
-     "title": "인천 강화 소 농장서 구제역 추가 확인…올해 20건 발생",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-29T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849279?sid=102"
+     "title": "서인영 \"연락 끊으려던 ♥예비 남편과 첫만남에 키스, 초혼이라 미안\" ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-29T12:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004470755"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2054,
+  "flagged": 2056,
   "matched": 1014,
   "avgLeadMin": 763,
   "recent": [
