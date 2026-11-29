@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T13:52:09.544Z",
+ "builtAt": "2026-11-29T14:02:12.696Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 30,
  "candidates": [
+  {
+   "keyword": "군산 도시통합센터 화재",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T12:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "군산 도시통합센터 화재…CCTV·버스정보 오류",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T13:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931112?sid=102"
+    },
+    {
+     "title": "군산 도시통합센터 전산실 `불`…CCTV 끊기고 교통신호 지연",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T13:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417210?sid=102"
+    },
+    {
+     "title": "군산 도시통합센터 전산실 화재···CCTV 화면 끊기고, 버스정보시스템...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-29T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485812?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "서인영 예비 남편",
    "sources": [
     "daum"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-11-29T12:53:00.000Z",
    "exclusive": false,
@@ -43,106 +75,74 @@
    ]
   },
   {
+   "keyword": "남경필 스토킹 혐의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-29T13:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'폭행·스토킹' 주장 엇갈렸지만…남경필 장남 '구속'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-29T13:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523024?sid=102"
+    },
+    {
+     "title": "‘전 연인 폭행·스토킹 혐의’ 남경필 장남 구속…“도망 염려”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-29T13:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704231?sid=102"
+    },
+    {
+     "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-29T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439742?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "사랑이 온다",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T12:27:00.000Z",
+   "recent20": 4,
+   "press": 2,
+   "firstArticleAt": "2026-11-29T12:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사랑이 온다] 관계 정리 선언한 류승수에 돌직구 고백하는 진경, “너...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-29T14:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082489"
+    },
+    {
+     "title": "[사랑이 온다] 안희연, 하석진이 선물한 화분에서 프러포즈 반지와 쪽지...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-11-29T13:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082488"
+    },
     {
      "title": "[사랑이 온다] “엄마라고 하지 마요” 안희연 가게에서 친모 심이영 끌...",
      "press": "kstar.kbs.co.kr",
      "publishedAt": "2026-11-29T13:50:00.000Z",
      "link": "https://m.entertain.naver.com/article/438/0000082487"
-    },
-    {
-     "title": "[사랑이 온다] 친모 연락에도 단호한 윤하빈 태도, “저 엄마도 있고 아...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-29T13:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082486"
-    },
-    {
-     "title": "‘사랑이 온다’ 류승수, “AI도 네가 나 갖고 논 거래” 이별 선언에 진...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-29T13:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152336"
-    }
-   ]
-  },
-  {
-   "keyword": "이용철 법무부 장관 재가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 법무장관, 30일 첫 출근…\"새 형사사법체계 안착이 최우선\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-11-29T13:32:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321201"
-    },
-    {
-     "title": "이용철 법무장관 \"새 형사사법체계 안착 최우선\"… 공소취소 논란 숙제",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-29T12:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453141"
-    },
-    {
-     "title": "李 대통령, 이용철 법무장관 임명안 재가",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-11-29T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566818"
-    }
-   ]
-  },
-  {
-   "keyword": "알바니아 반정부 시위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T12:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 사위 개발 사업에 성난 알바니아…수만명 총리 퇴진 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-29T13:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406740?sid=104"
-    },
-    {
-     "title": "트럼프 사위 연루된 리조트 개발에 반발…알바니아 수만명 “총리 퇴진...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417203?sid=104"
-    },
-    {
-     "title": "트럼프 사위 개발사업에 알바니아 반정부 시위…30명 부상",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-29T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122478?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2049,
+  "flagged": 2051,
   "matched": 1008,
   "avgLeadMin": 757,
   "recent": [
