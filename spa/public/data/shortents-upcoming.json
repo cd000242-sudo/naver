@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T22:34:53.686Z",
+ "builtAt": "2026-11-29T22:44:56.842Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 28,
  "candidates": [
   {
+   "keyword": "스페인 총선 과반",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 14,
+   "press": 29,
+   "firstArticleAt": "2026-11-29T21:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스페인 보수·극우당 185석 과반 달성... 극우세력 반세기만에 연정 참여",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-29T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611365?sid=104"
+    },
+    {
+     "title": "'스페인 총선' 보수·극우 185석 확보…8년 만에 정권 교체 전망",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-29T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406775?sid=104"
+    },
+    {
+     "title": "8년 만에 정권 바뀌는 스페인…보수 야당·극우당 과반 달성",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274377?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "젠슨 황 의회 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-11-29T21:10:00.000Z",
+   "articles90": 31,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-11-29T21:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-11-29T21:06:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-11-29T21:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,113 +107,23 @@
    ]
   },
   {
-   "keyword": "스페인 총선 보수 극우 과반",
+   "keyword": "김혜수, 임지호 묘소 추모",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 25,
-   "recent20": 11,
-   "press": 20,
-   "firstArticleAt": "2026-11-29T21:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스페인 8년 만에 정권교체 확실시‥보수 야당·극우당 과반 달성",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538853?sid=104"
-    },
-    {
-     "title": "스페인 총선 보수 승리 유력…내년 유럽 '극우 돌풍' 신호탄 되나",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448042?sid=104"
-    },
-    {
-     "title": "스페인 8년 만에 정권교체 확실시…보수 야당·극우당 과반 달성",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303485?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
+   "articles90": 8,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T21:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[서학개미 레이더] 엔비디아(NVDA) 주가 31% 폭등…머스크가 반긴 황의 ...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-11-29T22:28:00.000Z",
-     "link": "http://coinreaders.com/274372"
-    },
-    {
-     "title": "금·비트코인·엔비디아 다 꺾일 때 홀로 89% 폭등… 월가 뒤집은 '구멍...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-11-29T22:22:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509380"
-    },
-    {
-     "title": "브로드컴, AI 반도체 매출 2,300억 달러 겨냥…엔비디아·AMD와 경쟁 본격...",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-29T22:22:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848916"
-    }
-   ]
-  },
-  {
-   "keyword": "승리",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T21:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'승리 아내'라며 퍼진 만삭 사진…실제 아내가 아니었다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-29T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359681?sid=102"
-    },
-    {
-     "title": "스페인 총선 보수 승리 유력…내년 유럽 '극우 돌풍' 신호탄 되나",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448042?sid=104"
-    },
-    {
-     "title": "승리 아내 얼굴 공개? 온라인 떠돈 만삭 사진, 실제 인물과 무관",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005448041"
-    }
-   ]
-  },
-  {
-   "keyword": "김혜수 임지호 묘소 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-11-29T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "벌써 5년…배우 김혜수가 말없이 올린 묘소 사진 한 장, 먹먹하다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T22:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178840"
+    },
     {
      "title": "김혜수, 방랑식객 故임지호 묘소 찾았다…여전한 그리움",
      "press": "news1.kr",
@@ -193,12 +135,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-11-29T22:27:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001192529"
-    },
-    {
-     "title": "‘밥정’ 상영관까지 빌렸다던 김혜수, 말없이 올린 故임지호 묘소 사진...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-29T22:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001148675"
     }
    ]
   },
@@ -207,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-11-29T21:08:00.000Z",
+   "firstArticleAt": "2026-11-29T21:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 트럼프 제안엔 묵묵부답이더니 12월 초 시진핑 만날 듯…단둥 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-29T22:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178849"
+    },
     {
      "title": "'북핵 3종' 공개한 김정은, 이번엔 G20 앞두고 방중 임박설...의도는?",
      "press": "ytn.co.kr",
@@ -225,12 +167,70 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-11-29T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980389?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김장훈 전 재산 6300만원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T21:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전 재산은 6300만 원인데…64세 김장훈, ‘연하·커리어우먼’ 원하자 결...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T22:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646965"
     },
     {
-     "title": "김정은 방중 임박?…호텔 '임시 휴업'·가림막 하루 만에 철거",
-     "press": "mbn.co.kr",
+     "title": "64세 김장훈, 결정사 간 날 3300만원 정산받았는데…“쉽지는 않을 것 같...",
+     "press": "mk.co.kr",
      "publishedAt": "2026-11-29T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980388?sid=100"
+     "link": "https://m.entertain.naver.com/article/410/0001148676"
+    },
+    {
+     "title": "“적당히해요”…김장훈 전재산에 누리꾼 들썩",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T22:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300017"
+    }
+   ]
+  },
+  {
+   "keyword": "비행기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-29T21:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'박성광♥' 이솔이, 두 다리 쭉 뻗은 비행기 좌석 공개...\"거의 우등버스...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-29T22:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005646963"
+    },
+    {
+     "title": "비행기에 침대가 18개나 있다고?…신생 항공사의 파격 승부 [현장+]",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-29T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359677?sid=103"
+    },
+    {
+     "title": "“비행기값 내고도 남는 장사?”…‘스시자로’ 원정 구매에 건보 적용...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-29T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005770636?sid=104"
     }
    ]
   },
@@ -241,7 +241,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-29T21:30:00.000Z",
    "exclusive": false,
@@ -302,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2049,
-  "matched": 995,
-  "avgLeadMin": 752,
+  "flagged": 2047,
+  "matched": 991,
+  "avgLeadMin": 746,
   "recent": [
    {
     "keyword": "금리인상",
