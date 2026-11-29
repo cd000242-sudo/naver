@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T12:51:49.959Z",
+ "builtAt": "2026-11-29T13:01:53.015Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "박보검",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T11:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박보검, 미용실 오픈 첫날부터 진땀..\"돈 벌려면 빨리해야\" [보검매직컬...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-29T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003490981"
-    },
-    {
-     "title": "'보검 매직컬 시즌2' 박보검, 통영서 첫 파마 도전…첫 손님 주문에 진...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-29T12:28:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631730"
-    },
-    {
-     "title": "'보검 매직컬2' 고경표 흔적 최소화…박보검·이상이 영업 시작 [TV캡처...",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-29T12:00:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110144475216"
-    }
-   ]
-  },
   {
    "keyword": "한동훈 제명 무효 소송",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T11:27:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-29T11:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -71,6 +40,38 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-11-29T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566806"
+    }
+   ]
+  },
+  {
+   "keyword": "박보검",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T11:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박보검, 미용실 오픈 첫날부터 진땀..\"돈 벌려면 빨리해야\" [보검매직컬...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-29T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003490981"
+    },
+    {
+     "title": "'보검 매직컬 시즌2' 박보검, 통영서 첫 파마 도전…첫 손님 주문에 진...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-29T12:28:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631730"
+    },
+    {
+     "title": "'보검 매직컬2' 고경표 흔적 최소화…박보검·이상이 영업 시작 [TV캡처...",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-29T12:00:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110144475216"
     }
    ]
   },
@@ -140,46 +141,46 @@
    ]
   },
   {
-   "keyword": "경산 식품 가공 공장 불",
+   "keyword": "증안펀드 10조 납입 결정",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-11-29T11:27:00.000Z",
+   "firstArticleAt": "2026-11-29T11:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-11-29T12:18:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
+     "title": "5대 금융지주·산업은행 등 10.7조 증안펀드 납입 추진",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-11-29T12:20:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065615234089822"
     },
     {
-     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-29T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
+     "title": "금융권, 10조원대 증안펀드 납입에 뜻 모아…발동 요건도 재논의",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417201?sid=101"
     },
     {
-     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-11-29T12:02:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
+     "title": "개미 다 죽겠다는데 \"증안펀드 일주일째 논의만\"…머리 맞댄 금융권 '초...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-29T11:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274363?sid=101"
     }
    ]
   },
   {
    "keyword": "인천 강화 구제역 추가 발생",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T11:30:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T11:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,98 +205,34 @@
    ]
   },
   {
-   "keyword": "유지애",
+   "keyword": "경산 식품 가공 공장 불",
    "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T11:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"꿈인가?\" 러블리즈 멤버들, 유지애♥곽시양 결혼식 눈물로 축하",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-29T12:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005646908"
-    },
-    {
-     "title": "곽시양♥유지애, 결혼 하루 만에 웨딩 영상 공개…\"서로 아끼고 예쁘게...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-29T12:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470750"
-    },
-    {
-     "title": "'유지애♥' 곽시양, 직접 전한 결혼 소감 \"아끼며 예쁘게 살 것\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T11:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641450"
-    }
-   ]
-  },
-  {
-   "keyword": "김종국 웨딩사진 안 찍었다",
-   "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T11:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T12:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002730027"
-    },
-    {
-     "title": "'극비 결혼' 김종국, 유령신부설 불 붙나...\"웨딩 사진도 안 찍었다\"('런...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T11:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641449"
-    },
-    {
-     "title": "결혼식도 극비…김종국 \"웨딩사진 안 찍었다\" 고백에 술렁",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T11:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005447966"
-    }
-   ]
-  },
-  {
-   "keyword": "남경필 장남 스토킹 혐의 구속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T11:24:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남경필 장남, 다시 구속…이번엔 스토킹·폭행 혐의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-29T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303369?sid=102"
+     "title": "경산 진량읍 식품 가공공장서 불..잔불 정리 중",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-11-29T12:18:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261129202447AE09301&id=213905"
     },
     {
-     "title": "출소 1년 만에 또…남경필 장남 스토킹 혐의 구속",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T11:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931097?sid=102"
+     "title": "경북 경산 식품공장 화재로 전소‥2시간 반 만에 큰 불길 잡아",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-29T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538795?sid=102"
     },
     {
-     "title": "남경필 장남, 출소 1년 만에 또 구속…전 연인 폭행·스토킹 혐의",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-29T11:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731599"
+     "title": "경산 진량읍 식품가공공장 화재…건물 1동 전소",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-11-29T12:02:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564100"
     }
    ]
   }
@@ -303,8 +240,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2058,
-  "matched": 1015,
-  "avgLeadMin": 769,
+  "matched": 1014,
+  "avgLeadMin": 770,
   "recent": [
    {
     "keyword": "우크라이나",
