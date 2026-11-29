@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-29T23:25:10.730Z",
+ "builtAt": "2026-11-29T23:35:13.772Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,175 +8,209 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "젠슨 황 의회 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 10,
-   "press": 30,
-   "firstArticleAt": "2026-11-29T21:58:00.000Z",
+   "articles90": 31,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-11-29T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 의회, 젠슨 황 청문회 예고…안보 위험 집중 추궁",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-29T23:23:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087860"
+     "title": "뉴욕증시, 젠슨 황 의회 출석 주목 [뉴욕인사이트]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-29T23:34:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654428"
     },
     {
-     "title": "美의회, 젠슨 황 집중 추궁 예고 … 공화당 의원도 \"신뢰할 수 없다\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-29T23:20:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050020.html"
+     "title": "젠슨 황 벼르는 美의회…민주 \"앨리스 황에 어떤 정보 줬나 추궁\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-29T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316646?sid=104"
     },
     {
-     "title": "‘젠슨황 청문회’ 이틀 앞두고…트럼프, 밴스와 10개월 만에 골프 회동...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-29T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730095?sid=104"
+     "title": "[김대호 인물] 젠슨황 엔비디아 GTC 사상 첫 불참...알고보니?",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-29T23:30:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202611300826206477906806b77b_1"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 입장 주목",
+   "keyword": "이재명 지지율 하락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T22:09:00.000Z",
+   "articles90": 19,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-11-29T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의 오늘 개최…조희대 탄핵 중단 촉구안 상정 주목",
-     "press": "segye.com",
+     "title": "이 대통령 국정지지율 36.3%…전주 대비 1.0%p↓[리얼미터]",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-29T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352187?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 36.3%...민주 31.8%·국힘 42.6%",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-11-29T23:30:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73737"
+    },
+    {
+     "title": "李 지지율 36.3%…증시 급락·고금리에 20대·자영업층 이탈[리얼미터]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417294?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "세빛 시험비행 성공",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이노스페이스, 첫 시험비행 실패 3개월 만에 준궤도 로켓 발사 성공",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-29T23:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687459?sid=105"
+    },
+    {
+     "title": "이노스페이스, '세빛' 시험비행 성공…민간 준궤도 발사시장 공략 본격...",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-29T23:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848921"
+    },
+    {
+     "title": "이노스페이스 '세빛' 브라질서 시험비행 성공…사업화 청신호",
+     "press": "econovill.com",
      "publishedAt": "2026-11-29T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179130?sid=102"
-    },
-    {
-     "title": "전국법관대표회의 '조희대 탄핵' 입장 주목…조작기소 특검 임명 전망",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654147?sid=102"
-    },
-    {
-     "title": "여야 신경전 속 법관대표회의…'조희대 탄핵' 입장 주목",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523028?sid=102"
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758808"
     }
    ]
   },
   {
    "keyword": "한국, 사우디에 역전패",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T22:00:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남자농구, 종료 2초 전 실점…사우디에 84-85 역전패",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-29T23:32:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000931167"
+    },
+    {
+     "title": "종료 직전 통한의 역전패…한국 농구, 사우디에 1점 차 패배",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-29T23:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/023/0004012465"
+    },
     {
      "title": "'종료 2초 전 실점'…한국, 농구 월드컵 예선 사우디에 역전패",
      "press": "news1.kr",
      "publishedAt": "2026-11-29T23:18:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/421/0009316617"
-    },
-    {
-     "title": "'문유현 29점 분전' 男 농구대표팀, 사우디에 84-85 역전패...월드컵 본선...",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-29T23:11:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000066"
-    },
-    {
-     "title": "한국 남자농구, 사우디에 통한의 역전패…종료 2초 전 실점",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-29T22:51:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/119/0003160712"
     }
    ]
   },
   {
-   "keyword": "김혜수, 임지호 묘소 추모",
+   "keyword": "이윤진 압구정 아파트 매입",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-29T22:08:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-11-29T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜수, 또 전해진 먹먹한 근황…5년 전 떠난 故 임지호 잊지 않았다",
-     "press": "mydaily.co.kr",
+     "title": "이윤진, 압구정 아파트 매입설 부인… \"잘못된 정보\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T23:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000968489"
+    },
+    {
+     "title": "이윤진, '압구정 90억 아파트' 직거래? \"나도 모르는 집\" [소셜in]",
+     "press": "enews.imbc.com",
      "publishedAt": "2026-11-29T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129073"
+     "link": "https://m.entertain.naver.com/article/408/0000329540"
     },
     {
-     "title": "배우 김혜수, 故 임지호 5년째 추모",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T22:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289326"
-    },
-    {
-     "title": "김혜수, 고 임지호 셰프 추모…오랜 인연 묵묵히 지켜",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-29T22:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/417/0001166064"
+     "title": "이윤진, 압구정 아파트 매입설에 황당…\"잘못된 정보\" 직접 부인 [★해...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085284"
     }
    ]
   },
   {
-   "keyword": "김정은 방중",
+   "keyword": "이스라엘 국제안정화군 가자지구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-11-29T22:00:00.000Z",
+   "firstArticleAt": "2026-11-29T22:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 15개월 만의 '베이징행' 가능성…北 대사관 이달 초 공사 정황",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654161?sid=100"
+     "title": "이스라엘, 국제안정화군 가자지구 진입 첫 허용",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-29T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448054?sid=104"
     },
     {
-     "title": "김정은 방중 임박했나…단둥 곳곳서 포착된 움직임",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-29T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523033?sid=100"
+     "title": "이스라엘, 가자 국제안정화군 진입 승인…하마스 무장해제 추진",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-11-29T23:22:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
     },
     {
-     "title": "김정은, 트럼프 제안엔 묵묵부답이더니 12월 초 시진핑 만날 듯…단둥 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-29T22:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178849"
+     "title": "가자에 '국제안정화군' 첫발…이스라엘 \"무장해제 전 재건 없다\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-29T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417277?sid=104"
     }
    ]
   },
   {
    "keyword": "정준하",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-11-29T22:27:00.000Z",
    "exclusive": false,
@@ -203,38 +237,6 @@
    ]
   },
   {
-   "keyword": "이스라엘 국제안정화군 가자지구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T22:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘, 가자 국제안정화군 진입 승인…하마스 무장해제 추진",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-11-29T23:22:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
-    },
-    {
-     "title": "가자에 '국제안정화군' 첫발…이스라엘 \"무장해제 전 재건 없다\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-29T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417277?sid=104"
-    },
-    {
-     "title": "이스라엘, 국제안정화군 가자 진입 승인…하마스 무장해제 임무",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-29T22:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556598?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "사랑이 온다",
    "sources": [
     "nate"
@@ -242,10 +244,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-29T22:00:00.000Z",
+   "firstArticleAt": "2026-11-29T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사랑이 온다 배윤규, 정보민 순애보",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-29T23:34:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300103"
+    },
     {
      "title": "‘사랑이 온다’ 시청률 17.0%, 자체 최고 기록",
      "press": "enter.etoday.co.kr",
@@ -257,54 +265,28 @@
      "press": "san.chosun.com",
      "publishedAt": "2026-11-29T22:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/094/0000013988?sid=103"
-    },
-    {
-     "title": "'사랑이 온다' 시청률 17.0% 자체 최고…하석진♥안희연 결혼 앞두고 양...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T22:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289312"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 중간선거 마이웨이",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T21:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 중간선거 참패에도 '마이웨이'…\"자멸의 길\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-29T22:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931156?sid=104"
-    },
-    {
-     "title": "중간선거 참패에도 '마이웨이' 트럼프…정책 전환 움직임 없어",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T22:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130072328457"
-    },
-    {
-     "title": "[속보]트럼프식 '마이웨이' … 유권자의 경고 중간선거 참패도 아랑곳 ...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-29T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162603?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2043,
-  "matched": 988,
+  "flagged": 2045,
+  "matched": 990,
   "avgLeadMin": 745,
   "recent": [
+   {
+    "keyword": "골프",
+    "hitKeyword": "군 골프장 예약 부부 자격정지",
+    "hitAt": "2026-11-30T08:30:00+09:00",
+    "leadMin": 1302
+   },
+   {
+    "keyword": "투자",
+    "hitKeyword": "개미 투자 손실",
+    "hitAt": "2026-11-30T08:30:00+09:00",
+    "leadMin": 105
+   },
    {
     "keyword": "스페인 극우 과반 가능",
     "hitKeyword": "스페인 총선 보수 극우 과반",
@@ -352,18 +334,6 @@
     "hitKeyword": "스마트안경 커닝 미국",
     "hitAt": "2026-11-30T07:30:00+09:00",
     "leadMin": 55
-   },
-   {
-    "keyword": "경찰",
-    "hitKeyword": "맨유 훈련장 경찰 출동",
-    "hitAt": "2026-11-30T07:00:00+09:00",
-    "leadMin": 5334
-   },
-   {
-    "keyword": "SAT 시행기관 해킹",
-    "hitKeyword": "미국 SAT 시행기관 해킹",
-    "hitAt": "2026-11-30T07:00:00+09:00",
-    "leadMin": 15
    }
   ]
  }
