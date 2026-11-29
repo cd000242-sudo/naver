@@ -1,18 +1,19 @@
 {
-  "publishedAt": "2026-11-28T22:33:12.175Z",
+  "publishedAt": "2026-11-29T21:35:05.875Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 233,
+    "candidates": 239,
     "niche": 1,
-    "preemption": 7,
+    "preemption": 2,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "keywords": [
-      "의사 면허번호 조회"
+      "의사 면허번호 조회",
+      "오픈ai 김정원"
     ]
   },
   "rows": [
@@ -47,20 +48,20 @@
         ],
         "measuredAt": "2026-11-28T03:32:02.813Z"
       },
-      "documentCount": 129,
+      "documentCount": 130,
       "documentCountMeasured": true,
-      "searchVolume": 470,
+      "searchVolume": 500,
       "searchVolumeLt10": false,
       "hasLiveDemand": true,
       "demandStatus": "stable",
-      "demandRatio": 1,
+      "demandRatio": 0.9736358246400988,
       "issueStatus": "stable",
       "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
       "reasons": [
-        "검색량 470",
-        "문서수 129",
+        "검색량 500",
+        "문서수 130",
         "데이터랩 실측 수요",
         "블로그탭 상위 10 정면글 0건 — 자리 있음"
       ],
@@ -71,7 +72,7 @@
         },
         {
           "code": "traffic",
-          "text": "검색광고 월 검색량 470 실측 — 트래픽 하한 통과"
+          "text": "검색광고 월 검색량 500 실측 — 트래픽 하한 통과"
         },
         {
           "code": "demand",
@@ -83,7 +84,7 @@
         },
         {
           "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
         }
       ],
       "whySearch": null,
@@ -108,7 +109,7 @@
       "kinCount": 0,
       "kinTop": [],
       "monetize": null,
-      "measuredAt": "2026-11-28T22:29:31.541Z",
+      "measuredAt": "2026-11-29T21:26:39.274Z",
       "recommendationStatus": "recommend",
       "exclusionReason": null,
       "kinMode": "date-views-v2"
@@ -207,7 +208,6 @@
       "keywordPool": null,
       "trend": {
         "series": [
-          71,
           33,
           20,
           84,
@@ -235,9 +235,10 @@
           84,
           86,
           61,
-          73
+          73,
+          37
         ],
-        "measuredAt": "2026-11-28T17:19:45.885Z"
+        "measuredAt": "2026-11-29T21:35:06.388Z"
       },
       "kinCount": 1919,
       "kinTop": [],
@@ -250,6 +251,106 @@
     }
   ],
   "observations": [
+    {
+      "keyword": "DFly2",
+      "issue": "DFly2",
+      "topic": "DFly2",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 196,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 2,
+      "reasons": [
+        "문서수 196",
+        "선점 후보 — 경쟁 문서 196건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 2건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 13,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-11-29T21:26:39.274Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "텐센트 샴푸",
+      "issue": "텐센트",
+      "topic": "텐센트",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 274,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 274",
+        "선점 후보 — 경쟁 문서 274건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 6,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-11-29T21:26:39.274Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "한동훈 아들 한지호",
       "issue": "한동훈",
@@ -305,7 +406,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "나마즈 스몰",
@@ -353,7 +455,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "래블업 채용",
@@ -406,7 +509,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "래블업 사원수",
@@ -458,7 +562,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "래블업 인원",
@@ -510,7 +615,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "래블업 컨퍼런스",
@@ -562,59 +668,8 @@
       "monetize": null,
       "measuredAt": "2026-11-28T22:29:31.541Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "텐센트 샴푸",
-      "issue": "텐센트",
-      "topic": "텐센트",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 274,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 274",
-        "선점 후보 — 경쟁 문서 274건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 6,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-11-28T22:29:31.541Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강풍 무술감독",
@@ -1216,165 +1271,6 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "도산소옥 스킨",
-      "issue": "도산소옥",
-      "topic": "도산소옥",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-11-27T18:36:11.870Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "도산소옥 바니걸",
-      "issue": "도산소옥",
-      "topic": "도산소옥",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-11-27T18:36:11.870Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "교사 리틀팍스 금액",
-      "issue": "교사",
-      "topic": "교사",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 56,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 56",
-        "선점 후보 — 경쟁 문서 56건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-11-27T18:36:11.870Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
@@ -1388,22 +1284,22 @@
       "why": null,
       "headlines": [
         {
-          "title": "오픈AI, 애플에 맞소송…“우리 기밀 빼갔다” 주장",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-11-28T09:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006416894?sid=105"
+          "title": "美SAT 시행기관도 해킹… 중국어 기반 AI 이용 공격 정황",
+          "press": "kmib.co.kr",
+          "publishedAt": "2026-11-29T20:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/005/0001888181?sid=104"
         },
         {
-          "title": "오픈AI, 애플 상대 기밀탈취 반소…\"호텔 캘리포니아 같은 회사\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-11-27T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016468551?sid=104"
+          "title": "\"애플이 우리 기술 훔쳤다\"…오픈AI, AI 기기 놓고 맞소송",
+          "press": "news1.kr",
+          "publishedAt": "2026-11-29T08:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009316374?sid=105"
         },
         {
-          "title": "오픈AI, 애플 상대로 '기밀 탈취' 맞소송…\"시장 진출·인재 확보 방해 ...",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-11-28T05:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001980266?sid=104"
+          "title": "미 대학입학시험(SAT) 시행기관도 AI 해킹 당했다.... 일부 개인정보 노...",
+          "press": "fnnews.com",
+          "publishedAt": "2026-11-29T20:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611344?sid=104"
         }
       ],
       "concentrated": [
@@ -1429,7 +1325,7 @@
         },
         {
           "keyword": "오픈ai 김정원",
-          "searchVolume": 470,
+          "searchVolume": 500,
           "origin": "autocomplete"
         },
         {
@@ -1525,7 +1421,7 @@
       "carried": true
     }
   ],
-  "enrichedAt": "2026-11-28T22:33:29.100Z",
+  "enrichedAt": "2026-11-29T21:35:23.783Z",
   "enrichStats": {
     "enriched": 0,
     "subsAdded": 0,
