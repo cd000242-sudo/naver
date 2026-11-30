@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T15:27:52.207Z",
+ "builtAt": "2026-11-30T15:37:55.134Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,83 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "탄핵 등 시도 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
+   "articles90": 18,
+   "recent20": 5,
    "press": 13,
-   "firstArticleAt": "2026-11-30T14:05:00.000Z",
+   "firstArticleAt": "2026-11-30T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국 법관대표들 “부당한 탄핵, 재판 독립 뿌리째 흔들어”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704672?sid=102"
+     "title": "조희대 탄핵 규탄…\"부당한 정치적 시도 반대\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407019?sid=102"
     },
     {
-     "title": "[사설] 법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경...",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T15:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012613?sid=110"
+     "title": "법관대표들 “재판독립 흔드는 탄핵 반대”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569105?sid=102"
     },
     {
-     "title": "[사설] \"대법원장 탄핵은 부당한 정치적 시도\" 규정한 법관대표회의",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968691?sid=110"
+     "title": "[사설] 대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569103?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "멕시코 규모 6.8 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-11-30T14:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "멕시코 남부 규모 6.8 지진…페멕스 정유공장 예방 차원 가동중단",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T15:22:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000001"
+    },
+    {
+     "title": "남가주 지진 발생 이틀 만에…멕시코서 규모 6.8 강진",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-11-30T15:16:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=511037"
+    },
+    {
+     "title": "멕시코 남부서 규모 6.8 지진…수도서도 진동 감지",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407018?sid=104"
     }
    ]
   },
   {
    "keyword": "조작기소 특검 이임성 임명",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T14:05:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,12 +109,44 @@
    ]
   },
   {
-   "keyword": "우체국 개인정보 73만 유출",
+   "keyword": "부문 대상 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T14:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "권노갑·홍기원·박정하, 대한민국 공공브랜드대상 수상",
+     "press": "abcn.kr",
+     "publishedAt": "2026-11-30T15:34:00.000Z",
+     "link": "https://www.abcn.kr/news/articleView.html?idxno=95280"
+    },
+    {
+     "title": "기술 혁신·지역 상생 결실…강원중기대상에 춘천 리제론",
+     "press": "kado.net",
+     "publishedAt": "2026-11-30T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214364?sid=101"
+    },
+    {
+     "title": "행복심리학 서은국 교수 등 ‘삼성행복대상’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569038?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-30T14:22:00.000Z",
    "exclusive": false,
@@ -107,76 +173,12 @@
    ]
   },
   {
-   "keyword": "부문 대상 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T13:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기술 혁신·지역 상생 결실…강원중기대상에 춘천 리제론",
-     "press": "kado.net",
-     "publishedAt": "2026-11-30T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214364?sid=101"
-    },
-    {
-     "title": "행복심리학 서은국 교수 등 ‘삼성행복대상’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569038?sid=101"
-    },
-    {
-     "title": "여주 술아원, 찹쌀로 빚은 과하주로 K-라이스페스타 대상",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-11-30T14:47:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=723955"
-    }
-   ]
-  },
-  {
-   "keyword": "법관대표, 재판 독립 훼손",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T14:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법관대표들 “부당한 탄핵, 재판 독립 뿌리째 흔들어”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704672?sid=102"
-    },
-    {
-     "title": "[사설] \"대법원장 탄핵은 부당한 정치적 시도\" 규정한 법관대표회의",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968691?sid=110"
-    },
-    {
-     "title": "법관 대표 “법관 탄핵 시도, 사법권 독립 중대 침해”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687835?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 이스라엘 이란 공격",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-30T14:14:00.000Z",
    "exclusive": false,
@@ -205,7 +207,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1923,
+  "flagged": 1924,
   "matched": 933,
   "avgLeadMin": 722,
   "recent": [
