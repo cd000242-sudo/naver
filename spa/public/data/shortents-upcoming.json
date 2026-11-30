@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T06:16:07.473Z",
+ "builtAt": "2026-11-30T06:26:10.233Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "삼성중공업 자사주 소각",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 44,
-   "recent20": 3,
-   "press": 44,
-   "firstArticleAt": "2026-11-30T04:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성중공업, 주주가치 제고 본격 시동…9703억원 자사주 전량 소각",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-11-30T06:12:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195496"
-    },
-    {
-     "title": "삼성重 자사주 전량 소각…9700억원 규모",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T05:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687668?sid=101"
-    },
-    {
-     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-11-30T05:58:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261130500134"
-    }
-   ]
-  },
-  {
    "keyword": "마약범죄 전면전 회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 12,
-   "press": 31,
-   "firstArticleAt": "2026-11-30T05:14:00.000Z",
+   "articles90": 44,
+   "recent20": 6,
+   "press": 33,
+   "firstArticleAt": "2026-11-30T05:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, '마약범죄 전면전' 선포…\"전 부처 함께 대응해야\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T06:24:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025138"
+    },
+    {
+     "title": "이 대통령, 마약범죄 전면전 선언…\"전 부처가 한 몸처럼 대응해야\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-30T06:20:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731672"
+    },
     {
      "title": "범죄자 60%가 2030…李대통령, '마약과의 전면전' 선포",
      "press": "etnews.com",
      "publishedAt": "2026-11-30T06:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003491450?sid=100"
-    },
-    {
-     "title": "李 \"마약사범 60%가 청년…모든 기관 역량 결집해 마약 전면전\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-30T06:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011637"
-    },
-    {
-     "title": "'마약범죄 전면전' 전략 짜는 정부... 이 대통령 \"시급한 과제\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-30T06:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537756?sid=100"
     }
    ]
   },
@@ -80,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-11-30T04:49:00.000Z",
+   "articles90": 23,
+   "recent20": 7,
+   "press": 22,
+   "firstArticleAt": "2026-11-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "합참 차장에 내정된 주일석 해병대사령관",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318127?sid=100"
+     "title": "해병대 55년 만에 대장 탄생‥합참의장에는 김규하 육군참모총장",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538954?sid=100"
     },
     {
-     "title": "55년 만에 해병 대장 탄생…육군총장엔 6년 만에 비육사",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-30T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166140?sid=100"
+     "title": "합참의장에 김규하 육군참모총장…'준4군 추진' 해병대서도 대장 배출",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-30T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359926?sid=100"
     },
     {
-     "title": "해병대 대장 55년 만에 나왔다ㆍ주일석 사령관 합참차장 내정",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-11-30T06:06:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887654"
+     "title": "4성 장군 배출로 '준4군 체제' 첫 단추…해병대 남은 과제는?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T06:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215322?sid=100"
     }
    ]
   },
@@ -112,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 19,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-11-30T04:47:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-11-30T04:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "G20 앞두고 김정은 방중...북미 대화 돌파구까지 열릴까? [뉴스퀘어 2PM]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440087?sid=104"
+    },
     {
      "title": "국정원 “김정은 오늘 중국행... 정상 외교 후 내달 3일 복귀”",
      "press": "edaily.co.kr",
@@ -130,12 +103,6 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-11-30T05:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000193952?sid=102"
-    },
-    {
-     "title": "김정은, 시진핑 초청으로 첫 국빈방중...G20 앞두고 대미 전략 협의 주목",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-11-30T05:46:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195501"
     }
    ]
   },
@@ -145,13 +112,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-11-30T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "어둠에 묻힌 안내판… 빚 번짐에 흐릿해진 고속도로 이정표",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537762?sid=103"
+    },
     {
      "title": "함양~창녕 고속도로 2일 부분 개통…수해 구간은 내년 하반기",
      "press": "vegannews.co.kr",
@@ -163,12 +136,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-11-30T05:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005611741?sid=102"
-    },
-    {
-     "title": "함명준 고성군수, 이재명 대통령에 동해고속도로 속초~간성 연결 건의",
-     "press": "mbceg.co.kr",
-     "publishedAt": "2026-11-30T05:50:00.000Z",
-     "link": "https://www.mbceg.co.kr/post/142480"
     }
    ]
   },
@@ -177,38 +144,70 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-11-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "나주시, 세지면 오리농장 고병원성 AI 확진에 긴급 방역",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-11-30T06:10:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026113015062535366"
+     "title": "나주 육용오리 농장 고병원성 AI 확진…\"확산 차단 총력\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353874?sid=102"
     },
     {
-     "title": "나주 세지면 오리농장 고병원성 AI 확진…긴급방역 총력",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-30T06:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567553"
+     "title": "나주시, AI 확진에 농가별 차단방역 강화 총력",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-30T06:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556884?sid=102"
     },
     {
-     "title": "나주 오리농장에서 조류인플루엔자 확진 오리 발생",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T05:24:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130141449098"
+     "title": "나주서 H5N9형 고병원성 AI 발생…소독차량 12대 긴급 투입",
+     "press": "betanews.net",
+     "publishedAt": "2026-11-30T06:16:00.000Z",
+     "link": "https://www.betanews.net/article/view/beta202611300110"
+    }
+   ]
+  },
+  {
+   "keyword": "이현중 G리그 16점 활약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T05:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "G리그 맹활약 이현중, NBA 꿈 무르익는다",
+     "press": "busan.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/082/0001409628"
+    },
+    {
+     "title": "'르브론 아들' 브로니 앞에서 보란 듯이 3점포 3방! 이현중, 16점 맹폭으...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/014/0005611760"
+    },
+    {
+     "title": "이현중, '르브론 子' 브로니 앞에서 외곽포 3방 폭발! 2G 만에 두 자릿수...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-30T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003491114"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
-  "matched": 984,
+  "flagged": 2004,
+  "matched": 983,
   "avgLeadMin": 743,
   "recent": [
    {
