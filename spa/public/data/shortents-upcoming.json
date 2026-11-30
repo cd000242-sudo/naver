@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T05:05:45.207Z",
+ "builtAt": "2026-11-30T05:15:47.900Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
+   "articles90": 64,
    "recent20": 13,
-   "press": 52,
-   "firstArticleAt": "2026-11-30T03:36:00.000Z",
+   "press": 57,
+   "firstArticleAt": "2026-11-30T03:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[상보] 김정은, 오늘 오후 방중…시진핑과 6개월 만에 정상회담 임박",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-11-30T05:04:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102275"
+     "title": "김정은, 사망설 후 中 첫 국빈 방문",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-30T05:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289662"
     },
     {
-     "title": "김정은, 첫 중국 '국빈' 방문…비공식 방문보다 예우 수준 높아",
-     "press": "sidae.com",
-     "publishedAt": "2026-11-30T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166117?sid=104"
+     "title": "국정원 “김정은 오늘 방중길…내달 3일 북한 복귀” 국회 보고",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-30T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730444?sid=100"
     },
     {
-     "title": "국정원 “김정은 오늘 중국행…단둥 경유해 정상외교 후 다음달 3일 복...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-11-30T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053741?sid=100"
+     "title": "김정은에 '국빈' 자리 내준 중국… 12월말 평양을 주시하라",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537736?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "해병대 대장 진급",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-11-30T03:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "해병대 55년 만에 대장 탄생…주일석 현 사령관 합참차장 내정",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-30T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122514?sid=100"
+    },
+    {
+     "title": "주일석 해병대사령관 대장 진급…합참의장에 김규하 육군참모총장",
+     "press": "kado.net",
+     "publishedAt": "2026-11-30T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214196?sid=100"
+    },
+    {
+     "title": "신임 합참의장 김규하…주일석 해병대사령관은 합참차장 내정",
+     "press": "iminju.net",
+     "publishedAt": "2026-11-30T05:06:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173314"
     }
    ]
   },
@@ -47,24 +79,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-11-30T03:43:00.000Z",
+   "articles90": 18,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-11-30T03:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "'실조찬' 이진욱, “이별 후엔 굶는 것도 방법” 솔직한 경험담",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-30T04:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300151"
-    },
     {
      "title": "'실조찬' 수지, “'첫사랑' 넘어 '이별' 아이콘 도전”",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-11-30T04:50:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202611300150"
+    },
+    {
+     "title": "'실조찬' 이진욱, “이별 후엔 굶는 것도 방법” 솔직한 경험담",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300151"
     },
     {
      "title": "수지, 첫사랑 아이콘 넘어 이별의 아이콘 도전…'실조찬'으로 새로운 얼...",
@@ -75,44 +107,12 @@
    ]
   },
   {
-   "keyword": "해병대 대장 진급",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 16,
-   "firstArticleAt": "2026-11-30T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해병대 55년 만에 대장 진급… 육군 지휘봉은 학군 출신에게",
-     "press": "monthly.chosun.com",
-     "publishedAt": "2026-11-30T05:00:00.000Z",
-     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72168"
-    },
-    {
-     "title": "해병대 55년 만에 대장 진급…주일석 합참차장·김규하 합참의장 내정",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-11-30T05:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250706"
-    },
-    {
-     "title": "53년 만에 탄생한 해병대 4성 장군… '준4군 체제' 개편 속도 낸다",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-30T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980480?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "이용철 장관 취임사",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-30T03:46:00.000Z",
    "exclusive": false,
@@ -139,43 +139,44 @@
    ]
   },
   {
-   "keyword": "김현아 일구상 특별공로상",
+   "keyword": "김장훈",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-30T03:45:00.000Z",
+   "firstArticleAt": "2026-11-30T04:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"개척 정신 높이 평가\"…'미국 진출' 여자야구 김라경·김현아·박주아...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-30T04:20:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/311/0002085384"
+     "title": "‘누적 기부액 200억’ 김장훈 “전 재산은 6300만원”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-30T05:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002730443"
     },
     {
-     "title": "‘여자야구 개척자’ 김라경·김현아·박주아, 일구상 특별공로상 공동...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T04:15:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/056/0012303761"
+     "title": "김장훈, 결혼정보회사서 전 재산 공개…\"보증금 3000만 원에 정산금 더...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467141"
     },
     {
-     "title": "‘여자야구 개척자’ 김라경-김현아-박주아, 일구상 특별공로상 수상",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-11-30T03:45:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/396/0000762383"
+     "title": "‘200억 기부’ 김장훈, 결정사 등급은 ‘탈락’…“내세울 게 없어”",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-30T04:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284363"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2023,
-  "matched": 997,
-  "avgLeadMin": 751,
+  "flagged": 2018,
+  "matched": 995,
+  "avgLeadMin": 752,
   "recent": [
    {
     "keyword": "아일릿 모카, 5개월 만에 활동 재개",
