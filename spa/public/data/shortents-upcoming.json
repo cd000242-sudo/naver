@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T21:49:42.385Z",
+ "builtAt": "2026-11-30T21:59:45.387Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 15,
-   "press": 29,
-   "firstArticleAt": "2026-11-30T20:20:00.000Z",
+   "articles90": 43,
+   "recent20": 14,
+   "press": 33,
+   "firstArticleAt": "2026-11-30T20:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 전용열차, 오늘 새벽 국경통과…오후 베이징 도착 전망",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-11-30T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142227?sid=100"
+     "title": "김정은, 中 첫 국빈방문 … 시진핑과 정상회담·대미 메시지 조율 주목",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-11-30T21:58:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150012.html"
     },
     {
-     "title": "김정은, 리설주와 전용열차로 방중⋯오후 베이징 도착 전망",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T21:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654959"
+     "title": "[속보] 김정은, 리설주와 전용열차로 방중…조용원·최선희 등 수행",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-11-30T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834718?sid=100"
     },
     {
-     "title": "'방중' 김정은, 전용열차 타고 평양 출발...리설주와 동행",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-30T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274519?sid=100"
+     "title": "北 김정은, 리설주와 방중 출발 확인…조용원·최선희 수행(종합)",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215495?sid=100"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 10,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T21:20:00.000Z",
+   "articles90": 14,
+   "recent20": 8,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T21:30:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "급변하는 AI 투자환경, 발 빠른 대응이 성과로 이어졌다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448668?sid=101"
+     "title": "트럼프·엔비디아, 1천억원대 투자 얽혀…10여건 이해충돌 고리",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-11-30T21:58:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209364"
     },
     {
-     "title": "韓 대미투자 속도 달린 美 '인허가법'…하원 문턱서 좌초하나",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318813?sid=104"
+     "title": "신안군-KDC인프라, 최대 3조5000억원 규모 데이터센터 투자협약",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T21:56:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654961"
     },
     {
-     "title": "개발앵커리츠 1호 투자 코람코자산신탁…수도권 주택 사업 유력",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-11-30T21:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301315196920200"
+     "title": "유진투자증권 컨소시엄, 기술기업 성장 지원으로 중기부 장관 표창",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-11-30T21:52:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153689"
     }
    ]
   },
@@ -81,30 +81,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T20:20:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법관대표회의 '탄핵 반대'…與 \"국민보다 조희대 선택\" vs 野 \"용기에 박...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-30T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395150?sid=100"
+    },
+    {
+     "title": "범여 법사위원들 법관대표 정면 겨냥 “조희대 방탄으로 일관”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687887?sid=100"
+    },
     {
      "title": "범여권 \"법관대표회의, 국민보다 조희대 안위 택했다\"",
      "press": "jibs.co.kr",
      "publishedAt": "2026-11-30T21:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087298?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304315?sid=105"
     },
     {
-     "title": "與, 오늘 의총서 예산안 보고…조희대 탄핵안도 보고 가능성",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318787?sid=100"
+     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
     },
     {
-     "title": "조희대 겨눈 민주당…사법부 전체로 확대되는 대치 전선",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161196?sid=100"
+     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
     }
    ]
   },
@@ -115,7 +147,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-30T20:43:00.000Z",
    "exclusive": false,
@@ -138,38 +170,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-11-30T21:08:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2654949"
-    }
-   ]
-  },
-  {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
-    },
-    {
-     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
-    },
-    {
-     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
     }
    ]
   },
