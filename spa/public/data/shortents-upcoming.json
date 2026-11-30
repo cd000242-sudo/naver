@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T22:29:54.566Z",
+ "builtAt": "2026-11-30T22:40:05.137Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 21,
  "candidates": [
+  {
+   "keyword": "AI주 반등에 나스닥 상승",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 42,
+   "recent20": 8,
+   "press": 37,
+   "firstArticleAt": "2026-11-30T21:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, AI주 반등에 나스닥 1.45%↑… 앤트로픽 상장 후 최고가",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-30T22:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208366?sid=104"
+    },
+    {
+     "title": "AI주 반등에 나스닥 1.45% 상승…앤스로픽 16% 급등에도 11월 성적표는 ...",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012695?sid=101"
+    },
+    {
+     "title": "뉴욕증시, AI 기술주 반등에 상승···월간 기준 18년 만의 최대 낙폭",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-11-30T22:34:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41943"
+    }
+   ]
+  },
+  {
+   "keyword": "법관대표들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T21:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 신문] 법관대표회의 정치적 탄핵 반대·김정은 첫 국빈 방중·코...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-11-30T22:38:00.000Z",
+     "link": "http://kor.theasian.asia/archives/423874"
+    },
+    {
+     "title": "전국법관대표회의, 대법원장 탄핵 추진 반대...여야 정면충돌",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-11-30T22:38:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73776"
+    },
+    {
+     "title": "[이슈 직썰] 법관대표들 \"재판 독립 흔드는 부당한 탄핵 반대\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-30T22:36:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155250"
+    }
+   ]
+  },
+  {
+   "keyword": "부동산",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T21:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "평생 모은 부동산, 자녀에게 온전히 물려주려면",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-30T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360228?sid=101"
+    },
+    {
+     "title": "[Invest]타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내...",
+     "press": "investchosun.com",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080153.html"
+    },
+    {
+     "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472648?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "우체국 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 3,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T21:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-30T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +140,15 @@
    ]
   },
   {
-   "keyword": "김병준 회장 별세",
+   "keyword": "김병준 전 부총리 별세",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T21:08:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T21:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,13 +171,45 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "엄지원 부친상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T21:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엄이웅 전 경북도 정무부지사 별세, 향년 79세...배우 엄지원 부친상",
+     "press": "kbsm.net",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=543985"
+    },
+    {
+     "title": "엄지원, 부친상 비보…엄이웅 전 경북도 정무부지사 별세",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192842"
+    },
+    {
+     "title": "엄지원 부친상-향년 79세, 군-공직-기업 두루 거쳐",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-30T21:32:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96277"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1920,
-  "matched": 939,
-  "avgLeadMin": 757,
+  "matched": 937,
+  "avgLeadMin": 756,
   "recent": [
    {
     "keyword": "체포",
