@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T21:39:38.990Z",
+ "builtAt": "2026-11-30T21:49:42.385Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "김정은 국빈 방문 중국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 12,
-   "press": 28,
-   "firstArticleAt": "2026-11-30T20:10:00.000Z",
+   "articles90": 40,
+   "recent20": 15,
+   "press": 29,
+   "firstArticleAt": "2026-11-30T20:20:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 중국 첫 국빈 방문…아내 리설주 동행, 김주애는?",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836620?sid=100"
+     "title": "김정은 전용열차, 오늘 새벽 국경통과…오후 베이징 도착 전망",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-11-30T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142227?sid=100"
     },
     {
-     "title": "김정은, 리설주 태우고 평양 떠났다…'삼엄한 경비' 속 중국行",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-30T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043227?sid=100"
+     "title": "김정은, 리설주와 전용열차로 방중⋯오후 베이징 도착 전망",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T21:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654959"
     },
     {
-     "title": "“김정은 전용열차, 北·中 국경 통과”…오후 베이징 도착할 듯",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161204?sid=104"
+     "title": "'방중' 김정은, 전용열차 타고 평양 출발...리설주와 동행",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-30T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274519?sid=100"
     }
    ]
   },
@@ -49,29 +49,62 @@
     "google"
    ],
    "articles90": 12,
-   "recent20": 7,
+   "recent20": 10,
    "press": 10,
-   "firstArticleAt": "2026-11-30T21:07:00.000Z",
+   "firstArticleAt": "2026-11-30T21:20:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "IRENA “2050년 에너지 전환 위해 256조 달러 투자·전력망 유연성 개혁...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-11-30T21:36:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026113022180011590c8c1c064d_1"
+     "title": "급변하는 AI 투자환경, 발 빠른 대응이 성과로 이어졌다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448668?sid=101"
     },
     {
-     "title": "생산·소비·투자 두 달 만에 '트리플 감소'",
-     "press": "labortoday.co.kr",
-     "publishedAt": "2026-11-30T21:34:00.000Z",
-     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238008"
+     "title": "韓 대미투자 속도 달린 美 '인허가법'…하원 문턱서 좌초하나",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318813?sid=104"
     },
     {
-     "title": "투자 혹한기 뚫은 양자 의료기기…에이엠시지, 200억 프리IPO '심자도 상...",
-     "press": "bosa.co.kr",
-     "publishedAt": "2026-11-30T21:32:00.000Z",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017716"
+     "title": "개발앵커리츠 1호 투자 코람코자산신탁…수도권 주택 사업 유력",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-11-30T21:40:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301315196920200"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-11-30T20:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "범여권 \"법관대표회의, 국민보다 조희대 안위 택했다\"",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-11-30T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087298?sid=100"
+    },
+    {
+     "title": "與, 오늘 의총서 예산안 보고…조희대 탄핵안도 보고 가능성",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318787?sid=100"
+    },
+    {
+     "title": "조희대 겨눈 민주당…사법부 전체로 확대되는 대치 전선",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161196?sid=100"
     }
    ]
   },
@@ -81,10 +114,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T20:19:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-30T20:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,71 +142,6 @@
    ]
   },
   {
-   "keyword": "부당한 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T20:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법관 \"재판 독립 뿌리째 흔드는 부당한 정치적 탄핵 반대\"",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-11-30T21:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087297?sid=102"
-    },
-    {
-     "title": "전국법관대표 “사법권 흔드는 부당한 탄핵 반대”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304297?sid=102"
-    },
-    {
-     "title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539078?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T20:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與, 오늘 의총서 예산안 보고…조희대 탄핵안도 보고 가능성",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318787?sid=100"
-    },
-    {
-     "title": "조희대 겨눈 민주당…사법부 전체로 확대되는 대치 전선",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161196?sid=100"
-    },
-    {
-     "title": "법관대표회의, 조희대 탄핵 추진에 집단반발...\"부당한 탄핵\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-11-30T20:34:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12097"
-    }
-   ]
-  },
-  {
    "keyword": "우체국 개인정보 유출",
    "sources": [
     "signal.bz"
@@ -192,80 +160,48 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
     },
     {
-     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
-    },
-    {
      "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
      "press": "segye.com",
      "publishedAt": "2026-11-30T21:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
+    },
+    {
+     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
     }
    ]
   },
   {
-   "keyword": "김병만",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김병만, 母 덕분 전여친과 13년만 재혼 “네가 병만이 좀 살려줘라” (남...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-30T21:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192835"
-    },
-    {
-     "title": "'재혼' 김병만, ♥9살 연하 아내와 웨딩사진 공개…알고 보니 13년만 재...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-30T21:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085592"
-    },
-    {
-     "title": "'재혼' 김병만, ♥아내와 2년 교제 끝 결별…재회 첫마디는 \"많이 늙었네...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-30T21:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786909"
-    }
-   ]
-  },
-  {
-   "keyword": "송해나, 연애 바람 목격",
+   "keyword": "채영인, 95KG에서 40KG 감량!",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T20:22:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘나솔’ 6년 내공 송해나 “나쁜 남자 특징? ‘너 순수해’ 말하며 단...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-30T21:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284476"
+     "title": "'이혼' 채영인, '95kg' 시절 몰라보겠네…\"전혀 다른 사람\" 깜짝 (물어보...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-30T21:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085593"
     },
     {
-     "title": "송해나, 남친이 다른 女와 키스하는 장면 목격 “연애 40%가 바람” 충격...",
+     "title": "물어보살 채영인, -40kg근황",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-30T21:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612010009"
+    },
+    {
+     "title": "‘아내의 유혹’ 채영인, 의사 남편과 이혼 후 은둔·폭식→95㎏까지 불...",
      "press": "newsen.com",
-     "publishedAt": "2026-11-30T21:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192829"
-    },
-    {
-     "title": "송해나, 전남친 세컨드였다…\"다른 여자랑 키스 목격\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T20:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005448635"
+     "publishedAt": "2026-11-30T21:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192834"
     }
    ]
   }
@@ -273,8 +209,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1923,
-  "matched": 939,
-  "avgLeadMin": 758,
+  "matched": 938,
+  "avgLeadMin": 757,
   "recent": [
    {
     "keyword": "구글 벨기에 데이터센터 중단",
