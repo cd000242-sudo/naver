@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T20:59:27.282Z",
+ "builtAt": "2026-11-30T21:09:30.158Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,86 +8,123 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "산불",
+   "keyword": "김정은 국빈 방문 중국",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 14,
-   "press": 22,
-   "firstArticleAt": "2026-11-30T19:32:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-11-30T19:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강릉 산불 강풍 타고 확산 '대응 2단계' 발령…주민 대피령·고속도로 통...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215489?sid=102"
+     "title": "\"김정은 북중 국경 통과\"‥오후 베이징 도착할 듯",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539073?sid=104"
     },
     {
-     "title": "강원 강릉시 성산면 산불…산림청 산불 1단계 발령",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T20:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304289?sid=102"
+     "title": "김정은, 中 진입한 듯…오후 베이징 도착 전망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931527?sid=104"
     },
     {
-     "title": "강릉 산불에 투입되는 진화대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T20:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472556?sid=102"
+     "title": "김정은 위원장 전용열차, 1일 새벽 북중 국경 통과",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-11-30T20:56:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466826"
+    }
+   ]
+  },
+  {
+   "keyword": "겨울",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T20:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "겨울 문 활짝 연 호텔가…먹거리·즐길거리로 연말 특수 공략",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014354700?sid=101"
+    },
+    {
+     "title": "홀덤펍·무인전자담배점…‘겨울방학’ 청소년 유해업소 단속 강화",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687862?sid=102"
+    },
+    {
+     "title": "눈이 오지 않아도 괜찮아, 겨울을 즐기는 세 권의 동화",
+     "press": "readersnews.com",
+     "publishedAt": "2026-11-30T21:00:00.000Z",
+     "link": "https://www.readersnews.com/news/articleView.html?idxno=200875"
     }
    ]
   },
   {
    "keyword": "탄핵",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 13,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T19:31:00.000Z",
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법관대표회의, 조희대 탄핵 추진에 집단반발...\"부당한 탄핵\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-11-30T20:34:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12097"
+     "title": "“사법수장 탄핵소추는 날카로운 칼…독립원칙 훼손” 국제법관협회 부...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179400?sid=102"
     },
     {
-     "title": "전국법관대표회의, 여권 '조희대 탄핵' 추진 규탄",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-11-30T20:28:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466821"
+     "title": "[계엄사태 2년] ②탄핵 연대 해체된 여당…계엄 강 못넘은 야당",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472590?sid=100"
     },
     {
-     "title": "‘조희대 탄핵’ 기어이 ‘단식사태’로까지…이기인 개혁신당 비대위...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836611?sid=100"
+     "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472591?sid=100"
     }
    ]
   },
   {
-   "keyword": "김병준 전 회장 별세",
+   "keyword": "김병준 회장 별세",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-30T19:32:00.000Z",
+   "firstArticleAt": "2026-11-30T20:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘원조 친노’서 보수정당 비대위원장까지…김병준 전 사랑의열매 회장...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T21:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654949"
+    },
     {
      "title": "盧 정부 정책실장 김병준 前한국당 비대위원장 별세",
      "press": "yonhapnewstv.co.kr",
@@ -99,81 +136,107 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-11-30T20:44:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179186"
+    }
+   ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
     },
     {
-     "title": "원조 친노· 보수 비대위원장 지낸 김병준 前 정책실장 별세",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654383?sid=100"
+     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
+    },
+    {
+     "title": "개인정보 유출 급증에 정부 긴급 대응 가동…“사이버보안 전담기구 신...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-30T21:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611300218"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1919,
-  "matched": 924,
-  "avgLeadMin": 715,
+  "flagged": 1921,
+  "matched": 940,
+  "avgLeadMin": 754,
   "recent": [
    {
-    "keyword": "김정은 국빈 방문 중국",
-    "hitKeyword": "김정은 방중 경계",
-    "hitAt": "2026-12-01T00:00:00+09:00",
-    "leadMin": 22
+    "keyword": "미세먼지 계절관리제 시행",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 9350
    },
    {
-    "keyword": "김정은 국빈 방문 중국",
-    "hitKeyword": "김정은 방중 경계",
-    "hitAt": "2026-11-30T23:00:00+09:00",
-    "leadMin": 534
+    "keyword": "제8차 미세먼지 관리제 시행",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 9320
    },
    {
-    "keyword": "김정은 오늘 방중, 3일 북한 복귀",
-    "hitKeyword": "김정은 방중 경계",
-    "hitAt": "2026-11-30T23:00:00+09:00",
-    "leadMin": 494
+    "keyword": "제8차 미세먼지 계절관리제",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 9229
    },
    {
-    "keyword": "김정은 방중 단둥",
-    "hitKeyword": "김정은 방중 경계",
-    "hitAt": "2026-11-30T23:00:00+09:00",
-    "leadMin": 100
+    "keyword": "쿠웨이트 이란 드론 공격",
+    "hitKeyword": "트럼프 이란 공격 제동",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 5738
    },
    {
-    "keyword": "국민은행",
-    "hitKeyword": "국민은행장 후보 서기원",
-    "hitAt": "2026-11-30T22:30:00+09:00",
-    "leadMin": 7900
+    "keyword": "U-17 월드컵 32강 한일전",
+    "hitKeyword": "한국 일본 32강 격돌",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 3829
    },
    {
-    "keyword": "채영인",
-    "hitKeyword": "채영인 40kg 감량",
-    "hitAt": "2026-11-30T22:30:00+09:00",
-    "leadMin": 60
+    "keyword": "서울광장스케이트장 12월 18일 개장",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 2471
    },
    {
-    "keyword": "채영인, 이혼 후 40KG 감량",
-    "hitKeyword": "채영인 40kg 감량",
-    "hitAt": "2026-11-30T22:30:00+09:00",
-    "leadMin": 19
+    "keyword": "서울광장 스케이트장 12월 개장",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 2451
    },
    {
-    "keyword": "김병만, 뉴질랜드 땅 2억 임대",
-    "hitKeyword": "김병만 뉴질랜드 임대",
-    "hitAt": "2026-11-30T22:00:00+09:00",
-    "leadMin": 30
+    "keyword": "서인영 12월 재혼",
+    "hitKeyword": "12월 첫날 미세먼지",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 1416
    },
    {
-    "keyword": "우리은행, 4연패 탈출",
-    "hitKeyword": "우리은행 4연패 탈출",
-    "hitAt": "2026-11-30T22:00:00+09:00",
-    "leadMin": 10
+    "keyword": "엔비디아",
+    "hitKeyword": "트럼프 엔비디아 이해충돌",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 1385
    },
    {
-    "keyword": "저축은행 3분기 순익 8856억",
-    "hitKeyword": "저축은행 예금금리 상승",
-    "hitAt": "2026-11-30T21:30:00+09:00",
-    "leadMin": 1921
+    "keyword": "트럼프 중간선거 마이웨이",
+    "hitKeyword": "트럼프 엔비디아 이해충돌",
+    "hitAt": "2026-12-01T06:00:00+09:00",
+    "leadMin": 1315
    }
   ]
  }
