@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T22:19:51.768Z",
+ "builtAt": "2026-11-30T22:29:54.566Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-11-30T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "우체국 등기 개인정보 73만 명 유출…보이스피싱 등 2차 피해 우려",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-30T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369206?sid=102"
+    },
     {
      "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
      "press": "news.kbs.co.kr",
@@ -33,20 +39,13 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-11-30T21:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
-    },
-    {
-     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
     }
    ]
   },
   {
    "keyword": "김병준 회장 별세",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -72,38 +71,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-11-30T21:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "탄핵 반대 경고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T21:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여야 ‘법관대표, 조희대 탄핵 반대’에 반응 대조",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-30T22:08:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921845"
-    },
-    {
-     "title": "법관 대표 83% ‘曺 탄핵 부당’…범여권은 9일 강행 처리 추진",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687891?sid=100"
-    },
-    {
-     "title": "법관대표회의 '탄핵 반대'…與 \"국민보다 조희대 선택\" vs 野 \"용기에 박...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-30T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395150?sid=100"
     }
    ]
   }
