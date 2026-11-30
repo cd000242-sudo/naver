@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T06:06:03.993Z",
+ "builtAt": "2026-11-30T06:16:07.473Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,99 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "마약범죄 전면전 회의",
+   "keyword": "삼성중공업 자사주 소각",
    "sources": [
-    "signal.bz"
+    "nate",
+    "daum"
    ],
-   "articles90": 39,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-11-30T05:12:00.000Z",
+   "articles90": 44,
+   "recent20": 3,
+   "press": 44,
+   "firstArticleAt": "2026-11-30T04:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"마약사범 10년 만에 2배… 전 부처 '전면전' 나서야\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-30T06:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193959?sid=100"
+     "title": "삼성중공업, 주주가치 제고 본격 시동…9703억원 자사주 전량 소각",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-11-30T06:12:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195496"
     },
     {
-     "title": "李대통령 \"마약 사범 2배 증가…모든 기관 역량 결집해 전면전\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-30T06:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089457"
+     "title": "삼성重 자사주 전량 소각…9700억원 규모",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T05:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687668?sid=101"
     },
     {
-     "title": "李대통령 “모든 기관이 역량 결집해 ‘마약 전면전’ 준비”",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012534?sid=100"
+     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-11-30T05:58:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261130500134"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 43,
+   "recent20": 12,
+   "press": 31,
+   "firstArticleAt": "2026-11-30T05:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "범죄자 60%가 2030…李대통령, '마약과의 전면전' 선포",
+     "press": "etnews.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003491450?sid=100"
+    },
+    {
+     "title": "李 \"마약사범 60%가 청년…모든 기관 역량 결집해 마약 전면전\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-11-30T06:12:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011637"
+    },
+    {
+     "title": "'마약범죄 전면전' 전략 짜는 정부... 이 대통령 \"시급한 과제\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T06:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537756?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "해병대 대장 진급",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 22,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-11-30T04:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "합참 차장에 내정된 주일석 해병대사령관",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318127?sid=100"
+    },
+    {
+     "title": "55년 만에 해병 대장 탄생…육군총장엔 6년 만에 비육사",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-30T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166140?sid=100"
+    },
+    {
+     "title": "해병대 대장 55년 만에 나왔다ㆍ주일석 사령관 합참차장 내정",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-11-30T06:06:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887654"
     }
    ]
   },
@@ -47,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-11-30T04:38:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-11-30T04:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,55 +140,23 @@
    ]
   },
   {
-   "keyword": "해병대 대장 진급",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-11-30T04:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "軍 대장급 6명 인사… 김준호 공군참모총장 등 새 지휘부 내정",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-11-30T05:56:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923860"
-    },
-    {
-     "title": "'준4군 체제' 해병대 55년 만에 대장 배출… 주일석 현 사령관 내정",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-30T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193953?sid=100"
-    },
-    {
-     "title": "해병대 출신 4성 장군 부활… '준4군 체제'에 힘 실린다",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-30T05:52:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731668"
-    }
-   ]
-  },
-  {
    "keyword": "고속도로",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-11-30T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "함명준 고성군수, 이재명 대통령에 동해고속도로 속초~간성 연결 건의",
-     "press": "mbceg.co.kr",
-     "publishedAt": "2026-11-30T05:50:00.000Z",
-     "link": "https://www.mbceg.co.kr/post/142480"
+     "title": "함양~창녕 고속도로 2일 부분 개통…수해 구간은 내년 하반기",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-30T06:10:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413890"
     },
     {
      "title": "서해안고속도로서 차량 3대 추돌…2명 사망·2명 부상",
@@ -132,10 +165,10 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005611741?sid=102"
     },
     {
-     "title": "함양~창녕 고속도로 내달 2일 개통…이동시간 28분·거리 43km↓",
-     "press": "korea.kr",
-     "publishedAt": "2026-11-30T05:37:00.000Z",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148976784&call_from=naver_news"
+     "title": "함명준 고성군수, 이재명 대통령에 동해고속도로 속초~간성 연결 건의",
+     "press": "mbceg.co.kr",
+     "publishedAt": "2026-11-30T05:50:00.000Z",
+     "link": "https://www.mbceg.co.kr/post/142480"
     }
    ]
   },
@@ -144,13 +177,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "나주시, 세지면 오리농장 고병원성 AI 확진에 긴급 방역",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-11-30T06:10:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026113015062535366"
+    },
     {
      "title": "나주 세지면 오리농장 고병원성 AI 확진…긴급방역 총력",
      "press": "joongangenews.com",
@@ -162,51 +201,13 @@
      "press": "ajunews.com",
      "publishedAt": "2026-11-30T05:24:00.000Z",
      "link": "https://www.ajunews.com/view/20261130141449098"
-    },
-    {
-     "title": "' AI 확진' 나주시 세지면 오리농장 방역 총력",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T05:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016471540?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "부천시 공무원 396억 이체",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T04:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부천시 공무원 396억 불법 이체 미수… 시스템이 막았지만 대응은 ‘뒷...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-30T05:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061895?sid=102"
-    },
-    {
-     "title": "윤단비 부천시의원, 396억원 이체 시도·시장 도비 미집행·옹벽 보강 지...",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-11-30T04:48:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261130500263"
-    },
-    {
-     "title": "부천시 공무원 396억 이체 시도…장성철·윤단비 시의원, 공직비위 대책...",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-30T04:40:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921715"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2012,
+  "flagged": 2007,
   "matched": 984,
   "avgLeadMin": 743,
   "recent": [
