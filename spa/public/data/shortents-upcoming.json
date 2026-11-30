@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T12:50:26.164Z",
+ "builtAt": "2026-11-30T13:00:29.720Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 7,
  "candidates": [
   {
    "keyword": "조희대 탄핵 법관대표회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 88,
+   "articles90": 76,
    "recent20": 11,
-   "press": 55,
-   "firstArticleAt": "2026-11-30T11:21:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "법관들 '曺 탄핵 반대'에…與 \"책임회피\" 野 \"용기 박수\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215470?sid=100"
-    },
-    {
-     "title": "전국법관대표회의, \"재판 독립 흔드는 부당한 탄핵 반대\"",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-11-30T12:44:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566970"
-    },
-    {
-     "title": "전국법관대표회의 \"부당한 탄핵 반대\"... 조희대 대법원장 탄핵 추진에...",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-11-30T12:42:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61559"
-    }
-   ]
-  },
-  {
-   "keyword": "부당한 시도 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 68,
-   "recent20": 7,
-   "press": 51,
-   "firstArticleAt": "2026-11-30T11:21:00.000Z",
+   "press": 52,
+   "firstArticleAt": "2026-11-30T11:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "법관들 '曺 탄핵 반대'에…與 \"책임회피\" 野 \"용기 박수\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215470?sid=100"
+     "title": "與, 법관대표 '曺 탄핵 반대'에 \"조직논리만 내세운 자기변론\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T12:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472459?sid=100"
     },
     {
-     "title": "전국법관대표회의, \"재판 독립 흔드는 부당한 탄핵 반대\"",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-11-30T12:44:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566970"
+     "title": "법관대표 '조희대 탄핵 반대'에…여 \"국민보다 曺 안위 선택\" 야 \"행동에...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014354536?sid=100"
     },
     {
-     "title": "전국법관대표회의 \"부당한 탄핵 반대\"... 조희대 대법원장 탄핵 추진에...",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-11-30T12:42:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61559"
+     "title": "법관대표들 '탄핵 반대'에…여 \"조희대 방탄\" 야 \"행동해야\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-11-30T12:52:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322459&inflow=N"
     }
    ]
   },
@@ -82,59 +50,27 @@
    "articles90": 16,
    "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-11-30T11:22:00.000Z",
+   "firstArticleAt": "2026-11-30T11:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, '조작기소 특검'에 이임성 변호사 임명",
+     "press": "news-s.kr",
+     "publishedAt": "2026-11-30T12:54:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2611302135464879"
+    },
+    {
+     "title": "李대통령, 조작기소 특검에 이임성 임명…최장 200일간 수사",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-11-30T12:54:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95356"
+    },
     {
      "title": "청와대 \"조작기소 특검에 더불어민주당 추천 이임성 임명\"",
      "press": "breaknews.com",
      "publishedAt": "2026-11-30T12:36:00.000Z",
      "link": "http://www.breaknews.com/1255438"
-    },
-    {
-     "title": "李대통령, 조작기소 특검에 與 추천 이임성 임명",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179342?sid=102"
-    },
-    {
-     "title": "李대통령, '조작기소 특검'에 이임성 임명...최장 200일 수사",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-30T12:26:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567692"
-    }
-   ]
-  },
-  {
-   "keyword": "우리은행, 4연패 탈출",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-11-30T11:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[승리뷰] ‘4연패 탈출+시즌 첫 70점’ 전주원 우리은행 감독, “연패 끊...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-11-30T12:44:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089669"
-    },
-    {
-     "title": "강이슬, '최연소·최소 경기' 3점 슛 900개…우리은행 4연패 탈출",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T12:32:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001407016"
-    },
-    {
-     "title": "강이슬, WKBL 역대 최연소·최소경기 3점 슛 900개 금자탑… 우리은행, ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-30T12:24:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436120"
     }
    ]
   },
@@ -143,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-11-30T11:24:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-11-30T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
