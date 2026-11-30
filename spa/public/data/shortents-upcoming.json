@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T00:05:23.914Z",
+ "builtAt": "2026-11-30T00:15:27.072Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,94 +15,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 61,
+   "articles90": 65,
    "recent20": 10,
-   "press": 50,
+   "press": 52,
    "firstArticleAt": "2026-11-29T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 10월 산업생산 1년 만에 최대폭 감소…소비·투자까지 '트리플 감...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T00:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130084459715"
+     "title": "10월 생산·소비·투자 '트리플 감소'…소비 6년 3개월 만 최대폭↓",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T00:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2024827"
     },
     {
-     "title": "10월 생산·소비·투자 두 달 만에 동반 감소…소매판매 4.2%↓",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611300012"
+     "title": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001538861?sid=101"
     },
     {
-     "title": "반도체·車 생산 멈칫…10월 생산·소비·투자 나란히 감소(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316729?sid=101"
+     "title": "[속보] 생산도 소비도 투자도 꺾였다…다시 ‘트리플 감소’",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-11-30T00:10:00.000Z",
+     "link": "https://magazine.hankyung.com/job-joy/article/202611307989d"
     }
    ]
   },
   {
-   "keyword": "이재명 지지율 하락",
+   "keyword": "이 대통령 지지율 하락",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 36,
-   "recent20": 13,
-   "press": 34,
-   "firstArticleAt": "2026-11-29T22:44:00.000Z",
+   "articles90": 38,
+   "recent20": 6,
+   "press": 36,
+   "firstArticleAt": "2026-11-29T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리얼미터 \"이 대통령 국정 지지율 36.3%…민주 31.8%·국힘 42.6% 오차 범...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931174?sid=100"
+     "title": "민주당 지지율 31.8%, 4년 10개월 만에 최저.. 李도 3주 만에 하락",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-11-30T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087242?sid=100"
     },
     {
-     "title": "이 대통령 지지율 36.3%…민주당 31.8%로 4년 10개월 만에 최저",
-     "press": "kado.net",
-     "publishedAt": "2026-11-29T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214154?sid=100"
+     "title": "\"백돌이\"도 밝힌 李대통령 산행…조희대 탄핵에 관해선 \"노 코멘트\" 등 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160750?sid=101"
     },
     {
-     "title": "李대통령 국정 지지율 36.3%...3주 만에 하락",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-29T23:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567392"
-    }
-   ]
-  },
-  {
-   "keyword": "증안펀드 가동 논의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 36,
-   "recent20": 5,
-   "press": 33,
-   "firstArticleAt": "2026-11-29T22:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금융위, 5대 지주·산은 긴급 소집…증안펀드 가동 시점 논의",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/326849/?sc=Naver"
-    },
-    {
-     "title": "증안펀드 가동할까…금융위, 오늘 시장 안정 긴급회의",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-29T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980425?sid=101"
-    },
-    {
-     "title": "[마켓 프리뷰] 美 증시 훈풍에 국내 증시도 온기 돌까…증안펀드 가동 ...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-29T23:50:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130084531716"
+     "title": "이 대통령 “3년 6개월이 남았다”… 지지율 하락에도 개혁 의지",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-11-30T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087241?sid=100"
     }
    ]
   },
@@ -111,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 6,
-   "press": 28,
+   "articles90": 33,
+   "recent20": 4,
+   "press": 30,
    "firstArticleAt": "2026-11-29T22:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "트럼프 \"젠슨 황, 양키스 베이브 루스 같은 인물·애국자\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406805?sid=104"
+    },
+    {
+     "title": "트럼프 “젠슨 황은 양키스의 베이브 루스”…美 의회 청문회 앞두고 엄...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179141?sid=104"
+    },
+    {
      "title": "트럼프 \"젠슨황은 양키스의 베이브 루스\"…청문회 앞두고 '엄호'",
      "press": "edaily.co.kr",
      "publishedAt": "2026-11-30T00:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006417329?sid=104"
-    },
-    {
-     "title": "트럼프 “젠슨 황, 양키스 베이브 루스 같은 인물···우리의 천재 보호...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-29T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003485835?sid=104"
-    },
-    {
-     "title": "뉴욕증시 선물 상승세…젠슨 황 청문회·美 고용보고서 앞두고 반등 모...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-29T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316702?sid=101"
     }
    ]
   },
@@ -143,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 17,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-11-29T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"또다시 터진 추악한 인종차별!\" 韓 국가대표 양현준 향해 인종차별 저...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-11-30T00:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227394"
+    },
     {
      "title": "양현준, 스코틀랜드 리그서 인종차별 피해…30대 관중 체포",
      "press": "slist.kr",
@@ -161,12 +135,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-11-29T23:59:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/214/0001538860"
-    },
-    {
-     "title": "손흥민·이강인 이어 양현준도 당했다…'눈 찢기' 인종차별 피해",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448063?sid=104"
     }
    ]
   },
@@ -175,13 +143,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 6,
-   "press": 15,
+   "articles90": 17,
+   "recent20": 4,
+   "press": 16,
    "firstArticleAt": "2026-11-29T22:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "건강검진 1년 만에 폐암 4기 진단⋯의심 소견 놓친 의사, 3억 5천만원 배...",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-30T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079421?sid=102"
+    },
     {
      "title": "동양생명, 종신·암보험 출시···보장 수요 대응",
      "press": "seoulfn.com",
@@ -193,44 +167,38 @@
      "press": "medicaltimes.com",
      "publishedAt": "2026-11-29T23:56:00.000Z",
      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172215&ref=naverpc"
-    },
-    {
-     "title": "폐암 진단 놓친 의사 상대로 배상 청구한 의사…법원, 노동력 상실 인과...",
-     "press": "rapportian.com",
-     "publishedAt": "2026-11-29T23:56:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243011"
     }
    ]
   },
   {
-   "keyword": "골프",
+   "keyword": "lg유플러스",
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T22:42:00.000Z",
-   "exclusive": false,
+   "articles90": 13,
+   "recent20": 12,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T23:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 법원이 재개발 제동 건 골프장 침수에 \"신이 지켜본 결과\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316725?sid=104"
+     "title": "LG유플러스, 협력사 38곳과 맞손...이웃에 겨울나기 '사랑의 꾸러미' 전...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509438"
     },
     {
-     "title": "트럼프, 공공 골프장 침수에 \"신이 지켜보신 결과\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-29T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002439836?sid=104"
+     "title": "LG유플러스·협력사, 취약 어르신 겨울나기 지원…꾸러미 430상자 전달",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160749?sid=105"
     },
     {
-     "title": "'젠슨 황 복귀' 밀어준 트럼프·밴스, 주말 골프…\"일을 훌륭하게 해\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654181?sid=104"
+     "title": "SKT·LG유플러스, 5G 단독모드 상용화 … 맞춤형 통신 서비스 시대 연다",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T00:06:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050037.html"
     }
    ]
   },
@@ -240,10 +208,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T22:40:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-29T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,49 +236,23 @@
    ]
   },
   {
-   "keyword": "lg유플러스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 7,
-   "press": 8,
-   "firstArticleAt": "2026-11-29T23:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG유플러스, 38개 협력사와 '상생의 온기' 전한다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130081746582"
-    },
-    {
-     "title": "LG유플러스, 협력사와 13년째 ‘겨울 온기’..취약 어르신 꾸러미 430상...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4334926"
-    },
-    {
-     "title": "38개 협력사와 맞잡은 손, 지역사회 겨울 녹인다…LG유플러스, 13년째 '사...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95911"
-    }
-   ]
-  },
-  {
    "keyword": "정준하",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-11-29T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"그 돈이면 밥 사 먹지\"…'가격 논란' 정준하 요거트, 정말 비쌀까",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T00:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130090741849"
+    },
     {
      "title": "‘미우새’ 정준하, 아들 4개 국어 자랑 \"유전자는 엄마 닮았다\"",
      "press": "enter.etoday.co.kr",
@@ -322,44 +264,6 @@
      "press": "stardailynews.co.kr",
      "publishedAt": "2026-11-29T23:48:00.000Z",
      "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603425"
-    },
-    {
-     "title": "정준하子 로하 근황, GD도 '좋아요' 누른 아이돌 재능+4개국어까지 \"기획...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-29T23:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641493"
-    }
-   ]
-  },
-  {
-   "keyword": "회사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T23:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "결혼정보회사 듀오, 연말 연애 인식 조사...男 ‘경제적 여유’·女 ‘만...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026112513394327299aeda69934_30"
-    },
-    {
-     "title": "결혼정보회사 듀오, 연말 연애 시작 최대 장벽은 ‘만남 기회 부족’",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026112513412666889aeda69934_29"
-    },
-    {
-     "title": "결혼정보회사 듀오, 크리스마스 전 연애 조건 조사...35% ‘새로운 만남...",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-11-30T00:02:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026112513404464739aeda69934_7"
     }
    ]
   },
@@ -368,30 +272,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T22:44:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이주연, '사랑이 온다'서 박유나에 따끔한 일침",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-30T00:08:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289398"
+    },
+    {
+     "title": "하석진♥안희연 ‘사랑이 온다’ 최고 시청률 돌파 ‘백거짓’ 제치고...",
+     "press": "newsen.com",
+     "publishedAt": "2026-11-30T00:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192547"
+    },
     {
      "title": "'사랑이 온다' 배윤규, \"희나가 생각나서\"…이별 후에도 남은 마음",
      "press": "gpkorea.com",
      "publishedAt": "2026-11-29T23:52:00.000Z",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149156"
+    }
+   ]
+  },
+  {
+   "keyword": "이윤진 압구정 아파트 부인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이윤진, 압구정 아파트 매입설 부인… \"잘못된 정보\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-29T23:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000968489"
     },
     {
-     "title": "'사랑이 온다' 배윤규, 헤어진 연인 가족까지 챙겼다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-11-29T23:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289372"
+     "title": "이윤진, 90억 압구정 아파트에 입주?…”집 위치 공개 안해, 잘못된 정보...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T23:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544164"
     },
     {
-     "title": "사랑이 온다 배윤규, 정보민 순애보",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-29T23:34:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300103"
+     "title": "이윤진, 압구정 아파트 매입설에 황당…\"잘못된 정보\" 직접 부인 [★해...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-29T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085284"
     }
    ]
   },
@@ -400,10 +336,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T22:39:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -426,45 +362,13 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
     }
    ]
-  },
-  {
-   "keyword": "이윤진 압구정 아파트 부인",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-29T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이윤진, 90억 압구정 아파트에 입주?…”집 위치 공개 안해, 잘못된 정보...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544164"
-    },
-    {
-     "title": "이윤진, 압구정 아파트 매입설 부인… \"잘못된 정보\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968489"
-    },
-    {
-     "title": "이윤진, 압구정 아파트 매입설에 황당…\"잘못된 정보\" 직접 부인 [★해...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-29T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085284"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2045,
-  "matched": 989,
-  "avgLeadMin": 726,
+  "flagged": 2039,
+  "matched": 983,
+  "avgLeadMin": 724,
   "recent": [
    {
     "keyword": "김혜수 임지호 묘소",
