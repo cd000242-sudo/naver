@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T07:16:26.665Z",
+ "builtAt": "2026-11-30T07:26:30.065Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "헌법재판관 미임명 징역",
+   "keyword": "한덕수 징역 3년 선고",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 66,
-   "recent20": 6,
-   "press": 55,
-   "firstArticleAt": "2026-11-30T06:18:00.000Z",
+   "articles90": 70,
+   "recent20": 10,
+   "press": 58,
+   "firstArticleAt": "2026-11-30T06:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"재판 영향 미칠 목적\"…'헌법재판관 미임명' 한덕수 전 총리, 징역 3년",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T07:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448444?sid=102"
+     "title": "'헌법재판관 미임명' 한덕수 징역 3년…\"내란극복 늦어져 현재도 혼란\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T07:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215381?sid=102"
     },
     {
-     "title": "[속보] 한덕수, 헌법재판관 미임명 사건도 징역 3년 선고됐다",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-11-30T07:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139029?sid=100"
+     "title": "‘헌법재판관 미임명’ 한덕수 징역 3년…法 “헌재 역할·기능 훼손 위...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654863"
     },
     {
-     "title": "'헌법재판관 미임명' 한덕수 1심서 징역 3년…직무유기 혐의 유죄 판단",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-11-30T07:06:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131248"
+     "title": "‘헌법재판관 미임명’ 한덕수 1심서 징역 3년 선고…“내란 단죄 늦어...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611300175"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵 추진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 77,
+   "recent20": 18,
+   "press": 46,
+   "firstArticleAt": "2026-11-30T06:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공매도 금지와 대법원장 탄핵의 원칙",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-11-30T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143326?sid=100"
+    },
+    {
+     "title": "이기인 ‘조희대 탄핵 반대’ 무기한 단식 돌입",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687712?sid=100"
+    },
+    {
+     "title": "범여권 5당, '조희대 탄핵' 첫 회의...\"국민 여론 살펴야\" 속도 조절 의...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440130?sid=100"
     }
    ]
   },
@@ -48,24 +80,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 40,
-   "recent20": 9,
-   "press": 39,
-   "firstArticleAt": "2026-11-30T05:47:00.000Z",
+   "articles90": 33,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-11-30T05:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "李대통령 \"마약 제로 대한민국\"···17개 기관 총동원 '마약 전면전' 선...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-11-30T07:14:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155204"
-    },
     {
      "title": "이 대통령, '마약범죄 전면전 범정부 전략회의' 주재…\"모든 기관이 역...",
      "press": "kihoilbo.co.kr",
      "publishedAt": "2026-11-30T07:14:00.000Z",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042607"
+    },
+    {
+     "title": "李대통령 \"마약 제로 대한민국\"···17개 기관 총동원 '마약 전면전' 선...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-30T07:14:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155204"
     },
     {
      "title": "이 대통령 “마약범죄 척결, 시급한 국정 과제...전면전 실행해야”",
@@ -76,163 +108,34 @@
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵소추 추진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 63,
-   "recent20": 16,
-   "press": 34,
-   "firstArticleAt": "2026-11-30T05:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"시시각각 준비…빠르게\" 조희대 탄핵 범진보 5당 공동 대응 킥오프",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T07:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448443?sid=100"
-    },
-    {
-     "title": "개혁신당 이기인 비대위원장, “조희대 탄핵 막겠다” 단식 돌입",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-30T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834626?sid=100"
-    },
-    {
-     "title": "범여권 5당, ‘조희대 탄핵 공동추진단’ 첫 공식 회의…“빠른 시일 내...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303870?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이기인 단식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 50,
-   "recent20": 14,
-   "press": 33,
-   "firstArticleAt": "2026-11-30T06:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 개혁신당 이기인 비대위원장 '조희대 탄핵 반대 무기한 단식농성...",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-30T07:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453418"
-    },
-    {
-     "title": "이기인, '조희대 탄핵 반대' 단식 … \"장난으로 대법원장 탄핵하는 나라...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-30T07:14:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050303.html"
-    },
-    {
-     "title": "개혁신당 이기인 비대위원장, “조희대 탄핵 막겠다” 단식 돌입",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-30T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834626?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "정원오 출장 의혹 송치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-11-30T05:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김재섭 '캉쿤의혹' 송치…정원오 여론조사왜곡 의혹은 불송치(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T07:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472056?sid=102"
-    },
-    {
-     "title": "김재섭, '정원오 칸쿤 의혹 제기' 송치에 \"與, 경찰을 민주파출소로 길...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354112?sid=100"
-    },
-    {
-     "title": "'정원오 캉쿤 의혹 제기' 국힘 김재섭 의원 공직선거법 위반 혐의 송치",
-     "press": "busan.com",
-     "publishedAt": "2026-11-30T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409649?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "우승",
    "sources": [
     "google"
    ],
    "articles90": 23,
-   "recent20": 1,
+   "recent20": 2,
    "press": 21,
-   "firstArticleAt": "2026-11-30T06:10:00.000Z",
+   "firstArticleAt": "2026-11-30T06:16:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654862"
+    },
+    {
+     "title": "성남시청팀, 전국복싱선수권 5체급 우승...국가대표 5명 배출",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T07:19:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/052/0002440131"
+    },
     {
      "title": "단일 실업팀서 2027 복싱 대표 5명 배출…성남시청 5체급 우승",
      "press": "yna.co.kr",
      "publishedAt": "2026-11-30T07:00:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016472020"
-    },
-    {
-     "title": "심현우, G투어 혼성대회 최종전서 16언더파로 우승",
-     "press": "m-i.kr",
-     "publishedAt": "2026-11-30T06:56:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025139"
-    },
-    {
-     "title": "한국교통대 테니스부 맹민석, 전국대회 복식 우승",
-     "press": "inews365.com",
-     "publishedAt": "2026-11-30T06:52:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=945908"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성중공업",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-11-30T05:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성중공업, 9703억 원 자기주식 전량 소각",
-     "press": "idomin.com",
-     "publishedAt": "2026-11-30T07:12:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2020911"
-    },
-    {
-     "title": "삼성중공업, 자사주 9703억원 전량 소각… 주주환원 강화",
-     "press": "the-biz.co.kr",
-     "publishedAt": "2026-11-30T07:06:00.000Z",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732438"
-    },
-    {
-     "title": "삼성중공업, 자사주 9703억어치 소각…\"주주가치 제고\"",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-11-30T06:50:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196406"
     }
    ]
   },
@@ -244,28 +147,61 @@
    ],
    "articles90": 21,
    "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-11-30T05:48:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-11-30T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포스코청암재단, 관악구 화재 의인 박진용씨 '포스코히어로즈 선정'",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T07:07:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130001172"
+     "title": "관악구 화재서 외국인 16명 대피시킨 박진용 씨 '포스코히어로즈' 선정",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T07:20:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025213"
     },
     {
-     "title": "창사 첫 파업 겪은 포스코, 5개월 만에 임금협상 타결…철강업계 한숨 ...",
-     "press": "thepublic.kr",
+     "title": "철강 위기 속 포스코 노사 대타협…박성현 광양시장, 노사의 결단에 박...",
+     "press": "viva100.com",
+     "publishedAt": "2026-11-30T07:16:00.000Z",
+     "link": "https://www.viva100.com/article/20261130501207"
+    },
+    {
+     "title": "박성현 광양시장, 포스코 노사에 축하와 감사의 서한문 전달",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-30T07:16:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631865"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성중공업",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-11-30T05:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[산업 브리핑] HD현대·삼표산업·삼성중공업·SM그룹",
+     "press": "niceeconomy.co.kr",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92080"
+    },
+    {
+     "title": "삼성중공업, 9703억 원 자기주식 전량 소각",
+     "press": "idomin.com",
+     "publishedAt": "2026-11-30T07:12:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2020911"
+    },
+    {
+     "title": "삼성중공업, 자사주 9703억원 전량 소각… 주주환원 강화",
+     "press": "the-biz.co.kr",
      "publishedAt": "2026-11-30T07:06:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329094"
-    },
-    {
-     "title": "포스코 임단협 극적 타결…박성현 광양시장 \"상생의 결실\"",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-11-30T07:04:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430466"
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732438"
     }
    ]
   },
@@ -274,13 +210,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
+   "articles90": 23,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-11-30T05:48:00.000Z",
+   "firstArticleAt": "2026-11-30T06:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한예리 \"처음엔 억지로 책 펼쳐…'인생 책' 만나고 싶어요\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T07:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/001/0016472067"
+    },
     {
      "title": "[포토] 정상훈-한예리-원소윤, '억지로 독서 클럽' 주역들",
      "press": "slist.kr",
@@ -292,12 +234,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-11-30T07:01:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014354100"
+    }
+   ]
+  },
+  {
+   "keyword": "전력",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 7,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T07:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK에코플랜트, AI 데이터센터 전력 효율 고도화…효성중공업 공동 개발",
+     "press": "greened.kr",
+     "publishedAt": "2026-11-30T07:19:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=355967"
     },
     {
-     "title": "\"억지로 권하지 않아\"…10년 만에 KBS서 부활, \"창피해하지 말고 펼쳐보...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-30T07:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786849"
+     "title": "전력 수요 큰 AI 데이터센터…SK에코플랜트, 전력 설계 강화",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-30T07:18:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089255"
+    },
+    {
+     "title": "효성, 전체 승진자 40%가 중공업서…전력호황에 '승진잔치' 열렸다",
+     "press": "bloter.net",
+     "publishedAt": "2026-11-30T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094034?sid=101"
     }
    ]
   },
@@ -307,10 +275,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T05:47:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -335,81 +303,23 @@
    ]
   },
   {
-   "keyword": "고속도로",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T05:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강진군, 고속도로 개통 앞두고 '반값여행' 홍보…관광객 유치 나서",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-30T06:58:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089535"
-    },
-    {
-     "title": "함양~창녕 고속도로 다음달 2일 개통…통행시간 28분 단축",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654321?sid=101"
-    },
-    {
-     "title": "영천시, 고속도로 영천휴게소서 샤인머스켓 특별 판매행사 개최",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-30T06:50:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089510"
-    }
-   ]
-  },
-  {
-   "keyword": "전력",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T06:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전력망 확충 '최우선'이라더니…한전, 대형 공사 공고액 반토막",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-11-30T07:14:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51701"
-    },
-    {
-     "title": "SK에코플랜트, AI DC 차세대 전력설계 역량 강화",
-     "press": "econovill.com",
-     "publishedAt": "2026-11-30T07:12:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758919"
-    },
-    {
-     "title": "한국전력공사, 노후 배전설비 진단 효율 10배 높여",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-30T07:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771010?sid=105"
-    }
-   ]
-  },
-  {
    "keyword": "한국거래소",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T06:32:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국거래소마저 해킹에 뚫렸다…상장사 공시담당자 138명 개인정보 유출",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326303"
+    },
     {
      "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
      "press": "ddaily.co.kr",
@@ -421,24 +331,19 @@
      "press": "koreareport.co.kr",
      "publishedAt": "2026-11-30T07:06:00.000Z",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55334"
-    },
-    {
-     "title": "상장사 공시망도 해킹 표적...한국거래소 공시담당자 138명 개인정보 유...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-11-30T07:06:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329088"
     }
    ]
   },
   {
    "keyword": "희망의 인문학 수료식",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 37,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T05:54:00.000Z",
+   "articles90": 35,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T06:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -458,71 +363,71 @@
      "title": "희망의 인문학 수료식서 박수치는 오세훈 시장",
      "press": "newspim.com",
      "publishedAt": "2026-11-30T06:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130001107"
+     "link": "https://www.newspim.com/news/view/20261130001109"
     }
    ]
   },
   {
-   "keyword": "119",
+   "keyword": "KIA, 영아보호소에 기금 전달",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T06:44:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "117년 전 신한민보 복원…창간호인데 왜 지령 제119호일까",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-11-30T07:03:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065594466698928"
-    },
-    {
-     "title": "임실소방서 119 특수대응단과 합동 훈련 실시",
-     "press": "domin.co.kr",
-     "publishedAt": "2026-11-30T06:54:00.000Z",
-     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577343"
-    },
-    {
-     "title": "\"119가 이송병원 결정\" 입법예고…의료계는 반발",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354029?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한학자 정교유착 2심 구형",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T05:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T06:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "통일교 한학자 2심 징역 13년 구형… \"정교분리 정면 배치\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968593?sid=102"
+     "title": "KIA, 연고지 영아보호소에 사랑의 기금 전달…밝은안과21병원 월간 MVP 상...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T06:50:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004215344"
     },
     {
-     "title": "특검, '정교 유착' 한학자 2심도 징역 13년 구형",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440076?sid=102"
+     "title": "KIA 뜻깊은 나눔, 영아일시보호소에 '사랑의 기금' 전달...한준수 \"나눔...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005647156"
     },
     {
-     "title": "특검, 통일교 한학자 '정교유착' 혐의 2심서도 총 징역 13년 구형",
+     "title": "KIA 타이거즈, 광주 영아일시보호소에 월간 MVP 적립 기금 전달",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289762"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석, 반도체 기업 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T06:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석, 반도체 소부장 기업 찾아 “경쟁력 지속·성과 공유해야”…국...",
+     "press": "etnews.com",
+     "publishedAt": "2026-11-30T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003491511?sid=100"
+    },
+    {
+     "title": "김민석 \"반도체 우위 어떻게 지속할지, 성과 어떻게 공유할지 고민\"",
      "press": "newsis.com",
-     "publishedAt": "2026-11-30T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014353739?sid=102"
+     "publishedAt": "2026-11-30T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014354128?sid=100"
+    },
+    {
+     "title": "김민석, 천안 반도체 소부장 기업 찾아 \"AI시대 선도적 역할\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318294?sid=100"
     }
    ]
   },
@@ -557,43 +462,11 @@
      "link": "https://m.entertain.naver.com/article/003/0014353973"
     }
    ]
-  },
-  {
-   "keyword": "김민석 대표, 반도체 기업 방문",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-11-30T06:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 \"반도체 우위 어떻게 지속할지, 성과 어떻게 공유할지 고민\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T07:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354128?sid=100"
-    },
-    {
-     "title": "김민석, 천안 반도체 소부장 기업 찾아 \"AI시대 선도적 역할\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318294?sid=100"
-    },
-    {
-     "title": "반도체 소· 부· 장 기업 티에스이(TSE) 방문한 김민석 민주당 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T06:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318187?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
+  "flagged": 1999,
   "matched": 972,
   "avgLeadMin": 744,
   "recent": [
