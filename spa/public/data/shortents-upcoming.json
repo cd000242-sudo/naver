@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T23:40:29.268Z",
+ "builtAt": "2026-11-30T23:50:32.567Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "삼성SDI 소듐 배터리 기술",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 19,
    "recent20": 10,
-   "press": 13,
+   "press": 19,
    "firstArticleAt": "2026-11-30T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI, 무음극 소듐 배터리 난제 풀었다…초박막 코팅으로 수명 18배↑",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-11-30T23:36:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219065"
+     "title": "삼성SDI, '소금 배터리' 수명 18배 늘리는 코팅 기술 개발",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161252?sid=101"
     },
     {
-     "title": "삼성SDI, ‘소금 배터리’ 수명 18배 늘린 코팅 기술 개발",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-30T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486115?sid=101"
+     "title": "삼성SDI, 차세대 소듐 배터리 수명 향상 기술 개발",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472771?sid=101"
     },
     {
-     "title": "삼성SDI, 차세대 ESS '소듐 배터리' 수명 향상 기술 개발",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557032?sid=101"
+     "title": "삼성SDI, 독자 코팅 기술로 차세대 소듐배터리 수명 늘렸다",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-11-30T23:47:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644417"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 11,
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
    "firstArticleAt": "2026-11-30T22:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[미세먼지] 대전·세종·충남·전북 초미세먼지 '나쁨'…수도권은 오전...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-11-30T23:34:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887718"
+     "title": "경기도, 12월부터 '미세먼지 계절관리제' 시행",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-30T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849983?sid=102"
     },
     {
-     "title": "[일일 국내 미세먼지 예보 : 2026년 12월 1일]",
-     "press": "e-platform.net",
-     "publishedAt": "2026-11-30T23:30:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107464"
-    },
-    {
-     "title": "경기도, 제8차 미세먼지 계절관리제 시행…초미세먼지 22㎍/㎥ 목표",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318895?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 징계",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T22:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희, 당원권 정지 2년 재심 신청…김민석 정치적 해법 주목",
+     "title": "음성군, 제8차 미세먼지 계절관리제 시행…내년 3월까지 저감 대책",
      "press": "gukjenews.com",
-     "publishedAt": "2026-11-30T23:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768178"
+     "publishedAt": "2026-11-30T23:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767996"
     },
     {
-     "title": "최민희 \"정치적 사형 선고\" 소송전 예고…與 지지율 4년10개월 만 '최저...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654410?sid=100"
-    },
-    {
-     "title": "정청래, 징계받은 날 최민희에게 \"이 또한 지나가리라\" 위로",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318873?sid=100"
+     "title": "영산강환경청, 제8차 미세먼지 계절관리제 산업·수송 감축 추진",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T23:40:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025325"
     }
    ]
   },
@@ -111,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T22:14:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-30T22:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,145 +107,56 @@
    ]
   },
   {
-   "keyword": "엄지원 부친상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, 부친상 비보…엄이웅 前 경북도 정무부지사 별세",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T23:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557030"
-    },
-    {
-     "title": "엄지원, 부친상 비보… 슬픔 속 빈소 지켜",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T23:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968726"
-    },
-    {
-     "title": "슬픔 속 빈소 지키는 중… 배우 엄지원 관련 갑작스러운 '비보' 전해졌다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-30T23:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179202"
-    }
-   ]
-  },
-  {
-   "keyword": "김민 산불 표창",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T23:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 김민, 표창 받았다…'대형 산불' 번질 뻔한 화재 막아",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T23:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/055/0001407100"
-    },
-    {
-     "title": "배우 김민, 산불 발견하자 직접 진화…강원도지사 표창",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T23:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000060"
-    },
-    {
-     "title": "'산불 진화' 김민, '나혼산' 조작 의혹 일축..\"소중한 집인데 속상해\" 억...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-30T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647325"
-    }
-   ]
-  },
-  {
-   "keyword": "경산시",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T22:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경산시, 경산사랑(愛)카드 ‘연말 이벤트'...15일까지",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T22:56:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654980"
-    },
-    {
-     "title": "경산시 다용도 공장서 불…50대 여성 중상",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704775?sid=102"
-    },
-    {
-     "title": "경산시 자원봉사자 대회 열려",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-11-30T22:32:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430597"
-    }
-   ]
-  },
-  {
-   "keyword": "허양임 아들 승재에 미안해 눈물",
+   "keyword": "수지, 장기출장 안갈게",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T22:26:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'고지용과 이혼' 허양임, 여권 착각에 아들만 비행기 못 타…\"기특하고...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-30T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129354"
+     "title": "수지, 여권·지갑 찢기고도 \"미안해\"…무슨 일이길래",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T23:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005448720"
     },
     {
-     "title": "‘고지용과 이혼’ 허양임, 훌쩍 철든 아들에 눈물…“고맙고 기특하고...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-30T22:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771256"
+     "title": "수지, 명품 지갑·여권 다 뜯겨 너덜너덜..반려견에 사과 \"장기 출장 안...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-30T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491244"
     },
     {
-     "title": "'고지용과 이혼' 허양임, 너무 일찍 철든 아들에 눈물…\"기특하고 미안...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-30T22:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085601"
+     "title": "수지, 명품 지갑·여권 전부 찢겼는데 먼저 사과 \"미안해..장기출장 안 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-30T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647330"
     }
    ]
   },
   {
    "keyword": "김병준 별세",
    "sources": [
+    "nate",
     "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-30T22:14:00.000Z",
+   "firstArticleAt": "2026-11-30T23:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'원조 친노' 김병준 전 청와대 정책실장 별세…향년 72세",
+     "press": "kado.net",
+     "publishedAt": "2026-11-30T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214394?sid=100"
+    },
     {
      "title": "김병준 전 사랑의열매 회장 별세…진보·보수 넘나든 정책 전문가",
      "press": "mediafine.co.kr",
@@ -289,21 +168,47 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-11-30T23:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000654399?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "재건축",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김시은 광주시의회 의원, 경안시장 공영주차장 재건축 전반 재검토 촉구",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T23:42:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025347"
     },
     {
-     "title": "노무현정부 정책실장 지낸 김병준 前사랑의열매 회장 별세",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-11-30T23:06:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/326975/?sc=Naver"
+     "title": "\"새집 짓는데 세금 폭탄까지?\"…분당 재건축 8개 단지 집단 반발",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-30T23:16:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089638"
+    },
+    {
+     "title": "분당 27억 대형 아파트 모친과 공동 매수해 ‘1+1 재건축’ 합가… 전문...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014354737?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1924,
-  "matched": 932,
-  "avgLeadMin": 759,
+  "flagged": 1921,
+  "matched": 929,
+  "avgLeadMin": 762,
   "recent": [
    {
     "keyword": "고등어 가격 상승",
