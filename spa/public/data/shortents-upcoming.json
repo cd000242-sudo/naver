@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T21:09:30.158Z",
+ "builtAt": "2026-11-30T21:19:33.461Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "김정은 국빈 방문 중국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-11-30T19:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"김정은 북중 국경 통과\"‥오후 베이징 도착할 듯",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539073?sid=104"
-    },
-    {
-     "title": "김정은, 中 진입한 듯…오후 베이징 도착 전망",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931527?sid=104"
-    },
-    {
-     "title": "김정은 위원장 전용열차, 1일 새벽 북중 국경 통과",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-11-30T20:56:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466826"
-    }
-   ]
-  },
-  {
-   "keyword": "겨울",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T20:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "겨울 문 활짝 연 호텔가…먹거리·즐길거리로 연말 특수 공략",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354700?sid=101"
-    },
-    {
-     "title": "홀덤펍·무인전자담배점…‘겨울방학’ 청소년 유해업소 단속 강화",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687862?sid=102"
-    },
-    {
-     "title": "눈이 오지 않아도 괜찮아, 겨울을 즐기는 세 권의 동화",
-     "press": "readersnews.com",
-     "publishedAt": "2026-11-30T21:00:00.000Z",
-     "link": "https://www.readersnews.com/news/articleView.html?idxno=200875"
-    }
-   ]
-  },
-  {
-   "keyword": "탄핵",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 27,
+   "recent20": 6,
+   "press": 19,
    "firstArticleAt": "2026-11-30T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“사법수장 탄핵소추는 날카로운 칼…독립원칙 훼손” 국제법관협회 부...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179400?sid=102"
+     "title": "김정은, 중국 진입해 오후 베이징 도착 전망…북중 정상회담 '촉각'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407045?sid=104"
     },
     {
-     "title": "[계엄사태 2년] ②탄핵 연대 해체된 여당…계엄 강 못넘은 야당",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472590?sid=100"
+     "title": "김정은 전용열차 中 진입…오늘 오후 베이징 도착할 듯",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-30T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771239?sid=100"
     },
     {
-     "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472591?sid=100"
+     "title": "\"김정은 전용열차 中 진입한 듯…오후 베이징 도착 전망\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T21:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201060629571"
     }
    ]
   },
@@ -112,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-11-30T20:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "보수정당 살린 김병준 한국당 전 비대위원장 별세",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
+    },
     {
      "title": "‘원조 친노’서 보수정당 비대위원장까지…김병준 전 사랑의열매 회장...",
      "press": "etoday.co.kr",
@@ -130,12 +72,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-11-30T20:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000931512?sid=100"
-    },
-    {
-     "title": "노무현 정책실장·자유한국당 비대위원장 지낸 김병준 전 사랑의열매 회...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-30T20:44:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179186"
     }
    ]
   },
@@ -174,7 +110,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
+  "flagged": 1919,
   "matched": 940,
   "avgLeadMin": 754,
   "recent": [
