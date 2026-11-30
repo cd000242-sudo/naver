@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T13:47:21.550Z",
+ "builtAt": "2026-11-30T13:57:24.717Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,95 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 7,
-   "press": 35,
-   "firstArticleAt": "2026-11-30T12:18:00.000Z",
+   "articles90": 47,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-11-30T12:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "與 “법관대표회의, 국민보다 조희대 대법원장 안위 선택”",
-     "press": "biz.chosun.com",
+     "title": "국힘 “법관대표들 ‘부당탄핵 반대’ 용기에 박수…李 재판 재개해야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T13:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569031?sid=100"
+    },
+    {
+     "title": "법관회의 '曺 탄핵 반대'…與 \"자기 변론\" 野 \"엄중한 경고\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T13:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318664?sid=100"
+    },
+    {
+     "title": "與, 법관회의 曺 탄핵 반대에 \"내란 땐 입장도 못 내더니…자기변론\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T13:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448595?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 단둥",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T12:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국정원 \"김정은, 정상외교 후 12월 3일 복귀\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931462?sid=100"
+    },
+    {
+     "title": "한 달 만에 다시 베이징으로 간 김정은 위원장, 누구를 향한 메시지인가...",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-11-30T13:54:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218409"
+    },
+    {
+     "title": "시진핑 주석, 방중 김정은 위원장과 양자관계 논의",
+     "press": "asiatoday.co.kr",
      "publishedAt": "2026-11-30T13:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208334?sid=100"
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011843"
+    }
+   ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T12:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인터넷우체국 해킹 … 73만여명 이름·주소·전화번호 유출",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T13:56:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050402.html"
     },
     {
-     "title": "전국 법관대표들 \"재판독립 뿌리째 흔드는 부당한 탄핵 반대\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-30T13:32:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786003"
+     "title": "인터넷우체국 뚫렸다…등기우편 고객 73만여 명 이름·주소·번호 줄줄...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-11-30T13:10:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261130519827?OutUrl=naver"
     },
     {
-     "title": "밖엔 집회·안에선 마라톤 회의…긴장속 법관회의(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T13:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354546?sid=102"
+     "title": "인터넷우체국 해킹으로 73만여명 개인정보 유출",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-30T13:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704667?sid=101"
     }
    ]
   },
@@ -47,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T12:19:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T12:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,107 +140,42 @@
    ]
   },
   {
-   "keyword": "김정은 방중 단둥",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T12:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑 주석, 방중 김정은 위원장과 양자관계 논의",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-30T13:36:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011843"
-    },
-    {
-     "title": "김정은, 집권 이후 첫 중국 국빈 방문…북중 정상 6개월 만에 회동",
-     "press": "voakorea.com",
-     "publishedAt": "2026-11-30T12:58:00.000Z",
-     "link": "https://www.voakorea.com/a/kju-s-visit-to-china-113026/8229405.html"
-    },
-    {
-     "title": "[김종석의 리포트]김정은 방중 열차, 지금 어디쯤?",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-30T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369188?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T12:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인터넷우체국 뚫렸다…등기우편 고객 73만여 명 이름·주소·번호 줄줄...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-11-30T13:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261130519827?OutUrl=naver"
-    },
-    {
-     "title": "인터넷우체국 해킹으로 73만여명 개인정보 유출",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T13:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704667?sid=101"
-    },
-    {
-     "title": "인터넷우체국 해킹에 73만여명 개인정보 털려",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-11-30T13:02:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757140"
-    }
-   ]
-  },
-  {
-   "keyword": "전면전 모든 역량 결집해",
+   "keyword": "DL 회장 갑질 논란",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-30T12:24:00.000Z",
+   "firstArticleAt": "2026-11-30T12:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"마약과 전면전\"…범정부 총력 대응 지시",
-     "press": "the-today.com",
-     "publishedAt": "2026-11-30T13:46:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94330"
+     "title": "DL 주가, 이해욱 '심야 갑질' 논란에 8%대 급락…노동부 조사 착수",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-11-30T13:10:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95357"
     },
     {
-     "title": "이 대통령 “마약범죄 전면전 선포”…첫 범정부 회의 주재",
+     "title": "[김종석의 샷]다시 등장한 ‘갑질 회장’",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-30T12:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369198?sid=102"
+    },
+    {
+     "title": "DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304133?sid=100"
-    },
-    {
-     "title": "李 대통령 \"마약 전면전…모든 기관 결집\"",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-11-30T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566946"
+     "publishedAt": "2026-11-30T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304114?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1924,
-  "matched": 936,
+  "flagged": 1923,
+  "matched": 935,
   "avgLeadMin": 727,
   "recent": [
    {
