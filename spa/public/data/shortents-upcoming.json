@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T00:55:40.610Z",
+ "builtAt": "2026-11-30T01:05:43.865Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "민주당 지지율 최저",
+   "keyword": "삼성전자 SK하이닉스 급등",
    "sources": [
     "signal.bz"
    ],
    "articles90": 27,
    "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-11-29T23:26:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-11-30T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 지지율 3주 만에 하락…민주, 31.8%로 2022년 1월 이후 최저",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T00:50:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654537"
+     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406817?sid=101"
     },
     {
-     "title": "민주당 지지율, 4년10개월만 '최저치'...李대통령도 '하락'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-11-30T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274397?sid=100"
+     "title": "[특징주] 삼성전자·SK하이닉스, 미국 반도체주 훈풍.. 동반 '강세'",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-30T01:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261130094753701944093b5d4e_1"
     },
     {
-     "title": "[리얼미터] 李 대통령 지지율 36.3%…민주 31.8% 국힘 42.6%",
-     "press": "iminju.net",
-     "publishedAt": "2026-11-30T00:42:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173288"
+     "title": "코스피, 3%대 급등하며 '5000피' 탈환…증안펀드 기대감 ↑",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-11-30T00:56:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90435"
     }
    ]
   },
   {
-   "keyword": "삼성전자서비스 서비스센터 확대",
+   "keyword": "36.3% 3주만에 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 1,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "articles90": 26,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-11-29T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자서비스, '현금 없는 서비스센터' 전국 확대",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215053?sid=101"
+     "title": "이 대통령 지지율 36.3%… 민주당은 4년 10개월 만에 최저 [리얼미터]",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731617"
     },
     {
-     "title": "삼성전자서비스, 전국 매장에서 ‘현금 없는 서비스센터’ 운영",
-     "press": "inthenews.co.kr",
-     "publishedAt": "2026-11-30T00:30:00.000Z",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95156"
+     "title": "李지지율 36.3%, 3주 만에 하락…민주당 31.8% VS 국힘 42.6%[리얼미터]",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-11-30T01:00:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=328987"
     },
     {
-     "title": "삼성전자서비스, 현금 없는 서비스센터 전국 확대 … 12월 1일 시행",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-11-30T00:28:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050057.html"
+     "title": "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-11-30T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143266?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 중징계",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 11,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희, 당원 자격정지 2년 징계에 \"정치적 사형 선고\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173292"
+    },
+    {
+     "title": "'당원권 2년 정지' 최민희 \"정치적 사형선고 받은 상태\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980435?sid=100"
+    },
+    {
+     "title": "최민희 \"재심 안 받아들여지면 법적 대응...친청계 수모겪고 있다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448122?sid=100"
     }
    ]
   },
@@ -80,12 +112,18 @@
     "google"
    ],
    "articles90": 23,
-   "recent20": 7,
+   "recent20": 6,
    "press": 22,
-   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "firstArticleAt": "2026-11-29T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“위암 될 뻔, 아내 덕분에 살아”…팝핀현준, 몰라보게 야윈 근황",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-30T01:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005770725"
+    },
     {
      "title": "루닛, AI 활용해 유방암 판독 부담 절반 감축…RSNA 추천 연구 선정",
      "press": "biotimes.co.kr",
@@ -97,27 +135,123 @@
      "press": "whosaeng.com",
      "publishedAt": "2026-11-30T00:50:00.000Z",
      "link": "http://www.whosaeng.com/175730"
+    }
+   ]
+  },
+  {
+   "keyword": "금융위 증안펀드 긴급회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-11-29T23:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 금융위, 금융권 긴급회의 참석하는 은행지주 회장들",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849483?sid=101"
     },
     {
-     "title": "\"친구와 함께 뛰며 일상으로\"…충북대병원, 소아청소년 암생존자 체육대...",
-     "press": "ccreview.co.kr",
-     "publishedAt": "2026-11-30T00:50:00.000Z",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=363991"
+     "title": "금융위, 5대 금융지주 긴급 소집…증안펀드 20조원 확대 검토",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-11-30T00:58:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196279"
+    },
+    {
+     "title": "금융위, 금융권 긴급회의 열어…10조원대 증안펀드 가동 주목",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T00:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470453?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "유캐스트",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-11-30T00:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'4년 만에 청약 미달' 유캐스트, 상장 첫날 18% 급락 [핫종목]",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316915?sid=101"
+    },
+    {
+     "title": "청약 미달되더니…유캐스트 코스닥 상장일 급락 [이런국장 저런주식]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687513?sid=101"
+    },
+    {
+     "title": "[특징주] '일반청약 미달' 유캐스트 상장 첫날 20%대 급락",
+     "press": "inews24.com",
+     "publishedAt": "2026-11-30T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079446?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무부 장관 취임",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 10,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 법무장관 “공소취소, 법과 원칙따라 검사들이 처리할 것”",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766145?sid=102"
+    },
+    {
+     "title": "이용철 법무장관 \"李공소취소, 법·원칙따라 검사들이 처리할 것\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/326861/?sc=Naver"
+    },
+    {
+     "title": "이용철 법무장관 첫 출근...\"공소 취소, 법과 원칙 따라 검사들이 처리...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567446"
     }
    ]
   },
   {
    "keyword": "스페인 총선 승리",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-11-29T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "스페인 우파·극우 총선 승리, ‘36년 독재자’ 재평가 계기 될까 [이 사...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179148?sid=104"
+    },
     {
      "title": "132석 얻고도 연정 없인 집권 못 해…스페인 국민당, 복스 손잡나",
      "press": "jnilbo.com",
@@ -129,12 +263,38 @@
      "press": "koreareport.co.kr",
      "publishedAt": "2026-11-30T00:48:00.000Z",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55313"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 5천피 탈환",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-11-30T00:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피 '증안펀드 가동 기대감'에 장중 3%대 상승 5080선, 코스닥도 2%대...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453213"
     },
     {
-     "title": "스페인 총선, 보수·극우 연합 과반…8년 만에 정권 교체 눈앞",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012303576?sid=104"
+     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406817?sid=101"
+    },
+    {
+     "title": "'5000피' 탈환하며 출발한 코스피 [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556642?sid=101"
     }
    ]
   },
@@ -143,10 +303,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T23:27:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-11-29T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,46 +331,79 @@
    ]
   },
   {
-   "keyword": "한국, 사우디에 역전패",
+   "keyword": "장동혁 최고위 발언",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-29T23:30:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-11-30T00:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국 농구, 월드컵 예선서 사우디에 통한의 역전패... 중동 2연전 1승 1패...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T00:43:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/469/0000968497"
+     "title": "최고위 주재하는 장동혁 대표",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215063?sid=100"
     },
     {
-     "title": "'종료 8초 전 역전→2초 못 버텼다' 韓 농구, 사우디에 1점 차 분패... 문...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-30T00:38:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003491028"
+     "title": "최고위 발언하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470468?sid=100"
     },
     {
-     "title": "종료 2초 전 통한의 실점…한국 남자농구, 월드컵 예선서 사우디에 역전...",
-     "press": "stoo.com",
-     "publishedAt": "2026-11-30T00:34:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110146993557"
+     "title": "장동혁 \"李 탈옥팀 완성 직전…막는 길은 재판 재개뿐\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447180"
+    }
+   ]
+  },
+  {
+   "keyword": "5급 국가공무원 공개경쟁채용시험",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘일잘러’ 주무관 96명, 5급으로 조기승진 첫 사례",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687527?sid=100"
+    },
+    {
+     "title": "국가공무원 5급 조기승진제 첫 합격자 96명 발표…사무관 승진 평균 4년...",
+     "press": "gosiweek.com",
+     "publishedAt": "2026-11-30T00:36:00.000Z",
+     "link": "https://www.gosiweek.com/article/1065573143780953"
+    },
+    {
+     "title": "첫 5급 조기승진 합격자 96명…승진 기간 평균 4년 점프",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215035?sid=103"
     }
    ]
   },
   {
    "keyword": "농지",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "firstArticleAt": "2026-11-30T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,49 +428,23 @@
    ]
   },
   {
-   "keyword": "5급 국가공무원 공개경쟁채용시험",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국가공무원 5급 조기승진제 첫 합격자 96명 발표…사무관 승진 평균 4년...",
-     "press": "gosiweek.com",
-     "publishedAt": "2026-11-30T00:36:00.000Z",
-     "link": "https://www.gosiweek.com/article/1065573143780953"
-    },
-    {
-     "title": "첫 5급 조기승진 합격자 96명…승진 기간 평균 4년 점프",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215035?sid=103"
-    },
-    {
-     "title": "6급 96명 5급 조기승진제에 5년 만에 사무관 단다… 평균보다 4년 빨라",
-     "press": "public25.com",
-     "publishedAt": "2026-11-30T00:06:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59306"
-    }
-   ]
-  },
-  {
-   "keyword": "직장갑질119, DL그룹 사과 촉구",
+   "keyword": "DL그룹 회장 사과하라",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-11-29T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "직장갑질119, '한밤 호출' DL그룹 회장에 \"명백한 직장 내 괴롭힘\"",
+     "press": "safetynews.co.kr",
+     "publishedAt": "2026-11-30T00:56:00.000Z",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251854"
+    },
     {
      "title": "직원 수백 명을 불러낸 밤…DL그룹이 잃은 것 [시장 엿보기]",
      "press": "biz.sbs.co.kr",
@@ -289,54 +456,40 @@
      "press": "rightknow.co.kr",
      "publishedAt": "2026-11-30T00:22:00.000Z",
      "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35496"
-    },
-    {
-     "title": "직장갑질119 “전 직원 심야 호출은 직장 내 괴롭힘”…DL그룹 회장 사과...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179138?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이윤진 압구정 아파트 부인",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T23:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이윤진, 압구정 고가 아파트 매입설 부인 \"위치 공개한 적 없다\"[셀럽톡...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-11-30T00:24:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1795998117531744005"
-    },
-    {
-     "title": "90억 압구정 아파트 매입설에… 이윤진 \"잘못된 정보\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-29T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968489?sid=103"
-    },
-    {
-     "title": "이윤진, 90억 압구정 아파트에 입주?…”집 위치 공개 안해, 잘못된 정보...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544164"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 987,
-  "avgLeadMin": 758,
+  "flagged": 2040,
+  "matched": 988,
+  "avgLeadMin": 768,
   "recent": [
+   {
+    "keyword": "박준영 변호사",
+    "hitKeyword": "박민철 변호사 연봉",
+    "hitAt": "2026-11-30T10:00:00+09:00",
+    "leadMin": 7210
+   },
+   {
+    "keyword": "이정훈 변호사",
+    "hitKeyword": "박민철 변호사 연봉",
+    "hitAt": "2026-11-30T10:00:00+09:00",
+    "leadMin": 5182
+   },
+   {
+    "keyword": "박보검",
+    "hitKeyword": "박보검 곽동연 우정",
+    "hitAt": "2026-11-30T10:00:00+09:00",
+    "leadMin": 778
+   },
+   {
+    "keyword": "골프",
+    "hitKeyword": "군 골프장 예약 부부 자격정지",
+    "hitAt": "2026-11-30T10:00:00+09:00",
+    "leadMin": 55
+   },
    {
     "keyword": "이용철 청문회 공소취소",
     "hitKeyword": "젠슨황 청문회",
@@ -372,30 +525,6 @@
     "hitKeyword": "젠슨황 청문회",
     "hitAt": "2026-11-30T09:30:00+09:00",
     "leadMin": 5585
-   },
-   {
-    "keyword": "안덕수 후보자 청문회 답변",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 5544
-   },
-   {
-    "keyword": "젠슨 황 의회 청문회",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 1372
-   },
-   {
-    "keyword": "건강",
-    "hitKeyword": "팝핀현준 건강",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 1070
-   },
-   {
-    "keyword": "10월 트리플 감소",
-    "hitKeyword": "10월 산업생산 소비 투자",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 45
    }
   ]
  }
