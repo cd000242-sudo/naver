@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T06:36:13.392Z",
+ "builtAt": "2026-11-30T06:46:15.988Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,96 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "HD하이드로젠 국민성장펀드 4000억 투자",
+   "keyword": "마약범죄 전면전 전략회의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 51,
+   "recent20": 6,
+   "press": 39,
+   "firstArticleAt": "2026-11-30T05:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "35년 만의 대통령 주재 마약 대책회의…李 “‘마약제로’ 전면전”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568941?sid=100"
+    },
+    {
+     "title": "이재명 대통령 '마약범죄 전면전' 선포… 전 부처 역량 총결집",
+     "press": "jbnews.com",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517246"
+    },
+    {
+     "title": "李대통령, 마약범죄 대응 정부 전략회의 주재... \"모든 기관이 역량 결...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202611301538471821b3279dfb36_12"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성중공업 자사주 소각",
    "sources": [
     "nate"
    ],
    "articles90": 35,
-   "recent20": 8,
-   "press": 35,
-   "firstArticleAt": "2026-11-30T05:12:00.000Z",
+   "recent20": 7,
+   "press": 33,
+   "firstArticleAt": "2026-11-30T05:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각-주주가치 제고",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96257"
+    },
+    {
+     "title": "삼성중공업 자사주 9703억 전량 소각",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366811"
+    },
+    {
+     "title": "[특징주] 삼성중공업, 9천700억 자사주 전량 소각에도 주가 3% 상승 그쳐",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-30T06:39:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9019"
+    }
+   ]
+  },
+  {
+   "keyword": "HD하이드로젠 4000억 투자 유치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 2,
+   "press": 29,
+   "firstArticleAt": "2026-11-30T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "HD하이드로젠, 국민성장펀드 '수소 1호' 선정…4000억원 조달",
+     "press": "newspost.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=227924"
+    },
     {
      "title": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치…연료전지 생산 확대",
      "press": "straightnews.co.kr",
      "publishedAt": "2026-11-30T06:28:00.000Z",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316589"
-    },
-    {
-     "title": "HD하이드로젠, 4000억원 투자 확보…수소연료전지 생산 확대",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-11-30T06:28:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82151"
     },
     {
      "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호…4000억원 투자 유치",
@@ -43,35 +108,99 @@
    ]
   },
   {
-   "keyword": "마약범죄 전면전 전략회의",
+   "keyword": "우승",
    "sources": [
-    "signal.bz",
+    "google"
+   ],
+   "articles90": 26,
+   "recent20": 14,
+   "press": 23,
+   "firstArticleAt": "2026-11-30T05:45:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "위메이드, '이미르컵 월드 챔피언십 시즌3' 성료…'Kings' 2연속 우승",
+     "press": "newsdream.kr",
+     "publishedAt": "2026-11-30T06:44:00.000Z",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123318"
+    },
+    {
+     "title": "2년 연속 우승 다짐한 삼성, 박진만 감독 \"FA 모두 같이할 거라 믿어\"",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-11-30T06:42:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/657/0000058006"
+    },
+    {
+     "title": "CFS 2026, 우승 후보 8개 팀 압축…30일 브래킷 스테이지 돌입",
+     "press": "khgames.co.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310882"
+    }
+   ]
+  },
+  {
+   "keyword": "한예리 억지로 독서",
+   "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 2,
-   "press": 34,
-   "firstArticleAt": "2026-11-30T05:18:00.000Z",
+   "articles90": 90,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-11-30T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, '마약범죄 전면전' 선포…\"전 부처 함께 대응해야\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-11-30T06:24:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025138"
+     "title": "한예리 '매력 눈웃음'[엑's HD포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-30T06:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085445"
     },
     {
-     "title": "이 대통령, 마약범죄 전면전 선언…\"전 부처가 한 몸처럼 대응해야\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-30T06:20:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731672"
+     "title": "[포토] 한예리 '독서 여신'",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-30T06:36:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785959"
     },
     {
-     "title": "범죄자 60%가 2030…李대통령, '마약과의 전면전' 선포",
-     "press": "etnews.com",
-     "publishedAt": "2026-11-30T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003491450?sid=100"
+     "title": "‘책잡이’ 정상훈부터 ‘책임자’ 한예리·‘책풀이’ 원소윤까지…시...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T06:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003161039"
+    }
+   ]
+  },
+  {
+   "keyword": "전력",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 7,
+   "press": 11,
+   "firstArticleAt": "2026-11-30T06:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세종시 중학교 흉기난동 발생...피의자 스토킹 전력 확인",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-11-30T06:44:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/378978"
+    },
+    {
+     "title": "현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003485943?sid=101"
+    },
+    {
+     "title": "세종시 중학교 흉기 피습, 범인은 스토킹 전력 전 교육청 공무원(종합)",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93856"
     }
    ]
   },
@@ -80,13 +209,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-11-30T05:10:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T05:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "민주당, 세제개편안 조세소위 단독 처리…국민의힘 \"법안 처리 보이콧\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T06:39:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001054"
+    },
     {
      "title": "재경위 전체회의 불참한 민주당",
      "press": "newsis.com",
@@ -98,12 +233,6 @@
      "press": "kihoilbo.co.kr",
      "publishedAt": "2026-11-30T06:22:00.000Z",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042586"
-    },
-    {
-     "title": "국민의힘 재경위 \"세제개편안 단독 날치기…국민 피해 책임져야\"",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-11-30T06:18:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317353"
     }
    ]
   },
@@ -114,12 +243,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-11-30T05:10:00.000Z",
+   "firstArticleAt": "2026-11-30T05:18:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "\"주식시장도 해킹되나\" \"계좌도 털릴라\"…한국거래소마저 뚫리자 커지는...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353996?sid=101"
+    },
     {
      "title": "한국거래소, 상장폐지 문턱 손질... \"시총 낮아도 이익 내면 퇴출 유예...",
      "press": "ilyoseoul.co.kr",
@@ -131,77 +266,38 @@
      "press": "ezyeconomy.com",
      "publishedAt": "2026-11-30T05:42:00.000Z",
      "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242321"
-    },
-    {
-     "title": "증권사 줄줄이 뚫리더니…한국거래소 공시시스템마저 해킹",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T05:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704486?sid=101"
     }
    ]
   },
   {
-   "keyword": "전력",
+   "keyword": "고속도로",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 6,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T06:08:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 시스템 공동 개...",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-11-30T06:33:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000102882"
-    },
-    {
-     "title": "재경부, 태양광·저장장치 묶는 '가상발전소' 육성...전력 효율성 확보...",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T06:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130001048"
-    },
-    {
-     "title": "'전력기기 호황' 효성중공업, 노조 전면파업 12월까지 이어진다",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-11-30T06:24:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011618"
-    }
-   ]
-  },
-  {
-   "keyword": "이현중 G리그 16점 활약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T05:14:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T05:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'르브론 아들' 브로니 앞에서 보란 듯이 3점포 3방! 이현중, 16점 맹폭으...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-30T06:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/014/0005611760"
+     "title": "부안 서해안고속도로서 차량 3대 추돌…60대 2명 사망",
+     "press": "jeonmin.co.kr",
+     "publishedAt": "2026-11-30T06:44:00.000Z",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451394"
     },
     {
-     "title": "G리그 맹활약 이현중, NBA 꿈 무르익는다",
-     "press": "busan.com",
-     "publishedAt": "2026-11-30T06:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/082/0001409628"
+     "title": "어둠에 묻힌 안내판… 빚 번짐에 흐릿해진 고속도로 이정표",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537762?sid=103"
     },
     {
-     "title": "이현중, '르브론 子' 브로니 앞에서 외곽포 3방 폭발! 2G 만에 두 자릿수...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-30T06:09:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003491114"
+     "title": "함양~창녕 고속도로 2일 부분 개통…수해 구간은 내년 하반기",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-11-30T06:10:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=413890"
     }
    ]
   },
@@ -236,13 +332,141 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014353739?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "이현중 G리그서 16점",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'르브론 아들' 브로니 앞에서 보란 듯이 3점포 3방! 이현중, 16점 맹폭으...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/014/0005611760"
+    },
+    {
+     "title": "G리그 맹활약 이현중, NBA 꿈 무르익는다",
+     "press": "busan.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/082/0001409628"
+    },
+    {
+     "title": "이현중, '르브론 子' 브로니 앞에서 외곽포 3방 폭발! 2G 만에 두 자릿수...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-11-30T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003491114"
+    }
+   ]
+  },
+  {
+   "keyword": "채영인 7년 은둔 생활",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“7년 은둔 생활” 시청률 37.5% 드라마 출연 여배우…뒤늦은 '이혼' 고...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-30T06:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178905"
+    },
+    {
+     "title": "'아내의 유혹' 채영인 충격 근황 \"이혼 후 7년 은둔→95kg까지 폭식\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-30T06:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641595"
+    },
+    {
+     "title": "'아내의 유혹' 민소희 役 채영인 \"7년 은둔했다…40㎏ 감량\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014353973"
+    }
+   ]
+  },
+  {
+   "keyword": "희망의 인문학 수료식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T05:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "희망의 인문학 수료식서 박수치는 오세훈 시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T06:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001109"
+    },
+    {
+     "title": "오세훈 시장, 2026 서울시 희망의 인문학 수료식 인사말",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T06:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001101"
+    },
+    {
+     "title": "오세훈 서울시장, 희망의 인문학 수료식 참석",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T06:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001106"
+    }
+   ]
+  },
+  {
+   "keyword": "간호조무사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T05:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"까르띠에·샤넬 사라졌다\" 병원장 아내 유품 96개...간호조무사가 슬쩍",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T05:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448345?sid=102"
+    },
+    {
+     "title": "간호하던 병원장 집에서 유품 훔친 간호조무사 징역형",
+     "press": "busanmbc.co.kr",
+     "publishedAt": "2026-11-30T05:30:00.000Z",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291500"
+    },
+    {
+     "title": "간병하던 병원장 집에서 아내 명품 유품 훔친 간호조무사 실형",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568912?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 980,
-  "avgLeadMin": 743,
+  "flagged": 2004,
+  "matched": 979,
+  "avgLeadMin": 744,
   "recent": [
    {
     "keyword": "승리",
