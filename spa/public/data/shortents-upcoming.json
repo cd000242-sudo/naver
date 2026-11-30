@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T02:36:15.238Z",
+ "builtAt": "2026-11-30T02:46:20.090Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,46 +13,108 @@
   {
    "keyword": "한국거래소 138명 유출",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 62,
-   "recent20": 10,
-   "press": 56,
-   "firstArticleAt": "2026-11-30T01:08:00.000Z",
+   "articles90": 56,
+   "recent20": 12,
+   "press": 49,
+   "firstArticleAt": "2026-11-30T01:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "거래소 상장공시시스템 '해킹'···개인정보 유출",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498597"
+     "title": "한국거래소, 상장공시시스템 악성코드 감염…138명 개인정보 유출",
+     "press": "econovill.com",
+     "publishedAt": "2026-11-30T02:44:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=758830"
     },
     {
-     "title": "거래소 공시시스템도 뚫렸다…138명 이름·유선 ‘줄줄’",
-     "press": "newstree.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://www.newstree.kr/article/view/ntr202611300008"
+     "title": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-11-30T02:40:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125902"
     },
     {
-     "title": "한국거래소까지 뚫렸다⋯자본시장 심장부 덮친 사이버 공격",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-11-30T02:30:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602553"
+     "title": "한국거래소 공시시스템 해킹에 138명 정보 유출…금융당국 \"현장점검 진...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353121?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 교직원 흉기 피습",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 48,
+   "recent20": 12,
+   "press": 40,
+   "firstArticleAt": "2026-11-30T01:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] 세종 중학교서 흉기 피습…보건교사 심정지ㆍ학생 전원 귀가",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T02:44:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654671"
+    },
+    {
+     "title": "세종시 중학교서 교직원 2명 흉기 피습…경찰, 피의자 검거",
+     "press": "hankyung.com",
+     "publishedAt": "2026-11-30T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005359839?sid=102"
+    },
+    {
+     "title": "세종 중학교에 외부인 침입…흉기 휘둘러 3명 부상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931240?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "10월 산업활동 트리플 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-11-30T01:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "반도체·자동차 생산 주춤하자…10월 생산·소비·투자 ‘트리플 감소’",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766165?sid=101"
+    },
+    {
+     "title": "산업생산·소비·투자 '트리플 감소' 지속... 소비 위축 두드러져",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-11-30T02:34:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923797"
+    },
+    {
+     "title": "“반도체·車 주춤”…생산·소비·투자 ‘트리플 감소’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-30T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730356?sid=101"
     }
    ]
   },
   {
    "keyword": "이용철 법무부 장관 첫 출근",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 4,
-   "press": 42,
-   "firstArticleAt": "2026-11-30T01:07:00.000Z",
+   "articles90": 37,
+   "recent20": 2,
+   "press": 29,
+   "firstArticleAt": "2026-11-30T01:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,292 +139,194 @@
    ]
   },
   {
-   "keyword": "중학교 교직원 흉기 피습",
+   "keyword": "김민석 대표 발언",
    "sources": [
-    "daum"
-   ],
-   "articles90": 42,
-   "recent20": 13,
-   "press": 36,
-   "firstArticleAt": "2026-11-30T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 한 중학교서 외부인 침입해 흉기 난동… 학생들 전원 귀가 조처",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193934?sid=102"
-    },
-    {
-     "title": "세종 중학교 흉기 난동 범인 검거…교직원 2명 피습·교사 1명 심정지",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215187?sid=102"
-    },
-    {
-     "title": "세종 한 중학교서 교직원 2명 흉기 피습…교사 1명은 심정지",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3538878&seq_800=20531779"
-    }
-   ]
-  },
-  {
-   "keyword": "10월 산업활동 트리플 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 3,
-   "press": 32,
-   "firstArticleAt": "2026-11-30T01:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업생산·소비·투자 '트리플 감소' 지속... 소비 위축 두드러져",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923797"
-    },
-    {
-     "title": "“반도체·車 주춤”…생산·소비·투자 ‘트리플 감소’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730356?sid=101"
-    },
-    {
-     "title": "10월 생산·소비·투자, 9월比 트리플 감소",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-11-30T02:22:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315407"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 지지율",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-11-30T01:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"사실 좀 두렵긴 해\"…'지지율' 질문에 속내 털어놓은 이 대통령",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980461?sid=100"
-    },
-    {
-     "title": "이 대통령 지지율 36.3%…더불어민주당 31.8%, 4년 10개월 만에 최저",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369101?sid=100"
-    },
-    {
-     "title": "민주 지지율 31.8%…4년 10개월만 최저치",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215158?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "합참의장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-11-30T02:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "합참의장에 육사 출신 김규하…해병대 대장 배출·학군 약진",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130112115562"
-    },
-    {
-     "title": "합참의장에 김규하 육군총장… 55년 만에 해병대 4성 장군 나왔다",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000703"
-    },
-    {
-     "title": "합참의장에 육사 출신 김규하…해병대사령관은 55년 만에 대장 진급",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014353018?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 육군 참모총장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 7,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해병대, 53년 만에 '별 넷'…육군총장 등 非육사 출신 2명 동시 대장 진...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-30T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417494?sid=100"
-    },
-    {
-     "title": "합참의장에 김규하 육군총장… 55년 만에 해병대 4성 장군 나왔다",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000703"
-    },
-    {
-     "title": "합참의장에 육사 출신 김규하…해병대 대장 배출·학군 약진",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130112115562"
-    }
-   ]
-  },
-  {
-   "keyword": "장군 인사",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "합참의장에 김규하 육군총장… 55년 만에 해병대 4성 장군 나왔다",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000703"
-    },
-    {
-     "title": "해병대 출신 4성 장군 53년 만에 탄생…주일석 합참차장 발탁",
-     "press": "jemin.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848944"
-    },
-    {
-     "title": "55년 만에 해병대 4성 장군 탄생…주일석 대장 진급해 합참차장으로",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654248?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강동원 의장 전국법관회의 준비",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T01:23:00.000Z",
+   "articles90": 39,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-11-30T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 생각에 잠긴 강동원 법관대표회의 의장",
+     "title": "[신건호의 서치라이트\"응답하라\"] 정청래·김민석, 이러다가 광주전남부...",
+     "press": "siminsori.com",
+     "publishedAt": "2026-11-30T02:42:00.000Z",
+     "link": "https://www.siminsori.com/news/articleView.html?idxno=402604"
+    },
+    {
+     "title": "중징계 받은 최민희 \"민주당서 사망 선고\"…친청계 \"김민석 징계 시급\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-11-30T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143285?sid=100"
+    },
+    {
+     "title": "\"검찰 별건수사\"vs\"김민석 원칙에 걸맞는 행동\" 최민희 징계에 쪼개진 ...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-11-30T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523086?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "강동원 전국법관대표회의 의장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 67,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T01:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 사법연수원에서 열린 전국법관대표회의",
      "press": "newscj.com",
-     "publishedAt": "2026-11-30T02:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453260"
+     "publishedAt": "2026-11-30T02:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453275"
     },
     {
-     "title": "회의 준비하는 강동원 의장",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352963?sid=102"
+     "title": "[뉴스1 PICK] 전국법관대표회의 개의, '조희대 탄핵 중단' 발의 예상",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009317505?sid=102"
     },
     {
-     "title": "전국법관대표회의 준비하는 판사들",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352953?sid=102"
+     "title": "[포토] 전국법관대표회의 국민의례하는 참석자들",
+     "press": "newscj.com",
+     "publishedAt": "2026-11-30T02:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453264"
+    }
+   ]
+  },
+  {
+   "keyword": "노시환",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T01:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노시환, MLB 진출 협상 마감 D-2…막판 계약 성사될까",
+     "press": "slist.kr",
+     "publishedAt": "2026-11-30T02:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=785879"
+    },
+    {
+     "title": "'포스팅 마감 임박' 노시환, 세인트루이스행 가능성 제기",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-30T02:32:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888522"
+    },
+    {
+     "title": "노시환 포스팅 마감 코앞으로…MLB 구단 구체적 영입 소식은 아직 잠잠",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-11-30T02:32:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436097"
     }
    ]
   },
   {
    "keyword": "코스피 5천피 회복",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-11-30T01:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406859?sid=101"
+    },
+    {
+     "title": "[食전食후] 증안펀드 확대 기대감에 코스피 3%대 강세…5070선 회복",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T02:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130113243597"
+    },
+    {
      "title": "[개장] 코스피 '5천피' 탈환...증안펀드 기대감",
      "press": "hansbiz.co.kr",
      "publishedAt": "2026-11-30T02:18:00.000Z",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888518"
-    },
-    {
-     "title": "코스피 5000선 회복...삼성전자·SK하이닉스 급등에 '오천피' 탈환",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-11-30T02:02:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/378966"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감에 장중 4% 상승…5천선 탈환",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215122?sid=101"
     }
    ]
   },
   {
-   "keyword": "원자력 발전소",
+   "keyword": "시장안정 점검회의 참석",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 17,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-11-30T01:12:00.000Z",
+   "firstArticleAt": "2026-11-30T01:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한전원자력연료, UAE 바라카 원전 6개 주기 추가 공급 확정",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447218"
+     "title": "시장안정 긴급 점검회의 참석하는 박상진 산업은행 회장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016471061?sid=101"
     },
     {
-     "title": "전국 청소년, 그림으로 원자력과 미래 에너지 그리다",
-     "press": "knpnews.com",
-     "publishedAt": "2026-11-30T02:24:00.000Z",
-     "link": "http://www.knpnews.com/news/articleView.html?idxno=34937"
+     "title": "금융권 시장안정 긴급점검회의",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T02:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130000688"
     },
     {
-     "title": "한전원자력연료, 바라카 원전 추가 6개 주기 원자력연료 공급 확정",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160875?sid=101"
+     "title": "[포토] 증권시장안정펀드 긴급회의 참석한 금융지주회장들",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849603?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 도시철도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T01:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 지하철 ‘에스컬레이터 안전’ 마술쇼",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-30T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730370?sid=102"
+    },
+    {
+     "title": "[부산소식]교통공사, 승강기안전 스토리텔링 매직쇼 등",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352949?sid=102"
+    },
+    {
+     "title": "대우건설, 부산 괴정역 푸르지오 더 센트럴 12월 분양…228가구 일반공급",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-11-30T02:10:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065578647755353"
     }
    ]
   },
@@ -372,7 +336,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-30T01:28:00.000Z",
    "exclusive": false,
@@ -399,44 +363,44 @@
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "고려아연",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-30T01:22:00.000Z",
+   "firstArticleAt": "2026-11-30T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[부산소식]교통공사, 승강기안전 스토리텔링 매직쇼 등",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352949?sid=102"
+     "title": "영풍·MBK vs 고려아연, '원아시아 706억 OEM 펀드' 의혹에 \"사실 왜곡…...",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-11-30T02:30:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212250"
     },
     {
-     "title": "대우건설, 부산 괴정역 푸르지오 더 센트럴 12월 분양…228가구 일반공급",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-11-30T02:10:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065578647755353"
+     "title": "‘어닝쇼크’ 고려아연·LS MnM, 4분기도 먹구름… 은값·환율이 변수",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-30T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208164?sid=101"
     },
     {
-     "title": "양산도시철도 개통 눈앞…운영비 부담 과제",
-     "press": "yangsanilbo.com",
-     "publishedAt": "2026-11-30T01:32:00.000Z",
-     "link": "http://www.yangsanilbo.com/news/articleView.html?idxno=129145"
+     "title": "\"4분기가 바닥, 10조 美 제련소 순항\"…고려아연, 탈중국·핵심광물 업고...",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-11-30T01:52:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002116"
     }
    ]
   },
   {
-   "keyword": "이민진 아메리칸 학원 출간",
+   "keyword": "이민진 아메리칸 학원 기자간담회",
    "sources": [
     "nate"
    ],
    "articles90": 18,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-30T01:26:00.000Z",
    "exclusive": false,
@@ -452,7 +416,7 @@
      "title": "이민진 작가 '아메리칸 학원' 출간 기자간담회",
      "press": "newsis.com",
      "publishedAt": "2026-11-30T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352789?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/003/0014352786?sid=103"
     },
     {
      "title": "인사말 하는 이민진 작가",
@@ -465,7 +429,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2045,
+  "flagged": 2046,
   "matched": 997,
   "avgLeadMin": 737,
   "recent": [
