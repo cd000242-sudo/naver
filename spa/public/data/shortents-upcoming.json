@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T08:06:45.171Z",
+ "builtAt": "2026-11-30T08:16:48.898Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "코스피 6% 급등 마감",
    "sources": [
     "nate"
    ],
-   "articles90": 90,
+   "articles90": 82,
    "recent20": 10,
-   "press": 77,
-   "firstArticleAt": "2026-11-30T06:39:00.000Z",
+   "press": 71,
+   "firstArticleAt": "2026-11-30T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 6.21% 급등·5221선 회복…'증안펀드' 기대감에 증시 반등 탄력",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-30T08:03:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088277"
+     "title": "증안펀드 기대에 코스피 6%대 급등...5200선 회복",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-11-30T08:14:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719234"
     },
     {
-     "title": "증안펀드 기대감에 증시 환호…코스피, 11거래일 만에 5200 회복",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T08:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654847"
+     "title": "정부 움직이자, 코스피 5200선 회복했다",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537790?sid=101"
     },
     {
-     "title": "코스피, 증안펀드 기대와 외국인 '사자'로 6% 급등⋯5200선 회복",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-11-30T08:02:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125938"
+     "title": "[KDF 시황] 증안펀드 증액 추진 속 외국인 2조8952억 순매수... 코스피 6...",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-11-30T08:10:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191618"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 흉기 사건",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 80,
+   "recent20": 11,
+   "press": 53,
+   "firstArticleAt": "2026-11-30T06:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "학교 안전망 뚫렸다…세종 중학교 흉기 난동에 교사들 불안 커진다",
+     "press": "joongboo.com",
+     "publishedAt": "2026-11-30T08:16:00.000Z",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363744019"
+    },
+    {
+     "title": "세종 중학교 흉기 피습에 교원단체 한목소리…“학교 외부인 출입 제한...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-30T08:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134445?sid=102"
+    },
+    {
+     "title": "교총, 세종 글벗중 흉기 난동에 \"1학교 1경찰관 배치해야\"",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-11-30T08:14:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=817857"
     }
    ]
   },
@@ -48,94 +80,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 63,
-   "recent20": 9,
-   "press": 59,
-   "firstArticleAt": "2026-11-30T06:37:00.000Z",
+   "articles90": 54,
+   "recent20": 11,
+   "press": 50,
+   "firstArticleAt": "2026-11-30T06:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'헌법재판관 미임명·졸속 지명' 한덕수 등 3명 1심 실형…\"정치적 분열...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-11-30T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143332?sid=102"
+     "title": "'헌법재판관 미임명·졸속 지명' 한덕수 전 총리 1심 징역 3년 실형",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-11-30T08:14:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=921827"
     },
     {
-     "title": "한덕수 '헌법재판관 미임명' 1심 징역 3년…\"정치적 분열 심화시켜\"",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-11-30T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033756?sid=102"
+     "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406950?sid=100"
     },
     {
-     "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년…\"국가 분열 책임\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T07:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556947?sid=102"
+     "title": "한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" 직격",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537788?sid=102"
     }
    ]
   },
   {
-   "keyword": "세종 중학교 흉기 사건",
+   "keyword": "조희대 탄핵 법관대표회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 78,
-   "recent20": 10,
-   "press": 55,
-   "firstArticleAt": "2026-11-30T06:38:00.000Z",
+   "articles90": 50,
+   "recent20": 20,
+   "press": 41,
+   "firstArticleAt": "2026-11-30T06:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'스토킹 파면' 교육청 직원, 중학교서 교직원 2명 찔러... 보복 범죄 무...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968639?sid=102"
+     "title": "[속보] 전국법관대표회의 ‘조희대 대법원장 탄핵’ 관련 의견 표명키로",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-30T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208299?sid=102"
     },
     {
-     "title": "[사설] 세종교육계 충격에 빠뜨린 중학교 흉기 난동",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-30T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193985?sid=110"
+     "title": "'대법원장 탄핵' 관련 안건 상정…법관회의 입장 나오나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931357?sid=102"
     },
     {
-     "title": "스토킹 혐의로 재판 중인 전 교육청 직원, 중학교서 흉기 피습 사건 일...",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-11-30T07:52:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065599352408137"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 탄핵소추",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 53,
-   "recent20": 13,
-   "press": 40,
-   "firstArticleAt": "2026-11-30T06:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당 등 5당, 조희대 탄핵안 공동 검토…처리 시점은 미정",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-11-30T08:04:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121924"
-    },
-    {
-     "title": "법관대표회의, ‘조희대 탄핵’ 관련 안건 상정",
-     "press": "donga.com",
-     "publishedAt": "2026-11-30T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766255?sid=102"
-    },
-    {
-     "title": "이기인 \"장난으로 대법원장 탄핵하는 나라에서 어찌 밥을 먹겠나\"…무기...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T07:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654337?sid=100"
+     "title": "전국법관대표회의, '조희대 탄핵' 관련 안건 상정…토론 후 표결 예정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T08:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130164536756"
     }
    ]
   },
@@ -146,12 +146,18 @@
     "google"
    ],
    "articles90": 18,
-   "recent20": 5,
+   "recent20": 4,
    "press": 18,
-   "firstArticleAt": "2026-11-30T06:42:00.000Z",
+   "firstArticleAt": "2026-11-30T06:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'경북도청 푸르지오 퍼스티온' 견본주택 사흘간 1만명 방문",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T08:06:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001254"
+    },
     {
      "title": "대우건설 컨소시엄 '경북도청 푸르지오 퍼스티온' 견본주택 인기",
      "press": "ngonews.kr",
@@ -163,44 +169,6 @@
      "press": "popcornnews.net",
      "publishedAt": "2026-11-30T08:00:00.000Z",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142141"
-    },
-    {
-     "title": "대우건설 컨소 '경북도청 푸르지오 퍼스티온' 견본주택에 1만명 운집",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448484?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성중공업",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-11-30T06:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성중공업, 9703억원 자기주식 전량 소각⋯\"주주가치 제고\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-11-30T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079686?sid=101"
-    },
-    {
-     "title": "삼성중공업 2014년 이후 끊긴 배당 재개 시동 건다 : 높아진 재무 안정성...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-11-30T07:56:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262521"
-    },
-    {
-     "title": "[TOP's Pick] [중후장대] 삼성중공업, '9703억' 자사주 전량 소각…주주...",
-     "press": "topdaily.kr",
-     "publishedAt": "2026-11-30T07:40:00.000Z",
-     "link": "https://www.topdaily.kr/articles/113210"
     }
    ]
   },
@@ -210,29 +178,29 @@
     "nate"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-11-30T06:40:00.000Z",
+   "firstArticleAt": "2026-11-30T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘산불 초기 진화’ 배우 김민, 강원도지사 표창 받아",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766265?sid=102"
+    },
+    {
+     "title": "촬영 마치고 숙소 가다 산불 확산 막은 배우 김민… 매니저·스타일리스...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179253?sid=102"
+    },
     {
      "title": "\"골든타임 확보했다\" 배우 김민, 고성 산불 초기 진화로 도지사 표창 받...",
      "press": "insight.co.kr",
      "publishedAt": "2026-11-30T07:28:00.000Z",
      "link": "https://www.insight.co.kr/news/584165"
-    },
-    {
-     "title": "산불 진화에 뛰어든 배우 김민, 강원도지사 표창 받았다",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-30T07:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523150"
-    },
-    {
-     "title": "'나혼산' 김민, 고성 산불 현장 뛰어들어 초기 진화…강원도지사 표창 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-30T07:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494581"
     }
    ]
   },
@@ -241,10 +209,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-11-30T06:37:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T06:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,49 +237,23 @@
    ]
   },
   {
-   "keyword": "스카이라이프",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T06:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT스카이라이프, 고객 개인정보 7만여건 유출",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-11-30T07:52:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719259"
-    },
-    {
-     "title": "KT스카이라이프 고객정보 7만건 유출…휴대전화 번호·일부 주소 포함",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-30T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208284?sid=105"
-    },
-    {
-     "title": "KT스카이라이프 가입자 개인정보 7만여 건 유출, 외부 비인가 접속 확인",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-11-30T07:28:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453281"
-    }
-   ]
-  },
-  {
    "keyword": "김민석 대표, 반도체 기업 방문",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
+   "articles90": 7,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-30T06:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "소부장 기업 찾은 김민석 \"반도체 우위 유지와 성과 공유·확산 고민\"(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318485?sid=100"
+    },
     {
      "title": "충남 방문한 김민석 \"반도체 호황, 소부장 기업 성장으로 이어져야\"",
      "press": "news.tf.co.kr",
@@ -323,12 +265,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-11-30T07:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004687730?sid=100"
-    },
-    {
-     "title": "여야 대표, 충청 공들이기… 지역 현장 찾아 적극적 지원 약속",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-11-30T07:50:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010425"
     }
    ]
   },
@@ -339,7 +275,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-11-30T07:29:00.000Z",
    "exclusive": false,
@@ -370,13 +306,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T06:40:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T06:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“팬분들 사랑 돌려드릴 수 있어서”…타이거즈 따뜻하기도 하지! KIA, 광...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-30T08:08:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/468/0001284437"
+    },
     {
      "title": "‘그라운드 활약을 따뜻한 나눔으로’ KIA, 연말 이웃사랑 실천",
      "press": "sportsworldi.com",
@@ -388,44 +330,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-11-30T06:50:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/079/0004215344"
-    },
-    {
-     "title": "KIA 뜻깊은 나눔, 영아일시보호소에 '사랑의 기금' 전달...한준수 \"나눔...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-11-30T06:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005647156"
-    }
-   ]
-  },
-  {
-   "keyword": "채영인 7년 은둔",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T06:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "채영인, '아내의 유혹'으로 이름 알렸는데…이혼 후 7년간 은둔, 체중 9...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-30T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085476"
-    },
-    {
-     "title": "‘국민 악녀 민소희’ 채영인, 95kg 폭식·7년 운둔 생활 딛고 돌아온 놀...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-11-30T07:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152484"
-    },
-    {
-     "title": "“7년 은둔 생활” 시청률 37.5% 드라마 출연 여배우…뒤늦은 '이혼' 고...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-11-30T06:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1178905"
     }
    ]
   },
@@ -468,12 +372,18 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T06:42:00.000Z",
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-11-30T07:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "갤럭시 개인화 설정 쉬워진다…삼성, '굿락'에 AI 에이전트 탑재 가능성",
+     "press": "kbench.com",
+     "publishedAt": "2026-11-30T08:08:00.000Z",
+     "link": "https://kbench.com/?q=node/283754"
+    },
     {
      "title": "갤럭시S27, 새로운 AI 사진 편집 기능 탑재하나…One UI 9.5서 '리컴포즈...",
      "press": "kbench.com",
@@ -485,12 +395,6 @@
      "press": "metroseoul.co.kr",
      "publishedAt": "2026-11-30T07:04:00.000Z",
      "link": "http://www.metroseoul.co.kr/article/20261130500539"
-    },
-    {
-     "title": "삼성전자, 엑시노스 개발 조직 격상·패키징 강화…갤S27 원가 절감 포석",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-11-30T06:42:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733399"
     }
    ]
   }
