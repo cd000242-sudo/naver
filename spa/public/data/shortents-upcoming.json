@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T21:59:45.387Z",
+ "builtAt": "2026-11-30T22:09:48.205Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,136 +10,6 @@
  },
  "measured": 10,
  "candidates": [
-  {
-   "keyword": "김정은 국빈 방문 중국",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 43,
-   "recent20": 14,
-   "press": 33,
-   "firstArticleAt": "2026-11-30T20:31:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 中 첫 국빈방문 … 시진핑과 정상회담·대미 메시지 조율 주목",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-30T21:58:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150012.html"
-    },
-    {
-     "title": "[속보] 김정은, 리설주와 전용열차로 방중…조용원·최선희 등 수행",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-11-30T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834718?sid=100"
-    },
-    {
-     "title": "北 김정은, 리설주와 방중 출발 확인…조용원·최선희 수행(종합)",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215495?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "투자",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 8,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T21:30:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "트럼프·엔비디아, 1천억원대 투자 얽혀…10여건 이해충돌 고리",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-11-30T21:58:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209364"
-    },
-    {
-     "title": "신안군-KDC인프라, 최대 3조5000억원 규모 데이터센터 투자협약",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T21:56:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654961"
-    },
-    {
-     "title": "유진투자증권 컨소시엄, 기술기업 성장 지원으로 중기부 장관 표창",
-     "press": "bizwnews.com",
-     "publishedAt": "2026-11-30T21:52:00.000Z",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153689"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T20:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법관대표회의 '탄핵 반대'…與 \"국민보다 조희대 선택\" vs 野 \"용기에 박...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-30T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395150?sid=100"
-    },
-    {
-     "title": "범여 법사위원들 법관대표 정면 겨냥 “조희대 방탄으로 일관”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687887?sid=100"
-    },
-    {
-     "title": "범여권 \"법관대표회의, 국민보다 조희대 안위 택했다\"",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-11-30T21:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087298?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304315?sid=105"
-    },
-    {
-     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
-    },
-    {
-     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
-    }
-   ]
-  },
   {
    "keyword": "김병준 회장 별세",
    "sources": [
@@ -174,44 +44,94 @@
    ]
   },
   {
-   "keyword": "채영인, 95KG에서 40KG 감량!",
+   "keyword": "우체국 개인정보 유출",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T21:12:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'이혼' 채영인, '95kg' 시절 몰라보겠네…\"전혀 다른 사람\" 깜짝 (물어보...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-11-30T21:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085593"
+     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304315?sid=105"
     },
     {
-     "title": "물어보살 채영인, -40kg근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-30T21:24:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612010009"
+     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
     },
     {
-     "title": "‘아내의 유혹’ 채영인, 의사 남편과 이혼 후 은둔·폭식→95㎏까지 불...",
-     "press": "newsen.com",
-     "publishedAt": "2026-11-30T21:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192834"
+     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
+    }
+   ]
+  },
+  {
+   "keyword": "탄핵 반대 경고",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "여야 ‘법관대표, 조희대 탄핵 반대’에 반응 대조",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-11-30T22:08:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=921845"
+    },
+    {
+     "title": "법관 대표 83% ‘曺 탄핵 부당’…범여권은 9일 강행 처리 추진",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687891?sid=100"
+    },
+    {
+     "title": "법관대표회의 '탄핵 반대'…與 \"국민보다 조희대 선택\" vs 野 \"용기에 박...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-30T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395150?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1923,
-  "matched": 938,
+  "flagged": 1922,
+  "matched": 939,
   "avgLeadMin": 757,
   "recent": [
+   {
+    "keyword": "체포",
+    "hitKeyword": "대입 논술 중 체포",
+    "hitAt": "2026-12-01T07:00:00+09:00",
+    "leadMin": 994
+   },
+   {
+    "keyword": "김정은 국빈 방문 중국",
+    "hitKeyword": "김정은 전용열차 국경 통과",
+    "hitAt": "2026-12-01T07:00:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "채영인, 95KG에서 40KG 감량!",
+    "hitKeyword": "채영인 체중 감량",
+    "hitAt": "2026-12-01T07:00:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "구글 벨기에 데이터센터 중단",
     "hitKeyword": "이란 데이터센터 공격 경고",
@@ -253,24 +173,6 @@
     "hitKeyword": "12월 첫날 미세먼지",
     "hitAt": "2026-12-01T06:00:00+09:00",
     "leadMin": 2471
-   },
-   {
-    "keyword": "서울광장 스케이트장 12월 개장",
-    "hitKeyword": "12월 첫날 미세먼지",
-    "hitAt": "2026-12-01T06:00:00+09:00",
-    "leadMin": 2451
-   },
-   {
-    "keyword": "서인영 12월 재혼",
-    "hitKeyword": "12월 첫날 미세먼지",
-    "hitAt": "2026-12-01T06:00:00+09:00",
-    "leadMin": 1416
-   },
-   {
-    "keyword": "엔비디아",
-    "hitKeyword": "트럼프 엔비디아 이해충돌",
-    "hitAt": "2026-12-01T06:00:00+09:00",
-    "leadMin": 1385
    }
   ]
  }
