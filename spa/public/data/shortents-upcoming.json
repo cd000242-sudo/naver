@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T13:00:29.720Z",
+ "builtAt": "2026-11-30T13:10:32.525Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 법관대표회의",
+   "keyword": "부당한 시도 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 76,
-   "recent20": 11,
-   "press": 52,
-   "firstArticleAt": "2026-11-30T11:32:00.000Z",
+   "articles90": 45,
+   "recent20": 2,
+   "press": 36,
+   "firstArticleAt": "2026-11-30T11:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "與, 법관대표 '曺 탄핵 반대'에 \"조직논리만 내세운 자기변론\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T12:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472459?sid=100"
+     "title": "與, 법관들 '조희대 탄핵 반대'에 \"사법개혁 추진\"... 野 \"이재명 재판 ...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T13:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968682?sid=100"
     },
     {
-     "title": "법관대표 '조희대 탄핵 반대'에…여 \"국민보다 曺 안위 선택\" 야 \"행동에...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354536?sid=100"
+     "title": "법관대표들 \"조희대 탄핵 반대\" 공식 표명…전국 법원 확산하나",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T13:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318655?sid=102"
     },
     {
-     "title": "법관대표들 '탄핵 반대'에…여 \"조희대 방탄\" 야 \"행동해야\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-11-30T12:52:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322459&inflow=N"
+     "title": "[김종석의 리포트]“재판 흔드는 탄핵 반대” 법관들 성명",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-30T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369191?sid=102"
     }
    ]
   },
   {
-   "keyword": "조작기소 특검 이임성 임명",
+   "keyword": "우체국 73만명 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-11-30T11:33:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-11-30T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령, '조작기소 특검'에 이임성 변호사 임명",
-     "press": "news-s.kr",
-     "publishedAt": "2026-11-30T12:54:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2611302135464879"
+     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304125?sid=105"
     },
     {
-     "title": "李대통령, 조작기소 특검에 이임성 임명…최장 200일간 수사",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-11-30T12:54:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95356"
+     "title": "인터넷우체국 해킹으로 73만 명 개인정보 유출… 기업·금융기관 해킹 ...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968678?sid=101"
     },
     {
-     "title": "청와대 \"조작기소 특검에 더불어민주당 추천 이임성 임명\"",
-     "press": "breaknews.com",
-     "publishedAt": "2026-11-30T12:36:00.000Z",
-     "link": "http://www.breaknews.com/1255438"
+     "title": "인터넷우체국 해킹 정보 유출 73만명…피해규모 늘어",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931447?sid=101"
     }
    ]
   },
   {
-   "keyword": "김정은 방중 단둥",
+   "keyword": "김정은 국빈 방문 중국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T11:40:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[김종석의 리포트]김정은, 방중 때 푸틴 선물 ‘아우르스’ 탈까",
+     "press": "ichannela.com",
+     "publishedAt": "2026-11-30T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369190?sid=100"
+    },
     {
      "title": "[김종석의 리포트]김정은 방중 열차, 지금 어디쯤?",
      "press": "ichannela.com",
@@ -93,26 +99,96 @@
      "link": "https://n.news.naver.com/mnews/article/449/0000369188?sid=100"
     },
     {
-     "title": "中, 김정은 국빈 방중에 \"북중 관계·공동 관심사 논의할 것\"",
-     "press": "newscj.com",
+     "title": "北 정상 44년 만에 中 국빈 방문…국가 간 정식 외교 격상 가능성",
+     "press": "ajunews.com",
      "publishedAt": "2026-11-30T12:46:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453499"
+     "link": "https://www.ajunews.com/view/20261130214352295"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 이스라엘 이란 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T11:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 “이스라엘, 새 정부 구성 전까지 이란 공격 하지 마”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304203?sid=104"
     },
     {
-     "title": "김정은, 김일성 이후 44년 만의 국빈 방중…예우 높인 中, 대미 전략 조...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-30T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849875?sid=100"
+     "title": "트럼프 “이스라엘, 새 정부 구성 전까지 이란 공격 재개 안돼”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-11-30T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208332?sid=104"
+    },
+    {
+     "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T12:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440275?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "채영인, 이혼 후 40KG 감량",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T11:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "95kg 찍고 40kg 뺐더니 딴사람?… ‘민소희’ 채영인, 이혼 딛고 돌아온...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-30T12:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001148744"
+    },
+    {
+     "title": "'물어보살' 채영인, 의사 남편 이혼 후 공백 딛고 가수 복귀…95kg서 40k...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-11-30T12:14:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628521"
+    },
+    {
+     "title": "'아내의 유혹' 민소희 역 채영인, 이혼 후 7년 은둔 생활 고백",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-30T12:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767962"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
-  "matched": 933,
-  "avgLeadMin": 721,
+  "flagged": 1926,
+  "matched": 935,
+  "avgLeadMin": 720,
   "recent": [
+   {
+    "keyword": "김병만, 뉴질랜드 땅 2억 임대",
+    "hitKeyword": "김병만 뉴질랜드 임대",
+    "hitAt": "2026-11-30T22:00:00+09:00",
+    "leadMin": 30
+   },
+   {
+    "keyword": "우리은행, 4연패 탈출",
+    "hitKeyword": "우리은행 4연패 탈출",
+    "hitAt": "2026-11-30T22:00:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "저축은행 3분기 순익 8856억",
     "hitKeyword": "저축은행 예금금리 상승",
@@ -160,18 +236,6 @@
     "hitKeyword": "세종 중학교 흉기 난동",
     "hitAt": "2026-11-30T21:00:00+09:00",
     "leadMin": 263
-   },
-   {
-    "keyword": "세종 중학교 흉기 사건",
-    "hitKeyword": "세종 중학교 흉기 난동",
-    "hitAt": "2026-11-30T21:00:00+09:00",
-    "leadMin": 253
-   },
-   {
-    "keyword": "코스피 6% 급등 마감",
-    "hitKeyword": "코스피 외국인 매수",
-    "hitAt": "2026-11-30T21:00:00+09:00",
-    "leadMin": 233
    }
   ]
  }
