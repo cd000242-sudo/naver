@@ -15820,6 +15820,11 @@
     "tier": "none",
     "pc": 70,
     "mobile": 70
+   },
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-11-30T07:52:59.773Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -25989,6 +25994,11 @@
     "tier": "none",
     "pc": 70,
     "mobile": 70
+   },
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-11-30T07:52:56.163Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -38904,8 +38914,8 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-10-24T00:51:57.777Z",
-    "reason": "최근 검색결과 재검증에서 추천 조건을 충족하지 못했습니다."
+    "checkedAt": "2026-11-30T07:53:01.567Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -41476,7 +41486,12 @@
    "effectiveVolume": 870,
    "peakConfidence": "",
    "preemptRank": 2,
-   "carried": true
+   "carried": true,
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-11-30T07:53:11.469Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
+   }
   },
   {
    "serpSections": [
@@ -42183,7 +42198,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-13T04:59:17.391Z",
+    "checkedAt": "2026-11-30T07:53:12.373Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -42706,7 +42721,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-29T03:16:06.556Z",
+    "checkedAt": "2026-11-30T07:52:51.681Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -46091,7 +46106,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-12T03:18:14.538Z",
+    "checkedAt": "2026-11-30T07:53:07.872Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -56776,7 +56791,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-12T03:18:16.555Z",
+    "checkedAt": "2026-11-30T07:53:09.652Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -68526,6 +68541,11 @@
     "tier": "low",
     "pc": 170,
     "mobile": 210
+   },
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-11-30T07:53:08.775Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -94972,7 +94992,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-12T03:18:11.376Z",
+    "checkedAt": "2026-11-30T07:53:05.159Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -116729,7 +116749,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-29T03:16:07.463Z",
+    "checkedAt": "2026-11-30T07:52:52.557Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -120424,7 +120444,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-12T03:18:03.126Z",
+    "checkedAt": "2026-11-30T07:52:57.938Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -126504,5 +126524,6 @@
     "SERP 2번째 구획이 쇼핑 — 검색 화면이 상품판이다"
    ]
   }
- ]
+ ],
+ "revalidatedAt": "2026-11-30T07:53:12.373Z"
 }
