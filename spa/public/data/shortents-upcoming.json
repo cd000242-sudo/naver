@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T20:29:18.438Z",
+ "builtAt": "2026-11-30T20:39:21.469Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "강릉 산불 확산",
+   "keyword": "산불",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 27,
+   "articles90": 40,
    "recent20": 16,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T19:06:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-11-30T19:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강릉 야산서 산불 확산…주민 대피령 및 도로 전면 통제",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836612?sid=102"
+     "title": "산불에 진화대 긴급 투입",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472546?sid=102"
     },
     {
-     "title": "강릉 성산면 산불, 영동대학교·강릉 톨게이트 방면 확산…주민 대피안...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-11-30T20:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234595?sid=102"
+     "title": "산불에 투입되는 진화대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472545?sid=102"
     },
     {
-     "title": "강릉 성산면 산불 강풍 타고 확산…인근 주민들 새벽 대피 명령",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T20:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569131?sid=102"
+     "title": "'강릉 산불' 영동대·TG 방면 확산…주민 추가 대피·고속도로 통제(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318734?sid=102"
     }
    ]
   },
@@ -48,24 +49,24 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 9,
+   "articles90": 13,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-11-30T19:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "법관대표회의, 조희대 탄핵 추진에 집단반발...\"부당한 탄핵\"",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-11-30T20:34:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12097"
+    },
+    {
      "title": "전국법관대표회의, 여권 '조희대 탄핵' 추진 규탄",
      "press": "goodnews1.com",
      "publishedAt": "2026-11-30T20:28:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=466821"
-    },
-    {
-     "title": "‘조희대 탄핵’ 기어이 ‘단식사태’로까지…이기인 개혁신당 비대위...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836611?sid=100"
     },
     {
      "title": "여야 오늘 의총…민주는 ‘조희대 탄핵’·국힘은 ‘한동훈 징계’ 논의",
@@ -79,8 +80,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1918,
-  "matched": 925,
-  "avgLeadMin": 714,
+  "matched": 924,
+  "avgLeadMin": 715,
   "recent": [
    {
     "keyword": "김정은 국빈 방문 중국",
