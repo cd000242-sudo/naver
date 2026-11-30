@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T16:08:05.149Z",
+ "builtAt": "2026-11-30T16:18:08.713Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "부당한 시도 반대",
@@ -16,7 +16,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-11-30T15:05:00.000Z",
    "exclusive": false,
@@ -43,45 +43,13 @@
    ]
   },
   {
-   "keyword": "김병준 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T14:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김병준 별세…노무현 정부 정책실장 부동산 정책 설계부터 보수정당 수...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-30T15:50:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632076"
-    },
-    {
-     "title": "진보·보수 아우른 김병준 前부총리 별세",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-30T15:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360193?sid=110"
-    },
-    {
-     "title": "노무현 정부 정책실장 지낸 김병준 전 자유한국당 비대위원장 별세",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T15:18:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000003"
-    }
-   ]
-  },
-  {
    "keyword": "조작기소 특검 이임성 임명",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-30T15:00:00.000Z",
    "exclusive": false,
@@ -112,24 +80,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T14:40:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T15:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612010051409606"
-    },
     {
      "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어",
      "press": "digitaltoday.co.kr",
      "publishedAt": "2026-11-30T15:56:00.000Z",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
+    },
+    {
+     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612010051409606"
     },
     {
      "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
@@ -142,9 +110,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1924,
-  "matched": 931,
-  "avgLeadMin": 722,
+  "flagged": 1923,
+  "matched": 930,
+  "avgLeadMin": 716,
   "recent": [
    {
     "keyword": "김정은 국빈 방문 중국",
