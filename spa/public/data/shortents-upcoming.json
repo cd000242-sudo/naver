@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T16:38:15.470Z",
+ "builtAt": "2026-11-30T16:48:19.802Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T15:18:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T15:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,38 +44,6 @@
    ]
   },
   {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T15:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612010051409606"
-    },
-    {
-     "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
-    },
-    {
-     "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012663?sid=105"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 이스라엘 이란 공격",
    "sources": [
     "signal.bz"
@@ -83,10 +51,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-11-30T15:13:00.000Z",
+   "firstArticleAt": "2026-11-30T15:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격 안 돼\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T16:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407030?sid=104"
+    },
     {
      "title": "이란 안보수장 “전쟁 재개시 미 데이터센터 타격…최악 공황 시작”",
      "press": "news.kbs.co.kr",
@@ -98,25 +72,18 @@
      "press": "voakorea.com",
      "publishedAt": "2026-11-30T16:17:00.000Z",
      "link": "https://www.voakorea.com/a/us-iran/8229490.html"
-    },
-    {
-     "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472480?sid=104"
     }
    ]
   },
   {
    "keyword": "이임성 조작기소 특검 임명",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T15:10:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-30T15:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,13 +106,46 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004012676?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T15:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612010051409606"
+    },
+    {
+     "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
+    },
+    {
+     "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012663?sid=105"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
-  "matched": 928,
-  "avgLeadMin": 716,
+  "flagged": 1920,
+  "matched": 927,
+  "avgLeadMin": 717,
   "recent": [
    {
     "keyword": "김정은 국빈 방문 중국",
