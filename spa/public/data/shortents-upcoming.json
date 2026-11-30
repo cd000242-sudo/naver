@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:27:33.638Z",
+ "builtAt": "2026-11-30T14:37:36.389Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-11-30T13:02:00.000Z",
-   "exclusive": true,
+   "articles90": 33,
+   "recent20": 7,
+   "press": 25,
+   "firstArticleAt": "2026-11-30T13:12:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 법관대표회의 “부당한 탄핵 반대”… 與, 이래도 강행할 텐가",
+     "title": "법관 대표 “법관 탄핵 시도, 사법권 독립 중대 침해”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687835?sid=102"
+    },
+    {
+     "title": "[사설]대법원장 탄핵 반대 입장 표명한 법관대표회의",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766320?sid=110"
+    },
+    {
+     "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수\"…이 대통령 재판 재개 촉구",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931469?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 국빈 방문 중국",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T13:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설]김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766321?sid=110"
+    },
+    {
+     "title": "김정은 첫 국빈 의전 예고...상하이·칭다오도 갈까?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T14:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440301?sid=104"
+    },
+    {
+     "title": "[사설] G20 앞두고 핵보유국 길 닦는 김정은 訪中",
      "press": "segye.com",
      "publishedAt": "2026-11-30T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179359?sid=110"
-    },
-    {
-     "title": "법관들 \"부당한 탄핵 반대…삼권분립 위협 우려\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931468?sid=102"
-    },
-    {
-     "title": "[포커스] 법관들 \"부당한 탄핵 반대\"...여야 '징계' 내홍 고조",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440296?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/022/0004179360?sid=110"
     }
    ]
   },
@@ -48,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T13:07:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T13:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,49 +108,24 @@
    ]
   },
   {
-   "keyword": "우체국 개인정보 유출",
+   "keyword": "조작기소 이임성 임명",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T13:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "73만명 이름·주소 털렸다... 인터넷우체국 해킹 피해 6.5배 급증",
-     "press": "newsbrite.net",
-     "publishedAt": "2026-11-30T14:22:00.000Z",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=201861"
-    },
-    {
-     "title": "인터넷우체국 해킹 … 73만여명 이름·주소·전화번호 유출",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-11-30T13:56:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050402.html"
-    },
-    {
-     "title": "인터넷우체국 뚫렸다…등기우편 고객 73만여 명 이름·주소·번호 줄줄...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-11-30T13:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261130519827?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "이임성 조작기소 특검 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-11-30T13:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 조작기소 특검에 여당 추천 이임성 임명",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687836?sid=100"
+    },
     {
      "title": "특검 임명 마친 李…조희대 탄핵엔 '국회 사안' 유보, 靑 입장 시험대",
      "press": "dailian.co.kr",
@@ -130,19 +137,45 @@
      "press": "sisafocus.co.kr",
      "publishedAt": "2026-11-30T13:28:00.000Z",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368243"
+    }
+   ]
+  },
+  {
+   "keyword": "두테르테 ICC 재판 시작",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T13:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "ICC, 두테르테 필리핀 전 대통령 ‘반인도 범죄’ 재판 시작",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T14:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569032?sid=104"
     },
     {
-     "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명",
+     "title": "ICC, 두테르테 필리핀 전 대통령 '반인도 범죄' 재판...백기봉 재판관도...",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440289?sid=100"
+     "publishedAt": "2026-11-30T13:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440293?sid=104"
+    },
+    {
+     "title": "ICC, 두테르테 ‘반인도 범죄’ 재판 개시···두테르테는 “무죄” 주...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-11-30T13:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486091?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
+  "flagged": 1924,
   "matched": 936,
   "avgLeadMin": 722,
   "recent": [
