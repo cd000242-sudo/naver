@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T00:25:30.662Z",
+ "builtAt": "2026-11-30T00:35:33.804Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
-  {
-   "keyword": "생산 소비 투자 트리플 감소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 70,
-   "recent20": 9,
-   "press": 55,
-   "firstArticleAt": "2026-11-29T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "10월 산업생산·소비·투자 '트리플 감소'…반도체·자동차 생산 동반 위...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-30T00:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567411"
-    },
-    {
-     "title": "두 달 만에 '트리플 감소'… 메모리 반도체 등 생산 줄어",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-30T00:18:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453188"
-    },
-    {
-     "title": "생산·소비·투자 두 달 만에 동반 감소…반도체·내수 부진→경기 둔화",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-11-30T00:16:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303876"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 지지율 하락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 40,
-   "firstArticleAt": "2026-11-29T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주 31.8% 국힘 42.6%…與 지지율 4년10개월 만에 최저 [리얼미터]",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012473?sid=100"
-    },
-    {
-     "title": "민주당 지지율 31.8%…4년 10개월 만에 최저",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-30T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359737?sid=100"
-    },
-    {
-     "title": "민주당 지지율 31.8%…국민의힘에 10.8%p 뒤져, 호남 민심도 안심 못 한...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-30T00:17:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087887"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 의회 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 30,
-   "firstArticleAt": "2026-11-29T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황 의회 증언 앞두고 美여야 압박...\"복귀해도 안보 의혹 답해야\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-11-30T00:22:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567405"
-    },
-    {
-     "title": "\"황 CEO 신뢰하지 않는다\"…美 의회, 엔비디아 칩 中 유입 추궁",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-11-30T00:20:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002099"
-    },
-    {
-     "title": "정파 초월 ‘대중 강경파’, 젠슨 황 조준 … “정보 유출 의혹 규명해...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-30T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061813?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "삼성전자서비스 서비스센터 확대",
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 29,
-   "firstArticleAt": "2026-11-29T23:01:00.000Z",
+   "articles90": 32,
+   "recent20": 5,
+   "press": 30,
+   "firstArticleAt": "2026-11-29T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자서비스, 내달 1일부터 전국 '현금 없는 서비스센터' 운영",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160759?sid=101"
+     "title": "삼성전자서비스, 전국 매장에서 ‘현금 없는 서비스센터’ 운영",
+     "press": "inthenews.co.kr",
+     "publishedAt": "2026-11-30T00:30:00.000Z",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95156"
     },
     {
-     "title": "삼성·삼성전자서비스, RSNA 2026서 AI 기반 영상진단 솔루션 공개·'현금...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-11-30T00:16:00.000Z",
-     "link": "http://www.wsobi.com/news/articleView.html?idxno=322790"
+     "title": "삼성전자서비스, '현금 없는 서비스센터' 전국 확대",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-11-30T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002250270?sid=105"
     },
     {
-     "title": "삼성전자서비스, 내달부터 '현금 없는 AS센터' 확대",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-30T00:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546571?sid=101"
+     "title": "삼성전자서비스, 현금 없는 서비스센터 전국 확대 … 12월 1일 시행",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T00:28:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050057.html"
+    }
+   ]
+  },
+  {
+   "keyword": "민주당 지지율 최저",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 8,
+   "press": 29,
+   "firstArticleAt": "2026-11-29T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이럴 수가, 이재명 정부 들어 처음…국민 1003명에게 민주당·국민의힘...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-30T00:32:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1178871"
+    },
+    {
+     "title": "李대통령 지지율 36.3％…민주, 31.8%로 4년 10개월만 최저치[리얼미터]...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470361?sid=100"
+    },
+    {
+     "title": "與 지지율 4년 10개월 만에 최저치…민주당 31.8%, 국힘 42.6%",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-30T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043012?sid=100"
     }
    ]
   },
@@ -143,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-11-29T23:00:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-11-29T23:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한센병 진단부터 암 검사까지…질병청, 새 이동진료검진차량 도입",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T00:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448092?sid=103"
+    },
+    {
+     "title": "루닛 AI 활용 유방암 연구 2건, RSNA 추천 연구 선정",
+     "press": "new.dailypharm.com",
+     "publishedAt": "2026-11-30T00:28:00.000Z",
+     "link": "https://new.dailypharm.com/user/news/345169?REFERER=NP"
+    },
     {
      "title": "빛 받으면 헤엄치는 나노로봇이 뇌 보호장벽 넘어 항암제 나른다!",
      "press": "veritas-a.com",
      "publishedAt": "2026-11-30T00:24:00.000Z",
      "link": "https://www.veritas-a.com/news/articleView.html?idxno=639956"
-    },
-    {
-     "title": "건강검진 1년 만에 폐암 4기 진단⋯의심 소견 놓친 의사, 3억 5천만원 배...",
-     "press": "inews24.com",
-     "publishedAt": "2026-11-30T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079421?sid=102"
-    },
-    {
-     "title": "동양생명, 종신·암보험 출시···보장 수요 대응",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=643936"
     }
    ]
   },
@@ -175,95 +111,159 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T23:02:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-11-29T23:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘반쪽 5G’ 꼬리표 뗀다..SKT·LG유플러스, 5G 단독모드 상용화",
-     "press": "kpenews.com",
-     "publishedAt": "2026-11-30T00:16:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4334986"
+     "title": "[함께가자 우리ESG] LG유플러스, 취약 어르신에 보온물품 지원",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-11-30T00:34:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141265"
     },
     {
-     "title": "LG유플러스, 협력사 38곳과 맞손...이웃에 겨울나기 '사랑의 꾸러미' 전...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-11-30T00:12:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509438"
+     "title": "LG유플러스 협력사와 '사랑의 꾸러미 나눔' 진행",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-11-30T00:28:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084699"
     },
     {
-     "title": "LG유플러스·협력사, 취약 어르신 겨울나기 지원…꾸러미 430상자 전달",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160749?sid=105"
+     "title": "LG유플러스, 협력사와 13년째 나눔 봉사…어르신 430명 겨울나기 돕는다",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-11-30T00:26:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102858"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수 임지호 묘소 추모",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-11-29T23:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조용히 올린 사진 한 장…김혜수, 故 임지호 셰프 향한 먹먹한 추모→여...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-11-30T00:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494449"
+    },
+    {
+     "title": "'방랑식객' 故 임지호-65세에 심장마비로 별세-김혜수 매년 애도",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-30T00:24:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96222"
+    },
+    {
+     "title": "김혜수, 故임지호 셰프 묘소 찾았다…5년째 이어온 추모",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-30T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641497"
     }
    ]
   },
   {
    "keyword": "한국, 사우디에 역전패",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-11-29T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "종료 2초 전 통한의 실점…한국 남자농구, 월드컵 예선서 사우디에 역전...",
+     "press": "stoo.com",
+     "publishedAt": "2026-11-30T00:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110146993557"
+    },
+    {
+     "title": "8점 앞서다 마지막 2초에 무너졌다…한국 농구, 사우디에 뼈아픈 1점 차...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T00:32:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/011/0004687495"
+    },
+    {
      "title": "한국 남자농구, 사우디에 84-85 역전패…월드컵 본선행 제동",
      "press": "etoday.co.kr",
      "publishedAt": "2026-11-30T00:16:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2654484"
-    },
-    {
-     "title": "마줄스호, 월드컵 예선서 사우디에 84-85 역전패",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888417"
-    },
-    {
-     "title": "문유현 29점에도 웃지 못한 마줄스호…종료 2초 전 사우디에 역전패",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-29T23:50:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611300011"
     }
    ]
   },
   {
-   "keyword": "회사",
+   "keyword": "스페인 보수 과반 달성",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T00:22:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-11-29T23:14:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "신세계몰, SSG닷컴서 분리 내달 1일 출범…W컨셉은 자회사로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-11-30T00:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447165"
+     "title": "주거난·이민 문제에…8년 만에 스페인 정권 교체 확실시",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406808?sid=104"
     },
     {
-     "title": "구직자·회사 다 찾는 ‘올라운드 채용AI’",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836383?sid=101"
+     "title": "주거난·이민 문제에 우경화한 스페인…8년 만에 정권교체 전망",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-11-30T00:20:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466791"
     },
     {
-     "title": "결혼정보회사 듀오, “연애 시작 걸림돌 1위 ‘만남 기회 부족’”",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-11-30T00:22:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261502025440820"
+     "title": "스페인 주거난·이민 문제에 우향우…8년 만에 정권교체 확실시(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470242?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 중징계",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 \"민주당서 정치적 사형선고…재심 불수용시 법적대응\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-30T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417347?sid=100"
+    },
+    {
+     "title": "최민희 \"민주당서 정치적 사망 선고…재심 기각 땐 법적 대응\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316853?sid=100"
+    },
+    {
+     "title": "최민희 “민주당서 ‘정치적 사망선고’ 받아…재심 안 되면 법적 대응...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303558?sid=100"
     }
    ]
   },
@@ -273,7 +273,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-11-30T00:00:00.000Z",
    "exclusive": false,
@@ -298,105 +298,73 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006417324?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "이스라엘 국제안정화군 가자지구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘, 가자에 평화유지군 시범배치 승인…\"하마스 무장해제 목표\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-29T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654174?sid=104"
-    },
-    {
-     "title": "이스라엘, 국제안정화군 가자지구 진입 첫 허용",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-29T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448054?sid=104"
-    },
-    {
-     "title": "이스라엘, 가자 국제안정화군 진입 승인…하마스 무장해제 추진",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-11-29T23:22:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68660"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 980,
-  "avgLeadMin": 718,
+  "flagged": 2040,
+  "matched": 991,
+  "avgLeadMin": 760,
   "recent": [
    {
-    "keyword": "김혜수 임지호 묘소",
-    "hitKeyword": "김혜수 임지호 추모",
-    "hitAt": "2026-11-30T09:00:00+09:00",
-    "leadMin": 145
+    "keyword": "이용철 청문회 공소취소",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 8574
    },
    {
-    "keyword": "김혜수 임지호 추모",
-    "hitKeyword": "김혜수 임지호 추모",
-    "hitAt": "2026-11-30T09:00:00+09:00",
-    "leadMin": 125
+    "keyword": "이용철 후보자 청문회",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 8464
    },
    {
-    "keyword": "김혜수 임지호 묘소 추모",
-    "hitKeyword": "김혜수 임지호 추모",
-    "hitAt": "2026-11-30T09:00:00+09:00",
-    "leadMin": 95
+    "keyword": "이용철 공소취소 청문회",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 8261
    },
    {
-    "keyword": "김혜수, 임지호 묘소 추모",
-    "hitKeyword": "김혜수 임지호 추모",
-    "hitAt": "2026-11-30T09:00:00+09:00",
-    "leadMin": 75
+    "keyword": "한준호 청문회 준비",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 5695
    },
    {
-    "keyword": "임지호 묘소 추모",
-    "hitKeyword": "김혜수 임지호 추모",
-    "hitAt": "2026-11-30T09:00:00+09:00",
-    "leadMin": 15
+    "keyword": "안덕수 국세청장 후보자 청문회",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 5605
    },
    {
-    "keyword": "골프",
-    "hitKeyword": "군 골프장 예약 부부 자격정지",
-    "hitAt": "2026-11-30T08:30:00+09:00",
-    "leadMin": 1302
+    "keyword": "안덕수 후보자 청문회 진행",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 5585
    },
    {
-    "keyword": "투자",
-    "hitKeyword": "개미 투자 손실",
-    "hitAt": "2026-11-30T08:30:00+09:00",
-    "leadMin": 105
+    "keyword": "안덕수 후보자 청문회 답변",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 5544
    },
    {
-    "keyword": "스페인 극우 과반 가능",
-    "hitKeyword": "스페인 총선 보수 극우 과반",
-    "hitAt": "2026-11-30T08:00:00+09:00",
-    "leadMin": 96
+    "keyword": "젠슨 황 의회 청문회",
+    "hitKeyword": "젠슨황 청문회",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 1372
    },
    {
-    "keyword": "스페인 총선 우파 과반 전망",
-    "hitKeyword": "스페인 총선 보수 극우 과반",
-    "hitAt": "2026-11-30T08:00:00+09:00",
-    "leadMin": 55
+    "keyword": "건강",
+    "hitKeyword": "팝핀현준 건강",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 1070
    },
    {
-    "keyword": "스페인 보수 극우 연합 과반",
-    "hitKeyword": "스페인 총선 보수 극우 과반",
-    "hitAt": "2026-11-30T08:00:00+09:00",
-    "leadMin": 35
+    "keyword": "10월 트리플 감소",
+    "hitKeyword": "10월 산업생산 소비 투자",
+    "hitAt": "2026-11-30T09:30:00+09:00",
+    "leadMin": 45
    }
   ]
  }
