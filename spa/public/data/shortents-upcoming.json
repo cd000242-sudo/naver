@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T01:45:56.880Z",
+ "builtAt": "2026-11-30T01:56:00.828Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "한국거래소 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 76,
-   "recent20": 11,
-   "press": 72,
-   "firstArticleAt": "2026-11-30T00:30:00.000Z",
+   "articles90": 77,
+   "recent20": 8,
+   "press": 73,
+   "firstArticleAt": "2026-11-30T00:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국거래소도 해킹당했다… 공시담당자 138명 개인정보 유출",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-30T01:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731627"
+     "title": "한국거래소 상장공시시스템 해킹...244명 정보 유출",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T01:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002439910?sid=101"
     },
     {
-     "title": "한국거래소, 138명 개인정보 유출...상장공시시스템에 악성코드",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-11-30T01:44:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82833"
+     "title": "자본시장 인프라까지 번진 해킹…한국거래소도 개인정보 유출",
+     "press": "kukinews.com",
+     "publishedAt": "2026-11-30T01:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202611300056"
     },
     {
-     "title": "‘증시 관문’ 거래소까지 해킹 비상…138명 개인정보 유출",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160832?sid=101"
+     "title": "한국거래소 상장공시시스템 악성코드 감염…138명 개인정보 유출",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061822?sid=101"
     }
    ]
   },
@@ -47,30 +48,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 67,
+   "articles90": 78,
    "recent20": 20,
-   "press": 51,
-   "firstArticleAt": "2026-11-30T01:04:00.000Z",
+   "press": 61,
+   "firstArticleAt": "2026-11-30T01:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 시진핑 초청으로 중국 국빈 방문 예정",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-11-30T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162615?sid=100"
+     "title": "[속보] ‘김정은 곧 중국 국빈 방문’···북·중 관영매체 동시보도",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-11-30T01:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053738?sid=100"
     },
     {
-     "title": "북한, 김정은 국무위원장 방중 공식 발표…시진핑 초청으로 국빈 방문",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-11-30T01:42:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244580"
+     "title": "김정은, 中방문 앞두고 주애와 함께 군사행보…미사일 기관·공군기지 ...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-11-30T01:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003568852?sid=100"
     },
     {
-     "title": "[속보] 북·중 관영매체 \"김정은, 시진핑 초청으로 중국 국빈 방문\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-11-30T01:42:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767029"
+     "title": "靑, 김정은 중국행 공개되자 “변화 예의주시…中과 긴밀 소통”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-30T01:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888228?sid=100"
     }
    ]
   },
@@ -79,30 +80,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 78,
-   "recent20": 17,
-   "press": 50,
+   "articles90": 81,
+   "recent20": 8,
+   "press": 51,
    "firstArticleAt": "2026-11-30T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"무리한 행사 않겠다\"…이용철, 첫 출근길서도 '공소취소 지휘' 여지 남...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143269?sid=102"
+    },
+    {
+     "title": "이용철 법무장관 \"공소취소, 법과 원칙 따라 검사들이 처리할 것\"",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-30T01:50:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244583"
+    },
+    {
      "title": "[종합] 이용철 \"공소취소 무리한 지휘 않겠다…조작기소 특검 헌재가 적...",
      "press": "ajunews.com",
      "publishedAt": "2026-11-30T01:44:00.000Z",
      "link": "https://www.ajunews.com/view/20261130103848305"
-    },
-    {
-     "title": "이용철 신임 법무 \"검사들이 법·원칙따라 공소취소…무리한 지휘권 행...",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-30T01:44:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089250"
-    },
-    {
-     "title": "이용철 법무장관, 李 공소취소에 \"검사들이 순리에 따라 처리할 것\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-11-30T01:42:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368193"
     }
    ]
   },
@@ -111,62 +112,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 5,
-   "press": 42,
-   "firstArticleAt": "2026-11-30T00:16:00.000Z",
+   "articles90": 41,
+   "recent20": 7,
+   "press": 41,
+   "firstArticleAt": "2026-11-30T00:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "소매판매 6년 3개월 만에 최대 감소… 정부 \"내년엔 회복 기대\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968512?sid=101"
+     "title": "10월 생산·소비·투자 '트리플 감소'…반도체 생산 7.4%↓",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95330"
     },
     {
-     "title": "10월 생산·소비·투자 '트리플 감소'… 반도체·자동차 생산 주춤",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-11-30T01:40:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261130500089"
+     "title": "10월 생산·소비·투자 '트리플 감소'…\"기저효과 작용\"",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261130500130"
     },
     {
-     "title": "10월 생산·소비·투자 일제히 감소...소비 6년 3개월 만에 최대 폭 위축",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-11-30T01:32:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195475"
+     "title": "10월 생산 2.1%↓·투자 0.9%↓…소비 4.2%↓, 6년 3개월 만 최대 폭 감소",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026113010182934144"
     }
    ]
   },
   {
-   "keyword": "윤리심판원 최민희 중징계",
+   "keyword": "증안펀드",
    "sources": [
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 15,
-   "press": 41,
-   "firstArticleAt": "2026-11-30T00:26:00.000Z",
+   "articles90": 48,
+   "recent20": 12,
+   "press": 40,
+   "firstArticleAt": "2026-11-30T00:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'중징계' 최민희, 김어준 방송서 \"정치적 사망 선고\" … 김민석 면전서...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-30T01:42:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050106.html"
+     "title": "[속보]10조원대 증안펀드 실탄 장전, 출자기관 오늘 자금 납입",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448176?sid=101"
     },
     {
-     "title": "“정치적 사형선고” 최민희의 반격…김민석 대표까지 겨눴다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704380?sid=100"
+     "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016470824?sid=101"
     },
     {
-     "title": "'중징계’ 최민희 \"정치적 사형선고...정청래 지지 후회 없다\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-30T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395078?sid=100"
+     "title": "[이슈체크] 증시 방어에 얼마 쏟아붓나…증안펀드 증액론에 금융권 긴장",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-11-30T01:54:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209332"
     }
    ]
   },
@@ -175,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-11-30T00:16:00.000Z",
+   "articles90": 26,
+   "recent20": 0,
+   "press": 26,
+   "firstArticleAt": "2026-11-30T00:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,17 +204,88 @@
    ]
   },
   {
+   "keyword": "이재명 집값 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-11-30T00:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"핵심 지역 집값 황당할 정도로 떨어져\"... 부동산 시장 긴급...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-11-30T01:52:00.000Z",
+     "link": "https://www.insight.co.kr/news/584088"
+    },
+    {
+     "title": "[뉴스포스트 한입이슈] 이재명 집값 언급·최민희 징계 반발·대만 지방...",
+     "press": "newspost.kr",
+     "publishedAt": "2026-11-30T01:52:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=227903"
+    },
+    {
+     "title": "李 대통령 \"핵심 지역 집값 황당할 정도로 떨어져\"",
+     "press": "mhj21.com",
+     "publishedAt": "2026-11-30T01:48:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255060"
+    }
+   ]
+  },
+  {
+   "keyword": "양현준 인종차별 피해",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-11-30T00:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식발표] '양현준 인종차별 피해에 셀틱이 나섰다!'…구단의 전폭적인...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-11-30T01:55:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090709"
+    },
+    {
+     "title": "[공식발표] '충격 인종차별 피해' 국대 윙어 양현준, 셀틱 \"매우 수치스...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-11-30T01:53:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004470854"
+    },
+    {
+     "title": "엄지성 이어 양현준도 '눈 찢기' 피해…유럽 무대 인종차별 또 도졌다",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T01:41:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/047/0002537675"
+    }
+   ]
+  },
+  {
    "keyword": "100일의 거짓말 최고 기록 종영",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 11,
    "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-11-30T00:16:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-11-30T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "논란 속 종영 ‘100일의 거짓말’, 시청률 대박…올해 tvN 드라마 최고 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-30T01:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284283"
+    },
     {
      "title": "'100일의 거짓말' 김유정, 사랑으로 빚은 독립 서사",
      "press": "news.jtbc.co.kr",
@@ -225,109 +297,6 @@
      "press": "dispatch.co.kr",
      "publishedAt": "2026-11-30T01:35:00.000Z",
      "link": "https://m.entertain.naver.com/article/433/0000132750"
-    },
-    {
-     "title": "김유정·박진영 '100일의 거짓말', 논란에도 14.3%-끝까지 '핫'",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96228"
-    }
-   ]
-  },
-  {
-   "keyword": "양현준 인종차별 피해",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-11-30T00:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지성 이어 양현준도 '눈 찢기' 피해…유럽 무대 인종차별 또 도졌다",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-30T01:41:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/047/0002537675"
-    },
-    {
-     "title": "셀틱 양현준, 리그 첫 도움 경기서 인종차별 피해…관중 체포",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T01:21:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/056/0012303641"
-    },
-    {
-     "title": "“셀틱 양현준도 경기 중 인종 차별 피해”...하츠전 리그 1호 도움 뒤 ...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-11-30T01:19:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/666/0000134334"
-    }
-   ]
-  },
-  {
-   "keyword": "유캐스트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유캐스트 코스닥시장 상장기념식",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317108?sid=101"
-    },
-    {
-     "title": "'5G 인프라' 유캐스트 코스닥 상장 첫날 주가 장중 공모가보다 19%대 하...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-11-30T01:28:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453221"
-    },
-    {
-     "title": "유캐스트, 코스닥 상장 첫날 공모가 대비 17% 하락",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-11-30T01:28:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447927"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 집값 하락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T00:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "文정부 규제 약발도 8개월 만에 끝 … 강남 집값 조정세, 내년에도 이어...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-11-30T01:32:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050096.html"
-    },
-    {
-     "title": "장동혁 \"이재명 탈옥 막는 길, 재판 재개 뿐...법관들 행동 나서야\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-11-30T01:32:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141007"
-    },
-    {
-     "title": "[집心탄회] 집값 하락 문턱에 선 서울…李정부 안심하긴 이르다",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556674?sid=101"
     }
    ]
   },
@@ -336,10 +305,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T00:16:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-30T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -370,7 +339,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-30T00:27:00.000Z",
    "exclusive": false,
@@ -404,10 +373,16 @@
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-30T00:26:00.000Z",
+   "firstArticleAt": "2026-11-30T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청년*고령층 소득 보장.. 농지사업 강화",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-11-30T01:17:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1547936"
+    },
     {
      "title": "청년·고령농 소득 보장…농어촌공사전남, 농지사업 강화",
      "press": "newsis.com",
@@ -419,21 +394,15 @@
      "press": "sidae.com",
      "publishedAt": "2026-11-30T00:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166077?sid=102"
-    },
-    {
-     "title": "인제군, 2027년 ‘경사농지 계단식 밭 조성사업’ 확대",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-30T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001284246?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2043,
-  "matched": 986,
-  "avgLeadMin": 760,
+  "flagged": 2041,
+  "matched": 985,
+  "avgLeadMin": 752,
   "recent": [
    {
     "keyword": "이윤진 압구정 아파트 매입",
