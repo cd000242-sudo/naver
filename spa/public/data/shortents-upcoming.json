@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:47:39.509Z",
+ "builtAt": "2026-11-30T14:57:42.304Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "조희대 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-11-30T13:20:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-11-30T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-11-30T13:36:00.000Z",
    "exclusive": false,
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T13:20:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-11-30T13:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-30T13:56:00.000Z",
    "exclusive": false,
@@ -144,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-11-30T13:28:00.000Z",
    "exclusive": false,
@@ -207,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 22,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-11-30T13:18:00.000Z",
+   "firstArticleAt": "2026-11-30T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -221,24 +221,24 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130002334395"
     },
     {
-     "title": "[포토] 청년감자탕순대국, '외식 프랜차이즈' 부문 '2026 대한민국 글로...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T14:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130225508448"
-    },
-    {
      "title": "[포토] (주)부광약품, '제약·헬스케어' 부문 '2026 대한민국 글로벌 K-브...",
      "press": "ajunews.com",
      "publishedAt": "2026-11-30T14:04:00.000Z",
      "link": "https://www.ajunews.com/view/20261130225509451"
+    },
+    {
+     "title": "[포토] 青岛九州假期国际旅行社, '한류관광' 부문 '2026 대한민국 글로...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T14:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130225508450"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
-  "matched": 936,
+  "flagged": 1924,
+  "matched": 935,
   "avgLeadMin": 722,
   "recent": [
    {
