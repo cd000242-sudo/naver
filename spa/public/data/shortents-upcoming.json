@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T22:09:48.205Z",
+ "builtAt": "2026-11-30T22:19:51.768Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,39 +10,6 @@
  },
  "measured": 10,
  "candidates": [
-  {
-   "keyword": "김병준 회장 별세",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T20:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
-     "press": "busan.com",
-     "publishedAt": "2026-11-30T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409748?sid=102"
-    },
-    {
-     "title": "보수정당 살린 김병준 한국당 전 비대위원장 별세",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
-    },
-    {
-     "title": "‘원조 친노’서 보수정당 비대위원장까지…김병준 전 사랑의열매 회장...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T21:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654949"
-    }
-   ]
-  },
   {
    "keyword": "우체국 개인정보 유출",
    "sources": [
@@ -68,10 +35,43 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
     },
     {
-     "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
-     "press": "moneystorm.kr",
+     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
+     "press": "segye.com",
      "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
+     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김병준 회장 별세",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T21:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고령 출신 김병준 前 청와대 정책실장 별세...‘원조 친노’서 보수당 ...",
+     "press": "kbsm.net",
+     "publishedAt": "2026-11-30T22:14:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=543986"
+    },
+    {
+     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
+     "press": "busan.com",
+     "publishedAt": "2026-11-30T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409748?sid=102"
+    },
+    {
+     "title": "보수정당 살린 김병준 한국당 전 비대위원장 별세",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-11-30T21:54:00.000Z",
    "exclusive": false,
@@ -110,7 +110,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1922,
+  "flagged": 1920,
   "matched": 939,
   "avgLeadMin": 757,
   "recent": [
