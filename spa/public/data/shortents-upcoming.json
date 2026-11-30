@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T17:08:26.113Z",
+ "builtAt": "2026-11-30T17:18:29.236Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "김병준",
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T15:43:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-30T15:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,39 +40,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-11-30T15:50:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632076"
-    }
-   ]
-  },
-  {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T15:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
-    },
-    {
-     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-11-30T15:56:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612010051409606"
-    },
-    {
-     "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012663?sid=105"
     }
    ]
   },
