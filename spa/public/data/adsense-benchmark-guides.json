@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:13:04.553Z",
+  "generatedAt": "2026-11-30T14:52:08.988Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -74,70 +74,6 @@
           "views": 168,
           "answers": 5,
           "askedAt": "2026.11.12"
-        }
-      ]
-    },
-    {
-      "id": "d5fd64abf4e87a0f",
-      "urls": [
-        "https://gaon1015.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%B9%B4%EB%93%9C%EA%B3%B5%EC%A0%9C-12%EC%9B%94%EC%97%94-%EC%B2%B4%ED%81%AC%EC%B9%B4%EB%93%9C%EA%B0%80-%EC%9C%A0%EB%A6%AC%ED%95%A0%EA%B9%8C",
-        "https://zsewqzsewq.tistory.com/491",
-        "https://ai-jun.tistory.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%A0%84-%EC%B9%B4%EB%93%9C-%EC%93%B0%EB%8A%94-%EB%B9%84%EC%9C%A8-%ED%95%9C-%EB%B2%88%EB%A7%8C-%EC%A0%90%EA%B2%80%ED%95%98%EC%84%B8%EC%9A%94-%E2%80%94-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C%C2%B7%EC%B2%B4%ED%81%AC%EC%B9%B4%EB%93%9C-%ED%99%A9%EA%B8%88%EB%B9%84%EC%9C%A8",
-        "https://good.lifeup329.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%EB%82%A8%EC%9D%80-%ED%95%9C%EB%8F%84-%EA%B3%84%EC%82%B0%EB%B2%95-%EB%B0%8F-%EC%B2%B4%ED%81%AC%EC%B9%B4%EB%93%9C-%ED%99%A9%EA%B8%88%EB%B9%84%EC%9C%A8"
-      ],
-      "guide": {
-        "direction": "검색자는 신용카드 15%·체크카드 30% 공제율은 알아도 본인 연봉 기준 최저사용액(25%)을 계산하지 못해 '어느 카드가 유리한지' 결론을 못 낸다. 고수 블로그의 '황금비율' 제목들은 비율만 말하고 연봉별 계산 예시는 주지 않는다. 이 글은 연봉 입력값으로 최저사용액을 계산하고 남은 금액을 체크카드로 채우는 순서를 표로 제공해 12월 카드 선택을 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "연소득 25% 초과 사용액부터 공제 시작, 연봉별 최저사용액 계산 예시(연봉 5,000만원→1,250만원)",
-          "신용카드 공제율 15%, 체크카드·현금영수증 공제율 30% 비교표",
-          "연봉 4,000만원 시 1,000만원 이상 사용분부터 공제되는 예시",
-          "신용카드 기본 공제한도 300만원(확인 필요: 국세청 연도별 한도 재확인)",
-          "12월에 신용카드→체크카드 전환이 유리해지는 시점 판단법"
-        ],
-        "mustAvoid": [
-          "연봉 대비 최저사용액(25%) 계산 없이 '체크카드가 무조건 유리'라고 단정",
-          "카드공제가 연말정산 공제 항목 중 비중이 작다는 점을 빼고 환급액을 과장"
-        ],
-        "checkBefore": [
-          "신용카드 기본공제한도, 연봉 구간별 추가공제 한도 최신 기준(국세청 연말정산 안내 자료 확인)",
-          "신용카드·체크카드·현금영수증 공제율이 올해도 15%/30%로 동일한지(국세청 홈택스 공지 확인)"
-        ],
-        "solves": [
-          "신용카드로 쓸지 체크카드로 쓸지 비율을 모름 → 연봉별 최저사용액(25%) 계산법과 황금비율 표로 정리",
-          "카드 사용액에 따른 환급액 감이 안 잡힘 → 연봉·사용액별 예시로 공제 시작 구간을 보여줌",
-          "신용카드 공제한도 300만원을 넘기면 어떻게 되는지 모름 → 체크카드 전환 시점 판단법 제공"
-        ],
-        "actionTitles": [
-          "연말정산 신용카드 체크카드 비율, 최저사용액 계산법 정리",
-          "연말정산 카드 소득공제, 황금비율로 환급액 계산하기",
-          "신용카드 소득공제 한도, 12월 체크카드 전환 시점 확인"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "연말정산 신용카드? 체크카드?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=166386107&answerNo=1&qb=66qo66W066m0IOuCoOumrCDsl7Drp5DsoJXsgrAg7Iug7Jqp7Lm065OcIOyytO2BrOy5tOuTnA==",
-          "views": 5695,
-          "answers": 1,
-          "askedAt": "2013.01.31"
-        },
-        {
-          "title": "연말정산 체크,신용카드 소득공제 문의드립....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=437692165&answerNo=2&qb=66qo66W066m0IOuCoOumrCDsl7Drp5DsoJXsgrAg7Iug7Jqp7Lm065OcIOyytO2BrOy5tOuTnA==",
-          "views": 2060,
-          "answers": 3,
-          "askedAt": "2023.01.24"
-        },
-        {
-          "title": "신용카드 사용금액에 따른 연말정산 환급액 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=491050848&answerNo=5&qb=66qo66W066m0IOuCoOumrCDsl7Drp5DsoJXsgrAg7Iug7Jqp7Lm065OcIOyytO2BrOy5tOuTnA==",
-          "views": 1648,
-          "answers": 7,
-          "askedAt": "2026.01.10"
         }
       ]
     },
@@ -501,57 +437,6 @@
       "provider": "claude"
     },
     {
-      "id": "3395da39e8591237",
-      "urls": [
-        "https://jjyiu.tistory.com/entry/%EC%95%84%EC%9D%B4%EB%8F%8C%EB%B4%84%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%96%91%EC%9C%A1%EA%B3%B5%EB%B0%B1-%EA%B8%B0%EC%A4%80%EA%B3%BC-%EB%A7%9E%EB%B2%8C%EC%9D%B4%C2%B7%EB%8B%A4%EC%9E%90%EB%85%80-%EC%84%9C%EB%A5%98-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://wintertree.tistory.com/73"
-      ],
-      "guide": {
-        "direction": "검색자는 맞벌이인데 양육공백 인정 조건이 뭔지, 다자녀는 기준이 따로 있는지에서 막힌다. 고수 글은 '맞벌이·다자녀 서류 총정리'로 제목만 넓혔을 뿐 양육공백 인정 유형별 조건을 표로 짚지 않았다. 유형별 인정 기준과 다자녀 특례, 서류 목록을 체크리스트로 보여줘 신청까지 끝내게 한다.",
-        "searchTargets": [
-          "아이돌봄서비스 양육공백",
-          "아이돌봄서비스 양육공백 다자녀"
-        ],
-        "mustInclude": [
-          "양육공백 인정 유형별 기준(취업, 임신·출산, 질병, 학업 등) (확인 필요: 아이돌봄서비스 공식 지침)",
-          "다자녀 가구에 적용되는 별도 양육공백 인정 기준·우선순위 (확인 필요: 아이돌봄서비스 공식 공고)",
-          "맞벌이 증빙 서류 목록(재직증명서, 사업자등록증 등) (확인 필요: 복지로/아이돌봄서비스)",
-          "신청 순서(자격확인 → 서류제출 → 승인)"
-        ],
-        "mustAvoid": [
-          "양육공백 기준을 어린이집 대기 순번 등 다른 보육제도와 혼동시키는 서술",
-          "다자녀 기준을 지역 조례상 출산장려금 등 다른 제도와 섞어 안내",
-          "서류 요건을 과거 연도 공고 기준으로 안내해 현재와 다르게 전달"
-        ],
-        "checkBefore": [
-          "양육공백 인정 유형과 다자녀 특례 기준의 최신 공고를 아이돌봄서비스 홈페이지(복지로)에서 확인",
-          "맞벌이 서류 목록이 거주 지역(시군구)별로 다른지 담당 주민센터 공지에서 확인"
-        ],
-        "solves": [
-          "양육공백 인정 조건이 뭔지 모르겠다 → 유형별 인정 기준을 표로 정리",
-          "다자녀는 기준이 다른가 → 다자녀 가구 별도 특례 조건 안내",
-          "맞벌이인데 어떤 서류를 내야 하나 → 서류 목록과 신청 순서 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "아이돌봄서비스 양육공백 인정기준, 맞벌이 서류 체크리스트",
-          "아이돌봄서비스 양육공백 다자녀, 특례 조건 확인하는 법",
-          "아이돌봄서비스 양육공백, 유형별 기준과 신청 순서 정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "아이돌봄 서비스 대상 자격이 궁금합니다.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=445545665&answerNo=1&qb=7JWE7J2064+M67SE7ISc67mE7IqkIOyWkeycoeqzteuwsSDrp57rsowg64uk7J6Q64WA",
-          "views": 1956,
-          "answers": 1,
-          "askedAt": "2023.05.10"
-        }
-      ]
-    },
-    {
       "id": "e785ffebbf20b24b",
       "urls": [
         "https://felixkim.tistory.com/entry/%EA%B3%A0%ED%96%A5%EC%82%AC%EB%9E%91%EA%B8%B0%EB%B6%80%EC%A0%9C-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%ED%95%9C%EB%8F%84-%EB%82%BC-%EC%84%B8%EA%B8%88%EC%9D%B4-%EB%A8%BC%EC%A0%80",
@@ -675,44 +560,6 @@
           "askedAt": "2026.11.17"
         }
       ]
-    },
-    {
-      "id": "a8b2c97e611a03df",
-      "urls": [
-        "https://angju.tistory.com/1059",
-        "https://coda3.codaland24.com/136",
-        "https://angju.tistory.com/1043"
-      ],
-      "guide": {
-        "direction": "검색자는 11월 말 공모주 중 상장 철회가 이어지는 상황에서 에이엔에이치스트럭쳐에 청약해도 되는지, 일정과 배정 방식이 막힌 지점이다. 고수 글들은 '들어갈 종목은?' 식 질문만 던지고 구체적인 공모가·배정 기준은 정리하지 않는다. 청약 일정표와 균등·비례 배정 기준, 수수료를 정리해 신청 직전 체크리스트로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "청약 시작일 11월 27일 및 종료일(확인 필요: NH투자증권 공시)",
-          "NH투자증권 단독 주관사 여부와 청약 가능 증권사(확인 필요: 공모 공고)",
-          "균등배정·비례배정 물량 비율과 최소 청약 수량",
-          "상장 예정일 및 환불일(확인 필요: 공모 일정표)"
-        ],
-        "mustAvoid": [
-          "같은 시기 청약 중인 아델 등 다른 공모주와 일정·종목 혼동",
-          "상장 철회된 다른 종목과 에이엔에이치스트럭쳐를 같은 상황으로 서술"
-        ],
-        "checkBefore": [
-          "NH투자증권 공식 공고에서 청약 기간·배정 방식 최종 확인"
-        ],
-        "solves": [
-          "청약 일정과 기간을 정리해 언제 넣어야 하는지 알려준다",
-          "균등·비례 배정 방식과 최소 청약 수량을 계산해준다",
-          "다른 11월 공모주와 비교해 체크할 포인트를 정리해준다"
-        ],
-        "actionTitles": [
-          "에이엔에이치스트럭쳐 공모주 청약 일정, NH투자증권 신청 체크",
-          "11월 공모주 청약 일정 비교, 균등배정 받는 법 정리",
-          "에이엔에이치스트럭쳐 청약 전 꼭 확인할 공모가·배정방식"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
     },
     {
       "id": "386380ac8bccf60d",
@@ -1057,74 +904,6 @@
       ]
     },
     {
-      "id": "cc87b4bb004fd24c",
-      "urls": [
-        "https://gaon1015.com/entry/2027-%EC%8A%A4%ED%8F%AC%EC%B8%A0%EA%B0%95%EC%A2%8C%EC%9D%B4%EC%9A%A9%EA%B6%8C-%EC%9B%94-10%EB%A7%8C5%EC%B2%9C%EC%9B%90-%EB%8C%80%EC%83%81%EC%9D%80",
-        "https://4jsm.com/entry/%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%8A%A4%ED%8F%AC%EC%B8%A0%EA%B0%95%EC%A2%8C%EC%9D%B4%EC%9A%A9%EA%B6%8C-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0%EF%BD%9C%EC%8B%A0%EC%B2%AD%C2%B711%EB%A7%8C%EC%9B%90%C2%B7%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C"
-      ],
-      "guide": {
-        "direction": "스포츠강좌이용권은 대상 연령·수급자격·금액이 매년 바뀌어 '내가 받을 수 있는지' 헷갈리는 지식인 질문이 많다. 고수 글들은 2027년 금액(10만5천원)과 기존 안내(11만원)를 함께 제목에 섞어 독자가 어느 숫자가 맞는지 혼란스러워하는 지점을 못 풀었다. 이 글은 일반·장애인 대상·수급자격·신청 순서·사용처를 조건표로 정리해 독자가 자신의 대상 여부와 신청 방법을 한 번에 확인하게 한다.",
-        "searchTargets": [
-          "2027 스포츠강좌이용권",
-          "스포츠강좌이용권 신청",
-          "장애인스포츠강좌이용권 신청",
-          "스포츠강좌이용권 사용처"
-        ],
-        "mustInclude": [
-          "지원대상: 5~18세 유·청소년(2026년 기준 2008~2021년생), 수급자격자·장애인",
-          "수급자격 기준: 국민기초생활보장법상 수급자 등 저소득층 기준",
-          "선정기준: 최근 4년간 누적 결제횟수, 연속 3개월 미사용 시 후순위·중단",
-          "신청방법·누리집 주소, 사용처·사용방법(카드결제)",
-          "2027년 지원금액(월 10만5천원, 확인 필요: 공식 공지)과 기존 금액 차이"
-        ],
-        "mustAvoid": [
-          "2027년 금액(10만5천원)과 다른 안내상 11만원을 혼동해서 쓰지 않기",
-          "일반 스포츠강좌이용권과 장애인스포츠강좌이용권의 대상·금액을 섞어 쓰지 않기",
-          "특정 지자체(예: 서초구) 사례를 전국 공통 기준처럼 일반화하지 않기"
-        ],
-        "checkBefore": [
-          "2027년도 지원금액·대상 기준: 문화체육관광부/국민체육진흥공단 공식 공지",
-          "신청 접수 기간·절차: 스포츠강좌이용권 누리집 공식 안내"
-        ],
-        "solves": [
-          "내가 대상인지 모르겠어요 → 유청소년·장애인별 대상·수급자격 조건표로 정리",
-          "신청 어디서/어떻게 하나요 → 누리집 신청방법·순서 안내",
-          "사용처가 어디인가요 → 사용처·사용방법(카드결제) 정리"
-        ],
-        "actionTitles": [
-          "2027 스포츠강좌이용권 신청방법, 대상·금액 한눈에",
-          "장애인스포츠강좌이용권 신청방법, 대상부터 사용처까지 총정리",
-          "스포츠강좌이용권 누리집 신청방법, 사용처부터 금액까지 총정리"
-        ]
-      },
-      "at": "2026-11-24T03:03:47.531Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "스포츠강좌이용권 (스포츠바우처)",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=494525826&answerNo=1&qb=7Iqk7Y+s7Lig6rCV7KKM7J207Jqp6raM",
-          "views": 692,
-          "answers": 1,
-          "askedAt": "2026.07.30"
-        },
-        {
-          "title": "스포츠강좌이용권 신청 방법",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=494335543&answerNo=1&qb=7Iqk7Y+s7Lig6rCV7KKM7J207Jqp6raM",
-          "views": 671,
-          "answers": 1,
-          "askedAt": "2026.07.16"
-        },
-        {
-          "title": "스포츠강좌이용권 신청 방법",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=494017524&answerNo=1&qb=7Iqk7Y+s7Lig6rCV7KKM7J207Jqp6raM",
-          "views": 485,
-          "answers": 1,
-          "askedAt": "2026.06.24"
-        }
-      ]
-    },
-    {
       "id": "7b45712ff87ded75",
       "urls": [
         "https://insuranceplant.tistory.com/652",
@@ -1345,66 +1124,6 @@
           "views": 385,
           "answers": 9,
           "askedAt": "2026.11.18"
-        }
-      ]
-    },
-    {
-      "id": "766c90d121ba81c8",
-      "urls": [
-        "https://supercoms.tistory.com/entry/%EC%A3%BC%EC%8B%9D-%EB%B9%84%EA%B5%90-%EC%8B%AC%ED%99%94-%EB%B0%98%EB%8F%84%EC%B2%B4-ETF-%EA%B5%AD%EB%82%B4-%EC%84%B8-%EA%B0%80%EC%A7%80-%EB%B9%84%EA%B5%90-%EC%B2%98%EC%9D%8C%EC%9D%B8%EB%8D%B0-%EC%82%BC%EC%84%B1-%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-%EB%B9%84%EC%A4%91-%EC%B0%A8%EC%9D%B4-%EC%88%98%EC%9D%B5%EB%A5%A0-%EC%98%81%ED%96%A5"
-      ],
-      "guide": {
-        "direction": "지식인에는 반도체 쏠림·외국인 수급 불안 속에서 국내 반도체 ETF 중 어느 걸 골라야 할지 못 정한 초보 투자자 질문이 많다. 고수 제목은 '세 가지 비교'만 던지고 실제 비중표·수익률 수치 비교는 비워둔다. 이 글은 세 ETF의 삼성·하이닉스 비중표, 기간별 수익률 비교, 선택 체크리스트로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "세 ETF별 삼성전자·SK하이닉스 비중 수치표(확인 필요: 각 운용사 공시)",
-          "같은 기간 기준 수익률 비교표(확인 필요: 1년/3년, 거래소 또는 운용사 자료)",
-          "ETF별 운용보수(총비용) 비교",
-          "투자 성향별(비중 쏠림 선호/분산 선호) 선택 기준표"
-        ],
-        "mustAvoid": [
-          "특정 ETF를 '정답'처럼 추천해 투자 권유로 읽히게 쓰지 않기",
-          "반도체 업황 전망을 확정적 예측처럼 서술하지 않기",
-          "해외 반도체 ETF(SOXX 등)와 국내 ETF를 같은 비교표에 섞어 혼동시키지 않기"
-        ],
-        "checkBefore": [
-          "각 ETF의 실제 비중·수익률은 운용사 공식 홈페이지 또는 한국거래소 ETF 정보에서 확인"
-        ],
-        "solves": [
-          "국내 반도체 ETF 중 뭘 사야 할지 모르겠다 → 비중표로 세 종목 한눈에 비교",
-          "삼성 하이닉스 비중 차이가 수익률에 어떻게 영향 주는지 모르겠다 → 기간별 수익률 비교표로 확인",
-          "반도체 ETF 처음 사는데 뭘 봐야 하는지 모르겠다 → 보수·추적오차 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "국내 반도체 ETF 세 가지 비중 비교, 수익률 차이 확인",
-          "삼성 하이닉스 비중별 반도체 ETF 선택 체크리스트",
-          "반도체 ETF 처음이면 비중표로 수익률 영향 비교하기"
-        ]
-      },
-      "at": "2026-11-24T03:56:52.583Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국내주식시장 전망 어떻게 보시나요? 반도체....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=495538794&answerNo=1&qb=7KO87IudIOyLrO2ZlCDrsJjrj4TssrQgZXRmIOq1reuCtA==",
-          "views": 1123,
-          "answers": 20,
-          "askedAt": "2026.10.14"
-        },
-        {
-          "title": "ETF 주식 손해",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=495294163&answerNo=2&qb=7KO87IudIOyLrO2ZlCDrsJjrj4TssrQgZXRmIOq1reuCtA==",
-          "views": 408,
-          "answers": 7,
-          "askedAt": "2026.09.24"
-        },
-        {
-          "title": "대학생 주식",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=495396745&answerNo=1&qb=7KO87IudIOyLrO2ZlCDrsJjrj4TssrQgZXRmIOq1reuCtA==",
-          "views": 336,
-          "answers": 8,
-          "askedAt": "2026.10.02"
         }
       ]
     },
@@ -1652,71 +1371,6 @@
           "views": 196002,
           "answers": 17,
           "askedAt": "2008.08.14"
-        }
-      ]
-    },
-    {
-      "id": "2dcf9c2162266db5",
-      "urls": [
-        "https://www.activitycamp.kr/feeds/139919673175876708/comments/default",
-        "https://bongbong200.com/entry/2026-%EB%8D%94%ED%98%84%EB%8C%80-%EC%84%9C%EC%9A%B8-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%B9%8C%EB%A6%AC%EC%A7%80-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9A%B4%EC%98%81%EC%A0%95%EB%B3%B4%C2%B7%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EB%B0%A9%EB%B2%95%C2%B7%EC%A3%BC%EC%9A%94-%EC%BD%98%ED%85%90%EC%B8%A0%C2%B7%ED%98%9C%ED%83%9D-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C"
-      ],
-      "guide": {
-        "direction": "부산 영화의전당 크리스마스 빌리지를 검색하는 사람은 더현대서울 예약 꿀팁(오픈런, 예약 성공 비결)이 부산에도 똑같이 적용되는지 몰라 헷갈린다. 기존 글은 입장료·예약·주차를 정리했다지만 더현대·여수·여주 등 이름이 같은 다른 행사와 구분해주는 지점이 약하다. 11/26~12/25 운영기간에 맞춰 부산 전용 예약 절차와 주차 정보를 표로 분리해 헷갈림 없이 끝내준다.",
-        "searchTargets": [
-          "부산 크리스마스 빌리지",
-          "크리스마스 빌리지 부산",
-          "부산 크리스마스 빌리지 예매",
-          "해운대 크리스마스 빌리지"
-        ],
-        "mustInclude": [
-          "운영기간 11/26~12/25와 장소(영화의전당, 부산)",
-          "입장료 금액(확인 필요: 영화의전당 공식 공지)",
-          "예약 방법과 오픈 일정(확인 필요: 공식 SNS/홈페이지)",
-          "주차 정보 - 무료/할인 여부와 대기 피하는 팁(확인 필요: 영화의전당 공식 안내)"
-        ],
-        "mustAvoid": [
-          "더현대서울 크리스마스빌리지와 예약 방식·오픈일을 같은 것처럼 섞어 쓰기",
-          "여수·여주 등 이름이 비슷한 다른 지역 크리스마스빌리지와 혼동하기"
-        ],
-        "checkBefore": [
-          "영화의전당 공식 홈페이지·SNS에서 입장료, 예약 오픈일, 주차 안내",
-          "부산 지역 주차장(센텀/해운대 인근) 공식 운영시간"
-        ],
-        "solves": [
-          "더현대서울 예약 꿀팁이 부산에도 똑같이 적용되는지 헷갈림 → 부산 전용 예약 절차로 구분",
-          "주차 대기 걱정 → 영화의전당 인근 무료·할인 주차 정보 정리",
-          "운영기간과 입장료를 몰라 방문 계획 못 세움 → 11/26~12/25 기준 입장료·일정 표로 정리"
-        ],
-        "actionTitles": [
-          "부산 크리스마스 빌리지 입장료·예약·주차 한번에 확인",
-          "크리스마스 빌리지 부산 예매 방법과 주차 팁 정리"
-        ]
-      },
-      "at": "2026-11-24T14:45:01.846Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "더현대 크리스마스 빌리지 예약 성공 비결 있....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=510&docId=495661733&answerNo=13&qb=7YGs66as7Iqk66eI7Iqk67mM66as7KeA",
-          "views": 355,
-          "answers": 13,
-          "askedAt": "2026.11.24"
-        },
-        {
-          "title": "더현대 크리스마스 빌리지 예약",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=510&docId=495828075&answerNo=2&qb=7YGs66as7Iqk66eI7Iqk67mM66as7KeA",
-          "views": 255,
-          "answers": 6,
-          "askedAt": "2026.11.05"
-        },
-        {
-          "title": "2026 더현대 서울 크리스마스 빌리지 예약 성....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=510&docId=495882658&answerNo=2&qb=7YGs66as7Iqk66eI7Iqk67mM66as7KeA",
-          "views": 108,
-          "answers": 5,
-          "askedAt": "2026.11.12"
         }
       ]
     },
