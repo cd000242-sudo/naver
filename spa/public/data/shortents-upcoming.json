@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T20:09:12.713Z",
+ "builtAt": "2026-11-30T20:19:15.686Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 4,
+   "articles90": 9,
+   "recent20": 6,
    "press": 7,
-   "firstArticleAt": "2026-11-30T18:43:00.000Z",
+   "firstArticleAt": "2026-11-30T19:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 전국 법관들 “曺 탄핵 반대”… 與, 초유의 무리수 멈춰야",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-30T20:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704767?sid=110"
+    },
+    {
+     "title": "법관들 \"부당한 탄핵 반대\"…집단행동 본격화하나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T20:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931497?sid=102"
+    },
     {
      "title": "“재판 독립 흔드는 탄핵”… 법관 대표들 강경 성명",
      "press": "seoul.co.kr",
      "publishedAt": "2026-11-30T20:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003704679?sid=102"
-    },
-    {
-     "title": "[사설] 법관대표회의 '부당한 대법원장 탄핵' 반대…여권은 당장 멈춰라",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-30T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043221?sid=110"
-    },
-    {
-     "title": "‘조희대 탄핵 반대’ 법관회의 입장에 여야 정면충돌…사법부 독립 공...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-30T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062015?sid=100"
     }
    ]
   },
@@ -48,30 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 5,
+   "articles90": 23,
+   "recent20": 14,
+   "press": 6,
    "firstArticleAt": "2026-11-30T19:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 강릉 성산면 산불 확산 중...대응 2단계 발령",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440359?sid=102"
-    },
-    {
-     "title": "강풍경보 속 강릉 산불 확산…소방 대응 2단계 격상(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T19:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318692?sid=102"
-    },
-    {
-     "title": "민가 위협하는 강릉 산불",
+     "title": "민가를 위협하는 강릉 산물",
      "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T19:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472519?sid=102"
+     "publishedAt": "2026-11-30T20:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472537?sid=102"
+    },
+    {
+     "title": "강릉 산불 영동대·톨게이트 방면 확산…\"성산초·유천초로 대피하세요...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T20:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318724?sid=102"
+    },
+    {
+     "title": "강릉 산불 확산..민가 위협",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T20:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472534?sid=102"
     }
    ]
   }
