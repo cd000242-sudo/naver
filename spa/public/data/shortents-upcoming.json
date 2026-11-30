@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T05:15:47.900Z",
+ "builtAt": "2026-11-30T05:25:50.771Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "김정은 국빈 방문 중국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 13,
-   "press": 57,
-   "firstArticleAt": "2026-11-30T03:49:00.000Z",
+   "articles90": 63,
+   "recent20": 9,
+   "press": 55,
+   "firstArticleAt": "2026-11-30T03:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[그래픽] 북한 김정은 방중 일지",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016471543?sid=100"
+    },
+    {
+     "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 다음달 3일 복귀...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931288?sid=100"
+    },
     {
      "title": "김정은, 사망설 후 中 첫 국빈 방문",
      "press": "topstarnews.net",
      "publishedAt": "2026-11-30T05:14:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289662"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성중공업 자사주 소각",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 46,
+   "recent20": 17,
+   "press": 45,
+   "firstArticleAt": "2026-11-30T03:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각 … 주주환원 시동",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T05:22:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050257.html"
     },
     {
-     "title": "국정원 “김정은 오늘 방중길…내달 3일 북한 복귀” 국회 보고",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730444?sid=100"
+     "title": "삼성重, 9703억원 규모 자사주 전량 소각…\"주주가치 제고\"",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-11-30T05:22:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026113014201654819"
     },
     {
-     "title": "김정은에 '국빈' 자리 내준 중국… 12월말 평양을 주시하라",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-30T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537736?sid=104"
+     "title": "삼성重, 9703억원 규모 자사주 전량 소각 결정",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-11-30T05:20:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611300156"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 18,
-   "firstArticleAt": "2026-11-30T03:50:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-11-30T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주일석 해병대 사령관, 대장 진급…해군에 흡수·통합된 이후 55년 만",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061897?sid=100"
+    },
     {
      "title": "해병대 55년 만에 대장 탄생…주일석 현 사령관 합참차장 내정",
      "press": "ikbc.co.kr",
@@ -65,44 +103,102 @@
      "press": "kado.net",
      "publishedAt": "2026-11-30T05:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000214196?sid=100"
-    },
-    {
-     "title": "신임 합참의장 김규하…주일석 해병대사령관은 합참차장 내정",
-     "press": "iminju.net",
-     "publishedAt": "2026-11-30T05:06:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173314"
     }
    ]
   },
   {
-   "keyword": "수지의 이별 이야기",
+   "keyword": "인천시 AI 허브 유치",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 0,
+   "articles90": 16,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-11-30T03:48:00.000Z",
+   "firstArticleAt": "2026-11-30T04:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'실조찬' 수지, “'첫사랑' 넘어 '이별' 아이콘 도전”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-30T04:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300150"
+     "title": "인천시, 글로벌 AI 허브 유치 공동선언",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-30T05:22:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767440"
     },
     {
-     "title": "'실조찬' 이진욱, “이별 후엔 굶는 것도 방법” 솔직한 경험담",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-11-30T04:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202611300151"
+     "title": "인천시, '글로벌 AI 허브' 유치 총력... 20개 기관 대표 공동선언",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-11-30T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537741?sid=102"
     },
     {
-     "title": "수지, 첫사랑 아이콘 넘어 이별의 아이콘 도전…'실조찬'으로 새로운 얼...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-11-30T04:36:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467131"
+     "title": "인천시 '글로벌 AI 허브' 유치 본격 추진…박찬대 \"반드시 유치 성공\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-11-30T05:20:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322352&inflow=N"
+    }
+   ]
+  },
+  {
+   "keyword": "수지·이진욱, 이별의 실조찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T04:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘첫사랑 아이콘’ 수지, 이번엔 ‘이별 아이콘’ 욕심..이진욱은 “애...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-11-30T05:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003814834"
+    },
+    {
+     "title": "'실조찬', 이별의 아이콘 노리는 수지X과거의 매듭 풀어낸 이진욱…실연...",
+     "press": "the-biz.co.kr",
+     "publishedAt": "2026-11-30T05:12:00.000Z",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732420"
+    },
+    {
+     "title": "수지·이진욱의 ‘실조찬’, 아침 7시에 모인 실연 남녀…일상으로 돌아...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-30T05:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647107"
+    }
+   ]
+  },
+  {
+   "keyword": "구세군 자선냄비 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 10,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T04:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 98년째 울리는 종소리...2026 구세군 자선냄비 시종식",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-11-30T05:20:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204308"
+    },
+    {
+     "title": "[국제포토] 98년 구세군 & 온정과 봉사자와 기부의 역사",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-30T05:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767437"
+    },
+    {
+     "title": "[국제포토] 거리에서 울린 구세군 종소리 98년째",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-30T05:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767433"
     }
    ]
   },
@@ -111,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T03:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T04:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,6 +231,70 @@
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-11-30T04:34:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230302"
+    }
+   ]
+  },
+  {
+   "keyword": "체포",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T04:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양현준, 리그 첫 도움 올린 날 인종차별 피해… 하츠 관중 체포",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T05:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/469/0000968564"
+    },
+    {
+     "title": "셀틱 양현준, 경기중 “관중이 인종차별 행동” 항의…30대男 체포",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766190?sid=104"
+    },
+    {
+     "title": "한양대 논술고사서 초소형 카메라 이용 부정행위 시도…20대 체포",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-30T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134357?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "스페이스x",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T04:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한투운용, 앤트로픽·스페이스X 담은 'ACE 미국AITOP6 Plus' 내달 1일 상...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-11-30T05:00:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025020"
+    },
+    {
+     "title": "합치면 4520조원…일론 머스크, 스페이스X·테슬라 연말 합병 이룰까?",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-11-30T05:00:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719192"
+    },
+    {
+     "title": "스페이스X-테슬라 ‘주식 맞바꾸기’로 합병 논의",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766184?sid=101"
     }
    ]
   },
@@ -170,11 +330,43 @@
      "link": "https://m.entertain.naver.com/article/468/0001284363"
     }
    ]
+  },
+  {
+   "keyword": "김현아 일구상 특별공로상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T04:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'미국 프로무대 밟은 한국 여자야구 3인' 김라경·김현아·박주아, 일구...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-11-30T05:23:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/425/0000215522"
+    },
+    {
+     "title": "\"개척 정신 높이 평가\"…'미국 진출' 여자야구 김라경·김현아·박주아...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-30T04:20:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/311/0002085384"
+    },
+    {
+     "title": "‘여자야구 개척자’ 김라경·김현아·박주아, 일구상 특별공로상 공동...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T04:15:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/056/0012303761"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2018,
+  "flagged": 2023,
   "matched": 995,
   "avgLeadMin": 752,
   "recent": [
