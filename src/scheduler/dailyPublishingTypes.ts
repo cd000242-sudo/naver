@@ -19,6 +19,11 @@ export interface DailyPublishingPlan {
   generator: string;
   imageSource?: string;
   imageMode?: DailyImageMode;
+  /**
+   * Set once the owner changes the image mode in the daily panel (2026-12-01). Without it the saved mode counts as the
+   * default, and issue · entertainment · sports posts take real photos first (collect-first) when collection is agreed.
+   */
+  imageModeChosen?: true;
   captureCategory?: DailyCaptureCategory;
   /** The owner agreed that using collected photos is their own legal responsibility. */
   imageCollectConsent?: true;

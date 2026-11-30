@@ -4150,11 +4150,21 @@ ipcMain.handle(
       //   default, candidates + one judge call only in high-quality mode); everything else passes through.
       // [NAVER FULL AUTO] The homefeed strategy sends targetSquareSize (800): every engine's saved file of
       //   this call is cropped to that square, including engines that ignore the requested ratio.
+      // [2026-12-01] Issue · entertainment · sports posts take real photos first and the user's engine for the rest.
+      //   Only requests from the renderer image funnel carry imageEnginePicked (true = engine picked by hand).
+      const realPhotoEnginePicked = (options as { imageEnginePicked?: unknown }).imageEnginePicked;
       const images = await runWithSquareImageTarget((options as any).targetSquareSize, () =>
-        generateImagesWithThumbnailDirector(imageOptions, apiKeys, onImageGenerated, {
+        generateImagesRealPhotoFirst(imageOptions, {
           config,
-          generate: generateImages,
-          applyTitleOverlay: applyKoreanTextOverlayIfNeeded,
+          eligible: typeof realPhotoEnginePicked === 'boolean' && !isShoppingConnectMode && (options as any).regenerate !== true,
+          engineChosen: realPhotoEnginePicked === true,
+          passthrough: () => generateImagesWithThumbnailDirector(imageOptions, apiKeys, onImageGenerated, {
+            config,
+            generate: generateImages,
+            applyTitleOverlay: applyKoreanTextOverlayIfNeeded,
+          }),
+          generate: (rest, onImage) => generateImages(rest, apiKeys, onImage),
+          onImage: onImageGenerated,
         }));
       const generatedImageCount = Array.isArray(images) ? images.length : 0;
       const providerForEmptyCheck = String(options.provider || imageOptions.provider || '');
@@ -4935,6 +4945,8 @@ import { createNoticeFlag, createTrayResidency, parseQuitChoice } from './main/d
 import { completeDailyImages } from './main/services/dailyImageRefill.js';
 import { collectDailyImages, createDailyCollectDeps } from './main/services/dailyImageCollect.js';
 import { setCollectPhotosLogSink } from './main/services/collectPhotosEngine.js';
+import { dailyRealPhotoLine, generateImagesRealPhotoFirst, rememberPostRealPhotoField, resolveDailyRealPhotoMode } from './main/services/realPhotoFirstMain.js';
+import type { RealPhotoField } from './image/realPhotoFirst/realPhotoField.js';
 setCollectPhotosLogSink(sendLog); // 관련 사진 찾기 진행 문구를 렌더러 진행 로그로 보낸다
 import { setCodexImageLogSink } from './image/codex/codexImageGenerator.js';
 setCodexImageLogSink(sendLog); // Codex 구독 이미지 진행 문구("N번 이미지를 받지 못함" 포함)도 같은 진행 로그로 보낸다
@@ -5768,6 +5780,9 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
         let title = options?.title || undefined;
         let content = options?.content || undefined;
         let generatedImages = options?.generatedImages || options?.images || [];
+        // [2026-12-01] Field of a post written here (undefined: written elsewhere, found by title) and the daily image mode it runs with.
+        let realPhotoField: RealPhotoField | null | undefined;
+        let dailyImageModeNow = dailyContext?.imageMode;
         console.log(`[다중계정] 📌 options.title: "${(title || '').substring(0, 40)}"`);
 
         // ✅ [2026-01-19 BUG FIX v2] preGeneratedContent도 확인 (renderer에서 이 이름으로 전달함)
@@ -6018,6 +6033,22 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
             title = structuredContent.selectedTitle || `${sourceValue} 관련 글`;
             content = structuredContent.bodyPlain || (generated as any).body || '';
             sendLog(`   ✅ 콘텐츠 생성 완료: "${(title || '').substring(0, 30)}..." (${(content || '').length}자)`);
+            try {
+              realPhotoField = rememberPostRealPhotoField({
+                title, headings: structuredContent?.headings, articleType: String(options?.category || ''),
+                contentMode: multiContentMode, isShopping: multiContentMode === 'affiliate', topics: dailyContext?.lewordTopics,
+                text: `${source.title || ''}\n${source.rawText?.trim() || ''}`,
+              });
+              if (dailyContext) {
+                const dailyRealPhoto = resolveDailyRealPhotoMode({ mode: dailyContext.imageMode, chosen: dailyContext.imageModeChosen === true,
+                  field: realPhotoField, planConsent: dailyContext.collectConsent === true, config: currentConfig as any });
+                dailyImageModeNow = dailyRealPhoto.mode;
+                if (dailyRealPhoto.notice) sendLog(`   ${dailyRealPhoto.notice}`);
+                else if (dailyRealPhoto.applied && dailyContext.imageMode !== 'collect-first') sendLog('   📷 이슈 · 연예 · 스포츠 글 — 실사진을 먼저 넣고 모자란 칸만 AI 이미지로 채웁니다.');
+              }
+            } catch (realPhotoError) {
+              sendLog(`   ⚠️ 실사진 먼저 분야 판정 실패 → 지금 설정대로 진행: ${(realPhotoError as Error).message}`);
+            }
           } catch (genError) {
             // ✅ [2026-03-11] AbortError는 중지 요청으로 처리
             if ((genError as Error).name === 'AbortError' || (genError as Error).message === 'PUBLISH_CANCELLED') {
@@ -6066,7 +6097,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
           sendLog(`   ✅ 공식 원문 캡처 ${captures.length}장 검수 완료 · AI 대체 없음`);
         }
         // 매일 발행 '실제 사진 먼저' 계획은 아래 매일 이미지 채우기 단계가 사진 → AI 순서로 만든다.
-        if (!options?.skipImages && options?.useAiImage !== false && generatedImages.length === 0 && dailyContext?.imageMode !== 'collect-first') {
+        if (!options?.skipImages && options?.useAiImage !== false && generatedImages.length === 0 && dailyImageModeNow !== 'collect-first') {
           assertDailyScheduleDeadline(dailyContext);
           if (dailyContext) await assertDailyPublishingAccess();
           try {
@@ -6212,8 +6243,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
                   }
 
                   await waitForImageEngineStabilization('body-images');
-                  const imgResult = await withAbortCheck(
-                    generateImages({
+                  const multiImageOptions = {
                       provider: imageProvider,
                       items: imageItems,
                       postTitle: title,
@@ -6224,7 +6254,16 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
                       imageRatio: options?.subheadingImageRatio || options?.thumbnailImageRatio || '1:1',
                       collectedImages: options?.collectedImages || structuredContent?.collectedImages || [],
                       imageFallbackPolicy: options?.imageFallbackPolicy || 'engine-only',
-                    } as any, imgApiKeys),
+                  } as any;
+                  // [2026-12-01] Issue · entertainment · sports: real photos first, this engine for the rest (daily has its own step below).
+                  const imgResult = await withAbortCheck(
+                    generateImagesRealPhotoFirst(multiImageOptions, {
+                      config: imgConfig as any, eligible: !dailyContext && options?.contentMode !== 'affiliate',
+                      engineChosen: options?.imageEnginePicked === true, field: realPhotoField,
+                      passthrough: () => generateImages(multiImageOptions, imgApiKeys),
+                      generate: rest => generateImages(rest, imgApiKeys),
+                      log: message => sendLog(`   ${message}`),
+                    }),
                     abortController.signal
                   );
 
@@ -6274,7 +6313,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
 
         // 매일 발행: 계획의 순서(실제 사진 ↔ 고른 AI 엔진)로 빈 자리를 채우고, 끝으로 무료 엔진(Flow·젠스파크·리더스 나노바나나)으로 채운다.
         //   엔진 하나가 막혀도 글 전체를 잃지 않게 — 실제 사진은 계획에 저작권 자기책임 동의가 있을 때만 쓴다.
-        const dailyImageMode = dailyContext?.imageMode;
+        const dailyImageMode = dailyImageModeNow;
         if (dailyContext && dailyImageMode && dailyImageMode !== 'official-capture' && !options?.skipImages) {
           assertDailyScheduleDeadline(dailyContext);
           await assertDailyPublishingAccess();
@@ -6325,6 +6364,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
                 mainKeyword: dailyContext.source.type === 'keyword' ? dailyContext.source.value : undefined,
               }, createDailyCollectDeps({ title: dailyTitle, postId: String(options?.postId || ''), log: sendLog, signal: abortController.signal })) as Promise<any[]>,
             });
+            if (dailyImageMode === 'collect-first' && realPhotoField) sendLog(`   ${dailyRealPhotoLine(generatedImages, dailyHeadings.length)}`);
           } catch (dailyImageError) {
             if ((dailyImageError as Error).name === 'AbortError' || (dailyImageError as Error).message === 'PUBLISH_CANCELLED') {
               sendLog(`   ⏹️ [${account.name}] 이미지 준비 중 즉시 중지됨`);
@@ -7346,6 +7386,17 @@ ipcMain.handle(
         await contentQualityV3PublishHandoffStore.releaseOwner(contentQualityV3OwnerKey);
       }
 
+      // [2026-12-01] Remember whether this post is issue · entertainment · sports, for the image request that follows.
+      try {
+        rememberPostRealPhotoField({
+          title: content.selectedTitle, headings: content.headings,
+          categoryHint: String((payload.assembly as any).categoryHint || ''), articleType: String((payload.assembly as any).articleType || ''),
+          contentMode: source.contentMode, isShopping: source.contentMode === 'affiliate',
+          text: `${source.title || ''}\n${source.rawText?.trim() || ''}`,
+        });
+      } catch (realPhotoError) {
+        console.warn('[Main] 실사진 먼저 분야 판정 실패 (무시):', (realPhotoError as Error).message);
+      }
       console.log('[Main] 구조화 콘텐츠 생성 완료');
       console.log(`[Generation:${generationRequestId}] 완료`);
 

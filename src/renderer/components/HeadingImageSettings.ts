@@ -5,7 +5,7 @@
  * - 상수 통합, 에러 핸들링 강화, 메모리 관리 개선
  */
 
-import { imgSyncNotify, imgSyncShoppingEngineFor } from '../../runtime/imageSettingsSync.js';
+import { imgSyncMarkEnginePicked, imgSyncNotify, imgSyncShoppingEngineFor } from '../../runtime/imageSettingsSync.js';
 import { bindDropshotLogin, refreshDropshotLoginStatus } from '../modules/dropshotLoginUi.js';
 // [2026-10-10] 젠스파크 로그인·모델 행
 import { gsRowHtml, gsApplyEngineToRow } from '../modules/gensparkLoginUi.js';
@@ -1592,6 +1592,8 @@ export function createHeadingImageModal(): void {
         return;
       }
     }
+    // [2026-12-01] Changing the engine here is a hand pick (respected over the real-photo-first default).
+    if (selectedSourceValue !== safeLocalStorageGet('globalImageSource')) imgSyncMarkEnginePicked(localStorage, selectedSourceValue);
     setGlobalImageSource(selectedSourceValue);
     // 메인 모달 표시 업데이트
     const display = document.getElementById('current-image-source-display');

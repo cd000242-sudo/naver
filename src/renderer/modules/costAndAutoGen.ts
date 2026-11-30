@@ -17,6 +17,7 @@ import { reconcileOpenaiImageModelSelection } from '../../image/openaiImageModel
 import { resolveImagePreviewPosition } from './imagePreviewBatch.js';
 import { fullAutoAssetLabel } from '../../image/fullAuto/fullAutoImageAsset.js';
 import { checkCodexReferenceBeforeCall, resolveCodexReferenceForCall } from '../utils/codexReferenceCentral.js';
+import { imgSyncEnginePickedByUser } from '../../runtime/imageSettingsSync.js';
 
 // 전역 스코프 의존성
 declare let generatedImages: any[];
@@ -970,6 +971,13 @@ async function generateImagesWithCostSafetyInternal(options: any): Promise<any> 
     }
   }
   provider = String(options?.provider || provider || '').trim();
+  // [2026-12-01] Tells main whether this engine was picked by hand: issue · entertainment · sports posts whose engine is only
+  //   a saved default take real photos first (main realPhotoFirstMain). A tile regenerate always keeps its engine.
+  if (typeof options.imageEnginePicked !== 'boolean' && options.regenerate !== true) {
+    let enginePicked = false;
+    try { enginePicked = imgSyncEnginePickedByUser(localStorage, provider); } catch { /* storage unavailable: default */ }
+    options = { ...options, imageEnginePicked: enginePicked };
+  }
   // [2026-11-11] Codex reference photos are attached here once for every image-tab request (batch, per-cell, regenerate);
   //   automatic publishing runs, thumbnail-only requests and requests that already carry photos are left alone.
   // A photo whose copy file is gone stops the request here (it leaves the list; pressing again goes on with the rest).

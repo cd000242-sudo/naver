@@ -19,6 +19,7 @@ import {
   collectEngineAllowPick,
   collectEngineDispatchApprovedChange,
 } from './imageCollectEngineConsent.js';
+import { imgSyncMarkEnginePicked } from '../../runtime/imageSettingsSync.js';
 
 export const STARTUP_IMAGE_CHOICE_NAME = 'startup-image-engine-choice';
 /** localStorage flag: set once the user confirmed this window (the pre-selected default engine applies only before). */
@@ -115,6 +116,8 @@ export function startupImageGatePending(overlay: ParentNode): boolean {
 export function startupImageGateBind(overlay: HTMLElement, onChange: () => void): void {
   overlay.addEventListener('change', (event) => {
     if ((event.target as HTMLInputElement | null)?.name !== STARTUP_IMAGE_CHOICE_NAME) return;
+    // [2026-12-01] The user moved off the pre-selected engine: the confirmed engine counts as a hand pick.
+    if (event.isTrusted) overlay.dataset.imageEngineTouched = '1';
     const value = startupImageGateChoice(overlay);
     overlay.querySelectorAll<HTMLElement>('[data-image-engine-option]').forEach((card) => {
       const active = card.dataset.imageEngineOption === value;
@@ -170,6 +173,7 @@ export async function startupImageGateCommit(overlay: ParentNode): Promise<strin
     return '이미지 엔진을 저장하지 못했습니다. 다시 시도해 주세요.';
   }
   store.setItem(STARTUP_IMAGE_FIRST_SHOWN_KEY, '1');
+  if ((overlay as HTMLElement).dataset?.imageEngineTouched === '1') imgSyncMarkEnginePicked(store, value);
   console.log(`[StartupImageGate] 이미지 엔진 확정: ${value}`);
   return '';
 }

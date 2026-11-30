@@ -57,13 +57,14 @@ export function validateDailyPlans(value: unknown): DailyPublishingPlan[] {
   if (!Array.isArray(value) || value.length > 100) return invalid();
   const accounts = new Set<string>();
   return value.map((input) => {
-    const p = dailyObject(input, ['accountId', 'categoryId', 'enabled', 'mode', 'leadMinutes', 'slots', 'generator', 'imageSource', 'imageMode', 'captureCategory', 'imageCollectConsent', 'keywordExhaustion', 'keywordSource', 'contentMode', 'topic']);
+    const p = dailyObject(input, ['accountId', 'categoryId', 'enabled', 'mode', 'leadMinutes', 'slots', 'generator', 'imageSource', 'imageMode', 'imageModeChosen', 'captureCategory', 'imageCollectConsent', 'keywordExhaustion', 'keywordSource', 'contentMode', 'topic']);
     const keywordSource = resolveDailyKeywordSource(p.keywordSource);
     const contentMode = resolveDailyContentMode(p.contentMode);
     const topic = p.topic === undefined && keywordSource ? '' : p.topic;
     const imageMode = resolveDailyImageMode(p.imageMode);
     const captureCategory = resolveDailyCaptureCategory(p.captureCategory, imageMode, p.enabled === true);
     const imageCollectConsent = resolveDailyCollectConsent(p.imageCollectConsent, imageMode, p.enabled === true);
+    if (p.imageModeChosen !== undefined && p.imageModeChosen !== true) return invalid();
     if (p.keywordExhaustion !== undefined && p.keywordExhaustion !== 'expand' && p.keywordExhaustion !== 'stop') return invalid();
     const accountId = dailyId(p.accountId);
     if (accounts.has(accountId)) return invalid();
@@ -87,6 +88,7 @@ export function validateDailyPlans(value: unknown): DailyPublishingPlan[] {
       mode: p.mode as DailyPublishingPlan['mode'], slots, generator: dailyId(p.generator), imageMode,
       ...(p.mode === 'schedule' ? { leadMinutes: 60 as const } : {}),
       ...(captureCategory ? { captureCategory } : {}),
+      ...(p.imageModeChosen === true ? { imageModeChosen: true as const } : {}),
       ...(imageCollectConsent ? { imageCollectConsent } : {}),
       ...(p.keywordExhaustion ? { keywordExhaustion: p.keywordExhaustion as 'expand' | 'stop' } : {}),
       ...(keywordSource ? { keywordSource } : {}),

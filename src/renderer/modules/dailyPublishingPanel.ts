@@ -53,6 +53,8 @@ export function mountDailyPublishingPanel(root: HTMLDialogElement, api: DailyPan
   const value = (name: string) => el<HTMLInputElement>(name).value;
   let state: Snapshot | undefined, accounts: Account[] = [], busy = false, refreshing = false, previewing = false, disposed = false, revision = 0, generation = 0, categoryError = '';
   let timer: ReturnType<typeof setInterval> | undefined;
+  /** [2026-12-01] The owner changed the image mode by hand (kept with the plan as imageModeChosen). */
+  let imageModeTouched = false;
   const message = (text: string, error = false) => { el('status').textContent = text; el('status').dataset.error = String(error); };
   const selectedPlan = () => state?.plans.find(plan => plan.accountId === value('account'));
   function setOptions(name: string, choices: Array<{ id: string; label: string }>, selected = '') {
@@ -149,7 +151,7 @@ export function mountDailyPublishingPanel(root: HTMLDialogElement, api: DailyPan
     const plan = selectedPlan(); revision = state!.revision;
     el('writer').value = plan?.generator || 'app-settings'; el('mode').value = plan?.mode || 'schedule';
     (el<HTMLSelectElement>('mode').querySelector('[value=publish]') as HTMLOptionElement).disabled = plan?.mode !== 'publish';
-    el('image-mode').value = plan?.imageMode || 'ai-first'; el('collect-consent').checked = plan?.imageCollectConsent === true; el('capture-category').value = plan?.captureCategory || '';
+    el('image-mode').value = plan?.imageMode || 'ai-first'; imageModeTouched = plan?.imageModeChosen === true; el('collect-consent').checked = plan?.imageCollectConsent === true; el('capture-category').value = plan?.captureCategory || '';
     el('keyword-source').value = plan?.keywordSource ? plan.keywordSource.type : 'manual'; drawLewordTopics(plan?.keywordSource?.topics);
     el('content-mode').value = plan?.contentMode || 'seo'; el('leword-list').replaceChildren(); el('leword-note').textContent = '';
     el('topic').value = plan?.topic || ''; el('keyword-exhaustion').value = plan?.keywordExhaustion || 'expand'; el('consent').checked = false;
@@ -200,6 +202,7 @@ export function mountDailyPublishingPanel(root: HTMLDialogElement, api: DailyPan
         mode: value('mode') as DailyPublishingPlan['mode'], generator: value('writer'), topic: usesLeword() ? '' : value('topic').trim(),
         ...(usesLeword() ? { keywordSource: { type: 'leword-today-picks' as const, topics: lewordTopics() }, contentMode: value('content-mode') as 'seo' | 'homefeed' } : {}),
         imageMode: value('image-mode') as DailyPublishingPlan['imageMode'], slots: readSlots(),
+        ...(imageModeTouched ? { imageModeChosen: true as const } : {}),
         ...(value('mode') === 'schedule' ? { leadMinutes: 60 as const } : {}),
         ...(usesAi() ? { imageSource: value('image-source') || undefined } : { captureCategory: value('capture-category') as DailyPublishingPlan['captureCategory'] || undefined }),
         ...(collects() && el('collect-consent').checked ? { imageCollectConsent: true as const } : {}),
@@ -213,6 +216,7 @@ export function mountDailyPublishingPanel(root: HTMLDialogElement, api: DailyPan
   }
   const change = () => timing(); root.addEventListener('change', change); root.addEventListener('input', change);
   el('account').addEventListener('change', () => void drawAccount());
+  el('image-mode').addEventListener('change', event => { if (event.isTrusted) imageModeTouched = true; });
   el('form').addEventListener('submit', event => event.preventDefault());
   el('save').addEventListener('click', () => void save(false)); el('start').addEventListener('click', () => void save(true));
   el('stop').addEventListener('click', async () => {

@@ -25,6 +25,9 @@ export interface DailyPublishingJob {
   generator?: string;
   imageSource?: string;
   imageMode?: DailyImageMode;
+  /** The plan's image mode was picked by hand in the daily panel (2026-12-01). */
+  imageModeChosen?: true;
+  imageCollectConsent?: true;
   captureCategory?: DailyCaptureCategory;
   topic?: string;
   source?: DailySource;
@@ -68,6 +71,8 @@ export interface DailyPublishingContext {
   readonly jobId: string; readonly source: Readonly<DailySource>; readonly signal?: AbortSignal;
   readonly imageMode: DailyImageMode; readonly captureCategory?: DailyCaptureCategory;
   readonly mode: DailyPublishingPlan['mode']; readonly scheduledFor?: string; readonly prepareAt?: string;
+  /** [2026-12-01] Inputs of the issue · entertainment · sports real-photo-first rule (see realPhotoFirstMain). */
+  readonly imageModeChosen?: boolean; readonly collectConsent?: boolean; readonly lewordTopics?: readonly string[];
 }
 const dailyContexts = new WeakMap<object, DailyPublishingContext>();
 const writers = new Set(['gemini', 'openai', 'claude', 'perplexity', 'agent-codex', 'agent-claude', 'agent-gemini']);
@@ -229,6 +234,8 @@ export function createDailyPublishingExecutor(deps: DailyPublishingExecutorDeps)
       thumbnailImageRatio: '1:1', subheadingImageRatio: '1:1', imageFallbackPolicy: 'engine-only',
     };
     dailyContexts.set(options, Object.freeze({ jobId: job.id, source: Object.freeze({ ...source }), signal: job.signal, imageMode, captureCategory,
+      imageModeChosen: job.imageModeChosen === true, collectConsent: job.imageCollectConsent === true,
+      ...(job.keywordSource ? { lewordTopics: Object.freeze([...job.keywordSource.topics]) } : {}),
       mode: job.mode, ...(target ? { scheduledFor: job.scheduledFor, prepareAt: job.prepareAt } : {}) }));
     const response = record(await deps.publish([job.accountId], options));
     const results = Array.isArray(response.results) ? response.results : [];

@@ -14,7 +14,7 @@ import { bindCodexReferenceImages } from './codexReferenceImages.js';
 import { headingTextSettingInstall } from './headingImageTextSetting.js';
 import { animatedGifSettingInstall } from './headingImageAnimatedSetting.js';
 import { resolveImageStudioSource } from '../../runtime/imageStudioPreferences.js';
-import { IMAGE_SETTINGS_CHANGED_EVENT, imgSyncNotify, imgSyncReadChange } from '../../runtime/imageSettingsSync.js';
+import { IMAGE_SETTINGS_CHANGED_EVENT, imgSyncMarkEnginePicked, imgSyncNotify, imgSyncReadChange } from '../../runtime/imageSettingsSync.js';
 import { IMG_SYNC_PAINT_FLAG, imgSyncInstallListeners, imgSyncRefreshImageTab } from './imageSettingsSyncUi.js';
 // ✅ [v2.10.288] subImageMode import 제거 — esbuild 회귀 차단. window 통해 호출.
 type SubImageMode = 'ai' | 'collected';
@@ -409,6 +409,8 @@ export async function initImageManagementTab(): Promise<void> {
       // A repaint fired by imageSettingsSyncUi (another screen changed the engine): no dialogs, no writes.
       if ((changeEvent as unknown as Record<string, unknown>)[IMG_SYNC_PAINT_FLAG]) return;
       const selectedSource = imageSourceSelect.value;
+      // [2026-12-01] A hand pick here is respected over the issue · entertainment · sports real-photo-first default.
+      if (changeEvent.isTrusted) imgSyncMarkEnginePicked(localStorage, selectedSource);
       const selectedOption = imageSourceSelect.options[imageSourceSelect.selectedIndex];
 
       console.log(`[ImageSource] 드롭다운 선택: ${selectedSource}`);

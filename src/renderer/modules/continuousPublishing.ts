@@ -4,7 +4,7 @@
 // ============================================
 
 import { applyPreviousPostPolicy } from '../../shared/previousPostPolicy.js';
-import { imgSyncNotify, imgSyncShoppingEngineFor } from '../../runtime/imageSettingsSync.js';
+import { imgSyncMarkEnginePicked, imgSyncNotify, imgSyncShoppingEngineFor } from '../../runtime/imageSettingsSync.js';
 import { resolveRendererPublicationScope } from '../utils/previousPostScope.js';
 import { normalizeRetiredNanoEngine } from '../../runtime/imageProviderMigration.js';
 import { createTime24Select, bindTime24Events, setTime24Value, setTime24ValueByIdx } from '../utils/time24Select';
@@ -1634,6 +1634,8 @@ export function initContinuousPublishingV2(): void {
           const editingIndexInput = document.getElementById('continuous-settings-editing-index') as HTMLInputElement | null;
           if (parseInt(editingIndexInput?.value || '-1', 10) >= 0) return;
         }
+        // [2026-12-01] A hand pick of the default engine (respected over the real-photo-first default).
+        if (e.isTrusted) imgSyncMarkEnginePicked(localStorage, value);
         const prevDefault = getFullAutoImageSource();
         try {
           localStorage.setItem('fullAutoImageSource', value);

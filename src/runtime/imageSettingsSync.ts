@@ -110,3 +110,22 @@ export function imgSyncReadChange(event: Event): ImageSettingsChange | null {
   if (!detail || typeof detail.key !== 'string') return null;
   return { key: detail.key, value: detail.value, source: typeof detail.source === 'string' ? detail.source : '' };
 }
+
+/**
+ * [2026-12-01] The engine the user last picked by hand on an engine screen (image tab drop-down, image settings window,
+ * continuous engine select, a changed pick in the startup window). A saved default is not a pick: an issue ·
+ * entertainment · sports post whose engine is not this one takes real photos first (main: realPhotoFirstMain).
+ */
+export const IMG_SYNC_ENGINE_PICKED_KEY = 'imageEnginePickedV1';
+
+export function imgSyncMarkEnginePicked(store: Pick<Storage, 'setItem'> | null | undefined, engine: unknown): void {
+  const value = imgSyncNormalizeEngine(engine);
+  if (!store || !value) return;
+  try { store.setItem(IMG_SYNC_ENGINE_PICKED_KEY, value); } catch { /* blocked storage: the pick then counts as a default */ }
+}
+
+export function imgSyncEnginePickedByUser(store: Pick<Storage, 'getItem'> | null | undefined, provider: unknown): boolean {
+  const value = imgSyncNormalizeEngine(provider);
+  if (!store || !value) return false;
+  try { return imgSyncNormalizeEngine(store.getItem(IMG_SYNC_ENGINE_PICKED_KEY)) === value; } catch { return false; }
+}

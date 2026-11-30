@@ -82,8 +82,11 @@ export function createDailyPublishingApi(deps: Dependencies): DailyPublishingApi
       const previous = state.plans.find(saved => saved.accountId === raw?.accountId);
       if (previous?.mode === 'schedule' && raw?.mode === undefined) throw Error('DAILY_SCHEDULE_MODE_REQUIRED');
       if (raw?.mode === 'schedule' && raw.leadMinutes !== 60) throw Error('DAILY_SCHEDULE_LEAD_REQUIRED');
-      const [plan] = validateDailyPlans([value.plan]);
-      const existing = state.plans.find(saved => saved.accountId === plan.accountId);
+      const [validated] = validateDailyPlans([value.plan]);
+      const existing = state.plans.find(saved => saved.accountId === validated.accountId);
+      // [2026-12-01] A screen that does not know imageModeChosen (LDB) keeps the owner's earlier pick of the same mode.
+      const plan = !validated.imageModeChosen && existing?.imageModeChosen && existing.imageMode === validated.imageMode
+        ? { ...validated, imageModeChosen: true as const } : validated;
       if (existing?.imageMode === 'official-capture' && (value.plan as Record<string, unknown>).imageMode === undefined) {
         throw Error('DAILY_IMAGE_MODE_REQUIRED');
       }
