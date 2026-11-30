@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T21:19:33.461Z",
+ "builtAt": "2026-11-30T21:29:36.408Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 19,
+   "articles90": 33,
+   "recent20": 9,
+   "press": 21,
    "firstArticleAt": "2026-11-30T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 중국 진입해 오후 베이징 도착 전망…북중 정상회담 '촉각'",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407045?sid=104"
+     "title": "[속보] 김정은, 리설주와 中 국빈 방문…시진핑과 정상회담",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-30T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704771?sid=100"
     },
     {
-     "title": "김정은 전용열차 中 진입…오늘 오후 베이징 도착할 듯",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-30T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771239?sid=100"
+     "title": "김정은, 리설주와 전용열차로 방중…조용원·최선희 수행",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-11-30T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016472625?sid=100"
     },
     {
-     "title": "\"김정은 전용열차 中 진입한 듯…오후 베이징 도착 전망\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T21:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201060629571"
+     "title": "북미대화 재개 염두에 둔 시진핑…‘김정은 카드’로 대미 협상력 높이...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-11-30T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730638?sid=104"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-11-30T20:19:00.000Z",
    "exclusive": false,
@@ -68,10 +68,10 @@
      "link": "https://www.etoday.co.kr/news/view/2654949"
     },
     {
-     "title": "盧 정부 정책실장 김병준 前한국당 비대위원장 별세",
-     "press": "yonhapnewstv.co.kr",
+     "title": "노무현 정책실장·자유한국당 비대위원장 지낸 김병준 전 사랑의열매 회...",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-11-30T20:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931512?sid=100"
+     "link": "https://www.wikitree.co.kr/articles/1179186"
     }
    ]
   },
@@ -80,18 +80,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-11-30T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
+     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-11-30T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
     },
     {
      "title": "인터넷우체국 해킹에 73만여명 개인정보 유출…이름·주소·전화번호 털...",
@@ -100,17 +100,49 @@
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9049"
     },
     {
-     "title": "개인정보 유출 급증에 정부 긴급 대응 가동…“사이버보안 전담기구 신...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-30T21:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611300218"
+     "title": "‘우체국 해킹’ 73만명 주소·전화번호 털렸다",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179395?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한덕수 헌법재판관 미임명 1심",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T20:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한덕수 ‘헌법재판관 미임명’ 징역 3년…“내란 극복 못하게”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304299?sid=102"
+    },
+    {
+     "title": "[출근길브리핑-12월 1일] 한덕수 1심 징역 3년·李대통령 마약범죄 척결...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-30T21:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905016"
+    },
+    {
+     "title": "한덕수 ‘헌법재판관 미임명’ 1심서 징역 3년",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-30T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704695?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1919,
+  "flagged": 1920,
   "matched": 940,
   "avgLeadMin": 754,
   "recent": [
