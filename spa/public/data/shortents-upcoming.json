@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:17:30.705Z",
+ "builtAt": "2026-11-30T14:27:33.638Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "조희대 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 34,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-11-30T12:49:00.000Z",
+   "articles90": 30,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-11-30T13:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[T나는 사법] 법관대표회의 \"부당한 탄핵 반대\"…사법파동 재현되나",
-     "press": "tjb.co.kr",
+     "title": "[사설] 법관대표회의 “부당한 탄핵 반대”… 與, 이래도 강행할 텐가",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179359?sid=110"
+    },
+    {
+     "title": "법관들 \"부당한 탄핵 반대…삼권분립 위협 우려\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931468?sid=102"
+    },
+    {
+     "title": "[포커스] 법관들 \"부당한 탄핵 반대\"...여야 '징계' 내홍 고조",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-11-30T14:12:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106717"
-    },
-    {
-     "title": "특검 임명 마친 李…조희대 탄핵엔 '국회 사안' 유보, 靑 입장 시험대",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T14:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161180?sid=100"
-    },
-    {
-     "title": "박지원 \"李대통령, '조희대 탄핵' 불편하게 보는 듯\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-11-30T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468305?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/052/0002440296?sid=100"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-30T12:48:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T13:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 말아야\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-11-30T14:18:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447300"
+    },
     {
      "title": "트럼프 “이스라엘 새 정부 출범 전 이란 공격 안 돼”",
      "press": "kookje.co.kr",
@@ -65,12 +72,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-11-30T13:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523223?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "우체국 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T13:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "73만명 이름·주소 털렸다... 인터넷우체국 해킹 피해 6.5배 급증",
+     "press": "newsbrite.net",
+     "publishedAt": "2026-11-30T14:22:00.000Z",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=201861"
     },
     {
-     "title": "트럼프, 이스라엘에 이란 추가 공격 제동…네타냐후 연정 구성 난항 속...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-30T13:50:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632046"
+     "title": "인터넷우체국 해킹 … 73만여명 이름·주소·전화번호 유출",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T13:56:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050402.html"
+    },
+    {
+     "title": "인터넷우체국 뚫렸다…등기우편 고객 73만여 명 이름·주소·번호 줄줄...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-11-30T13:10:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261130519827?OutUrl=naver"
     }
    ]
   },
@@ -79,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T12:54:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T13:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,45 +138,13 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002440289?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "우체국 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T12:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인터넷우체국 해킹 … 73만여명 이름·주소·전화번호 유출",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-11-30T13:56:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050402.html"
-    },
-    {
-     "title": "인터넷우체국 뚫렸다…등기우편 고객 73만여 명 이름·주소·번호 줄줄...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-11-30T13:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261130519827?OutUrl=naver"
-    },
-    {
-     "title": "인터넷우체국 해킹으로 73만여명 개인정보 유출",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T13:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704667?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1923,
-  "matched": 937,
-  "avgLeadMin": 721,
+  "flagged": 1921,
+  "matched": 936,
+  "avgLeadMin": 722,
   "recent": [
    {
     "keyword": "김정은 국빈 방문 중국",
