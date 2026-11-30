@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T06:26:10.233Z",
+ "builtAt": "2026-11-30T06:36:13.392Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,13 +11,46 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "마약범죄 전면전 회의",
+   "keyword": "HD하이드로젠 국민성장펀드 4000억 투자",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 44,
-   "recent20": 6,
-   "press": 33,
+   "articles90": 35,
+   "recent20": 8,
+   "press": 35,
+   "firstArticleAt": "2026-11-30T05:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치…연료전지 생산 확대",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-11-30T06:28:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316589"
+    },
+    {
+     "title": "HD하이드로젠, 4000억원 투자 확보…수소연료전지 생산 확대",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-11-30T06:28:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82151"
+    },
+    {
+     "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호…4000억원 투자 유치",
+     "press": "fnnews.com",
+     "publishedAt": "2026-11-30T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005611767?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 전략회의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 45,
+   "recent20": 2,
+   "press": 34,
    "firstArticleAt": "2026-11-30T05:18:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -43,131 +76,100 @@
    ]
   },
   {
-   "keyword": "해병대 대장 진급",
+   "keyword": "민주당 세제개편안 단독 처리",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-11-30T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해병대 55년 만에 대장 탄생‥합참의장에는 김규하 육군참모총장",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001538954?sid=100"
-    },
-    {
-     "title": "합참의장에 김규하 육군참모총장…'준4군 추진' 해병대서도 대장 배출",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-30T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359926?sid=100"
-    },
-    {
-     "title": "4성 장군 배출로 '준4군 체제' 첫 단추…해병대 남은 과제는?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T06:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215322?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 오늘 방중, 3일 북한 복귀",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-11-30T04:58:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-11-30T05:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "G20 앞두고 김정은 방중...북미 대화 돌파구까지 열릴까? [뉴스퀘어 2PM]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T06:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440087?sid=104"
+     "title": "재경위 전체회의 불참한 민주당",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353955?sid=100"
     },
     {
-     "title": "국정원 “김정은 오늘 중국행... 정상 외교 후 내달 3일 복귀”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-30T06:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417618?sid=100"
+     "title": "여당, 부동산 세제 등 세제개편안 단독 처리…야당 반발",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-11-30T06:22:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042586"
     },
     {
-     "title": "국정원 \"北김정은, 오늘 중국 방문… 정상외교 후 내달 3일 복귀\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-11-30T05:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000193952?sid=102"
+     "title": "국민의힘 재경위 \"세제개편안 단독 날치기…국민 피해 책임져야\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-11-30T06:18:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317353"
     }
    ]
   },
   {
-   "keyword": "고속도로",
+   "keyword": "한국거래소",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-11-30T05:04:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-11-30T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "어둠에 묻힌 안내판… 빚 번짐에 흐릿해진 고속도로 이정표",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-11-30T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537762?sid=103"
+     "title": "한국거래소, 상장폐지 문턱 손질... \"시총 낮아도 이익 내면 퇴출 유예...",
+     "press": "ilyoseoul.co.kr",
+     "publishedAt": "2026-11-30T06:32:00.000Z",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525804"
     },
     {
-     "title": "함양~창녕 고속도로 2일 부분 개통…수해 구간은 내년 하반기",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-30T06:10:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=413890"
+     "title": "한국거래소 상장공시시스템도 해킹...개인정보 244명 유출",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-11-30T05:42:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242321"
     },
     {
-     "title": "서해안고속도로서 차량 3대 추돌…2명 사망·2명 부상",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-30T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611741?sid=102"
+     "title": "증권사 줄줄이 뚫리더니…한국거래소 공시시스템마저 해킹",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-11-30T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704486?sid=101"
     }
    ]
   },
   {
-   "keyword": "나주 오리농장 AI 확진",
+   "keyword": "전력",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T05:00:00.000Z",
+   "articles90": 8,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T06:08:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "나주 육용오리 농장 고병원성 AI 확진…\"확산 차단 총력\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014353874?sid=102"
+     "title": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 시스템 공동 개...",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-11-30T06:33:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000102882"
     },
     {
-     "title": "나주시, AI 확진에 농가별 차단방역 강화 총력",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T06:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556884?sid=102"
+     "title": "재경부, 태양광·저장장치 묶는 '가상발전소' 육성...전력 효율성 확보...",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T06:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130001048"
     },
     {
-     "title": "나주서 H5N9형 고병원성 AI 발생…소독차량 12대 긴급 투입",
-     "press": "betanews.net",
-     "publishedAt": "2026-11-30T06:16:00.000Z",
-     "link": "https://www.betanews.net/article/view/beta202611300110"
+     "title": "'전력기기 호황' 효성중공업, 노조 전면파업 12월까지 이어진다",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-11-30T06:24:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011618"
     }
    ]
   },
@@ -176,24 +178,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T05:03:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-11-30T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "G리그 맹활약 이현중, NBA 꿈 무르익는다",
-     "press": "busan.com",
-     "publishedAt": "2026-11-30T06:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/082/0001409628"
-    },
     {
      "title": "'르브론 아들' 브로니 앞에서 보란 듯이 3점포 3방! 이현중, 16점 맹폭으...",
      "press": "fnnews.com",
      "publishedAt": "2026-11-30T06:14:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/014/0005611760"
+    },
+    {
+     "title": "G리그 맹활약 이현중, NBA 꿈 무르익는다",
+     "press": "busan.com",
+     "publishedAt": "2026-11-30T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/082/0001409628"
     },
     {
      "title": "이현중, '르브론 子' 브로니 앞에서 외곽포 3방 폭발! 2G 만에 두 자릿수...",
@@ -202,14 +204,52 @@
      "link": "https://m.sports.naver.com/basketball/article/108/0003491114"
     }
    ]
+  },
+  {
+   "keyword": "한학자 정교유착 2심 구형",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "통일교 한학자 2심 징역 13년 구형… \"정교분리 정면 배치\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968593?sid=102"
+    },
+    {
+     "title": "특검, '정교 유착' 한학자 2심도 징역 13년 구형",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440076?sid=102"
+    },
+    {
+     "title": "특검, 통일교 한학자 '정교유착' 혐의 2심서도 총 징역 13년 구형",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353739?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 983,
+  "flagged": 2006,
+  "matched": 980,
   "avgLeadMin": 743,
   "recent": [
+   {
+    "keyword": "승리",
+    "hitKeyword": "스페인 총선 우파 승리",
+    "hitAt": "2026-11-30T15:30:00+09:00",
+    "leadMin": 515
+   },
    {
     "keyword": "100일의 거짓말 있는 작품",
     "hitKeyword": "100일의 거짓말 종영",
@@ -263,12 +303,6 @@
     "hitKeyword": "삼성전자 SK하이닉스 전망",
     "hitAt": "2026-11-30T13:30:00+09:00",
     "leadMin": 204
-   },
-   {
-    "keyword": "10월 소비 트리플 감소",
-    "hitKeyword": "10월 국세 수입 증가",
-    "hitAt": "2026-11-30T13:30:00+09:00",
-    "leadMin": 174
    }
   ]
  }
