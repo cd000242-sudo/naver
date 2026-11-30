@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T02:46:20.090Z",
+ "builtAt": "2026-11-30T04:55:42.188Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,431 +8,282 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "한국거래소 138명 유출",
+   "keyword": "코스피 매수 사이드카",
    "sources": [
     "signal.bz"
    ],
    "articles90": 56,
-   "recent20": 12,
-   "press": 49,
-   "firstArticleAt": "2026-11-30T01:17:00.000Z",
+   "recent20": 9,
+   "press": 55,
+   "firstArticleAt": "2026-11-30T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국거래소, 상장공시시스템 악성코드 감염…138명 개인정보 유출",
-     "press": "econovill.com",
-     "publishedAt": "2026-11-30T02:44:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758830"
+     "title": "코스피 매수 사이드카 발동…5100선 돌파, 엔비디아 불확실성 진정 여부...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-30T04:54:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631920"
     },
     {
-     "title": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-11-30T02:40:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125902"
-    },
-    {
-     "title": "한국거래소 공시시스템 해킹에 138명 정보 유출…금융당국 \"현장점검 진...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014353121?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 중학교 교직원 흉기 피습",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 48,
-   "recent20": 12,
-   "press": 40,
-   "firstArticleAt": "2026-11-30T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[종합] 세종 중학교서 흉기 피습…보건교사 심정지ㆍ학생 전원 귀가",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-11-30T02:44:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2654671"
-    },
-    {
-     "title": "세종시 중학교서 교직원 2명 흉기 피습…경찰, 피의자 검거",
-     "press": "hankyung.com",
-     "publishedAt": "2026-11-30T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005359839?sid=102"
-    },
-    {
-     "title": "세종 중학교에 외부인 침입…흉기 휘둘러 3명 부상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931240?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "10월 산업활동 트리플 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-11-30T01:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체·자동차 생산 주춤하자…10월 생산·소비·투자 ‘트리플 감소’",
-     "press": "donga.com",
-     "publishedAt": "2026-11-30T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766165?sid=101"
-    },
-    {
-     "title": "산업생산·소비·투자 '트리플 감소' 지속... 소비 위축 두드러져",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923797"
-    },
-    {
-     "title": "“반도체·車 주춤”…생산·소비·투자 ‘트리플 감소’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730356?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이용철 법무부 장관 첫 출근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-11-30T01:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 법무장관 “공소취소, 검사들이 순리따라 처리할 것”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730357?sid=102"
-    },
-    {
-     "title": "이용철 \"국민 납득 어려운 공소취소 지휘권 행사 않겠다 … 법과 원칙 따...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-30T02:30:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050146.html"
-    },
-    {
-     "title": "이용철 취임…공소취소 \"檢이 처리\"-조작기소 특검 \"평가 적절치 않아\"...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352999?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-11-30T01:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[신건호의 서치라이트\"응답하라\"] 정청래·김민석, 이러다가 광주전남부...",
-     "press": "siminsori.com",
-     "publishedAt": "2026-11-30T02:42:00.000Z",
-     "link": "https://www.siminsori.com/news/articleView.html?idxno=402604"
-    },
-    {
-     "title": "중징계 받은 최민희 \"민주당서 사망 선고\"…친청계 \"김민석 징계 시급\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-11-30T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143285?sid=100"
-    },
-    {
-     "title": "\"검찰 별건수사\"vs\"김민석 원칙에 걸맞는 행동\" 최민희 징계에 쪼개진 ...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-30T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523086?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강동원 전국법관대표회의 의장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 67,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T01:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 사법연수원에서 열린 전국법관대표회의",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-30T02:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453275"
-    },
-    {
-     "title": "[뉴스1 PICK] 전국법관대표회의 개의, '조희대 탄핵 중단' 발의 예상",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317505?sid=102"
-    },
-    {
-     "title": "[포토] 전국법관대표회의 국민의례하는 참석자들",
-     "press": "newscj.com",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453264"
-    }
-   ]
-  },
-  {
-   "keyword": "노시환",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T01:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "노시환, MLB 진출 협상 마감 D-2…막판 계약 성사될까",
-     "press": "slist.kr",
-     "publishedAt": "2026-11-30T02:42:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=785879"
-    },
-    {
-     "title": "'포스팅 마감 임박' 노시환, 세인트루이스행 가능성 제기",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888522"
-    },
-    {
-     "title": "노시환 포스팅 마감 코앞으로…MLB 구단 구체적 영입 소식은 아직 잠잠",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-11-30T02:32:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436097"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 5천피 회복",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T01:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
+     "title": "코스피, 4%대 급등…매수 사이드카 발동",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406859?sid=101"
+     "publishedAt": "2026-11-30T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406892?sid=101"
     },
     {
-     "title": "[食전食후] 증안펀드 확대 기대감에 코스피 3%대 강세…5070선 회복",
-     "press": "ajunews.com",
-     "publishedAt": "2026-11-30T02:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130113243597"
-    },
-    {
-     "title": "[개장] 코스피 '5천피' 탈환...증안펀드 기대감",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-30T02:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888518"
+     "title": "증안펀드 효과에 코스피 매수 사이드카",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-11-30T04:46:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147677"
     }
    ]
   },
   {
-   "keyword": "시장안정 점검회의 참석",
+   "keyword": "수지와 이진욱, 실조찬 이별 이야기",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T01:17:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-11-30T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "시장안정 긴급 점검회의 참석하는 박상진 산업은행 회장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016471061?sid=101"
+     "title": "'실조찬' 이진욱, “이별 후엔 굶는 것도 방법” 솔직한 경험담",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300151"
     },
     {
-     "title": "금융권 시장안정 긴급점검회의",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000688"
+     "title": "'실조찬' 수지, “'첫사랑' 넘어 '이별' 아이콘 도전”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202611300150"
     },
     {
-     "title": "[포토] 증권시장안정펀드 긴급회의 참석한 금융지주회장들",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-30T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849603?sid=101"
+     "title": "'실조찬' 수지 “국물류가 꼭 있어야\" 이진욱은 \"헤어졌는데 그냥 굶자...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-11-30T04:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647099"
     }
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "해병대 대장 진급",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T01:22:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T03:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산 지하철 ‘에스컬레이터 안전’ 마술쇼",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730370?sid=102"
-    },
-    {
-     "title": "[부산소식]교통공사, 승강기안전 스토리텔링 매직쇼 등",
+     "title": "해병대사령관, 55년 만에 대장 진급…준4군체제 발판 마련",
      "press": "newsis.com",
-     "publishedAt": "2026-11-30T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352949?sid=102"
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353479?sid=100"
     },
     {
-     "title": "대우건설, 부산 괴정역 푸르지오 더 센트럴 12월 분양…228가구 일반공급",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-11-30T02:10:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065578647755353"
+     "title": "해병대 55년 만에 4성 장군…합참의장에 육사 출신 김규하",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-30T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556824?sid=100"
+    },
+    {
+     "title": "해병대 장군 55년 만에 대장 진급…주일석 합참차장 내정",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-11-30T04:46:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329066"
     }
    ]
   },
   {
-   "keyword": "임지호 묘소 추모",
+   "keyword": "전기차 세액공제 통과",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T01:28:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜수, 5년 전 떠난 방랑식객 임지호 추모...묘소 찾아 헌화",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-11-30T02:34:00.000Z",
-     "link": "https://www.insight.co.kr/news/584043"
+     "title": "전기차 국내생산세액공제·주가 누르기 방지법 조세소위 통과",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T04:50:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130125913834"
     },
     {
-     "title": "최불암 빈소 지킨 김혜수, 故 임지호 셰프 묘소 찾아 조용히 추모",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T02:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005448224"
+     "title": "'국산 전기차 세액공제 혜택' 법안 재경위 통과",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-11-30T04:48:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55320"
     },
     {
-     "title": "김혜수, '방랑식객' 故임지호 묘소 들렀다…5주기째 추모",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-11-30T02:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329569"
+     "title": "재경위 조세소위, 세액공제 전기차 포함·'주가 누르기 방지법' 등 의결",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353442?sid=100"
     }
    ]
   },
   {
-   "keyword": "고려아연",
+   "keyword": "농구",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T01:30:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영풍·MBK vs 고려아연, '원아시아 706억 OEM 펀드' 의혹에 \"사실 왜곡…...",
-     "press": "lcnews.co.kr",
-     "publishedAt": "2026-11-30T02:30:00.000Z",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212250"
+     "title": "DB손보, 충주성심학교·희귀난치성질환연합회 초청 농구관람",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-30T04:54:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202611301058065396a6e8311f64_1"
     },
     {
-     "title": "‘어닝쇼크’ 고려아연·LS MnM, 4분기도 먹구름… 은값·환율이 변수",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-30T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208164?sid=101"
+     "title": "DB손보, 충주성심학교·희귀질환연합회와 '아름다운 동행' 농구 관람 행...",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-11-30T04:46:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273616"
     },
     {
-     "title": "\"4분기가 바닥, 10조 美 제련소 순항\"…고려아연, 탈중국·핵심광물 업고...",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-11-30T01:52:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002116"
+     "title": "종료 2초 앞두고…한국 남자농구, 사우디에 월드컵 예선 역전패",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-30T04:38:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/088/0001043055"
     }
    ]
   },
   {
-   "keyword": "이민진 아메리칸 학원 기자간담회",
+   "keyword": "이용철 법무부 장관 취임사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "취임사 하는 이용철 법무부장관",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-11-30T04:52:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513858"
+    },
+    {
+     "title": "이용철 법무장관 \"공소취소, 검사들이 순리 따라 처리\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-11-30T04:34:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230302"
+    },
+    {
+     "title": "이용철 법무부 장관 취임...“형사사법체계 안착·국민 신뢰 회복에 최...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-11-30T04:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73759"
+    }
+   ]
+  },
+  {
+   "keyword": "김현아 일구상 특별공로상",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-30T01:26:00.000Z",
+   "firstArticleAt": "2026-11-30T03:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'파친코' 이민진, 신간 출간 \"韓 교육열 너머 진정한 삶 지혜 규명하고...",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317371?sid=103"
+     "title": "\"개척 정신 높이 평가\"…'미국 진출' 여자야구 김라경·김현아·박주아...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-30T04:20:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/311/0002085384"
     },
     {
-     "title": "이민진 작가 '아메리칸 학원' 출간 기자간담회",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352786?sid=103"
+     "title": "‘여자야구 개척자’ 김라경·김현아·박주아, 일구상 특별공로상 공동...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T04:15:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/056/0012303761"
     },
     {
-     "title": "인사말 하는 이민진 작가",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317105?sid=103"
+     "title": "‘여자야구 개척자’ 김라경-김현아-박주아, 일구상 특별공로상 수상",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-11-30T03:45:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/396/0000762383"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2046,
-  "matched": 997,
-  "avgLeadMin": 737,
+  "flagged": 2023,
+  "matched": 993,
+  "avgLeadMin": 747,
   "recent": [
+   {
+    "keyword": "박보경 대시 합류",
+    "hitKeyword": "박보경 드라마 대시",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 8694
+   },
+   {
+    "keyword": "텀블러",
+    "hitKeyword": "스탠리 텀블러 위조품",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 5402
+   },
+   {
+    "keyword": "삼성전자 SK하이닉스 급등",
+    "hitKeyword": "삼성전자 SK하이닉스 전망",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 204
+   },
+   {
+    "keyword": "10월 소비 트리플 감소",
+    "hitKeyword": "10월 국세 수입 증가",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 174
+   },
+   {
+    "keyword": "중학교 교직원 흉기 피습",
+    "hitKeyword": "세종 중학교 흉기 난동",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 134
+   },
+   {
+    "keyword": "10월 산업활동 트리플 감소",
+    "hitKeyword": "10월 국세 수입 증가",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "세종 중학교 교직원 흉기 피습",
+    "hitKeyword": "세종 중학교 흉기 난동",
+    "hitAt": "2026-11-30T13:30:00+09:00",
+    "leadMin": 104
+   },
    {
     "keyword": "김정은 방중 가능성",
     "hitKeyword": "김정은 중국 국빈 방문",
@@ -450,48 +301,6 @@
     "hitKeyword": "김장훈 64세 결혼 준비",
     "hitAt": "2026-11-30T11:30:00+09:00",
     "leadMin": 687
-   },
-   {
-    "keyword": "김정은 방중 확정 아냐",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 366
-   },
-   {
-    "keyword": "김정은 방중 임박",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 346
-   },
-   {
-    "keyword": "김장훈 전 재산 6300만원",
-    "hitKeyword": "김장훈 64세 결혼 준비",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 295
-   },
-   {
-    "keyword": "김정은 방중",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 265
-   },
-   {
-    "keyword": "김정은 중국 방문 예정",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 44
-   },
-   {
-    "keyword": "김정은, 중국 방문 예정",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "위장 결혼",
-    "hitKeyword": "우크라 위장결혼 증가",
-    "hitAt": "2026-11-30T11:30:00+09:00",
-    "leadMin": 4
    }
   ]
  }
