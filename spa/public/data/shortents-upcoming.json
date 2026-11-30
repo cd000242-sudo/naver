@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T00:45:37.183Z",
+ "builtAt": "2026-11-30T00:55:40.610Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-11-29T23:18:00.000Z",
+   "articles90": 27,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-11-29T23:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "일주일 만에 3.8%p '뚝'…민주 지지율 4년 10개월만 최저치",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556635?sid=100"
+     "title": "李대통령 지지율 3주 만에 하락…민주, 31.8%로 2022년 1월 이후 최저",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654537"
+    },
+    {
+     "title": "민주당 지지율, 4년10개월만 '최저치'...李대통령도 '하락'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-30T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274397?sid=100"
     },
     {
      "title": "[리얼미터] 李 대통령 지지율 36.3%…민주 31.8% 국힘 42.6%",
      "press": "iminju.net",
      "publishedAt": "2026-11-30T00:42:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173288"
-    },
-    {
-     "title": "이 대통령 지지율 36.3%...민주당 31.8%로 4년 10개월 만 최저치",
-     "press": "mediapen.com",
-     "publishedAt": "2026-11-30T00:38:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1140974"
     }
    ]
   },
@@ -47,24 +47,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-11-29T23:16:00.000Z",
+   "articles90": 27,
+   "recent20": 1,
+   "press": 25,
+   "firstArticleAt": "2026-11-29T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자서비스, '현금 없는 서비스센터' 전국 확대",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215053?sid=101"
+    },
     {
      "title": "삼성전자서비스, 전국 매장에서 ‘현금 없는 서비스센터’ 운영",
      "press": "inthenews.co.kr",
      "publishedAt": "2026-11-30T00:30:00.000Z",
      "link": "https://www.inthenews.co.kr/news/article.html?no=95156"
-    },
-    {
-     "title": "삼성전자서비스, '현금 없는 서비스센터' 전국 확대",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-11-30T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250270?sid=105"
     },
     {
      "title": "삼성전자서비스, 현금 없는 서비스센터 전국 확대 … 12월 1일 시행",
@@ -79,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-11-29T23:22:00.000Z",
+   "articles90": 23,
+   "recent20": 7,
+   "press": 22,
+   "firstArticleAt": "2026-11-29T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산법원, 건강검진 정상 판정 1년 뒤 폐암 4기 나타나…의사 배상 책임...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-11-30T00:38:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888847"
+     "title": "루닛, AI 활용해 유방암 판독 부담 절반 감축…RSNA 추천 연구 선정",
+     "press": "biotimes.co.kr",
+     "publishedAt": "2026-11-30T00:52:00.000Z",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=36583"
     },
     {
-     "title": "팝핀현준, 몰라보게 야윈 근황...위암 직전 선종 발견 제거 시술",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-30T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004470824"
+     "title": "전립선암 브라키테라피 후 방사선 노출 안전 기간 단축 확인",
+     "press": "whosaeng.com",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "http://www.whosaeng.com/175730"
     },
     {
-     "title": "한센병 진단부터 암 검사까지…질병청, 새 이동진료검진차량 도입",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448092?sid=103"
+     "title": "\"친구와 함께 뛰며 일상으로\"…충북대병원, 소아청소년 암생존자 체육대...",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=363991"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-11-29T23:23:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-11-29T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인 총선서 우파 진영 승리…8년 만에 정권 교체 확실시",
-     "press": "news.bbsi.co.kr",
+     "title": "132석 얻고도 연정 없인 집권 못 해…스페인 국민당, 복스 손잡나",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087911"
+    },
+    {
+     "title": "스페인 정권교체...유럽 우파 득세에 '우크라이나' 흔들",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-11-30T00:48:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55313"
+    },
+    {
+     "title": "스페인 총선, 보수·극우 연합 과반…8년 만에 정권 교체 눈앞",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303576?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜수 임지호 묘소 추모",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-11-29T23:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조용히 올린 사진 한 장…김혜수, 故 임지호 셰프 향한 먹먹한 추모→여...",
+     "press": "mhnse.com",
      "publishedAt": "2026-11-30T00:30:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121718"
+     "link": "https://m.entertain.naver.com/article/445/0000494449"
     },
     {
-     "title": "주거난·이민 문제에…8년 만에 스페인 정권 교체 확실시",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406808?sid=104"
+     "title": "'방랑식객' 故 임지호-65세에 심장마비로 별세-김혜수 매년 애도",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-30T00:24:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96222"
     },
     {
-     "title": "주거난·이민 문제에 우경화한 스페인…8년 만에 정권교체 전망",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-11-30T00:20:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466791"
+     "title": "김혜수, 故임지호 셰프 묘소 찾았다…5년째 이어온 추모",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-11-30T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641497"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-11-29T23:18:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-11-29T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,6 +199,38 @@
      "press": "stoo.com",
      "publishedAt": "2026-11-30T00:34:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110146993557"
+    }
+   ]
+  },
+  {
+   "keyword": "농지",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "울주군, 두서면 농지에 불법 성토된 폐기물 걷어낸다",
+     "press": "sidae.com",
+     "publishedAt": "2026-11-30T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166077?sid=102"
+    },
+    {
+     "title": "인제군, 2027년 ‘경사농지 계단식 밭 조성사업’ 확대",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-11-30T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001284246?sid=102"
+    },
+    {
+     "title": "농어촌공사 전남, 청년농 농지 지원·고령농 노후 보장 지원 추진",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-11-30T00:14:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771072"
     }
    ]
   },
@@ -203,34 +267,34 @@
    ]
   },
   {
-   "keyword": "농지",
+   "keyword": "직장갑질119, DL그룹 사과 촉구",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T23:28:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-29T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인제군, 2027년 ‘경사농지 계단식 밭 조성사업’ 확대",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-30T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001284246?sid=102"
+     "title": "직원 수백 명을 불러낸 밤…DL그룹이 잃은 것 [시장 엿보기]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-30T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546581?sid=101"
     },
     {
-     "title": "농어촌공사 전남, 청년농 농지 지원·고령농 노후 보장 지원 추진",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-11-30T00:14:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771072"
+     "title": "[이슈] DL 이해욱 회장 심야 소집 후폭풍…노조 규탄·근로감독 촉구 잇...",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-11-30T00:22:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35496"
     },
     {
-     "title": "제주 농지 전수조사 93% 완료…농지제도 개편 후속 준비 본격화",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=602560"
+     "title": "직장갑질119 “전 직원 심야 호출은 직장 내 괴롭힘”…DL그룹 회장 사과...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T23:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179138?sid=102"
     }
    ]
   },
@@ -253,16 +317,16 @@
      "link": "http://www.celuvmedia.com/article.php?aid=1795998117531744005"
     },
     {
-     "title": "이윤진, 90억 압구정 아파트에 입주?…”집 위치 공개 안해, 잘못된 정보...",
-     "press": "isplus.com",
-     "publishedAt": "2026-11-29T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544164"
-    },
-    {
      "title": "90억 압구정 아파트 매입설에… 이윤진 \"잘못된 정보\"",
      "press": "hankookilbo.com",
      "publishedAt": "2026-11-29T23:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000968489?sid=103"
+    },
+    {
+     "title": "이윤진, 90억 압구정 아파트에 입주?…”집 위치 공개 안해, 잘못된 정보...",
+     "press": "isplus.com",
+     "publishedAt": "2026-11-29T23:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544164"
     }
    ]
   }
@@ -270,8 +334,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2037,
-  "matched": 988,
-  "avgLeadMin": 757,
+  "matched": 987,
+  "avgLeadMin": 758,
   "recent": [
    {
     "keyword": "이용철 청문회 공소취소",
