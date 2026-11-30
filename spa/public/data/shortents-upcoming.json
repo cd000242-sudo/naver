@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T22:40:05.137Z",
+ "builtAt": "2026-11-30T22:50:09.061Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "AI주 반등에 나스닥 상승",
+   "keyword": "나스닥 1.45% 상승",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 8,
-   "press": 37,
-   "firstArticleAt": "2026-11-30T21:14:00.000Z",
+   "articles90": 46,
+   "recent20": 10,
+   "press": 42,
+   "firstArticleAt": "2026-11-30T21:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, AI주 반등에 나스닥 1.45%↑… 앤트로픽 상장 후 최고가",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-11-30T22:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208366?sid=104"
+     "title": "뉴욕증시, AI 기술주 반등 지속…나스닥 1.45% 상승",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-11-30T22:47:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088350"
     },
     {
-     "title": "AI주 반등에 나스닥 1.45% 상승…앤스로픽 16% 급등에도 11월 성적표는 ...",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012695?sid=101"
+     "title": "뉴욕증시, AI주 강세 지속에 상승…나스닥 1.45%↑",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407076?sid=104"
     },
     {
-     "title": "뉴욕증시, AI 기술주 반등에 상승···월간 기준 18년 만의 최대 낙폭",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-11-30T22:34:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41943"
-    }
-   ]
-  },
-  {
-   "keyword": "법관대표들 탄핵 반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T21:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 신문] 법관대표회의 정치적 탄핵 반대·김정은 첫 국빈 방중·코...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-11-30T22:38:00.000Z",
-     "link": "http://kor.theasian.asia/archives/423874"
-    },
-    {
-     "title": "전국법관대표회의, 대법원장 탄핵 추진 반대...여야 정면충돌",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-11-30T22:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73776"
-    },
-    {
-     "title": "[이슈 직썰] 법관대표들 \"재판 독립 흔드는 부당한 탄핵 반대\"",
-     "press": "ziksir.com",
-     "publishedAt": "2026-11-30T22:36:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155250"
+     "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014354748?sid=101"
     }
    ]
   },
@@ -80,95 +47,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-11-30T21:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "文정부 ‘부동산 통계조작’ 의혹…감사원 직원들 파면됐다",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-11-30T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888449?sid=102"
+    },
+    {
+     "title": "감사원, '문재인 정부 부동산 통계 조작' 감사 직원 10명 중징계",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-30T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980599?sid=100"
+    },
+    {
      "title": "평생 모은 부동산, 자녀에게 온전히 물려주려면",
      "press": "hankyung.com",
      "publishedAt": "2026-11-30T22:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005360228?sid=101"
-    },
-    {
-     "title": "[Invest]타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내...",
-     "press": "investchosun.com",
-     "publishedAt": "2026-11-30T22:00:00.000Z",
-     "link": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080153.html"
-    },
-    {
-     "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472648?sid=100"
     }
    ]
   },
   {
-   "keyword": "우체국 개인정보 유출",
+   "keyword": "교도소서 수능 반입",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T21:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우체국 등기 개인정보 73만 명 유출…보이스피싱 등 2차 피해 우려",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-30T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369206?sid=102"
-    },
-    {
-     "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304315?sid=105"
-    },
-    {
-     "title": "인터넷 우체국 해킹 73만 명‥이틀 만에 6배로",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539083?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김병준 전 부총리 별세",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T21:15:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-11-30T21:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고령 출신 김병준 前 청와대 정책실장 별세...‘원조 친노’서 보수당 ...",
-     "press": "kbsm.net",
-     "publishedAt": "2026-11-30T22:14:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=543986"
+     "title": "\"수감 중 수능 준비?\"…LEET 만점자 추정 인물, 문제집 2권 들여왔다",
+     "press": "imaeil.com",
+     "publishedAt": "2026-11-30T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043229?sid=102"
     },
     {
-     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
-     "press": "busan.com",
-     "publishedAt": "2026-11-30T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409748?sid=102"
+     "title": "'리트만점자' 옥중 수능 공부했나…문제집 반입 정황",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-11-30T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980591?sid=102"
     },
     {
-     "title": "보수정당 살린 김병준 한국당 전 비대위원장 별세",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161200?sid=100"
+     "title": "'리트 만점자' 교도소서 수능 준비했나? 문제지 반입 기록",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-30T22:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417901?sid=102"
     }
    ]
   },
@@ -177,13 +111,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-30T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엄지원, 갑작스러운 부친상…슬픔 속 빈소 지켜",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-11-30T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005448688"
+    },
     {
      "title": "엄이웅 전 경북도 정무부지사 별세, 향년 79세...배우 엄지원 부친상",
      "press": "kbsm.net",
@@ -195,20 +135,46 @@
      "press": "newsen.com",
      "publishedAt": "2026-11-30T22:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001192842"
+    }
+   ]
+  },
+  {
+   "keyword": "100일의 거짓말",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "광복 엔딩 '100일의 거짓말', 3주 연속 TV-OTT 드라마 화제성 1위로 유종...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-11-30T22:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021383"
     },
     {
-     "title": "엄지원 부친상-향년 79세, 군-공직-기업 두루 거쳐",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-30T21:32:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96277"
+     "title": "폭설·머무르·사랑이온다·100일의거짓말·굿파트너2, 1위 [한눈에 보는...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009318820"
+    },
+    {
+     "title": "'100일의' 친일 미화 논란에 입 열었다…진선규 \"좋은 반응, 다양한 게 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-30T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786913"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1920,
-  "matched": 937,
+  "flagged": 1921,
+  "matched": 935,
   "avgLeadMin": 756,
   "recent": [
    {
