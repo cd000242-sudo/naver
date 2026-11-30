@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T23:00:12.279Z",
+ "builtAt": "2026-11-30T23:10:15.469Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,108 +8,236 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "강릉 산불 확산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 93,
+   "recent20": 31,
+   "press": 54,
+   "firstArticleAt": "2026-11-30T22:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강릉 산불에 국가소방동원령…헬기 19대 투입 진화 총력",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-11-30T23:08:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106723"
+    },
+    {
+     "title": "강릉 산불 피해 27.17㏊로 늘어…주민 575명 긴급 대피",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318863?sid=102"
+    },
+    {
+     "title": "강릉 산불 강풍 타고 확산, 국가소방동원령 발령...주민 478명 대피",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://www.insight.co.kr/news/584202"
+    }
+   ]
+  },
   {
    "keyword": "나스닥 1.45% 상승",
    "sources": [
     "nate"
    ],
    "articles90": 43,
-   "recent20": 9,
-   "press": 40,
-   "firstArticleAt": "2026-11-30T21:32:00.000Z",
+   "recent20": 7,
+   "press": 41,
+   "firstArticleAt": "2026-11-30T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[3분증시] 뉴욕증시, 바닥론 확산에 이틀 연속 상승",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T22:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931559?sid=101"
+     "title": "뉴욕증시, AI주 반등에 일제히 상승 … 나스닥 1.45%↑",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150032.html"
     },
     {
-     "title": "[AI MY 뉴스] 1일 중국증시 '뉴욕발 훈풍에 기술주 추가 상승동력 찾을까...",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T22:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000024"
+     "title": "[뉴욕증시] AI 투자 지속 기대에 반도체株 강세…나스닥 1.45%↑",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089663"
     },
     {
-     "title": "AI 랠리 재점화…나스닥 1.45% 급등, 앤트로픽 상장 후 최고가",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-11-30T22:50:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68717"
+     "title": "뉴욕증시, AI 기술주 강세에 동반 상승…나스닥 1.45%↑",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1796079776693995276"
     }
    ]
   },
   {
-   "keyword": "부동산",
+   "keyword": "엔비디아 수출통제 강화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T21:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[GAM]델 AI 서버 매출 폭증, 엔비디아 청신호 ② 강세론자 300달러 예고",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T23:01:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261130000793"
+    },
+    {
+     "title": "뉴욕증시 5.6% 급등에도 AI 불안 여전…엔비디아 청문회 '분수령'",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-30T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395154?sid=101"
+    },
+    {
+     "title": "[밤사이 세계는] \"SK하이닉스는 강화학습 시대의 엔비디아\" 外",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-11-30T22:34:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304131"
+    }
+   ]
+  },
+  {
+   "keyword": "감사",
    "sources": [
     "google"
    ],
    "articles90": 8,
-   "recent20": 6,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T22:00:00.000Z",
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-11-30T22:28:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "문재인 정부 부동산 통계 감사한 감사원 직원 10명 중징계",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-11-30T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546827?sid=101"
+    },
+    {
+     "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 중징계",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931560?sid=100"
+    },
     {
      "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
      "press": "jasm.co.kr",
      "publishedAt": "2026-11-30T22:56:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/326972/?sc=Naver"
-    },
-    {
-     "title": "제임스 크로퍼, 컴브리아 비핵심 부동산 매각 완료",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-11-30T22:56:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=414314"
-    },
-    {
-     "title": "감사원, '文정부 부동산통계' 감사했던 직원 10명 파면 등 중징계",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-11-30T22:56:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244726"
     }
    ]
   },
   {
-   "keyword": "교도소서 수능 반입",
+   "keyword": "엄지원 부친상",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T21:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'리트 만점' 이진우, 수감중 수능 공부했나…문제집 반입 확인",
-     "press": "kado.net",
-     "publishedAt": "2026-11-30T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214389?sid=102"
+     "title": "슬픔 속 빈소 지키는 중… 배우 엄지원 관련 갑작스러운 '비보' 전해졌다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179202"
     },
     {
-     "title": "'리트 만점자' 추정 인물, 복역 중 수능 기출문제집 반입",
-     "press": "jnilbo.com",
+     "title": "엄지원 부친상 비보…슬픔 속 빈소 지켜",
+     "press": "newspim.com",
+     "publishedAt": "2026-11-30T23:06:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000027"
+    },
+    {
+     "title": "엄지원, 갑작스러운 부친상…슬픔 속 빈소 지켜",
+     "press": "mk.co.kr",
      "publishedAt": "2026-11-30T22:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088343"
+     "link": "https://m.entertain.naver.com/article/009/0005771253"
+    }
+   ]
+  },
+  {
+   "keyword": "눈물 기특하고 미안해",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T22:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'고지용과 이혼' 허양임, 여권 착각에 아들만 비행기 못 타…\"기특하고...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-11-30T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129354"
     },
     {
-     "title": "\"수감 중 수능 준비?\"…LEET 만점자 추정 인물, 문제집 2권 들여왔다",
-     "press": "imaeil.com",
-     "publishedAt": "2026-11-30T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043229?sid=102"
+     "title": "‘고지용과 이혼’ 허양임, 훌쩍 철든 아들에 눈물…“고맙고 기특하고...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-11-30T22:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771256"
+    },
+    {
+     "title": "'고지용과 이혼' 허양임, 너무 일찍 철든 아들에 눈물…\"기특하고 미안...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-11-30T22:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085601"
+    }
+   ]
+  },
+  {
+   "keyword": "물류",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"유통·물류 비용 절감\"…제주도, 농산물 유통 전담기구 설치 추진",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009318859?sid=102"
+    },
+    {
+     "title": "부산항 신항 배후단지, 국내 첫 ‘스마트물류’ 시범사업 시동",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687903?sid=102"
+    },
+    {
+     "title": "보스턴다이나믹스 물류 로봇 스트레치 2..시간당 하역 몇 개나 가능할까...",
+     "press": "dailycar.co.kr",
+     "publishedAt": "2026-11-30T22:34:00.000Z",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63333"
     }
    ]
   },
   {
    "keyword": "100일의 거짓말",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -131,84 +259,32 @@
      "link": "https://m.entertain.naver.com/article/465/0000021383"
     },
     {
-     "title": "'100일의' 친일 미화 논란에 입 열었다…진선규 \"좋은 반응, 다양한 게 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-11-30T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786913"
-    }
-   ]
-  },
-  {
-   "keyword": "물류",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산항 신항 배후단지, 국내 첫 ‘스마트물류’ 시범사업 시동",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687903?sid=102"
-    },
-    {
-     "title": "보스턴다이나믹스 물류 로봇 스트레치 2..시간당 하역 몇 개나 가능할까...",
-     "press": "dailycar.co.kr",
-     "publishedAt": "2026-11-30T22:34:00.000Z",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63333"
-    },
-    {
-     "title": "추상 조각으로 풀어낸 현대 생산·물류 구조…리암 길릭 '업스트림 앙 아...",
+     "title": "폭설·머무르·사랑이온다·100일의거짓말·굿파트너2, 1위 [한눈에 보는...",
      "press": "news1.kr",
-     "publishedAt": "2026-11-30T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009318837?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지원 부친상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T21:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, 갑작스러운 부친상…슬픔 속 빈소 지켜",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-30T22:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771253"
-    },
-    {
-     "title": "엄지원, 부친상 비보…엄이웅 전 경북도 정무부지사 별세",
-     "press": "newsen.com",
      "publishedAt": "2026-11-30T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192842"
-    },
-    {
-     "title": "엄이웅 전 경북도 정무부지사 별세, 향년 79세...배우 엄지원 부친상",
-     "press": "kbsm.net",
-     "publishedAt": "2026-11-30T22:00:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=543985"
+     "link": "https://m.entertain.naver.com/article/421/0009318820"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1922,
-  "matched": 935,
-  "avgLeadMin": 756,
+  "flagged": 1923,
+  "matched": 934,
+  "avgLeadMin": 754,
   "recent": [
+   {
+    "keyword": "배당",
+    "hitKeyword": "삼성전자 배당 안내",
+    "hitAt": "2026-12-01T08:00:00+09:00",
+    "leadMin": 1536
+   },
+   {
+    "keyword": "AI주 반등에 나스닥 상승",
+    "hitKeyword": "뉴욕증시 AI주 강세",
+    "hitAt": "2026-12-01T08:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "체포",
     "hitKeyword": "대입 논술 중 체포",
@@ -256,18 +332,6 @@
     "hitKeyword": "트럼프 이란 공격 제동",
     "hitAt": "2026-12-01T06:00:00+09:00",
     "leadMin": 5738
-   },
-   {
-    "keyword": "U-17 월드컵 32강 한일전",
-    "hitKeyword": "한국 일본 32강 격돌",
-    "hitAt": "2026-12-01T06:00:00+09:00",
-    "leadMin": 3829
-   },
-   {
-    "keyword": "서울광장스케이트장 12월 18일 개장",
-    "hitKeyword": "12월 첫날 미세먼지",
-    "hitAt": "2026-12-01T06:00:00+09:00",
-    "leadMin": 2471
    }
   ]
  }
