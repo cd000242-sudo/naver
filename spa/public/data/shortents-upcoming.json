@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:57:42.304Z",
+ "builtAt": "2026-11-30T15:07:45.254Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대",
+   "keyword": "법관들, 조희대 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-11-30T13:30:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-11-30T13:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] “부당한 대법원장 탄핵 반대”…법관들만의 목소리 아니다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687844?sid=110"
+    },
+    {
+     "title": "[전문] 전국법관대표회의 '대법원장 탄핵 규탄' 공동 입장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-11-30T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931476?sid=102"
+    },
     {
      "title": "법관대표들 ‘조희대 탄핵’ 강경 비판…탄핵 소추시 ‘사법파동’ 조...",
      "press": "dt.co.kr",
      "publishedAt": "2026-11-30T14:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062012?sid=102"
-    },
-    {
-     "title": "법관 대표 “법관 탄핵 시도, 사법권 독립 중대 침해”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687835?sid=102"
-    },
-    {
-     "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수\"…이 대통령 재판 재개 촉구",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931469?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 국빈 방문 중국",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T13:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설]김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
-     "press": "donga.com",
-     "publishedAt": "2026-11-30T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766321?sid=110"
-    },
-    {
-     "title": "김정은 첫 국빈 의전 예고...상하이·칭다오도 갈까?",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T14:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440301?sid=104"
-    },
-    {
-     "title": "[사설] G20 앞두고 핵보유국 길 닦는 김정은 訪中",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179360?sid=110"
     }
    ]
   },
@@ -109,10 +77,10 @@
   {
    "keyword": "우체국 개인정보 73만 유출",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-30T13:56:00.000Z",
    "exclusive": false,
@@ -139,78 +107,14 @@
    ]
   },
   {
-   "keyword": "조작기소 이임성 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T13:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 조작기소 특검에 여당 추천 이임성 임명",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687836?sid=100"
-    },
-    {
-     "title": "특검 임명 마친 李…조희대 탄핵엔 '국회 사안' 유보, 靑 입장 시험대",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T14:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161180?sid=100"
-    },
-    {
-     "title": "李 대통령, '조작기소 특검'에 검사 출신 이임성 임명",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-11-30T13:28:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368243"
-    }
-   ]
-  },
-  {
-   "keyword": "두테르테 ICC 재판 시작",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T13:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "ICC, 두테르테 필리핀 전 대통령 ‘반인도 범죄’ 재판 시작",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T14:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569032?sid=104"
-    },
-    {
-     "title": "ICC, 두테르테 필리핀 전 대통령 '반인도 범죄' 재판...백기봉 재판관도...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440293?sid=104"
-    },
-    {
-     "title": "ICC, 두테르테 ‘반인도 범죄’ 재판 개시···두테르테는 “무죄” 주...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-11-30T13:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486091?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "2026 K-브랜드 부문 수상",
+   "keyword": "2026 K-브랜드 수상",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 1,
+   "articles90": 20,
+   "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-11-30T13:36:00.000Z",
+   "firstArticleAt": "2026-11-30T13:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -221,10 +125,10 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130002334395"
     },
     {
-     "title": "[포토] (주)부광약품, '제약·헬스케어' 부문 '2026 대한민국 글로벌 K-브...",
+     "title": "[포토] 청년감자탕순대국, '외식 프랜차이즈' 부문 '2026 대한민국 글로...",
      "press": "ajunews.com",
      "publishedAt": "2026-11-30T14:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261130225509451"
+     "link": "https://www.ajunews.com/view/20261130225508448"
     },
     {
      "title": "[포토] 青岛九州假期国际旅行社, '한류관광' 부문 '2026 대한민국 글로...",
@@ -241,6 +145,12 @@
   "matched": 935,
   "avgLeadMin": 722,
   "recent": [
+   {
+    "keyword": "김정은 국빈 방문 중국",
+    "hitKeyword": "김정은 방중 경계",
+    "hitAt": "2026-12-01T00:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "김정은 국빈 방문 중국",
     "hitKeyword": "김정은 방중 경계",
@@ -294,12 +204,6 @@
     "hitKeyword": "저축은행 예금금리 상승",
     "hitAt": "2026-11-30T21:30:00+09:00",
     "leadMin": 1921
-   },
-   {
-    "keyword": "채영인 7년 은둔 생활",
-    "hitKeyword": "채영인 7년 은둔 고백",
-    "hitAt": "2026-11-30T21:30:00+09:00",
-    "leadMin": 344
    }
   ]
  }
