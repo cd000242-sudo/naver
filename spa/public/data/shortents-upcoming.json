@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T13:37:15.662Z",
+ "builtAt": "2026-11-30T13:47:21.550Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "법관회의, 조희대 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 56,
-   "recent20": 10,
-   "press": 40,
-   "firstArticleAt": "2026-11-30T12:08:00.000Z",
+   "articles90": 50,
+   "recent20": 7,
+   "press": 35,
+   "firstArticleAt": "2026-11-30T12:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -46,13 +45,12 @@
   {
    "keyword": "조작기소 특검 이임성 임명",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-11-30T12:08:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-11-30T12:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,12 +109,13 @@
   {
    "keyword": "우체국 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-11-30T12:16:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-30T12:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,43 +140,43 @@
    ]
   },
   {
-   "keyword": "DL 회장 갑질 논란",
+   "keyword": "전면전 모든 역량 결집해",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-11-30T12:30:00.000Z",
+   "firstArticleAt": "2026-11-30T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "DL 주가, 이해욱 '심야 갑질' 논란에 8%대 급락…노동부 조사 착수",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-11-30T13:10:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95357"
+     "title": "이재명 대통령 \"마약과 전면전\"…범정부 총력 대응 지시",
+     "press": "the-today.com",
+     "publishedAt": "2026-11-30T13:46:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94330"
     },
     {
-     "title": "[김종석의 샷]다시 등장한 ‘갑질 회장’",
-     "press": "ichannela.com",
-     "publishedAt": "2026-11-30T12:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369198?sid=102"
-    },
-    {
-     "title": "DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서",
+     "title": "이 대통령 “마약범죄 전면전 선포”…첫 범정부 회의 주재",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-11-30T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304114?sid=101"
+     "publishedAt": "2026-11-30T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304133?sid=100"
+    },
+    {
+     "title": "李 대통령 \"마약 전면전…모든 기관 결집\"",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-11-30T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566946"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
-  "matched": 937,
-  "avgLeadMin": 726,
+  "flagged": 1924,
+  "matched": 936,
+  "avgLeadMin": 727,
   "recent": [
    {
     "keyword": "국민은행",
