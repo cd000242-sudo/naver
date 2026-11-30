@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:07:27.437Z",
+ "builtAt": "2026-11-30T14:17:30.705Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-11-30T12:38:00.000Z",
+   "articles90": 34,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-11-30T12:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[T나는 사법] 법관대표회의 \"부당한 탄핵 반대\"…사법파동 재현되나",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-11-30T14:12:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106717"
+    },
     {
      "title": "특검 임명 마친 李…조희대 탄핵엔 '국회 사안' 유보, 靑 입장 시험대",
      "press": "dailian.co.kr",
@@ -33,12 +39,6 @@
      "press": "pressian.com",
      "publishedAt": "2026-11-30T14:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/002/0002468305?sid=100"
-    },
-    {
-     "title": "국힘 “법관대표들 ‘부당탄핵 반대’ 용기에 박수…李 재판 재개해야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T13:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569031?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-11-30T12:41:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-11-30T12:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “이스라엘 새 정부 출범 전 이란 공격 안 돼”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-11-30T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162719?sid=104"
+    },
     {
      "title": "트럼프 \"네타냐후, 이란 화학무기 주장…추가공격 승인안해\"",
      "press": "news.jtbc.co.kr",
@@ -65,12 +71,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-11-30T13:50:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632046"
-    },
-    {
-     "title": "트럼프 “이스라엘, 새 정부 구성 전에는 이란 공격해선 안돼”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569030?sid=104"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-30T12:56:00.000Z",
    "exclusive": false,
