@@ -6,6 +6,8 @@
 // Deliberately NOT reusing filterDuplicateAndLowQualityImages: that list blocks
 // imgnews.pstatic etc., and touching it would risk shopping-flow regressions.
 
+import { isSceneCaptureUrl } from './sceneCaptureFiles.js';
+
 /** Stock/watermark domains — always blocked regardless of mode. */
 const STOCK_WATERMARK_PATTERNS = [
   'watermark', 'gettyimages', 'shutterstock', 'istockphoto', 'alamy.com',
@@ -33,6 +35,8 @@ const TINY_SIZE_PATTERNS = [
  */
 export function isIssueBlockedUrl(url: string): boolean {
   if (!url || typeof url !== 'string') return true;
+  // Broadcast scenes captured by the youtube-scene source are local files in their own temp folder.
+  if (isSceneCaptureUrl(url)) return false;
   if (!/^https?:\/\//i.test(url)) return true;
   const lower = url.toLowerCase();
   for (const p of STOCK_WATERMARK_PATTERNS) {

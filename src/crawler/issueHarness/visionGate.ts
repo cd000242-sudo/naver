@@ -10,6 +10,7 @@ import { toVisionJpegBase64, type FetchedCandidate } from './candidateFetcher.js
 import { judgeImagesWithRoute } from './visionJudges.js';
 import { classifyVisionEngineFailure } from './visionEngineError.js';
 import type { IssueVisionRoute } from './visionRoute.js';
+import { isBroadcastSceneCandidate } from './sceneCaptureFiles.js';
 
 const LOG = '[IssueVisionGate]';
 const BATCH_SIZE = 8;
@@ -60,7 +61,18 @@ export interface VisionSubjectContext {
  * 글에 배치됐다. 게이트가 "깨끗한가"만 보고 "주제와 맞는가"를 안 봤기 때문.
  * 같은 배치 호출에 relevant 판정을 얹어 비용 증가 없이 막는다 (fail-closed).
  */
-function buildVisionPrompt(ctx: VisionSubjectContext): string {
+/**
+ * [2026-11-29] Scenes captured from a broadcaster's own YouTube clip carry subtitles and the channel logo by design
+ * (사장님 본보기 글 = 자막이 박힌 방송 화면 + "사진 : 채널A …"). For them only relevance, photo-ness and quality decide.
+ */
+const BROADCAST_SCENE_RULE = `
+# 방송 장면 캡처
+이 이미지들은 방송사 공식 영상에서 직접 캡처한 방송 장면입니다. 방송 자막·프로그램 로고·방송사 워터마크는
+정상이므로 감점하지 않습니다(watermark·textOverlay 는 판정에 쓰지 않음). 방송 장면은 카메라로 찍은 화면이므로
+isPhoto=true 로 봅니다. 단, 광고 화면·검은 화면·장면 전환 효과만 있는 화면은 lowQuality=true.
+`;
+
+function buildVisionPrompt(ctx: VisionSubjectContext, broadcastScene = false): string {
   const body = String(ctx.headingBody || '').replace(/\s+/g, ' ').trim().slice(0, 300);
   return `당신은 블로그용 이미지 검수자입니다. 아래 이미지들을 순서대로 검사하세요.
 
@@ -93,7 +105,8 @@ ${body ? `- 해당 소제목 본문: ${body}\n` : ''}
 - soloSubject: 주체가 혼자 담겼거나 명백한 주인공인가. 여러 인물이 나란히 배치된
   콜라주·단체사진이면 false (탈락 사유는 아니고 순위만 뒤로 밀림)
 
-clean = relevant와 isPhoto가 모두 true이고, watermark·textOverlay·lowQuality 3가지가 모두 아니오일 때만 true.
+${broadcastScene ? `${BROADCAST_SCENE_RULE}
+clean = relevant와 isPhoto가 모두 true이고 lowQuality가 아니오일 때만 true.` : 'clean = relevant와 isPhoto가 모두 true이고, watermark·textOverlay·lowQuality 3가지가 모두 아니오일 때만 true.'}
 reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자막", "워터마크").
 
 응답은 JSON 배열만 출력 (이미지 순서대로, 설명 금지):
@@ -143,13 +156,14 @@ async function judgeBatch(
   for (const item of batch) {
     images.push({ base64: await toVisionJpegBase64(item.buffer) });
   }
-  const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx), route);
+  const scene = batch.every((item) => isBroadcastSceneCandidate(item.candidate));
+  const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene), route);
   return parseVerdicts(text.trim(), batch.length);
 }
 
 /**
  * Run the Vision gate over fetched candidates.
- * Returns only clean survivors, in input order.
+ * Returns only clean survivors: broadcast scenes first (judged in their own batches), then the rest in input order.
  * - No usable route → the caller never gets here (free caption gate instead).
  * - Budget exhausted → remaining images are not inspected (not passed).
  * - A failed batch call rejects that batch (fail-closed, never fail-open).
@@ -171,15 +185,20 @@ export async function runVisionGate(
     return [];
   }
   const survivors: FetchedCandidate[] = [];
+  // A batch never mixes broadcast scenes with other photos: each kind gets its own rule in the prompt.
+  const scenes = items.filter((item) => isBroadcastSceneCandidate(item.candidate));
+  const queue = [...scenes, ...items.filter((item) => !isBroadcastSceneCandidate(item.candidate))];
 
-  for (let i = 0; i < items.length; i += BATCH_SIZE) {
+  for (let i = 0; i < queue.length; ) {
     if (earlyExitAt !== undefined && survivors.length >= earlyExitAt) break;
     const remainingBudget = budget.maxImages - budget.inspected;
     if (remainingBudget <= 0) {
       console.log(`${LOG} 💸 비전 예산 소진 (${budget.maxImages}장) — 잔여 후보 미검사`);
       break;
     }
-    const batch = items.slice(i, i + Math.min(BATCH_SIZE, remainingBudget));
+    const groupEnd = i < scenes.length ? scenes.length : queue.length;
+    const batch = queue.slice(i, Math.min(i + BATCH_SIZE, i + remainingBudget, groupEnd));
+    i += batch.length;
     budget.inspected += batch.length;
     try {
       const verdicts = await judgeBatch(batch, route, ctx);

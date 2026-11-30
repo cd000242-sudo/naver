@@ -13,8 +13,9 @@ import { createSiteNameResolver } from './collectPhotosSiteName.js';
  * with the same free collector the daily post uses (no paid vision, photos re-encoded as JPEG). A heading with no
  * suitable photo stays empty — no other engine is asked (no silent fallback) — and the log says how many were left.
  * News, official and other public web pages count; blog, cafe, community, SNS and shop pages and overseas image search do not.
+ * [2026-11-29] Scenes captured from broadcasters' own YouTube clips (youtube-scene) count as official.
  */
-export const COLLECT_PHOTOS_SOURCES: readonly string[] = ['naver', 'naver-date', 'news-og', 'daum'];
+export const COLLECT_PHOTOS_SOURCES: readonly string[] = ['youtube-scene', 'naver', 'naver-date', 'news-og', 'daum'];
 
 /** Tier 0 (official), 1 (news) and 2 (unknown / image server) pass; only tier 3 (blog, cafe, community, SNS, shop) is refused. */
 export function isCollectablePhoto(candidate: IssueCandidateImage): boolean {

@@ -1,6 +1,6 @@
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessScope } from '../../crawler/issueHarness/types.js';
 import { hammingDistance } from '../../crawler/issueHarness/candidateFetcher.js';
-import { dailyImageSourceTier } from './dailyImageSourcePolicy.js';
+import { dailyCandidateRank } from './dailyImageSourcePolicy.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import type { PhotoCheckMode } from '../../crawler/issueHarness/photoCheckMode.js';
 
@@ -41,7 +41,7 @@ const TRIES_PER_SLOT = 10;
 
 function ordered(list: readonly IssueCandidateImage[]): IssueCandidateImage[] {
   // Most photos carry no page address; the image server then says what kind of site it came from.
-  return list.map((candidate, index) => ({ candidate, index, tier: dailyImageSourceTier(candidate.pageUrl || candidate.url) }))
+  return list.map((candidate, index) => ({ candidate, index, tier: dailyCandidateRank(candidate) }))
     .sort((a, b) => a.tier - b.tier || a.index - b.index).map(entry => entry.candidate);
 }
 function hostOf(url: string | undefined): string {
@@ -68,7 +68,8 @@ export function createDailyCollectDeps(context: {
       applyConfigToEnv(config);
       const { planCaller, planEngineLabel, visionRoute } = resolveIssueCollectRoutes(config, false, context.photoCheckMode);
       if (context.photoCheckMode === 'caption') context.log?.('🆓 무료 판정(사진 설명 글 기준)으로 진행합니다 — 워터마크·구도는 확인하지 못해 정확도가 낮습니다.');
-      return collectIssueImages(payload, { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}) });
+      return collectIssueImages(payload, { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}),
+        youtubeSceneCapture: config.youtubeSceneCapture !== false, signal: context.signal });
     },
     async fetch(candidate) {
       const { fetchAndValidateCandidate } = await import('../../crawler/issueHarness/candidateFetcher.js');
@@ -123,9 +124,9 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
       if (!filePath) continue;
       usedHashes.push(fetched.dhash);
       const source = candidate.pageUrl || candidate.url;
-      const siteName = await Promise.resolve(deps.describeSource?.(candidate)).catch(() => undefined);
+      const siteName = candidate.credit ? undefined : await Promise.resolve(deps.describeSource?.(candidate)).catch(() => undefined);
       filled.push({ filePath, heading: slot.heading, isThumbnail: slot.isThumbnail, provider: 'collected',
-        sourceUrl: source, caption: `출처: ${siteName || hostOf(source) || candidate.sourceName}` });
+        sourceUrl: source, caption: candidate.credit || `출처: ${siteName || hostOf(source) || candidate.sourceName}` });
       break;
     }
   }

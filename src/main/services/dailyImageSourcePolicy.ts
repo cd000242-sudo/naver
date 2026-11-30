@@ -8,6 +8,8 @@
  * post-phinf.pstatic.net …). Judging an unknown host as "official" put news photos first, so a host counts as
  * official only when it clearly is one; everything unrecognised sits with search results.
  */
+import { isBroadcastSceneCandidate } from '../../crawler/issueHarness/sceneCaptureFiles.js';
+
 export type DailyImageSourceTier = 0 | 1 | 2 | 3;
 
 const PRESS = new Set(['isplus.com', 'ize.co.kr', 'tenasia.co.kr', 'osen.co.kr', 'mydaily.co.kr', 'sportsseoul.com', 'sportschosun.com', 'dispatch.co.kr', 'yna.co.kr',
@@ -42,4 +44,13 @@ export function dailyImageSourceTier(pageUrl: string | undefined): DailyImageSou
   if (PRESS.has(registrable(host)) || labels.some(label => /news/.test(label))
     || /\/news\/articleView|\/articleView\.html/i.test(url.pathname)) return 1;
   return 2;
+}
+
+/**
+ * [2026-11-29] Order for one collected candidate. 0 = a scene captured from a broadcaster's own YouTube clip (the owner's
+ * reference post uses those first), then 1 + the page tier above (official site 1 · news 2 · search 3 · personal 4).
+ */
+export function dailyCandidateRank(candidate: { sourceName?: string; pageUrl?: string; url?: string }): number {
+  if (isBroadcastSceneCandidate(candidate)) return 0;
+  return 1 + dailyImageSourceTier(candidate.pageUrl || candidate.url);
 }

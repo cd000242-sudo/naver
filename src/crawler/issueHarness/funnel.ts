@@ -12,6 +12,7 @@ import {
 import { runVisionGate, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
+import { isBroadcastSceneCandidate } from './sceneCaptureFiles.js';
 import type { IssueVisionRoute } from './visionRoute.js';
 import type { IssueCandidateImage, IssueHarnessScope } from './types.js';
 
@@ -43,6 +44,7 @@ export function registerPlacedPhotos(registry: PhashRegistry, placed: readonly F
 
 /** Higher = more likely to be a clean original photo for issue content. */
 const SOURCE_WEIGHT: Record<string, number> = {
+  'youtube-scene': 4, // official broadcast scene captured by us (2026-11-29 사장님: 캡처가 먼저)
   'news-og': 3,
   naver: 3,
   'naver-date': 3,
@@ -169,7 +171,8 @@ export async function refineHeadingCandidates(
       continue;
     }
     // 무료 워터마크·로고 픽셀 검사 — 해시 등록 전에 걸러야 같은 사진의 깨끗한 사본이 통과한다.
-    const mark = await detectWatermark(item.buffer);
+    // Broadcast scenes carry subtitles and the broadcaster logo by nature; that is what the owner asked for.
+    const mark = isBroadcastSceneCandidate(item.candidate) ? { suspected: false, region: null, score: 0 } : await detectWatermark(item.buffer);
     if (mark.suspected) {
       watermarkRejected++;
       console.log(

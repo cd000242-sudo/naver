@@ -69,6 +69,8 @@ export interface IssueCandidateImage {
   caption?: string;
   /** 이미지가 실린 문서 주소(있으면). 도메인·경로도 약한 신호가 된다. */
   pageUrl?: string;
+  /** Ready-made source line placed under the photo (e.g. "사진 : JTBC 아는 형님" for a captured broadcast scene). */
+  credit?: string;
 }
 
 /** Common interface every source adapter implements. */
@@ -133,6 +135,13 @@ export interface IssueHarnessOptions {
   onProgress?: (info: IssueProgressInfo) => void;
   /** Optional narrowing of sources and candidates; the daily post and the issue tab leave it out. */
   scope?: IssueHarnessScope;
+  /**
+   * [2026-11-29] Capture scenes of broadcasters' own YouTube clips first (youtube-scene source). Callers pass the
+   * owner's setting (config.youtubeSceneCapture, on unless turned off); left out it stays off (no browser).
+   */
+  youtubeSceneCapture?: boolean;
+  /** Stops the scene captures between moments when the run is cancelled. */
+  signal?: AbortSignal;
 }
 
 export interface IssueHarnessStats {

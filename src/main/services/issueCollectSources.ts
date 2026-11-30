@@ -13,6 +13,8 @@ export interface IssueCollectSource {
 interface PlacedCandidate {
   readonly url: string;
   readonly pageUrl?: string;
+  /** Ready-made line of a captured broadcast scene ("사진 : JTBC 아는 형님"); used as it is. */
+  readonly credit?: string;
 }
 
 function hostOf(url: string): string {
@@ -25,10 +27,12 @@ export async function buildIssueCollectSources(
   resolveSiteName: (pageUrl: string | undefined) => Promise<string | undefined> = createSiteNameResolver(),
 ): Promise<Record<string, IssueCollectSource>> {
   const pageByImage = new Map<string, string>();
+  const creditByImage = new Map<string, string>();
   for (const list of Object.values(candidates || {})) {
     for (const candidate of list || []) {
       if (candidate?.url && candidate.pageUrl && /^https?:\/\//i.test(candidate.pageUrl) && !pageByImage.has(candidate.url)) {
         pageByImage.set(candidate.url, candidate.pageUrl);
+        if (candidate.credit) creditByImage.set(candidate.url, candidate.credit);
       }
     }
   }
@@ -37,6 +41,11 @@ export async function buildIssueCollectSources(
     for (const url of urls || []) {
       const pageUrl = pageByImage.get(url);
       if (!pageUrl || sources[url]) continue;
+      const credit = creditByImage.get(url);
+      if (credit) {
+        sources[url] = { sourceUrl: pageUrl, caption: credit };
+        continue;
+      }
       const name = (await resolveSiteName(pageUrl).catch(() => undefined)) || hostOf(pageUrl);
       if (name) sources[url] = { sourceUrl: pageUrl, caption: `출처: ${name}` };
     }

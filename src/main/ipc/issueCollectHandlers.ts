@@ -55,9 +55,11 @@ export function registerIssueCollectHandlers(): void {
       let paidVisionDeclined = false;
       let planCaller: IssuePlanCaller | undefined;
       let planEngineLabel: string | undefined;
+      let youtubeSceneCapture = true;
       try {
         const config = await loadConfig();
         applyConfigToEnv(config);
+        youtubeSceneCapture = config.youtubeSceneCapture !== false;
         /*
          * 검색어 플랜(텍스트)도 고른 엔진으로 간다 — 예전엔 Gemini 로 박혀 있었다.
          * 에이전트를 골랐으면 구독 CLI라 추가 과금이 없다. 고른 엔진을 쓸 수 없으면
@@ -115,6 +117,7 @@ export function registerIssueCollectHandlers(): void {
         planCaller,
         planEngineLabel,
         visionRoute,
+        youtubeSceneCapture,
         // 진행 상황을 렌더러 진행 모달로 실시간 중계
         onProgress: (info) => {
           try { _event.sender.send('issue:collectProgress', info); } catch { /* window may be gone */ }

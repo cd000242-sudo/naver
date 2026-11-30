@@ -21,6 +21,7 @@ import { newsOgImageSource } from './sources/newsOgImageSource.js';
 import { dcinsideSource } from './sources/dcinsideSource.js';
 import { daumImageSource } from './sources/daumImageSource.js';
 import { yandexImageSource } from './sources/yandexImageSource.js';
+import { createYoutubeSceneSource } from './sources/youtubeSceneSource.js';
 import type {
   HeadingQuerySet,
   IssueCandidateImage,
@@ -109,7 +110,7 @@ async function collectCleanForHeading(
   qs: HeadingQuerySet,
   cap: number,
   target: number,
-  funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope,
+  funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, sceneStep?: SourceStep,
 ): Promise<{ clean: FetchedCandidate[]; poolSize: number; duplicates: number; visionUsed: boolean; watermarkRejected: number }> {
   const seenQueries = new Set<string>();
   const attempted = new Set<string>();
@@ -122,7 +123,7 @@ async function collectCleanForHeading(
   let visionUsed = false;
 
   const tiers: Array<{ label: string; steps: SourceStep[] }> = [
-    { label: '티어1(네이버·뉴스·DDG·유튜브·레딧)', steps: scopeSteps(TIER1, scope) },
+    { label: '티어1(방송 장면·네이버·뉴스·DDG·유튜브·레딧)', steps: scopeSteps(sceneStep ? [sceneStep, ...TIER1] : TIER1, scope) },
     { label: '티어2(구글·다음)', steps: scopeSteps(TIER2, scope) },
     { label: '티어3(얀덱스·DC)', steps: scopeSteps(TIER3, scope) },
   ];
@@ -183,6 +184,9 @@ export async function collectIssueImages(
   };
 
   const plan = await runPlanStage(payload, options, emit);
+  // One scene source per run: its capture budget (12 shots, 3 minutes) covers the whole post.
+  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: createYoutubeSceneSource({ mainSubject: plan.mainSubject,
+    programName: plan.programName, signal: options.signal, notify: options.log }), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
 
   const images: Record<string, string[]> = {};
   const candidates: Record<string, IssueCandidateImage[]> = {};
@@ -226,7 +230,7 @@ export async function collectIssueImages(
         subjectType: plan.subjectType,
         headingBody: payload.headings[hi]?.body,
       },
-    }, options.scope);
+    }, options.scope, sceneStep);
     emit(
       base + slice * 0.6,
       `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`,
