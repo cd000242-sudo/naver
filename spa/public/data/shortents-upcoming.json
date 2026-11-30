@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T17:18:29.236Z",
+ "builtAt": "2026-11-30T17:28:32.109Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,77 +8,11 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
- "candidates": [
-  {
-   "keyword": "김병준",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T15:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘원조 친노’ 김병준 前 사랑의열매 회장 별세",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-30T16:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888409?sid=100"
-    },
-    {
-     "title": "원조 친노서 보수 비대위원장까지…김병준 별세, 향년 72세",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T16:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161184?sid=102"
-    },
-    {
-     "title": "김병준 별세…노무현 정부 정책실장 부동산 정책 설계부터 보수정당 수...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-11-30T15:50:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632076"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 이임성 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-11-30T15:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조작기소 특검에 이임성 임명…'이해충돌' 논란은 지속",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931477?sid=102"
-    },
-    {
-     "title": "李, 본인 사건 수사할 특검에 이임성 임명",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012680?sid=100"
-    },
-    {
-     "title": "성남라인 법무장관, 경기 고문변호사 특검… 野 “공소취소 열차 출발”",
-     "press": "chosun.com",
-     "publishedAt": "2026-11-30T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012676?sid=100"
-    }
-   ]
-  }
- ],
+ "measured": 10,
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 1919,
+  "flagged": 1918,
   "matched": 926,
   "avgLeadMin": 713,
   "recent": [
