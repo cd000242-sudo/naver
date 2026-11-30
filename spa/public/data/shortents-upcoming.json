@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T05:45:57.293Z",
+ "builtAt": "2026-11-30T05:56:00.438Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "삼성중공업 자사주 소각",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 51,
+   "recent20": 9,
+   "press": 51,
+   "firstArticleAt": "2026-11-30T04:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성중공업, 자사주 2596만주 전량 소각",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-11-30T05:54:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161022"
+    },
+    {
+     "title": "[공시]삼성중공업, 9703억원 규모 자사주 소각 결정",
+     "press": "finomy.com",
+     "publishedAt": "2026-11-30T05:52:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268312"
+    },
+    {
+     "title": "삼성重, 9703억원 규모 자사주 전량 소각",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-11-30T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000106494?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "김정은 오늘 방중, 3일 북한 복귀",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 6,
-   "press": 33,
-   "firstArticleAt": "2026-11-30T04:17:00.000Z",
+   "articles90": 34,
+   "recent20": 4,
+   "press": 31,
+   "firstArticleAt": "2026-11-30T04:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "국정원 \"北김정은, 오늘 중국 방문… 정상외교 후 내달 3일 복귀\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-11-30T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000193952?sid=102"
+    },
+    {
+     "title": "김정은, 시진핑 초청으로 첫 국빈방중...G20 앞두고 대미 전략 협의 주목",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-11-30T05:46:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195501"
+    },
     {
      "title": "[종합] 국정원 \"김정은, 오늘 오후 평양서 출발...3일 북으로 복귀 가능...",
      "press": "joongangenews.com",
      "publishedAt": "2026-11-30T05:42:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567527"
+    }
+   ]
+  },
+  {
+   "keyword": "마약범죄 전면전 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 31,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-11-30T05:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"모든 기관이 역량 결집해 '마약 전면전' 실행\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T05:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968577?sid=100"
     },
     {
-     "title": "국정원 \"김정은 오늘 오후 기차로 중국행…내달 3일 복귀\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215286?sid=100"
+     "title": "李대통령 \"마약사범 60%는 2030, 마약과의 전면전\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-30T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849717?sid=100"
     },
     {
-     "title": "김정은 첫 '국빈 방중'...국정원 \"오늘 평양 출발해 12월 3일 귀북\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-30T05:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395108?sid=100"
+     "title": "이재명 대통령, 마약 범죄 전면전 선포…인터폴 아태 사무국 유치 추진",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-11-30T05:50:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250725"
     }
    ]
   },
@@ -49,60 +113,28 @@
    ],
    "articles90": 21,
    "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-11-30T04:16:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-11-30T04:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해병대 출신 55년 만에 대장 진급…주일석 합참차장 내정",
-     "press": "newstomato.com",
-     "publishedAt": "2026-11-30T05:44:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322335&inflow=N"
+     "title": "'준4군 체제' 해병대 55년 만에 대장 배출… 주일석 현 사령관 내정",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-11-30T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000193953?sid=100"
     },
     {
-     "title": "55년 만에 해병대 출신 4성 장군 탄생…주일석 현 사령관",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-30T05:42:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088141"
+     "title": "해병대 출신 4성 장군 부활… '준4군 체제'에 힘 실린다",
+     "press": "hidomin.com",
+     "publishedAt": "2026-11-30T05:52:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731668"
     },
     {
-     "title": "해병대 출신 55년 만에 대장 진급... 주일석 사령관 합참차장 내정",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-11-30T05:36:00.000Z",
-     "link": "https://www.insight.co.kr/news/584128"
-    }
-   ]
-  },
-  {
-   "keyword": "마약범죄 전면전 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 17,
-   "press": 15,
-   "firstArticleAt": "2026-11-30T05:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"모든 기관이 역량 결집해 '마약 전면전' 준비\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016471633?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 마약범죄 전면전 범정부 전략회의",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014353650?sid=100"
-    },
-    {
-     "title": "李 대통령 \"마약 전면전 철저하게 준비·실행해야…모든 역량 결집\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556861?sid=100"
+     "title": "합참의장에 김규하 육참총장…55년 만에 해병대 대장 탄생",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061907?sid=100"
     }
    ]
   },
@@ -111,15 +143,21 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T04:21:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-11-30T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'100일의 거짓말' 엇갈린 평가에…진선규 \"어떤 반응이든 나올 수 있어\"",
+     "title": "김유정의 100일은 옳았다…16부작 빈틈없이 채운 연기 내공 ('100일의')",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-11-30T05:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786829"
+    },
+    {
+     "title": "'100일의 거짓말' 친일 미화 논란에…진선규 \"그런 반응도 나올 수 있어...",
      "press": "mt.co.kr",
      "publishedAt": "2026-11-30T05:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005448351"
@@ -129,12 +167,6 @@
      "press": "abcn.kr",
      "publishedAt": "2026-11-30T05:28:00.000Z",
      "link": "https://www.abcn.kr/news/articleView.html?idxno=95251"
-    },
-    {
-     "title": "박정연 \"'100일의 거짓말', 내게 '배움'이었던 작품\"",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-11-30T05:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/305993"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T04:16:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,9 +205,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2017,
-  "matched": 988,
-  "avgLeadMin": 745,
+  "flagged": 2011,
+  "matched": 983,
+  "avgLeadMin": 743,
   "recent": [
    {
     "keyword": "아일릿 모카, 5개월 만에 활동 재개",
