@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T01:25:50.841Z",
+ "builtAt": "2026-11-30T01:35:53.791Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한국거래소 정보 유출",
+   "keyword": "한국거래소 개인정보 유출",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 72,
-   "recent20": 27,
-   "press": 64,
-   "firstArticleAt": "2026-11-30T00:22:00.000Z",
+   "articles90": 74,
+   "recent20": 21,
+   "press": 71,
+   "firstArticleAt": "2026-11-30T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국거래소 공시시스템 해킹…공시담당자 등 138명 정보 유출",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-11-30T01:24:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=485877"
+     "title": "은행·증권 이어 한국거래소까지 개인정보 유출… 9월 이후 금융권 피해...",
+     "press": "donga.com",
+     "publishedAt": "2026-11-30T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766148?sid=101"
     },
     {
-     "title": "공시담당자 138명 정보 유출된 한국거래소…“추가 침해 차단 총력”(상...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417409?sid=101"
+     "title": "한국거래소, 상장공시시스템 악성코드 삽입에 개인정보 유출",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-11-30T01:34:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141000"
     },
     {
-     "title": "한국거래소도 악성코드 공격…개인정보 138명 유출",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888483"
+     "title": "한국거래소도 뚫렸다…상장공시시스템서 138명 개인정보 유출",
+     "press": "ekn.kr",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261130020486444"
+    }
+   ]
+  },
+  {
+   "keyword": "10월 소비 트리플 감소",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 46,
+   "recent20": 10,
+   "press": 44,
+   "firstArticleAt": "2026-11-30T00:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10월 생산·소비·투자 일제히 감소...소비 6년 3개월 만에 최대 폭 위축",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195475"
+    },
+    {
+     "title": "10월 생산·소비·투자 동반 감소…경기지표 일제히 후퇴",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-11-30T01:30:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317085"
+    },
+    {
+     "title": "10월 산업생산·소비·투자 '트리플 감소'···생산 1년 만에 최대 낙폭",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-11-30T01:29:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644294"
+    }
+   ]
+  },
+  {
+   "keyword": "윤리심판원 최민희 중징계",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 45,
+   "recent20": 18,
+   "press": 39,
+   "firstArticleAt": "2026-11-30T00:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 중징계에 박규환 \"가혹…김민석 건도 같은 기준 적용되는지 봐야...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-30T01:34:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631843"
+    },
+    {
+     "title": "한민수·이성윤 \"최민희 중징계 납득 어려워\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-11-30T01:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767007"
+    },
+    {
+     "title": "'당원자격정지 2년' 최민희 \"공식 통보 못 받아…사실이라면 사형 선고...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-11-30T01:34:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904893"
     }
    ]
   },
@@ -47,74 +112,139 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
+   "articles90": 35,
    "recent20": 5,
-   "press": 32,
+   "press": 35,
    "firstArticleAt": "2026-11-30T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 3%대 급등하며 5,000선 회복...삼성전자·SK하이닉스 강세",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73739"
+     "title": "삼성전자 3%·SK하이닉스 6% 상승…동반 강세",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-30T01:34:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447928"
     },
     {
-     "title": "증안펀드·美 훈풍에 코스피 5100선으로… 삼전·닉스는 3%·7%대 급등",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179153?sid=101"
+     "title": "코스피, 美 반도체주 강세·증안펀드 기대에 3%대 급등…5000선 회복",
+     "press": "greened.kr",
+     "publishedAt": "2026-11-30T01:33:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=355874"
     },
     {
-     "title": "후공정부터 파운드리까지 훈풍…파두 급등 속 삼성전자·DB하이텍 무슨 ...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-11-30T01:14:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509481"
+     "title": "블프 특수에 K뷰티 시총 지각변동…ODM·유통주 동반 급등",
+     "press": "sedaily.com",
+     "publishedAt": "2026-11-30T01:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687548?sid=101"
     }
    ]
   },
   {
-   "keyword": "이용철 법무부 장관 취임",
+   "keyword": "전국법관대표회의 개의",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 42,
-   "recent20": 12,
-   "press": 26,
-   "firstArticleAt": "2026-11-30T00:12:00.000Z",
+   "articles90": 18,
+   "recent20": 11,
+   "press": 15,
+   "firstArticleAt": "2026-11-30T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이용철 \"공소취소, 법과 원칙 따라 검사가 처리…무리한 지휘 안 해\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215094?sid=102"
+     "title": "전국법관대표회의 130명 중 111명 참석 속 개의",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009317059?sid=102"
     },
     {
-     "title": "이용철 법무장관, 출근 첫날부터 '李 공소취소' 여지 열어놔",
-     "press": "pennmike.com",
-     "publishedAt": "2026-11-30T01:20:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133080"
+     "title": "전국법관대표회의, 130명 중 111명 참석 개의···조희대 '탄핵' 추진에...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-11-30T01:28:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409429"
     },
     {
-     "title": "[속보] 이용철 법무장관 \"李대통령 공소취소, 검사들이 법·원칙에 따라...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-11-30T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122498?sid=102"
+     "title": "전국법관대표회의 과반 출석해 개의…'대법원장 탄핵 규탄' 의견 모으나",
+     "press": "busan.com",
+     "publishedAt": "2026-11-30T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409535?sid=102"
     }
    ]
   },
   {
-   "keyword": "금융위 증안펀드 긴급회의",
+   "keyword": "유캐스트",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 25,
-   "recent20": 8,
+   "articles90": 16,
+   "recent20": 2,
    "press": 15,
-   "firstArticleAt": "2026-11-29T23:57:00.000Z",
+   "firstArticleAt": "2026-11-30T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'5G 인프라' 유캐스트 코스닥 상장 첫날 주가 장중 공모가보다 19%대 하...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-11-30T01:28:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453221"
+    },
+    {
+     "title": "유캐스트, 코스닥 상장 첫날 공모가 대비 17% 하락",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-11-30T01:28:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447927"
+    },
+    {
+     "title": "[특징주] 유캐스트, 일반청약 미달 여파에 상장 첫날.. 20% '급락'",
+     "press": "g-enews.com",
+     "publishedAt": "2026-11-30T01:14:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026113010035611044093b5d4e_1"
+    }
+   ]
+  },
+  {
+   "keyword": "양현준 인종차별 피해",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T00:17:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "셀틱 양현준, 리그 첫 도움 경기서 인종차별 피해…관중 체포",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T01:21:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/056/0012303641"
+    },
+    {
+     "title": "“셀틱 양현준도 경기 중 인종 차별 피해”...하츠전 리그 1호 도움 뒤 ...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-11-30T01:19:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/666/0000134334"
+    },
+    {
+     "title": "셀틱 양현준, '눈 찢기' 인종차별 당해…\"정말 역겨운일\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-11-30T01:14:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/448/0000654203"
+    }
+   ]
+  },
+  {
+   "keyword": "금융위 증안펀드 가동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-11-30T00:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,66 +269,66 @@
    ]
   },
   {
-   "keyword": "코스피 5천피 회복",
+   "keyword": "이재명 집값 하락",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-11-30T00:03:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-11-30T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"증안펀드 기대\" 코스피 5,100선 회복…삼전닉스 3%·7%대↑",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95324"
+     "title": "文정부 규제 약발도 8개월 만에 끝 … 강남 집값 조정세, 내년까지 이어...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050096.html"
     },
     {
-     "title": "코스피 3%대 급등하며 5,000선 회복...삼성전자·SK하이닉스 강세",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73739"
+     "title": "장동혁 \"이재명 탈옥 막는 길, 재판 재개 뿐...법관들 행동 나서야\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141007"
     },
     {
-     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406817?sid=101"
+     "title": "[집心탄회] 집값 하락 문턱에 선 서울…李정부 안심하긴 이르다",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-30T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000556674?sid=101"
     }
    ]
   },
   {
-   "keyword": "스페인 총선 승리",
+   "keyword": "dl그룹",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 15,
+   "articles90": 7,
    "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-11-29T23:59:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-11-30T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인 우파 총선 승리…비트코인에 친암호화폐 정책 훈풍 불까?",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "http://coinreaders.com/274428"
+     "title": "DL그룹 노동인권 논란 확산... 사내 감사에 직원 휴대전화까지",
+     "press": "ppss.kr",
+     "publishedAt": "2026-11-30T01:29:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323733"
     },
     {
-     "title": "스페인 8년 만에 정권 교체…보수 야당·극우당 과반 달성",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-11-30T01:22:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545381"
+     "title": "DL그룹, 에너지 사업 밸류체인 강화…국내외 ESG 평가서 A등급",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-11-30T01:26:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944427"
     },
     {
-     "title": "스페인 극우 복스, 연정 참여 예약…유럽 '방화벽' 흔들리나",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316975?sid=104"
+     "title": "\"금요일 밤 소집, 직장 내 괴롭힘\"…직장갑질119, DL그룹 근로감독 촉구",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352627?sid=102"
     }
    ]
   },
@@ -237,13 +367,12 @@
   {
    "keyword": "농지",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T00:00:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-30T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,76 +397,107 @@
    ]
   },
   {
-   "keyword": "김혜수 임지호 묘소 추모",
+   "keyword": "부산 도시철도",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-11-29T23:56:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조용히 올린 사진 한 장…김혜수, 故 임지호 셰프 향한 먹먹한 추모→여...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-11-30T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494449"
+     "title": "양산도시철도 개통 눈앞…운영비 부담 과제",
+     "press": "yangsanilbo.com",
+     "publishedAt": "2026-11-30T01:32:00.000Z",
+     "link": "http://www.yangsanilbo.com/news/articleView.html?idxno=129145"
     },
     {
-     "title": "'방랑식객' 故 임지호-65세에 심장마비로 별세-김혜수 매년 애도",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-30T00:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96222"
+     "title": "DL이앤씨, 부산 'e편한세상 센텀 리버루체' 536가구 공급",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944424"
     },
     {
-     "title": "김혜수, 故임지호 셰프 묘소 찾았다…5년째 이어온 추모",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-11-30T00:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641497"
+     "title": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-11-30T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005849433?sid=102"
     }
    ]
   },
   {
-   "keyword": "직장갑질119, DL그룹 사과 촉구",
+   "keyword": "페루",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-29T23:59:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-11-30T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "직원 수백 명을 불러낸 밤…DL그룹이 잃은 것 [시장 엿보기]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-11-30T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546581?sid=101"
-    },
-    {
-     "title": "[이슈] DL 이해욱 회장 심야 소집 후폭풍…노조 규탄·근로감독 촉구 잇...",
-     "press": "rightknow.co.kr",
+     "title": "구리 가격 하락에 페루 세수 감소 우려...엘니뇨 대응 재정지출 불확실...",
+     "press": "theguru.co.kr",
      "publishedAt": "2026-11-30T00:22:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35496"
+     "link": "https://www.theguru.co.kr/news/article.html?no=110336"
     },
     {
-     "title": "직장갑질119 “전 직원 심야 호출은 직장 내 괴롭힘”…DL그룹 회장 사과...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-29T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179138?sid=102"
+     "title": "침수 지역 주민들 대피시키는 페루 경찰",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352319?sid=104"
+    },
+    {
+     "title": "침수된 집에서 냉장고 옮기는 페루 모녀",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352305?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 985,
-  "avgLeadMin": 761,
+  "flagged": 2047,
+  "matched": 990,
+  "avgLeadMin": 758,
   "recent": [
+   {
+    "keyword": "이윤진 압구정 아파트 매입",
+    "hitKeyword": "이윤진 압구정 아파트",
+    "hitAt": "2026-11-30T10:30:00+09:00",
+    "leadMin": 115
+   },
+   {
+    "keyword": "이윤진 압구정 아파트 부인",
+    "hitKeyword": "이윤진 압구정 아파트",
+    "hitAt": "2026-11-30T10:30:00+09:00",
+    "leadMin": 85
+   },
+   {
+    "keyword": "김혜수 임지호 묘소 추모",
+    "hitKeyword": "김혜수 임지호 추모",
+    "hitAt": "2026-11-30T10:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "코스피 5천피 탈환",
+    "hitKeyword": "코스피 5000선 회복",
+    "hitAt": "2026-11-30T10:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "코스피 5천피 회복",
+    "hitKeyword": "코스피 5000선 회복",
+    "hitAt": "2026-11-30T10:30:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "박준영 변호사",
     "hitKeyword": "박민철 변호사 연봉",
@@ -367,36 +527,6 @@
     "hitKeyword": "젠슨황 청문회",
     "hitAt": "2026-11-30T09:30:00+09:00",
     "leadMin": 8574
-   },
-   {
-    "keyword": "이용철 후보자 청문회",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 8464
-   },
-   {
-    "keyword": "이용철 공소취소 청문회",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 8261
-   },
-   {
-    "keyword": "한준호 청문회 준비",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 5695
-   },
-   {
-    "keyword": "안덕수 국세청장 후보자 청문회",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 5605
-   },
-   {
-    "keyword": "안덕수 후보자 청문회 진행",
-    "hitKeyword": "젠슨황 청문회",
-    "hitAt": "2026-11-30T09:30:00+09:00",
-    "leadMin": 5585
    }
   ]
  }
