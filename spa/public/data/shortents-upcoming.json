@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T15:47:59.381Z",
+ "builtAt": "2026-11-30T15:58:02.230Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "탄핵 등 시도 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-11-30T14:23:00.000Z",
+   "firstArticleAt": "2026-11-30T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법관회의 “재판독립 흔드는 부당 탄핵 반대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012683?sid=102"
+    },
+    {
+     "title": "[PPSS 시론] 대법원장 탄핵 추진에 제기된 삼권분립 위기론…다수결과 ...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-11-30T15:48:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=323940"
+    },
     {
      "title": "법관대표들 “탄핵 반대”… 與 “조희대 방탄” 野 “용기에 박수”",
      "press": "segye.com",
      "publishedAt": "2026-11-30T15:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179362?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 규탄…\"부당한 정치적 시도 반대\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407019?sid=102"
-    },
-    {
-     "title": "법관대표들 “재판독립 흔드는 탄핵 반대”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569105?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "흔드는 부당한 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T14:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법관대표들 “탄핵 반대”… 與 “조희대 방탄” 野 “용기에 박수”",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T15:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179362?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 규탄…\"부당한 정치적 시도 반대\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407019?sid=102"
-    },
-    {
-     "title": "법관대표들 “재판독립 흔드는 탄핵 반대”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569105?sid=102"
     }
    ]
   },
@@ -79,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-11-30T14:20:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-11-30T14:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,34 +75,66 @@
    ]
   },
   {
+   "keyword": "흔드는 부당한 반대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T15:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법관회의 “재판독립 흔드는 부당 탄핵 반대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012683?sid=102"
+    },
+    {
+     "title": "법관대표들 “탄핵 반대”… 與 “조희대 방탄” 野 “용기에 박수”",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T15:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179362?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 규탄…\"부당한 정치적 시도 반대\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407019?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "우체국 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-11-30T14:22:00.000Z",
+   "firstArticleAt": "2026-11-30T14:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인터넷우체국 개인정보 유출 73만명…당초 집계 6배 넘어",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719425"
+    },
+    {
+     "title": "[인터넷우체국 해킹 피해] 73만여 명으로 늘어…성명·주소·전화번호 유...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-11-30T15:56:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612010051409606"
+    },
     {
      "title": "인터넷우체국 해킹… 73만명 개인정보 유출",
      "press": "chosun.com",
      "publishedAt": "2026-11-30T15:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004012663?sid=105"
-    },
-    {
-     "title": "인터넷 우체국 해킹...73만 명 개인정보 유출",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-11-30T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440334?sid=102"
-    },
-    {
-     "title": "[포토] 인터넷우체국 해킹… 73만여명 개인정보 유출",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-11-30T15:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888374?sid=102"
     }
    ]
   },
@@ -144,30 +144,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-11-30T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李, 본인 사건 수사할 특검에 이임성 임명",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012680?sid=100"
+    },
+    {
+     "title": "성남라인 법무장관, 경기 고문변호사 특검… 野 “공소취소 열차 출발”",
+     "press": "chosun.com",
+     "publishedAt": "2026-11-30T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012676?sid=100"
+    },
+    {
      "title": "이 대통령 지사 시절 고문변호사, 조작기소 특검 지휘한다",
      "press": "joongang.co.kr",
      "publishedAt": "2026-11-30T15:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003569101?sid=100"
-    },
-    {
-     "title": "법무장관 이어 특검도 같은 코드…의심 커지는 공소취소",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-11-30T15:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569099?sid=102"
-    },
-    {
-     "title": "[사설] 역사의 냉엄한 평가받게 될 이임성 '조작기소' 특검 임명",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968689?sid=110"
     }
    ]
   }
