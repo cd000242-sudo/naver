@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T02:16:07.373Z",
+ "builtAt": "2026-11-30T02:26:11.119Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,161 +13,128 @@
   {
    "keyword": "한국거래소 개인정보 유출",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 78,
-   "recent20": 9,
-   "press": 73,
-   "firstArticleAt": "2026-11-30T00:50:00.000Z",
+   "articles90": 70,
+   "recent20": 6,
+   "press": 66,
+   "firstArticleAt": "2026-11-30T00:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "자본시장의 심장 뚫렸다…한국거래소 해킹, 허위공시·시장교란 우려도",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014353002?sid=101"
+    },
+    {
+     "title": "한국거래소 상장공시시스템 악성코드 공격…138명 개인정보 유출",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-30T02:18:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155120"
+    },
     {
      "title": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
      "press": "mediafine.co.kr",
      "publishedAt": "2026-11-30T02:14:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96229"
-    },
-    {
-     "title": "한국거래소도 뚫렸다…138명 개인정보 유출",
-     "press": "newstomato.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322330&inflow=N"
-    },
-    {
-     "title": "한국거래소 공시시스템까지 악성코드 침투...자본시장 보안망 허점 노출",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273565"
     }
    ]
   },
   {
-   "keyword": "김정은 중국 방문 예정",
+   "keyword": "김정은, 중국 방문 예정",
    "sources": [
     "nate"
    ],
-   "articles90": 87,
-   "recent20": 19,
-   "press": 61,
-   "firstArticleAt": "2026-11-30T01:10:00.000Z",
+   "articles90": 91,
+   "recent20": 18,
+   "press": 65,
+   "firstArticleAt": "2026-11-30T01:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "中 \"김정은, 시진핑 초청으로 국빈방문 예정\"···북한도 동시 발표",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=160982"
+     "title": "靑, 김정은 국빈 방중에 \"현지 변화 예의주시\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-11-30T02:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089308"
     },
     {
-     "title": "김정은, 시진핑 초청으로 中 방문…12월 초 북중 정상회담 전망",
-     "press": "sedaily.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687585?sid=104"
+     "title": "북한 김정은, 중국 국빈방문 예정 [종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2654645"
     },
     {
-     "title": "통일부, 김정은 방중에 \"정부, 北·유관국 대화 일관지지\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016470934?sid=100"
+     "title": "김정은, 중국 첫 ‘국빈방문’…‘대미 전략’ 등 정상회담 의제 주목",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012303700?sid=104"
     }
    ]
   },
   {
-   "keyword": "이용철 법무부 장관 첫 출근",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 77,
-   "recent20": 7,
-   "press": 54,
-   "firstArticleAt": "2026-11-30T00:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 취임…\"공소취소, 순리 따라 검사가 판단\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-11-30T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931224?sid=102"
-    },
-    {
-     "title": "이용철 법무장관, 취임 일성 檢 직격…“견제받지 않는 절대 권한”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-30T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417457?sid=102"
-    },
-    {
-     "title": "李 대통령 공소취소 논란, 이용철 “검사들이 순리에 따라 처리”[세상...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-11-30T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730267?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 정치적 사망 선고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 8,
-   "press": 33,
-   "firstArticleAt": "2026-11-30T00:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "친청계, 공개회의서 ‘최민희 징계’ 반발…“정치적 사망 선고”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-11-30T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704412?sid=100"
-    },
-    {
-     "title": "[人사이더] 최민희 “민주당, 내게 정치 사망선고”… 재심·법적대응 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003061839?sid=100"
-    },
-    {
-     "title": "최민희 \"윤심원 징계는 정치적 사망선고…많은 깨시민 민주당 입당해달...",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:13:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000620"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 이재명 재판 재개",
+   "keyword": "이용철 법무부 장관 출근",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-11-30T00:47:00.000Z",
+   "articles90": 74,
+   "recent20": 5,
+   "press": 52,
+   "firstArticleAt": "2026-11-30T00:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"사법부 스스로 지켜야\"…법관대표회의 앞두고 이 대통령 재판 재...",
-     "press": "newstomato.com",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322325&inflow=N"
+     "title": "이용철 취임…공소취소 \"檢이 처리\"-조작기소 특검 \"평가 적절치 않아\"...",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352999?sid=102"
     },
     {
-     "title": "장동혁 “李 재판 재개는 ‘국민의 발포 명령’” vs 민주당 “폭력 선...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005770786?sid=100"
+     "title": "법무장관 “공소취소, 순리 따라 검사 판단”에…靑 “원론적 입장”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-30T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417484?sid=100"
     },
     {
-     "title": "장동혁 \"사법부, 스스로 지키기 위해 행동해야\"…여당 조희대 탄핵 추진...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-11-30T02:10:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244591"
+     "title": "이용철 법무장관 \"검찰권 오남용 불신 말끔히 해소돼야\" 취임사",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215164?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 당원권 정지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 52,
+   "recent20": 11,
+   "press": 41,
+   "firstArticleAt": "2026-11-30T00:57:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "또 김어준 방송 출연한 최민희 “정치적 사형선고 받아···친청계 수모...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053740?sid=100"
+    },
+    {
+     "title": "‘소통’ 외친 김민석, ‘정치적 사망선고’ 반발한 최민희…민주 내홍...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061840?sid=100"
+    },
+    {
+     "title": "'중징계' 최민희 \"민주당의 민주화 위해 모든 일 다 할 것\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215163?sid=100"
     }
    ]
   },
@@ -176,126 +143,126 @@
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 15,
-   "press": 25,
+   "articles90": 33,
+   "recent20": 11,
+   "press": 29,
    "firstArticleAt": "2026-11-30T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종 한 중학교서 교직원 흉기 피습",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317332?sid=102"
+     "title": "대형마트·병원 이어 학교까지…세종 중학교 흉기 난동에 1명 심정지",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130111243539"
     },
     {
-     "title": "세종 중학교서 교직원 3명 피습…외부인 범행 추정",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=921710"
+     "title": "세종시 중학교 교직원 흉기 피습…교직원 등 3명 부상, 지난 4월 계룡서...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631879"
     },
     {
-     "title": "'교직원 흉기 피습' 세종시 중학교",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016470939?sid=102"
+     "title": "[속보] 경찰 \"세종 한 중학교서 교직원 3명 흉기 피습…교사 1명 심정지...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-11-30T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274416?sid=102"
     }
    ]
   },
   {
-   "keyword": "김민석 대표 발언",
+   "keyword": "장동혁 이재명 재판 재개",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 36,
+   "articles90": 31,
    "recent20": 10,
-   "press": 18,
-   "firstArticleAt": "2026-11-30T01:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 현안관련 발언하는 김민석 더불어민주당 대표",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050151.html"
-    },
-    {
-     "title": "최민희 중징계에 친청계 반발…\"대표라고 잣대 달라져서야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317308?sid=100"
-    },
-    {
-     "title": "파국 치닫는 與...친청계 \"최민희 중징계면 당 분열시킨 김민석은?\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-11-30T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448203?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "시장안정 긴급 점검회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 6,
+   "press": 27,
    "firstArticleAt": "2026-11-30T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융권 시장안정 긴급점검회의 참석하는 박상진 한국산업은행 회장",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000595"
+     "title": "법관대표회의 앞둔 사법부에…장동혁 “성명서론 부족, 재판 재개로 맞...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003061842?sid=100"
     },
     {
-     "title": "시장안정 긴급점검회의 참석하는 임종룡 우리금융지주 회장",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000598"
+     "title": "\"국정 목표가 이재명 탈옥\"… 국힘, 내각 인선 맹공",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179182?sid=100"
     },
     {
-     "title": "시장안정 긴급점검회의 참석하는 진옥동 신한금융지주 회장",
-     "press": "newspim.com",
-     "publishedAt": "2026-11-30T02:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261130000596"
+     "title": "회칼과 쇠파이프! “장동혁, 계엄의 언어 다시 쓰나”…한병도 민주당 ...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-11-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836427?sid=100"
     }
    ]
   },
   {
-   "keyword": "문진호, 올해의 남자 선수 수상",
+   "keyword": "강동원 의장 전국법관회의 준비",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 11,
+   "recent20": 4,
    "press": 6,
-   "firstArticleAt": "2026-11-30T00:58:00.000Z",
+   "firstArticleAt": "2026-11-30T01:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문진호, 세계태권도연맹 '올해의 남자 선수' 수상",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-11-30T02:00:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/214/0001538894"
-    },
-    {
-     "title": "문진호, 세계태권도 '올해의 남자 선수' 수상…한국 선수 7년만",
+     "title": "회의 자료 살피는 강동원 의장",
      "press": "newsis.com",
-     "publishedAt": "2026-11-30T01:16:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014352586"
+     "publishedAt": "2026-11-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352957?sid=102"
     },
     {
-     "title": "문진호, 세계태권도 올해의 남자 선수 선정…장준 이후 韓 7년 만의 쾌거",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-30T01:12:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611300036"
+     "title": "전국법관대표회의 준비하는 판사들",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352953?sid=102"
+    },
+    {
+     "title": "회의 준비하는 강동원 의장",
+     "press": "newsis.com",
+     "publishedAt": "2026-11-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014352963?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "원자력 발전소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-11-30T01:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 청소년, 그림으로 원자력과 미래 에너지 그리다",
+     "press": "knpnews.com",
+     "publishedAt": "2026-11-30T02:24:00.000Z",
+     "link": "http://www.knpnews.com/news/articleView.html?idxno=34937"
+    },
+    {
+     "title": "한전원자력연료, 바라카 원전 추가 6개 주기 원자력연료 공급 확정",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-11-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003160875?sid=101"
+    },
+    {
+     "title": "한전원자력연료, 바라카 원전에 6개 주기 원자력연료 공급 확정…우수한...",
+     "press": "e-platform.net",
+     "publishedAt": "2026-11-30T02:12:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107443"
     }
    ]
   },
@@ -332,66 +299,67 @@
    ]
   },
   {
-   "keyword": "원자력 발전소",
+   "keyword": "위장 결혼",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 3,
    "press": 3,
-   "firstArticleAt": "2026-11-30T01:12:00.000Z",
+   "firstArticleAt": "2026-11-30T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한전원자력연료, 바라카 원전 추가 6개 주기 원자력연료 공급 확정",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003160875?sid=101"
+     "title": "아내 버리고 ‘68세 장모’와 결혼한 사위…우크라의 씁쓸한 현실 [핫이...",
+     "press": "nownews.seoul.co.kr",
+     "publishedAt": "2026-11-30T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704419?sid=104"
     },
     {
-     "title": "한전원자력연료, 바라카 원전에 6개 주기 원자력연료 공급 확정…우수한...",
-     "press": "e-platform.net",
-     "publishedAt": "2026-11-30T02:12:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107443"
+     "title": "[자막뉴스] 아내와 이혼하더니 장모와 결혼…전쟁 5년째 우크라서 무슨...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406852?sid=104"
     },
     {
-     "title": "[장순흥 교수에게 듣는 K원전 ①]AI 경제의 심장은 원자력-원전 20기 더...",
-     "press": "womentimes.co.kr",
-     "publishedAt": "2026-11-30T01:12:00.000Z",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108249"
+     "title": "\"아내와 이혼, 60대 장모와 결혼\"… 우크라, '세대 초월 부부' 증가 이유...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968527?sid=104"
     }
    ]
   },
   {
-   "keyword": "이민진, 신작 출간",
+   "keyword": "이민진 아메리칸 학원 출간",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 0,
+   "articles90": 18,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-11-30T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'파친코' 이민진, 신간 출간 \"韓 교육열 너머 진정한 삶 지혜 규명하고...",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009317371?sid=103"
+    },
+    {
      "title": "이민진 작가 '아메리칸 학원' 출간 기자간담회",
      "press": "newsis.com",
      "publishedAt": "2026-11-30T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014352789?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/003/0014352779?sid=103"
     },
     {
      "title": "인사말 하는 이민진 작가",
      "press": "news1.kr",
      "publishedAt": "2026-11-30T01:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009317105?sid=103"
-    },
-    {
-     "title": "'아메리칸 학원' 들고 온 이민진 작가",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009317073?sid=103"
     }
    ]
   }
@@ -399,8 +367,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2038,
-  "matched": 990,
-  "avgLeadMin": 738,
+  "matched": 987,
+  "avgLeadMin": 740,
   "recent": [
    {
     "keyword": "유지애",
