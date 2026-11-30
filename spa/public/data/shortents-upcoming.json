@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T14:37:36.389Z",
+ "builtAt": "2026-11-30T14:47:39.509Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,27 +13,26 @@
   {
    "keyword": "조희대 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-11-30T13:12:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-11-30T13:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법관대표들 ‘조희대 탄핵’ 강경 비판…탄핵 소추시 ‘사법파동’ 조...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-11-30T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062012?sid=102"
+    },
     {
      "title": "법관 대표 “법관 탄핵 시도, 사법권 독립 중대 침해”",
      "press": "sedaily.com",
      "publishedAt": "2026-11-30T14:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004687835?sid=102"
-    },
-    {
-     "title": "[사설]대법원장 탄핵 반대 입장 표명한 법관대표회의",
-     "press": "donga.com",
-     "publishedAt": "2026-11-30T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766320?sid=110"
     },
     {
      "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수\"…이 대통령 재판 재개 촉구",
@@ -48,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
+   "articles90": 10,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-11-30T13:12:00.000Z",
+   "firstArticleAt": "2026-11-30T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-11-30T13:14:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-11-30T13:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,15 +107,46 @@
    ]
   },
   {
-   "keyword": "조작기소 이임성 임명",
+   "keyword": "우체국 개인정보 73만 유출",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T13:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜...",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-11-30T14:40:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209858"
+    },
+    {
+     "title": "인터넷우체국 해킹, 73만여명 개인정보 유출...2차 피해 주의",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-11-30T14:28:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106718"
+    },
+    {
+     "title": "인터넷 우체국 해킹...73만 명 개인정보 유출",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-11-30T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440312?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조작기소 이임성 임명",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T13:13:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-11-30T13:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-11-30T13:08:00.000Z",
+   "firstArticleAt": "2026-11-30T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,11 +201,43 @@
      "link": "https://n.news.naver.com/mnews/article/032/0003486091?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "2026 K-브랜드 부문 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-11-30T13:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국회서 열린 ‘대한민국 베스트브랜드 어워즈’…한류·전통예술·사회...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-11-30T14:46:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261130002334395"
+    },
+    {
+     "title": "[포토] 청년감자탕순대국, '외식 프랜차이즈' 부문 '2026 대한민국 글로...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T14:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130225508448"
+    },
+    {
+     "title": "[포토] (주)부광약품, '제약·헬스케어' 부문 '2026 대한민국 글로벌 K-브...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-11-30T14:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261130225509451"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1924,
+  "flagged": 1925,
   "matched": 936,
   "avgLeadMin": 722,
   "recent": [
