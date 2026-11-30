@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T01:15:47.261Z",
+ "builtAt": "2026-11-30T01:25:50.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "한국거래소 정보 유출",
    "sources": [
     "daum"
    ],
-   "articles90": 59,
-   "recent20": 29,
-   "press": 53,
+   "articles90": 72,
+   "recent20": 27,
+   "press": 64,
    "firstArticleAt": "2026-11-30T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스분석] 한국거래소도 뚫렸다…개인정보 유출, 공공·금융 전방위 확...",
-     "press": "namdonews.com",
-     "publishedAt": "2026-11-30T01:14:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=930807"
+     "title": "한국거래소 공시시스템 해킹…공시담당자 등 138명 정보 유출",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-11-30T01:24:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=485877"
     },
     {
-     "title": "한국거래소도 뚫렸다…공시시스템에 악성코드, 138명 정보 유출",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-11-30T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215078?sid=101"
+     "title": "공시담당자 138명 정보 유출된 한국거래소…“추가 침해 차단 총력”(상...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006417409?sid=101"
     },
     {
-     "title": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
-     "press": "news1.kr",
-     "publishedAt": "2026-11-30T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009316971?sid=101"
+     "title": "한국거래소도 악성코드 공격…개인정보 138명 유출",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888483"
     }
    ]
   },
@@ -47,94 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 30,
+   "articles90": 32,
+   "recent20": 5,
+   "press": 32,
    "firstArticleAt": "2026-11-30T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "코스피 3%대 급등하며 5,000선 회복...삼성전자·SK하이닉스 강세",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73739"
+    },
+    {
+     "title": "증안펀드·美 훈풍에 코스피 5100선으로… 삼전·닉스는 3%·7%대 급등",
+     "press": "segye.com",
+     "publishedAt": "2026-11-30T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179153?sid=101"
+    },
+    {
      "title": "후공정부터 파운드리까지 훈풍…파두 급등 속 삼성전자·DB하이텍 무슨 ...",
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-11-30T01:14:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509481"
-    },
-    {
-     "title": "[증시 프리즘] 코스피, 외국인 6천억 매수에 5,100선 회복…SK하이닉스 ...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-11-30T01:11:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=8981"
-    },
-    {
-     "title": "증안펀드 기대에 코스피 3%대 급등…4거래일 만에 5000선 탈환",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-11-30T01:08:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611300063"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 중징계",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 12,
-   "press": 25,
-   "firstArticleAt": "2026-11-30T00:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김우영 “최민희, 지금이라도 조건없이 백의종군해야”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-11-30T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006417398?sid=100"
-    },
-    {
-     "title": "최민희 “당원권 정지, 정치적 사망선고…재심 신청할 것”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-11-30T01:12:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202611300031"
-    },
-    {
-     "title": "최민희 \"제명과 다름없는 중징계…재심 안 되면 법적 대응 검토\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-30T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849503?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "36.3% 3주만에 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-11-29T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 지지율 36.3％···민주 31.8%·국힘 42.6% 오차범위 밖[리얼미...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-11-30T01:10:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=160961"
-    },
-    {
-     "title": "이 대통령 국정지지율 36.3%로 하락…민주당 지지율도 4년 10개월 만에 ...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-11-30T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033749?sid=100"
-    },
-    {
-     "title": "이 대통령 지지율 36.3%… 민주당은 4년 10개월 만에 최저 [리얼미터]",
-     "press": "hidomin.com",
-     "publishedAt": "2026-11-30T01:04:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731617"
     }
    ]
   },
@@ -143,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 15,
-   "press": 21,
+   "articles90": 42,
+   "recent20": 12,
+   "press": 26,
    "firstArticleAt": "2026-11-30T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이용철 법무장관 첫 출근 \"무리한 지휘권 행사하지 않겠다\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-11-30T01:14:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904884"
+     "title": "이용철 \"공소취소, 법과 원칙 따라 검사가 처리…무리한 지휘 안 해\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-11-30T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215094?sid=102"
     },
     {
-     "title": "[속보]이용철 “공소취소, 檢이 순리 따라 처리할 것”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-11-30T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836407?sid=100"
+     "title": "이용철 법무장관, 출근 첫날부터 '李 공소취소' 여지 열어놔",
+     "press": "pennmike.com",
+     "publishedAt": "2026-11-30T01:20:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133080"
     },
     {
-     "title": "'첫 출근' 이용철 신임 법무 \"공소취소, 순리따라 검사들이 판단...무리...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-11-30T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005611496?sid=102"
+     "title": "[속보] 이용철 법무장관 \"李대통령 공소취소, 검사들이 법·원칙에 따라...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-11-30T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122498?sid=102"
     }
    ]
   },
@@ -176,12 +112,18 @@
     "signal.bz"
    ],
    "articles90": 25,
-   "recent20": 11,
+   "recent20": 8,
    "press": 15,
-   "firstArticleAt": "2026-11-29T23:48:00.000Z",
+   "firstArticleAt": "2026-11-29T23:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금융위, 5대 지주·산은 회장 긴급 소집… 18년 만의 증안펀드 가동 임박",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-11-30T01:18:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401435"
+    },
     {
      "title": "[포토] 금융위, 금융권 긴급회의 참석하는 금융지주회장",
      "press": "view.asiae.co.kr",
@@ -193,12 +135,38 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-11-30T01:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005849501?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 5천피 회복",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-11-30T00:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"증안펀드 기대\" 코스피 5,100선 회복…삼전닉스 3%·7%대↑",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95324"
     },
     {
-     "title": "[포토] 금융위, 금융권 긴급회의 참석하는 이억원 위원장",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-11-30T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005849497?sid=101"
+     "title": "코스피 3%대 급등하며 5,000선 회복...삼성전자·SK하이닉스 강세",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73739"
+    },
+    {
+     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001406817?sid=101"
     }
    ]
   },
@@ -207,62 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 0,
+   "articles90": 15,
+   "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-11-29T23:46:00.000Z",
+   "firstArticleAt": "2026-11-29T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스페인 우파·극우 총선 승리, ‘36년 독재자’ 재평가 계기 될까 [이 사...",
-     "press": "segye.com",
-     "publishedAt": "2026-11-30T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179148?sid=104"
+     "title": "스페인 우파 총선 승리…비트코인에 친암호화폐 정책 훈풍 불까?",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "http://coinreaders.com/274428"
     },
     {
-     "title": "132석 얻고도 연정 없인 집권 못 해…스페인 국민당, 복스 손잡나",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-11-30T00:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087911"
+     "title": "스페인 8년 만에 정권 교체…보수 야당·극우당 과반 달성",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-11-30T01:22:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545381"
     },
     {
-     "title": "스페인 정권교체...유럽 우파 득세에 '우크라이나' 흔들",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-11-30T00:48:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55313"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 5천피 탈환",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-11-30T00:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피 '증안펀드 가동 기대감'에 장중 3%대 상승 5080선, 코스닥도 2%대...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-11-30T01:04:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453213"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001406817?sid=101"
-    },
-    {
-     "title": "'5000피' 탈환하며 출발한 코스피 [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000556642?sid=101"
+     "title": "스페인 극우 복스, 연정 참여 예약…유럽 '방화벽' 흔들리나",
+     "press": "news1.kr",
+     "publishedAt": "2026-11-30T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009316975?sid=104"
     }
    ]
   },
@@ -272,7 +208,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-11-30T00:16:00.000Z",
    "exclusive": false,
@@ -305,7 +241,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-11-30T00:00:00.000Z",
    "exclusive": false,
@@ -336,10 +272,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-11-29T23:54:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-11-29T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -364,23 +300,17 @@
    ]
   },
   {
-   "keyword": "DL그룹 회장 사과하라",
+   "keyword": "직장갑질119, DL그룹 사과 촉구",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
    "firstArticleAt": "2026-11-29T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "직장갑질119, '한밤 호출' DL그룹 회장에 \"명백한 직장 내 괴롭힘\"",
-     "press": "safetynews.co.kr",
-     "publishedAt": "2026-11-30T00:56:00.000Z",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251854"
-    },
     {
      "title": "직원 수백 명을 불러낸 밤…DL그룹이 잃은 것 [시장 엿보기]",
      "press": "biz.sbs.co.kr",
@@ -392,15 +322,21 @@
      "press": "rightknow.co.kr",
      "publishedAt": "2026-11-30T00:22:00.000Z",
      "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35496"
+    },
+    {
+     "title": "직장갑질119 “전 직원 심야 호출은 직장 내 괴롭힘”…DL그룹 회장 사과...",
+     "press": "segye.com",
+     "publishedAt": "2026-11-29T23:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179138?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 987,
-  "avgLeadMin": 768,
+  "flagged": 2037,
+  "matched": 985,
+  "avgLeadMin": 761,
   "recent": [
    {
     "keyword": "박준영 변호사",
