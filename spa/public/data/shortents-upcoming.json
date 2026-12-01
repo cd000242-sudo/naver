@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T17:49:19.087Z",
+ "builtAt": "2026-12-01T17:59:22.574Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-01T16:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"젠슨 황 해명, 진실 같아…내 개입이 시장붕괴 막아\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T17:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357393?sid=104"
+    },
     {
      "title": "젠슨 황, 美의회 출석…\"앨리스 황, 스파이라고 믿지 않아\"",
      "press": "news.tvchosun.com",
@@ -33,12 +39,6 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-01T17:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062279?sid=105"
-    },
-    {
-     "title": "젠슨 황 \"中 간첩이라 생각 안 해\"…美 의회서 비공개 증언",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-01T16:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094120?sid=101"
     }
    ]
   }
