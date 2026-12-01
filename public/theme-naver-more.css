@@ -1,0 +1,90 @@
+/* ============================================================================
+   theme-naver-more.css — three more screens (2026-12-01, owner: "테마는 몇 개 더 추가해서 드롭다운 형식으로").
+   Linked LAST in public/index.html. Picked from the header dropdown (#theme-mode-select), remembered in
+   localStorage "nv-theme"; the <head> script applies it before first paint.
+     크림   html[data-theme="cream"]  warm paper, light
+     그레이 html[data-theme="gray"]   calm mid-brightness gray, light
+     네이비 html[data-theme="dark"][data-theme-variant="navy"]  deep navy, dark
+   Navy rides on the dark screen (data-theme="dark") so every dark repaint rule of theme-naver-dark.css (inline white
+   panels, toast, scrims, tinted captions) applies unchanged; only the colour tokens below differ.
+   Same token set as theme-naver-tint.css; body text ≥ 7:1, smaller text ≥ 4.5:1, white on the action fill ≥ 4.5:1
+   (themeMore1201.test.ts).
+   ========================================================================== */
+
+/* 1. Cream (warm paper) */
+:root[data-theme="cream"] {
+  color-scheme: light;
+  --nv-green: #2FA866; --nv-green-hover: #28925A;
+  --nv-fill: #00873C; --nv-fill-hover: #00702F;
+  --nv-green-text: #006E32;
+  --nv-green-soft: #E3F1E2; --nv-green-line: #B9DCBF;
+  --nv-ink: #2A2620; --nv-ink-2: #4A4338; --nv-ink-3: #5B5347; --nv-ink-4: #655C50;
+  --nv-page: #F3EEE3; --nv-card: #FBF8F1; --nv-sunken: #F6F1E7;
+  --nv-line: #D3CABA; --nv-line-strong: #CBC1AF; --nv-line-soft: #E7E0D2; --nv-line-hover: #ADA28E;
+  --nv-select-bg: #EFE9FA; --nv-select-border: #7B61FF; --nv-select-ink: #3F2D9E; --nv-select-tag-bg: #E0D7F7;
+  --nv-hover-bg: #EEE7DA;
+  --nv-red-line: #EBC4BB; --nv-amber-line: #E8D2A6; --nv-scrim: rgba(42, 38, 32, 0.42); --nv-scrim-light: rgba(243, 238, 227, 0.94); --nv-select-line: #CDC1F2;
+  --nv-red: #B42318; --nv-red-soft: #F8E6E0; --nv-amber: #8A4B08; --nv-amber-soft: #F6EBD4;
+  --nv-blue: #1D5CC4; --nv-pink: #A8174F;
+  --nv-log-ink: #006E32;
+  --bg-glass: rgba(251, 248, 241, 0.97); --bg-hover: rgba(0, 135, 60, 0.07); --bg-elev: var(--nv-card);
+  --shadow-sm: 0 1px 2px rgba(42, 38, 32, 0.05); --shadow-md: 0 1px 3px rgba(42, 38, 32, 0.07);
+  --shadow-lg: 0 4px 14px rgba(42, 38, 32, 0.08); --shadow-xl: 0 12px 32px rgba(42, 38, 32, 0.14);
+}
+
+/* 2. Gray (calm, mid brightness) */
+:root[data-theme="gray"] {
+  color-scheme: light;
+  --nv-green: #4A9A6E; --nv-green-hover: #3E8760;
+  --nv-fill: #2D6A4F; --nv-fill-hover: #24563F;
+  --nv-green-text: #0F5A2E;
+  --nv-green-soft: #C3D3C9; --nv-green-line: #9DB8A7;
+  --nv-ink: #15181C; --nv-ink-2: #262A30; --nv-ink-3: #353A41; --nv-ink-4: #3E434A;
+  --nv-page: #CDD1D6; --nv-card: #DADDE1; --nv-sunken: #D3D6DB;
+  --nv-line: #A9AFB6; --nv-line-strong: #9EA4AC; --nv-line-soft: #C2C6CC; --nv-line-hover: #80878F;
+  --nv-select-bg: #D6D3E6; --nv-select-border: #6B55D9; --nv-select-ink: #33257F; --nv-select-tag-bg: #C9C3E3;
+  --nv-hover-bg: #C4C8CE;
+  --nv-red-line: #D9B0AA; --nv-amber-line: #D6C092; --nv-scrim: rgba(20, 22, 26, 0.45); --nv-scrim-light: rgba(205, 209, 214, 0.94); --nv-select-line: #B2AADB;
+  --nv-red: #9A1C14; --nv-red-soft: #E7D3CF; --nv-amber: #6E3B05; --nv-amber-soft: #E2D9C3;
+  --nv-blue: #1A4690; --nv-pink: #8A1242;
+  --nv-log-ink: #0F5A2E;
+  --bg-glass: rgba(218, 221, 225, 0.97); --bg-hover: rgba(45, 106, 79, 0.10); --bg-elev: var(--nv-card);
+  --shadow-sm: 0 1px 2px rgba(21, 24, 28, 0.07); --shadow-md: 0 1px 3px rgba(21, 24, 28, 0.09);
+  --shadow-lg: 0 4px 14px rgba(21, 24, 28, 0.11); --shadow-xl: 0 12px 32px rgba(21, 24, 28, 0.18);
+}
+
+/* 3. Navy (deep, dark) */
+:root[data-theme="dark"][data-theme-variant="navy"] {
+  color-scheme: dark;
+  --nv-green: #03C75A; --nv-green-hover: #19D46B;
+  --nv-fill: #00873C; --nv-fill-hover: #00702F;
+  --nv-green-text: #3DDC84;
+  --nv-green-soft: #10302A; --nv-green-line: #1F5A44;
+  --nv-ink: #EEF2F8; --nv-ink-2: #CED6E4; --nv-ink-3: #A9B4C7; --nv-ink-4: #93A0B6;
+  --nv-page: #0E1626; --nv-card: #17223A; --nv-sunken: #121C30;
+  --nv-line: #34425E; --nv-line-strong: #3F4D6B; --nv-line-soft: #24304A; --nv-line-hover: #5A6A8A;
+  --nv-select-bg: #241F4A; --nv-select-border: #9B87FF; --nv-select-ink: #D4CBFF; --nv-select-tag-bg: #352E6E;
+  --nv-hover-bg: #22304C;
+  --nv-red-line: #6B2A35; --nv-amber-line: #6B4A1A; --nv-scrim: rgba(4, 8, 18, 0.62); --nv-scrim-light: rgba(14, 22, 38, 0.94); --nv-select-line: #4A3D8F;
+  --nv-red: #F27B7F; --nv-red-soft: #3A1A24; --nv-amber: #E9A23B; --nv-amber-soft: #33280F;
+  --nv-blue: #7DB3FF; --nv-pink: #F472B6;
+  --nv-log-ink: #F4D03F;
+  --bg-glass: rgba(23, 34, 58, 0.97); --bg-hover: rgba(3, 199, 90, 0.10); --bg-elev: var(--nv-card);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45); --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 4px 14px rgba(0, 0, 0, 0.55); --shadow-xl: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+/* Dark-sheet literals that read as gray on navy: toast and scrollbar take navy surfaces. */
+:root[data-theme="dark"][data-theme-variant="navy"] .toast, :root[data-theme="dark"][data-theme-variant="navy"] .toast.toast { background: #22304C !important; }
+:root[data-theme="dark"][data-theme-variant="navy"] ::-webkit-scrollbar-thumb { background: #3F4D6B !important; }
+:root[data-theme="dark"][data-theme-variant="navy"] ::selection { background: #1F5A44; color: var(--nv-ink); }
+
+/* 4. Glare fixes for the two light screens: light literals and white inline surfaces (same list as the tint sheet). */
+:root[data-theme="cream"] ::selection { background: #CFE6CF; color: var(--nv-ink); }
+:root[data-theme="gray"] ::selection { background: #A9C2B3; color: var(--nv-ink); }
+:root:is([data-theme="cream"], [data-theme="gray"]) .loading-overlay { background: var(--nv-scrim-light); }
+:root:is([data-theme="cream"], [data-theme="gray"]) :is([style*="background: #fff" i], [style*="background:#fff" i], [style*="background: white" i],
+  [style*="background: rgb(255, 255, 255)"], [style*="background: rgba(255,255,255,0.8"], [style*="background: rgba(255, 255, 255, 0.9"],
+  [style*="background-color: #fff" i], [style*="background-color: white" i], [style*="background: #f3f4f6" i], [style*="background: #f8f9fa" i],
+  [style*="background: #f9fafb" i]) {
+  background: var(--nv-card) !important;
+}

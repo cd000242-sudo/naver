@@ -1,10 +1,12 @@
 // src/renderer/utils/settingsLoginHub.ts
-// "로그인 연결" section at the top of the settings, right under the agent card (2026-12-01 사장님: 로그인 세션을
-// 유지해야 되는 걸 한곳에 모아서 따로 관리). One line each:
+// Saved-login lines (2026-12-01 사장님: 로그인 세션을 유지해야 되는 걸 한곳에 모아서 따로 관리). Same day, second ask
+// ("매일 예약발행 좌측에 로그인 관련으로 해서 버튼 생성"): the lines moved out of the settings into the "로그인 관리"
+// window (modules/loginManageDialog.ts); the settings no longer show them. One line each:
 //   네이버      — summary chip ("3개 중 2개 연결됨", read only) + [계정 관리 열기] (the existing ⚙️ 계정 관리 window)
 //   인스타그램 · 드롭샷 · 젠스파크 · Flow — chip + [로그인 창 열기] + [연결 확인] + [로그아웃] (asks once)
-// Opening the settings only READS (Naver status, Instagram's saved verdict); a browser starts only from a button.
-// The existing login buttons on the image tab stay as they are; this section calls the same IPC.
+// Opening the window only READS (Naver status, Instagram's saved verdict); a browser starts only from a button.
+// The existing login buttons on the image tab stay as they are; these lines call the same IPC.
+// Look lives in public/login-manage.css (theme tokens, readable on every screen).
 // NOTE: inline bundle = single scope. Every top-level identifier here is prefixed loginHub* / LOGIN_HUB_*.
 import {
   loginHubChip, loginHubLogoutQuestion, loginHubNaverSummary, loginHubStateOf,
@@ -21,53 +23,55 @@ const LOGIN_HUB_ROWS: readonly LoginHubRowSpec[] = [
   { site: 'genspark', label: '젠스파크', open: 'openGensparkLogin', check: 'checkGensparkLogin', logout: 'gensparkLogout' },
   { site: 'flow', label: 'Flow', open: 'flowLogin', check: 'checkFlowLogin', logout: 'flowLogout' },
 ];
-const LOGIN_HUB_TONES: Record<LoginHubTone, string> = {
-  ok: 'color:#6ee7b7;background:rgba(16,185,129,0.15);', warn: 'color:#fcd34d;background:rgba(245,158,11,0.18);', unknown: 'color:#cbd5e1;background:rgba(148,163,184,0.18);',
-};
 const LOGIN_HUB_STATUS_TIMEOUT_MS = 5_000;
-/** What this app run last learned per site (kept while the settings are closed and opened again). */
+/** What this app run last learned per site (kept while the window is closed and opened again). */
 const loginHubStates: Partial<Record<LoginHubSite, LoginHubState>> = {};
 const loginHubPainters: Partial<Record<LoginHubSite, () => void>> = {};
 let loginHubNaverChip: HTMLElement | null = null;
 
-function loginHubApi(): LoginHubApi {
+export function loginHubApi(): LoginHubApi {
   return ((window as unknown as { api?: LoginHubApi }).api) ?? {};
 }
 
-function loginHubElement<K extends keyof HTMLElementTagNameMap>(tag: K, css: string, text?: string): HTMLElementTagNameMap[K] {
+function loginHubElement<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text?: string): HTMLElementTagNameMap[K] {
   const element = document.createElement(tag);
-  element.style.cssText = css;
+  if (className) element.className = className;
   if (text !== undefined) element.textContent = text;
   return element;
 }
 
-function loginHubButton(action: string, text: string): HTMLButtonElement {
-  const button = loginHubElement('button', 'padding:0.35rem 0.75rem;border-radius:8px;border:1px solid #60a5fa;background:transparent;color:#60a5fa;font-size:0.85rem;font-weight:600;cursor:pointer;', text);
+export function loginHubButton(action: string, text: string): HTMLButtonElement {
+  const button = loginHubElement('button', 'login-manage-btn', text);
   button.type = 'button';
   button.dataset.action = action;
   return button;
 }
 
-function loginHubPaintChip(chip: HTMLElement, text: string, tone: LoginHubTone): void {
+export function loginHubPaintChip(chip: HTMLElement, text: string, tone: LoginHubTone): void {
   chip.textContent = text;
   chip.dataset.tone = tone;
-  chip.style.cssText = `padding:0.15rem 0.6rem;border-radius:999px;font-size:0.82rem;font-weight:700;${LOGIN_HUB_TONES[tone]}`;
 }
 
-async function loginHubWithTimeout<T>(request: Promise<T>, ms: number): Promise<T | undefined> {
+/** A short result under a line; failures in the warning colour. */
+export function loginHubSay(note: HTMLElement, text: string, failed = false): void {
+  note.textContent = text;
+  note.dataset.failed = String(failed);
+}
+
+export async function loginHubWithTimeout<T>(request: Promise<T>, ms: number): Promise<T | undefined> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   try {
     return await Promise.race([request, new Promise<undefined>((resolve) => { timer = setTimeout(() => resolve(undefined), ms); })]);
   } catch { return undefined; } finally { if (timer) clearTimeout(timer); }
 }
 
-function loginHubLine(label: string): { line: HTMLElement; chip: HTMLElement; tools: HTMLElement; note: HTMLElement } {
-  const line = loginHubElement('div', 'display:flex;flex-direction:column;gap:0.3rem;padding:0.6rem 0.75rem;border:1px solid rgba(148,163,184,0.3);border-radius:10px;');
-  const head = loginHubElement('div', 'display:flex;flex-wrap:wrap;align-items:center;gap:0.45rem 0.6rem;');
-  const name = loginHubElement('strong', 'min-width:5.5rem;font-size:0.95rem;color:var(--text-strong,#f1f5f9);', label);
-  const chip = loginHubElement('span', '');
-  const tools = loginHubElement('div', 'display:flex;flex-wrap:wrap;gap:0.4rem;');
-  const note = loginHubElement('div', 'font-size:0.82rem;line-height:1.5;color:#93c5fd;min-height:0;');
+export function loginHubLine(label: string): { line: HTMLElement; chip: HTMLElement; tools: HTMLElement; note: HTMLElement } {
+  const line = loginHubElement('div', 'login-manage-row');
+  const head = loginHubElement('div', 'login-manage-row-head');
+  const name = loginHubElement('strong', 'login-manage-name', label);
+  const chip = loginHubElement('span', 'login-chip');
+  const tools = loginHubElement('div', 'login-manage-tools');
+  const note = loginHubElement('div', 'login-manage-note');
   note.setAttribute('role', 'status');
   head.append(name, chip, tools);
   line.append(head, note);
@@ -83,7 +87,7 @@ function loginHubSiteRow(spec: LoginHubRowSpec): HTMLElement {
   tools.append(open, check, logout);
   const paint = () => { const { text, tone } = loginHubChip(loginHubStates[spec.site] ?? 'unchecked', spec.site); loginHubPaintChip(chip, text, tone); };
   loginHubPainters[spec.site] = paint;
-  const say = (text: string, failed = false) => { note.textContent = text; note.style.color = failed ? '#fca5a5' : '#93c5fd'; };
+  const say = (text: string, failed = false) => loginHubSay(note, text, failed);
   const setBusy = (busy: boolean) => { open.disabled = check.disabled = logout.disabled = busy; };
 
   const run = async (action: 'open' | 'check') => {
@@ -130,14 +134,9 @@ function loginHubNaverRow(): HTMLElement {
   return line;
 }
 
-/** Builds the section once, right under the agent card; safe to call again. */
-export function setupSettingsLoginHub(): void {
-  const anchor = document.getElementById('settings-agent-overview');
-  if (!anchor || document.getElementById('settings-login-hub')) return;
-  const section = loginHubElement('section', 'margin-bottom:24px;display:flex;flex-direction:column;gap:10px;');
-  section.id = 'settings-login-hub';
-  section.append(loginHubElement('h3', '', '로그인 연결'), loginHubNaverRow(), ...LOGIN_HUB_ROWS.map(loginHubSiteRow));
-  anchor.after(section);
+/** The lines of the "블로그 · 사진" group: Naver first, then the four saved site logins. Build once. */
+export function loginHubBuildRows(): HTMLElement[] {
+  return [loginHubNaverRow(), ...LOGIN_HUB_ROWS.map(loginHubSiteRow)];
 }
 
 async function loginHubRefreshNaver(): Promise<void> {
@@ -164,7 +163,7 @@ async function loginHubRefreshInstagram(): Promise<void> {
   loginHubPainters.instagram?.();
 }
 
-/** Read-only refresh when the settings open: Naver summary and Instagram's saved verdict. No browser starts. */
-export async function refreshSettingsLoginHub(): Promise<void> {
+/** Read-only refresh when the window opens: Naver summary and Instagram's saved verdict. No browser starts. */
+export async function refreshLoginHubRows(): Promise<void> {
   await Promise.all([loginHubRefreshNaver().catch(() => undefined), loginHubRefreshInstagram().catch(() => undefined)]);
 }

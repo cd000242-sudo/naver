@@ -39,11 +39,12 @@ describe('theme-naver link order', () => {
 
   // 2026-11-03: the optional dark sheet (scoped to html[data-theme="dark"]) follows them (themeDarkMode1103.test.ts).
   it('theme-naver.css, theme-naver-components.css, theme-naver-transitional.css, then theme-naver-dark.css are the last four stylesheets', () => {
-    expect(local.slice(-5)).toEqual(['theme-naver.css', 'theme-naver-components.css', 'theme-naver-transitional.css', 'theme-naver-dark.css', 'theme-naver-tint.css']);
+    // 2026-12-01: + theme-naver-more.css (cream · gray · navy, themeMore1201.test.ts).
+    expect(local.slice(-6)).toEqual(['theme-naver.css', 'theme-naver-components.css', 'theme-naver-transitional.css', 'theme-naver-dark.css', 'theme-naver-tint.css', 'theme-naver-more.css']);
   });
 
   it('every older sheet is linked before the theme', () => {
-    for (const older of ['styles.css', 'floating-buttons.css', 'thumbnail-studio.css', 'daily-publishing.css']) {
+    for (const older of ['styles.css', 'floating-buttons.css', 'thumbnail-studio.css', 'daily-publishing.css', 'login-manage.css']) {
       expect(local.indexOf(older)).toBeGreaterThanOrEqual(0);
       expect(local.indexOf(older)).toBeLessThan(local.indexOf('theme-naver.css'));
     }
@@ -54,7 +55,7 @@ describe('theme-naver link order', () => {
     expect(head).toContain('href="theme-naver.css"');
     expect(head).toContain('href="theme-naver-components.css"');
     expect(head).toContain('href="theme-naver-transitional.css"');
-    expect(html.match(/theme-naver/g)).toHaveLength(5); // + theme-naver-tint.css (2026-11-04)
+    expect(html.match(/theme-naver/g)).toHaveLength(6); // + theme-naver-tint.css (2026-11-04), theme-naver-more.css (2026-12-01)
   });
 });
 

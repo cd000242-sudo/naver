@@ -1,5 +1,6 @@
 /** Settings-only presentation. Existing inputs, listeners and save handlers stay intact. */
 import { setupSettingsAgentAccounts, refreshSettingsAgentAccounts } from './settingsAgentAccounts.js';
+import { settingsAgentFoldWrap } from './settingsAgentFold.js';
 
 type SettingsAgentProvider = 'codex' | 'claude' | 'gemini';
 interface SettingsAgentUsage {
@@ -149,7 +150,9 @@ export function setupSettingsAgentOverview(): void {
       node = next;
     }
     setupSettingsAgentAccounts(target.provider, group);
-    settingsAgentAddUsage(target.provider, group); panel.append(group);
+    settingsAgentAddUsage(target.provider, group);
+    // 2026-12-01: each agent folds on its own; the card label stays as the folded line.
+    panel.append(settingsAgentFoldWrap(target.provider, card as HTMLElement, group));
   }
   // A switch changes which account the usage numbers describe.
   window.addEventListener('agent-account-changed', (event) => {

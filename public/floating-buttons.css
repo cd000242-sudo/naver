@@ -176,6 +176,8 @@ body.right-tools-collapsed #ai-assistant-btn {
 /* 접기 토글의 폭을 고정해 "도구 접기 ›" / "도구 펼치기 ‹" 로 글자가 바뀌어도 왼쪽 버튼 위치가 흔들리지 않게 한다. */
 :root {
   --right-toggle-width: 6.5rem;
+  /* [2026-12-01] [매일 예약발행] 폭도 고정해 그 왼쪽의 [로그인 관리] 자리가 정해지게 한다. */
+  --daily-button-width: 7.5rem;
 }
 
 #right-toolbar-toggle {
@@ -210,6 +212,7 @@ body.right-tools-collapsed #ai-assistant-btn {
   right: calc(16px + var(--right-toggle-width) + 8px);
   z-index: 999;
   box-sizing: border-box;
+  width: var(--daily-button-width);
   height: 28px;
   padding: 0 14px;
   border: none;
@@ -228,6 +231,35 @@ body.right-tools-collapsed #ai-assistant-btn {
 }
 
 #open-daily-publishing:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* [2026-12-01] 로그인 관리 — [매일 예약발행] 바로 왼쪽, 같은 줄 · 같은 모양(테마 채움 초록). */
+#open-login-manage {
+  position: fixed;
+  top: 56px;
+  right: calc(16px + var(--right-toggle-width) + 8px + var(--daily-button-width) + 8px);
+  z-index: 999;
+  box-sizing: border-box;
+  height: 28px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 999px;
+  background: var(--nv-fill, #00873C);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#open-login-manage:hover {
+  background: var(--nv-fill-hover, #00702F);
+}
+
+#open-login-manage:focus-visible {
   outline: 2px solid #fff;
   outline-offset: 2px;
 }

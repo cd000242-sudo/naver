@@ -268,8 +268,11 @@ try {
     'appEventsHandler.js',
     // [2026-11-24] 계정 목록 — settingsAgentOverview 가 import 하므로 먼저 로드. settingsAgentAcct 접두사로 유일.
     'settingsAgentAccounts.js',
+    // [2026-12-01] One login word per agent + per-agent folds - settingsAgentOverview / settingsModal import them (agentLoginState* · settingsAgentFold* prefixes).
+    'agentLoginState.js',
+    'settingsAgentFold.js',
     'settingsAgentOverview.js',
-    // [2026-12-01] "로그인 연결" section - imported by settingsModal, so loaded before it (View first). Prefix loginHub* keeps names unique.
+    // [2026-12-01] Saved-login lines of the 로그인 관리 window (modules/loginManageDialog imports them; View first). Prefix loginHub* keeps names unique.
     'settingsLoginHubView.js',
     'settingsLoginHub.js',
     'settingsModal.js',
@@ -657,6 +660,9 @@ try {
     'blogProfileForm.js',  // [2026-10-21] 🧭 블로그 설정 폼 (accountManageWindow 가 import — 먼저 로드)
     'accountManageWindow.js',  // [2026-10-09] ⚙️ 계정 관리 창 (accountPauseModal 의 [풀기] 패널을 쓰므로 그 뒤에 로드)
     'dailyPublishingPanel.js',
+    // [2026-12-01] 로그인 관리 window - after agentConnectFlow (agent [로그인]) and the utils above. Prefixes loginManageAgent* / loginManage*.
+    'loginManageAgents.js',
+    'loginManageDialog.js',
     'continuousPublishModeHelpers.js',  // ✅ 연속발행 publishMode 해석 헬퍼 (continuousPublishing보다 먼저 로드)
     'continuousPublishing.js',
     'thumbnailStudioCore.js',

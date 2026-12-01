@@ -50,6 +50,7 @@ import { initArticleTableComposer } from './modules/articleTableComposer.js';
 import { initContentPolicyDashboard } from './modules/contentPolicyDashboard.js';
 import { initRevenueOperationsDashboard } from './modules/revenueOperationsDashboard.js';
 import { initDailyPublishingPanel } from './modules/dailyPublishingPanel.js';
+import { initLoginManageDialog } from './modules/loginManageDialog.js';
 import { undoLastImageChange } from './modules/undoImageChange.js';
 import { collectFormData } from './modules/formAndAutomation.js';
 import { resolveFirstHeadingTitleForThumbnail, initThumbnailGenerator, updateThumbnailPreview } from './modules/thumbnailPreview.js';
@@ -1018,6 +1019,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContentPolicyDashboard();
   initRevenueOperationsDashboard();
   initDailyPublishingPanel();
+  initLoginManageDialog();
 
   // ✅ [2026-01-25] 환경설정 저장 버튼 이벤트 리스너 (CSP 우회)
   const saveBtn = document.getElementById('save-settings-btn');

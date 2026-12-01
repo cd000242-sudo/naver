@@ -42,16 +42,19 @@ describe('dark sheet wiring', () => {
   const head = html.slice(html.indexOf('<head>'), html.indexOf('</head>'));
   const sheets = [...html.matchAll(/<link\s+rel="stylesheet"\s+href="([^"]+)"/g)].map((m) => m[1]).filter((h) => !/^https?:/.test(h));
 
-  // 2026-11-04: the eye-comfort tint sheet follows it (themeTint1104.test.ts).
-  it('comes right before the tint sheet at the end, linked from <head>', () => {
-    expect(sheets.slice(-2)).toEqual(['theme-naver-dark.css', 'theme-naver-tint.css']);
+  // 2026-11-04: the eye-comfort tint sheet follows it (themeTint1104.test.ts); 2026-12-01: then cream · gray · navy.
+  it('comes right before the tint and 2026-12-01 sheets at the end, linked from <head>', () => {
+    expect(sheets.slice(-3)).toEqual(['theme-naver-dark.css', 'theme-naver-tint.css', 'theme-naver-more.css']);
     expect(head).toContain('href="theme-naver-dark.css"');
   });
 
   it('a <head> script applies the saved choice before the body paints, and tolerates blocked storage', () => {
     const script = head.slice(head.indexOf('href="theme-naver-dark.css"'));
-    // 2026-11-04: dark is the default; only a stored 'light' leaves the attribute off; green/blue restore; blocked storage = dark.
-    expect(script).toContain("var nvTheme = localStorage.getItem('nv-theme'); if (nvTheme !== 'light') document.documentElement.setAttribute('data-theme', nvTheme === 'green' || nvTheme === 'blue' ? nvTheme : 'dark'); } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }");
+    // 2026-12-01: light is the default (owner: "기본 테마를 라이트로"); a stored 'dark' stays dark; blocked storage = light.
+    // The full mapping runs in themeMore1201.test.ts.
+    expect(script).toContain("<script>try { var nvTheme = localStorage.getItem('nv-theme')");
+    expect(script).toContain("['cream', 'gray', 'green', 'blue', 'dark'].indexOf(nvTheme) >= 0) nvRoot.setAttribute('data-theme', nvTheme);");
+    expect(script).toContain('} catch (e) { /* storage blocked: light */ }');
   });
 });
 
@@ -133,8 +136,9 @@ describe('log text color', () => {
   });
 });
 
+// 2026-12-01: the switch is one dropdown (themeMore1201.test.ts). Kept here: its place and the dark round trip.
 describe('top-left switch', () => {
-  const markupStart = html.indexOf('<div id="theme-mode-switch"');
+  const markupStart = html.indexOf('<label id="theme-mode-switch"');
   const markup = html.slice(markupStart, html.indexOf('</script>', markupStart) + '</script>'.length);
 
   beforeEach(() => {
@@ -146,8 +150,9 @@ describe('top-left switch', () => {
     document.body.innerHTML = markup.slice(0, markup.indexOf('<script>'));
     const code = markup.slice(markup.indexOf('<script>') + 8, markup.lastIndexOf('</script>'));
     new Function(code)();
-    return document.getElementById('theme-mode-switch')!;
+    return document.getElementById('theme-mode-select') as HTMLSelectElement;
   };
+  const pick = (select: HTMLSelectElement, value: string) => { select.value = value; select.dispatchEvent(new Event('change')); };
 
   it('sits right after the app title in the header', () => {
     const header = html.slice(html.indexOf('<header class="app-header">'), html.indexOf('<div id="left-status-badges"'));
@@ -155,29 +160,19 @@ describe('top-left switch', () => {
     expect(header.indexOf('id="theme-mode-switch"')).toBeGreaterThan(header.indexOf('</h1>'));
   });
 
-  it('switches to dark, remembers it, and switches back', () => {
-    const box = mount();
-    const lightBtn = box.querySelector<HTMLButtonElement>('[data-theme-choice="light"]')!;
-    const darkBtn = box.querySelector<HTMLButtonElement>('[data-theme-choice="dark"]')!;
-    expect(lightBtn.textContent).toContain('라이트');
-    expect(darkBtn.textContent).toContain('다크');
-    expect(lightBtn.getAttribute('aria-pressed')).toBe('true');
-
-    darkBtn.click();
+  it('switches to dark, remembers it, and switches back to light', () => {
+    const select = mount();
+    expect(select.value).toBe('light');
+    pick(select, 'dark');
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
     expect(localStorage.getItem('nv-theme')).toBe('dark');
-    expect(darkBtn.getAttribute('aria-pressed')).toBe('true');
-    expect(lightBtn.getAttribute('aria-pressed')).toBe('false');
-
-    lightBtn.click();
+    pick(select, 'light');
     expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
     expect(localStorage.getItem('nv-theme')).toBe('light');
-    expect(lightBtn.getAttribute('aria-pressed')).toBe('true');
   });
 
-  it('shows the saved dark choice as pressed when the page opens dark', () => {
+  it('shows the saved dark choice when the page opens dark', () => {
     document.documentElement.setAttribute('data-theme', 'dark');
-    const box = mount();
-    expect(box.querySelector('[data-theme-choice="dark"]')!.getAttribute('aria-pressed')).toBe('true');
+    expect(mount().value).toBe('dark');
   });
 });

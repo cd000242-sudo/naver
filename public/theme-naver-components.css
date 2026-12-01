@@ -140,9 +140,11 @@ html .nv-viewer-img { max-width: 94vw; max-height: 86vh; object-fit: contain; bo
 html .nv-tile--done { background: var(--nv-green-soft); border-color: var(--nv-fill); }
 html .nv-badge-index--lead { background: var(--nv-select-ink); border-color: var(--nv-select-ink); color: var(--text-white); }
 html .nv-tile__label { position: absolute; bottom: 0; left: 0; right: 0; padding: 5px 4px; overflow: hidden; background: var(--nv-card); color: var(--nv-ink); border-top: 1px solid var(--nv-line); font-size: 8px; font-weight: 700; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
-/* Light / dark switch next to the title (index.html #theme-mode-switch). Chosen = green fill like a chosen tab. */
+/* Screen dropdown next to the title (index.html #theme-mode-switch, 2026-12-01: seven screens in one <select>). */
 html .app-title { display: inline-block; vertical-align: middle; margin-right: 14px; }
-html .nv-theme-switch { display: inline-flex; vertical-align: middle; gap: 2px; padding: 3px; margin-bottom: var(--spacing-md, 12px); background: var(--nv-sunken); border: 1px solid var(--nv-line-strong); border-radius: 999px; }
-html .nv-theme-switch button { padding: 5px 14px; background: transparent; color: var(--nv-ink-3); border: none; border-radius: 999px; font-size: 0.82rem; font-weight: 700; cursor: pointer; box-shadow: none; }
-html .nv-theme-switch button[aria-pressed="true"] { background: var(--nv-fill); color: var(--text-white); }
-html .nv-theme-switch button:not([aria-pressed="true"]):hover { background: var(--nv-hover-bg); color: var(--nv-ink); }
+html .nv-theme-switch { display: inline-flex; align-items: center; vertical-align: middle; gap: 8px; padding: 3px 4px 3px 14px; margin-bottom: var(--spacing-md, 12px); background: var(--nv-sunken); border: 1px solid var(--nv-line-strong); border-radius: 999px; cursor: pointer; }
+html .nv-theme-switch__label { color: var(--nv-ink-2); font-size: 0.82rem; font-weight: 700; white-space: nowrap; }
+html .nv-theme-switch select { min-width: 8.5rem; height: 30px; padding: 0 30px 0 12px; background-color: var(--nv-card); color: var(--nv-ink); border: 1px solid var(--nv-line-strong); border-radius: 999px; font-size: 0.85rem; font-weight: 700; cursor: pointer; box-shadow: none; }
+html .nv-theme-switch select:hover { border-color: var(--nv-line-hover); }
+html .nv-theme-switch select:focus-visible { outline: 2px solid var(--nv-fill); outline-offset: 2px; }
+html .nv-theme-switch option { background: var(--nv-card); color: var(--nv-ink); }

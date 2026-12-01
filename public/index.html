@@ -17,19 +17,27 @@
     <link rel="stylesheet" href="floating-buttons.css">
     <link rel="stylesheet" href="thumbnail-studio.css">
     <link rel="stylesheet" href="daily-publishing.css">
+    <!-- [2026-12-01] "로그인 관리" window + folded agent cards in the settings (theme tokens only). -->
+    <link rel="stylesheet" href="login-manage.css">
     <!-- [2026-11-03] White page + NAVER green. Keep these LAST: they override the sheets above. -->
     <link rel="stylesheet" href="theme-naver.css">
     <link rel="stylesheet" href="theme-naver-components.css">
     <link rel="stylesheet" href="theme-naver-transitional.css">
     <!-- [2026-11-03] Optional dark mode: tokens scoped to html[data-theme="dark"]; applied before first paint. -->
     <link rel="stylesheet" href="theme-naver-dark.css">
-    <!-- [2026-11-04] Eye-comfort screens: soft green / soft blue (html[data-theme="green"|"blue"]). Dark is the default screen. -->
+    <!-- [2026-11-04] Eye-comfort screens: soft green / soft blue (html[data-theme="green"|"blue"]). -->
     <link rel="stylesheet" href="theme-naver-tint.css">
-    <script>try { var nvTheme = localStorage.getItem('nv-theme'); if (nvTheme !== 'light') document.documentElement.setAttribute('data-theme', nvTheme === 'green' || nvTheme === 'blue' ? nvTheme : 'dark'); } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }</script>
+    <!-- [2026-12-01] Cream / gray / navy. Light is the default screen (nothing stored, unknown value, storage blocked). -->
+    <link rel="stylesheet" href="theme-naver-more.css">
+    <script>try { var nvTheme = localStorage.getItem('nv-theme'), nvRoot = document.documentElement; if (nvTheme === 'navy') { nvRoot.setAttribute('data-theme', 'dark'); nvRoot.setAttribute('data-theme-variant', 'navy'); } else if (['cream', 'gray', 'green', 'blue', 'dark'].indexOf(nvTheme) >= 0) nvRoot.setAttribute('data-theme', nvTheme); } catch (e) { /* storage blocked: light */ }</script>
 </head>
 
 <body>
     <dialog id="daily-publishing-dialog" aria-label="매일 예약발행"></dialog>
+    <!-- [2026-12-01] 로그인 관리 창 (src/renderer/modules/loginManageDialog.ts). -->
+    <dialog id="login-manage-dialog" aria-label="로그인 관리"></dialog>
+    <!-- [2026-12-01] [매일 예약발행] 바로 왼쪽, 같은 모양(floating-buttons.css). -->
+    <button type="button" id="open-login-manage">로그인 관리</button>
     <!-- [2026-11-03] 오른쪽 위 "도구 접기" 토글 바로 왼쪽(floating-buttons.css). 헤더의 필터 안에서는 fixed 가 화면이 아니라 헤더에 붙어서 body 바로 아래에 둔다. -->
     <button type="button" id="open-daily-publishing">매일 예약발행</button>
     <div class="app-container">
@@ -37,36 +45,44 @@
         <header class="app-header">
             <h1 class="app-title">Better Life naver <span id="app-version-badge"
                     style="font-size: 0.6em; opacity: 0.6; font-weight: 400; vertical-align: middle;">v...</span></h1>
-            <!-- [2026-11-03] Screen switch, top-left next to the title. 2026-11-04: 다크(default) / 라이트 / 초록 / 파랑 — the soft green and
-                 soft blue screens are for readers whose eyes tire on white. Remembered per PC (localStorage "nv-theme"). -->
-            <div id="theme-mode-switch" class="nv-theme-switch" role="group" aria-label="화면 색 선택">
-                <button type="button" data-theme-choice="dark" aria-pressed="true">🌙 다크</button>
-                <button type="button" data-theme-choice="light" aria-pressed="false">☀️ 라이트</button>
-                <button type="button" data-theme-choice="green" aria-pressed="false">🌿 초록</button>
-                <button type="button" data-theme-choice="blue" aria-pressed="false">💧 파랑</button>
-            </div>
+            <!-- [2026-11-03] Screen switch, top-left next to the title. 2026-12-01: one dropdown, seven screens from bright to dark
+                 (라이트 default · 크림 · 그레이 · 초록 · 파랑 · 다크 · 네이비). Navy = data-theme="dark" + data-theme-variant="navy".
+                 Remembered per PC (localStorage "nv-theme"); the <head> script applies it before first paint. -->
+            <label id="theme-mode-switch" class="nv-theme-switch">
+                <span class="nv-theme-switch__label">화면 색</span>
+                <select id="theme-mode-select" aria-label="화면 색 선택">
+                    <option value="light">☀️ 라이트</option>
+                    <option value="cream">📜 크림</option>
+                    <option value="gray">☁️ 그레이</option>
+                    <option value="green">🌿 초록</option>
+                    <option value="blue">💧 파랑</option>
+                    <option value="dark">🌙 다크</option>
+                    <option value="navy">🌌 네이비</option>
+                </select>
+            </label>
             <script>
                 (function () {
-                    var root = document.documentElement, box = document.getElementById('theme-mode-switch');
-                    if (!box) return;
-                    var CHOICES = ['dark', 'light', 'green', 'blue'];
-                    function current() { var t = root.getAttribute('data-theme'); return CHOICES.indexOf(t) >= 0 ? t : 'light'; }
-                    function paint() {
-                        var now = current();
-                        box.querySelectorAll('[data-theme-choice]').forEach(function (b) {
-                            b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-choice') === now));
-                        });
+                    var root = document.documentElement, select = document.getElementById('theme-mode-select');
+                    if (!select) return;
+                    var CHOICES = ['light', 'cream', 'gray', 'green', 'blue', 'dark', 'navy'];
+                    function current() {
+                        if (root.getAttribute('data-theme-variant') === 'navy') return 'navy';
+                        var t = root.getAttribute('data-theme');
+                        return CHOICES.indexOf(t) >= 0 ? t : 'light';
                     }
-                    box.addEventListener('click', function (event) {
-                        var b = event.target.closest('[data-theme-choice]');
-                        if (!b) return;
-                        var choice = b.getAttribute('data-theme-choice');
-                        if (CHOICES.indexOf(choice) < 0) choice = 'dark';
-                        if (choice === 'light') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', choice);
+                    function apply(choice) {
+                        root.removeAttribute('data-theme-variant');
+                        if (choice === 'light') root.removeAttribute('data-theme');
+                        else if (choice === 'navy') { root.setAttribute('data-theme', 'dark'); root.setAttribute('data-theme-variant', 'navy'); }
+                        else root.setAttribute('data-theme', choice);
+                    }
+                    select.addEventListener('change', function () {
+                        var choice = CHOICES.indexOf(select.value) >= 0 ? select.value : 'light';
+                        apply(choice);
                         try { localStorage.setItem('nv-theme', choice); } catch (e) { /* storage blocked: this session only */ }
-                        paint();
+                        select.value = choice;
                     });
-                    paint();
+                    select.value = current();
                 })();
             </script>
 

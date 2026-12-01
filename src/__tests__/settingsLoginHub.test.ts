@@ -1,56 +1,58 @@
 // @vitest-environment happy-dom
 /**
- * "로그인 연결" section: sits right under the agent card, opening only reads (no login/check call), each button calls the
- * existing IPC, [로그아웃] asks once and does nothing on "cancel", and the Naver line counts connected accounts.
+ * Saved-login lines (네이버 · 인스타그램 · 드롭샷 · 젠스파크 · Flow). 2026-12-01: they moved from the settings into the
+ * "로그인 관리" window (loginManageDialog.test.ts covers the window). Here, the lines themselves: refreshing only reads
+ * (no login/check call), each button calls the existing IPC, [로그아웃] asks once and does nothing on "cancel", and the
+ * Naver line counts connected accounts.
  */
-import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { setupSettingsAgentOverview } from '../renderer/utils/settingsAgentOverview';
-import { refreshSettingsLoginHub, setupSettingsLoginHub } from '../renderer/utils/settingsLoginHub';
+import { loginHubBuildRows, refreshLoginHubRows } from '../renderer/utils/settingsLoginHub';
 
-const fixture = readFileSync('public/index.html', 'utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '').replace(/<link\b[^>]*>/gi, '');
 const flush = () => new Promise((resolve) => setTimeout(resolve, 0));
 
 function mount(api: Record<string, unknown>) {
-  document.documentElement.innerHTML = fixture;
-  (window as any).api = { agentUsage: vi.fn().mockResolvedValue({ success: true, usage: { callsInWindow: 0 } }), ...api };
-  setupSettingsAgentOverview();
-  setupSettingsLoginHub();
-  setupSettingsLoginHub();
+  (window as any).api = api;
+  const host = document.createElement('div');
+  host.id = 'hub-host';
+  host.append(...loginHubBuildRows());
+  document.body.replaceChildren(host);
 }
-const row = (site: string) => document.querySelector<HTMLElement>(`#settings-login-hub [data-site="${site}"]`)!;
-const chipOf = (site: string) => row(site).querySelector('span')!.textContent;
+const row = (site: string) => document.querySelector<HTMLElement>(`#hub-host [data-site="${site}"]`)!;
+const chipOf = (site: string) => row(site).querySelector('.login-chip')!.textContent;
 const click = (site: string, action: string) => row(site).querySelector<HTMLButtonElement>(`button[data-action="${action}"]`)!.click();
 
 afterEach(() => { document.body.innerHTML = ''; vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 
-describe('settings login hub', () => {
-  it('is one section right under the agent card with five short lines', () => {
+describe('saved-login lines', () => {
+  it('five short lines: Naver with the account manager, four sites with three buttons', () => {
     mount({});
-    const hub = document.getElementById('settings-login-hub')!;
-    expect(document.querySelectorAll('#settings-login-hub')).toHaveLength(1);
-    expect(document.getElementById('settings-agent-overview')!.nextElementSibling).toBe(hub);
-    expect(hub.querySelector('h3')!.textContent).toBe('로그인 연결');
-    expect([...hub.querySelectorAll<HTMLElement>('[data-site]')].map((el) => el.dataset.site)).toEqual(['naver', 'instagram', 'dropshot', 'genspark', 'flow']);
+    expect([...document.querySelectorAll<HTMLElement>('#hub-host [data-site]')].map((el) => el.dataset.site)).toEqual(['naver', 'instagram', 'dropshot', 'genspark', 'flow']);
     for (const site of ['instagram', 'dropshot', 'genspark', 'flow']) {
       expect([...row(site).querySelectorAll('button')].map((b) => b.textContent)).toEqual(['로그인 창 열기', '연결 확인', '로그아웃']);
     }
     expect(row('naver').querySelector('button')!.textContent).toBe('계정 관리 열기');
   });
 
-  it('reads only when opened: Naver summary and Instagram\'s saved verdict, no login or check', async () => {
+  it('no dark-only inline colours: the look comes from the theme tokens (readable on every screen)', () => {
+    mount({});
+    for (const element of document.querySelectorAll<HTMLElement>('#hub-host *')) expect(element.getAttribute('style'), element.className).toBeNull();
+  });
+
+  it('reads only when refreshed: Naver summary and Instagram\'s saved verdict, no login or check', async () => {
     const api = {
       getAllBlogAccounts: vi.fn().mockResolvedValue({ success: true, accounts: [{ id: 'a' }, { id: 'b' }, { id: 'c' }] }),
       accountSafety: vi.fn(async (id: string) => ({ success: true, state: { connection: id === 'c' ? { state: 'login-required' } : { state: 'connected' } } })),
       instagramStatus: vi.fn().mockResolvedValue({ state: 'connected', busy: false }),
-      instagramCheck: vi.fn(), checkDropshotLogin: vi.fn(), checkGensparkLogin: vi.fn(), checkFlowLogin: vi.fn(),
+      instagramCheck: vi.fn(), instagramOpenLogin: vi.fn(), checkDropshotLogin: vi.fn(), dropshotLogin: vi.fn(),
+      checkGensparkLogin: vi.fn(), openGensparkLogin: vi.fn(), checkFlowLogin: vi.fn(), flowLogin: vi.fn(),
     };
     mount(api);
-    await refreshSettingsLoginHub();
+    await refreshLoginHubRows();
     expect(chipOf('naver')).toBe('3개 중 2개 연결됨');
     expect(chipOf('instagram')).toBe('연결됨');
     expect(chipOf('dropshot')).toBe('확인 전 — [로그인 창 열기]를 눌러 주세요');
-    for (const fn of [api.instagramCheck, api.checkDropshotLogin, api.checkGensparkLogin, api.checkFlowLogin]) expect(fn).not.toHaveBeenCalled();
+    for (const fn of [api.instagramCheck, api.instagramOpenLogin, api.checkDropshotLogin, api.dropshotLogin, api.checkGensparkLogin,
+      api.openGensparkLogin, api.checkFlowLogin, api.flowLogin]) expect(fn).not.toHaveBeenCalled();
   });
 
   it('calls the existing IPC from the buttons and shows the answer', async () => {
@@ -65,7 +67,9 @@ describe('settings login hub', () => {
     expect(api.checkGensparkLogin).toHaveBeenCalledOnce();
     expect(api.flowLogin).toHaveBeenCalledOnce();
     expect(chipOf('genspark')).toBe('로그인 필요');
+    expect(row('genspark').querySelector<HTMLElement>('.login-manage-note')!.dataset.failed).toBe('true');
     expect(chipOf('flow')).toBe('연결됨');
+    expect(row('flow').querySelector<HTMLElement>('.login-manage-note')!.dataset.failed).toBe('false');
   });
 
   it('asks once before a logout and does nothing on cancel', async () => {

@@ -1,0 +1,52 @@
+/* ============================================================================
+   login-manage.css (2026-12-01)
+   1. "로그인 관리" window (#login-manage-dialog, src/renderer/modules/loginManageDialog.ts). It also carries the
+      .daily-publishing-dialog class, so the frame, header and backdrop match [매일 예약발행].
+   2. Folded agent cards at the top of the settings (#settings-agent-overview, src/renderer/utils/settingsAgentFold.ts).
+   Colours come from the theme tokens only (theme-naver*.css), so every screen (light · cream · gray · green · blue ·
+   dark · navy) stays readable.
+   ========================================================================== */
+
+/* 1. Window -------------------------------------------------------------- */
+.login-manage-dialog { width: min(760px, calc(100vw - 32px)); }
+.login-manage-group { display: flex; flex-direction: column; gap: 8px; margin-top: 18px; }
+.login-manage-dialog .login-manage-group h3 { margin: 0 0 2px; font-size: 15px; color: var(--nv-ink-2, inherit); }
+.login-manage-row { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border: 1px solid var(--nv-line, #62646b); border-radius: 8px; background: var(--nv-card, transparent); }
+.login-manage-row-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.login-manage-name { min-width: 9.5rem; font-size: 0.95rem; color: var(--nv-ink, inherit); }
+.login-manage-tools { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+.login-manage-note { font-size: 0.82rem; line-height: 1.5; color: var(--nv-ink-3, inherit); overflow-wrap: anywhere; }
+.login-manage-note:empty { display: none; }
+.login-manage-note[data-failed="true"] { color: var(--nv-red, #d92d20); }
+.login-manage-dialog .login-manage-btn,
+.login-manage-btn { padding: 6px 12px; border: 1px solid var(--nv-line-strong, #62646b); border-radius: 6px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.login-manage-btn:hover:not(:disabled) { border-color: var(--nv-line-hover, #888); background: var(--nv-hover-bg, transparent); }
+.login-manage-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.login-manage-btn:focus-visible { outline: 2px solid var(--nv-fill, #00873C); outline-offset: 2px; }
+.login-manage-btn[data-action="login"],
+.login-manage-btn[data-action="open"] { border-color: var(--nv-fill, #00873C); background: var(--nv-fill, #00873C); color: #fff; }
+.login-manage-btn[data-action="login"]:hover:not(:disabled),
+.login-manage-btn[data-action="open"]:hover:not(:disabled) { background: var(--nv-fill-hover, #00702F); }
+
+/* Status chip: one short word. Shared by the window and the folded settings cards. */
+.login-chip { display: inline-block; padding: 2px 10px; border: 1px solid var(--nv-line, #62646b); border-radius: 999px; background: var(--nv-sunken, transparent); color: var(--nv-ink-3, inherit); font-size: 0.8rem; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.login-chip[data-tone="ok"] { border-color: var(--nv-green-line, #1f5a38); background: var(--nv-green-soft, transparent); color: var(--nv-green-text, #007a37); }
+.login-chip[data-tone="warn"] { border-color: var(--nv-amber-line, #6b4a1a); background: var(--nv-amber-soft, transparent); color: var(--nv-amber, #b45309); }
+.login-chip[hidden] { display: none; }
+
+/* 2. Folded agent cards in the settings -------------------------------- */
+#settings-agent-overview .settings-agent-fold { display: flex; flex-direction: column; gap: 8px; }
+#settings-agent-overview .settings-agent-fold-head { display: flex; align-items: stretch; gap: 8px; }
+#settings-agent-overview .settings-agent-fold-head > .gemini-model-card { flex: 1; min-width: 0; }
+#settings-agent-overview .settings-agent-fold-toggle { flex: none; padding: 0 14px; border: 1px solid var(--nv-line-strong, #62646b); border-radius: 10px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+#settings-agent-overview .settings-agent-fold-toggle:hover { background: var(--nv-hover-bg, transparent); }
+#settings-agent-overview .settings-agent-fold-toggle:focus-visible { outline: 2px solid var(--nv-fill, #00873C); outline-offset: 2px; }
+#settings-agent-overview .settings-agent-fold-body { display: flex; flex-direction: column; gap: 8px; padding-left: 12px; border-left: 3px solid var(--nv-line, #62646b); }
+/* The body is the moved group div, which carries an inline display:flex: [hidden] must win over it. */
+#settings-agent-overview .settings-agent-fold-body[hidden] { display: none !important; }
+#settings-agent-overview .settings-agent-fold-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+#settings-agent-overview .settings-agent-fold-line strong { font-size: 1rem; color: var(--nv-ink, inherit); }
+/* Folded: the card is one slim line (radio + name + chips); its long title, description and status line wait in the card. */
+#settings-agent-overview .settings-agent-fold[data-open="false"] .gemini-model-card { padding: 0.6rem 1rem !important; box-shadow: none !important; }
+#settings-agent-overview .settings-agent-fold[data-open="false"] .gemini-model-card > :last-child > :not(.settings-agent-fold-line) { display: none !important; }
+#settings-agent-overview .settings-agent-fold[data-open="true"] .settings-agent-fold-line { display: none; }

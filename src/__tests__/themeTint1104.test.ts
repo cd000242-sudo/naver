@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 /**
  * [2026-11-04] Owner: "화면밝기도 초록 파랑으로 해주세요 눈아프다고하시는분들이계셔서 그래요 눈에 최대한 좋고 눈부시지않게
- * 글자도 잘보이도록" + "기본은 다크로". Four screens (다크 default / 라이트 / 초록 / 파랑). The soft green and blue screens
+ * 글자도 잘보이도록" + "기본은 다크로" (2026-12-01: default became light, the switch a dropdown). The soft green and blue screens
  * live in theme-naver-tint.css: no pure white surface, no pure black text, body text ≥ 7:1, smaller text ≥ 4.5:1.
  */
 import { readFileSync } from 'node:fs';
@@ -64,9 +64,10 @@ describe.each(['green', 'blue'])('%s eye-comfort screen', (name) => {
 });
 
 describe('tint sheet wiring', () => {
-  it('is the last stylesheet, after the dark sheet', () => {
+  // 2026-12-01: theme-naver-more.css (cream · gray · navy) now follows it; its rules are scoped to other screens.
+  it('comes right after the dark sheet, followed only by the 2026-12-01 screens', () => {
     const sheets = [...html.matchAll(/<link\s+rel="stylesheet"\s+href="([^"]+)"/g)].map((m) => m[1]).filter((h) => !/^https?:/.test(h));
-    expect(sheets.slice(-2)).toEqual(['theme-naver-dark.css', 'theme-naver-tint.css']);
+    expect(sheets.slice(-3)).toEqual(['theme-naver-dark.css', 'theme-naver-tint.css', 'theme-naver-more.css']);
   });
 
   it('every rule is scoped to the green or blue screen (light and dark untouched)', () => {
@@ -80,8 +81,10 @@ describe('tint sheet wiring', () => {
   });
 });
 
-describe('four-screen switch (default dark)', () => {
-  const start = html.indexOf('<div id="theme-mode-switch"');
+// 2026-12-01: the four buttons became one dropdown and the default became light (themeMore1201.test.ts has the full
+// dropdown spec). Here: the green and blue screens are still offered and restored.
+describe('green and blue in the screen dropdown', () => {
+  const start = html.indexOf('<label id="theme-mode-switch"');
   const markup = html.slice(start, html.indexOf('</script>', start) + '</script>'.length);
   beforeEach(() => {
     localStorage.clear();
@@ -91,7 +94,7 @@ describe('four-screen switch (default dark)', () => {
   const mount = () => {
     document.body.innerHTML = markup.slice(0, markup.indexOf('<script>'));
     new Function(markup.slice(markup.indexOf('<script>') + 8, markup.lastIndexOf('</script>')))();
-    return document.getElementById('theme-mode-switch')!;
+    return document.getElementById('theme-mode-select') as HTMLSelectElement;
   };
   const headScript = () => {
     const head = html.slice(html.indexOf('<head>'), html.indexOf('</head>'));
@@ -99,34 +102,28 @@ describe('four-screen switch (default dark)', () => {
     return s.slice('<script>'.length, s.indexOf('</script>'));
   };
 
-  it('buttons in order 다크 · 라이트 · 초록 · 파랑, dark pressed in the markup', () => {
-    const box = mount();
-    const buttons = [...box.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')];
-    expect(buttons.map((b) => b.getAttribute('data-theme-choice'))).toEqual(['dark', 'light', 'green', 'blue']);
-    expect(markup).toMatch(/data-theme-choice="dark" aria-pressed="true"/);
+  it('offers 초록 and 파랑', () => {
+    const options = [...mount().options].map((o) => [o.value, o.textContent]);
+    expect(options).toContainEqual(['green', '🌿 초록']);
+    expect(options).toContainEqual(['blue', '💧 파랑']);
   });
 
-  it('head script: nothing stored → dark; light/green/blue restored; anything else → dark', () => {
-    new Function(headScript())();
-    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
-    for (const [stored, expected] of [['light', null], ['green', 'green'], ['blue', 'blue'], ['purple', 'dark']] as const) {
+  it('head script restores a stored green or blue screen', () => {
+    for (const stored of ['green', 'blue']) {
       document.documentElement.removeAttribute('data-theme');
       localStorage.setItem('nv-theme', stored);
       new Function(headScript())();
-      expect(document.documentElement.getAttribute('data-theme'), stored).toBe(expected);
+      expect(document.documentElement.getAttribute('data-theme'), stored).toBe(stored);
     }
   });
 
-  it('clicking a screen sets it, remembers it, and presses only that button', () => {
-    const box = mount();
-    for (const choice of ['green', 'blue', 'dark']) {
-      box.querySelector<HTMLButtonElement>(`[data-theme-choice="${choice}"]`)!.click();
+  it('picking green or blue sets it and remembers it', () => {
+    const select = mount();
+    for (const choice of ['green', 'blue']) {
+      select.value = choice;
+      select.dispatchEvent(new Event('change'));
       expect(document.documentElement.getAttribute('data-theme')).toBe(choice);
       expect(localStorage.getItem('nv-theme')).toBe(choice);
-      expect([...box.querySelectorAll('[aria-pressed="true"]')].map((b) => b.getAttribute('data-theme-choice'))).toEqual([choice]);
     }
-    box.querySelector<HTMLButtonElement>('[data-theme-choice="light"]')!.click();
-    expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
-    expect(localStorage.getItem('nv-theme')).toBe('light');
   });
 });
