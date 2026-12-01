@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T18:29:33.262Z",
+ "builtAt": "2026-12-01T18:39:37.279Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-01T17:08:00.000Z",
+   "firstArticleAt": "2026-12-01T17:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"中스파이인 줄 몰랐다\" 젠슨 황에…트럼프 \"매우 진실돼 보여\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T18:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321252?sid=104"
+    },
     {
      "title": "트럼프 “젠슨황 ‘불륜녀 중국 첩자인줄 몰랐다’ 발언 진실해보여”",
      "press": "news.kbs.co.kr",
@@ -33,51 +39,13 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-01T18:08:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179536"
-    },
-    {
-     "title": "젠슨 황, 의회 청문회 모두발언서 “앨리스 황, 중국 요원이나 스파이라...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T18:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179698?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "나토 러시아 경고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T17:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나토, 군사시설 지하 이전 검토...러시아 미사일·드론 회피 목적",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T18:18:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261202031452745020990b2dc5_1"
-    },
-    {
-     "title": "나토 사무총장, 김정은 방중에 ‘북·중·러·이란’ 협력 경고…“러,...",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-01T17:10:00.000Z",
-     "link": "https://www.voakorea.com/a/nato-rutte-north-korea-china-russia-iran-/8229929.html"
-    },
-    {
-     "title": "나토 수장, 러시아에 \"우리가 더 강력…적대행위 멈춰라\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T17:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475069?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1903,
+  "flagged": 1902,
   "matched": 863,
   "avgLeadMin": 723,
   "recent": [
