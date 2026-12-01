@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T21:30:42.299Z",
+ "builtAt": "2026-12-01T21:40:45.775Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,208 +8,307 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "금감원 기업공시 설명회",
+   "keyword": "뉴욕증시 상승",
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T21:00:00.000Z",
+   "articles90": 27,
+   "recent20": 14,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금감원, 15일 판교·17일 서울서 기업공시 설명회 개최",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-01T21:06:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261201519187?OutUrl=naver"
+     "title": "AI주 반등에 다우 6일째 상승…나스닥 1.31%↑",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-01T21:38:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261202500038"
     },
     {
-     "title": "금감원, 판교·서울서 기업공시 설명회 개최",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418599?sid=101"
+     "title": "뉴욕증시, AI주 반등 이어지며 상승⋯나스닥 1.31%↑ [종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T21:38:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655526"
     },
     {
-     "title": "금감원, 판교·서울서 기업공시 설명회…자사주·임원 보수 공시 안내",
+     "title": "뉴욕증시, AI 투자심리 회복에 상승...나스닥 1.3%↑",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440978?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "휴머노이드 로봇",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T20:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 “중국 진출하면 위험”…중국은 로봇 수출 통제로 맞불",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-01T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688367?sid=101"
+     "publishedAt": "2026-12-01T21:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688384?sid=104"
+    },
+    {
+     "title": "日 스즈키, 내년 2월 로봇 전동 카트 출시… 로보틱스 시장 본격 진출",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T21:26:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612012354287030c8c1c064d_1"
+    },
+    {
+     "title": "‘일하는 로봇 vs 이족보행’⋯ 삼성·LG, 내년 1월 CES서 ‘휴머노이드...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-01T21:22:00.000Z",
+     "link": "https://www.viva100.com/article/20261201500899"
     }
    ]
   },
   {
    "keyword": "정책",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T21:00:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:03:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "대선 정책협약 1년7개월 만, 한국노총 민주당사 앞 집회",
+     "press": "labortoday.co.kr",
+     "publishedAt": "2026-12-01T21:34:00.000Z",
+     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238035"
+    },
+    {
+     "title": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-01T21:30:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061563"
+    },
     {
      "title": "트럼프 \"한중일서 생산시 관세 엄청나\"...관세정책 또 옹호",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-01T21:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001274654?sid=104"
-    },
-    {
-     "title": "천안시, 시민 건의 341건 중 267건 시정 반영… 정책 실행 속도 높인다",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-01T21:18:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318015"
-    },
-    {
-     "title": "인구 유입·정책 성과 따져 차등… 지방소멸기금 최대 두배 격차",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179721?sid=102"
     }
    ]
   },
   {
-   "keyword": "한국 U-17 32강 탈락",
+   "keyword": "강균성 유하진 혼전순결 로맨틱",
    "sources": [
     "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T20:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강균성♥유하진 혼전순결, 연애 8개월만 결혼 “메인 빼고 다 해” (동상...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T21:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193139"
+    },
+    {
+     "title": "강균성♥유하진, 혼전순결 지켰다 \"서로 가치관 맞았다\"(동상이몽2) [TV온...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-01T21:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054724"
+    },
+    {
+     "title": "'강균성♥' 유하진, 혼전순결에 대한 반응?…\"로맨틱하다고 생각해\"('동...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796158800531863010"
+    }
+   ]
+  },
+  {
+   "keyword": "2026년 12월 2일 운세",
+   "sources": [
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-01T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한일전서 또 고개 숙였다…한국 U-17, 일본에 0-3 완패",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T21:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655523"
-    },
-    {
-     "title": "조별리그 12골 넣은 한국, 한일전은 0-3 대패 '무득점 탈락'... 日 매체 ...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T21:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003491467"
-    },
-    {
-     "title": "韓 축구, 한일전 0-3 충격패…U-17 월드컵 32강 탈락",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T21:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/241/0003544559"
-    }
-   ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T20:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러, 대낮 미사일 40발 대공습...나토 \"우리 이길 수 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440974?sid=104"
-    },
-    {
-     "title": "러, 우크라 대낮 대규모 공습… 키이우 5명 사망·교량 피격",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321342?sid=104"
-    },
-    {
-     "title": "러 ‘크림대교 보복’ 나섰나…우크라 전역 공습해 최소 6명 사망",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T20:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834927?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 최민희 징계 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T20:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민 또 작심 발언…\"최민희 징계는 숙청, 개들 시켜 물어죽여\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161745?sid=100"
-    },
-    {
-     "title": "유시민 \"이 대통령, 尹 닮아가…최민희 징계, 與 망해가는 증상\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T20:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931943?sid=100"
-    },
-    {
-     "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T20:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395241?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "韓 전력기기 수출 2배",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
    "firstArticleAt": "2026-12-01T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI發 전력기기 슈퍼사이클…韓 수출 5년새 2배로",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612769?sid=101"
+     "title": "[오늘의 운세] 2일 수요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-01T21:26:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196254"
     },
     {
-     "title": "韓 전력기기 수출도 5년 새 2배 증가…美 변전·송전 시장 나란히 2위",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-01T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492113?sid=100"
+     "title": "[오늘의 운세] 2026년 12월 2일 (수) 띠별운세 '급한 일부터 차근차근 풀...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-01T21:16:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105043"
     },
     {
-     "title": "韓 전력기기 수출 5년 새 2배↑…\"변압기 등 앞세워 수출 다변화해야\"",
-     "press": "news1.kr",
+     "title": "[오늘의 운세] 2026년 12월 2일 별자리 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418601?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "기아",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T20:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차 11%↓·기아 역대최고…美시장 11월 판매 엇갈린 성적표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475145?sid=104"
+    },
+    {
+     "title": "기아 슬로바키아 질리나 공장 가동 20년, 누적 생산 570만 대 돌파",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T21:26:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120206192018542bd56fbc3c_1"
+    },
+    {
+     "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나",
+     "press": "newspim.com",
      "publishedAt": "2026-12-01T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321309?sid=101"
+     "link": "https://www.newspim.com/news/view/20261201000575"
+    }
+   ]
+  },
+  {
+   "keyword": "남경주 탄원서 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T20:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경주 ‘선처 탄원’ 논란… 유준상·송승환 “피해자에 상처” 사과",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888713?sid=103"
+    },
+    {
+     "title": "'남경주 선처 탄원서 논란' 일파만파…유준상·송승환 고개 숙였다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274650?sid=103"
+    },
+    {
+     "title": "[핌 포커스] '제자 성폭행' 남경주 징역형, 유준상 등 동료·업계까지 여...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T20:24:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000785"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 우주무기 시험발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"중국, 지난 10월 우주무기 시험발사…위성에 물리적 타격 가능\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931940?sid=104"
+    },
+    {
+     "title": "中 우주·심해전력 美 추격…\"인공위성 타격무기 10월 시험발사\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T20:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475101?sid=104"
+    },
+    {
+     "title": "\"중국, 10월 우주무기 시험발사...다른 위성에 물리적 타격 가능\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T20:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440966?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1905,
-  "matched": 877,
-  "avgLeadMin": 723,
+  "flagged": 1906,
+  "matched": 879,
+  "avgLeadMin": 733,
   "recent": [
+   {
+    "keyword": "수험",
+    "hitKeyword": "한양대 수험생 추가 자백",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 8345
+   },
+   {
+    "keyword": "삼성전자",
+    "hitKeyword": "삼성전자 주가 전망",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 986
+   },
+   {
+    "keyword": "석유 최고가격제 확정",
+    "hitKeyword": "석유 최고가격제 반발",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 825
+   },
+   {
+    "keyword": "석유 최고가격제 2분기",
+    "hitKeyword": "석유 최고가격제 반발",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 805
+   },
+   {
+    "keyword": "석유 최고가격제 손실정산 확정",
+    "hitKeyword": "석유 최고가격제 반발",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 784
+   },
+   {
+    "keyword": "대전 30대 여성 피살 사건",
+    "hitKeyword": "대전 여성 살해 체포",
+    "hitAt": "2026-12-02T06:30:00+09:00",
+    "leadMin": 412
+   },
    {
     "keyword": "이창동 가능한 사랑 고담어워즈 2관왕",
     "hitKeyword": "이강인 아시아상 2관왕",
@@ -233,42 +332,6 @@
     "hitKeyword": "이강인 아시아상 2관왕",
     "hitAt": "2026-12-02T06:00:00+09:00",
     "leadMin": 1017
-   },
-   {
-    "keyword": "가능한 사랑 고담 2관왕",
-    "hitKeyword": "이강인 아시아상 2관왕",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 987
-   },
-   {
-    "keyword": "이창동 가능한 사랑 2관왕 달성",
-    "hitKeyword": "이강인 아시아상 2관왕",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 956
-   },
-   {
-    "keyword": "가능한 사랑 고담어워즈 2관왕",
-    "hitKeyword": "이강인 아시아상 2관왕",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 936
-   },
-   {
-    "keyword": "김정은 시진핑 정상회담",
-    "hitKeyword": "북중 정상회담",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 442
-   },
-   {
-    "keyword": "강균성 유하진 결혼",
-    "hitKeyword": "강균성 결혼식 축가",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 382
-   },
-   {
-    "keyword": "강균성 신혼집 공개",
-    "hitKeyword": "강균성 결혼식 축가",
-    "hitAt": "2026-12-02T06:00:00+09:00",
-    "leadMin": 352
    }
   ]
  }
