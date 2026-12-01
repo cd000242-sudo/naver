@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T03:42:09.822Z",
+ "builtAt": "2026-12-01T03:53:03.088Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "이임성 조작기소 특검",
+   "keyword": "이임성 조작기소 특검 회견",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 7,
-   "press": 38,
-   "firstArticleAt": "2026-12-01T02:26:00.000Z",
+   "articles90": 55,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T03:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016473771?sid=102"
+    },
     {
      "title": "이임성 조작기소 특검 \"李대통령 공소취소, 진상 규명까지가 역할\"",
      "press": "shinailbo.co.kr",
@@ -33,12 +39,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-01T03:34:00.000Z",
      "link": "https://www.ajunews.com/view/20261201114416838"
-    },
-    {
-     "title": "이임성 조작기소 특검 \"이 대통령과 인연 없어…청와대 관계자 안 만나...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557228?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-01T02:13:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한양대 논술고사 '초소형 카메라'…수험생 구속영장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T03:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931679?sid=102"
+    },
     {
      "title": "경찰, 한양대 논술고사 부정행위 20대 수험생 구속영장 신청",
      "press": "newdaily.co.kr",
@@ -65,44 +71,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-01T03:34:00.000Z",
      "link": "https://www.newspim.com/news/view/20261201000683"
-    },
-    {
-     "title": "[속보] 한양대 논술 초소형카메라 쓴 수험생 구속영장 신청",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546908?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "가능한 사랑 고담어워즈 2관왕!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T02:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“참 이상한 밤” 전도연 주연상 불발됐지만‥美 고담어워즈 의미있는...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192930"
-    },
-    {
-     "title": "[종합] 美 고담어워즈 빛낸 이창동 감독 ‘가능한 사랑’…다음 무대는...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T03:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284594"
-    },
-    {
-     "title": "'가능한 사랑', 美 고담어워즈 각본상·국제장편영화상 2관왕",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T03:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003161479"
     }
    ]
   },
@@ -112,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 57,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T02:13:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -132,74 +100,42 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000557226?sid=105"
     },
     {
-     "title": "[현장] ‘더하기’ 통신 경쟁서 나홀로 ‘빼기’ 전략…KT, 단일요금제 ...",
-     "press": "ekn.kr",
+     "title": "KT, 데이터 무제한 디지털 브랜드 '냅냅' 공개 … 덜 쓰면 최대 1만5000 포...",
+     "press": "worktoday.co.kr",
      "publishedAt": "2026-12-01T03:10:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201020197031"
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92949"
     }
    ]
   },
   {
-   "keyword": "하는 오세훈 서울시장",
+   "keyword": "한랭질환 응급실 감시체계",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T02:15:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T03:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473766?sid=102"
+     "title": "괴산군, '한랭질환 응급실감시체계' 가동…내년 2월 28일까지 운영",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-01T03:02:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517302"
     },
     {
-     "title": "[속보] 오세훈 “이재명, 부동산 폭등 적반하장식 책임 전가…박원순 만...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-01T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134548?sid=100"
+     "title": "오늘부터 5백여개 응급실 한랭질환자 현황 매일 공개…저체온증·동상 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834779?sid=102"
     },
     {
-     "title": "\"집 한 채 오래 지킨 것이 죄인 나라\"…오세훈, 세재개편 직격",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274561?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "NC 토다와 재계약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T02:13:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NC, 아시아 쿼터 토다와 '재계약' … SSG는 김명신 영입",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150199.html"
-    },
-    {
-     "title": "NC, '145이닝 소화' 토다와 21만달러 재계약…내년에도 선발진 한 축",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-01T03:30:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436145"
-    },
-    {
-     "title": "라일리, 메츠와 계약?…NC “선수 재계약 거절 의사 없다, 기다리는 중”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-01T03:22:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/382/0001307814"
+     "title": "지난겨울 한랭질환 추정 사망 14명…최근 10년 새 가장 많아",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418177?sid=102"
     }
    ]
   },
@@ -208,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T02:16:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-01T02:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "日, 김정은 첫 中국빈방문에 \"정보 수집·분석 지속\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355950?sid=104"
+    },
     {
      "title": "김정은, 첫 국빈 방중...시진핑 영접 나올 가능성은?",
      "press": "ytn.co.kr",
@@ -226,172 +168,6 @@
      "press": "sisaweek.com",
      "publishedAt": "2026-12-01T03:14:00.000Z",
      "link": "https://www.sisaweek.com/news/articleView.html?idxno=239281"
-    },
-    {
-     "title": "김정은 방중에 미국도 주시…북미대화 속도?",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304542?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 수출 사상 최대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T02:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체가 절반 먹여 살렸다…韓 11월 수출 1천216억달러 '사상 최대'",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120112022793330"
-    },
-    {
-     "title": "월별 수출액 또다시 사상 최대치 11월 1216억달러 달해",
-     "press": "babytimes.co.kr",
-     "publishedAt": "2026-12-01T03:16:00.000Z",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74832"
-    },
-    {
-     "title": "한국 수출 새 역사...11월 1216억달러·올해 누적 1조달러 돌파",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-01T03:10:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195554"
-    }
-   ]
-  },
-  {
-   "keyword": "한랭질환 응급실 감시체계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T02:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지난겨울 한랭질환 추정 사망 14명…최근 10년 새 가장 많아",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418177?sid=102"
-    },
-    {
-     "title": "오늘부터 5백여개 응급실 한랭질환자 현황 매일 공개…저체온증·동상 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834779?sid=102"
-    },
-    {
-     "title": "괴산군, '한랭질환 응급실감시체계' 가동…내년 2월 28일까지 운영",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517302"
-    }
-   ]
-  },
-  {
-   "keyword": "김병준 사랑의열매 회장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T02:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식, 김병준 전 사랑의열매 회장 별세에 \"엄혹했던 시절, 동트는 새...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355892?sid=100"
-    },
-    {
-     "title": "김병준 前사랑의열매 회장 별세[부고]",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836759?sid=102"
-    },
-    {
-     "title": "故 김병준 전 회장, 존립 위기 놓인 전경련 개혁 주도…“韓 경제단체 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730957?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "돈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T02:36:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "베르디 ‘돈 카를로스’, 원작 5막이 그린 궁정 비극",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-01T03:30:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=414411"
-    },
-    {
-     "title": "릴리, 비만으로 번 돈 항암에 투자···신약 확보에 속도",
-     "press": "monews.co.kr",
-     "publishedAt": "2026-12-01T03:26:00.000Z",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=415884"
-    },
-    {
-     "title": "투자로 돈 벌었다던 남친의 거짓말…출산 앞둔 30대의 눈물",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418197?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김명신",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T02:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NC, 아시아 쿼터 토다와 '재계약' … SSG는 김명신 영입",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150199.html"
-    },
-    {
-     "title": "SSG, '통산 45홀드' 김명신 영입…불펜 보강·육성선수 8명 합류",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436143"
-    },
-    {
-     "title": "두산 떠난 베테랑 투수 김명신, SSG에 새 둥지",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T03:16:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/081/0003704890"
     }
    ]
   },
@@ -400,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T02:17:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T02:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 부부, 나눔·기부단체 청와대 초청…성금 전달식도",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407176?sid=100"
+    },
     {
      "title": "李대통령 부부, 기부·나눔 단체에 성금 전달…\"메워야 할 틈새 최소화...",
      "press": "news1.kr",
@@ -418,84 +200,14 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-01T02:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002440562?sid=100"
-    },
-    {
-     "title": "李대통령 부부, 나눔·기부단체 청와대 초청…성금 전달식도",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546897?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "경제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T03:18:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "李대통령, 국산 AI 많이 쓰면 경제적 보상…'데이터 배당' 제안",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850227?sid=100"
-    },
-    {
-     "title": "경기 반도체 수출 260% 폭증했는데... 지역경제 낙수는 아직 '찔끔'",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-01T03:22:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612011218345253"
-    },
-    {
-     "title": "경기도, 평화경제특구 후보지로 김포 추가 선정⋯연천‧파주‧포천 이...",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042699"
-    }
-   ]
-  },
-  {
-   "keyword": "전광훈 영장심사 출석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘불법 정치자금 의혹’ 전광훈 목사 구속 기로",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304549?sid=102"
-    },
-    {
-     "title": "전광훈 '교회돈 불법 정치자금 제공' 구속심사",
-     "press": "kado.net",
-     "publishedAt": "2026-12-01T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214411?sid=102"
-    },
-    {
-     "title": "‘불법 정치자금 의혹’ 전광훈 구속 기로…취재진에 “정신 나간 소리...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688040?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1893,
-  "matched": 888,
+  "flagged": 1890,
+  "matched": 886,
   "avgLeadMin": 761,
   "recent": [
    {
