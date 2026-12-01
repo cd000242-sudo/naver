@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T19:39:58.749Z",
+ "builtAt": "2026-12-01T19:50:01.884Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 9,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-01T18:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 \"앨리스 황, 中 스파이라고 믿지 않아…기밀정보 안 줬다\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T19:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547048?sid=101"
+     "title": "'젠슨황의 투견' 법무총괄도 청문회 증언대…칩로비 진두지휘",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T19:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475084?sid=104"
     },
     {
-     "title": "트럼프 \"'불륜녀 中첩자인 줄 몰랐다' 젠슨황 발언 진실해 보여\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T19:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547041?sid=101"
+     "title": "트럼프, 젠슨 황 해명에 \"매우 진실해\"…美 의회는 초당적 압박",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T19:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850502?sid=104"
     },
     {
-     "title": "트럼프 \"中 스파이인지 몰랐다는 황 CEO 발언, 진실해 보여\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T18:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612757?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T18:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공습에 우크라 주재 영국 대사관저 피격",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-01T19:32:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466885"
-    },
-    {
-     "title": "키이우 공습에 영국 대사관저 피해…영국 \"무모한 공격\" 반발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T18:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407365?sid=104"
-    },
-    {
-     "title": "폴란드 국민 47.4% 러시아와 단교 지지…러 미사일 추락에 대사 소환·나...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T18:16:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261202031213620820990b2dc5_1"
+     "title": "트럼프 \"젠슨 황, 의회 증언 후 복귀시켜야…그 세계의 베이브 루스\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-01T19:46:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447523"
     }
    ]
   }
