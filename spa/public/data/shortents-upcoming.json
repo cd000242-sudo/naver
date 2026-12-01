@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T22:21:00.084Z",
+ "builtAt": "2026-12-01T22:31:07.866Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 27,
  "candidates": [
   {
+   "keyword": "뉴욕증시 상승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 54,
+   "recent20": 7,
+   "press": 42,
+   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
+    },
+    {
+     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
+    },
+    {
+     "title": "[뉴욕증시 마감] 반도체주 강세에 3일째 상승…나스닥 1.3%↑",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T22:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202071800660"
+    }
+   ]
+  },
+  {
    "keyword": "나스닥 1.31% 상승",
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 6,
-   "press": 36,
+   "articles90": 45,
+   "recent20": 7,
+   "press": 39,
    "firstArticleAt": "2026-12-01T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, 반도체주 강세에 3대 지수 모두 상승 마감",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208713?sid=104"
+     "title": "국채금리 5.06%도 뚫었다…AI 반도체 랠리에 나스닥 2만 4800 돌파 ·12월...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565223938934"
     },
     {
-     "title": "뉴욕증시, AI 기술주 강세에 3일째 오름세…나스닥 1.3%↑",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T22:18:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889148"
+     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
     },
     {
-     "title": "AI 기술주 투심 회복에 3일째 상승…나스닥 1.3%↑ [뉴욕증시 브리핑]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360763?sid=101"
+     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "북중정상회담 보도",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T21:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]北, 북중 정상회담 보도…\"특수·공고한 전략적 관계\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449329?sid=100"
+    },
+    {
+     "title": "[속보] 北 북중정상회담 보도…\"시진핑, 北사회주의 위업 지지 불변 재...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321376?sid=100"
+    },
+    {
+     "title": "[속보] 北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T22:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088764"
     }
    ]
   },
@@ -47,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T20:58:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-01T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국제유가, 호르무즈 유조선 잇단 기뢰 피격에 5%가량 급등",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149"
+    },
     {
      "title": "[뉴욕유가] 트럼프 강경 발언에 전쟁 장기화 우려…WTI 4.9% 급등",
      "press": "news.einfomax.co.kr",
@@ -65,12 +135,6 @@
      "press": "econonews.co.kr",
      "publishedAt": "2026-12-01T22:06:00.000Z",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448023"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아 반등에 '훈풍'···국제유가는 중동 리스크에 요동",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-01T21:52:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161219"
     }
    ]
   },
@@ -79,13 +143,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-01T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“들썩이는 로봇주, 지금이라도?”…전문가가 던진 경고는",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418616?sid=101"
+    },
     {
      "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니",
      "press": "zdnet.co.kr",
@@ -97,12 +167,6 @@
      "press": "businessplus.kr",
      "publishedAt": "2026-12-01T22:00:00.000Z",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120794"
-    },
-    {
-     "title": "미국 “중국 진출하면 위험”…중국은 로봇 수출 통제로 맞불",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T21:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688384?sid=104"
     }
    ]
   },
@@ -111,62 +175,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:59:00.000Z",
+   "articles90": 8,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[오늘의 경제뉴스] 영풍·MBK, 고려아연 이사회 탈환하나…이달 중순 법...",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-01T22:20:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12101"
+     "title": "[포토뉴스] 건양대병원 허규찬 교수 연구팀, 한국인 중간 대장암 임상·...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431097"
     },
     {
-     "title": "북중 정상, 반년 만에 밀착 과시...핵 개발 또 묵인? [뉴스타트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440990?sid=104"
+     "title": "[포토뉴스] 한남대 '잔재미'팀, AI부트캠프 경진대회 교육부장관상 수상",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431096"
     },
     {
-     "title": "12월 2일(수) 굿모닝 MBN 주요뉴스",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-01T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980741?sid=102"
+     "title": "[포토뉴스] 국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431095"
     }
    ]
   },
   {
-   "keyword": "강균성 유하진 결혼식",
+   "keyword": "100일의 거짓말",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'유하진♥' 강균성, 14살 차이 문제없다...\"남성 호르몬 수치는 20대\" (동...",
-     "press": "xportsnews.com",
+     "title": "'기프트'·'신의 구슬', '100일의 거짓말' 흥행 빈자리 채울 주인공은? ...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021415"
+    },
+    {
+     "title": "[인터뷰] '100일의 거짓말' 김중희 \"'이민 가라'는 반응도…응원 받는 役...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T22:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201141746172"
+    },
+    {
+     "title": "[조수진의 패션 잉글리쉬] 거짓 이름, 진짜 옷_'100일의 거짓말'이 입은...",
+     "press": "joynews24.com",
      "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085922"
-    },
-    {
-     "title": "동상이몽2 강균성, 혼전순결 이유는",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-01T21:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020016"
-    },
-    {
-     "title": "강균성♥유하진 혼전순결, 연애 8개월만 결혼 “메인 빼고 다 해” (동상...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T21:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193139"
+     "link": "http://www.joynews24.com/view/2032643"
     }
    ]
   },
@@ -176,7 +240,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-01T21:38:00.000Z",
    "exclusive": false,
@@ -199,70 +263,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-01T21:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001539378?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "100일의 거짓말",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[인터뷰] '100일의 거짓말' 김중희 \"'이민 가라'는 반응도…응원 받는 役...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T22:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201141746172"
-    },
-    {
-     "title": "[조수진의 패션 잉글리쉬] 거짓 이름, 진짜 옷_'100일의 거짓말'이 입은...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "http://www.joynews24.com/view/2032643"
-    },
-    {
-     "title": "김유정, '100일의 거짓말'이 남긴 가장 선명한 진실 [MD피플]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T21:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129707"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 우주무기 시험발사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T20:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국 우주무기 시험발사..지구 궤도서 신형 위성 공격무기 실험…美·中...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-01T21:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849246"
-    },
-    {
-     "title": "“중국, 위성 타격무기 10월에 시험발사”…美 반응은?",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731250?sid=104"
-    },
-    {
-     "title": "\"중국, 지난 10월 우주무기 시험발사…위성에 물리적 타격 가능\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931940?sid=104"
     }
    ]
   },
@@ -333,9 +333,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1910,
-  "matched": 890,
-  "avgLeadMin": 738,
+  "flagged": 1908,
+  "matched": 888,
+  "avgLeadMin": 735,
   "recent": [
    {
     "keyword": "교통",
