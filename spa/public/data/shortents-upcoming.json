@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T11:46:56.244Z",
+ "builtAt": "2026-12-01T11:56:59.474Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,7 +18,7 @@
     "daum"
    ],
    "articles90": 37,
-   "recent20": 4,
+   "recent20": 0,
    "press": 34,
    "firstArticleAt": "2026-12-01T10:39:00.000Z",
    "exclusive": false,
@@ -50,29 +50,29 @@
     "nate"
    ],
    "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T10:19:00.000Z",
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유시민, 최민희 징계 '동물농장'에 빗대곤…\"권력자의 숙청, 與 망해가...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-01T11:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043452?sid=100"
+    },
+    {
+     "title": "유시민 \"이 대통령, 윤석열 닮아가... 민주당이 최민희 숙청\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-01T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002537998?sid=100"
+    },
     {
      "title": "유시민, 최민희 징계에 \"與 망해가는 증상…윤리심판원은 사냥개\"",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-01T11:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006418515?sid=101"
-    },
-    {
-     "title": "유시민 \"최민희 징계, 민주당 망해가는 많은 증상 ...李정권, '동물농장...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-01T11:40:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731943"
-    },
-    {
-     "title": "유시민, 최민희 중징계에 “민주당이 망해가는 증상”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T11:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705071?sid=100"
     }
    ]
   },
@@ -81,24 +81,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T10:22:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T10:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010246"
-    },
     {
      "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-01T11:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
+    },
+    {
+     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010246"
     },
     {
      "title": "중국 무비자 28년까지 연장…24시간 신고",
@@ -109,14 +109,46 @@
    ]
   },
   {
+   "keyword": "기소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T10:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘사상 초유’ 전·현직 충북지사 동시 기소",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-01T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033776?sid=102"
+    },
+    {
+     "title": "\"특정 교육감 공개 지지 혐의\"…전문학 대전 서구청장 불구속 기소",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-01T11:54:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106789"
+    },
+    {
+     "title": "권영세 \"조희대 탄핵은 법치주의 흔드는 일…조작기소 특검도 사법체계...",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-01T11:50:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514705"
+    }
+   ]
+  },
+  {
    "keyword": "쿠팡 허위 세금계산서 수사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T10:21:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T10:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -133,10 +165,10 @@
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126022"
     },
     {
-     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
-     "press": "view.asiae.co.kr",
+     "title": "경찰, '거짓 세금계산서 발급 의혹' 쿠팡 수사한다",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/008/0005449216?sid=102"
     }
    ]
   },
@@ -145,10 +177,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T10:24:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
