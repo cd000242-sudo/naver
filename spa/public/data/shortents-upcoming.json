@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T21:50:49.168Z",
+ "builtAt": "2026-12-01T22:00:52.340Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "뉴욕증시 AI주 상승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 36,
-   "recent20": 16,
-   "press": 30,
-   "firstArticleAt": "2026-12-01T20:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, AI 투자심리 회복에 상승…나스닥 1.3%↑",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T21:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786310"
-    },
-    {
-     "title": "다시 힘받는 AI 기술주… 뉴욕증시 3대 지수 일제시 상승 마감",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888714?sid=104"
-    },
-    {
-     "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850517?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "휴머노이드 로봇",
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 0,
    "press": 9,
-   "firstArticleAt": "2026-12-01T20:24:00.000Z",
+   "firstArticleAt": "2026-12-01T20:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,17 +43,87 @@
    ]
   },
   {
+   "keyword": "젠슨 황 스파이 의혹 해명",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T20:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 美 하원 청문회 출석...\"민감 정보 넘긴 적 없다\"-[굿모닝 글로...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274660?sid=101"
+    },
+    {
+     "title": "트럼프 \"젠슨황 해명 진실해 보여⋯복귀 결정도 옳았다\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-01T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080270?sid=104"
+    },
+    {
+     "title": "\"중국 스파이인 줄 몰랐다\"는 젠슨 황…트럼프 \"진실해 보여, 내가 시장...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523456?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "정책",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T21:18:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "고제열 대전시의원 노동안전 정책 개선 앞장…민노총 감사패 수상",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-01T21:54:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454393"
+    },
+    {
+     "title": "[속보] 北, 베이징 정상회담 보도...김정은 \"중국과의 관계는 대외정책...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T21:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000023"
+    },
+    {
+     "title": "대선 정책협약 1년7개월 만, 한국노총 민주당사 앞 집회",
+     "press": "labortoday.co.kr",
+     "publishedAt": "2026-12-01T21:34:00.000Z",
+     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238035"
+    }
+   ]
+  },
+  {
    "keyword": "강균성 유하진 혼전순결 로맨틱",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-01T20:30:00.000Z",
+   "firstArticleAt": "2026-12-01T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'유하진♥' 강균성, 14살 차이 문제없다...\"남성 호르몬 수치는 20대\" (동...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-01T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085922"
+    },
     {
      "title": "동상이몽2 강균성, 혼전순결 이유는",
      "press": "bntnews.co.kr",
@@ -97,12 +135,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-01T21:35:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001193139"
-    },
-    {
-     "title": "강균성♥유하진, 혼전순결 지켰다 \"서로 가치관 맞았다\"(동상이몽2) [TV온...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-01T21:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054724"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T20:25:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-01T20:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,130 +171,34 @@
    ]
   },
   {
-   "keyword": "정책",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:18:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[속보] 北, 베이징 정상회담 보도...김정은 \"중국과의 관계는 대외정책...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T21:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000023"
-    },
-    {
-     "title": "대선 정책협약 1년7개월 만, 한국노총 민주당사 앞 집회",
-     "press": "labortoday.co.kr",
-     "publishedAt": "2026-12-01T21:34:00.000Z",
-     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238035"
-    },
-    {
-     "title": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-01T21:30:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061563"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 12월 2일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2일 수요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-01T21:26:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196254"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 2일 (수) 띠별운세 '급한 일부터 차근차근 풀...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-01T21:16:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105043"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 2일 별자리 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418601?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 중학교 구속영장 신청",
+   "keyword": "남경주 탄원서 논란",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-01T20:38:00.000Z",
+   "firstArticleAt": "2026-12-01T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중학교 피습 교직원 사망…뒤따라가 공격",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T21:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407380?sid=102"
-    },
-    {
-     "title": "중학교 피습 교직원 끝내 숨져…파면 앙심에 범행?",
+     "title": "[잇슈 컬처] ‘남경주 선처 탄원서’ 유준상·송승환 사과 “피해자에 ...",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305103?sid=102"
+     "publishedAt": "2026-12-01T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305122?sid=103"
     },
     {
-     "title": "경찰, 세종 중학교 흉기 피의자 구속영장 신청",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T20:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931930?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "새만금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357489?sid=102"
+     "title": "남경주 ‘선처 탄원’ 논란… 유준상·송승환 “피해자에 상처” 사과",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888713?sid=103"
     },
     {
-     "title": "새만금 RE100 산단 청사진 ‘기대반 우려반’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179734?sid=102"
-    },
-    {
-     "title": "카리, 새만금에 이차전지 염폐수 자원화 공장 착공",
-     "press": "todayenergy.kr",
-     "publishedAt": "2026-12-01T21:04:00.000Z",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306349"
+     "title": "'남경주 선처 탄원서 논란' 일파만파…유준상·송승환 고개 숙였다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274650?sid=103"
     }
    ]
   },
@@ -299,34 +235,66 @@
    ]
   },
   {
-   "keyword": "남경주 탄원서 논란",
+   "keyword": "세종 중학교 구속영장 신청",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T20:24:00.000Z",
+   "firstArticleAt": "2026-12-01T20:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남경주 ‘선처 탄원’ 논란… 유준상·송승환 “피해자에 상처” 사과",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888713?sid=103"
+     "title": "중학교 피습 교직원 사망…뒤따라가 공격",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407380?sid=102"
     },
     {
-     "title": "'남경주 선처 탄원서 논란' 일파만파…유준상·송승환 고개 숙였다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274650?sid=103"
+     "title": "중학교 피습 교직원 끝내 숨져…파면 앙심에 범행?",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305103?sid=102"
     },
     {
-     "title": "[핌 포커스] '제자 성폭행' 남경주 징역형, 유준상 등 동료·업계까지 여...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T20:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000785"
+     "title": "경찰, 세종 중학교 흉기 피의자 구속영장 신청",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931930?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "새만금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357489?sid=102"
+    },
+    {
+     "title": "새만금 RE100 산단 청사진 ‘기대반 우려반’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179734?sid=102"
+    },
+    {
+     "title": "카리, 새만금에 이차전지 염폐수 자원화 공장 착공",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-01T21:04:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306349"
     }
    ]
   }
