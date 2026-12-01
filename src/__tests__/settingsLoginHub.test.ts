@@ -94,4 +94,18 @@ describe('saved-login lines', () => {
     click('naver', 'manage');
     expect(open).toHaveBeenCalledOnce();
   });
+
+  it('closes the 로그인 관리 window before the account manager opens (2026-12-01 사장님 "누르면 닫히면서 열리게")', () => {
+    mount({});
+    const dialog = document.createElement('dialog');
+    dialog.append(document.getElementById('hub-host')!);
+    document.body.append(dialog);
+    dialog.setAttribute('open', '');
+    const order: string[] = [];
+    dialog.close = () => { order.push('close'); dialog.removeAttribute('open'); };
+    (window as any).openAccountManageWindow = () => { order.push('open'); return Promise.resolve(); };
+    click('naver', 'manage');
+    expect(order).toEqual(['close', 'open']);
+    expect(dialog.hasAttribute('open')).toBe(false);
+  });
 });

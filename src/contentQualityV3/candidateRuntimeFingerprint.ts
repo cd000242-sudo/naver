@@ -824,6 +824,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/renderer/modules/aiExperienceToggleGate.ts',
   'src/renderer/modules/animatedGifCard.ts',
   'src/renderer/modules/apiGuideModals.ts',
+  'src/renderer/modules/articleBodyStyleChoice.ts',
   'src/renderer/modules/articleTableComposer.ts',
   'src/renderer/modules/bestProductModal.ts',
   'src/renderer/modules/blogPerformancePanel.ts',

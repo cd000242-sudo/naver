@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   BODY_STYLE_ENV_KEY,
   MODERN_ACCENT_COLOR,
@@ -6,6 +6,7 @@ import {
   consumePullQuote,
   consumeRichUsage,
   createArticleFormatState,
+  describeArticleFormat,
   modernRichFormatFor,
   normalizeBodyStyleSetting,
   resolveArticleBodyStyle,
@@ -14,25 +15,98 @@ import {
 } from '../automation/articleBodyStyle';
 
 describe('article body style (2026-11-29 reference-post format)', () => {
-  it('defaults to the new format (confirmed in the real editor 2026-12-01); only an explicit "classic" restores the old one', () => {
-    expect(normalizeBodyStyleSetting(undefined)).toBe('modern');
-    expect(normalizeBodyStyleSetting('')).toBe('modern');
+  afterEach(() => { vi.restoreAllMocks(); });
+
+  it('defaults to mix (2026-12-01); only an explicit modern/classic pins one format', () => {
+    expect(normalizeBodyStyleSetting(undefined)).toBe('mix');
+    expect(normalizeBodyStyleSetting(null)).toBe('mix');
+    expect(normalizeBodyStyleSetting('')).toBe('mix');
+    expect(normalizeBodyStyleSetting('mix')).toBe('mix');
+    expect(normalizeBodyStyleSetting(' MIX ')).toBe('mix');
     expect(normalizeBodyStyleSetting('modern')).toBe('modern');
     expect(normalizeBodyStyleSetting(' Classic ')).toBe('classic');
-    expect(normalizeBodyStyleSetting('anything-else')).toBe('modern');
+    expect(normalizeBodyStyleSetting('anything-else')).toBe('mix');
+    expect(normalizeBodyStyleSetting(1)).toBe('mix');
   });
 
-  it('keeps shopping (affiliate) posts on the old format regardless of the setting', () => {
-    expect(resolveArticleBodyStyle({ contentMode: 'affiliate' })).toBe('classic');
-    expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x' })).toBe('classic');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('modern');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic' })).toBe('classic');
+  it('keeps shopping (affiliate) posts on the old format regardless of the setting, without rolling', () => {
+    const random = vi.fn(() => 0.1);
+    for (const setting of [undefined, 'mix', 'modern', 'classic']) {
+      expect(resolveArticleBodyStyle({ contentMode: 'affiliate', setting, random })).toBe('classic');
+      expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x', setting, random })).toBe('classic');
+    }
+    expect(random).not.toHaveBeenCalled();
+  });
+
+  it('a pinned setting wins and never rolls', () => {
+    const random = vi.fn(() => 0.9);
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'modern', random })).toBe('modern');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic', random })).toBe('classic');
+    expect(random).not.toHaveBeenCalled();
+  });
+
+  it('mix picks one of the two formats from the roll (below 0.5 new, 0.5 and above old); a broken roll falls back to new', () => {
+    const pick = (roll: number, setting: unknown = 'mix') =>
+      resolveArticleBodyStyle({ contentMode: 'homefeed', setting, random: () => roll });
+    expect(pick(0)).toBe('modern');
+    expect(pick(0.4999)).toBe('modern');
+    expect(pick(0.5)).toBe('classic');
+    expect(pick(0.9999)).toBe('classic');
+    expect(pick(Number.NaN)).toBe('modern');
+    expect(pick(0.9, undefined)).toBe('classic');
+    expect(pick(0.1, 'garbage')).toBe('modern');
+  });
+
+  it('mix is half and half over an even spread of rolls', () => {
+    let modern = 0;
+    for (let i = 0; i < 1000; i += 1) {
+      if (resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'mix', random: () => i / 1000 }) === 'modern') modern += 1;
+    }
+    expect(modern).toBe(500);
+  });
+
+  it('rolls once per post with Math.random by default and keeps that pick to the end of the post', () => {
+    const roll = vi.spyOn(Math, 'random').mockReturnValue(0.75);
+    let state = createArticleFormatState({ contentMode: 'homefeed', setting: 'mix', structured: { primaryKeyword: '수비상' }, title: 't' });
+    expect(roll).toHaveBeenCalledTimes(1);
+    expect(state.style).toBe('classic');
+    expect(state.pickedFromMix).toBe(true);
+    roll.mockReturnValue(0.1);
+    state = consumeRichUsage(state, { emphasisCount: 1, keywordBoldCount: 1 });
+    state = consumePullQuote(state);
+    state = withFormatStage(withFormatStage(state, 'conclusion'), 'body');
+    expect(state.style).toBe('classic');
+    expect(state.pickedFromMix).toBe(true);
+    expect(roll).toHaveBeenCalledTimes(1);
+  });
+
+  it('a pinned or shopping post is not marked as picked from mix', () => {
+    const random = () => 0.1;
+    expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', random }).pickedFromMix).toBe(false);
+    expect(createArticleFormatState({ contentMode: 'affiliate', setting: 'mix', random }).pickedFromMix).toBe(false);
+    expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'mix', random }).pickedFromMix).toBe(true);
   });
 
   it('maps the config value onto the env key the automation reads', () => {
     expect(BODY_STYLE_ENV_KEY).toBe('BLN_BODY_STYLE');
     expect(bodyStyleEnvValue({ bodyStyle: 'classic' })).toBe('classic');
-    expect(bodyStyleEnvValue({})).toBe('modern');
+    expect(bodyStyleEnvValue({ bodyStyle: 'modern' })).toBe('modern');
+    expect(bodyStyleEnvValue({ bodyStyle: 'mix' })).toBe('mix');
+    expect(bodyStyleEnvValue({})).toBe('mix');
+    expect(bodyStyleEnvValue(undefined)).toBe('mix');
+    expect(bodyStyleEnvValue({ bodyStyle: 'garbage' })).toBe('mix');
+  });
+
+  it('logs the chosen format and says when mix picked it', () => {
+    const NEW = '🎨 글 서식: 새 서식(색 소제목 · 따옴표 인용구 · 색 강조)';
+    const OLD = '🎨 글 서식: 기존 서식(인용구 소제목 · 형광펜)';
+    const state = (contentMode: string, setting: string, roll = 0.1) =>
+      createArticleFormatState({ contentMode, setting, random: () => roll });
+    expect(describeArticleFormat(state('homefeed', 'modern'))).toBe(NEW);
+    expect(describeArticleFormat(state('homefeed', 'classic'))).toBe(OLD);
+    expect(describeArticleFormat(state('homefeed', 'mix', 0.1))).toBe(`${NEW} — 섞기에서 고름`);
+    expect(describeArticleFormat(state('homefeed', 'mix', 0.9))).toBe(`${OLD} — 섞기에서 고름`);
+    expect(describeArticleFormat(state('affiliate', 'mix', 0.1))).toBe(OLD);
   });
 
   it('reads the primary keyword from the embedded policy context, never a whole title', () => {

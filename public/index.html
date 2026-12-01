@@ -1239,6 +1239,16 @@
                             <option value="off">⏹️ 끔 — 팩트체크 교정 안 함</option>
                         </select>
                     </div>
+                    <!-- [2026-12-01] 글 서식 — 섞어서(기본) / 색 글씨 소제목 / 인용구 소제목. 고르는 즉시 저장 (config.bodyStyle · articleBodyStyleChoice.ts) -->
+                    <div id="article-body-style-choice" style="display: flex; align-items: center; gap: 0.75rem; margin-top: 0.85rem;">
+                        <label for="article-body-style-select" style="font-weight: 700; color: var(--text-strong); font-size: 0.85rem; white-space: nowrap;">🎨 글 서식</label>
+                        <select id="article-body-style-select"
+                            style="flex: 1; padding: 0.55rem 0.75rem; background: var(--bg-primary); border: 1px solid rgba(99, 102, 241, 0.4); border-radius: 8px; color: var(--text-strong); font-size: 0.82rem; cursor: pointer;">
+                            <option value="mix" selected>섞어서</option>
+                            <option value="modern">색 글씨 소제목</option>
+                            <option value="classic">인용구 소제목</option>
+                        </select>
+                    </div>
                 </div>
 
                 <!-- ✅ 공정위 문구 (발행 모드 바로 아래, 항상 보임) -->

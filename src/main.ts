@@ -9494,6 +9494,8 @@ const PRESERVE_FIELDS = [
   // [2026-10-21 실측] 빠지면 다중계정 생성이 'gemini' 로 넘어가 키 없는 계정에서 DAILY_EDITORIAL_ENGINE_REQUIRED.
   // 모델 ID(primaryGeminiTextModel)는 위 이유로 빼 두고, 엔진만 남기면 그 엔진의 기본 모델로 돈다.
   'defaultAiProvider',
+  // ===== Article format choice (mix / modern / classic): without it every update resets the pick to mix =====
+  'bodyStyle',
   // ===== 사용자 표시 정보 =====
   'userDisplayName', 'userEmail', 'userTimezone', 'authorName',
 ] as const;

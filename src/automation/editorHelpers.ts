@@ -25,7 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
-import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, modernRichFormatFor, withFormatStage } from './articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, describeArticleFormat, modernRichFormatFor, withFormatStage } from './articleBodyStyle.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
 import {
@@ -727,7 +727,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
   // retry 재실행 시 이미 삽입된 공정문구를 다시 타이핑하지 않도록 함
   let ftcAlreadyInserted = false;
   self.__richPasteThemes = pickRichArticleThemes();
-  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default modern).
+  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default mix: rolled once here, kept to the end of the post).
   self.__articleFormat = createArticleFormatState({
     contentMode: resolved.contentMode,
     affiliateLink: resolved.affiliateLink,
@@ -735,7 +735,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
     structured: resolved.structuredContent,
     title: resolved.title,
   });
-  self.log(`🎨 글 서식: ${self.__articleFormat.style === 'modern' ? '새 서식(색 소제목 · 따옴표 인용구 · 색 강조)' : '기존 서식(인용구 소제목 · 형광펜)'}`);
+  self.log(describeArticleFormat(self.__articleFormat));
   // [SPEC-STABILITY-2026 R2] Reset stale expectations from a previous post so
   // the pre-publish assertion never judges this run against old plans.
   self.__prePublishExpectations = null;

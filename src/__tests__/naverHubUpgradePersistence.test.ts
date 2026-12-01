@@ -96,6 +96,14 @@ describe('Naver API HUB credentials survive a version upgrade', () => {
     expect(read(root)).not.toHaveProperty('primaryGeminiTextModel');
   });
 
+  it.each(['mix', 'modern', 'classic'])('keeps the chosen article format (%s) across an upgrade', async value => {
+    write(root, { bodyStyle: value, primaryGeminiTextModel: 'obsolete-model' });
+    write(root, { bodyStyle: value, humanizerIntensity: 'strong' }, 'settings_account.json');
+    await upgradeHarness(root).wipe('2.11.409', '2.11.410');
+    expect(read(root)).toMatchObject({ bodyStyle: value });
+    expect(read(root)).not.toHaveProperty('primaryGeminiTextModel');
+  });
+
   it('leaves first-launch settings untouched', async () => {
     const settings = { naverHubClientId: 'fixture-id', primaryGeminiTextModel: 'existing-model' };
     write(root, settings);

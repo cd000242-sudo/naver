@@ -125,6 +125,8 @@ function loginHubNaverRow(): HTMLElement {
   line.dataset.site = 'naver';
   const manage = loginHubButton('manage', '계정 관리 열기');
   manage.addEventListener('click', () => {
+    // Close the 로그인 관리 window first so the account manager is not left behind it.
+    manage.closest('dialog')?.close();
     const openWindow = (window as unknown as { openAccountManageWindow?: () => Promise<void> }).openAccountManageWindow;
     void openWindow?.();
   });

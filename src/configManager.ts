@@ -212,12 +212,13 @@ export interface AppConfig {
   humanizerIntensity?: 'light' | 'strong';
 
   /**
-   * [2026-11-29] 글 서식. **기본 'modern'**(색 소제목 · 따옴표 인용구 · 색 강조 · 끝 질문 색 글씨) — 2026-12-01 실제 편집기 임시저장으로 확인.
-   * 'classic' 이라고 적으면 예전 서식(인용구 2번 소제목 + 형광펜).
-   * 쇼핑(제휴) 글은 설정과 관계없이 예전 서식.
-   * 화면 칸 없음 — settings.json 에 직접 적는 값. applyConfigToEnv 가 BLN_BODY_STYLE 로 넘긴다.
+   * [2026-11-29] Article format. **Default 'mix' (2026-12-01)**: each post rolls once at its start and gets
+   * 'modern' (coloured subheadings, quotation 1, colour emphasis, coloured closing question) or
+   * 'classic' (quotation 2 subheadings + highlights) with equal odds, then keeps it to the end.
+   * 'modern' / 'classic' pin one format. Shopping (affiliate) posts are always classic.
+   * Picked on the publish screen (글 서식, articleBodyStyleChoice.ts); applyConfigToEnv hands it to the automation as BLN_BODY_STYLE.
    */
-  bodyStyle?: 'modern' | 'classic';
+  bodyStyle?: 'mix' | 'modern' | 'classic';
 
   /**
    * [2026-09-22 Critique Loop] 초안 → 비평 → 부분 수정 → 검증 → 최종 판정 루프. **기본 OFF**.
