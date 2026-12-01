@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T10:26:16.776Z",
+ "builtAt": "2026-12-01T10:36:20.849Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,81 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "김정은 국빈 방중",
+   "keyword": "이호 교수 총장 후보 선출",
    "sources": [
     "daum"
    ],
-   "articles90": 73,
-   "recent20": 11,
-   "press": 47,
-   "firstArticleAt": "2026-12-01T08:59:00.000Z",
-   "exclusive": true,
+   "articles90": 24,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T09:16:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[기획] 국빈으로 만난 北·中 정상… 북핵 인정·북미회담 논의",
-     "press": "dt.co.kr",
+     "title": "'그알' 법의학자 이호 교수, 전북대 20대 총장 1순위 후보자 선출",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T10:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360671?sid=102"
+    },
+    {
+     "title": "전북대 제20대 총장 1순위 임용 후보자로 선출된 이호 교수",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-01T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062265?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016474855?sid=102"
     },
     {
-     "title": "주애 대신 리설주 내세운 김정은…외교 관행 따르기?",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-01T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980709?sid=100"
-    },
-    {
-     "title": "김정은 방중…북중 경협 어디까지?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290825"
+     "title": "전북대 차기 총장 1순위 후보에 이호 교수… 결선서 57.17% 득표",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T10:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012825?sid=102"
     }
    ]
   },
   {
-   "keyword": "북중 정상회담",
+   "keyword": "기소",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T09:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은·시진핑, 베이징서 정상회담…북중 관계·국제 현안 논의",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122291"
-    },
-    {
-     "title": "김정은 방중…북중 경협 어디까지?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290825"
-    },
-    {
-     "title": "정의혜 외교부 차관보 다이빙 중국 대사 면담…북중 회담 전망 논의",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834888?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "신용한 충북지사 불구속 기소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T08:57:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,16 +61,16 @@
      "link": "https://www.newspim.com/news/view/20261201001284"
     },
     {
+     "title": "地選 때 허위재산 신고 의혹, 강은희 교육감 불구속 기소",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-01T10:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043444?sid=102"
+    },
+    {
      "title": "'선거법 위반' 신용한, 현직 충북지사로 첫 기소",
      "press": "ccdn.co.kr",
      "publishedAt": "2026-12-01T10:14:00.000Z",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114950"
-    },
-    {
-     "title": "‘차명폰 부정경선’ 혐의 신용한 충북지사 불구속 기소",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834887?sid=102"
     }
    ]
   },
@@ -111,75 +79,138 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 16,
+   "recent20": 6,
+   "press": 15,
    "firstArticleAt": "2026-12-01T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, 한·일 등 49개국 '무비자 정책' 2028년 말까지 연장",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786286"
+     "title": "앞으로도 비자 없이 중국여행… 中 “무비자 정책 28년말까지 연장”",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-01T10:34:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261201518967?OutUrl=naver"
     },
     {
-     "title": "정의혜 외교부 차관보 다이빙 중국 대사 면담…북중 회담 전망 논의",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834888?sid=100"
+     "title": "中, 한국인 '30일 무비자' 2028년까지 연장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360673?sid=104"
     },
     {
-     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T09:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141611"
+     "title": "中, 韓日 등 49개국 무비자 정책 2년 더 연장…정부 \"환영\"(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474857?sid=104"
     }
    ]
   },
   {
-   "keyword": "쿠팡 세금계산서 의혹 수사",
+   "keyword": "국민의힘 조작징계",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T09:03:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T09:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
-     "press": "seoul.co.kr",
+     "title": "국민의힘, 한동훈 의원 징계 놓고 의총서 옥신각신",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-01T10:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980713?sid=100"
+    },
+    {
+     "title": "장동혁 빠진 김빠지는 국민의힘 의총···해법없는 성토만 난무",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-01T10:15:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499454"
+    },
+    {
+     "title": "장동혁 없는 장동혁 성토 의원총회…국민의힘 '조작 징계' 의혹 두고 충...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T10:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001280"
+    }
+   ]
+  },
+  {
+   "keyword": "강릉 산불",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T09:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강풍 타고 번진 강릉 산불…\"몸만 서둘러 대피\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931816?sid=161"
+    },
+    {
+     "title": "강릉에 또 산불…‘초속 18m’ 강풍 타고 삽시간에 번져",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369274?sid=102"
+    },
+    {
+     "title": "봄철 기압계가 몰고온 강풍…‘12월 산불 역대 2위’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304754?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 민주당 분열 사태",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T09:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민 “李, 권력 중독자 尹 닮아간다”…소설 동물농장 빗대 與 비판",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569333?sid=100"
+    },
+    {
+     "title": "유시민 “최민희 중징계, 민주당이 위기 겪는 증상 가운데 하나”",
+     "press": "kyeonggi.com",
      "publishedAt": "2026-12-01T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705056?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/666/0000134677?sid=100"
     },
     {
-     "title": "경찰, '허위 세금계산서로 매출 뻥튀기 의혹' 쿠팡 수사 착수",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215929?sid=102"
-    },
-    {
-     "title": "서울청, 쿠팡 '허위 세금계산서 의혹' 수사 착수",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-01T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539283?sid=102"
+     "title": "유시민 \"나를 욕하지 않아도 반명? 청와대는 침묵으로 방관\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T10:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654622?sid=100"
     }
    ]
   },
   {
    "keyword": "경주 산불 주불 진화 완료",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T09:02:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T09:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,15 +235,15 @@
    ]
   },
   {
-   "keyword": "서정민 법무부 차관 임명",
+   "keyword": "법무부 차관 서정민 임명",
    "sources": [
     "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T08:58:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T09:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,77 +268,13 @@
    ]
   },
   {
-   "keyword": "SM, 스테이씨 소속 하이업 인수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T08:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SM, 100억원 투입해 하이업 품는다…스테이씨·언차일드 합류",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-01T10:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849181"
-    },
-    {
-     "title": "SM, 하이업엔터 지분 74.6% 100억원에 인수…멀티 레이블 강화",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449190?sid=101"
-    },
-    {
-     "title": "SM, 프로듀서 '라도' 소속 하이업엔터테인먼트 인수",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-01T09:28:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603638"
-    }
-   ]
-  },
-  {
-   "keyword": "김종철 청장 마약 회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T08:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 마약범죄 소탕에 전국 수사망 가동…해외 공급책까지 추적",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-01T10:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849182"
-    },
-    {
-     "title": "'마약 전면전' 나선 경찰… \"위장수사 후속 준비 본격화\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612661?sid=102"
-    },
-    {
-     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "교육감 간담회 한성숙 총리",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T09:13:00.000Z",
    "exclusive": false,
@@ -330,39 +297,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-01T09:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014357122?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "mc 캉캉",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T08:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[추모] 웃음과 온기를 나눈 사람, MC캉캉 김보규를 기억하며",
-     "press": "ttlnews.com",
-     "publishedAt": "2026-12-01T10:10:00.000Z",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168291"
-    },
-    {
-     "title": "'MC캉캉' 김보규, 지병으로 별세…향년 45세",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T09:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523400"
-    },
-    {
-     "title": "[단독]개그맨 故김보규, 혈액암 투병 중이었다..웃음 남기고 떠난 'MC캉...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T08:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491357"
     }
    ]
   },
@@ -397,14 +331,70 @@
      "link": "https://m.sports.naver.com/volleyball/article/382/0001307897"
     }
    ]
+  },
+  {
+   "keyword": "김종철 청장 마약 회의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T09:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 마약범죄 소탕에 전국 수사망 가동…해외 공급책까지 추적",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-01T10:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849182"
+    },
+    {
+     "title": "'마약 전면전' 나선 경찰… \"위장수사 후속 준비 본격화\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612661?sid=102"
+    },
+    {
+     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1893,
-  "matched": 866,
-  "avgLeadMin": 730,
+  "flagged": 1895,
+  "matched": 870,
+  "avgLeadMin": 727,
   "recent": [
+   {
+    "keyword": "북중 정상회담",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-01T19:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "네이버 멤버십",
+    "hitKeyword": "네이버 멤버십 개편",
+    "hitAt": "2026-12-01T19:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "시진핑 인민대회당서 환영식",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-01T19:30:00+09:00",
+    "leadMin": 44
+   },
+   {
+    "keyword": "김정은 국빈 방중",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-01T19:30:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "서울시 자치구 이양 법안",
     "hitKeyword": "송승환 서울시 문화상 수상",
@@ -440,30 +430,6 @@
     "hitKeyword": "김정은 중국 국빈 방문",
     "hitAt": "2026-12-01T18:30:00+09:00",
     "leadMin": 24
-   },
-   {
-    "keyword": "코스피 4거래일째 상승",
-    "hitKeyword": "코스피 나흘 연속 상승",
-    "hitAt": "2026-12-01T18:30:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "김정은, 베이징 도착",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-01T18:30:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "투자",
-    "hitKeyword": "유진투자증권 다올 인수 결정",
-    "hitAt": "2026-12-01T18:00:00+09:00",
-    "leadMin": 680
-   },
-   {
-    "keyword": "저스트 메이크업2 참가자들",
-    "hitKeyword": "저스트 메이크업2",
-    "hitAt": "2026-12-01T18:00:00+09:00",
-    "leadMin": 176
    }
   ]
  }
