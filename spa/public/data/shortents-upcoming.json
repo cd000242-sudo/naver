@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T16:08:39.347Z",
+ "builtAt": "2026-12-01T16:18:43.082Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "김원중",
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T14:42:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T15:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,43 +73,11 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012305071?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T14:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 한-일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-01T15:28:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113613"
-    },
-    {
-     "title": "외교차관보, 중국 대사 면담…\"북중 교류, 한반도 평화 기여하길\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407347?sid=100"
-    },
-    {
-     "title": "무비자 중국 입국 2년 연장",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T14:40:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000563"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1904,
+  "flagged": 1903,
   "matched": 865,
   "avgLeadMin": 722,
   "recent": [
