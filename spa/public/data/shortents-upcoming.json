@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T20:30:15.935Z",
+ "builtAt": "2026-12-01T20:40:19.838Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 26,
  "candidates": [
   {
+   "keyword": "ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 40,
+   "recent20": 15,
+   "press": 23,
+   "firstArticleAt": "2026-12-01T20:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "요즘 난리 난 ‘AI 안경’…골프장에서 잘못 썼다간 ‘이것’된다고? [...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T20:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179712?sid=101"
+    },
+    {
+     "title": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T20:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449296?sid=101"
+    },
+    {
+     "title": "아마존, 자체AI '에르고' 공개…中주도 개방형 모델 시장 도전",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475098?sid=105"
+    }
+   ]
+  },
+  {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 15,
+   "recent20": 5,
+   "press": 13,
    "firstArticleAt": "2026-12-01T19:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'젠슨황 호위무사' 엔비디아 법무총괄도 청문회 선다",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547061?sid=101"
+     "title": "트럼프 “젠슨 황 청문회 발언 진실해 보여…복귀시킨 건 옳은 결정”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569438?sid=104"
     },
     {
-     "title": "트럼프 “‘불륜녀 中 첩자인지 몰랐다’ 젠슨 황 발언 매우 진실해보여...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T20:22:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020003"
+     "title": "[핫이슈] 젠슨 황 \"앨리스 황을 스파이로 보지 않았다\"…미 의회 조사, ...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-01T20:32:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94418"
     },
     {
-     "title": "젠슨 황 \"중국 스파이라 생각 안 해\"...트럼프 또 엄호",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T20:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440962?sid=104"
+     "title": "젠슨황 \"앨리스, 스파이 의심 안해…기밀정보 안줬다\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931923?sid=104"
     }
    ]
   },
@@ -77,9 +109,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1902,
-  "matched": 862,
-  "avgLeadMin": 723,
+  "flagged": 1901,
+  "matched": 861,
+  "avgLeadMin": 724,
   "recent": [
    {
     "keyword": "기온",
