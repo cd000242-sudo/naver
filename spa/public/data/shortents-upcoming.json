@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T22:41:14.644Z",
+ "builtAt": "2026-12-01T22:51:24.717Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 8,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T21:14:00.000Z",
+   "articles90": 39,
+   "recent20": 10,
+   "press": 32,
+   "firstArticleAt": "2026-12-01T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은·시진핑, 6개월 만에 회담…\"북중관계 발전, 대외관계 제1전략사...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316719"
+     "title": "北 \"조중, 공고한 전략관계 발전\"..북중회담 늑장 보도",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612797?sid=100"
     },
     {
-     "title": "북중 밀착에 침묵한 트럼프…시진핑 메시지 기다리나",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931980?sid=104"
+     "title": "北, 정상회담 결과 공개…김정은 \"북중관계 발전, 대외정책 제1과업\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449332?sid=100"
     },
     {
-     "title": "北, 북중회담 보도…김정은 \"북중관계 발전, 대외정책 제1의 전략적 과...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321384?sid=100"
+     "title": "[오늘의 신문] 북중 정상 전략적 밀착 재확인·내년도 예산안 처리 법정...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-01T22:46:00.000Z",
+     "link": "http://kor.theasian.asia/archives/423933"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 7,
+   "articles90": 26,
+   "recent20": 8,
    "press": 24,
-   "firstArticleAt": "2026-12-01T21:16:00.000Z",
+   "firstArticleAt": "2026-12-01T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은·시진핑, 6개월 만에 회담…\"북중관계 발전, 대외관계 제1전략사...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316719"
+     "title": "北 \"조중, 공고한 전략관계 발전\"..북중회담 늑장 보도",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612797?sid=100"
     },
     {
-     "title": "김정은·시진핑, 전략적 협력 강화...“주권·안보·발전이익 공동 수호...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73853"
+     "title": "北, 정상회담 결과 공개…김정은 \"북중관계 발전, 대외정책 제1과업\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449332?sid=100"
     },
     {
-     "title": "북 매체 \"김정은, 북·중 전략적 관계 강조…대외정책 제1 전략적 과업\"",
+     "title": "北, 북중정상회담 보도…“가장 특수하고 진실하며 공고한 전략적 관계...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T22:44:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020009"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 관세 정책",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T21:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"한국·일본서 생산하며 엄청난 관세 내야 해\"",
      "press": "sidae.com",
-     "publishedAt": "2026-12-01T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166372?sid=104"
+     "publishedAt": "2026-12-01T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166375?sid=104"
+    },
+    {
+     "title": "\"관세 없었다면 美 웃음거리 됐을 것\"…트럼프, 韓 거론 투자 압박",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850545?sid=104"
+    },
+    {
+     "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407399?sid=104"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-12-01T21:30:00.000Z",
    "exclusive": false,
@@ -107,34 +139,66 @@
    ]
   },
   {
-   "keyword": "트럼프 관세 정책",
+   "keyword": "한국 U-17 일본에 0-3 패배",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T21:20:00.000Z",
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"관세 없었다면 美 웃음거리 됐을 것\"…트럼프, 韓 거론 투자 압박",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850545?sid=104"
+     "title": "U-17 월드컵 한일전 패배, 공일증 우려",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T22:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291097"
     },
     {
-     "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407399?sid=104"
+     "title": "한일전 무실점 3-0 틀어막더니…일본 센터백 자신감 \"한국 9번과 20번 끝...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-01T22:42:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/411/0000090784"
     },
     {
-     "title": "트럼프 \"한중일서 생산하면 막대한 관세…미국에 공장 지으면 관세 면제...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395246?sid=104"
+     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179563"
+    }
+   ]
+  },
+  {
+   "keyword": "강균성 유하진 결혼식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T21:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[스브스夜] '동상이몽2' 노을 강균성, \"청혼의 진짜 주인공 찾았다\"···...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-01T22:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328429"
+    },
+    {
+     "title": "14살 차이 결혼에 '혼전순결'까지…강균성♥유하진, 러브 스토리 공개했...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787104"
+    },
+    {
+     "title": "애칭은 '아기공주'…강균성, '강민경 닮은꼴' 14살 연하 아내 유하진 최...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T22:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129723"
     }
    ]
   },
@@ -144,13 +208,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 10,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T22:16:00.000Z",
+   "articles90": 10,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:28:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "12/2 투데이 주요 뉴스",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-12-01T22:45:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1548317"
+    },
     {
      "title": "[포토뉴스] 고제열 대전시의원, 민주노총 대전본부 감사패 받아",
      "press": "daily.hankooki.com",
@@ -162,12 +232,38 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-01T22:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002836947?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전광훈 구속영장 기각",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T21:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'불법 정치자금 혐의' 전광훈 구속영장 기각…취재진에 막말도",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-01T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980758?sid=102"
     },
     {
-     "title": "[KFT 모닝 브리프] 2026.12.02 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-01T22:34:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18"
+     "title": "\"너 나한테 죽을래\"…전광훈, '교회 자금 102억 빼돌렸냐'는 취재진에 막...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612792?sid=102"
+    },
+    {
+     "title": "[천지일보 이슈종합] 북중 정상회담·김정은 방중·전광훈 구속 기각·세...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453921"
     }
    ]
   },
@@ -176,10 +272,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T21:16:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,173 +298,13 @@
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120794"
     }
    ]
-  },
-  {
-   "keyword": "강균성 유하진 결혼식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T21:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "14살 차이 결혼에 '혼전순결'까지…강균성♥유하진, 러브 스토리 공개했...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787104"
-    },
-    {
-     "title": "애칭은 '아기공주'…강균성, '강민경 닮은꼴' 14살 연하 아내 유하진 최...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T22:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129723"
-    },
-    {
-     "title": "'유하진♥' 강균성, 14살 차이 문제없다...\"남성 호르몬 수치는 20대\" (동...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085922"
-    }
-   ]
-  },
-  {
-   "keyword": "한국 U-17 일본에 0-3 패배",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179563"
-    },
-    {
-     "title": "한국 U-17 축구, 일본에 0-3 패배…월드컵 16강 무산",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T22:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786319"
-    },
-    {
-     "title": "조별리그 3전 전승의 기세, ‘한일전’서 멈췄다…U-17 또 32강 탈락",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T21:51:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/011/0004688388"
-    }
-   ]
-  },
-  {
-   "keyword": "기아 스포티지",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'세단 밀어낸 RV' 현대차·기아 국내 고객 10명 중 6명 선택, 이유는?",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321381?sid=103"
-    },
-    {
-     "title": "현대차 11%↓·기아 역대최고...미 시장 11월 판매 엇갈린 성적표",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440988?sid=104"
-    },
-    {
-     "title": "'형보다 나은 아우' 기아, 9개월 연속 성장…현대차는 14개월째 판매 감...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-01T22:02:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327110/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "전광훈 구속영장 기각",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"너 나한테 죽을래\"…전광훈, '교회 자금 102억 빼돌렸냐'는 취재진에 막...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612792?sid=102"
-    },
-    {
-     "title": "[천지일보 이슈종합] 북중 정상회담·김정은 방중·전광훈 구속 기각·세...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453921"
-    },
-    {
-     "title": "'정치자금법 위반 혐의' 전광훈 목사 구속영장 기각",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-01T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087358?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 12월 2일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2026년 12월 2일 수요일 띠별 운세… 호랑이·말·토끼띠 ...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-01T22:18:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085068"
-    },
-    {
-     "title": "[오늘의 운세] 2일 수요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-01T21:26:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196254"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 2일 (수) 띠별운세 '급한 일부터 차근차근 풀...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-01T21:16:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105043"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1908,
-  "matched": 888,
-  "avgLeadMin": 734,
+  "flagged": 1906,
+  "matched": 887,
+  "avgLeadMin": 735,
   "recent": [
    {
     "keyword": "조운파 별세",
