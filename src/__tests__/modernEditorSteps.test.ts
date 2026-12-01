@@ -16,7 +16,7 @@ import {
 
 function fakeSelf(style: 'homefeed' | 'affiliate' = 'homefeed') {
   return {
-    __articleFormat: createArticleFormatState({ contentMode: style, structured: {}, title: 't' }),
+    __articleFormat: createArticleFormatState({ contentMode: style, setting: 'modern', structured: {}, title: 't' }),
     log: vi.fn(),
     setFontSize: vi.fn(async () => undefined),
     typeSubtitleWithRetry: vi.fn(async (_f: unknown, _p: unknown, text: string) => text),

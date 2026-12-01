@@ -727,7 +727,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
   // retry 재실행 시 이미 삽입된 공정문구를 다시 타이핑하지 않도록 함
   let ftcAlreadyInserted = false;
   self.__richPasteThemes = pickRichArticleThemes();
-  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default modern).
+  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default classic until the new format is confirmed live).
   self.__articleFormat = createArticleFormatState({
     contentMode: resolved.contentMode,
     affiliateLink: resolved.affiliateLink,

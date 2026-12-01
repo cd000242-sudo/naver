@@ -212,8 +212,9 @@ export interface AppConfig {
   humanizerIntensity?: 'light' | 'strong';
 
   /**
-   * [2026-11-29] 글 서식. **기본 'modern'**(색 소제목 · 따옴표 인용구 · 색 강조 · 끝 질문 색 글씨).
-   * 'classic' 이면 예전 서식(인용구 2번 소제목 + 형광펜). 쇼핑(제휴) 글은 설정과 관계없이 예전 서식.
+   * [2026-11-29] 글 서식. 'modern' = 색 소제목 · 따옴표 인용구 · 색 강조 · 끝 질문 색 글씨.
+   * **기본은 'classic'**(예전 서식: 인용구 2번 소제목 + 형광펜) — 새 서식은 실제 편집기 확인 전이라 직접 'modern' 이라고 적어야 켜진다(2026-12-01).
+   * 쇼핑(제휴) 글은 설정과 관계없이 예전 서식.
    * 화면 칸 없음 — settings.json 에 직접 적는 값. applyConfigToEnv 가 BLN_BODY_STYLE 로 넘긴다.
    */
   bodyStyle?: 'modern' | 'classic';

@@ -14,25 +14,25 @@ import {
 } from '../automation/articleBodyStyle';
 
 describe('article body style (2026-11-29 reference-post format)', () => {
-  it('defaults to the new format; only an explicit "classic" restores the old one', () => {
-    expect(normalizeBodyStyleSetting(undefined)).toBe('modern');
-    expect(normalizeBodyStyleSetting('')).toBe('modern');
-    expect(normalizeBodyStyleSetting('modern')).toBe('modern');
-    expect(normalizeBodyStyleSetting(' Classic ')).toBe('classic');
-    expect(normalizeBodyStyleSetting('anything-else')).toBe('modern');
+  it('defaults to the previous format until the new one is confirmed in the real editor; only an explicit "modern" turns it on', () => {
+    expect(normalizeBodyStyleSetting(undefined)).toBe('classic');
+    expect(normalizeBodyStyleSetting('')).toBe('classic');
+    expect(normalizeBodyStyleSetting(' Modern ')).toBe('modern');
+    expect(normalizeBodyStyleSetting('classic')).toBe('classic');
+    expect(normalizeBodyStyleSetting('anything-else')).toBe('classic');
   });
 
   it('keeps shopping (affiliate) posts on the old format regardless of the setting', () => {
     expect(resolveArticleBodyStyle({ contentMode: 'affiliate' })).toBe('classic');
     expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x' })).toBe('classic');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('modern');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic' })).toBe('classic');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('classic');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'modern' })).toBe('modern');
   });
 
   it('maps the config value onto the env key the automation reads', () => {
     expect(BODY_STYLE_ENV_KEY).toBe('BLN_BODY_STYLE');
     expect(bodyStyleEnvValue({ bodyStyle: 'classic' })).toBe('classic');
-    expect(bodyStyleEnvValue({})).toBe('modern');
+    expect(bodyStyleEnvValue({})).toBe('classic');
   });
 
   it('reads the primary keyword from the embedded policy context, never a whole title', () => {
@@ -47,7 +47,7 @@ describe('article body style (2026-11-29 reference-post format)', () => {
   });
 
   it('builds a per-post budget and hands out at most one emphasis/keyword bold per paste', () => {
-    const state = createArticleFormatState({ contentMode: 'homefeed', structured: { primaryKeyword: '수비상' }, title: 't' });
+    const state = createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', structured: { primaryKeyword: '수비상' }, title: 't' });
     expect(state.style).toBe('modern');
     const format = modernRichFormatFor(state);
     expect(format).toEqual({
@@ -65,7 +65,7 @@ describe('article body style (2026-11-29 reference-post format)', () => {
   });
 
   it('consumes budgets immutably and stops at zero', () => {
-    const start = createArticleFormatState({ contentMode: 'homefeed', structured: {}, title: 't' });
+    const start = createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', structured: {}, title: 't' });
     let state = start;
     for (let i = 0; i < 10; i += 1) state = consumeRichUsage(state, { emphasisCount: 1, keywordBoldCount: 1 });
     expect(start.emphasisLeft).toBe(4);
@@ -78,7 +78,7 @@ describe('article body style (2026-11-29 reference-post format)', () => {
   });
 
   it('turns the closing question on only in the conclusion stage', () => {
-    const state = createArticleFormatState({ contentMode: 'homefeed', structured: {}, title: 't' });
+    const state = createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', structured: {}, title: 't' });
     expect(modernRichFormatFor(withFormatStage(state, 'conclusion'))?.closingQuestion).toBe(true);
     expect(modernRichFormatFor(withFormatStage(state, 'body'))?.closingQuestion).toBe(false);
   });
