@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T07:04:33.897Z",
+ "builtAt": "2026-12-01T07:14:37.935Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 90,
-   "recent20": 13,
+   "recent20": 9,
    "press": 56,
-   "firstArticleAt": "2026-12-01T05:58:00.000Z",
+   "firstArticleAt": "2026-12-01T05:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 베이징 도착, 44년 만의 국빈 방중 일정 돌입",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-01T07:00:00.000Z",
-     "link": "https://vop.co.kr/A00001697852.html"
+     "title": "中신화통신 \"김정은 베이징 도착\" 첫 국빈 방중, 시진핑과 회담",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612507?sid=104"
     },
     {
-     "title": "[속보] \"北 김정은, 베이징 도착\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T07:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850366?sid=104"
+     "title": "北김정은, 베이징 도착…'첫 中 국빈방문' 일정 돌입(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T07:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474441?sid=104"
     },
     {
-     "title": "외교부, 김정은 방중에 \"中과 한반도·대북 문제 긴밀히 소통 중\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T06:59:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001042"
+     "title": "北김정은, 베이징 도착…44년 만의 국빈방문, 中 최고 예우 주목(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014356677?sid=104"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 26,
+   "articles90": 46,
+   "recent20": 31,
    "press": 35,
-   "firstArticleAt": "2026-12-01T06:28:00.000Z",
+   "firstArticleAt": "2026-12-01T06:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "계룡건설, 희망2027 나눔캠페인에 2억 원 기탁…지역사회 상생 실천",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244799"
+     "title": "충북사회복지공동모금회, 희망2027 나눔캠페인 출범",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122244"
     },
     {
-     "title": "[포토뉴스] 계룡건설, 희망 2027 나눔캠페인에 성금 2억 원 기탁",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430970"
+     "title": "계룡건설, 2027 나눔캠페인서 성금 2억원 기탁",
+     "press": "ceoscoredaily.com",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://www.ceoscoredaily.com/page/view/2026120116053861607"
     },
     {
-     "title": "영천시, 희망2027 나눔캠페인···6억원 모금 목표",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=817911"
+     "title": "계룡건설, 희망 2027 나눔캠페인에 성금 2억 원 기탁",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688169?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 40,
+   "recent20": 32,
+   "press": 33,
+   "firstArticleAt": "2026-12-01T06:47:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "AI 가수의 ‘차트 역습’⋯ 고심 깊어진 토종 음원 플랫폼",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://www.viva100.com/article/20261201501202"
+    },
+    {
+     "title": "구리값 '15년 만의 최악' 딛고 반등…AI 매수세 복귀",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418356?sid=104"
+    },
+    {
+     "title": "서산시, '사전계약·통합발주 성과'... 전산·AI 예산 3억 7천만 원 아껴",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-01T07:10:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517094"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 7,
-   "press": 29,
-   "firstArticleAt": "2026-12-01T05:38:00.000Z",
+   "articles90": 28,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[삐딱경제] 신재욱·배광수 출범 첫해에...'담합·유출' 덧씌워진 NH투자...",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-01T07:06:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97686"
+    },
     {
      "title": "NH투자증권, 해킹 피해…고객·임직원 등 5102명 정보 유출",
      "press": "econovill.com",
@@ -97,44 +135,6 @@
      "press": "mbnmoney.mbn.co.kr",
      "publishedAt": "2026-12-01T06:58:00.000Z",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974420"
-    },
-    {
-     "title": "NH투자증권 해킹으로 5102명 정보 유출…증권업계 보안 사고 잇따라",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-01T06:56:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261201500462"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 35,
-   "recent20": 28,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T06:33:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "AI 에이전트 서비스 제공 전 소비자 교육 추진…오류 책임 기준 마련",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=63245"
-    },
-    {
-     "title": "AI가 일터 바꾸는데 … \"막막한 中企 도와드려요\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771644?sid=101"
-    },
-    {
-     "title": "이 대통령, ‘모두의 AI’ 데이터 배당 제안…“많이 쓸수록 혜택”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261201501185"
     }
    ]
   },
@@ -144,13 +144,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 19,
    "firstArticleAt": "2026-12-01T05:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한일 100억달러 통화스와프 3년 연장··· \"역내 금융안전망 강화\"",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-01T07:05:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644528"
+    },
     {
      "title": "한일, 100억弗 통화스와프 3년 연장 계약 체결",
      "press": "news.einfomax.co.kr",
@@ -162,12 +168,6 @@
      "press": "mbnmoney.mbn.co.kr",
      "publishedAt": "2026-12-01T06:58:00.000Z",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974419"
-    },
-    {
-     "title": "한일 통화스와프 3년 더…100억달러 외환 안전판 유지",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-01T06:56:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061313"
     }
    ]
   },
@@ -176,13 +176,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 16,
+   "articles90": 22,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-01T05:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'저스트 메이크업2', 5MC·다양성으로 확장한 K-뷰티 서바이벌(종합)",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T07:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557355"
+    },
     {
      "title": "이효리 하차에 입 열었다…MC 교체한 '저스트 메이크업2' PD, \"시즌1 끝나...",
      "press": "tenasia.co.kr",
@@ -194,12 +200,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-01T06:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014356624"
+    }
+   ]
+  },
+  {
+   "keyword": "다올투자증권",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 8,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T05:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유진투자증권, 다올투자증권 3천억원에 경영권 인수",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474444?sid=101"
     },
     {
-     "title": "서바이벌 출신 자매 탄생했다…'흑백' 윤주모 친동생, '저스트 메이크업...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T06:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787021"
+     "title": "[속보] 유진투자증권, 다올투자증권 3천억원에 인수 합병 결정",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360500?sid=101"
+    },
+    {
+     "title": "유진투자증권, 다올투자증권 3002억원에 인수…2년 내외 합병 추진",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-01T07:10:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733625"
     }
    ]
   },
@@ -208,13 +240,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T05:36:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "넥슨, 메이플본부장에 김창섭 디렉터 선임",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161194"
+    },
     {
      "title": "김창섭, 넥슨 '메이플스토리 IP 사령탑' 올랐다",
      "press": "gametoc.co.kr",
@@ -226,44 +264,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-01T06:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001208587?sid=105"
-    },
-    {
-     "title": "넥슨, 김창섭 메이플본부장 선임… '메이플스토리' IP 사업 총괄",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-01T06:14:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002284"
-    }
-   ]
-  },
-  {
-   "keyword": "재정",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 9,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T06:46:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "구미시, 중앙부처 고위급 연쇄 접촉...핵심 SOC·재정 확보 총력전",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T07:00:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=888957"
-    },
-    {
-     "title": "용인시의회, 개발사업 재정·안전 점검…\"시민 일상부터 살펴야\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-01T06:58:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905155"
-    },
-    {
-     "title": "기획처 “중앙재정 237.7조 집행…연말 집행률 97.1% 전망”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T06:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731092?sid=101"
     }
    ]
   },
@@ -272,13 +272,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-12-01T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'경기 양주 3세 아들 학대·사망 혐의' 친부 징역 30년 선고···친모는...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244800"
+    },
     {
      "title": "\"기저귀에 오줌 싸서\" 3살 아들 학대 살해한 친부…징역 30년 선고",
      "press": "edaily.co.kr",
@@ -290,45 +296,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-01T06:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001888549?sid=102"
-    },
-    {
-     "title": "‘3세 학대치사’ 친부 징역 30년 중형 선고…친모 2년 법정구속",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569266?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 한병도 원내대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T05:39:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 한병도 원내대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T06:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768917"
-    },
-    {
-     "title": "의총에서 발언하는 한병도",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T06:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768919"
-    },
-    {
-     "title": "한병도 \"예산안 합의 위해 최선, 불발시 법정 시한 내 처리할 것\" [TF사진...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557326?sid=100"
     }
    ]
   },
@@ -337,30 +304,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 11,
-   "press": 7,
+   "articles90": 41,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-01T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "롯데월드 어드벤처, 쿠키런과 손잡고 겨울 축제 개막",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T07:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688172?sid=103"
+    },
+    {
+     "title": "롯데월드에 등장한 쿠키들",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704981?sid=101"
+    },
+    {
      "title": "눈 내리는 롯데월드, 산타와 함께 '해피 크리스마스 퍼레이드'[노컷네컷...",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-01T06:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004215809?sid=102"
-    },
-    {
-     "title": "[포토] 쿠키런 캐릭터도 함께하는 해피 크리스마스 퍼레이드",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062186?sid=101"
-    },
-    {
-     "title": "[포토] 롯데월드 어드벤처 해피 크리스마스 퍼레이드, 쿠키런 캐릭터들...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062185?sid=101"
     }
    ]
   },
@@ -370,7 +337,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-01T06:02:00.000Z",
    "exclusive": false,
@@ -397,34 +364,99 @@
    ]
   },
   {
+   "keyword": "재정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T06:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경기도 “소방재정 국비 지원, 법으로 제도화해야”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688170?sid=102"
+    },
+    {
+     "title": "정의당 대전시당 \"대전시 재정혁신 속으론 민생 예산 후퇴\"",
+     "press": "gocj.net",
+     "publishedAt": "2026-12-01T07:10:00.000Z",
+     "link": "http://www.gocj.net/news/articleView.html?idxno=155022"
+    },
+    {
+     "title": "군산시 내년 예산 1.28% 감소…재정운용 체질 개선 시급",
+     "press": "jeonmin.co.kr",
+     "publishedAt": "2026-12-01T07:06:00.000Z",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451486"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 한병도 원내대표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T05:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발언하는 한병도 원내대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T06:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768917"
+    },
+    {
+     "title": "의총에서 발언하는 한병도",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T06:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768919"
+    },
+    {
+     "title": "한병도 \"예산안 합의 위해 최선, 불발시 법정 시한 내 처리할 것\" [TF사진...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557326?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "이재명 대구경북발전 시민간담회",
    "sources": [
     "nate"
    ],
    "articles90": 21,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-01T06:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "대구경북발전 시민간담회 발언하는 이 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T07:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014356692?sid=100"
+    },
+    {
+     "title": "토론하는 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T07:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474438?sid=100"
+    },
+    {
      "title": "이재명 대통령, 대구경북발전 시민간담회",
      "press": "newsis.com",
      "publishedAt": "2026-12-01T06:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014356597?sid=100"
-    },
-    {
-     "title": "대구경북발전 시민간담회 입장하는 이 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014356591?sid=100"
-    },
-    {
-     "title": "대구경북발전 시민간담회 발언하는 이재명 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T06:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014356565?sid=100"
     }
    ]
   },
@@ -433,10 +465,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T05:41:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -463,7 +495,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1885,
+  "flagged": 1880,
   "matched": 865,
   "avgLeadMin": 748,
   "recent": [
