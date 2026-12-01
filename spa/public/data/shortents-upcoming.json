@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T23:21:36.136Z",
+ "builtAt": "2026-12-01T23:31:46.896Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "전도연 여우주연상",
+   "keyword": "11월 소비자물가 2.7%",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
+   "articles90": 47,
    "recent20": 13,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T21:58:00.000Z",
-   "exclusive": false,
+   "press": 37,
+   "firstArticleAt": "2026-12-01T22:54:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전도연, 美 뉴욕비평가협회 여우주연상…아시아 배우 최초",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014357567"
+     "title": "11월 소비자물가 2.7% 상승에 정부, 내구재·공공요금·민생침해 집중 점...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122306"
     },
     {
-     "title": "'가능한 사랑', 뉴욕비평가협회 2관왕…전도연 아시아 최초 여우주연상",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-01T23:18:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110178046269"
+     "title": "김장철 채소가격 하락에도…11월 소비자물가 2.7% 상승",
+     "press": "kado.net",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214632?sid=101"
     },
     {
-     "title": "전도연, 뉴욕영화비평가협회 여우주연상…아시아 배우 최초 쾌거",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T23:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771950"
-    }
-   ]
-  },
-  {
-   "keyword": "특수하고 공고한 관계",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 \"북중관계 발전은 대외정책 제1의 전략적 과업\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-01T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538006?sid=104"
-    },
-    {
-     "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931987?sid=100"
-    },
-    {
-     "title": "북 매체 “조-중, 특수하고 공고한 전략적 관계 발전...제1 과업”",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-01T22:58:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327121/?sc=Naver"
+     "title": "김장 채소값은 내렸는데 외식비는 3%↑…11월 물가의 온도차",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-01T23:28:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114349"
     }
    ]
   },
@@ -79,30 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
+   "articles90": 23,
+   "recent20": 6,
+   "press": 23,
    "firstArticleAt": "2026-12-01T22:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동...",
-     "press": "munhwa.com",
+     "title": "영동고속도로 역주행 차량이 부른 비극…80대 부부 숨져",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849262"
+    },
+    {
+     "title": "강원 원주서 역주행하던 승용차와 버스 충돌…80대 부부 사망",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-01T23:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080282?sid=102"
+    },
+    {
+     "title": "영동고속도로서 역주행 차량에 7대 연쇄 충돌…80대 부부 참변",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T23:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202082050806"
+    }
+   ]
+  },
+  {
+   "keyword": "특수하고 공고한 관계",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-01T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北김정은 시진핑 만나 \"북중관계 발전, 대외정책 제1과업\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850587?sid=100"
+    },
+    {
+     "title": "김정은 \"가장 특수한 전략관계\"…시진핑 \"김정은 영도 조선 지지\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215979?sid=100"
+    },
+    {
+     "title": "김정은 \"북중 관계 발전은 제1의 전략적 과업\"…北, 회담 보도 (종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321420?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, 의회 청문회 출석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T22:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 첫 의회 증언서 \"스파이인 줄 몰랐다…中 규제 과하면 화웨이...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T23:26:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719812"
+    },
+    {
+     "title": "젠슨황, 美의회 청문회서 '행정특권' 활용해 묵비권 행사하나",
+     "press": "m-i.kr",
      "publishedAt": "2026-12-01T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836954?sid=102"
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025885"
     },
     {
-     "title": "원주 문막읍 영동고속도 역주행 승용차, 버스와 충돌···80대 부부 숨져",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486406?sid=102"
-    },
-    {
-     "title": "[속보] 고속도로 역주행 쏘나타가 시외버스 정면충돌… 80대 부부 사망",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705195?sid=102"
+     "title": "청문회서 모르쇠로 일관한 젠슨 황 \"앨리스황, 中스파이라 믿지 않아\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654685?sid=104"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T21:52:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T22:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,30 +175,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T21:56:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T22:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"관세 없으면 웃음거리…한중일 생산시 엄청난 관세\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931998?sid=104"
+    },
+    {
+     "title": "트럼프 \"관세 없었다면 미국 웃음거리…한중일서 생산시 엄청난 관세\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T23:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000108"
+    },
     {
      "title": "트럼프 “한중일 생산 땐 엄청난 관세”",
      "press": "viva100.com",
      "publishedAt": "2026-12-01T23:14:00.000Z",
      "link": "https://www.viva100.com/article/20261202500085"
+    }
+   ]
+  },
+  {
+   "keyword": "전도연, 亞배우 최초 여우주연상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전도연, 美 뉴욕영화비평가협회 여우주연상…亞 배우 최초",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557469"
     },
     {
-     "title": "'관세 장벽' 세운 美, 현대차 로봇에 관심…보스턴다이내믹스 찾는다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612804?sid=101"
+     "title": "‘가능한 사랑’ 전도연, 뉴욕비평가협회 여우주연상… 亞배우 최초",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006418647"
     },
     {
-     "title": "트럼프, 韓·中·日 겨냥 \"美서 생산 안 하면 엄청난 관세 물릴 것\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161765?sid=104"
+     "title": "전도연, 亞배우 최초 美뉴욕비평가협회 여우주연상",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T23:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766787?sid=104"
     }
    ]
   },
@@ -176,12 +240,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-01T21:52:00.000Z",
+   "firstArticleAt": "2026-12-01T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[국제유가] 호르무즈 유조선 잇단 기뢰 피격에 급등세",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261202503397?OutUrl=naver"
+    },
     {
      "title": "유조선 피격에 트럼프 강경 발언까지…국제유가 5% 가까이 급등",
      "press": "issuenbiz.com",
@@ -193,44 +263,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-01T23:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000557467?sid=104"
-    },
-    {
-     "title": "호르무즈 유조선 잇단 피격…국제유가 5% 급등",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T23:02:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088775"
-    }
-   ]
-  },
-  {
-   "keyword": "조운파 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'칠갑산'·'옥경이' 작사가 조운파, 1일 별세…향년 83세",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T23:10:00.000Z",
-     "link": "http://www.joynews24.com/view/2032723"
-    },
-    {
-     "title": "'칠갑산'·'옥경이' 작사가 조운파, 향년 83세로 별세",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-01T22:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/417/0001166376"
-    },
-    {
-     "title": "‘칠갑산’·‘옥경이’ 남기고…작사가 조운파, 향년 83세 별세",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T22:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771939"
     }
    ]
   },
@@ -267,7 +299,7 @@
    ]
   },
   {
-   "keyword": "이광수 이선빈 배드민턴 데이트",
+   "keyword": "이광수와 이선빈 배드민턴 데이트",
    "sources": [
     "nate"
    ],
@@ -295,38 +327,6 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-01T22:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000787106"
-    }
-   ]
-  },
-  {
-   "keyword": "고양시",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T22:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고양시, 장항사거리 좌회전 차로 증설 완료…출퇴근길 교통혼잡 개선",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-01T23:14:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261202500005"
-    },
-    {
-     "title": "고양시, 자족용지 활성화 TF 2차 회의 개최…공업물량 확보 총력",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-01T23:14:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261202500008"
-    },
-    {
-     "title": "고양시, 고양연구원장에 김달수·고양문화재단 대표에 최창의 임명",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-01T23:14:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261201500536"
     }
    ]
   },
@@ -363,106 +363,74 @@
    ]
   },
   {
-   "keyword": "논술",
+   "keyword": "승리 아내 응급실행",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:55:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[투데이 라인업] 내년도 예산안 법정 처리 시한 / '한양대 논술 부정행...",
-     "press": "mbn.co.kr",
+     "title": "승리 \"임신 8개월 아내, 공항 취재 후 복부 통증으로 응급실행\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769483"
+    },
+    {
+     "title": "승리, '출산 앞둔' 아내 결국 응급실行…\"극심한 스트레스에 자궁수축\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T22:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129735"
+    },
+    {
+     "title": "승리 \"임신 아내 응급실행..만삭 사진 AI 가짜\" 결국 입 열었다[스타이...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T22:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491475"
+    }
+   ]
+  },
+  {
+   "keyword": "장도연, 김우빈과 술자리 17년 전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김우빈 “장도연, 과거 술자리서 모태솔로 고백‥인상 깊었다” (살롱드...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193161"
+    },
+    {
+     "title": "김우빈, 알고보니 데뷔 전 장도연과 만난 사이였다…\"지인 소개, 당시 모...",
+     "press": "tenasia.co.kr",
      "publishedAt": "2026-12-01T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980770?sid=102"
+     "link": "https://m.entertain.naver.com/article/312/0000787111"
     },
     {
-     "title": "\"커닝 안 걸렸는데?\"...한양대 논술 부정행위자, 약대 2곳서도 범행",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-01T23:06:00.000Z",
-     "link": "https://www.insight.co.kr/news/584381"
-    },
-    {
-     "title": "'한양대 논술 부정행위' 20대, 2건 추가 자백…오늘 구속 갈림길",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-01T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980757?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "담보 대출",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NH농협은행, 내일부터 가계대출 금리 최대 0.35%p 인하",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-01T22:50:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020003"
-    },
-    {
-     "title": "핌스 최대주주 주광연, 3만4265주 담보 해제",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-01T22:34:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=414918"
-    },
-    {
-     "title": "[투데이 Pick] 은행권 주담대 금리 고공행진…대출 잔액은 연중 최고",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-01T21:56:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261201500295"
-    }
-   ]
-  },
-  {
-   "keyword": "인공지능",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 2,
-   "firstArticleAt": "2026-12-01T23:12:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "하루 만에 반년 치 의뢰 거절했다…자율형 인공지능 해킹에 갇힌 보안업...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T23:16:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612020748201353fda4f5ab74_1"
-    },
-    {
-     "title": "[박정식의 국내 주식시황] 인공지능(AI) 및 반도체 저가 매수세 지속으...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-01T23:12:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306305"
-    },
-    {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 반도체 및 인공지능(AI) 저가 매수세 지속으...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-01T23:12:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306304"
+     "title": "김우빈, 모자챙에 옆 사람 목 빨개진 17년 전 술자리…장도연 폭로에 연...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T22:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001148888"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1913,
-  "matched": 885,
+  "flagged": 1918,
+  "matched": 884,
   "avgLeadMin": 726,
   "recent": [
    {
