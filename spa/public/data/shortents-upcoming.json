@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:17:08.603Z",
+ "builtAt": "2026-12-01T12:27:13.827Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,19 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "전광훈 구속영장 기각",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 32,
+   "articles90": 22,
    "recent20": 0,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T10:48:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-01T10:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -51,27 +52,27 @@
    "articles90": 20,
    "recent20": 3,
    "press": 20,
-   "firstArticleAt": "2026-12-01T10:53:00.000Z",
+   "firstArticleAt": "2026-12-01T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“민주당 망해가”… 유시민 또 독설",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179660?sid=100"
+    },
+    {
+     "title": "유시민 \"최민희 징계, 당 망해가는 증상…윤리심판원은 사냥개\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654642?sid=100"
+    },
     {
      "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 국힘이 총선 압승\"(종...",
      "press": "news1.kr",
      "publishedAt": "2026-12-01T12:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009321167?sid=100"
-    },
-    {
-     "title": "유시민 \"'권력 중독' 이재명, 모든 증상 윤석열과 닮아간다\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-01T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139055?sid=100"
-    },
-    {
-     "title": "쪼개지는 민주당…유시민 독설에 '명청대전' 격화",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-01T12:02:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123168"
     }
    ]
   },
@@ -80,10 +81,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T10:48:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,46 +109,46 @@
    ]
   },
   {
-   "keyword": "중국 무비자 연장",
+   "keyword": "시진핑 공동이익 수호 결심",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T10:49:00.000Z",
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T11:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010246"
+     "title": "시진핑 \"北 지지 변함없다\"…김정은 \"中 관계, 최우선 전략 과제\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360703?sid=101"
     },
     {
-     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
+     "title": "[속보] 시진핑 \"北中 공동이익·양호한 전략환경 수호 결심 불변\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-01T12:14:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150411.html"
     },
     {
-     "title": "중국 무비자 28년까지 연장…24시간 신고",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T11:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290857"
+     "title": "김정은 “北中 가장 특별한 관계로”…시진핑 “격변 속 운명 함께해”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T12:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688321?sid=104"
     }
    ]
   },
   {
-   "keyword": "이호 교수, 전북대 총장 후보 1순위",
+   "keyword": "이호 교수, 전북대 총장 후보 1위",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T10:52:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T11:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,6 +169,38 @@
      "press": "jmbc.co.kr",
      "publishedAt": "2026-12-01T11:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T11:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010246"
+    },
+    {
+     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
+    },
+    {
+     "title": "중국 무비자 28년까지 연장…24시간 신고",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T11:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290857"
     }
    ]
   },
@@ -202,13 +235,45 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "강성형 감독 작전 지시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T11:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "작전 지시하는 강성형 감독",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T11:44:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016474951"
+    },
+    {
+     "title": "[포토] 강성형 감독, 작전 타임",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T11:12:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004471343"
+    },
+    {
+     "title": "[사진]작전 지시하는 강성형 감독",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T11:10:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/109/0005647617"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 865,
-  "avgLeadMin": 725,
+  "flagged": 1892,
+  "matched": 864,
+  "avgLeadMin": 726,
   "recent": [
    {
     "keyword": "채권",
