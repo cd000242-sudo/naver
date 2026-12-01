@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T21:40:45.775Z",
+ "builtAt": "2026-12-01T21:50:49.168Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "뉴욕증시 상승",
+   "keyword": "뉴욕증시 AI주 상승",
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 14,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "articles90": 36,
+   "recent20": 16,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T20:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI주 반등에 다우 6일째 상승…나스닥 1.31%↑",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-01T21:38:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261202500038"
+     "title": "뉴욕증시, AI 투자심리 회복에 상승…나스닥 1.3%↑",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T21:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786310"
     },
     {
-     "title": "뉴욕증시, AI주 반등 이어지며 상승⋯나스닥 1.31%↑ [종합]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T21:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655526"
+     "title": "다시 힘받는 AI 기술주… 뉴욕증시 3대 지수 일제시 상승 마감",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888714?sid=104"
     },
     {
-     "title": "뉴욕증시, AI 투자심리 회복에 상승...나스닥 1.3%↑",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T21:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440978?sid=104"
+     "title": "[뉴욕증시]AI 랠리에 나스닥 1.31% 상승 마감…美 10년물 5%",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850517?sid=104"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "google"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-01T20:24:00.000Z",
    "exclusive": false,
@@ -75,49 +75,23 @@
    ]
   },
   {
-   "keyword": "정책",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대선 정책협약 1년7개월 만, 한국노총 민주당사 앞 집회",
-     "press": "labortoday.co.kr",
-     "publishedAt": "2026-12-01T21:34:00.000Z",
-     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238035"
-    },
-    {
-     "title": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-01T21:30:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061563"
-    },
-    {
-     "title": "트럼프 \"한중일서 생산시 관세 엄청나\"...관세정책 또 옹호",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274654?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "강균성 유하진 혼전순결 로맨틱",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 3,
    "press": 5,
-   "firstArticleAt": "2026-12-01T20:15:00.000Z",
+   "firstArticleAt": "2026-12-01T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "동상이몽2 강균성, 혼전순결 이유는",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T21:44:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020016"
+    },
     {
      "title": "강균성♥유하진 혼전순결, 연애 8개월만 결혼 “메인 빼고 다 해” (동상...",
      "press": "newsen.com",
@@ -129,12 +103,70 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-01T21:32:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000054724"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 우주무기 시험발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T20:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국 우주무기 시험발사..지구 궤도서 신형 위성 공격무기 실험…美·中...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-01T21:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849246"
     },
     {
-     "title": "'강균성♥' 유하진, 혼전순결에 대한 반응?…\"로맨틱하다고 생각해\"('동...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-01T21:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796158800531863010"
+     "title": "“중국, 위성 타격무기 10월에 시험발사”…美 반응은?",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731250?sid=104"
+    },
+    {
+     "title": "\"중국, 지난 10월 우주무기 시험발사…위성에 물리적 타격 가능\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931940?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "정책",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:18:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[속보] 北, 베이징 정상회담 보도...김정은 \"중국과의 관계는 대외정책...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T21:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000023"
+    },
+    {
+     "title": "대선 정책협약 1년7개월 만, 한국노총 민주당사 앞 집회",
+     "press": "labortoday.co.kr",
+     "publishedAt": "2026-12-01T21:34:00.000Z",
+     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238035"
+    },
+    {
+     "title": "[정해균의 Zoom-人] 정책 설계 무대 오른 기업인들…금융·산업·규제 개...",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-01T21:30:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061563"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-01T21:00:00.000Z",
    "exclusive": false,
@@ -171,34 +203,98 @@
    ]
   },
   {
-   "keyword": "기아",
+   "keyword": "세종 중학교 구속영장 신청",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T20:25:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차 11%↓·기아 역대최고…美시장 11월 판매 엇갈린 성적표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475145?sid=104"
+     "title": "중학교 피습 교직원 사망…뒤따라가 공격",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407380?sid=102"
     },
     {
-     "title": "기아 슬로바키아 질리나 공장 가동 20년, 누적 생산 570만 대 돌파",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T21:26:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026120206192018542bd56fbc3c_1"
+     "title": "중학교 피습 교직원 끝내 숨져…파면 앙심에 범행?",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305103?sid=102"
     },
     {
-     "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T21:00:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000575"
+     "title": "경찰, 세종 중학교 흉기 피의자 구속영장 신청",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931930?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "새만금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357489?sid=102"
+    },
+    {
+     "title": "새만금 RE100 산단 청사진 ‘기대반 우려반’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179734?sid=102"
+    },
+    {
+     "title": "카리, 새만금에 이차전지 염폐수 자원화 공장 착공",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-01T21:04:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306349"
+    }
+   ]
+  },
+  {
+   "keyword": "조운파 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'옥경이' 작사-'칠갑산' 작곡한 조운파 별세…향년 83세",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T21:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004215969"
+    },
+    {
+     "title": "‘칠갑산’·‘옥경이’ 남기고… 작사가 조운파 별세",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179739?sid=103"
+    },
+    {
+     "title": "‘칠갑산’ ‘옥경이’ 가요계 거장 조운파 별세, 급성 심근경색…향년...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T20:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193132"
     }
    ]
   },
@@ -207,10 +303,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T20:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -233,43 +329,11 @@
      "link": "https://www.newspim.com/news/view/20261201000785"
     }
    ]
-  },
-  {
-   "keyword": "중국 우주무기 시험발사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T20:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"중국, 지난 10월 우주무기 시험발사…위성에 물리적 타격 가능\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931940?sid=104"
-    },
-    {
-     "title": "中 우주·심해전력 美 추격…\"인공위성 타격무기 10월 시험발사\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475101?sid=104"
-    },
-    {
-     "title": "\"중국, 10월 우주무기 시험발사...다른 위성에 물리적 타격 가능\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T20:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440966?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1906,
+  "flagged": 1909,
   "matched": 879,
   "avgLeadMin": 733,
   "recent": [
