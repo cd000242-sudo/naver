@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
 const { spawnSync } = require('node:child_process');
+const { ensureSharpBinaries, packagedSharpProblems } = require('./mac-sharp-binaries.js');
 
 const root = path.resolve(__dirname, '..');
 const argv = process.argv.slice(2);
@@ -261,6 +262,9 @@ if (has('--unsigned')) {
 
 run('npm', ['run', 'build'], env);
 
+// The x64 app needs sharp's x64 binary even when this machine is Apple Silicon (and the other way round).
+ensureSharpBinaries(root, arch, (command, args) => run(command, args, env));
+
 const builderArgs = ['electron-builder', '--mac', 'dmg', 'zip'];
 if (arch === 'universal') {
   builderArgs.push('--universal');
@@ -274,3 +278,9 @@ if (has('--publish')) {
 }
 
 run('npx', builderArgs, env);
+
+const sharpProblems = packagedSharpProblems(path.join(root, outputDir), productName, arch);
+if (sharpProblems.length) {
+  console.error(['Packaged app cannot load sharp:', ...sharpProblems].join('\n  '));
+  process.exit(1);
+}
