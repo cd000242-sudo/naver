@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T03:22:03.426Z",
+ "builtAt": "2026-12-01T03:32:06.600Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "세종 중학교 흉기 난동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 6,
+   "articles90": 39,
+   "recent20": 7,
    "press": 31,
-   "firstArticleAt": "2026-12-01T01:53:00.000Z",
+   "firstArticleAt": "2026-12-01T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "동료의 비명에 뛰어나간 보건교사…흉기 난동 제지하다 중상",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274562?sid=102"
+    },
+    {
+     "title": "‘세종 흉기난동’ 중상 입은 보건교사, 피의자 제지하다 화 입었다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688067?sid=102"
+    },
     {
      "title": "치료받던 중 끝내 사망…'세종 흉기 피습' 살인 혐의로 변경",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-01T03:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001407167?sid=102"
-    },
-    {
-     "title": "[속보] 보건교사, 숨진 교직원 비명 듣고 흉기 난동범 막아섰다가 흉기...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062128?sid=102"
-    },
-    {
-     "title": "세종 중학교 흉기 난동의 심정지 피해자 끝내 사망 : 자해한 가해자는 ...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-01T03:16:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262543"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
+   "articles90": 29,
    "recent20": 0,
    "press": 28,
-   "firstArticleAt": "2026-12-01T02:02:00.000Z",
+   "firstArticleAt": "2026-12-01T02:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 8,
+   "articles90": 62,
+   "recent20": 9,
    "press": 25,
    "firstArticleAt": "2026-12-01T02:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "이임성 조작기소 특검 \"李와 친분 없어…'공소취소' 우려 유념\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215681?sid=102"
+    },
+    {
+     "title": "[포토]기자회견 참석하는 이임성 조작기소 특검",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418203?sid=102"
+    },
+    {
      "title": "[포토]발언하는 이임성 조작기소 특검",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-01T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006418201?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "커버드 콜",
+   "sources": [
+    "google"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-01T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "커버드콜 ETF 설정액 25.9조원…금감원 “목표 분배율, 확정 수익 아냐”",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395192?sid=101"
     },
     {
-     "title": "이임성 조작기소 특검 \"진상규명까지가 역할…공정하게 수사\"(종합)",
-     "press": "news1.kr",
+     "title": "2년 새 4배 커진 커버드콜 ETF…금감원 \"분배율에 현혹되지 마세요\"",
+     "press": "dnews.co.kr",
      "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319884?sid=102"
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010951193990377"
     },
     {
-     "title": "[포토]인사하는 이임성 조작기소 특검",
-     "press": "edaily.co.kr",
+     "title": "커버드콜 ETF 25조 9천억…분배금에 원금 섞일 수도",
+     "press": "koreareport.co.kr",
      "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418200?sid=102"
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55380"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-01T01:53:00.000Z",
+   "articles90": 21,
+   "recent20": 0,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T02:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -139,81 +171,23 @@
    ]
   },
   {
-   "keyword": "커버드 콜",
-   "sources": [
-    "google"
-   ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2년 새 4배 커진 커버드콜 ETF…금감원 \"분배율에 현혹되지 마세요\"",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010951193990377"
-    },
-    {
-     "title": "커버드콜 ETF 25조 9천억…분배금에 원금 섞일 수도",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55380"
-    },
-    {
-     "title": "커버드콜 ETF, 분배금 받았는데 원금이 줄었다? 금감원이 짚은 이유",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-01T03:11:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114337"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 국민의힘 원내대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 53,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T02:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 첫 국빈 방중… 국민의힘 \"핵보유국 공인 노림수\"",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-01T03:14:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239281"
-    },
-    {
-     "title": "정점식, 김병준 전 사랑의열매 회장 별세에 \"엄혹했던 시절, 동트는 새...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355892?sid=100"
-    },
-    {
-     "title": "[포토] 회의 참석하는 정점식 원내대표와 지도부",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150191.html"
-    }
-   ]
-  },
-  {
    "keyword": "이창동 가능한 사랑 고담어워즈 2관왕",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 11,
+   "articles90": 29,
+   "recent20": 8,
    "press": 20,
-   "firstArticleAt": "2026-12-01T01:57:00.000Z",
+   "firstArticleAt": "2026-12-01T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘가능한 사랑’ 전도연, 美 고담어워즈 주연상 아쉬운 불발",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T03:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284591"
+    },
     {
      "title": "‘가능한 사랑’, 美 고담어워즈 2관왕…오스카 레이스 청신호",
      "press": "kukinews.com",
@@ -225,12 +199,70 @@
      "press": "celuvmedia.com",
      "publishedAt": "2026-12-01T03:18:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1796092218531812011"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 국민의힘 원내대표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 48,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T02:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "「M포토」 원내대책회의 참석하는 국민의힘 원내지도부",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T03:30:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73797"
     },
     {
-     "title": "전도연, 아쉬운 수상 불발에도..이창동 '가능한 사랑', '아카데미 전초...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T03:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491295"
+     "title": "[포토] 인사 나누는 한병도-정점식",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T03:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453679"
+    },
+    {
+     "title": "[쇼츠] 정점식, 조희대 탄핵 반대한 법원에 \"이재명 대통령 재판 진행해...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T03:26:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453676"
+    }
+   ]
+  },
+  {
+   "keyword": "KT 신규 서비스 NAPNAP 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 58,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T02:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KT, 요금제 고민 없애고 덜 쓰면 돌려준다…신규 통신 브랜드 '냅냅' 출...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557226?sid=105"
+    },
+    {
+     "title": "[현장] ‘더하기’ 통신 경쟁서 나홀로 ‘빼기’ 전략…KT, 단일요금제 ...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-01T03:10:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261201020197031"
+    },
+    {
+     "title": "\"데이터 덜 쓰면 포인트로 적립\" … KT, 신규 ‘냅냅’ 출범으로 요금·...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-01T02:54:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150157.html"
     }
    ]
   },
@@ -239,10 +271,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T01:53:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T02:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,46 +299,14 @@
    ]
   },
   {
-   "keyword": "KT 신규 서비스 NAPNAP 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 64,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T01:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[현장] ‘더하기’ 통신 경쟁서 나홀로 ‘빼기’ 전략…KT, 단일요금제 ...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-01T03:10:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201020197031"
-    },
-    {
-     "title": "\"데이터 덜 쓰면 포인트로 적립\" … KT, 신규 ‘냅냅’ 출범으로 요금·...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-01T02:54:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150157.html"
-    },
-    {
-     "title": "“데이터 덜 쓰면 포인트 많이 돌려줘”… KT, 신규 통신 브랜드 ‘냅냅...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208498?sid=105"
-    }
-   ]
-  },
-  {
    "keyword": "김명신",
    "sources": [
     "google"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T01:54:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-01T02:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -331,49 +331,23 @@
    ]
   },
   {
-   "keyword": "경제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 11,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T03:06:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "경기도, 평화경제특구 후보지로 김포 추가 선정⋯연천‧파주‧포천 이...",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042699"
-    },
-    {
-     "title": "고양시, 행안부 '사회연대경제 혁신허브' 공모 선정",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-01T03:18:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97094"
-    },
-    {
-     "title": "양주시, GTX-C 양주역 정차 경제성 확보…국토부·민간사업자 협의 추진",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T03:18:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089704"
-    }
-   ]
-  },
-  {
    "keyword": "전광훈 구속 영장심사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T01:54:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘불법 정치자금 의혹’ 전광훈 목사 구속 기로",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304549?sid=102"
+    },
     {
      "title": "자유통일당 “고영일 전 대표와 전광훈 목사 구속 시도, 정치·종교 탄압...",
      "press": "christiantoday.co.kr",
@@ -385,12 +359,38 @@
      "press": "kado.net",
      "publishedAt": "2026-12-01T02:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000214411?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T03:11:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "李대통령, 국산 AI 많이 쓰면 경제적 보상…'데이터 배당' 제안",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850227?sid=100"
     },
     {
-     "title": "‘불법 정치자금 의혹’ 전광훈 구속 기로…취재진에 “정신 나간 소리...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688040?sid=102"
+     "title": "경기 반도체 수출 260% 폭증했는데... 지역경제 낙수는 아직 '찔끔'",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-01T03:22:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612011218345253"
+    },
+    {
+     "title": "경기도, 평화경제특구 후보지로 김포 추가 선정⋯연천‧파주‧포천 이...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042699"
     }
    ]
   },
@@ -400,7 +400,7 @@
     "nate"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-01T02:12:00.000Z",
    "exclusive": false,
@@ -429,9 +429,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 893,
-  "avgLeadMin": 779,
+  "flagged": 1892,
+  "matched": 889,
+  "avgLeadMin": 773,
   "recent": [
    {
     "keyword": "허영지 전속계약",
