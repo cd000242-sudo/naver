@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T20:40:19.838Z",
+ "builtAt": "2026-12-01T20:50:23.259Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 40,
-   "recent20": 15,
-   "press": 23,
+   "articles90": 43,
+   "recent20": 14,
+   "press": 24,
    "firstArticleAt": "2026-12-01T20:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "요즘 난리 난 ‘AI 안경’…골프장에서 잘못 썼다간 ‘이것’된다고? [...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T20:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179712?sid=101"
+     "title": "오픈AI·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AW...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T20:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208693?sid=105"
     },
     {
-     "title": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T20:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449296?sid=101"
+     "title": "미국증시 마감 1시간 前..나스닥·엔비디아·SKHY·마이크론·AI주 '급등...",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-01T20:48:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173678"
     },
     {
-     "title": "아마존, 자체AI '에르고' 공개…中주도 개방형 모델 시장 도전",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T20:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475098?sid=105"
+     "title": "LED 가리면 차단…AI 안경 '인텔리전트 아이웨어', 불법촬영 막을까",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T20:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321305?sid=105"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T19:20:00.000Z",
+   "articles90": 19,
+   "recent20": 8,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T19:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “젠슨 황 청문회 발언 진실해 보여…복귀시킨 건 옳은 결정”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T20:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569438?sid=104"
+     "title": "청문회 출석 젠슨 황 “기밀 유출 없었다”...트럼프 “진실로 보여” ...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T20:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705186?sid=104"
     },
     {
-     "title": "[핫이슈] 젠슨 황 \"앨리스 황을 스파이로 보지 않았다\"…미 의회 조사, ...",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-01T20:32:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94418"
+     "title": "트럼프 \"젠슨 황 해명 진실해\"… 엔비디아 지분 취득 검토설도",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-01T20:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968974?sid=104"
     },
     {
-     "title": "젠슨황 \"앨리스, 스파이 의심 안해…기밀정보 안줬다\"",
+     "title": "트럼프 \"'中 스파이 몰라' 젠슨황 진실해보여\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T20:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931923?sid=104"
+     "publishedAt": "2026-12-01T20:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931935?sid=104"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-01T19:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은-시진핑 베이징 정상회담...6개월 만에 우호관계 재확인",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-01T20:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142254?sid=100"
+    },
     {
      "title": "비핵화 언급 없었다… “북중 고위급 교류·경제협력 강화”",
      "press": "seoul.co.kr",
@@ -97,12 +103,6 @@
      "press": "voakorea.com",
      "publishedAt": "2026-12-01T19:59:00.000Z",
      "link": "https://www.voakorea.com/a/north-korea-china-summit-wrapup/8230032.html"
-    },
-    {
-     "title": "시진핑, 김정은 국빈 초청 '상호 장기집권 협력' 공식화",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-01T19:56:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466887"
     }
    ]
   }
