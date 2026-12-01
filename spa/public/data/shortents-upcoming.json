@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:27:55.936Z",
+ "builtAt": "2026-12-01T14:37:59.883Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,56 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "북중 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T13:08:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
+    },
+    {
+     "title": "북중 정상회담서 사라진 '비핵화'…중국, 북핵 용인 속에 북은 경제 실...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523449?sid=100"
+    },
+    {
+     "title": "공동성명 없는 북중 정상회담 발언 전문",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-01T14:18:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000562"
+    }
+   ]
+  },
+  {
    "keyword": "김정은, 시진핑 지지",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T12:58:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T13:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
+    },
     {
      "title": "김정은 \"中과 관계, 대외 제1사업\"…시진핑 \"金 체제 지지\"",
      "press": "hankyung.com",
@@ -33,119 +72,81 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-01T14:16:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150422.html"
-    },
-    {
-     "title": "시진핑, 김정은에 “장기집권 능력 높여야”…비핵화 대신 北체제 보장",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T14:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766657?sid=104"
     }
    ]
   },
   {
-   "keyword": "김우빈",
+   "keyword": "강균성 유하진 결혼",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 2,
+   "articles90": 19,
+   "recent20": 10,
    "press": 13,
-   "firstArticleAt": "2026-12-01T12:59:00.000Z",
+   "firstArticleAt": "2026-12-01T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'틈만,' 김우빈 \"'유퀴즈' 신민아 편, 제가 출연한 줄\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-01T14:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329785"
+     "title": "'8개월 만 결혼' 강균성♥유하진, ‘혼전순결’ 가치관 맞았다 “너무 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T14:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647718"
     },
     {
-     "title": "유재석, 189cm 김우빈에 깜짝…\"버스에 머리가 닿아\" [틈만나면]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T14:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129664"
+     "title": "\"이러면 혼자 살아야 돼\"…'동상이몽' 강균성♥유하진, 신혼집 갈등 발...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T14:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290988"
     },
     {
-     "title": "'신민아♥' 김우빈, 본모습 드러났다…\"10개월간 후배들 점심값 내줘\" (...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T14:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787082"
+     "title": "'혼전순결' 강균성, ♥14세 연하 아내와 초밀착 스킨십에 위기..\"안 되겠...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T14:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491446"
     }
    ]
   },
   {
-   "keyword": "유하진 배우",
+   "keyword": "유시민 최민희 징계 비판",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 7,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T13:58:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T13:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강균성, '강민경 닮은' 14살 연하 아내 ♥유하진 공개 \"아이돌 연습생 출...",
-     "press": "sportschosun.com",
+     "title": "유시민, 최민희 징계에 “윤리심판원은 개…민주당 망해가는 증상”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T14:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688331?sid=100"
+    },
+    {
+     "title": "유시민 \"나는 국가공인 반명 수괴\"…\"李, 점점 더 윤석열 닮아가\"",
+     "press": "weekly.chosun.com",
      "publishedAt": "2026-12-01T14:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471384"
+     "link": "https://n.news.naver.com/mnews/article/053/0000063503?sid=100"
     },
     {
-     "title": "강균성, 14살 연하 ♥유하진 공개 \"혼전순결 가치관 잘 맞아\" ('동상이몽...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-01T14:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410304"
-    },
-    {
-     "title": "강균성, 14살 연하 아내 유하진 공개‥연기+춤 만능 “강민경 닮아” 김...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T14:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193128"
-    }
-   ]
-  },
-  {
-   "keyword": "조운파 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T12:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘빈 잔’·‘옥경이’ 만든 작사가 조운파 별세…향년 83세",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-01T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762541"
-    },
-    {
-     "title": "'옥경이' 작사가 조운파, 급성 심근경색으로 별세…향년 83세",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T13:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129660"
-    },
-    {
-     "title": "'옥경이'·'칠갑산' 작사가 조운파 별세…향년 83세",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-01T13:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085877"
+     "title": "유시민 \"李, 尹 닮아가 … 민주 윤심원은 사냥개\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771909?sid=100"
     }
    ]
   },
   {
    "keyword": "전광훈 불법 정치자금 혐의",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-01T13:16:00.000Z",
    "exclusive": false,
@@ -172,44 +173,83 @@
    ]
   },
   {
-   "keyword": "유시민, 민주당 망해가는 증상",
+   "keyword": "대전 30대 여성 피살 사건",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T12:58:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유시민 \"나는 국가공인 반명 수괴\"…\"李, 점점 더 윤석열 닮아가\"",
+     "title": "퇴근 시간 대전 주택가서 30대 여성 피살…경찰 \"두 사람 접점 없어\"",
      "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063503?sid=100"
+     "publishedAt": "2026-12-01T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063504?sid=102"
     },
     {
-     "title": "유시민 \"李대통령 尹 닮아가…최민희 징계는 민주당 망해가는 증상\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T13:47:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001395"
+     "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486381?sid=102"
     },
     {
-     "title": "유시민, 최민희 징계에 \"동물농장의 숙청…與 망해가는 증상\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T13:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215949?sid=100"
+     "title": "또 흉기 피살…'코드제로' 발령에도 30대 여성 참변(종합2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357297?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조운파 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T13:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘빈 잔’·‘옥경이’ 만든 작사가 조운파 별세…향년 83세",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-01T13:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762541"
+    },
+    {
+     "title": "'옥경이' 작사가 조운파, 급성 심근경색으로 별세…향년 83세",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T13:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129660"
+    },
+    {
+     "title": "'옥경이'·'칠갑산' 작사가 조운파 별세…향년 83세",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-01T13:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085877"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 869,
-  "avgLeadMin": 721,
+  "flagged": 1900,
+  "matched": 870,
+  "avgLeadMin": 720,
   "recent": [
+   {
+    "keyword": "김우빈",
+    "hitKeyword": "김우빈 살롱드립 출연",
+    "hitAt": "2026-12-01T23:30:00+09:00",
+    "leadMin": 52
+   },
    {
     "keyword": "흥국생명 승리!",
     "hitKeyword": "흥국생명 5연패 탈출",
@@ -263,12 +303,6 @@
     "hitKeyword": "한양대 논술 부정행위",
     "hitAt": "2026-12-01T22:30:00+09:00",
     "leadMin": 83
-   },
-   {
-    "keyword": "30대 여성 흉기 사망",
-    "hitKeyword": "대전 흉기 피습 사망",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 23
    }
   ]
  }
