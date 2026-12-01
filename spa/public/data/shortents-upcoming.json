@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T16:28:46.715Z",
+ "builtAt": "2026-12-01T16:38:50.956Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 16,
+   "articles90": 10,
    "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T15:02:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-01T15:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,12 +45,13 @@
   {
    "keyword": "김원중",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T15:07:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +81,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T15:24:00.000Z",
    "exclusive": false,
@@ -105,43 +106,11 @@
      "link": "https://www.jasm.co.kr/news/view/327112/?sc=Naver"
     }
    ]
-  },
-  {
-   "keyword": "나토 러시아 경고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T15:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나토 수장, 러시아에 경고…“우리가 더 강해, 군사력으로 이길 수 없다...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179696?sid=104"
-    },
-    {
-     "title": "나토 수장, 러시아에 \"우리가 더 강력...이길 수 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440934?sid=104"
-    },
-    {
-     "title": "나토 사무총장, 러시아에 “우리가 더 강력…적대행위 멈춰라”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305071?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1904,
+  "flagged": 1903,
   "matched": 865,
   "avgLeadMin": 722,
   "recent": [
