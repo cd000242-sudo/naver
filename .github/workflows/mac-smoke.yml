@@ -1,0 +1,121 @@
+name: Mac install smoke test
+
+# Downloads the DMG a customer gets from the site, on a real Intel Mac and a real Apple Silicon Mac,
+# copies the app out of it and checks: (1) the app's own runtime can load sharp, (2) the app starts and
+# stays up without the "Could not load the sharp module" error. Runs only when this branch is pushed.
+on:
+  push:
+    branches: ['mac/smoke']
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: ${{ matrix.app }} ${{ matrix.arch }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15-intel
+            arch: x64
+            app: naver
+            app_name: Better Life Naver
+            url: https://github.com/cd000242-sudo/naver/releases/download/v2.11.407/Better-Life-Naver-2.11.407-x64.dmg
+          - os: macos-latest
+            arch: arm64
+            app: naver
+            app_name: Better Life Naver
+            url: https://github.com/cd000242-sudo/naver/releases/download/v2.11.407/Better-Life-Naver-2.11.407-arm64.dmg
+          - os: macos-15-intel
+            arch: x64
+            app: orbit
+            app_name: LEADERNAM Orbit
+            url: https://github.com/cd000242-sudo/blogger-gpt-cli/releases/download/v3.8.776/LEADERNAM-Orbit-3.8.776-x64.dmg
+          - os: macos-latest
+            arch: arm64
+            app: orbit
+            app_name: LEADERNAM Orbit
+            url: https://github.com/cd000242-sudo/blogger-gpt-cli/releases/download/v3.8.776/LEADERNAM-Orbit-3.8.776-arm64.dmg
+
+    steps:
+      - name: Machine
+        run: |
+          echo "machine: $(uname -m)"
+          sw_vers
+          sysctl -n machdep.cpu.brand_string || true
+
+      - name: Download the DMG and copy the app out
+        env:
+          URL: ${{ matrix.url }}
+          APP_NAME: ${{ matrix.app_name }}
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 --retry-delay 5 -o app.dmg "$URL"
+          ls -l app.dmg
+          hdiutil attach app.dmg -nobrowse -readonly -mountpoint "$PWD/mnt"
+          ls "$PWD/mnt"
+          mkdir -p apps
+          cp -R "$PWD/mnt/$APP_NAME.app" apps/
+          hdiutil detach "$PWD/mnt"
+          file "apps/$APP_NAME.app/Contents/MacOS/$APP_NAME"
+
+      - name: Signature and Gatekeeper verdict (information only)
+        env:
+          APP_NAME: ${{ matrix.app_name }}
+        run: |
+          APP="$PWD/apps/$APP_NAME.app"
+          codesign -dv --verbose=2 "$APP" 2>&1 || echo "codesign: no usable signature"
+          codesign --verify --deep --strict "$APP" 2>&1 && echo "codesign verify: OK" || echo "codesign verify: FAILED"
+          spctl --assess --type execute -vv "$APP" 2>&1 || echo "gatekeeper: rejected (expected for an unsigned app)"
+
+      - name: sharp loads in the app's own runtime
+        env:
+          APP_NAME: ${{ matrix.app_name }}
+        run: |
+          set -euo pipefail
+          APP="$PWD/apps/$APP_NAME.app"
+          ELECTRON_RUN_AS_NODE=1 "$APP/Contents/MacOS/$APP_NAME" -e '
+            const path = require("path");
+            const resources = process.argv[1];
+            const sharp = require(path.join(resources, "app.asar", "node_modules", "sharp"));
+            sharp({ create: { width: 16, height: 16, channels: 3, background: "#ff0000" } }).png().toBuffer()
+              .then((buffer) => { console.log("SHARP_OK", process.platform, process.arch, "electron", process.versions.electron, "png bytes", buffer.length); })
+              .catch((error) => { console.error("SHARP_FAIL", error && error.message); process.exit(1); });
+          ' "$APP/Contents/Resources"
+
+      - name: The app starts and stays up
+        env:
+          APP_NAME: ${{ matrix.app_name }}
+        run: |
+          APP="$PWD/apps/$APP_NAME.app"
+          LOG="$PWD/launch.log"
+          "$APP/Contents/MacOS/$APP_NAME" > "$LOG" 2>&1 &
+          PID=$!
+          sleep 45
+          RESULT=0
+          if kill -0 "$PID" 2>/dev/null; then
+            echo "LAUNCH_OK: still running after 45 seconds"
+          else
+            wait "$PID"; echo "LAUNCH_EXITED: code $?"; RESULT=1
+          fi
+          screencapture -x "$PWD/screen.png" || true
+          osascript -e 'tell application "System Events" to get name of every window of (every process whose background only is false)' 2>&1 | head -5 || true
+          echo "---- error lines in the app output ----"
+          if grep -i -E "Could not load the|Cannot find module|Uncaught Exception|Library not loaded|dyld\[" "$LOG"; then RESULT=1; else echo "(none)"; fi
+          echo "---- first 40 lines of the app output ----"
+          head -40 "$LOG" | cut -c1-200
+          kill "$PID" 2>/dev/null || true
+          exit "$RESULT"
+
+      - name: Keep the screenshot and the app output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mac-smoke-${{ matrix.app }}-${{ matrix.arch }}
+          if-no-files-found: warn
+          path: |
+            screen.png
+            launch.log
