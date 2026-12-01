@@ -382,10 +382,10 @@ describe('Content Quality V3 main-only publish commit hook', () => {
       /const appliedHeadingTitle = await self\.typeSubtitleWithRetry\([\s\S]*?kind: 'heading-title'[\s\S]*?text: appliedHeadingTitle/,
     );
     expect(structuredWriter).toMatch(
-      /appliedHeadingBody = await self\.typeBodyWithRetry\(bodyFrame, page, cleanBody, 19\);[\s\S]*?kind: 'heading-body'[\s\S]*?text: appliedHeadingBody/,
+      /appliedHeadingBody = await self\.typeBodyWithRetry\(bodyFrame, page, cleanBody, bodyFontSizeFor\(self\.__articleFormat\)\);[\s\S]*?kind: 'heading-body'[\s\S]*?text: appliedHeadingBody/,
     );
     expect(structuredWriter).toMatch(
-      /appliedHeadingBody = await self\.typeBodyWithRetry\(cFrame, page, cBody, 19\);[\s\S]*?kind: 'heading-body'[\s\S]*?text: appliedHeadingBody/,
+      /appliedHeadingBody = await self\.typeBodyWithRetry\(cFrame, page, cBody, bodyFontSizeFor\(self\.__articleFormat\)\);[\s\S]*?kind: 'heading-body'[\s\S]*?text: appliedHeadingBody/,
     );
     expect(structuredWriter).toMatch(
       /appliedConclusion = await self\.typeBodyWithRetry\([\s\S]*?structured\.conclusion\.trim\(\)[\s\S]*?kind: 'conclusion'[\s\S]*?text: appliedConclusion/,

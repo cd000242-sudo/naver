@@ -12,7 +12,7 @@ describe('structured editor publishing order', () => {
       'await self.insertImagesAtCurrentCursor(firstStepImages, page, imageFrame, resolved.affiliateLink);',
     );
     const bodyPasteIndex = editorHelpersSource.indexOf(
-      'await self.typeBodyWithRetry(bodyFrame, page, cleanBody, 19);',
+      'await self.typeBodyWithRetry(bodyFrame, page, cleanBody, bodyFontSizeFor(self.__articleFormat));',
     );
 
     expect(imageInsertIndex).toBeGreaterThan(0);
@@ -27,7 +27,7 @@ describe('structured editor publishing order', () => {
     const bodyFrameIndex = editorHelpersSource.indexOf('bodyFrame = (await self.getAttachedFrame());');
     const bodyReadyIndex = editorHelpersSource.indexOf('let bodyReady = await ensureTailTypingReady(page, bodyFrame');
     const bodyPasteIndex = editorHelpersSource.indexOf(
-      'await self.typeBodyWithRetry(bodyFrame, page, cleanBody, 19);',
+      'await self.typeBodyWithRetry(bodyFrame, page, cleanBody, bodyFontSizeFor(self.__articleFormat));',
     );
 
     expect(imageInsertIndex).toBeLessThan(bodyFrameIndex);
