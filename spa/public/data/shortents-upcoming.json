@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T19:19:50.937Z",
+ "builtAt": "2026-12-01T19:29:54.738Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 0,
+   "articles90": 7,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-01T18:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "젠슨 황 \"앨리스 황, 中 스파이라고 믿지 않아…기밀정보 안 줬다\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T19:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547048?sid=101"
+    },
+    {
+     "title": "트럼프 \"'불륜녀 中첩자인 줄 몰랐다' 젠슨황 발언 진실해 보여\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T19:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547041?sid=101"
+    },
+    {
      "title": "트럼프 \"中 스파이인지 몰랐다는 황 CEO 발언, 진실해 보여\"",
      "press": "fnnews.com",
      "publishedAt": "2026-12-01T18:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005612757?sid=101"
-    },
-    {
-     "title": "\"中스파이인 줄 몰랐다\" 젠슨 황에…트럼프 \"매우 진실돼 보여\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T18:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321252?sid=104"
-    },
-    {
-     "title": "트럼프 “젠슨황 ‘불륜녀 중국 첩자인줄 몰랐다’ 발언 진실해보여”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T18:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305087?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "U-17 월드컵 32강 한국 0-3 일본",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T18:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "日 \"옛날 韓 축구 보는 듯, 우물 안 개구리였다\" 조롱 폭발... U-17 한일전...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T19:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003491461"
-    },
-    {
-     "title": "“흠잡을 데 없는 경기력”, “새로운 역사 새겼다”…U-17 한일전 3-0 완...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T18:53:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001152769"
-    },
-    {
-     "title": "'집중력과 결정력 모두 졌다' 퇴보하는 韓 축구, U-17 WC 숙적 일본에 3...",
-     "press": "goal.com",
-     "publishedAt": "2026-12-01T18:31:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/216/0000144115"
     }
    ]
   }
