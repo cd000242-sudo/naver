@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T04:33:20.020Z",
+ "builtAt": "2026-12-01T04:43:24.251Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,99 +11,98 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "이임성 조작기소 특검",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 61,
-   "recent20": 9,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T03:09:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 재판 공소 취소 현실화하나…법무장관·특검에 쏠린 눈",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-01T04:32:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317813"
-    },
-    {
-     "title": "이임성 특검, 이해충돌 “유념”…공소 취소엔 확답 피해",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688078?sid=102"
-    },
-    {
-     "title": "이임성 조작기소 특검 \"李 대통령과 직접적 인연·친분 없어\" [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557237?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "NH투자증권 고객정보 유출",
+   "keyword": "NH투자 해킹 정보 유출",
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 10,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T03:06:00.000Z",
+   "articles90": 38,
+   "recent20": 14,
+   "press": 38,
+   "firstArticleAt": "2026-12-01T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "NH투자증권, 해킹으로 임직원·고객 5102명 정보 유출",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-01T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003491817?sid=101"
+     "title": "해킹 당한 NH투자증권, 5102명 정보 유출…99%는 임직원·협력사",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-01T04:42:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011323082430458"
     },
     {
-     "title": "NH투자증권도 뚫렸다…임직원·고객 5102명 정보 유출",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-01T04:30:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612010166"
+     "title": "NH투자증권도 해킹 피해… 임직원·고객 등 5102명 정보 유출",
+     "press": "news.dealsitetv.com",
+     "publishedAt": "2026-12-01T04:42:00.000Z",
+     "link": "https://news.dealsitetv.com/articles/179455"
     },
     {
-     "title": "NH투자증권 해킹 피해…5102명 개인정보 유출",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-01T04:28:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730135"
+     "title": "[핫이슈] NH투자증권서 해킹 피해 발생…고객·임직원 등 5102명 정보 유...",
+     "press": "newswatch.kr",
+     "publishedAt": "2026-12-01T04:40:00.000Z",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82161"
+    }
+   ]
+  },
+  {
+   "keyword": "이임성 특검 공정수사 역할",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T03:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이임성 특검 “진상규명이 역할”…이해충돌엔 “유념하겠다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771487?sid=102"
+    },
+    {
+     "title": "‘조작기소 특검’ 이임성 “공정하게 수사…진상규명까지가 역할”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704912?sid=102"
+    },
+    {
+     "title": "이임성 '조작기소' 특검, 李 이해충돌에 선긋기...\"명명백백 수사\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612359?sid=102"
     }
    ]
   },
   {
    "keyword": "가능한 사랑 고담 2관왕",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T03:11:00.000Z",
+   "articles90": 22,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이창동 '가능한 사랑' 美 고담어워즈 2관왕…오스카 레이스 청신호(종합...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T04:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523317"
+     "title": "이창동 '가능한 사랑' 고담 2관왕",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T04:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290548"
     },
     {
-     "title": "이창동 감독 '가능한 사랑', 美 고담어워즈 2관왕…국제장편영화상·각...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T04:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201132454993"
+     "title": "이창동 감독 또 일냈다…'가능한 사랑', 美서도 2관왕에 오스카 레이스...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-01T04:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000786994"
     },
     {
-     "title": "'가능한 사랑', 美 고담어워즈 2관왕…전도연 수상은 아쉽게 불발",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-01T04:14:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110161283438"
+     "title": "'가능한 사랑', 세계 영화계 사로잡았다...美 고담어워즈 2관왕",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-01T04:41:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324083"
     }
    ]
   },
@@ -112,30 +111,63 @@
    "sources": [
     "daum"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T03:10:00.000Z",
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "동료들도 김도영 찍었다...'홈런왕' 김도영, 리얼 글러브 3관왕 등극",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T04:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/018/0006418219"
+     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'…리얼 글러브 어워드 3관왕",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T04:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786226"
     },
     {
-     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'…최고 선발 투수 곽빈",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T04:21:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014355988"
+     "title": "[프로야구] '동료들도 인정한 MVP' KIA 김도영, 리얼 글러브 어워드 3관...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T04:39:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000757"
     },
     {
-     "title": "'홈런왕' 김도영, '선수들이 뽑은' 올해의 선수상 수상",
+     "title": "김도영, 선수들이 뽑은 올해의 선수…스토브리그 수상 행진 이어가",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T04:38:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088563"
+    }
+   ]
+  },
+  {
+   "keyword": "하는 오세훈 서울시장",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 6,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T03:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 인사말하는 김선교 국민의힘 의원",
      "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T04:18:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150210.html"
+     "publishedAt": "2026-12-01T04:40:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150219.html"
+    },
+    {
+     "title": "[포토] 인사말하는 양향자 국힘 최고위원",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-01T04:40:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150218.html"
+    },
+    {
+     "title": "수원서 만난 김은혜·오세훈…李 정부 부동산 정책 작심 비판",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215703?sid=102"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 3,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-01T03:15:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "컷슬린 포 다이어트 용돈퀴즈 이벤트 실시",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-01T04:34:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243124"
+    },
     {
      "title": "지나, ‘성매매 벌금형’에 10년 만에 입 열었다 “돈 없었지만 그런 일...",
      "press": "isplus.com",
@@ -162,109 +200,38 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-01T04:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005612350?sid=102"
-    },
-    {
-     "title": "나이 들고, 돈은 없고, 만날 사람도 줄었다… 76세 이상 절반이 빈곤층",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-01T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087319?sid=101"
     }
    ]
   },
   {
-   "keyword": "하는 오세훈 서울시장",
+   "keyword": "NC 토다와 재계약",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T03:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오세훈·김은혜, 李부동산 정책 날선 비판…공급 확대·재초환 폐지 등...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T04:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000742"
-    },
-    {
-     "title": "오세훈, 與 부동산 세제개편 비판…\"평생 한 채 지킨 사람 세금폭탄\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850244?sid=101"
-    },
-    {
-     "title": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407179?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "판사들 재판 독립",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T03:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법관들 \"부당한 탄핵\" 이례적 강경입장…\"'사법독립' 판심 반영된 것\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319962?sid=102"
-    },
-    {
-     "title": "국제법관협회도 한국 사법 독립에 우려…“법관 위축 효과”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208522?sid=102"
-    },
-    {
-     "title": "정점식 “與, 법관대표회의 목소리 수용… 법원, 李대통령 재판 재개”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062132?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "MC캉캉 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-01T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'SNL' 활약 개그맨 겸 가수 MC캉캉, 45살에 요절",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-01T04:26:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96336"
+     "title": "145이닝에 8만 달러 더 얹었다... NC, 토다와 재계약",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-01T04:25:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/450/0000155747"
     },
     {
-     "title": "'SNL 사전 MC' 김보규, 병환으로 별세…향년 45세",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T04:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129492"
+     "title": "[오피셜] 초대박 '총액 2억 8000만원' 무려 62% 인상! NC, 日 우완 투수와...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-01T04:16:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/139/0002256815"
     },
     {
-     "title": "‘MC캉캉’ 개그맨 김보규 사망…향년 45세",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771476?sid=102"
+     "title": "프로야구 NC, 아시아 쿼터 투수 토다와 21만 달러에 재계약",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T04:09:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/052/0002440604"
     }
    ]
   },
@@ -274,12 +241,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-01T03:11:00.000Z",
+   "firstArticleAt": "2026-12-01T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'핵보유' 접을 이유 없는 김정은…시진핑은 뭐라 답할까",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009319990?sid=100"
+    },
     {
      "title": "김정은, 시진핑 지렛대로 대미 협상력 높인다",
      "press": "naeil.com",
@@ -287,24 +260,17 @@
      "link": "https://www.naeil.com/news/read/610728?ref=naver"
     },
     {
-     "title": "\"김정은, 트럼프 대신 시진핑 찾아…中 등에 업고 '핵 보유국' 굳히나\"",
+     "title": "\"김정은, 시진핑에 핵보유국 지위 인정 요청할 듯\"",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-01T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161483?sid=104"
-    },
-    {
-     "title": "日, 김정은 첫 中국빈방문에 \"정보 수집·분석 지속\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355950?sid=104"
     }
    ]
   },
   {
    "keyword": "최병찬 37라운드 MVP",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 2,
@@ -334,81 +300,23 @@
    ]
   },
   {
-   "keyword": "KT 냅냅 출범",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT, 덜 쓰면 포인트 지급하는 ‘냅냅’ 요금제 출시",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304572?sid=105"
-    },
-    {
-     "title": "5G 무제한에 덜 쓰면 포인트로… KT, 신규 통신 브랜드 '냅냅' 출범",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T04:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453687"
-    },
-    {
-     "title": "\"요금제 고민 없이 5G 무제한\"…KT, 디지털 통신 브랜드 '냅냅' 공개",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-01T03:26:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142273"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 재외공관 외교",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T03:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"외교도 예외 없다\"…재외공관 업무보고 첫 생중계",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T03:22:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430820"
-    },
-    {
-     "title": "이 대통령 \"흉악범 영구격리 '가석방 없는 무기형' 도입 신속 추진\"(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355917?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 예산안 '적기 처리' 강조",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-01T03:12:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239280"
-    }
-   ]
-  },
-  {
    "keyword": "계엄",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-01T03:11:00.000Z",
+   "firstArticleAt": "2026-12-01T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“12‧3 계엄 때 사법부가 대응 안 했다고?”…판사들 왜 강경 입장 냈나",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569225?sid=102"
+    },
     {
      "title": "김동아 \"법관회의, 사법부 계엄사령부 산하 두는 내란엔 침묵\"",
      "press": "mediatoday.co.kr",
@@ -420,21 +328,47 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T03:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771468?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 재외공관 외교",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T03:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[스틸컷] 이재명 대통령 \"금리인상과 관련해서...\"[전문]",
+     "press": "dailybrief.co.kr",
+     "publishedAt": "2026-12-01T04:38:00.000Z",
+     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7464"
     },
     {
-     "title": "국회, 12·3 계엄 해제 2주년 특별전 개막…'국민주권 주간' 선포",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-01T03:14:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889037"
+     "title": "李대통령 \"외교도 예외 없다\"…재외공관 업무보고 첫 생중계",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T03:22:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430820"
+    },
+    {
+     "title": "이 대통령 \"흉악범 영구격리 '가석방 없는 무기형' 도입 신속 추진\"(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355917?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 885,
-  "avgLeadMin": 772,
+  "flagged": 1892,
+  "matched": 881,
+  "avgLeadMin": 774,
   "recent": [
    {
     "keyword": "퇴직",
