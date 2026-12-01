@@ -119,7 +119,7 @@ describe('Content Quality V3 production wiring', () => {
 
     expect(generator).toMatch(/if \(allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && !_useKwTitle && \(mode === 'seo' \|\| mode === 'mate'\)\)/);
     expect(generator).toMatch(/if \(allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && !_useKwTitle && mode === 'homefeed'\)/);
-    expect(generator).toMatch(/if \(allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && introIssues\.length > 0[\s\S]{0,160}generateHomefeedIntroOnlyPatch/);
+    expect(generator).toMatch(/if \(allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && introIssues\.length > 0[\s\S]{0,320}generateHomefeedIntroOnlyPatch/);
     expect(generator).toMatch(/if \(\s*allowAutomaticProviderRetry\s*&& allowLegacyPostDraftLlm\s*&& isSemanticDistinctnessJudgeEnabled\(\)[\s\S]{0,1200}judgeSectionDistinctness/);
     expect(generator).toMatch(/if \(allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && !_useKwTitle && \(isShoppingConnectMode \|\| mode === 'affiliate'\)\)/);
 

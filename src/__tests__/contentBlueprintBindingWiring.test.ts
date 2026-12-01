@@ -8,7 +8,8 @@ const source = fs.readFileSync(path.resolve(__dirname, '../contentGenerator.ts')
 describe('설계도 필드 바인딩 배선', () => {
   it('도입부 패치는 설계도 readerSituation 을 받는다', () => {
     expect(source).toContain('readerSituation: string = \'\',');
-    expect(source).toContain('- 독자 상황(설계도, 첫 문장은 이 장면에서 시작한다): ${readerSituation}');
+    // [2026-12-01 v2.11.414] The situation is a reference, not the first sentence: copying it produced one stock opening.
+    expect(source).toContain('- 참고할 독자 상황(설계도 — 문구를 그대로 옮기지 않는다): ${readerSituation}');
     expect(source).toMatch(/introIssues,\s*blueprintReaderSituation,\s*\);/);
   });
 

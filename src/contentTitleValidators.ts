@@ -8,7 +8,6 @@
 
 import type { ContentSource } from './contentGenerator';
 import { classifyAffiliateEvidence } from './content/affiliateAuthenticity';
-import { SITUATION_CUES, VALUE_CUES } from './content/evaluators/homefeedEval';
 import { measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
 import { countHomefeedTitleHookSignals, STRONG_HOOK_SIGNALS } from './content/homefeedTitleHookFloor.js';
 import { findIntroOpeningIssues } from './content/homefeedIntroOpening.js';
@@ -287,9 +286,14 @@ export function computeAffiliateTitleCriticalIssues(title: string, source: Conte
 }
 
 /**
- * 홈피드 도입부의 치명적 이슈 감지 — 길이 + [2026-09-04] 독자 상황 결여.
- * 홈판 평가기(homefeedEval)의 같은 단서로 판정한다: "첫 화면에서 독자 상황과 읽을 이유가 함께 드러나지 않음" 이
- * 게이트에서만 찍히고 도입부 패치는 길이만 봐서, 엔진을 바꿔도 같은 지적이 반복됐다.
+ * 홈피드 도입부에서 "고쳐 써야 하는" 결함 — 길이, 여는 꼴(뉴스 리드 · 진행 안내 · 정해진 공감 문구), 가린 대상 미공개.
+ *
+ * [2026-12-01 v2.11.414] The cue-word checks (SITUATION_CUES / VALUE_CUES absent from the first 260 characters) are no
+ * longer a reason to rewrite. Measured on the last 7 days of live homefeed posts (360 posts, first three sentences):
+ * 62% had no "situation" cue word and 82% no "value" cue word, and only 5% of the posts with a homefeed top record passed
+ * both. On the app's 44 saved homefeed drafts the two checks fired 18 and 11 times, each one a request to rewrite the
+ * intro toward the cue wording ("… 헷갈리죠"). The lecture's three elements stay in the prompt; a missing cue word is
+ * not a defect.
  */
 export function computeHomefeedIntroCriticalIssues(intro: string | undefined, context?: SubjectRevealContext): string[] {
   const issues: string[] = [];
@@ -297,9 +301,6 @@ export function computeHomefeedIntroCriticalIssues(intro: string | undefined, co
   if (!s) return issues;
   const lines = s.split(/[.!?]\s*/).filter(x => x.trim().length > 0).length;
   if (lines > 5) issues.push('도입부가 너무 김');
-  const head = s.slice(0, 260);
-  if (!SITUATION_CUES.test(head)) issues.push('도입부에 독자가 겪는 구체 상황이 없음 — 첫 문장은 독자의 상황(처음·헷갈·고민·~할 때)으로 시작');
-  if (!VALUE_CUES.test(head)) issues.push('도입부에 이 글에서 얻을 판단 기준·차이·확인 항목이 없음');
   // [2026-12-01] 홈판 1탄 84~86: "최근 ○○가 화제입니다"로 열지 않는다. Lecture 1탄 70~71: 제목이 가린 대상은 앞에서 밝힌다.
   issues.push(...findIntroOpeningIssues(s));
   if (context) {

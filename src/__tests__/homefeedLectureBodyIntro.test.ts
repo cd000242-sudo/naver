@@ -157,7 +157,7 @@ describe('P3 · B11 프롬프트 — 도입 규칙은 한 가지다', () => {
   });
 
   it('도입 패치 · 검사 배선 — 검증기와 도입 이슈에 연결되어 있다', () => {
-    expect(read('contentGenerator.ts')).toMatch(/computeHomefeedIntroCriticalIssues\(parsed\.introduction,\s*\{/);
+    expect(read('contentGenerator.ts')).toMatch(/computeHomefeedIntroCriticalIssues\(parsed\.introduction,\s*introCheckContext\)/);
     expect(read('contentTitleValidators.ts')).toContain('findIntroOpeningIssues');
     expect(read('contentHomefeedValidator.ts')).toContain('findIntroOpeningIssues');
     expect(read('contentHomefeedValidator.ts')).toContain('checkSubjectReveal');

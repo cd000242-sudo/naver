@@ -84,7 +84,6 @@ export type HarmonyRepairDecision = 'run' | 'warn-only';
 
 /** Outer repairs the harmony session replaces. Label = the stage name written in the skip log. */
 const WARN_ONLY_LABELS: Readonly<Partial<Record<HarmonyRepairKind, string>>> = Object.freeze({
-  'intro-patch': '도입부 보정',
   'quote-insertion-patch': '인용 삽입 보정',
   'prompt-adherence-regenerate': '사용자 프롬프트 준수 재생성',
   'quality-gate-regenerate': '품질 게이트 재생성',
@@ -95,8 +94,15 @@ const WARN_ONLY_LABELS: Readonly<Partial<Record<HarmonyRepairKind, string>>> = O
 
 export const HARMONY_WARN_ONLY_REPAIR_KINDS: readonly HarmonyRepairKind[] = Object.freeze(Object.keys(WARN_ONLY_LABELS) as HarmonyRepairKind[]);
 
-/** Fact-type regenerations, JSON completeness and correction calls: never skipped, listed so the contract is explicit. */
+/**
+ * Fact-type regenerations, JSON completeness and correction calls: never skipped, listed so the contract is explicit.
+ * [2026-12-01 v2.11.414] 'intro-patch' moved here. Its trigger is now a wording defect a regex can prove (news lead,
+ * progress notice, stock opening, hidden subject not revealed, too long), the call rewrites the introduction only, and
+ * the answer is used only when the same check finds fewer defects (homefeedIntroFixVerdict). Warn-only meant the
+ * subscription engines published the defect as written.
+ */
 export const HARMONY_KEPT_REPAIR_KINDS: readonly HarmonyRepairKind[] = Object.freeze([
+  'intro-patch',
   'json-completeness-retry',
   'faithfulness-regenerate',
   'source-fidelity-regenerate',

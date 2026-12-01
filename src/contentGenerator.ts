@@ -205,6 +205,7 @@ import { normalizeContentTableBlocks } from './content/tableBlockNormalizer.js';
 import { applyPostDraftFactCheck } from './content/postDraftFactCheck.js';
 import { applyIssueDisciplineAudit } from './content/issueDisciplineAudit.js';
 import { checkTitleAnswer, describeTitleAnswer } from './content/titleAnswerCheck.js';
+import { describeIntroFix, describeIntroFixStart, judgeIntroFix } from './content/homefeedIntroFixVerdict.js';
 import type { PreviousPostHookRegister } from './automation/previousPostHookPhrases.js';
 // [2026-09-06 사장님] 제목의 궁금증을 본문이 안 풀면 한 번 다시 쓴다 — 기준 1번의 재생성 연결.
 import { TITLE_ANSWER_RETRY_FLOOR, buildTitleAnswerRetryInstruction, shouldRetryForTitleAnswer } from './content/titleAnswerRetry.js';
@@ -1461,15 +1462,15 @@ ${systemPrompt}
 ${schema}
 
 [TASK]
-홈판 모드 도입부만 다시 작성하세요.
-- 정확히 3줄
-- 첫 문장 15~25자 이내
-- 배경 설명/요약/정리 금지
-- 문체: ${resolveHomefeedPlainRegister('homefeed', categoryHint) ? '평서체(~다/~했다/~보인다). 존댓말 종결 금지 — 본문과 같은 말투' : '사용자 설정 글톤 어미 적용 (기본: 자연스러운 구어체)'}
+홈판 모드 도입부만 다시 작성하세요. 아래 "고칠 점"만 고치고, 문제없는 문장은 그대로 둡니다.
+- 2~4문장. 배경 설명/요약/정리 금지
+- 현재 도입부와 제목에 있는 이름·숫자·날짜·인용은 그대로 쓴다. 거기에 없는 사실·숫자·인용은 더하지 않는다.
+- 첫 문장은 사건·장면·숫자·자료 속 말로 연다. "피드에서 ○○를 보면", "○○ 소식을 보고 헷갈리셨죠"처럼 글을 만난 경로나 정해진 공감 문구로 열지 않는다.
+- "최근 ○○가 화제입니다" 같은 뉴스 리드, "알아볼게요/적어 볼게요/살펴보겠습니다"처럼 "~해 볼게요·~해 보겠습니다"로 끝나는 진행 안내를 쓰지 않는다.
+- 말투(어미)는 현재 도입부와 같게 쓴다. 존댓말이면 존댓말, 평서체면 평서체 — 본문과 말투가 갈리면 안 된다.
 - ⚠️ 서브키워드 1개 이상 도입부에 자연스럽게 포함
-- 첫 문장은 독자가 겪는 구체 상황으로 시작한다(처음·헷갈·고민·~할 때·~하면). 둘째 문장에 이 글에서 얻을 기준·차이·확인 항목을 말한다.
 ${issues.length > 0 ? `- 고칠 점(게이트 지적):\n${issues.map((issue) => `  · ${issue}`).join('\n')}` : ''}
-${readerSituation ? `- 독자 상황(설계도, 첫 문장은 이 장면에서 시작한다): ${readerSituation}` : ''}
+${readerSituation ? `- 참고할 독자 상황(설계도 — 문구를 그대로 옮기지 않는다): ${readerSituation}` : ''}
 
 제목: ${selectedTitle || '(없음)'}
 ${(() => {
@@ -7790,18 +7791,21 @@ async function generateStructuredContentInternal(
         }
 
         // ✅ 비용 절감 모드 기본 ON — 도입부 재작성 비활성화 (사용자 명시 OFF 시에만 동작)
-        const introIssues = computeHomefeedIntroCriticalIssues(parsed.introduction, {
+        const introCheckContext = {
           title: parsed.selectedTitle,
           headings: parsed.headings,
           conclusion: parsed.conclusion,
           names: [hfKeyword, ...getSecondaryKeywordsFromSource(source)],
           sourceText: source.rawText,
-        });
+        };
+        const introIssues = computeHomefeedIntroCriticalIssues(parsed.introduction, introCheckContext);
         // [2026-09-04] 도입부 패치는 짧은 호출이라 재생성 예산(attempt 상한)에 묶지 않는다 — 1차에서 고친 도입부가
         //   Faithfulness 재생성으로 날아가고, 2차에서는 attempt 상한에 막혀 다시 못 고치던 구멍.
-        //   [2026-11-04 Release C2] Under a harmony session the issues stay in the log only (the session self-checked the intro).
-        if (allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && introIssues.length > 0 && costPolicy.allowLlmIntroPatch
-          && !harmonySkips('intro-patch', () => introIssues.join(' / '))) {
+        //   [2026-12-01 v2.11.414] 걸린 곳만 고쳐 쓰기: the rewrite also runs under a harmony session (subscription engines
+        //   used to publish the defect as written), and its answer is used only when judgeIntroFix accepts it.
+        if (allowPaidPostGenerationRepair && allowLegacyPostDraftLlm && introIssues.length > 0 && costPolicy.allowLlmIntroPatch) {
+          console.log(describeIntroFixStart(introIssues));
+          const introFixStartedAt = Date.now();
           const patch = await generateHomefeedIntroOnlyPatch(
             source,
             parsed,
@@ -7810,7 +7814,16 @@ async function generateStructuredContentInternal(
             introIssues,
             blueprintReaderSituation,
           );
-          if (patch?.introduction) {
+          const introIssuesAfter = patch?.introduction ? computeHomefeedIntroCriticalIssues(patch.introduction, introCheckContext) : introIssues;
+          const introFixVerdict = judgeIntroFix({
+            before: String(parsed.introduction || ''),
+            after: String(patch?.introduction || ''),
+            issuesBefore: introIssues,
+            issuesAfter: introIssuesAfter,
+            referenceText: [parsed.selectedTitle, ...(Array.isArray(parsed.headings) ? parsed.headings.map((h: any) => `${h?.title || ''} ${h?.content || ''}`) : []), parsed.conclusion, source.rawText].filter(Boolean).join(' '),
+          });
+          console.log(describeIntroFix(introFixVerdict, { issuesBefore: introIssues.length, issuesAfter: introIssuesAfter.length, elapsedMs: Date.now() - introFixStartedAt }));
+          if (introFixVerdict.accepted && patch?.introduction) {
             parsed.introduction = patch.introduction;
             blueprintIntroPatched = 1;
             if (!parsed.quality) {

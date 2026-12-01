@@ -15,7 +15,6 @@ import {
  * are warn-only; fact-type regeneration and the JSON-completeness retry stay. Pure policy — no I/O.
  */
 const WARN_ONLY: readonly HarmonyRepairKind[] = [
-  'intro-patch',
   'quote-insertion-patch',
   'prompt-adherence-regenerate',
   'quality-gate-regenerate',
@@ -23,7 +22,9 @@ const WARN_ONLY: readonly HarmonyRepairKind[] = [
   'title-answer-regenerate',
   'distinctness-regenerate',
 ];
+// [2026-12-01 v2.11.414] 'intro-patch' is kept: a wording defect is rewritten (and verified) under harmony too.
 const KEPT: readonly HarmonyRepairKind[] = [
+  'intro-patch',
   'json-completeness-retry',
   'faithfulness-regenerate',
   'source-fidelity-regenerate',
@@ -48,6 +49,13 @@ describe('harmonyRepairDecision', () => {
     for (const kind of KEPT) expect(harmonyRepairDecision(kind, { harmonyActive: true }), kind).toBe('run');
   });
 
+  it('the intro rewrite runs under harmony and never writes a skip line (v2.11.414)', () => {
+    const log = vi.fn();
+    expect(harmonyRepairDecision('intro-patch', { harmonyActive: true })).toBe('run');
+    expect(createHarmonyRepairGate(true, log).skips('intro-patch', 'x')).toBe(false);
+    expect(log).not.toHaveBeenCalled();
+  });
+
   it('an unknown kind always runs (only the explicit list is ever skipped)', () => {
     expect(harmonyRepairDecision('something-new' as never, { harmonyActive: true })).toBe('run');
     expect(harmonyRepairDecision('' as never, { harmonyActive: true })).toBe('run');
@@ -62,8 +70,8 @@ describe('harmonyRepairDecision', () => {
 
 describe('harmonyRepairSkipLog', () => {
   it('writes one Korean line: stage, why it is skipped, and the deterministic issue', () => {
-    expect(harmonyRepairSkipLog('intro-patch', '첫 문장이 길다'))
-      .toBe('[AgentHarmony] 도입부 보정 생략 — 조화 세션이 같은 기준으로 자기점검: 첫 문장이 길다');
+    expect(harmonyRepairSkipLog('quote-insertion-patch', '직접 인용 0건'))
+      .toBe('[AgentHarmony] 인용 삽입 보정 생략 — 조화 세션이 같은 기준으로 자기점검: 직접 인용 0건');
     expect(harmonyRepairSkipLog('title-answer-regenerate', '응답 50%'))
       .toBe('[AgentHarmony] 제목 약속 재생성 생략 — 조화 세션이 같은 기준으로 자기점검: 응답 50%');
   });
@@ -74,7 +82,7 @@ describe('harmonyRepairSkipLog', () => {
       expect(line, kind).toMatch(/^\[AgentHarmony\] .+ 생략 — 조화 세션이 같은 기준으로 자기점검$/);
       expect(line, kind).not.toContain(kind);
     }
-    expect(harmonyRepairSkipLog('intro-patch', '   ')).toBe(harmonyRepairSkipLog('intro-patch'));
+    expect(harmonyRepairSkipLog('quote-insertion-patch', '   ')).toBe(harmonyRepairSkipLog('quote-insertion-patch'));
   });
 });
 
@@ -91,8 +99,8 @@ describe('createHarmonyRepairGate', () => {
   it('harmony ON: skips the listed kinds with one log line each and lets the kept kinds run silently', () => {
     const log = vi.fn();
     const gate = createHarmonyRepairGate(true, log);
-    expect(gate.skips('intro-patch', '첫 문장이 길다')).toBe(true);
-    expect(log).toHaveBeenLastCalledWith('[AgentHarmony] 도입부 보정 생략 — 조화 세션이 같은 기준으로 자기점검: 첫 문장이 길다');
+    expect(gate.skips('quote-insertion-patch', '직접 인용 0건')).toBe(true);
+    expect(log).toHaveBeenLastCalledWith('[AgentHarmony] 인용 삽입 보정 생략 — 조화 세션이 같은 기준으로 자기점검: 직접 인용 0건');
     for (const kind of KEPT) expect(gate.skips(kind, 'x')).toBe(false);
     expect(log).toHaveBeenCalledTimes(1);
   });
@@ -124,10 +132,10 @@ describe('createHarmonyRepairGate with a lazy active check (the session only cou
     let live = false;
     const active = vi.fn(() => live);
     const gate = createHarmonyRepairGate(active, log);
-    expect(gate.skips('intro-patch', 'x')).toBe(false);
+    expect(gate.skips('quote-insertion-patch', 'x')).toBe(false);
     expect(log).not.toHaveBeenCalled();
     live = true;
-    expect(gate.skips('intro-patch', 'x')).toBe(true);
+    expect(gate.skips('quote-insertion-patch', 'x')).toBe(true);
     expect(log).toHaveBeenCalledTimes(1);
     live = false;
     expect(gate.skips('title-answer-regenerate', 'y')).toBe(false);
@@ -136,8 +144,8 @@ describe('createHarmonyRepairGate with a lazy active check (the session only cou
 
   it('a throwing or non-boolean check means "not live" — the repair runs as today', () => {
     const log = vi.fn();
-    expect(createHarmonyRepairGate(() => { throw new Error('boom'); }, log).skips('intro-patch')).toBe(false);
-    expect(createHarmonyRepairGate((() => 'yes') as never, log).skips('intro-patch')).toBe(false);
+    expect(createHarmonyRepairGate(() => { throw new Error('boom'); }, log).skips('quote-insertion-patch')).toBe(false);
+    expect(createHarmonyRepairGate((() => 'yes') as never, log).skips('quote-insertion-patch')).toBe(false);
     expect(log).not.toHaveBeenCalled();
   });
 

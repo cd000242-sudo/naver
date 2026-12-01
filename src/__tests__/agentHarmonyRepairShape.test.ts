@@ -27,7 +27,6 @@ describe('contentGenerator harmony wiring (source shape)', () => {
       const window = gen.slice(Math.max(0, (match!.index ?? 0) - before), (match!.index ?? 0) + 900);
       expect(window, kind).toContain(`harmonySkips('${kind}'`);
     };
-    near(/await generateHomefeedIntroOnlyPatch\(/, 'intro-patch');
     near(/await runQuoteInsertionPatch\(/, 'quote-insertion-patch');
     near(/\[PromptAdherence\] 🔁 자동 보정 재시도/, 'prompt-adherence-regenerate');
     near(/\[TitleAnswer\] 🔁 제목 약속 미이행/, 'title-answer-regenerate', 1500);
@@ -38,11 +37,12 @@ describe('contentGenerator harmony wiring (source shape)', () => {
     near(/selfCritique 자동 활성화/, 'quality-gate-patch', 3200);
   });
 
-  it('never gates the fact-type regenerations or the JSON completeness retry', () => {
+  it('never gates the fact-type regenerations, the JSON completeness retry or (v2.11.414) the verified intro rewrite', () => {
+    expect(gen).not.toMatch(/harmonySkips\('intro-patch'/);
     expect(gen).not.toMatch(/harmonySkips\('(faithfulness|source-fidelity|json-completeness|defamation|issue-discipline)/);
     const kinds = [...gen.matchAll(/harmonySkips\('([a-z-]+)'/g)].map(m => m[1]);
     expect(new Set(kinds)).toEqual(new Set([
-      'intro-patch', 'quote-insertion-patch', 'prompt-adherence-regenerate', 'title-answer-regenerate',
+      'quote-insertion-patch', 'prompt-adherence-regenerate', 'title-answer-regenerate',
       'distinctness-regenerate', 'quality-gate-regenerate', 'quality-gate-patch',
     ]));
   });

@@ -26,7 +26,7 @@ const DEFAULT_MATERIAL_MAX_CHARS = 45_000;
 
 function modeFraming(mode: string): string {
   if (mode === 'homefeed') {
-    return '독자는 검색하지 않고 피드에서 이 글을 만난다. readerSituation 은 그 사람이 지금 겪고 있는 장면(헷갈리는 것, 막힌 것, 결정 못 한 것)이어야 한다.';
+    return '독자는 검색하지 않고 피드에서 이 글을 만난다. readerSituation 은 그 사람이 지금 겪고 있는 장면(헷갈리는 것, 막힌 것, 결정 못 한 것)이어야 한다. "피드에서 ○○를 보고"처럼 글을 만난 경로는 적지 않는다.';
   }
   return '독자는 이 키워드를 검색해서 들어온다. readerSituation 은 그 검색을 하게 만든 상황(무엇을 몰라서, 무엇을 정하려고)이어야 한다.';
 }

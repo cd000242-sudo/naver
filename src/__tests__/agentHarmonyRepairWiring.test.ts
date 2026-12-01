@@ -35,7 +35,7 @@ type Json = Record<string, unknown>;
 const article = (extra: Json = {}, quote = true): Json => ({
   selectedTitle: TITLE,
   titleCandidates: [{ text: TITLE, score: 80 }, { text: '다른 후보 제목입니다 정말로', score: 70 }, { text: '세 번째 후보 제목입니다 정말로', score: 60 }],
-  introduction: `${B1}\n독자가 가장 궁금해할 점부터 짚어 본다.`,
+  introduction: `${B1}\n독자가 가장 궁금해할 점부터 짚어 볼게요.`,
   headings: [
     { title: '기부의 시작', content: `${B1}\n${quote ? B2Quoted : B2Plain}`, summary: 's', keywords: ['기부'], imagePrompt: 'p' },
     { title: '돈의 행방', content: `${B3}\n${B4}`, summary: 's', keywords: ['치료비'], imagePrompt: 'p' },
@@ -78,6 +78,8 @@ interface Scenario {
   readonly harmony: boolean | undefined; readonly body: Json | ((bodyCall: number) => Json); readonly source?: Json; readonly env?: Record<string, string>; readonly blueprint?: Json;
   /** Extra generate options (the semantic distinctness judge only runs for submissionMode 'legacy-retry'). */
   readonly options?: Json;
+  /** Answer of the intro-only rewrite. Default: the body JSON again (the same intro, so the rewrite is rejected). */
+  readonly introFix?: string;
 }
 
 async function run(scenario: Scenario) {
@@ -95,6 +97,7 @@ async function run(scenario: Scenario) {
     const body = typeof scenario.body === 'function' ? scenario.body(Math.max(0, bodyCalls - 1)) : scenario.body;
     const replies: Partial<Record<Kind, unknown>> = {
       blueprint: scenario.blueprint ?? body, 'distinctness-judge': { distinct: false, redundantSections: [2], reason: '섹션 중복' }, 'quote-patch': { insertions: [] },
+      ...(scenario.introFix ? { 'intro-patch': { introduction: scenario.introFix } } : {}),
     };
     return { text: JSON.stringify(replies[kind] ?? body), durationMs: 5 };
   });
@@ -137,16 +140,35 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
       expect(explicitOff.kinds).toEqual(off.kinds);
     });
 
-    it('harmony ON: no intro patch call and no TitleAnswer regeneration — one body call, skips logged, issue still visible in the log', async () => {
+    it('harmony ON: no TitleAnswer regeneration, but the intro defect is rewritten once (v2.11.414) — an unchanged answer keeps the original', async () => {
       const on = await run({ harmony: true, body: body(true) });
       expect(on.error).toBeUndefined();
-      expect(on.kinds).toEqual(['blueprint', 'body']);
+      expect(on.kinds).toEqual(['blueprint', 'body', 'intro-patch']);
+      expect(on.has(/^\[IntroFix\] 도입부만 고쳐 씁니다 — 도입부에 "알아볼게요"류 진행 안내 예고$/)).toBe(true);
+      expect(on.has(/^\[IntroFix\] 고친 도입부를 쓰지 않음\(원문 유지\) — 고친 도입부가 원문과 같음 · \d+초$/)).toBe(true);
       expect(on.has(/\[TitleAnswer\] 🔁/)).toBe(false);
       expect(on.has(/\[TitleAnswer\] 검사: 응답 50%/)).toBe(true);
-      expect(on.skipLogs.some(line => /^\[AgentHarmony\] 도입부 보정 생략 — 조화 세션이 같은 기준으로 자기점검: .+/.test(line))).toBe(true);
+      expect(on.skipLogs.some(line => line.includes('도입부 보정'))).toBe(false);
       expect(on.skipLogs.some(line => /^\[AgentHarmony\] 제목 약속 재생성 생략 — 조화 세션이 같은 기준으로 자기점검: .*응답 50%/.test(line))).toBe(true);
       expect(on.content.selectedTitle).toBeTruthy();
       expect(on.has(/패킷 없음 — 바깥 보정을 평소대로/)).toBe(false);
+    });
+
+    it('harmony ON: a rewrite that removes the defect and adds no fact replaces the introduction', async () => {
+      const on = await run({ harmony: true, body: body(true), introFix: `${B1}\n병원 관계자가 전한 쓰임새는 따로 있었다.` });
+      expect(on.error).toBeUndefined();
+      expect(on.kinds).toEqual(['blueprint', 'body', 'intro-patch']);
+      expect(on.has(/^\[IntroFix\] 도입부 고쳐 쓰기 적용 — 지적 1건 → 0건 · \d+초$/)).toBe(true);
+      expect(String(on.content.introduction)).not.toContain('짚어 볼게요');
+      expect((on.content.quality?.warnings ?? []).some((w: string) => w.startsWith('IntroPatch(homefeed)'))).toBe(true);
+    });
+
+    it('harmony ON: a rewrite with a number that is not in the material is thrown away', async () => {
+      const on = await run({ harmony: true, body: body(true), introFix: `${B1}\n기부액은 모두 9억 원에 이른다.` });
+      expect(on.error).toBeUndefined();
+      expect(on.has(/^\[IntroFix\] 고친 도입부를 쓰지 않음\(원문 유지\) — 원문 · 자료에 없는 숫자\(9\) · \d+초$/)).toBe(true);
+      expect(String(on.content.introduction)).not.toContain('9억');
+      expect((on.content.quality?.warnings ?? []).some((w: string) => w.startsWith('IntroPatch(homefeed)'))).toBe(false);
     });
 
     it('harmony ON but the agent ignored the envelope (no packet): every repair runs exactly as with the flag OFF, one fallback line per attempt', async () => {
@@ -177,20 +199,20 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
       expect(off.logs.filter(line => /Faithfulness 실패\(자료 무시/.test(line))).toHaveLength(1);
     });
 
-    it('harmony ON: the fact regeneration still happens exactly once; the skipped patches are not called', async () => {
+    it('harmony ON: the fact regeneration still happens exactly once; the intro rewrite runs per attempt as with the flag OFF', async () => {
       const on = await run({ harmony: true, body: article(harmonyFields()), source: FACT_SOURCE });
       expect(on.error).toBeUndefined();
-      expect(on.kinds).toEqual(['blueprint', 'body', 'body']);
+      expect(on.kinds).toEqual(['blueprint', 'body', 'intro-patch', 'body', 'intro-patch']);
       expect(on.logs.filter(line => /Faithfulness 실패\(자료 무시/.test(line))).toHaveLength(1);
-      expect(on.skipLogs.some(line => line.includes('도입부 보정 생략'))).toBe(true);
+      expect(on.skipLogs.some(line => line.includes('도입부 보정 생략'))).toBe(false);
     });
 
-    it('per attempt: a packet on the first response skips its patches; a retry whose response has no packet runs them', async () => {
+    it('per attempt: the intro rewrite runs with or without a packet; only the retry without a packet writes the no-packet line', async () => {
       const mixed = await run({ harmony: true, body: (n) => (n === 0 ? article(harmonyFields()) : article()), source: FACT_SOURCE });
       expect(mixed.error).toBeUndefined();
-      expect(mixed.kinds).toEqual(['blueprint', 'body', 'body', 'intro-patch']);
+      expect(mixed.kinds).toEqual(['blueprint', 'body', 'intro-patch', 'body', 'intro-patch']);
       expect(mixed.logs.filter(line => /Faithfulness 실패\(자료 무시/.test(line))).toHaveLength(1);
-      expect(mixed.skipLogs.filter(line => line.includes('도입부 보정 생략'))).toHaveLength(1);
+      expect(mixed.skipLogs.filter(line => line.includes('도입부 보정 생략'))).toHaveLength(0);
       expect(mixed.logs.filter(line => line === '[AgentHarmony] 패킷 없음 — 바깥 보정을 평소대로 실행합니다')).toHaveLength(1);
     });
   });
