@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T11:06:40.317Z",
+ "builtAt": "2026-12-01T11:16:45.101Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "북중 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 12,
-   "press": 25,
-   "firstArticleAt": "2026-12-01T09:38:00.000Z",
+   "articles90": 40,
+   "recent20": 13,
+   "press": 27,
+   "firstArticleAt": "2026-12-01T09:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "방중 첫날 북중 정상회담…내일 단독 회담 추가 가능성",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T11:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407305?sid=104"
+     "title": "김정은, 시진핑과 정상회담 종료…44년 만의 국빈방중",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166347?sid=100"
     },
     {
-     "title": "시진핑 만난 김정은…북중회담 종료 후 회의장 떠나",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357224?sid=104"
+     "title": "북중 정상회담 종료…中CCTV “김정은, 회담장 떠나”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T11:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569338?sid=104"
     },
     {
-     "title": "[속보] 시진핑·김정은 북중 회담 종료",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-01T11:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905207"
+     "title": "中 CCTV “김정은-시진핑, 정상회담 개최”…김정은, 아내 리설주와 입...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369313?sid=104"
     }
    ]
   },
@@ -47,94 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-01T09:40:00.000Z",
+   "articles90": 33,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T09:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'교회 자금 102억 불법 기부 의혹' 전광훈 목사·고영일 대표 구속영장...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T10:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850463?sid=100"
-    },
-    {
-     "title": "'102억 불법 정치자금 의혹' 전광훈 구속영장 기각…\"도주·증거인멸 우...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418501?sid=102"
-    },
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이호 교수 총장 1순위 후보",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T09:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이호 교수, 전북대 제20대 총장 임용 후보자 1순위에",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T11:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179635?sid=102"
-    },
-    {
-     "title": "'법의학자' 이호 교수, 전북대총장 임용후보 1위",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T10:52:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655496"
-    },
-    {
-     "title": "'법의학 스타 교수' 이호, 모교 전북대 총장 된다…1순위 후보 선출",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557436?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T09:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 한국 등 49개국 국민 무비자 입국 2028년 말까지 연장",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-01T11:00:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453432"
-    },
-    {
-     "title": "한국인 중국 무비자 입국, 2028년 말까지",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-01T10:52:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261201500767"
-    },
-    {
-     "title": "중국, 한국 등 무비자 정책 2028년까지 연장",
+     "title": "경찰, '거짓 세금계산서 발급 의혹' 쿠팡 수사한다",
      "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T10:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449206?sid=104"
+     "publishedAt": "2026-12-01T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449216?sid=102"
+    },
+    {
+     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
+    },
+    {
+     "title": "'교회 돈 102억 자유통일당 기부 의혹' 전광훈…구속영장 기각",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-01T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980731?sid=102"
     }
    ]
   },
@@ -146,10 +82,16 @@
    "articles90": 17,
    "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-01T09:44:00.000Z",
+   "firstArticleAt": "2026-12-01T09:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "70명 모였다 25명 남아…친한계 성토장 된 국힘 의총, '조작징계 공전'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T11:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449214?sid=100"
+    },
     {
      "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가",
      "press": "khan.co.kr",
@@ -161,12 +103,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T10:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771881?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T09:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국, 한국 등 49개국 무비자 입국 28년까지 연장",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-01T11:12:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889263"
     },
     {
-     "title": "張 없는 국힘 의총, '조작 징계' 공방…\"진상조사위 구성\" vs \"확정적 증...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357222?sid=100"
+     "title": "중국 무비자 여행 내년에도 가능하다…한국 등 49개국 대상 연장",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486309?sid=104"
+    },
+    {
+     "title": "중국, 한국 등 49개국 국민 무비자 입국 2028년 말까지 연장",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T11:00:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453432"
     }
    ]
   },
@@ -175,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T09:43:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T10:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,29 +176,29 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-01T09:41:00.000Z",
+   "firstArticleAt": "2026-12-01T09:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
+    },
+    {
+     "title": "경찰, '거짓 세금계산서 발급 의혹' 쿠팡 수사한다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449216?sid=102"
+    },
     {
      "title": "경찰, 쿠팡 '허위 세금계산서' 의혹 수사 착수",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-01T10:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006418493?sid=102"
-    },
-    {
-     "title": "경찰, 쿠팡 허위 세금계산서 의혹 수사 착수…전·현직 대표도 대상",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T10:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769186"
-    },
-    {
-     "title": "쿠팡 '허위 세금계산서 의혹' 서울청 금수대 수사",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T10:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557435?sid=102"
     }
    ]
   },
@@ -239,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 5,
+   "articles90": 53,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-01T09:40:00.000Z",
+   "firstArticleAt": "2026-12-01T09:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,7 +240,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-01T10:02:00.000Z",
    "exclusive": false,
@@ -303,18 +271,18 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T09:44:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-01T09:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기념 촬영하는 오세훈 서울시장과 신동빈 롯데그룹 회장",
+     "title": "서울 명동 라이트온 기념 촬영",
      "press": "newspim.com",
      "publishedAt": "2026-12-01T10:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001321"
+     "link": "https://www.newspim.com/news/view/20261201001322"
     },
     {
      "title": "기념촬영 하는 신동빈 롯데그룹 회장과 오세훈 서울시장",
@@ -323,19 +291,19 @@
      "link": "https://www.newspim.com/news/view/20261201001320"
     },
     {
-     "title": "서울 명동 라이트온 기념 촬영",
+     "title": "기념 촬영하는 오세훈 서울시장과 신동빈 롯데그룹 회장",
      "press": "newspim.com",
      "publishedAt": "2026-12-01T10:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001322"
+     "link": "https://www.newspim.com/news/view/20261201001321"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 868,
-  "avgLeadMin": 721,
+  "flagged": 1895,
+  "matched": 867,
+  "avgLeadMin": 711,
   "recent": [
    {
     "keyword": "개그맨 MC캉캉 별세",
