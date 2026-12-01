@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T10:56:36.752Z",
+ "builtAt": "2026-12-01T11:06:40.317Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "이호 교수 총장 후보 선출",
+   "keyword": "북중 정상회담",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T09:27:00.000Z",
+   "articles90": 36,
+   "recent20": 12,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T09:38:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방중 첫날 북중 정상회담…내일 단독 회담 추가 가능성",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407305?sid=104"
+    },
+    {
+     "title": "시진핑 만난 김정은…북중회담 종료 후 회의장 떠나",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357224?sid=104"
+    },
+    {
+     "title": "[속보] 시진핑·김정은 북중 회담 종료",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-01T11:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905207"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 의혹 수사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 5,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'교회 자금 102억 불법 기부 의혹' 전광훈 목사·고영일 대표 구속영장...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T10:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850463?sid=100"
+    },
+    {
+     "title": "'102억 불법 정치자금 의혹' 전광훈 구속영장 기각…\"도주·증거인멸 우...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418501?sid=102"
+    },
+    {
+     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이호 교수 총장 1순위 후보",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T09:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이호 교수, 전북대 제20대 총장 임용 후보자 1순위에",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T11:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179635?sid=102"
+    },
+    {
+     "title": "'법의학자' 이호 교수, 전북대총장 임용후보 1위",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T10:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655496"
+    },
     {
      "title": "'법의학 스타 교수' 이호, 모교 전북대 총장 된다…1순위 후보 선출",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-01T10:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000557436?sid=102"
-    },
-    {
-     "title": "'그알' 법의학자 이호 교수, 전북대 20대 총장 1순위 후보자 선출",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T10:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360671?sid=102"
-    },
-    {
-     "title": "전북대 제20대 총장 1순위 임용 후보자로 선출된 이호 교수",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474855?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 조작징계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T09:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "張 없는 국힘 의총, '조작 징계' 공방…\"진상조사위 구성\" vs \"확정적 증...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357222?sid=100"
-    },
-    {
-     "title": "조경태 \"장동혁 의총 불참 비겁, 조작 징계 진상 조사하고 사과해야\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T10:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215935?sid=102"
-    },
-    {
-     "title": "張 불참 속 '조작 징계' 공방…\"도망 비겁해\" vs \"해당 행위 먼저 밝혀야...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557437?sid=100"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 15,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 16,
    "firstArticleAt": "2026-12-01T09:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국, 한국 등 49개국 국민 무비자 입국 2028년 말까지 연장",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T11:00:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453432"
+    },
     {
      "title": "한국인 중국 무비자 입국, 2028년 말까지",
      "press": "kbmaeil.com",
@@ -97,12 +135,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-01T10:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005449206?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 조작징계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T09:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486302?sid=110"
     },
     {
-     "title": "한국 등 49개국 무비자…中, 2028년 말까지 연장",
+     "title": "'조작징계' 늪 빠진 국힘 의총 … 장동혁은 산불현장行",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T10:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771874?sid=104"
+     "publishedAt": "2026-12-01T10:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771881?sid=102"
+    },
+    {
+     "title": "張 없는 국힘 의총, '조작 징계' 공방…\"진상조사위 구성\" vs \"확정적 증...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357222?sid=100"
     }
    ]
   },
@@ -111,10 +175,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T09:27:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T09:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,109 +203,152 @@
    ]
   },
   {
-   "keyword": "경찰 오세훈 불송치",
+   "keyword": "쿠팡 허위 세금계산서 수사",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T09:32:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T09:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
-     "press": "view.asiae.co.kr",
+     "title": "경찰, 쿠팡 '허위 세금계산서' 의혹 수사 착수",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T10:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418493?sid=102"
+    },
+    {
+     "title": "경찰, 쿠팡 허위 세금계산서 의혹 수사 착수…전·현직 대표도 대상",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T10:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769186"
+    },
+    {
+     "title": "쿠팡 '허위 세금계산서 의혹' 서울청 금수대 수사",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557435?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "코엑스 A2O 라이트",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 56,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T09:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] A2O LITE 보라, 귀여움을 보라",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-01T10:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329772"
+    },
+    {
+     "title": "[포토] A2O LITE 아이찡, 큐티 이모지",
+     "press": "enews.imbc.com",
      "publishedAt": "2026-12-01T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
+     "link": "https://m.entertain.naver.com/article/408/0000329770"
     },
     {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440814?sid=102"
-    },
-    {
-     "title": "오세훈 ‘한강버스 허위사실 공표 의혹’ 혐의없음 종결…박주민 “봐...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T10:18:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612011913394385d6c92cbcc5_1"
+     "title": "[포토] A2O LITE 아윤, 인형미 가득",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-01T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329769"
     }
    ]
   },
   {
    "keyword": "법무부 차관 서정민 임명",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T09:35:00.000Z",
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 법무부 차관에 서정민 동부지방공소청장 임명",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-01T10:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240074"
+     "title": "신임 법무부 차관에 서정민 동부지방공소청장 임명",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T10:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440827?sid=100"
     },
     {
-     "title": "대구 출신 서정민 서울동부공소청장, 법무부 차관 발탁",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-01T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043442?sid=100"
+     "title": "새 법무 차관에 서정민",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T10:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771878?sid=100"
     },
     {
-     "title": "신임 법무부 차관에 서정민 서울동부지방공소청장",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968919?sid=100"
+     "title": "李, 법무부 차관에 서정민 서울동부지방공소청장 임명",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766637?sid=100"
     }
    ]
   },
   {
-   "keyword": "이다해·세븐 결혼 3년 만에 딸",
+   "keyword": "오세훈·신동빈 기념촬영",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T09:28:00.000Z",
+   "articles90": 9,
+   "recent20": 4,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이다해♥세븐, 결혼 3년 만에 부모 됐다…딸 출산",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T10:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009321116"
+     "title": "기념 촬영하는 오세훈 서울시장과 신동빈 롯데그룹 회장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T10:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001321"
     },
     {
-     "title": "이다해♥세븐, 오늘(1일) 첫 딸 출산..\"산모·아이 모두 건강\"[스타이슈...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T10:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491377"
+     "title": "기념촬영 하는 신동빈 롯데그룹 회장과 오세훈 서울시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T10:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001320"
     },
     {
-     "title": "이다해·세븐, 결혼 3년 만에 득녀 \"산모와 아이 모두 건강\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-01T09:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762535"
+     "title": "서울 명동 라이트온 기념 촬영",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T10:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001322"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 867,
-  "avgLeadMin": 725,
+  "flagged": 1896,
+  "matched": 868,
+  "avgLeadMin": 721,
   "recent": [
+   {
+    "keyword": "개그맨 MC캉캉 별세",
+    "hitKeyword": "개그맨 김보규 별세",
+    "hitAt": "2026-12-01T20:00:00+09:00",
+    "leadMin": 256
+   },
+   {
+    "keyword": "이다해·세븐 결혼 3년 만에 딸",
+    "hitKeyword": "이다해 세븐 첫 딸 출산",
+    "hitAt": "2026-12-01T20:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "북중 정상회담",
     "hitKeyword": "김정은 시진핑 정상회담",
@@ -289,18 +396,6 @@
     "hitKeyword": "국민성장펀드 AI 지원",
     "hitAt": "2026-12-01T19:00:00+09:00",
     "leadMin": 1644
-   },
-   {
-    "keyword": "금융위 AI 지원",
-    "hitKeyword": "국민성장펀드 AI 지원",
-    "hitAt": "2026-12-01T19:00:00+09:00",
-    "leadMin": 145
-   },
-   {
-    "keyword": "김정은 베이징 도착",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-01T18:30:00+09:00",
-    "leadMin": 24
    }
   ]
  }
