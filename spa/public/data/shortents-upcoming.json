@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T00:41:00.069Z",
+ "builtAt": "2026-12-01T00:51:04.003Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "11월 수출 역대 최대",
    "sources": [
     "daum"
    ],
-   "articles90": 61,
-   "recent20": 23,
-   "press": 53,
+   "articles90": 75,
+   "recent20": 21,
+   "press": 63,
    "firstArticleAt": "2026-11-30T23:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국 11월 수출 100.2%↑…월간 수출 역대 최고치",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454194"
+     "title": "11월 수출 1216억달러 사상 최대…반도체 630억달러 돌파",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-01T00:50:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316639"
     },
     {
-     "title": "11월 수출 1216억달러 '역대 최대'…반도체가 절반 넘어",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-01T00:38:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905044"
+     "title": "11월 수출 1,216억달러, 월간 최대...반도체 전년比 265%↑",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-01T00:48:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106733"
     },
     {
-     "title": "멈추지 않는 AI 슈퍼사이클…11월 수출 1216억 달러 '역대 최대'",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-01T00:38:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102346"
+     "title": "반도체 혼자 630억달러 쓸어담았다…주력품목 '동반질주' 월수출 1216억달...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-01T00:48:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304182"
     }
    ]
   },
@@ -47,94 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 12,
-   "press": 48,
-   "firstArticleAt": "2026-11-30T23:16:00.000Z",
+   "articles90": 51,
+   "recent20": 11,
+   "press": 50,
+   "firstArticleAt": "2026-11-30T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI 해냈다…차세대 소듐 배터리 수명 향상 기술 개발",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T00:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360296?sid=101"
+     "title": "삼성SDI '무음극 소듐 메탈 배터리' 수명·성능 확보 기술 개발",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448769?sid=101"
     },
     {
-     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 늘렸다…상용화 난제 돌파구",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-01T00:36:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5061025"
+     "title": "삼성SDI, '소금 배터리' 수명 18배 늘렸다…차세대 배터리 기술 확보",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-01T00:44:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108427"
     },
     {
-     "title": "삼성SDI, '소금 배터리' 수명 18배 늘리는 기술 개발",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-01T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079854?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "법관대표 탄핵 반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-11-30T23:16:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 “‘조희대 탄핵 사유 확신 강해졌다’ 보고…사법부 성찰해야...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834739?sid=100"
-    },
-    {
-     "title": "조희대와 법관대표회의가 보여준 민낯: 권력은 스스로 정의로워지지 않...",
-     "press": "incheonin.com",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "http://www.incheonin.com/news/articleView.html?idxno=122713"
-    },
-    {
-     "title": "국민의힘, 법관회의 ‘조희대 탄핵 반대’에 “엄중히 받아들여야…대...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304390?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "퇴직연금 찾아주기",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "몰라서 못 찾은 퇴직연금 1710억…비대면 청구로 수령 편의 제고",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-01T00:38:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261201504861?OutUrl=naver"
-    },
-    {
-     "title": "올해 미청구 퇴직연금 1710억원…정부, '찾아주기 캠페인' 진행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319087?sid=102"
-    },
-    {
-     "title": "못 찾아간 퇴직연금 1710억원…7만6108명, 1인당 평균 224만7000원",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-01T00:34:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114326"
+     "title": "삼성SDI, '소금 배터리' 수명 18배 늘리는 코팅 기술 개발",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T00:42:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612010926579043139bf6e4b2_1"
     }
    ]
   },
@@ -144,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 9,
+   "recent20": 3,
    "press": 12,
    "firstArticleAt": "2026-11-30T23:40:00.000Z",
    "exclusive": false,
@@ -175,42 +111,74 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 21,
+   "articles90": 11,
+   "recent20": 11,
    "press": 10,
-   "firstArticleAt": "2026-12-01T00:36:00.000Z",
+   "firstArticleAt": "2026-12-01T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[2026 패션비즈 어워즈 : 주얼리] K-주얼리 골든듀, 승승장구",
-     "press": "fashionbiz.co.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.fashionbiz.co.kr/article/231481"
+     "title": "디바엑스 소은, 래퍼 아웃사이더와 '2026 한류힙합문화대상' 2부 사회 진...",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-01T00:50:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241976"
     },
     {
-     "title": "[2026 패션비즈 어워즈 : 인스타일] 대항마 없는 알레르망, 11년째 독주",
-     "press": "fashionbiz.co.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.fashionbiz.co.kr/article/231482"
+     "title": "백희나 '구멍청', 교보문고 '2026 올해의 책' 1위…독자 10만표 참여",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T00:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786156"
     },
     {
-     "title": "식약처, 민원 20만 건 중 1000건 엄선한 '2026 자주하는 질문집' 4종 발간",
-     "press": "widedaily.com",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305124"
+     "title": "이대뇌혈관병원, 2026 심포지엄 개최",
+     "press": "medicaltimes.com",
+     "publishedAt": "2026-12-01T00:50:00.000Z",
+     "link": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11597&ref=naverpc"
     }
    ]
   },
   {
-   "keyword": "탬파베이 라스무센과 연장 계약",
+   "keyword": "김병준 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김병준 전 자유한국당 비대위원장 별세…향년 72세",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304391?sid=100"
+    },
+    {
+     "title": "김병준 前 청와대 정책실장 별세...\"진보·보수 넘나든 정책가\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-01T00:34:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567749"
+    },
+    {
+     "title": "‘원조친노’에서 朴정부 총리 후보까지…김병준 전 靑정책실장 별세",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730716?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "탬파베이 라스무센과 계약",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T23:14:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,35 +203,35 @@
    ]
   },
   {
-   "keyword": "김병준 별세",
+   "keyword": "봉화군",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-11-30T23:12:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김병준 前 청와대 정책실장 별세...\"진보·보수 넘나든 정책가\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-01T00:34:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567749"
+     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-01T00:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261201500047"
     },
     {
-     "title": "김병준 전 자유한국당 비대위원장 별세…향년 72세",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063485?sid=102"
+     "title": "[패트로] 안동시-예천박물관-봉화군-노벨리스",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-01T00:40:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261201027267016"
     },
     {
-     "title": "‘원조친노’에서 朴정부 총리 후보까지…김병준 전 靑정책실장 별세",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730716?sid=102"
+     "title": "봉화군 직장·공장새마을협의회, 취약계층에 태양광 가로등 설치",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-01T00:10:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731776"
     }
    ]
   },
@@ -273,10 +241,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T23:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,77 +267,13 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004012707?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "라일리 뉴욕 메츠 계약",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T23:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NC 에이스 미국 간다! 한국서 2년간 378탈삼진→93억 잭팟…라일리, 메츠...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T00:35:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/445/0000494728"
-    },
-    {
-     "title": "NC, 에이스 잃었다… 라일리 MLB 메츠행 “2년 700만 달러”",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T00:20:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/144/0001152579"
-    },
-    {
-     "title": "'충격 대반전' 에이전트 둘러대기인가 \"라일리 메츠행? 아직 확정 아닙...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-30T23:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/076/0004471124"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지원 부친상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T23:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, 갑작스러운 부친상 비보...엄이웅 前 경북도 정무부지사 별세",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-11-30T23:46:00.000Z",
-     "link": "https://www.insight.co.kr/news/584204"
-    },
-    {
-     "title": "엄지원, 부친상 비보…엄이웅 前 경북도 정무부지사 별세",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-11-30T23:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557030"
-    },
-    {
-     "title": "엄지원, 부친상 비보… 슬픔 속 빈소 지켜",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-11-30T23:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968726"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1916,
-  "matched": 918,
-  "avgLeadMin": 770,
+  "flagged": 1912,
+  "matched": 913,
+  "avgLeadMin": 765,
   "recent": [
    {
     "keyword": "차기 KB국민은행장 서기원",
