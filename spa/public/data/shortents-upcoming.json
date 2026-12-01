@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T13:47:42.181Z",
+ "builtAt": "2026-12-01T13:57:45.373Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "김정은 시진핑 정상회담",
+   "keyword": "김정은 국빈 방중",
    "sources": [
     "daum"
    ],
-   "articles90": 59,
-   "recent20": 8,
-   "press": 42,
-   "firstArticleAt": "2026-12-01T12:18:00.000Z",
+   "articles90": 45,
+   "recent20": 5,
+   "press": 32,
+   "firstArticleAt": "2026-12-01T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "시진핑, 21발 예포로 김정은 최고 수준의 국빈 예우",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T13:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453894"
+    },
     {
      "title": "시진핑 “양국 협력 강화”…김정은 “북중관계 발전, 제1전략사업”",
      "press": "viva100.com",
@@ -29,16 +35,10 @@
      "link": "https://www.viva100.com/article/20261201501485"
     },
     {
-     "title": "'첫 국빈 방중' 김정은의 숙소는… 베이징 주재 북한대사관에 무게",
-     "press": "hankookilbo.com",
+     "title": "'화이트' 힘 뺀 리설주, '실무복' 힘 준 김여정…극과극 방중 패션",
+     "press": "newsis.com",
      "publishedAt": "2026-12-01T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968935?sid=104"
-    },
-    {
-     "title": "[속보] 김정은 차량행렬, 인민대회당 떠나 북한대사관 방향 이동",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T13:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486380?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/003/0014357299?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 25,
-   "recent20": 6,
+   "articles90": 24,
+   "recent20": 4,
    "press": 13,
-   "firstArticleAt": "2026-12-01T12:19:00.000Z",
+   "firstArticleAt": "2026-12-01T12:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김우빈 미담 또 추가...양현민 \"10개월 내내 후배들 밥 사줘\" (틈만나면...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-01T13:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085879"
+    },
     {
      "title": "김우빈 \"'나는 솔로' 애청자…출연은 NO\"",
      "press": "enews.imbc.com",
@@ -65,12 +71,6 @@
      "press": "joynews24.com",
      "publishedAt": "2026-12-01T13:42:00.000Z",
      "link": "http://www.joynews24.com/view/2032701"
-    },
-    {
-     "title": "양현민 “김우빈 ‘상속자들’에서 처음 만나” 벌써 4작품 함께 한 인...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T13:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193127"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T12:20:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유시민 \"李대통령 尹 닮아가…최민희 징계는 민주당 망해가는 증상\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T13:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001395"
+    },
     {
      "title": "유시민, 동물농장부터 경제정책까지…이재명 정부에 경고(새날)",
      "press": "topstarnews.net",
@@ -97,12 +103,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-01T13:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002440882?sid=100"
-    },
-    {
-     "title": "유시민, 최민희 징계에 \"동물농장의 숙청…與 망해가는 증상\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T13:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215949?sid=100"
     }
    ]
   },
@@ -141,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
+  "flagged": 1895,
   "matched": 872,
   "avgLeadMin": 720,
   "recent": [
