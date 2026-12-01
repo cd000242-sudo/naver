@@ -14,99 +14,70 @@ import {
   withFormatStage,
 } from '../automation/articleBodyStyle';
 
-describe('article body style (2026-11-29 reference-post format)', () => {
+describe('article body style (recommended by default since 2026-12-01)', () => {
   afterEach(() => { vi.restoreAllMocks(); });
 
-  it('defaults to mix (2026-12-01); only an explicit modern/classic pins one format', () => {
-    expect(normalizeBodyStyleSetting(undefined)).toBe('mix');
-    expect(normalizeBodyStyleSetting(null)).toBe('mix');
-    expect(normalizeBodyStyleSetting('')).toBe('mix');
-    expect(normalizeBodyStyleSetting('mix')).toBe('mix');
-    expect(normalizeBodyStyleSetting(' MIX ')).toBe('mix');
+  it('defaults to recommended; only an explicit modern/classic pins one of the older formats', () => {
+    expect(normalizeBodyStyleSetting(undefined)).toBe('recommended');
+    expect(normalizeBodyStyleSetting(null)).toBe('recommended');
+    expect(normalizeBodyStyleSetting('')).toBe('recommended');
+    expect(normalizeBodyStyleSetting('recommended')).toBe('recommended');
+    expect(normalizeBodyStyleSetting(' RECOMMENDED ')).toBe('recommended');
     expect(normalizeBodyStyleSetting('modern')).toBe('modern');
     expect(normalizeBodyStyleSetting(' Classic ')).toBe('classic');
-    expect(normalizeBodyStyleSetting('anything-else')).toBe('mix');
-    expect(normalizeBodyStyleSetting(1)).toBe('mix');
   });
 
-  it('keeps shopping (affiliate) posts on the old format regardless of the setting, without rolling', () => {
-    const random = vi.fn(() => 0.1);
-    for (const setting of [undefined, 'mix', 'modern', 'classic']) {
-      expect(resolveArticleBodyStyle({ contentMode: 'affiliate', setting, random })).toBe('classic');
-      expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x', setting, random })).toBe('classic');
+  it('reads the retired mix value, an unknown value and a non-string as recommended', () => {
+    expect(normalizeBodyStyleSetting('mix')).toBe('recommended');
+    expect(normalizeBodyStyleSetting(' MIX ')).toBe('recommended');
+    expect(normalizeBodyStyleSetting('anything-else')).toBe('recommended');
+    expect(normalizeBodyStyleSetting(1)).toBe('recommended');
+    expect(normalizeBodyStyleSetting({})).toBe('recommended');
+  });
+
+  it('keeps shopping (affiliate) posts on the old format regardless of the setting', () => {
+    for (const setting of [undefined, 'mix', 'recommended', 'modern', 'classic']) {
+      expect(resolveArticleBodyStyle({ contentMode: 'affiliate', setting })).toBe('classic');
+      expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x', setting })).toBe('classic');
     }
-    expect(random).not.toHaveBeenCalled();
   });
 
-  it('a pinned setting wins and never rolls', () => {
-    const random = vi.fn(() => 0.9);
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'modern', random })).toBe('modern');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic', random })).toBe('classic');
-    expect(random).not.toHaveBeenCalled();
+  it('a normal post follows the setting', () => {
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('recommended');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'mix' })).toBe('recommended');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'modern' })).toBe('modern');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic' })).toBe('classic');
   });
 
-  it('mix picks one of the two formats from the roll (below 0.5 new, 0.5 and above old); a broken roll falls back to new', () => {
-    const pick = (roll: number, setting: unknown = 'mix') =>
-      resolveArticleBodyStyle({ contentMode: 'homefeed', setting, random: () => roll });
-    expect(pick(0)).toBe('modern');
-    expect(pick(0.4999)).toBe('modern');
-    expect(pick(0.5)).toBe('classic');
-    expect(pick(0.9999)).toBe('classic');
-    expect(pick(Number.NaN)).toBe('modern');
-    expect(pick(0.9, undefined)).toBe('classic');
-    expect(pick(0.1, 'garbage')).toBe('modern');
-  });
-
-  it('mix is half and half over an even spread of rolls', () => {
-    let modern = 0;
-    for (let i = 0; i < 1000; i += 1) {
-      if (resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'mix', random: () => i / 1000 }) === 'modern') modern += 1;
+  it('never rolls a random format any more', () => {
+    const roll = vi.spyOn(Math, 'random');
+    for (const setting of [undefined, 'mix', 'recommended', 'modern', 'classic']) {
+      createArticleFormatState({ contentMode: 'homefeed', setting, structured: {}, title: 't' });
     }
-    expect(modern).toBe(500);
-  });
-
-  it('rolls once per post with Math.random by default and keeps that pick to the end of the post', () => {
-    const roll = vi.spyOn(Math, 'random').mockReturnValue(0.75);
-    let state = createArticleFormatState({ contentMode: 'homefeed', setting: 'mix', structured: { primaryKeyword: '수비상' }, title: 't' });
-    expect(roll).toHaveBeenCalledTimes(1);
-    expect(state.style).toBe('classic');
-    expect(state.pickedFromMix).toBe(true);
-    roll.mockReturnValue(0.1);
-    state = consumeRichUsage(state, { emphasisCount: 1, keywordBoldCount: 1 });
-    state = consumePullQuote(state);
-    state = withFormatStage(withFormatStage(state, 'conclusion'), 'body');
-    expect(state.style).toBe('classic');
-    expect(state.pickedFromMix).toBe(true);
-    expect(roll).toHaveBeenCalledTimes(1);
-  });
-
-  it('a pinned or shopping post is not marked as picked from mix', () => {
-    const random = () => 0.1;
-    expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', random }).pickedFromMix).toBe(false);
-    expect(createArticleFormatState({ contentMode: 'affiliate', setting: 'mix', random }).pickedFromMix).toBe(false);
-    expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'mix', random }).pickedFromMix).toBe(true);
+    expect(roll).not.toHaveBeenCalled();
   });
 
   it('maps the config value onto the env key the automation reads', () => {
     expect(BODY_STYLE_ENV_KEY).toBe('BLN_BODY_STYLE');
     expect(bodyStyleEnvValue({ bodyStyle: 'classic' })).toBe('classic');
     expect(bodyStyleEnvValue({ bodyStyle: 'modern' })).toBe('modern');
-    expect(bodyStyleEnvValue({ bodyStyle: 'mix' })).toBe('mix');
-    expect(bodyStyleEnvValue({})).toBe('mix');
-    expect(bodyStyleEnvValue(undefined)).toBe('mix');
-    expect(bodyStyleEnvValue({ bodyStyle: 'garbage' })).toBe('mix');
+    expect(bodyStyleEnvValue({ bodyStyle: 'recommended' })).toBe('recommended');
+    expect(bodyStyleEnvValue({ bodyStyle: 'mix' })).toBe('recommended');
+    expect(bodyStyleEnvValue({})).toBe('recommended');
+    expect(bodyStyleEnvValue(undefined)).toBe('recommended');
+    expect(bodyStyleEnvValue({ bodyStyle: 'garbage' })).toBe('recommended');
   });
 
-  it('logs the chosen format and says when mix picked it', () => {
+  it('logs the chosen format; the recommended line shows what the profile switches on and off', () => {
+    const RECOMMENDED = '🎨 글 서식: 추천 서식(인용구 소제목 · 강조 없음 · 구분선 없음)';
     const NEW = '🎨 글 서식: 새 서식(색 소제목 · 따옴표 인용구 · 색 강조)';
     const OLD = '🎨 글 서식: 기존 서식(인용구 소제목 · 형광펜)';
-    const state = (contentMode: string, setting: string, roll = 0.1) =>
-      createArticleFormatState({ contentMode, setting, random: () => roll });
+    const state = (contentMode: string, setting?: string) => createArticleFormatState({ contentMode, setting });
+    expect(describeArticleFormat(state('homefeed'))).toBe(RECOMMENDED);
+    expect(describeArticleFormat(state('homefeed', 'mix'))).toBe(RECOMMENDED);
     expect(describeArticleFormat(state('homefeed', 'modern'))).toBe(NEW);
     expect(describeArticleFormat(state('homefeed', 'classic'))).toBe(OLD);
-    expect(describeArticleFormat(state('homefeed', 'mix', 0.1))).toBe(`${NEW} — 섞기에서 고름`);
-    expect(describeArticleFormat(state('homefeed', 'mix', 0.9))).toBe(`${OLD} — 섞기에서 고름`);
-    expect(describeArticleFormat(state('affiliate', 'mix', 0.1))).toBe(OLD);
+    expect(describeArticleFormat(state('affiliate'))).toBe(OLD);
   });
 
   it('reads the primary keyword from the embedded policy context, never a whole title', () => {
@@ -120,11 +91,10 @@ describe('article body style (2026-11-29 reference-post format)', () => {
     expect(resolvePrimaryKeyword(null, '')).toBe('');
   });
 
-  it('builds a per-post budget and hands out at most one emphasis/keyword bold per paste', () => {
+  it('builds a per-post budget and hands out at most one emphasis/keyword bold per paste (new format)', () => {
     const state = createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', structured: { primaryKeyword: '수비상' }, title: 't' });
     expect(state.style).toBe('modern');
-    const format = modernRichFormatFor(state);
-    expect(format).toEqual({
+    expect(modernRichFormatFor(state)).toEqual({
       accentColor: MODERN_ACCENT_COLOR,
       keyword: '수비상',
       emphasisLimit: 1,
@@ -133,9 +103,10 @@ describe('article body style (2026-11-29 reference-post format)', () => {
     });
   });
 
-  it('returns no modern format for classic posts', () => {
-    const state = createArticleFormatState({ contentMode: 'affiliate', structured: {}, title: 't' });
-    expect(modernRichFormatFor(state)).toBeNull();
+  it('returns no modern format for classic posts and for the recommended format today', () => {
+    expect(modernRichFormatFor(createArticleFormatState({ contentMode: 'affiliate', structured: {}, title: 't' }))).toBeNull();
+    expect(modernRichFormatFor(createArticleFormatState({ contentMode: 'homefeed', setting: 'classic' }))).toBeNull();
+    expect(modernRichFormatFor(createArticleFormatState({ contentMode: 'homefeed' }))).toBeNull();
   });
 
   it('consumes budgets immutably and stops at zero', () => {
@@ -151,7 +122,7 @@ describe('article body style (2026-11-29 reference-post format)', () => {
     expect(start.pullQuoteLeft).toBe(2);
   });
 
-  it('turns the closing question on only in the conclusion stage', () => {
+  it('turns the closing question on only in the conclusion stage (new format)', () => {
     const state = createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', structured: {}, title: 't' });
     expect(modernRichFormatFor(withFormatStage(state, 'conclusion'))?.closingQuestion).toBe(true);
     expect(modernRichFormatFor(withFormatStage(state, 'body'))?.closingQuestion).toBe(false);

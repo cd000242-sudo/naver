@@ -1,40 +1,60 @@
 /**
  * [2026-11-29] Article body format switch (reference post v01~v05 measured on the same phone width).
  *
+ * 'recommended' (the setting default since 2026-12-01): the format most home-feed posts use right now.
+ *   Its switches come from one profile constant (recommendedFormatProfile.ts) and are turned into a per-post
+ *   plan here; the editor reuses the existing input routes and only switches them on or off by that plan.
  * 'modern' (confirmed in the real NAVER editor by a draft save on 2026-12-01): coloured bold subheadings as plain paragraphs, NAVER quotation 1 for a remark,
  *   one coloured bold phrase instead of pastel highlights, the primary keyword bolded a few times,
  *   and the closing reader question in the accent colour.
  * 'classic': the previous format (quotation 2 subheadings + pastel highlights).
- * 'mix' (the setting default since 2026-12-01): every post rolls once at its start and gets 'modern' or 'classic'
- *   with equal odds, then keeps it to the end. The roll source is injectable (default Math.random) so tests can pin it.
+ * There is no screen control. 'modern' and 'classic' are hidden values written into settings.json by hand
+ * (a way back if the recommended format misbehaves); 'mix', an empty value and an unknown value read as 'recommended'.
  * Shopping (affiliate) posts always stay classic — their underline quotation 4 is a separate decision.
  *
- * Line breaking and left alignment are unchanged in both formats (richTextPaste flow mode).
+ * Line breaking and left alignment are unchanged in every format (richTextPaste flow mode).
  * The state is per post and replaced, never mutated, when a budget is spent.
  */
+import {
+  RECOMMENDED_FORMAT_PROFILE,
+  type RecommendedEmphasis,
+  type RecommendedFormatProfile,
+  type RecommendedSubheading,
+} from './recommendedFormatProfile.js';
 
-/** The format one post is actually typed in. */
-export type ArticleBodyStyle = 'modern' | 'classic';
-/** What the user picks: one fixed format, or 'mix' to let each post roll. */
-export type ArticleBodyStyleSetting = ArticleBodyStyle | 'mix';
-/** Roll source returning a number in [0, 1). */
-export type ArticleStyleRandom = () => number;
+/** The format one post is actually typed in; also the values the setting can hold. */
+export type ArticleBodyStyle = 'recommended' | 'modern' | 'classic';
+export type ArticleBodyStyleSetting = ArticleBodyStyle;
 export type ArticleFormatStage = 'body' | 'conclusion';
+/** 'accent' = the new format's one coloured bold phrase per paste (not a profile choice). */
+export type ArticleFormatEmphasis = RecommendedEmphasis | 'accent';
+/** Quotation route handed to typeSubtitleWithRetry for a normal (non-shopping) subheading. */
+export type SubheadingQuotationStyle = 'line' | 'bracket' | 'modern';
 
 /** Glyph-core colour of the reference subheading (v01/v02/v03 all measured #9c5270). */
 export const MODERN_ACCENT_COLOR = '#9c5270';
 export const MODERN_EMPHASIS_PER_POST = 4;
 export const MODERN_KEYWORD_BOLD_PER_POST = 6;
 export const MODERN_PULL_QUOTES_PER_POST = 2;
+/** Pastel highlights per paste in the classic format. */
+export const CLASSIC_HIGHLIGHTS_PER_PASTE = 6;
 /** configManager.applyConfigToEnv mirrors config.bodyStyle here; the automation reads it. */
 export const BODY_STYLE_ENV_KEY = 'BLN_BODY_STYLE';
 
 const MAX_KEYWORD_CHARS = 20;
 
+/** What one post is typed with: every switch the editor steps read. */
+export interface ArticleFormatPlan {
+  readonly subheading: RecommendedSubheading;
+  readonly emphasis: ArticleFormatEmphasis;
+  readonly divider: boolean;
+  readonly closingQuestionColor: boolean;
+  readonly pullQuote: boolean;
+}
+
 export interface ArticleFormatState {
   readonly style: ArticleBodyStyle;
-  /** True when 'mix' picked the style for this post (so the log can say so). */
-  readonly pickedFromMix: boolean;
+  readonly plan: ArticleFormatPlan;
   readonly accentColor: string;
   readonly primaryKeyword: string;
   readonly emphasisLeft: number;
@@ -43,7 +63,7 @@ export interface ArticleFormatState {
   readonly stage: ArticleFormatStage;
 }
 
-/** Options buildMobileRichHtml needs for the modern format (one paste call). */
+/** Options buildMobileRichHtml needs for the modern paste route (one paste call). */
 export interface ModernRichFormat {
   readonly accentColor: string;
   readonly keyword: string;
@@ -52,41 +72,66 @@ export interface ModernRichFormat {
   readonly closingQuestion: boolean;
 }
 
-/** A missing or unknown value means 'mix'. */
+/** The three buildMobileRichHtml options that decide how a paste is emphasised. */
+export interface RichPasteOptions {
+  readonly highlight: boolean;
+  readonly maxHighlights: number;
+  readonly modern: ModernRichFormat | null;
+}
+
+const CLASSIC_PLAN: ArticleFormatPlan = Object.freeze({
+  subheading: 'quotation-line',
+  emphasis: 'highlight',
+  divider: true,
+  closingQuestionColor: false,
+  pullQuote: false,
+});
+
+const MODERN_PLAN: ArticleFormatPlan = Object.freeze({
+  subheading: 'styled-text',
+  emphasis: 'accent',
+  divider: true,
+  closingQuestionColor: true,
+  pullQuote: true,
+});
+
+/** A missing, retired ('mix') or unknown value means 'recommended'. */
 export function normalizeBodyStyleSetting(value: unknown): ArticleBodyStyleSetting {
   const text = typeof value === 'string' ? value.trim().toLowerCase() : '';
-  return text === 'modern' || text === 'classic' ? text : 'mix';
+  return text === 'modern' || text === 'classic' ? text : 'recommended';
 }
 
 export function bodyStyleEnvValue(config: { bodyStyle?: unknown } | null | undefined): ArticleBodyStyleSetting {
   return normalizeBodyStyleSetting(config?.bodyStyle);
 }
 
-/** Even odds; a roll that is not a number falls back to the new format. */
-function rollMixedStyle(random: ArticleStyleRandom): ArticleBodyStyle {
-  const roll = random();
-  return Number.isFinite(roll) && roll >= 0.5 ? 'classic' : 'modern';
-}
-
-export function resolveArticleBodyStyleChoice(input: {
-  contentMode?: string;
-  affiliateLink?: string;
-  setting?: unknown;
-  random?: ArticleStyleRandom;
-}): { readonly style: ArticleBodyStyle; readonly pickedFromMix: boolean } {
-  if (input.contentMode === 'affiliate' || Boolean(input.affiliateLink)) return { style: 'classic', pickedFromMix: false };
-  const setting = normalizeBodyStyleSetting(input.setting);
-  if (setting !== 'mix') return { style: setting, pickedFromMix: false };
-  return { style: rollMixedStyle(input.random ?? Math.random), pickedFromMix: true };
-}
-
 export function resolveArticleBodyStyle(input: {
   contentMode?: string;
   affiliateLink?: string;
   setting?: unknown;
-  random?: ArticleStyleRandom;
 }): ArticleBodyStyle {
-  return resolveArticleBodyStyleChoice(input).style;
+  if (input.contentMode === 'affiliate' || Boolean(input.affiliateLink)) return 'classic';
+  return normalizeBodyStyleSetting(input.setting);
+}
+
+/**
+ * The recommended plan, one field per profile switch. The coloured closing question only exists inside the
+ * coloured-phrase paste route, which replaces pastel highlights, so it is off when the profile keeps highlights.
+ */
+export function planFromProfile(profile: RecommendedFormatProfile): ArticleFormatPlan {
+  return Object.freeze({
+    subheading: profile.subheading,
+    emphasis: profile.emphasis,
+    divider: profile.divider,
+    closingQuestionColor: profile.closingQuestionColor && profile.emphasis !== 'highlight',
+    pullQuote: profile.pullQuote,
+  });
+}
+
+function planFor(style: ArticleBodyStyle, profile: RecommendedFormatProfile): ArticleFormatPlan {
+  if (style === 'classic') return CLASSIC_PLAN;
+  if (style === 'modern') return MODERN_PLAN;
+  return planFromProfile(profile);
 }
 
 const squash = (value: unknown): string => String(value ?? '').replace(/\s+/g, '').toLowerCase();
@@ -121,14 +166,15 @@ export function createArticleFormatState(input: {
   contentMode?: string;
   affiliateLink?: string;
   setting?: unknown;
-  random?: ArticleStyleRandom;
   structured?: unknown;
   title?: string;
+  /** Tests only; production always reads RECOMMENDED_FORMAT_PROFILE. */
+  profile?: RecommendedFormatProfile;
 }): ArticleFormatState {
-  const choice = resolveArticleBodyStyleChoice(input);
+  const style = resolveArticleBodyStyle(input);
   return Object.freeze({
-    style: choice.style,
-    pickedFromMix: choice.pickedFromMix,
+    style,
+    plan: planFor(style, input.profile ?? RECOMMENDED_FORMAT_PROFILE),
     accentColor: MODERN_ACCENT_COLOR,
     primaryKeyword: resolvePrimaryKeyword(input.structured, input.title),
     emphasisLeft: MODERN_EMPHASIS_PER_POST,
@@ -138,23 +184,74 @@ export function createArticleFormatState(input: {
   });
 }
 
-/** The per-post log line; says when 'mix' made the pick. */
+const SUBHEADING_LABEL: Readonly<Record<RecommendedSubheading, string>> = {
+  'quotation-line': '인용구 소제목',
+  'quotation-default': '따옴표 인용구 소제목',
+  'styled-text': '색 글씨 소제목',
+};
+const EMPHASIS_LABEL: Readonly<Record<ArticleFormatEmphasis, string>> = {
+  none: '강조 없음',
+  bold: '굵은 키워드만',
+  highlight: '형광펜',
+  accent: '색 강조',
+};
+
+/** The per-post log line; the recommended format spells out what its profile switches on and off. */
 export function describeArticleFormat(state: ArticleFormatState): string {
-  const label = state.style === 'modern'
-    ? '새 서식(색 소제목 · 따옴표 인용구 · 색 강조)'
-    : '기존 서식(인용구 소제목 · 형광펜)';
-  return `🎨 글 서식: ${label}${state.pickedFromMix ? ' — 섞기에서 고름' : ''}`;
+  if (state.style === 'modern') return '🎨 글 서식: 새 서식(색 소제목 · 따옴표 인용구 · 색 강조)';
+  if (state.style === 'classic') return '🎨 글 서식: 기존 서식(인용구 소제목 · 형광펜)';
+  const { plan } = state;
+  const parts = [
+    SUBHEADING_LABEL[plan.subheading],
+    EMPHASIS_LABEL[plan.emphasis],
+    plan.divider ? '구분선 있음' : '구분선 없음',
+    ...(plan.closingQuestionColor ? ['끝 질문 색 글씨'] : []),
+    ...(plan.pullQuote ? ['말 한마디 인용구'] : []),
+  ];
+  return `🎨 글 서식: 추천 서식(${parts.join(' · ')})`;
 }
 
-/** One paste gets at most one emphasis and one keyword bold, so the budget spreads over the post. */
+/** The quotation route for a normal subheading (shopping posts override it with quotation 4 in the caller). */
+export function subheadingQuotationStyleFor(state: ArticleFormatState | null | undefined): SubheadingQuotationStyle {
+  switch (state?.plan.subheading) {
+    case 'styled-text': return 'modern';
+    case 'quotation-default': return 'bracket';
+    default: return 'line';
+  }
+}
+
+/** True when no state exists, so a path that never built a state keeps its old divider behaviour. */
+export function dividerEnabledFor(state: ArticleFormatState | null | undefined): boolean {
+  return state ? state.plan.divider : true;
+}
+
+/**
+ * The coloured-phrase paste route is used when the plan colours a phrase, bolds the keyword or colours the
+ * closing question. One paste gets at most one emphasis and one keyword bold, so the budget spreads over the post.
+ */
 export function modernRichFormatFor(state: ArticleFormatState | null | undefined): ModernRichFormat | null {
-  if (!state || state.style !== 'modern') return null;
+  if (!state) return null;
+  const { plan } = state;
+  const colourPhrase = plan.emphasis === 'accent';
+  const boldKeyword = colourPhrase || plan.emphasis === 'bold';
+  if (!boldKeyword && !plan.closingQuestionColor) return null;
   return {
     accentColor: state.accentColor,
     keyword: state.primaryKeyword,
-    emphasisLimit: Math.min(1, Math.max(0, state.emphasisLeft)),
-    keywordBoldLimit: Math.min(1, Math.max(0, state.keywordBoldLeft)),
-    closingQuestion: state.stage === 'conclusion',
+    emphasisLimit: colourPhrase ? Math.min(1, Math.max(0, state.emphasisLeft)) : 0,
+    keywordBoldLimit: boldKeyword ? Math.min(1, Math.max(0, state.keywordBoldLeft)) : 0,
+    closingQuestion: plan.closingQuestionColor && state.stage === 'conclusion',
+  };
+}
+
+/** Pastel highlights stay on only for the classic route (no state also means classic, as before). */
+export function richPasteOptionsFor(state: ArticleFormatState | null | undefined): RichPasteOptions {
+  const modern = modernRichFormatFor(state);
+  if (modern) return { highlight: true, maxHighlights: modern.emphasisLimit, modern };
+  return {
+    highlight: !state || state.plan.emphasis === 'highlight',
+    maxHighlights: CLASSIC_HIGHLIGHTS_PER_PASTE,
+    modern: null,
   };
 }
 

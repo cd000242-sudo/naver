@@ -23,7 +23,6 @@ import {
 } from './agentConnectFlow.js';
 import { initAgentModelSelects, syncAgentModelSelects } from './agentModelSelect.js';
 import { agentHarmonyChoiceLoad, agentHarmonyChoiceValue } from './agentHarmonyChoice.js';
-import { articleBodyStyleChoiceBind, articleBodyStyleChoiceLoad } from './articleBodyStyleChoice.js';
 import {
   formatAgentVersionLabel,
   resolvePersistedTextModelConfig,
@@ -851,14 +850,6 @@ export async function initPriceInfoModal(): Promise<void> {
     }
   }
 
-  // [2026-12-01] 글 서식 칸 (발행 화면): saves the moment it changes. The load below fills it from the saved config.
-  if (hasSettingsBridge && typeof settingsApi?.saveConfig === 'function') {
-    articleBodyStyleChoiceBind(
-      (patch) => settingsApi.saveConfig(patch),
-      () => toastManager.warning('글 서식을 저장하지 못했습니다. 다시 골라 주세요.'),
-    );
-  }
-
   // 설정 로드
   try {
     console.log('[Settings] 설정 로드 시작...');
@@ -1092,8 +1083,6 @@ export async function initPriceInfoModal(): Promise<void> {
     }
     // [2026-11-04] 에이전트 글 검수 방식 — 키가 없으면 조화 모드(기본), false 만 기존 검수 방식.
     agentHarmonyChoiceLoad(config as any);
-    // [2026-12-01] 글 서식 — a missing or unknown saved value shows as 섞어서.
-    articleBodyStyleChoiceLoad(config as any);
     // 값을 채운 **뒤에** 드롭다운을 비춘다 — 순서가 바뀌면 저장된 모델이 목록에 안 잡힌다.
     try {
       syncAgentModelSelects();

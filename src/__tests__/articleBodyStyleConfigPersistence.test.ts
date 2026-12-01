@@ -1,6 +1,7 @@
 /**
- * [2026-12-01] 글 서식(config.bodyStyle) 저장 → 다시 읽기 → 환경 변수(BLN_BODY_STYLE) 까지의 실제 경로.
- * configManager 의 저장·병합·보존 목록이 mix / modern / classic 어느 값도 버리지 않는지 본다.
+ * [2026-12-01] 글 서식(config.bodyStyle) 저장 → 다시 읽기 → 환경 변수(BLN_BODY_STYLE) → 서식 상태까지의 실제 경로.
+ * 화면 칸은 없다 — 기본은 recommended, classic / modern 은 설정 파일에 직접 적는 숨은 값이다.
+ * configManager 의 저장·병합·보존 목록이 recommended / modern / classic 어느 값도 버리지 않는지 본다.
  * (electron 은 vitest.config.ts 의 별칭 목으로, 디스크는 메모리 저장소로 바꿔 끼운다.)
  */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
@@ -65,7 +66,7 @@ describe('글 서식 설정이 저장에서 환경 변수까지 이어진다 (�
     delete process.env[BODY_STYLE_ENV_KEY];
   });
 
-  it.each(['mix', 'modern', 'classic'] as const)(
+  it.each(['recommended', 'modern', 'classic'] as const)(
     '%s: saved to disk, kept by a later partial save, read back, and handed to the automation',
     async (value) => {
       writeDisk(SETTINGS_PATH, {});
@@ -83,25 +84,27 @@ describe('글 서식 설정이 저장에서 환경 변수까지 이어진다 (�
       const style = createArticleFormatState({
         contentMode: 'homefeed',
         setting: process.env[BODY_STYLE_ENV_KEY],
-        random: () => 0.9,
       }).style;
-      expect(style).toBe(value === 'modern' ? 'modern' : 'classic');
+      expect(style).toBe(value);
     },
   );
 
-  it('no saved value (or an unknown one) reaches the automation as mix', () => {
+  it('no saved value, the retired mix value or an unknown one reaches the automation as recommended', () => {
     applyConfigToEnv({});
-    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('mix');
+    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('recommended');
+    applyConfigToEnv({ bodyStyle: 'mix' as never });
+    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('recommended');
     applyConfigToEnv({ bodyStyle: 'garbage' as never });
-    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('mix');
+    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('recommended');
+    expect(createArticleFormatState({ contentMode: 'homefeed', setting: process.env[BODY_STYLE_ENV_KEY] }).style).toBe('recommended');
   });
 
-  it('switching back from a pinned format to mix takes effect (the env is always rewritten)', async () => {
+  it('switching back from a pinned format to recommended takes effect (the env is always rewritten)', async () => {
     writeDisk(SETTINGS_PATH, {});
     applyConfigToEnv(await saveConfig({ bodyStyle: 'classic' }));
     expect(process.env[BODY_STYLE_ENV_KEY]).toBe('classic');
-    applyConfigToEnv(await saveConfig({ bodyStyle: 'mix' }));
-    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('mix');
+    applyConfigToEnv(await saveConfig({ bodyStyle: 'recommended' }));
+    expect(process.env[BODY_STYLE_ENV_KEY]).toBe('recommended');
   });
 });
 

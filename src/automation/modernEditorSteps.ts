@@ -11,7 +11,7 @@
 import type { Frame, Page } from 'puppeteer';
 import { buildTypingStyleResetHtml, pasteRichHtmlAtCursor } from './richTextPaste.js';
 import { normalizeEditorSubtitleText } from './editorWriterTextSemantics.js';
-import { MODERN_ACCENT_COLOR, consumePullQuote, type ArticleFormatState } from './articleBodyStyle.js';
+import { MODERN_ACCENT_COLOR, consumePullQuote, dividerEnabledFor, type ArticleFormatState } from './articleBodyStyle.js';
 import { modernAccentStyle } from './modernInlineFormat.js';
 import { splitPullQuoteSegments } from './pullQuoteSegments.js';
 
@@ -75,7 +75,22 @@ async function liveFrame(self: any, fallback: Frame): Promise<Frame> {
   return self.getAttachedFrame().catch(() => fallback);
 }
 
-/** Body text with standalone remarks lifted into quotation 1 blocks (modern posts, body stage only). */
+/**
+ * The divider after the introduction or between sections. The format plan decides whether it is inserted
+ * (the recommended format has none); the cursor handling around it stays in the caller either way.
+ * Returns true when a divider was inserted.
+ */
+export async function insertDividerForFormat(self: any, where: 'intro' | 'section'): Promise<boolean> {
+  if (!dividerEnabledFor(formatStateOf(self))) {
+    self.log(`   ⏭️ 구분선 생략 — ${where === 'intro' ? '서론 뒤' : '소제목 사이'}(글 서식)`);
+    return false;
+  }
+  if (where === 'section') self.log('   → 구분선 생성 중...');
+  await self.insertHorizontalLine();
+  return true;
+}
+
+/** Body text with standalone remarks lifted into quotation 1 blocks (posts whose plan has pull quotes, body stage only). */
 export async function typeBodyWithPullQuotes(
   self: any,
   frame: Frame,
@@ -85,7 +100,7 @@ export async function typeBodyWithPullQuotes(
   typeBody: TypeBody,
 ): Promise<string> {
   const state = formatStateOf(self);
-  if (!state || state.style !== 'modern' || state.stage !== 'body' || state.pullQuoteLeft <= 0) {
+  if (!state || !state.plan.pullQuote || state.stage !== 'body' || state.pullQuoteLeft <= 0) {
     return typeBody(frame, page, text, fontSize);
   }
   const segments = splitPullQuoteSegments(text, state.pullQuoteLeft);

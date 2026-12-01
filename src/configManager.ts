@@ -212,13 +212,15 @@ export interface AppConfig {
   humanizerIntensity?: 'light' | 'strong';
 
   /**
-   * [2026-11-29] Article format. **Default 'mix' (2026-12-01)**: each post rolls once at its start and gets
-   * 'modern' (coloured subheadings, quotation 1, colour emphasis, coloured closing question) or
-   * 'classic' (quotation 2 subheadings + highlights) with equal odds, then keeps it to the end.
-   * 'modern' / 'classic' pin one format. Shopping (affiliate) posts are always classic.
-   * Picked on the publish screen (글 서식, articleBodyStyleChoice.ts); applyConfigToEnv hands it to the automation as BLN_BODY_STYLE.
+   * [2026-11-29] Article format. 화면 칸 없음 — 기본 recommended, classic/modern 은 직접 적는 값.
+   * No screen control: the default is 'recommended' (추천 서식: the profile in automation/recommendedFormatProfile.ts,
+   * today quotation 2 subheadings, no emphasis, no dividers). 'classic' (quotation 2 subheadings + highlights) and
+   * 'modern' (coloured subheadings, quotation 1, colour emphasis, coloured closing question) are hidden values written
+   * into settings.json by hand, a way back if the recommended format misbehaves. 'mix' (retired), an empty value and an
+   * unknown value read as 'recommended'. Shopping (affiliate) posts are always classic.
+   * applyConfigToEnv hands the value to the automation as BLN_BODY_STYLE.
    */
-  bodyStyle?: 'mix' | 'modern' | 'classic';
+  bodyStyle?: 'recommended' | 'classic' | 'modern';
 
   /**
    * [2026-09-22 Critique Loop] 초안 → 비평 → 부분 수정 → 검증 → 최종 판정 루프. **기본 OFF**.

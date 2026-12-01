@@ -25,7 +25,8 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
-import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, describeArticleFormat, modernRichFormatFor, withFormatStage } from './articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
+import { insertDividerForFormat } from './modernEditorSteps.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
 import {
@@ -438,21 +439,22 @@ export async function typeBodyWithRetry(self: any,
     const minBodyGrowth = Math.max(20, Math.floor(normalizedText.trim().length * 0.4));
 
     const richThemes = self.__richPasteThemes || (self.__richPasteThemes = pickRichArticleThemes());
-    // [2026-11-29] Modern format: one coloured bold phrase + keyword bold per paste (null = classic highlights).
-    const modernFormat = modernRichFormatFor(self.__articleFormat);
+    // [2026-12-01] Emphasis follows the post's format plan (articleBodyStyle.ts): classic = pastel highlights,
+    // new format = one coloured bold phrase + keyword bold per paste, recommended = whatever its profile switches on.
+    const richOptions = richPasteOptionsFor(self.__articleFormat);
     const rich = buildMobileRichHtml(normalizedText, {
       fontSizePx: fontSize,
-      highlight: true,
+      highlight: richOptions.highlight,
       // [v2.11.144] 38 오버라이드 제거 → 기본 22자(2026-06-11 사용자 레퍼런스 실측).
       // 38자는 모바일 폭(19px ~20자/줄)을 넘어 브라우저가 단어 중간에서 재줄바꿈
       // ("…바뀌/지") — 사용자 실측 스샷으로 재확인된 가독성 회귀의 원인이었다.
-      maxHighlights: modernFormat ? modernFormat.emphasisLimit : 6,
+      maxHighlights: richOptions.maxHighlights,
       tableTheme: richThemes.tableTheme,
       highlightTheme: richThemes.highlightTheme,
       headingTheme: richThemes.headingTheme,
-      modern: modernFormat,
+      modern: richOptions.modern,
     });
-    if (modernFormat && self.__articleFormat) {
+    if (richOptions.modern && self.__articleFormat) {
       self.__articleFormat = consumeRichUsage(self.__articleFormat, rich);
     }
 
@@ -727,7 +729,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
   // retry 재실행 시 이미 삽입된 공정문구를 다시 타이핑하지 않도록 함
   let ftcAlreadyInserted = false;
   self.__richPasteThemes = pickRichArticleThemes();
-  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default mix: rolled once here, kept to the end of the post).
+  // [2026-11-29] Per-post body format: shopping stays classic, the rest follows config.bodyStyle (default recommended, 2026-12-01).
   self.__articleFormat = createArticleFormatState({
     contentMode: resolved.contentMode,
     affiliateLink: resolved.affiliateLink,
@@ -1328,8 +1330,8 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       });
       await self.delay(self.DELAYS.MEDIUM);
 
-      // 서론 후 구분선
-      await self.insertHorizontalLine();
+      // 서론 후 구분선 — [2026-12-01] 글 서식이 정한다(추천 서식은 구분선 없음). 커서 정리용 Enter 는 그대로.
+      await insertDividerForFormat(self, 'intro');
       await page.keyboard.press('Enter'); // ✅ [2026-01-19] 엔터 1회로 축소 (2회 → 1회)
       await self.delay(self.DELAYS.MEDIUM);
 
@@ -1442,9 +1444,9 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
         // a) 소제목 입력 (전체 소제목 사용)
         // ✅ [복구] 쇼핑커넥트 모드: 'underline' (4번, 밑줄) / 일반 모드: 'line' (2번, 버티컬 바)
-        // [2026-11-29] Modern format: coloured bold paragraph instead of quotation 2 (articleBodyStyle.ts).
-        const isModernHeading = !isShoppingConnectMode && self.__articleFormat?.style === 'modern';
-        const quotationStyle = isShoppingConnectMode ? 'underline' : isModernHeading ? 'modern' : 'line';
+        // [2026-12-01] The subheading route follows the post's format plan (articleBodyStyle.ts): quotation 2 (classic,
+        // recommended today), quotation 1, or a coloured bold paragraph (new format). Shopping keeps quotation 4.
+        const quotationStyle = isShoppingConnectMode ? 'underline' : subheadingQuotationStyleFor(self.__articleFormat);
 
         // ✅ [수정] 고지문은 이제 서론 삽입 전에 최상단에 삽입되므로 여기서는 생략
 
@@ -1461,7 +1463,9 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           index: i,
           text: appliedHeadingTitle,
         });
-        const styleLabel = isShoppingConnectMode ? '4번-밑줄' : isModernHeading ? '색 글씨 문단' : '2번-버티컬라인';
+        const styleLabel = quotationStyle === 'underline' ? '4번-밑줄'
+          : quotationStyle === 'modern' ? '색 글씨 문단'
+            : quotationStyle === 'bracket' ? '1번-따옴표' : '2번-버티컬라인';
         self.log(`   ✅ 소제목 "${fullHeadingTitle}" 완료(인용구: ${styleLabel})`);
 
         // 소제목 입력 후 충분한 대기 (DOM 업데이트)
@@ -2497,12 +2501,12 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
         // e) 다음 섹션 준비 (마지막 섹션이 아니면 구분선 추가)
         if (i < headings.length - 1) {
-          self.log(`   → 구분선 생성 중...`);
-          await self.insertHorizontalLine();
+          // [2026-12-01] The divider follows the post's format plan; the Enter below stays either way so the next subheading starts on a fresh line.
+          const dividerAdded = await insertDividerForFormat(self, 'section');
           await self.delay(self.DELAYS.MEDIUM);
           await page.keyboard.press('Enter'); // ✅ [2026-01-19] 엔터 1회로 축소 (2회 → 1회)
           await self.delay(self.DELAYS.MEDIUM);
-          self.log(`   ✅ 구분선 추가 완료`);
+          if (dividerAdded) self.log(`   ✅ 구분선 추가 완료`);
         }
 
         self.log(`   ✅ 섹션[${i + 1}/${headings.length}]완료\n`);
