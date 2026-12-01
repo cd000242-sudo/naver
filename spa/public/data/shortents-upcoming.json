@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:17:52.734Z",
+ "builtAt": "2026-12-01T14:27:55.936Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "김정은, 시진핑 지지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T12:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 \"中과 관계, 대외 제1사업\"…시진핑 \"金 체제 지지\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360717?sid=104"
+    },
+    {
+     "title": "김정은 \"북중 관계 발전은 제1전략사업\" … 시진핑 \"장기 집권 능력 향상...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-01T14:16:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150422.html"
+    },
+    {
+     "title": "시진핑, 김정은에 “장기집권 능력 높여야”…비핵화 대신 北체제 보장",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766657?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "김우빈",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T12:48:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T12:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'틈만,' 김우빈 \"'유퀴즈' 신민아 편, 제가 출연한 줄\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-01T14:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329785"
+    },
     {
      "title": "유재석, 189cm 김우빈에 깜짝…\"버스에 머리가 닿아\" [틈만나면]",
      "press": "mydaily.co.kr",
@@ -34,44 +72,38 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-01T14:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000787082"
-    },
-    {
-     "title": "톱배우 김우빈도 '나솔' 과몰입러였다…\"오늘도 봐, 연기 영감까지 얻어...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T14:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495052"
     }
    ]
   },
   {
-   "keyword": "김정은, 대외 관계 최우선",
+   "keyword": "유하진 배우",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
+   "articles90": 12,
+   "recent20": 7,
    "press": 10,
-   "firstArticleAt": "2026-12-01T12:52:00.000Z",
+   "firstArticleAt": "2026-12-01T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은·시진핑, 북중 동맹 재정비…한반도 외교 지형 흔드나",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-01T14:08:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102416"
+     "title": "강균성, '강민경 닮은' 14살 연하 아내 ♥유하진 공개 \"아이돌 연습생 출...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T14:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471384"
     },
     {
-     "title": "김정은 “北·中관계 최우선 전략사업”…시진핑 “北 확고한 지지 불변...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T13:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161723?sid=104"
+     "title": "강균성, 14살 연하 ♥유하진 공개 \"혼전순결 가치관 잘 맞아\" ('동상이몽...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-01T14:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410304"
     },
     {
-     "title": "시진핑·김정은 북중 정상회담 발표문 [전문]",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T13:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569349?sid=104"
+     "title": "강균성, 14살 연하 아내 유하진 공개‥연기+춤 만능 “강민경 닮아” 김...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T14:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193128"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
+   "articles90": 6,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T12:51:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T12:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +140,34 @@
    ]
   },
   {
-   "keyword": "유하진 배우",
+   "keyword": "전광훈 불법 정치자금 혐의",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T13:58:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T13:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"진정한 주인공 찾은 느낌\"…'동상이몽' 강균성, 14살 연하 아내 유하진...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T14:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290978"
+     "title": "'불법 정치자금 의혹' 전광훈 구속영장 기각...\"도주 우려 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440900?sid=102"
     },
     {
-     "title": "강균성, ‘강민경 닮은’ 14살 연하 아내 ♥유하진 공개 “아이돌 연습...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T14:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647713"
+     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T14:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305059?sid=102"
     },
     {
-     "title": "'45세' 강균성, 애칭 충격 공개…♥유하진 \"내 눈엔 아기천사\"('동상이몽...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-01T14:06:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796133878531862010"
+     "title": "불법 정치자금 102억 혐의…전광훈 목사 구속영장 기각",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T13:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771907?sid=102"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T12:48:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T12:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유시민 \"나는 국가공인 반명 수괴\"…\"李, 점점 더 윤석열 닮아가\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-01T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063503?sid=100"
+    },
     {
      "title": "유시민 \"李대통령 尹 닮아가…최민희 징계는 민주당 망해가는 증상\"",
      "press": "newspim.com",
@@ -162,19 +200,13 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-01T13:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004215949?sid=100"
-    },
-    {
-     "title": "유시민, 최민희 징계에 \"망해가는 증상...윤심원은 사냥개\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T13:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440871?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1895,
+  "flagged": 1896,
   "matched": 869,
   "avgLeadMin": 721,
   "recent": [
