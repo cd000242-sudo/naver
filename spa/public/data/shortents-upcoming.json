@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T09:35:59.131Z",
+ "builtAt": "2026-12-01T09:46:02.177Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 5,
-   "press": 42,
-   "firstArticleAt": "2026-12-01T08:08:00.000Z",
+   "articles90": 36,
+   "recent20": 1,
+   "press": 36,
+   "firstArticleAt": "2026-12-01T08:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,13 +49,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 43,
-   "recent20": 2,
+   "articles90": 40,
+   "recent20": 1,
    "press": 32,
-   "firstArticleAt": "2026-12-01T08:10:00.000Z",
+   "firstArticleAt": "2026-12-01T08:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신임 법무부 차관에 서정민 동부지방공소청장",
+     "press": "kado.net",
+     "publishedAt": "2026-12-01T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214518?sid=100"
+    },
     {
      "title": "이재명 대통령, 법무부 차관에 서정민 서울동부공소청장 임명",
      "press": "lawtimes.co.kr",
@@ -67,44 +73,38 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-01T09:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003486287?sid=100"
-    },
-    {
-     "title": "[프로필] 서정민 법무차관…형사·국제소송 두루 능통한 '만능 실무형'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474783?sid=102"
     }
    ]
   },
   {
-   "keyword": "크래프톤, AI 데이터센터 설립",
+   "keyword": "시진핑 인민대회당서 환영식",
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T08:06:00.000Z",
-   "exclusive": false,
+   "articles90": 35,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-01T08:17:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "크래프톤, AI 신사업에 5270억원 투자…자체 데이터센터 구축 추진",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000102958"
+     "title": "시진핑, 베이징서 김정은 국빈방문 환영행사 이어 회담(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T09:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474822?sid=104"
     },
     {
-     "title": "크래프톤, AI 인프라 확충에 5270억 원 투입…데이터센터 자회사 설립",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-01T09:28:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92972"
+     "title": "'국빈 방중' 김정은, 시진핑 만났다…日매체 \"공식 회담은 2일\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449193?sid=104"
     },
     {
-     "title": "크래프톤, AI에 5270억 투자…데이터센터 자회사 설립",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569322?sid=105"
+     "title": "시진핑, 김정은 국빈 방중 공식 환영식…44년 만의 최고 예우",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731168?sid=104"
     }
    ]
   },
@@ -113,10 +113,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 28,
-   "recent20": 12,
-   "press": 24,
-   "firstArticleAt": "2026-12-01T08:52:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,16 +141,47 @@
    ]
   },
   {
+   "keyword": "북중 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T08:19:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외교차관보, 주한중국대사 면담…“북중 고위급 교류, 한반도 평화·안...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731172?sid=100"
+    },
+    {
+     "title": "김정은 첫 중국 국빈 방문...시진핑과 정상회담 진행 중 [이슈플러스]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440799?sid=104"
+    },
+    {
+     "title": "시진핑·김정은, 베이징 인민대회당서 정상회담 돌입",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-01T09:32:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905202"
+    }
+   ]
+  },
+  {
    "keyword": "SM, 스테이씨 하이업 인수",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 23,
+   "articles90": 16,
    "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T08:06:00.000Z",
-   "exclusive": true,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T08:20:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -174,98 +205,34 @@
    ]
   },
   {
-   "keyword": "북중 정상회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 9,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T08:15:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑·김정은, 베이징 인민대회당서 정상회담 돌입",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-01T09:32:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905202"
-    },
-    {
-     "title": "시진핑 영접 없었다… 김정은, 트럼프처럼 '중난하이' 갈까 [북중 정상...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612637?sid=100"
-    },
-    {
-     "title": "'핵 인정' 노리는 北… '패싱' 우려하는 韓 [북중 정상회담]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612635?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "판사들 탄핵 반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 9,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T08:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'단식 2일차' 이기인 \"조희대 탄핵, 李 파기환송 보복 … 판결문도 국정...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T09:32:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150329.html"
-    },
-    {
-     "title": "정용선 국민의힘 충남도당위원장, 대법원장 탄핵 추진 중단 촉구",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-01T09:30:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114896"
-    },
-    {
-     "title": "해외 법조인들도 “韓 재판독립 위협”…‘조희대 탄핵 추진’ 비판",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771841?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "중국 무비자 연장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T08:07:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-01T08:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, 한국 등 49개국 무비자 '2년 더'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612626?sid=104"
+     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
     },
     {
-     "title": "中 무비자 2년 더 연장…여행업계, 중국 여행 상품 확대 기대",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688286?sid=103"
+     "title": "외교차관보, 주한중국대사 면담…“북중 고위급 교류, 한반도 평화·안...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731172?sid=100"
     },
     {
-     "title": "中, 49개국 무비자 정책 2028년까지 연장⋯한국ㆍ일본 포함",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T09:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655479"
+     "title": "중국, 한국 등 49개국 무비자 2028년 말까지 연장",
+     "press": "traveltimes.co.kr",
+     "publishedAt": "2026-12-01T09:38:00.000Z",
+     "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500861"
     }
    ]
   },
@@ -275,10 +242,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T08:06:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T08:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,100 +270,66 @@
    ]
   },
   {
-   "keyword": "모두의 카드",
+   "keyword": "교육감 간담회 한성숙 총리",
    "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T08:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북미회담 중재? 美 견제 카드? 단순 메신저?… 어깨 무거운 시진핑 [북중...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612636?sid=104"
-    },
-    {
-     "title": "[카드업계 동향] 신한카드ㆍKB국민카드(12.01)",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-01T09:10:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804222"
-    },
-    {
-     "title": "KB국민카드, ESG 평가 6년 연속 최고등급 AA…금융서비스 부문 성과 개선",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T08:56:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431066"
-    }
-   ]
-  },
-  {
-   "keyword": "한성숙 교육감 간담회",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 0,
+   "articles90": 19,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-01T08:14:00.000Z",
+   "firstArticleAt": "2026-12-01T08:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "韓총리, 교육감 간담회서 \"학교구성원 안전 지킬 방안 생각해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474820?sid=100"
+    },
+    {
+     "title": "한 총리 \"내신에도 우려 있어…AI 대전환, 양질의 교육 고민 필요한 시...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357122?sid=100"
+    },
     {
      "title": "교육감 간담회 주재하는 한성숙 국무총리",
      "press": "newspim.com",
      "publishedAt": "2026-12-01T08:46:00.000Z",
      "link": "https://www.newspim.com/news/view/20261201001243"
-    },
-    {
-     "title": "한성숙 총리, 교육감 간담회 주재",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T08:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001241"
-    },
-    {
-     "title": "교육감 간담회, 발언하는 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T08:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001240"
     }
    ]
   },
   {
-   "keyword": "네이버 멤버십",
+   "keyword": "전국 마약수사대장 회의",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 9,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T08:08:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이름 바꾼 '네이버 멤버십', 20~24세 1년 무료 혜택",
-     "press": "hankyung.com",
+     "title": "전국 마약수사대장 회의 주재하는 김종철 경찰청장",
+     "press": "newsis.com",
      "publishedAt": "2026-12-01T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360618?sid=105"
+     "link": "https://n.news.naver.com/mnews/article/003/0014357111?sid=102"
     },
     {
-     "title": "6년 만에 확 달라지는 ‘네이버 멤버십’…플러스 떼더니 이것 붙였다",
-     "press": "mk.co.kr",
+     "title": "전국 마약수사대장 회의",
+     "press": "newsis.com",
      "publishedAt": "2026-12-01T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771834?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/003/0014357077?sid=102"
     },
     {
-     "title": "네이버플러스 멤버십, 6년 만에 ‘네이버 멤버십’으로…20대에는 1년 무...",
-     "press": "byline.network",
-     "publishedAt": "2026-12-01T08:16:00.000Z",
-     "link": "https://byline.network/?p=9004111222629903"
+     "title": "김종철 경찰청장, 마약수사대장 회의 주재",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357078?sid=102"
     }
    ]
   },
@@ -406,7 +339,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-01T08:36:00.000Z",
    "exclusive": false,
@@ -433,15 +366,48 @@
    ]
   },
   {
+   "keyword": "네이버 멤버십",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네이버, 멤버십 개편…'스무살클럽' 신설",
+     "press": "kfenews.co.kr",
+     "publishedAt": "2026-12-01T09:44:00.000Z",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669122"
+    },
+    {
+     "title": "이름 바꾼 '네이버 멤버십', 20~24세 1년 무료 혜택",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360618?sid=105"
+    },
+    {
+     "title": "6년 만에 확 달라지는 ‘네이버 멤버십’…플러스 떼더니 이것 붙였다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771834?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "11월 판매 전년比 변화",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T08:14:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -464,45 +430,13 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632350"
     }
    ]
-  },
-  {
-   "keyword": "유시민 최민희 징계 민주당",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T08:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민 “최민희 징계, 민주당이 망해가는 많은 증상 중 하나···윤리심...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-01T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053761?sid=100"
-    },
-    {
-     "title": "유시민 “최민희 징계, 민주당 망해가는 많은 증상 중 하나”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062243?sid=100"
-    },
-    {
-     "title": "유시민, 최민희 징계에 “민주당 망해가는 증상”…‘동물농장’ 빗대...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688257?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 870,
-  "avgLeadMin": 720,
+  "flagged": 1894,
+  "matched": 867,
+  "avgLeadMin": 711,
   "recent": [
    {
     "keyword": "김정은 베이징 도착",
