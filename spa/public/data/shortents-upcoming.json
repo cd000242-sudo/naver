@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T21:10:35.929Z",
+ "builtAt": "2026-12-01T21:20:39.015Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,72 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "젠슨 황 앨리스 황 스파이",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T19:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 美 의회 청문회 출석...불륜 인정했지만 기밀 유출 부인",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-01T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122673?sid=104"
-    },
-    {
-     "title": "젠슨 황 “앨리스, 中간첩이라 생각 안 해” 의회 비공개 증언",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836920?sid=104"
-    },
-    {
-     "title": "젠슨황 청문회 장기화…블랙웰 유출 핵심 쟁점",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-01T21:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020007"
-    }
-   ]
-  },
-  {
-   "keyword": "시진핑 김정은 북중 협력 강화",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T19:41:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'북핵 불용' 원칙 언급 없어‥전략적 북중 밀착 강화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-01T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539353?sid=104"
-    },
-    {
-     "title": "김정은 극진 환대한 시진핑…대미 견제 포석",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-01T21:06:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020008"
-    },
-    {
-     "title": "北 김정은, '국빈 자격' 첫 방중…북중 밀착에 '한국 패싱' 우려 등 [12/...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161741?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "정책",
    "sources": [
@@ -81,23 +17,23 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 6,
+   "recent20": 5,
    "press": 6,
    "firstArticleAt": "2026-12-01T21:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "천안시, 시민 건의 341건 중 267건 시정 반영… 정책 실행 속도 높인다",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-01T21:18:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318015"
+    },
+    {
      "title": "인구 유입·정책 성과 따져 차등… 지방소멸기금 최대 두배 격차",
      "press": "segye.com",
      "publishedAt": "2026-12-01T21:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179721?sid=102"
-    },
-    {
-     "title": "[논현광장-오건영의 금융진단] 美 정책결정 좌우할 ‘양극화 심화’",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T21:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655487"
     },
     {
      "title": "산업부, 철강 수입규제부터 반덤핑까지…'통상법무정책' 발간",
@@ -113,7 +49,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-01T20:00:00.000Z",
    "exclusive": false,
@@ -140,12 +76,44 @@
    ]
   },
   {
+   "keyword": "유시민 최민희 징계 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민 또 작심 발언…\"최민희 징계는 숙청, 개들 시켜 물어죽여\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161745?sid=100"
+    },
+    {
+     "title": "유시민 \"이 대통령, 尹 닮아가…최민희 징계, 與 망해가는 증상\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T20:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931943?sid=100"
+    },
+    {
+     "title": "송영길 \"정청래, 이 대통령 지지하며 김민석 비판…자기 모순\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395241?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "한국 U-17 32강 탈락",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-01T20:30:00.000Z",
    "exclusive": false,
