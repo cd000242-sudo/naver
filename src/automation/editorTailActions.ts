@@ -1,5 +1,6 @@
 import { Page } from 'puppeteer';
 import { PREV_POST_HOOKS } from './ctaHelpers.js';
+import { pickPreviousPostHook } from './previousPostHookPhrases.js';
 import { safeKeyboardType } from './typingUtils.js';
 import { ensureTailTypingReady } from './richTextPaste.js';
 import { getHashtagGapEnterCount, resolvePreviousPostCardList } from './editorTailPlan.js';
@@ -45,7 +46,11 @@ export async function insertPreviousPostTailBlock(
   // A single card keeps the legacy flow exactly; several cards skip (and clean up) any card that times out.
   const multiCard = cards.length > 1;
 
-  const randomPrevHook = PREV_POST_HOOKS[Math.floor(Math.random() * PREV_POST_HOOKS.length)];
+  // [2026-12-01] Homefeed: hook in the body's own register without emoji (lecture 1탄 97~98); other modes keep the legacy list.
+  const randomPrevHook = pickPreviousPostHook(
+    { contentMode: resolved.contentMode, register: resolved.structuredContent?.previousPostHookRegister },
+    PREV_POST_HOOKS,
+  );
   const previousPostTitle = String(resolved.previousPostTitle || '이전 글 보기').trim();
   self.log(`   📖 [이전글] 리치 본문 뒤 이전글 연결 (${context}, 카드 ${cards.length}개)`);
   try {

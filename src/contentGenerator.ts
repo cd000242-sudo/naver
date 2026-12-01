@@ -205,6 +205,7 @@ import { normalizeContentTableBlocks } from './content/tableBlockNormalizer.js';
 import { applyPostDraftFactCheck } from './content/postDraftFactCheck.js';
 import { applyIssueDisciplineAudit } from './content/issueDisciplineAudit.js';
 import { checkTitleAnswer, describeTitleAnswer } from './content/titleAnswerCheck.js';
+import type { PreviousPostHookRegister } from './automation/previousPostHookPhrases.js';
 // [2026-09-06 사장님] 제목의 궁금증을 본문이 안 풀면 한 번 다시 쓴다 — 기준 1번의 재생성 연결.
 import { TITLE_ANSWER_RETRY_FLOOR, buildTitleAnswerRetryInstruction, shouldRetryForTitleAnswer } from './content/titleAnswerRetry.js';
 import { checkVerdictStructure, describeVerdictStructure } from './content/verdictStructure.js';
@@ -1428,6 +1429,12 @@ function isPlainRegisterPost(source: ContentSource, mode: string | undefined): b
   return resolveHomefeedPlainRegister(mode, resolvePromptCategoryHint(source, mode)) !== null;
 }
 
+/** Homefeed only: which register the hook line above the previous-post cards uses (lecture 1탄 97~98). */
+function resolvePreviousPostHookRegister(source: ContentSource): PreviousPostHookRegister | undefined {
+  if (source.contentMode !== 'homefeed') return undefined;
+  return isPlainRegisterPost(source, 'homefeed') ? 'plain' : 'polite';
+}
+
 /** The evaluator's own retry directive, with polite-ending advice swapped out for plain-register posts. */
 function plainRegisterRetryDirective(source: ContentSource, mode: string | undefined, directive: string | null | undefined): string {
   const text = directive || '';
@@ -2566,6 +2573,8 @@ export interface StructuredContent {
     selectedProvider: string;
     selectedModel: string;
   };
+  /** [2026-12-01] Homefeed only: register of the hook line above the previous-post cards ('plain' = 평서체 topics). */
+  previousPostHookRegister?: PreviousPostHookRegister;
   /** [2026-09-22 Critique Loop] Present only when the loop ran (flag ON). */
   _qualityLoop?: Omit<QualityLoopSummary, 'issues'> & { issueCount: number };
   /**
@@ -7781,7 +7790,13 @@ async function generateStructuredContentInternal(
         }
 
         // ✅ 비용 절감 모드 기본 ON — 도입부 재작성 비활성화 (사용자 명시 OFF 시에만 동작)
-        const introIssues = computeHomefeedIntroCriticalIssues(parsed.introduction);
+        const introIssues = computeHomefeedIntroCriticalIssues(parsed.introduction, {
+          title: parsed.selectedTitle,
+          headings: parsed.headings,
+          conclusion: parsed.conclusion,
+          names: [hfKeyword, ...getSecondaryKeywordsFromSource(source)],
+          sourceText: source.rawText,
+        });
         // [2026-09-04] 도입부 패치는 짧은 호출이라 재생성 예산(attempt 상한)에 묶지 않는다 — 1차에서 고친 도입부가
         //   Faithfulness 재생성으로 날아가고, 2차에서는 attempt 상한에 막혀 다시 못 고치던 구멍.
         //   [2026-11-04 Release C2] Under a harmony session the issues stay in the log only (the session self-checked the intro).
@@ -9565,7 +9580,7 @@ export async function generateStructuredContent(
     });
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
     restoreAgentHarmony(seoReview.content, run);
-    const finished = attachGenerationIntegrity(seoReview.content, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary });
+    const finished = attachGenerationIntegrity(seoReview.content, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary, previousPostHookRegister: resolvePreviousPostHookRegister(source) });
     // [2026-11-17] The URL-mode keyword pick travels on the result so callers can track exposure with it.
     const urlKeywordPick = (run.meta.extra as any)?.urlKeywordPick;
     return urlKeywordPick ? Object.assign(finished, { autoKeywordPick: urlKeywordPick }) : finished;
@@ -9605,7 +9620,7 @@ function summarizeQualityLoopForContent(loop: QualityLoopSummary): NonNullable<S
 function attachGenerationIntegrity(
   result: StructuredContent,
   run: ReturnType<typeof createGenerationRun>,
-  ctx: { sourceBased: boolean; selectedProvider: string; pipeline: ReturnType<typeof prepareSourceMaterial>; qualityLoop?: QualityLoopSummary | null },
+  ctx: { sourceBased: boolean; selectedProvider: string; pipeline: ReturnType<typeof prepareSourceMaterial>; qualityLoop?: QualityLoopSummary | null; previousPostHookRegister?: PreviousPostHookRegister },
 ): StructuredContent {
   const finalText = contentTextOf(result);
   const loop = ctx.qualityLoop ?? null;
@@ -9648,6 +9663,7 @@ function attachGenerationIntegrity(
         line: researchLine,
       },
     } : {}),
+    ...(ctx.previousPostHookRegister ? { previousPostHookRegister: ctx.previousPostHookRegister } : {}),
     _generationRunId: run.runId,
     _generationIntegrity: {
       publishDecision: integrity.publishDecision,

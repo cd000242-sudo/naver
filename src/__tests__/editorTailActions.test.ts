@@ -8,6 +8,7 @@ import {
 } from '../automation/editorTailActions.js';
 import { safeKeyboardType } from '../automation/typingUtils.js';
 import { ensureTailTypingReady } from '../automation/richTextPaste.js';
+import { PREV_POST_HOOKS_PLAIN, PREV_POST_HOOKS_POLITE } from '../automation/previousPostHookPhrases.js';
 
 vi.mock('../automation/ctaHelpers.js', () => ({
   PREV_POST_HOOKS: ['hook line'],
@@ -105,6 +106,46 @@ describe('editor tail actions', () => {
     expect(self.waitForLinkCard).toHaveBeenCalledWith(15000, 500);
     expect(self.removeBareUrlTextAfterLinkCard).toHaveBeenCalledTimes(1);
     expect(ensureTailTypingReady).toHaveBeenCalled();
+  });
+
+  // [2026-12-01] 홈판 1탄 97~98: 글 끝 이전 글 안내 문구는 본문 말투를 따르고 이모지가 없다. 홈판이 아니면 예전 문구 그대로.
+  it.each([
+    ['plain', PREV_POST_HOOKS_PLAIN],
+    ['polite', PREV_POST_HOOKS_POLITE],
+    [undefined, PREV_POST_HOOKS_POLITE],
+  ] as const)('homefeed post (register %s) types a hook line from its own register pool, without emoji', async (register, pool) => {
+    const self = makeSelf();
+    const { page } = makePage();
+
+    await insertPreviousPostTailBlock(
+      self,
+      page as any,
+      {
+        contentMode: 'homefeed',
+        structuredContent: register ? { previousPostHookRegister: register } : {},
+        previousPostUrl: 'https://blog.naver.com/rimi_77-/224299610946',
+      },
+      [],
+      'unit'
+    );
+
+    expect(pool).toContain(typed[1]);
+    expect(typed[1]).not.toMatch(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u);
+  });
+
+  it('keeps the legacy hook line outside homefeed (shopping / SEO unchanged)', async () => {
+    const self = makeSelf();
+    const { page } = makePage();
+
+    await insertPreviousPostTailBlock(
+      self,
+      page as any,
+      { contentMode: 'affiliate', previousPostUrl: 'https://blog.naver.com/rimi_77-/224299610946' },
+      [],
+      'unit'
+    );
+
+    expect(typed[1]).toBe('hook line');
   });
 
   it('skips the previous-post block when the affiliate URL is the same target', async () => {

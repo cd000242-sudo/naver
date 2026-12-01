@@ -16,19 +16,21 @@ const ROOT = path.resolve(__dirname, '..');
 describe('issue-story 골격 파일', () => {
   const prompt = fs.readFileSync(path.join(ROOT, 'prompts/homefeed/issue-story.prompt'), 'utf-8');
 
-  it('제목 2공식·도입 3유형·타임라인 본문·마무리 규칙을 담는다', () => {
+  it('제목 2공식·도입(base 정본 그대로)·타임라인 본문·마무리 규칙을 담는다', () => {
     expect(prompt).toContain('[ISSUE-STORY]');
     expect(prompt).toContain('인용 훅형');
     expect(prompt).toContain('정체 숨김형');
     // [2026-12-01] 추측 질문형 공식은 뺐다 — 강의: "왜, 누구의, 정체는" 하고 묻는 제목은 만들지 않는다.
     expect(prompt).not.toContain('추측 질문형');
-    expect(prompt).toContain('뉴스 리드형');
+    // [2026-12-01] 강의 1탄 84~86: 뉴스 리드형·"알아볼게요" 예고 도입 유형을 없애고 base [GAMMA-7] 한 가지로 맞췄다.
+    expect(prompt).not.toContain('뉴스 리드형');
+    expect(prompt).toContain('"최근 ○○가 화제입니다" 같은 뉴스 리드로 열지 않고');
     // [2026-09-17 실측] 같은 사건에서 시간순 정리는 18~20위, 모순 한 지점을 파고든 글이 1위였다.
     // 타임라인은 '각도를 못 고른 경우의 기본값'으로 내려가고 [각도] 선택이 앞에 왔다.
     expect(prompt).toContain('[각도');
     expect(prompt).toContain('기본 전개 순서');
     expect(prompt).toContain('소제목은 4~6개'); // [2026-11-16] 지침 v5.2 — 예전 0~3개
-    expect(prompt).toContain('문단은 3문장이 기본(2~4문장'); // [2026-11-16] 지침 v5.2 — 예전 2~3문장(2026-09-02 사장님 결정 1~2 → 2~3)
+    expect(prompt).toContain('문단은 2문장 이하'); // [2026-12-01] 코드(홈판 문단 2문장)·실측에 맞춤 — 지침 v5.2 의 3문장 기본을 대체
   });
 
   it('환각·명예훼손 가드를 골격보다 우선한다고 명시한다', () => {

@@ -754,13 +754,25 @@ export const TONE_PERSONAS: Record<string, { label: string; persona: string; for
   },
 };
 
-function getToneInstruction(toneStyle?: string, plainRegister: boolean = false): string {
+/**
+ * Lecture 홈판 1탄 95~96: 홈판 글은 문단 끝의 42%가 명사형이다. The tone-level bans on noun-form endings
+ * (~임/~함 …) contradict that, so a homefeed post drops them. Other modes keep the tone text untouched.
+ */
+function relaxNounEndingBan(tone: { persona: string; forbidden: string }): { persona: string; forbidden: string } {
+  return {
+    persona: tone.persona.replace(/반말·명사형 종결로 끝내지/g, '반말로 끝내지'),
+    forbidden: tone.forbidden.split(', ').filter((item) => !/명사형 종결/.test(item)).join(', '),
+  };
+}
+
+function getToneInstruction(toneStyle?: string, plainRegister: boolean = false, homefeed: boolean = false): string {
   const ts = String(toneStyle || '').toLowerCase().trim();
   if (!ts) return '';
   const baseTone = TONE_PERSONAS[ts];
   if (!baseTone) return '';
   const t = {
     ...baseTone,
+    ...(homefeed ? relaxNounEndingBan(baseTone) : {}),
     rule: `${baseTone.rule}\n\n■ 근거 제한 (페르소나보다 우선):\n- 톤 설명의 경력·가족·직업·사용 경험·관람 경험은 문체 참고일 뿐 작성자 사실이 아니다.\n- 사용자 입력에 실제 근거가 없으면 "제가 직접", "저희 집", "수백 개를 봤다", "몇 년째 썼다" 같은 화자 설정을 만들지 않는다.`,
   };
   const humanRhythmRule = plainRegister ? PLAIN_HUMAN_RHYTHM_RULE : [
@@ -772,7 +784,15 @@ function getToneInstruction(toneStyle?: string, plainRegister: boolean = false):
     '- 쇼핑/리뷰/정보 글은 "사실", "막상", "다만", "그래도", "여기서 봐야 할 건" 같은 입말 연결어를 필요한 곳에만 쓰고, 같은 연결어를 계속 재사용하지 않는다.',
     '- 독자가 AI가 아니라 실제 사람이 옆에서 설명한다고 느껴야 한다. 사람보다 사람처럼 보이려면 감탄사가 아니라 구체 상황, 판단의 이유, 조심스러운 한계, 다음 행동이 보여야 한다.',
   ].join('\n');
-  return `\n\n[STYLE OVERRIDE: ${t.label}]\n이 지침은 base.prompt의 모든 톤/어미 지시보다 최우선 적용.\n⛔ 단, 톤은 "표현 방식(어미·문장 리듬·페르소나)"만 바꾼다. 도입부와 마무리의 "구조·품질·임팩트"는 톤과 무관하게 항상 완벽히 유지한다:\n  · 도입부 = 검색자 상황(L2 깊이) + 공감 + 핵심 직답 + 읽을 이유/얻을 정보 + 궁금증 증폭 (어떤 톤이든 이 요소를 그 톤의 어투로 표현)\n  · 마무리 = 핵심 요약 + 다음 행동(CTA)/여운 (톤에 맞는 어투로, 단 흐지부지·중복 결론 금지)\n  → 톤이 가볍거나 미니멀해도 도입/마무리에서 이 구조를 생략·약화하지 않는다.\n\n${humanRhythmRule}\n\n■ 페르소나: ${t.persona}\n\n■ 금지: ${t.forbidden}\n■ 핵심 규칙: 같은 어미 2회 연속 금지. ${t.rule}\n`;
+  // Homefeed: the intro and ending follow base [GAMMA-7] / [RETENTION] (lecture 1탄 84~86, 125~128). A tone must not
+  // bring back "핵심 직답" (the answer waits at its payoff spot) or "요약 + CTA" (one easy question closes the post).
+  const introLine = homefeed
+    ? '독자 상황 + 곧 나올 답의 예고 + 계속 읽을 이유 (base [GAMMA-7] 정본 — 어떤 톤이든 그 톤의 어투로 표현)'
+    : '검색자 상황(L2 깊이) + 공감 + 핵심 직답 + 읽을 이유/얻을 정보 + 궁금증 증폭 (어떤 톤이든 이 요소를 그 톤의 어투로 표현)';
+  const closingLine = homefeed
+    ? '판단 한 줄 + 답하기 쉬운 질문 하나 (base [RETENTION] 정본 — 요약이나 행동 요구로 덮지 않는다)'
+    : '핵심 요약 + 다음 행동(CTA)/여운 (톤에 맞는 어투로, 단 흐지부지·중복 결론 금지)';
+  return `\n\n[STYLE OVERRIDE: ${t.label}]\n이 지침은 base.prompt의 모든 톤/어미 지시보다 최우선 적용.\n⛔ 단, 톤은 "표현 방식(어미·문장 리듬·페르소나)"만 바꾼다. 도입부와 마무리의 "구조·품질·임팩트"는 톤과 무관하게 항상 완벽히 유지한다:\n  · 도입부 = ${introLine}\n  · 마무리 = ${closingLine}\n  → 톤이 가볍거나 미니멀해도 도입/마무리에서 이 구조를 생략·약화하지 않는다.\n\n${humanRhythmRule}\n\n■ 페르소나: ${t.persona}\n\n■ 금지: ${t.forbidden}\n■ 핵심 규칙: 같은 어미 2회 연속 금지. ${t.rule}\n`;
 }
 
 // ✅ [v1.7.0] 노출 모드별 Voice Guide — 글 구조·어미 로테이션·독자 반응 타깃 규칙
@@ -1172,21 +1192,21 @@ const STRUCTURE_ARCHETYPES: StructureArchetype[] = [
   {
     name: '딥다이브형',
     headingCount: 4,
-    sentencesPerHeading: '5~7',
+    sentencesPerHeading: '4~5',
     structureDescription: '각 섹션을 깊고 풍성하게. 하나의 주제를 다각도로 파고드는 구조.',
     fifoVariation: '소제목1: 핵심 사실로 시작한 뒤 해석, 독자 반응, 의견을 자연스럽게 연결 / 소제목2: 독자 반응을 먼저 짚고 사실과 해석으로 이어감 / 소제목3: 의미 해석을 먼저 던진 뒤 근거와 의견으로 마무리 / 소제목4: 솔직한 의견에서 출발해 사실과 반응으로 정리',
   },
   {
     name: '스탠다드형',
-    headingCount: 5,
-    sentencesPerHeading: '4~5',
+    headingCount: 4,
+    sentencesPerHeading: '3~4',
     structureDescription: '균형 잡힌 표준 구조. 정보 밀도와 감정 밸런스.',
     fifoVariation: '소제목1: 사실 중심으로 시작해 해석, 반응, 의견을 연결 / 소제목2: 사실 다음에 독자 반응을 먼저 배치 / 소제목3: 반응을 먼저 보여주고 핵심 사실로 설득 / 소제목4: 해석에서 출발해 반응과 사실을 묶음 / 소제목5: 의견으로 여운을 만들고 사실로 받침',
   },
   {
     name: '속보·이슈형',
-    headingCount: 6,
-    sentencesPerHeading: '3~5',
+    headingCount: 5,
+    sentencesPerHeading: '3~4',
     structureDescription: '빠른 전개. 이슈의 다양한 측면을 짧고 임팩트 있게 다룸.',
     fifoVariation: '소제목1: 가장 강한 사실로 시작해 해석, 반응, 의견을 연결 / 소제목2: 독자 반응과 의견을 먼저 보여준 뒤 사실로 확인 / 소제목3: 사실과 해석을 짧게 제시하고 의견으로 마무리 / 소제목4: 반응을 먼저 끌어낸 뒤 사실과 해석으로 정리 / 소제목5: 사실에서 반응으로 전개하고 의견으로 닫음 / 소제목6: 의견과 반응을 먼저 놓고 마지막에 사실로 확인',
   },
@@ -1344,7 +1364,7 @@ export function buildStructureVariationDirective(minChars?: number, categoryHint
 
 ■ 구조 아키타입: [${archetype.name}]
 ■ 소제목 개수: ${headingCount}개 (${headingRange.min}~${headingRange.max}개 범위 안에서 조정)
-■ 각 소제목 본문: 최소 ${archetype.sentencesPerHeading}문장 — 할 말이 더 있으면 더 써도 좋다
+■ 각 소제목 본문: ${archetype.sentencesPerHeading}문장 안팎 — 억지로 채우지 않는다
 ■ 구조 설명: ${archetype.structureDescription}
 
 ■ 문장 흐름 배치 (이번 글 전용, 최종 글에는 구조 라벨을 쓰지 말 것):
@@ -1378,7 +1398,7 @@ export function buildFullPrompt(
   // 2. 말투(Tone) 보정 프롬프트 추가 (가장 강력하게 작용하도록 상단 배치 고려 가능하나, 보통 뒤에 붙여도 됨)
   // [2026-11-16] Homefeed guide v5.2: entertainment/sports/IT/car posts are written in plain endings.
   const plainKind = resolveHomefeedPlainRegister(mode, categoryHint);
-  const tonePrompt = getToneInstruction(toneStyle, plainKind !== null);
+  const tonePrompt = getToneInstruction(toneStyle, plainKind !== null, mode === 'homefeed');
 
   // ✅ [v1.7.0] 노출 모드별 Voice Guide — SEO/홈판/트래픽헌터/제휴/비즈니스 별 글 구조+어미 규칙
   const modeVoiceGuide = getModeVoiceGuide(mode, plainKind !== null);

@@ -6,6 +6,8 @@ import {
 import { HOMEFEED_ISSUE_STORY_CATEGORIES, resolveCategory } from './promptLoader.js';
 import { measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
 import { countHomefeedTitleHookSignals, STRONG_HOOK_SIGNALS } from './content/homefeedTitleHookFloor.js';
+import { findIntroOpeningIssues } from './content/homefeedIntroOpening.js';
+import { buildSubjectRevealIssue, checkSubjectReveal, describeSubjectReveal } from './content/subjectReveal.js';
 
 import { checkHomefeedCriticalViolations } from './contentQualityChecker.js';
 import {
@@ -44,6 +46,8 @@ type HomefeedValidationContent = {
 type HomefeedValidationSource = {
   contentMode?: string;
   metadata?: Record<string, unknown>;
+  /** Collected material; the hidden-subject check needs it to back the subject name. */
+  rawText?: string;
 };
 
 const ensureQuality = (content: HomefeedValidationContent): HomefeedQuality => {
@@ -155,6 +159,24 @@ export function validateHomefeedContent(
     warnings.push(`⚠️ 도입부 ${introLines}줄 (홈판 권장: 3줄 이내)`);
     console.warn(`[HomefeedValidator] ⚠️ 도입부 너무 김: ${introLines}줄 (권장 3줄)`);
   }
+
+  // [2026-12-01] Lecture 1탄 84~86 · 70~71. Warn-only: the intro patch and the publish gate are unchanged.
+  for (const issue of findIntroOpeningIssues(intro)) {
+    warnings.push(`⚠️ ${issue}`);
+    console.warn(`[HomefeedValidator] ⚠️ ${issue}`);
+  }
+  const reveal = checkSubjectReveal({
+    title,
+    introduction: intro,
+    headings: content.headings,
+    conclusion: content.conclusion,
+    names: Array.isArray(source.metadata?.keywords) ? (source.metadata.keywords as unknown[]).map((kw) => String(kw || '')) : [],
+    sourceText: source.rawText,
+  });
+  const revealLine = describeSubjectReveal(reveal);
+  if (revealLine) console.log(revealLine);
+  const revealIssue = buildSubjectRevealIssue(reveal);
+  if (revealIssue) warnings.push(`⚠️ ${revealIssue}`);
 
   const conclusion = content.conclusion || '';
   const forbiddenPatterns = ['결론적으로', '정리하면', '요약하면', '결론은', '마무리하자면', '종합하면'];

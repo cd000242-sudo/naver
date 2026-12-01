@@ -206,12 +206,12 @@ export function buildEvidenceAndIntentFinalContract(
     : `- 근거 자료가 부족하다. 확정 사실처럼 채우지 말고 판단 기준·확인 순서·공식 확인처 중심으로 쓴다.
 - 이때 제목은 근거 없이 답할 수 없는 약속(정체 공개·숫자 충격·내부자 정보·확인 방법)을 걸지 않는다. 답을 못 줄 제목이면 그 제목을 버린다.`;
   const metaLeakRule = buildEvidenceMetaLeakRule();
-  // [2026-08-04] 이슈픽 골격(issue-story)은 도입 C형(요약 → 놀라움 → "왜 그런지
-  // 알아볼게요" 1회 예고)을 명시 허용한다. 이 계약이 최후미에서 "확인 절차 안내로
-  // 답을 대체하지 않는다"로 그 해제를 도로 잠그던 충돌(승자 패턴 무력화)을 푼다.
-  // 예고 허용은 도입 1회뿐이고, 정체·핵심 사건은 여전히 3~5문장 안에 등장해야 한다.
+  // [2026-08-04] The issue-story skeleton used to allow one "왜 그런지 알아볼게요" announcement, and this contract carried the
+  // allowance last so it would not be re-locked. [2026-12-01] Lecture 홈판 1탄 84~86 rejects both the news lead and the
+  // announcement, so the skeleton and this contract now say the same thing: the hidden subject and the key event show up within
+  // the first 3~5 sentences, with no "최근 ○○가 화제입니다" opening and no 진행 안내 예고.
   const homefeedPayoffRule = options?.usesIssueStorySkeleton
-    ? `- 제목이 숨긴 정체와 핵심 사건은 도입부 첫 3~5문장 안에서 직접 공개한다. 이슈 골격의 "왜 그런지 알아볼게요" 류 예고 문구는 도입에서 1회만 허용하며, 본문은 미루지 않고 순서대로 답을 준다.`
+    ? `- 제목이 숨긴 정체와 핵심 사건은 도입부 첫 3~5문장 안에서 직접 공개한다. "최근 ○○가 화제입니다" 같은 뉴스 리드로 열지 않고 "알아볼게요" 류 진행 안내 예고도 쓰지 않는다. 본문은 미루지 않고 순서대로 답을 준다.`
     // [2026-09-17 실측 보정] 홈판 1,283편의 답 위치는 제목 유형에 따라 갈렸다.
     //   정체를 감춘 제목 → 본문 8~20%(중앙값 12%) / 대상이 드러난 제목 → 10~36%(중앙값 20%)
     // 전자는 도입 3~5줄과 사실상 같지만, 후자까지 3~5문장으로 묶으면 홈판에 못 간 글의

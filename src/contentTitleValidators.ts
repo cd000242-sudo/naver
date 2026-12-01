@@ -11,6 +11,8 @@ import { classifyAffiliateEvidence } from './content/affiliateAuthenticity';
 import { SITUATION_CUES, VALUE_CUES } from './content/evaluators/homefeedEval';
 import { measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
 import { countHomefeedTitleHookSignals, STRONG_HOOK_SIGNALS } from './content/homefeedTitleHookFloor.js';
+import { findIntroOpeningIssues } from './content/homefeedIntroOpening.js';
+import { buildSubjectRevealIssue, checkSubjectReveal, type SubjectRevealContext } from './content/subjectReveal.js';
 
 /**
  * SEO 모드 제목의 치명적 이슈 감지.
@@ -289,7 +291,7 @@ export function computeAffiliateTitleCriticalIssues(title: string, source: Conte
  * 홈판 평가기(homefeedEval)의 같은 단서로 판정한다: "첫 화면에서 독자 상황과 읽을 이유가 함께 드러나지 않음" 이
  * 게이트에서만 찍히고 도입부 패치는 길이만 봐서, 엔진을 바꿔도 같은 지적이 반복됐다.
  */
-export function computeHomefeedIntroCriticalIssues(intro: string | undefined): string[] {
+export function computeHomefeedIntroCriticalIssues(intro: string | undefined, context?: SubjectRevealContext): string[] {
   const issues: string[] = [];
   const s = String(intro || '').trim();
   if (!s) return issues;
@@ -298,6 +300,12 @@ export function computeHomefeedIntroCriticalIssues(intro: string | undefined): s
   const head = s.slice(0, 260);
   if (!SITUATION_CUES.test(head)) issues.push('도입부에 독자가 겪는 구체 상황이 없음 — 첫 문장은 독자의 상황(처음·헷갈·고민·~할 때)으로 시작');
   if (!VALUE_CUES.test(head)) issues.push('도입부에 이 글에서 얻을 판단 기준·차이·확인 항목이 없음');
+  // [2026-12-01] 홈판 1탄 84~86: "최근 ○○가 화제입니다"로 열지 않는다. Lecture 1탄 70~71: 제목이 가린 대상은 앞에서 밝힌다.
+  issues.push(...findIntroOpeningIssues(s));
+  if (context) {
+    const revealIssue = buildSubjectRevealIssue(checkSubjectReveal({ ...context, introduction: s }));
+    if (revealIssue) issues.push(revealIssue);
+  }
   return issues;
 }
 

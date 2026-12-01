@@ -268,10 +268,10 @@ function buildModeStructureRule(mode: PromptMode): string {
 
   return isHomefeed ? `
 ⚠️ [홈판 모드 필수 구조 규칙 — JSON 필드 계약] (도입부·소제목·CTA 규칙은 [GAMMA-7]·[HEADINGS: 홈판]·[RETENTION] 정본, 여기는 필드 배치만)
-- introduction: 2~4개의 짧은 문장 — [GAMMA-7] 정본대로 답부터 준다.
+- introduction: 2~4개의 짧은 문장 — [GAMMA-7] 정본대로 독자 상황, 곧 나올 답의 예고, 읽을 이유를 준다(답 전부를 첫 문단에 쏟지 않는다).
 - headings: 위 구조 힌트를 따르되, 힌트가 없으면 내용에 맞게 정한다. (개수를 맞추려고 얕은 소제목을 추가하지 않는다)
 - (선택) 맥락상 자연스러울 때만 독자 반응을 본문에 1~2문장 녹임. ⛔ "📌 당시 대중 반응 요약" 같은 가짜 댓글 블록 합성 금지(거짓 신호 = AI 티 + 신뢰 저하)
-- conclusion: 도입이 던진 질문을 finalVerdict 의 판단으로 매듭짓고, 다음 확인 행동 또는 여운을 1~3문장으로 마무리. 본문을 요약해 되풀이하지 않는다. 댓글·저장·공유를 동시에 요구하지 않는다.
+- conclusion: 도입이 던진 질문을 finalVerdict 의 판단으로 매듭짓고, 마지막 줄은 한 줄로 답할 수 있는 질문 하나로 닫는다(1~3문장). 본문을 요약해 되풀이하지 않는다. 댓글·저장·공유를 동시에 요구하지 않는다.
 - 전체 톤: 사용자 설정 글톤 어미 적용, 기자체/설명체 절대 금지
 ` : isMate ? `
 ⚠️⚠️⚠️ [네이버 메이트 모드 필수 구조 규칙 — 울트라 플랜] ⚠️⚠️⚠️
@@ -465,7 +465,7 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
     {"label": "또 다른 축", "value": "확인된 값", "condition": ""}
   ],`}
   "introduction": "${isHomefeed ? '도입부 (2~4개의 짧은 문장, 상황 + 읽을 이유)' : isMate ? '도입부 (첫 300자 안에 직접 답변)' : '도입부'}",
-  "conclusion": "${isHomefeed ? '마무리 (finalVerdict 의 판단으로 돌아와 매듭 + 다음 확인 행동 또는 여운, 1~3문장)' : isMate ? '마무리 (finalVerdict 의 판단을 필자의 말로 다시 짚고 + 다음 행동 1개)' : '마무리 (finalVerdict 의 판단으로 돌아와 매듭)'}",
+  "conclusion": "${isHomefeed ? '마무리 (finalVerdict 의 판단으로 돌아와 매듭 + 한 줄로 답할 수 있는 질문 하나, 1~3문장)' : isMate ? '마무리 (finalVerdict 의 판단을 필자의 말로 다시 짚고 + 다음 행동 1개)' : '마무리 (finalVerdict 의 판단으로 돌아와 매듭)'}",
   "hashtags": ["해시태그1", "해시태그2", "해시태그3"],
   "category": "카테고리"
 }

@@ -57,10 +57,13 @@ describe('homefeed base.prompt carries the guide rules', () => {
     expect(base).not.toMatch(/3~7개/);
   });
 
-  it('paragraph rules: 3 sentences by default, 2~3 paragraphs per heading, lone-sentence paragraphs 2~3 times', () => {
-    expect(base).toContain('3문장이 기본(2~4문장');
-    expect(base).toContain('소제목 하나에 문단 2~3개');
-    expect(base).toMatch(/1문장 단독 문단은[^\n]*글 전체 2~3회/);
+  // [2026-12-01] 홈판 1탄 + 실측(문단 평균 38자, 짧은 문단 많음): 코드(contentBodyTransforms)가 홈판 문단을 2문장으로 끊는다.
+  //   프롬프트의 "3문장이 기본(2~4문장)" 과 "1문장 단독 문단은 글 전체 2~3회" 는 그 실측과 코드에 어긋나 2문장 이하로 맞췄다.
+  it('paragraph rules: 2 sentences or fewer (same as the code), 2~4 paragraphs per heading, short one-line paragraphs allowed', () => {
+    expect(base).toContain('문단은 2문장 이하');
+    expect(base).toContain('소제목 하나에 문단 2~4개');
+    expect(base).toContain('한 줄짜리 짧은 문단도 쓴다');
+    expect(base).not.toContain('3문장이 기본');
     expect(base).not.toMatch(/한 문단이 세 문장을 넘어가면/);
   });
 

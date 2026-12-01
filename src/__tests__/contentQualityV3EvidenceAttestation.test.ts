@@ -284,7 +284,9 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-11-17] 홈판 제목 규칙 한 줄(숫자에는 대상을 붙인다) — homefeed/base.prompt 로 재계산
         // [2026-12-01] 홈판 제목을 강의와 맞춤 — homefeed/base.prompt(순서: 앞쪽에 이름과 사건, 뒤쪽에 이야기) ·
         //   evaluators/homefeedEval(질문 표시 가치 신호 · 알고보니 · 길이 폭 정책)로 재계산
-        '09352702fc800290d898ac1cf78d41d666dc847ac10461816f4f4107eda823eb',
+        // [2026-12-01 2차] 홈판 본문을 강의와 맞춤 — homefeed/base.prompt(도입 · 문단 2문장 · 숫자 대상 · 끝 질문 하나) ·
+        //   promptLoader(구조 힌트 · 톤의 명사형 금지 · 마무리 문구) · contentJsonPromptFormat(끝 질문)으로 재계산
+        '80ae813fac5423020528775977c56b4332d5c16042744e14a45e72d6e8844d68',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 
