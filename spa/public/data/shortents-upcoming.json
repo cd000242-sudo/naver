@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T16:48:54.746Z",
+ "builtAt": "2026-12-01T16:58:58.544Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
-  {
-   "keyword": "U-17 월드컵 32강",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T15:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국 U-17 축구, 일본에 '0대3' 완패…월드컵 16강행 무산",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T16:08:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001407362"
-    },
-    {
-     "title": "'조별리그 12골' 화력 침묵…한국 U-17 축구, 월드컵 32강 한일전서 0-3 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T16:04:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/014/0005612749"
-    },
-    {
-     "title": "[IN REVIEW] '韓 최초 조별리그 전승' 패기 어디갔나...U-17 월드컵 한일...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-01T15:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227491"
-    }
-   ]
-  },
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-01T15:28:00.000Z",
+   "firstArticleAt": "2026-12-01T15:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 \"中 간첩이라 생각 안 해\"…美 의회서 비공개 증언",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-01T16:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094120?sid=101"
+    },
     {
      "title": "젠슨 황 \"앨리스 황에 민감한 정보 준 적 없다\"",
      "press": "gukjenews.com",
@@ -65,12 +39,6 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-01T16:00:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447514"
-    },
-    {
-     "title": "젠슨 황 “앨리스 황에 민감 정보 제공한 적 없다”",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T16:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026120122530172399a1f309431_1"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-01T15:38:00.000Z",
    "exclusive": false,
@@ -103,6 +71,38 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-01T15:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002836914?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "U-17 월드컵 32강",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T15:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국 U-17 축구, 일본에 '0대3' 완패…월드컵 16강행 무산",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T16:08:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001407362"
+    },
+    {
+     "title": "'조별리그 12골' 화력 침묵…한국 U-17 축구, 월드컵 32강 한일전서 0-3 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T16:04:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/014/0005612749"
+    },
+    {
+     "title": "[IN REVIEW] '韓 최초 조별리그 전승' 패기 어디갔나...U-17 월드컵 한일...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-01T15:54:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000227491"
     }
    ]
   },
@@ -138,44 +138,12 @@
      "link": "https://www.wikitree.co.kr/articles/1179528"
     }
    ]
-  },
-  {
-   "keyword": "강균성 유하진 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-01T15:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강균성♥유하진, 혼전순결 지켰다...결혼식 후 \"빨리 가자!\" (동상이몽2...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-01T16:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085897"
-    },
-    {
-     "title": "강균성, 훅 들어온 ♥유하진에 당황...\"결혼식 하고 제대로\" (동상이몽2...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-01T15:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085891"
-    },
-    {
-     "title": "'동상이몽2' 강균성♥유하진 \"혼전순결 가치관 잘 맞아\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-01T15:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329787"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1905,
-  "matched": 865,
+  "flagged": 1904,
+  "matched": 864,
   "avgLeadMin": 722,
   "recent": [
    {
