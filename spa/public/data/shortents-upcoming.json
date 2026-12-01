@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T09:46:02.177Z",
+ "builtAt": "2026-12-01T09:56:05.460Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "유진투자증권 다올투자증권 인수",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 1,
-   "press": 36,
-   "firstArticleAt": "2026-12-01T08:17:00.000Z",
+   "articles90": 26,
+   "recent20": 0,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,10 +49,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 40,
-   "recent20": 1,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T08:17:00.000Z",
+   "articles90": 28,
+   "recent20": 0,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,30 +81,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T08:17:00.000Z",
+   "articles90": 36,
+   "recent20": 9,
+   "press": 24,
+   "firstArticleAt": "2026-12-01T08:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "시진핑, 베이징서 김정은 국빈방문 환영행사 이어 회담(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474822?sid=104"
+     "title": "시진핑·김정은, 베이징서 6개월 만에 회담…北 최고지도자 44년 만에 국...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-01T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492044?sid=100"
     },
     {
-     "title": "'국빈 방중' 김정은, 시진핑 만났다…日매체 \"공식 회담은 2일\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449193?sid=104"
+     "title": "[속보]시진핑, 김정은 환영식 후 정상회담 돌입 -CCTV",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836886?sid=104"
     },
     {
-     "title": "시진핑, 김정은 국빈 방중 공식 환영식…44년 만의 최고 예우",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731168?sid=104"
+     "title": "시진핑·김정은, 베이징 인민대회당서 국빈 환영식 이어 회담(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850451?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "북중 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T08:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은-시진핑, 북중 정상회담 돌입…인민대회당에 리설주·김여정 동행",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612666?sid=100"
+    },
+    {
+     "title": "김정은·시진핑 베이징서 6개월 만에 정상회담",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612665?sid=104"
+    },
+    {
+     "title": "김정은·시진핑, 베이징서 공식 환영식 직후 정상회담 돌입",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654619?sid=104"
     }
    ]
   },
@@ -113,24 +145,24 @@
    "sources": [
     "google"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T08:54:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'금품수수 의혹' 김영환 전 충북지사 불구속 기소",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-01T09:32:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876576"
+     "title": "주낙영 경주시장 '공직선거법 위반 혐의' 로 기소돼…내년 2월 첫 재판",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-01T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043439?sid=102"
     },
     {
-     "title": "'불법 선거운동 혐의' 신용한 충북지사 기소…현직 첫 재판행",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215920?sid=102"
+     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440801?sid=102"
     },
     {
      "title": "'불법 선거운동 혐의' 신용한 충북지사 기소",
@@ -141,34 +173,66 @@
    ]
   },
   {
-   "keyword": "북중 정상회담",
+   "keyword": "판사들 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T08:19:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T08:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 연수원 동기 82명 뭉쳤다…\"탄핵은 판결에 대한 정치적 보복\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612664?sid=102"
+    },
+    {
+     "title": "TV조선 앵커 \"법관, 탄핵 사법부 위협 받아들여\" 김어준 \"공정성 우려 못...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139052?sid=100"
+    },
+    {
+     "title": "법관대표회의 강경 입장엔…“재판을 이유로 탄핵 추진, 트리거 돼”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834876?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T08:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외교차관보, 주한중국대사 면담…\"한반도 문제 전략 소통 이어가야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449196?sid=100"
+    },
+    {
+     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
+    },
     {
      "title": "외교차관보, 주한중국대사 면담…“북중 고위급 교류, 한반도 평화·안...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-01T09:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002731172?sid=100"
-    },
-    {
-     "title": "김정은 첫 중국 국빈 방문...시진핑과 정상회담 진행 중 [이슈플러스]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440799?sid=104"
-    },
-    {
-     "title": "시진핑·김정은, 베이징 인민대회당서 정상회담 돌입",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-01T09:32:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905202"
     }
    ]
   },
@@ -177,10 +241,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T08:20:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,79 +269,14 @@
    ]
   },
   {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T08:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
-    },
-    {
-     "title": "외교차관보, 주한중국대사 면담…“북중 고위급 교류, 한반도 평화·안...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731172?sid=100"
-    },
-    {
-     "title": "중국, 한국 등 49개국 무비자 2028년 말까지 연장",
-     "press": "traveltimes.co.kr",
-     "publishedAt": "2026-12-01T09:38:00.000Z",
-     "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500861"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 정점식 원내대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T08:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 “미래대응기금 전액 삭감해야”...예산안 합의 처리 원칙 강조",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-01T09:20:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73847"
-    },
-    {
-     "title": "정점식 \"미래대응기금 전면 삭감해야\"…예산안 합의 처리 원칙 강조",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-01T08:54:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261201500583"
-    },
-    {
-     "title": "의총에서 발언하는 정점식 국민의힘 원내대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T08:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769077"
-    }
-   ]
-  },
-  {
    "keyword": "교육감 간담회 한성숙 총리",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-01T08:19:00.000Z",
+   "firstArticleAt": "2026-12-01T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,17 +301,56 @@
    ]
   },
   {
+   "keyword": "발언하는 정점식 원내대표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T08:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 “미래대응기금 전액 삭감해야”...예산안 합의 처리 원칙 강조",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T09:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73847"
+    },
+    {
+     "title": "정점식 \"미래대응기금 전면 삭감해야\"…예산안 합의 처리 원칙 강조",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-01T08:54:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261201500583"
+    },
+    {
+     "title": "의총에서 발언하는 정점식 국민의힘 원내대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T08:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769077"
+    }
+   ]
+  },
+  {
    "keyword": "전국 마약수사대장 회의",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T08:18:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T08:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
+    },
     {
      "title": "전국 마약수사대장 회의 주재하는 김종철 경찰청장",
      "press": "newsis.com",
@@ -323,45 +361,7 @@
      "title": "전국 마약수사대장 회의",
      "press": "newsis.com",
      "publishedAt": "2026-12-01T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357077?sid=102"
-    },
-    {
-     "title": "김종철 경찰청장, 마약수사대장 회의 주재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357078?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "성과급",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T08:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민연금, 노령연금 지급재원 확충…직원 성과급 체불도 해소[마켓인]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418473?sid=101"
-    },
-    {
-     "title": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시… 이번에도 ‘성과급’...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888587?sid=101"
-    },
-    {
-     "title": "“성과급·광고비 빼고 보상”...정유사 손실 1조 보전",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274632?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/003/0014357080?sid=102"
     }
    ]
   },
@@ -395,6 +395,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T08:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771834?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "mc 캉캉",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'MC캉캉' 김보규, 지병으로 별세…향년 45세",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T09:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523400"
+    },
+    {
+     "title": "[단독]개그맨 故김보규, 혈액암 투병 중이었다..웃음 남기고 떠난 'MC캉...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491357"
+    },
+    {
+     "title": "김보규 별세, 'MC캉캉'으로 무대 누볐다",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T08:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290766"
     }
    ]
   },
@@ -434,9 +466,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 867,
-  "avgLeadMin": 711,
+  "flagged": 1890,
+  "matched": 864,
+  "avgLeadMin": 712,
   "recent": [
    {
     "keyword": "김정은 베이징 도착",
