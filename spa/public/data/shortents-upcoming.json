@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T23:01:28.203Z",
+ "builtAt": "2026-12-01T23:11:33.026Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,87 +11,17 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "뉴욕증시 상승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 58,
-   "recent20": 13,
-   "press": 48,
-   "firstArticleAt": "2026-12-01T21:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[3분증시] 뉴욕증시, 3거래일 연속 상승",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T22:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931986?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 반도체주 훈풍에 사흘째 상승…나스닥 1.31%↑",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T22:56:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088774"
-    },
-    {
-     "title": "젠슨 혐의 부인하고 트럼프는 \"진실\" 감싸…반도체 기술주 상승",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-01T22:54:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55429"
-    }
-   ]
-  },
-  {
-   "keyword": "북중 정상회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 46,
-   "recent20": 14,
-   "press": 33,
-   "firstArticleAt": "2026-12-01T21:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931987?sid=100"
-    },
-    {
-     "title": "[속보] 北, 북중정상회담 보도...\"조중, 특수하고 공고한 전략적 관계\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-01T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122677?sid=104"
-    },
-    {
-     "title": "북한 \"북중정상, 중요문제 토의‥주권·안보 공동수호 견해일치\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-01T22:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539401?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "특수하고 공고한 관계",
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 8,
-   "press": 25,
+   "articles90": 29,
+   "recent20": 4,
+   "press": 24,
    "firstArticleAt": "2026-12-01T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[속보] 北, 북중정상회담 보도...\"조중, 특수하고 공고한 전략적 관계\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-01T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122677?sid=104"
-    },
     {
      "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
      "press": "yonhapnewstv.co.kr",
@@ -103,6 +33,44 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-01T22:58:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327121/?sc=Naver"
+    },
+    {
+     "title": "北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931984?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "영동고속도로 역주행 사고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T22:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원주 문막읍 영동고속도 역주행 승용차, 버스와 충돌···80대 부부 숨져",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486406?sid=102"
+    },
+    {
+     "title": "[속보] 고속도로 역주행 쏘나타가 시외버스 정면충돌… 80대 부부 사망",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705195?sid=102"
+    },
+    {
+     "title": "원주 영동고속도로서 역주행 차량 등 6대 충돌…80대 부부 숨져",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321397?sid=102"
     }
    ]
   },
@@ -111,63 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T21:38:00.000Z",
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T21:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'관세 장벽' 세운 美, 현대차 로봇에 관심…보스턴다이내믹스 찾는다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612804?sid=101"
+    },
+    {
+     "title": "트럼프, 韓·中·日 겨냥 \"美서 생산 안 하면 엄청난 관세 물릴 것\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161765?sid=104"
+    },
     {
      "title": "“관세 없으면 미국은 웃음거리”…트럼프, 한·일 겨냥 관세 압박",
      "press": "ichannela.com",
      "publishedAt": "2026-12-01T22:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369330?sid=104"
-    },
-    {
-     "title": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T22:58:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889152"
-    },
-    {
-     "title": "트럼프 \"한국서 생산하면 고율 관세\"…압박 지속",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T22:52:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088765"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 8,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T22:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴스클레임 사설]유가 35% 떨어져도 휘발유는 3원, 가격 통제 걷어내야",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085076"
-    },
-    {
-     "title": "[전국 주요 신문 톱뉴스](2일 조간)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475244?sid=102"
-    },
-    {
-     "title": "[카드뉴스] 문 닫은 서점가는데 경쟁률 85대 1?",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201000939127"
     }
    ]
   },
@@ -177,41 +112,73 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-01T21:32:00.000Z",
+   "firstArticleAt": "2026-12-01T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중동 해상 긴장에 국제유가 급등…브렌트유 94달러 돌파",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557467?sid=104"
+    },
+    {
+     "title": "호르무즈 유조선 잇단 피격…국제유가 5% 급등",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T23:02:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088775"
+    },
     {
      "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
      "press": "globale.co.kr",
      "publishedAt": "2026-12-01T22:34:00.000Z",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977"
-    },
-    {
-     "title": "뉴욕증시, AI 기술주 강세·나스닥 1.31%↑...국제유가 WTI 4.87% 급등",
-     "press": "public25.com",
-     "publishedAt": "2026-12-01T22:32:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59494"
-    },
-    {
-     "title": "국제유가, 호르무즈 유조선 잇단 기뢰 피격에 5%가량 급등",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149"
     }
    ]
   },
   {
-   "keyword": "U-17 월드컵 0-3",
+   "keyword": "조운파 별세",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T21:32:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T21:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'칠갑산'·'옥경이' 작사가 조운파, 1일 별세…향년 83세",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-01T23:10:00.000Z",
+     "link": "http://www.joynews24.com/view/2032723"
+    },
+    {
+     "title": "'칠갑산'·'옥경이' 작사가 조운파, 향년 83세로 별세",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T22:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/417/0001166376"
+    },
+    {
+     "title": "‘칠갑산’·‘옥경이’ 남기고…작사가 조운파, 향년 83세 별세",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T22:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771939"
+    }
+   ]
+  },
+  {
+   "keyword": "한국 U-17 일본에 0-3 패배",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -222,16 +189,16 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291097"
     },
     {
-     "title": "'우울한' 한국 축구, U-17 월드컵서 일본에 '참패'",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250020.html"
+     "title": "한일전 무실점 3-0 틀어막더니…일본 센터백 자신감 \"한국 9번과 20번 끝...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-01T22:42:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/411/0000090784"
     },
     {
-     "title": "[U-17 월드컵] 한국, 일본과 32강전 0-3 참패 '탈락'…조별리그 전체 2위...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T22:30:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141637"
+     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179563"
     }
    ]
   },
@@ -240,10 +207,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T21:38:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,44 +235,12 @@
    ]
   },
   {
-   "keyword": "kt",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T21:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "데이터 무제한 쓰고 남으면 포인트로…KT, 통신 브랜드 '냅냅' 공개",
-     "press": "itbiznews.com",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233383"
-    },
-    {
-     "title": "IBK證, “KT, 무선사업 회복에 데이터센터 성장⋯주가 반등 기대↑”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655558"
-    },
-    {
-     "title": "KT, AI 인프라·기업 AX 수익화-KB證",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-01T22:44:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87395"
-    }
-   ]
-  },
-  {
    "keyword": "이광수 이선빈 배드민턴 데이트",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-01T22:22:00.000Z",
    "exclusive": false,
@@ -328,6 +263,38 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-01T22:35:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005647760"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T22:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中, 韓·日 등 49개국 무비자 입국 정책 2028년 말까지 전격 연장",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T22:44:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120207420596470c8c1c064d_1"
+    },
+    {
+     "title": "중국, 한국 등 49개국 무비자 2028년 말까지 2년 연장…한국인 최장 30일...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179568"
+    },
+    {
+     "title": "중국 무비자 입국 2028년 말까지 연장…입국 거부 주의",
+     "press": "dongponews.net",
+     "publishedAt": "2026-12-01T22:06:00.000Z",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62025"
     }
    ]
   },
@@ -362,14 +329,96 @@
      "link": "https://m.entertain.naver.com/article/008/0005449326"
     }
    ]
+  },
+  {
+   "keyword": "담보 대출",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NH농협은행, 내일부터 가계대출 금리 최대 0.35%p 인하",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-01T22:50:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020003"
+    },
+    {
+     "title": "핌스 최대주주 주광연, 3만4265주 담보 해제",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-01T22:34:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=414918"
+    },
+    {
+     "title": "[투데이 Pick] 은행권 주담대 금리 고공행진…대출 잔액은 연중 최고",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-01T21:56:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261201500295"
+    }
+   ]
+  },
+  {
+   "keyword": "고양시",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T22:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고양시 자족기능 강화 핵심 '공업지역 물량' 확보 총력",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418620?sid=100"
+    },
+    {
+     "title": "고양시, 6·25전쟁 참전유공자 유가족에 ‘화랑무공훈장’ 전수",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836944?sid=102"
+    },
+    {
+     "title": "민경선 고양시장, 창릉·대곡 산업용지 확보에 ‘직접 나서’",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-01T22:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/382/0001307939?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1910,
-  "matched": 886,
-  "avgLeadMin": 735,
+  "flagged": 1911,
+  "matched": 887,
+  "avgLeadMin": 727,
   "recent": [
+   {
+    "keyword": "뉴욕증시 상승",
+    "hitKeyword": "뉴욕증시 일제 상승",
+    "hitAt": "2026-12-02T08:00:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "뉴욕증시 AI주 상승",
+    "hitKeyword": "뉴욕증시 일제 상승",
+    "hitAt": "2026-12-02T08:00:00+09:00",
+    "leadMin": 69
+   },
+   {
+    "keyword": "북중 정상회담",
+    "hitKeyword": "김정은 방중 정상회담",
+    "hitAt": "2026-12-02T08:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "조운파 별세",
     "hitKeyword": "작사가 조운파 별세",
@@ -411,24 +460,6 @@
     "hitKeyword": "김정은 시진핑 정상회담",
     "hitAt": "2026-12-02T07:00:00+09:00",
     "leadMin": 512
-   },
-   {
-    "keyword": "김정은 국빈 방중",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 482
-   },
-   {
-    "keyword": "김정은, 대외 관계 최우선",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 462
-   },
-   {
-    "keyword": "김정은, 시진핑 지지",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 452
    }
   ]
  }
