@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T21:00:28.554Z",
+ "builtAt": "2026-12-01T21:10:35.929Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,113 +8,146 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 19,
+   "articles90": 23,
    "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T19:40:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-01T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "의회 출석한 젠슨 황 “기밀 넘긴 적 없다 믿어…美 수출통제 준수”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771925?sid=105"
+     "title": "젠슨 황, 美 의회 청문회 출석...불륜 인정했지만 기밀 유출 부인",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-01T21:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122673?sid=104"
     },
     {
-     "title": "청문회 출석 젠슨 황 “기밀 유출 없었다”...트럼프 “진실로 보여” ...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705186?sid=104"
+     "title": "젠슨 황 “앨리스, 中간첩이라 생각 안 해” 의회 비공개 증언",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836920?sid=104"
     },
     {
-     "title": "트럼프 \"젠슨 황 해명 진실해\"… 엔비디아 지분 취득 검토설도",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T20:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968974?sid=104"
+     "title": "젠슨황 청문회 장기화…블랙웰 유출 핵심 쟁점",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020007"
     }
    ]
   },
   {
-   "keyword": "시진핑 김정은 북중 관계 강화",
+   "keyword": "시진핑 김정은 북중 협력 강화",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 6,
+   "articles90": 14,
+   "recent20": 6,
+   "press": 12,
    "firstArticleAt": "2026-12-01T19:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "미 언론 \"시진핑, 북 핵보유국 지위 묵인...북미 회담 문턱 높아져\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T20:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440969?sid=104"
+     "title": "'북핵 불용' 원칙 언급 없어‥전략적 북중 밀착 강화",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539353?sid=104"
     },
     {
-     "title": "김정은-시진핑 베이징 정상회담...6개월 만에 우호관계 재확인",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-01T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142254?sid=100"
+     "title": "김정은 극진 환대한 시진핑…대미 견제 포석",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T21:06:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020008"
     },
     {
-     "title": "김정은 \"북중관계는 제1전략사업\"...시진핑 \"확고한 지지\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440968?sid=104"
+     "title": "北 김정은, '국빈 자격' 첫 방중…북중 밀착에 '한국 패싱' 우려 등 [12/...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161741?sid=100"
     }
    ]
   },
   {
    "keyword": "정책",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T20:03:00.000Z",
+   "articles90": 6,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T21:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "은평구, 사회적경제 정책평가 5년 연속 수상…고용노동부 장관상",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T20:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731230?sid=102"
+     "title": "인구 유입·정책 성과 따져 차등… 지방소멸기금 최대 두배 격차",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179721?sid=102"
     },
     {
-     "title": "사업 다각화와 정책 변화 대응…고성장 안국약품의 정교한 M&A 승부수",
-     "press": "apsk.co.kr",
-     "publishedAt": "2026-12-01T20:56:00.000Z",
-     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541206"
+     "title": "[논현광장-오건영의 금융진단] 美 정책결정 좌우할 ‘양극화 심화’",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655487"
     },
     {
-     "title": "美 인구 236년만에 사상 첫 감소 전망…\"강경 이민 정책 탓\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T20:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449306?sid=101"
+     "title": "산업부, 철강 수입규제부터 반덤핑까지…'통상법무정책' 발간",
+     "press": "ferrotimes.com",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "http://www.ferrotimes.com/news/articleView.html?idxno=51777"
+    }
+   ]
+  },
+  {
+   "keyword": "상속",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "자녀 4명 상속 포기했는데…상속세 7억 더 물게 된 배우자 [이의신청]",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395243?sid=101"
+    },
+    {
+     "title": "[기고] 가업 상속 공제 제도 2027년 개편 방안에 대하여",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T21:00:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090167"
+    },
+    {
+     "title": "李 때린 ‘빵집 꼼수상속’…75세 양변기 회장이 폭탄 맞았다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569436?sid=100"
     }
    ]
   },
   {
    "keyword": "한국 U-17 32강 탈락",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T19:38:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-01T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,69 +174,69 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1903,
-  "matched": 861,
-  "avgLeadMin": 724,
+  "flagged": 1904,
+  "matched": 878,
+  "avgLeadMin": 722,
   "recent": [
    {
-    "keyword": "기온",
-    "hitKeyword": "제주 성산 최고기온 경신",
-    "hitAt": "2026-12-02T00:00:00+09:00",
-    "leadMin": 708
+    "keyword": "이창동 가능한 사랑 고담어워즈 2관왕",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 1098
    },
    {
-    "keyword": "유진투자증권 다올투자증권 인수",
-    "hitKeyword": "유진투자증권 다올 인수 결정",
-    "hitAt": "2026-12-02T00:00:00+09:00",
-    "leadMin": 324
+    "keyword": "가능한 사랑 2관왕 수상",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 1078
    },
    {
-    "keyword": "북중 정상회담",
-    "hitKeyword": "북중 정상 회담",
-    "hitAt": "2026-12-02T00:00:00+09:00",
-    "leadMin": 22
+    "keyword": "가능한 사랑 고담어워즈 2관왕!",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 1038
    },
    {
-    "keyword": "김우빈",
-    "hitKeyword": "김우빈 살롱드립 출연",
-    "hitAt": "2026-12-01T23:30:00+09:00",
-    "leadMin": 52
+    "keyword": "가능한 사랑 2관왕",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 1017
    },
    {
-    "keyword": "흥국생명 승리!",
-    "hitKeyword": "흥국생명 5연패 탈출",
-    "hitAt": "2026-12-01T23:00:00+09:00",
-    "leadMin": 53
+    "keyword": "가능한 사랑 고담 2관왕",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 987
    },
    {
-    "keyword": "11월 수출 사상 최대",
-    "hitKeyword": "완성차 11월 판매",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 588
+    "keyword": "이창동 가능한 사랑 2관왕 달성",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 956
    },
    {
-    "keyword": "11월 수출 최대",
-    "hitKeyword": "완성차 11월 판매",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 466
+    "keyword": "가능한 사랑 고담어워즈 2관왕",
+    "hitKeyword": "이강인 아시아상 2관왕",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 936
    },
    {
-    "keyword": "11월 판매 변화",
-    "hitKeyword": "완성차 11월 판매",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 325
+    "keyword": "김정은 시진핑 정상회담",
+    "hitKeyword": "북중 정상회담",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 442
    },
    {
-    "keyword": "외교부 북중정상회담 소통",
-    "hitKeyword": "북중 정상 회담",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 325
+    "keyword": "강균성 유하진 결혼",
+    "hitKeyword": "강균성 결혼식 축가",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 382
    },
    {
-    "keyword": "박현주",
-    "hitKeyword": "박현주 장남 승진",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 304
+    "keyword": "강균성 신혼집 공개",
+    "hitKeyword": "강균성 결혼식 축가",
+    "hitAt": "2026-12-02T06:00:00+09:00",
+    "leadMin": 352
    }
   ]
  }
