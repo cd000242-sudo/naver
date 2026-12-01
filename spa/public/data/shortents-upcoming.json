@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T10:36:20.849Z",
+ "builtAt": "2026-12-01T10:46:32.679Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "이호 교수 총장 후보 선출",
+   "keyword": "장동혁 의총 불참",
    "sources": [
     "daum"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T09:16:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'그알' 법의학자 이호 교수, 전북대 20대 총장 1순위 후보자 선출",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T10:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360671?sid=102"
+     "title": "친한 ‘韓 징계 규명’ 요구에 의총 소집…당 투톱 모두 빠지며 당권파...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-01T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162819?sid=100"
     },
     {
-     "title": "전북대 제20대 총장 1순위 임용 후보자로 선출된 이호 교수",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474855?sid=102"
+     "title": "張 불참 속 '조작 징계' 공방…\"도망 비겁해\" vs \"해당 행위 먼저 밝혀야...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557437?sid=100"
     },
     {
-     "title": "전북대 차기 총장 1순위 후보에 이호 교수… 결선서 57.17% 득표",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-01T10:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012825?sid=102"
+     "title": "국힘 의총서 친한계 ‘조작 징계’ 진상 조사 요구…장동혁은 불참",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834900?sid=100"
     }
    ]
   },
@@ -50,27 +50,59 @@
    "articles90": 20,
    "recent20": 2,
    "press": 17,
-   "firstArticleAt": "2026-12-01T09:16:00.000Z",
+   "firstArticleAt": "2026-12-01T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“조작기소 특검 위헌 논란 알고 있다”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-01T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162812?sid=102"
+    },
+    {
+     "title": "신용한 충북지사 ‘공직선거법 위반’ 기소",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304788?sid=102"
+    },
     {
      "title": "[종합] 충북 전·현직 지사 같은 날 기소…도정 사상 초유의 상황",
      "press": "newspim.com",
      "publishedAt": "2026-12-01T10:23:00.000Z",
      "link": "https://www.newspim.com/news/view/20261201001284"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 조작징계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T09:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "張 불참 속 '조작 징계' 공방…\"도망 비겁해\" vs \"해당 행위 먼저 밝혀야...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557437?sid=100"
     },
     {
-     "title": "地選 때 허위재산 신고 의혹, 강은희 교육감 불구속 기소",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-01T10:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043444?sid=102"
+     "title": "국힘 의총서 친한계 ‘조작 징계’ 진상 조사 요구…장동혁은 불참",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834900?sid=100"
     },
     {
-     "title": "'선거법 위반' 신용한, 현직 충북지사로 첫 기소",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-01T10:14:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114950"
+     "title": "\"의도적으로 피한 게 아닌가\"…장동혁 빠진 '조작징계' 의총, 무슨 일이...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215933?sid=100"
     }
    ]
   },
@@ -82,155 +114,27 @@
    "articles90": 16,
    "recent20": 6,
    "press": 15,
-   "firstArticleAt": "2026-12-01T09:07:00.000Z",
+   "firstArticleAt": "2026-12-01T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "中, 韓日 등 49개국 무비자 입국 2028년 말까지 연장…정부 \"환영\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850461?sid=104"
+    },
+    {
+     "title": "외교 차관보, 주한중국대사 면담…김정은 방중 등 논의",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304800?sid=100"
+    },
     {
      "title": "앞으로도 비자 없이 중국여행… 中 “무비자 정책 28년말까지 연장”",
      "press": "segyebiz.com",
      "publishedAt": "2026-12-01T10:34:00.000Z",
      "link": "http://www.segyebiz.com/newsView/20261201518967?OutUrl=naver"
-    },
-    {
-     "title": "中, 한국인 '30일 무비자' 2028년까지 연장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360673?sid=104"
-    },
-    {
-     "title": "中, 韓日 등 49개국 무비자 정책 2년 더 연장…정부 \"환영\"(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474857?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 조작징계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T09:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘, 한동훈 의원 징계 놓고 의총서 옥신각신",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-01T10:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980713?sid=100"
-    },
-    {
-     "title": "장동혁 빠진 김빠지는 국민의힘 의총···해법없는 성토만 난무",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-01T10:15:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499454"
-    },
-    {
-     "title": "장동혁 없는 장동혁 성토 의원총회…국민의힘 '조작 징계' 의혹 두고 충...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T10:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001280"
-    }
-   ]
-  },
-  {
-   "keyword": "강릉 산불",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T09:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강풍 타고 번진 강릉 산불…\"몸만 서둘러 대피\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931816?sid=161"
-    },
-    {
-     "title": "강릉에 또 산불…‘초속 18m’ 강풍 타고 삽시간에 번져",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369274?sid=102"
-    },
-    {
-     "title": "봄철 기압계가 몰고온 강풍…‘12월 산불 역대 2위’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304754?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 민주당 분열 사태",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T09:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민 “李, 권력 중독자 尹 닮아간다”…소설 동물농장 빗대 與 비판",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569333?sid=100"
-    },
-    {
-     "title": "유시민 “최민희 중징계, 민주당이 위기 겪는 증상 가운데 하나”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-01T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134677?sid=100"
-    },
-    {
-     "title": "유시민 \"나를 욕하지 않아도 반명? 청와대는 침묵으로 방관\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-01T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654622?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "경주 산불 주불 진화 완료",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T09:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경주 산불 4시간 만에 주불 진화…야간 잔불 정리",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931818?sid=102"
-    },
-    {
-     "title": "경주 강동면 산불 4시간여 만에 주불 진화…야간 잔불 정리 중",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-01T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468511?sid=102"
-    },
-    {
-     "title": "경주 강동면산불 포항시로 넘어올라…국가유산 달전재사 대비",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321075?sid=102"
     }
    ]
   },
@@ -240,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T09:10:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,108 +172,75 @@
    ]
   },
   {
-   "keyword": "교육감 간담회 한성숙 총리",
+   "keyword": "경찰 오세훈 불송치",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T09:13:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T09:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓총리, 세종 흉기난동 사건에 \"학교 안전, 정부 할 일 다시 생각해야\"",
+     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440814?sid=102"
+    },
+    {
+     "title": "오세훈 ‘한강버스 허위사실 공표 의혹’ 혐의없음 종결…박주민 “봐...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T10:18:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612011913394385d6c92cbcc5_1"
+    },
+    {
+     "title": "경찰, 오세훈 한강버스 허위사실 공표 혐의 불송치…증거 불충분",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769158"
+    }
+   ]
+  },
+  {
+   "keyword": "이다해·세븐 결혼 3년 만에 딸",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T09:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이다해♥세븐, 결혼 3년 만에 부모 됐다…딸 출산",
      "press": "news1.kr",
-     "publishedAt": "2026-12-01T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321111?sid=100"
+     "publishedAt": "2026-12-01T10:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009321116"
     },
     {
-     "title": "韓총리, 교육감 간담회서 \"학교구성원 안전 지킬 방안 생각해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474820?sid=100"
+     "title": "이다해♥세븐, 오늘(1일) 첫 딸 출산..\"산모·아이 모두 건강\"[스타이슈...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T10:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491377"
     },
     {
-     "title": "한 총리 \"내신에도 우려 있어…AI 대전환, 양질의 교육 고민 필요한 시...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T09:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357122?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강성형 감독 나현수 유지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T09:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[핌in삼산] '4연패→3연승' 현대건설 강성형 감독 \"나현수 MB·더블 리베...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T09:38:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001269"
-    },
-    {
-     "title": "'4연패 뒤 3연승' 기세 탄 강성형 현대건설 감독 \"메가 자리 찾았어...나...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-01T09:29:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/139/0002256839"
-    },
-    {
-     "title": "[SD 인천 인터뷰] 3연승으로 분위기 바꾼 강성형 감독, “나현수 MB 기용...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-01T09:23:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/382/0001307897"
-    }
-   ]
-  },
-  {
-   "keyword": "김종철 청장 마약 회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T09:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 마약범죄 소탕에 전국 수사망 가동…해외 공급책까지 추적",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-01T10:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849182"
-    },
-    {
-     "title": "'마약 전면전' 나선 경찰… \"위장수사 후속 준비 본격화\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612661?sid=102"
-    },
-    {
-     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
+     "title": "이다해·세븐, 결혼 3년 만에 득녀 \"산모와 아이 모두 건강\"",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-01T09:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762535"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1895,
-  "matched": 870,
-  "avgLeadMin": 727,
+  "flagged": 1894,
+  "matched": 867,
+  "avgLeadMin": 725,
   "recent": [
    {
     "keyword": "북중 정상회담",
