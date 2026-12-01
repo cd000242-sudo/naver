@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T08:05:24.396Z",
+ "builtAt": "2026-12-01T08:15:27.823Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 88,
-   "recent20": 9,
-   "press": 78,
-   "firstArticleAt": "2026-12-01T06:44:00.000Z",
+   "articles90": 86,
+   "recent20": 7,
+   "press": 79,
+   "firstArticleAt": "2026-12-01T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731144?sid=101"
+     "title": "코스피, 4거래일 연속 '상승'…원엔 환율 19년 만에 '최저'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230611"
     },
     {
-     "title": "오늘도 1조 순매수한 외국인···코스피 5280선 마감",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644516"
+     "title": "[증시 오늘] 코스피 1.21% 상승",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612010022"
     },
     {
-     "title": "[마감시황] 외국인 강한 매수세 속 코스피·코스닥 엇갈린 흐름",
-     "press": "meconomynews.com",
-     "publishedAt": "2026-12-01T08:00:00.000Z",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204376"
+     "title": "코스피, 4거래일 연속 상승 마감···5284.58",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-01T08:08:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93919"
+    }
+   ]
+  },
+  {
+   "keyword": "크래프톤 AI 신사업 투자",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 79,
+   "recent20": 20,
+   "press": 78,
+   "firstArticleAt": "2026-12-01T06:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "크래프톤, AI 신사업 확장 위해 5270억원 투자...AIDC 자회사 설립",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-01T08:14:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120117100463740a47484cf8_23"
+    },
+    {
+     "title": "크래프톤, AI 사업 확장에 5천270억원 투자…데이터센터 자회사 설립",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134466"
+    },
+    {
+     "title": "크래프톤, AI에 5270억원 추가 베팅…자체 데이터센터도 구축",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-01T08:08:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66148"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 64,
-   "recent20": 15,
-   "press": 57,
-   "firstArticleAt": "2026-12-01T06:36:00.000Z",
+   "articles90": 67,
+   "recent20": 14,
+   "press": 61,
+   "firstArticleAt": "2026-12-01T06:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "다올투자증권 품는 유진투자증권…중소형 증권사 판도 흔든다",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-01T08:04:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120116341594831"
+     "title": "유진투자증권, 다올투자증권 품는다…지분 50% 3002억에 인수",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T08:14:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196693"
     },
     {
-     "title": "유진투자증권, 3002억원에 다올투자증권 지분 50% 인수 계약 체결…2년 ...",
-     "press": "ttlnews.com",
-     "publishedAt": "2026-12-01T08:04:00.000Z",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168308"
+     "title": "유진투자증권, 다올투자증권 3000억원 규모…합병 추진",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87392"
     },
     {
-     "title": "유진투자증권, 'IB 강자' 다올투자증권 인수...자기자본 2조 도약",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-01T08:04:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147763"
+     "title": "유진투자증권, 3002억원 다올투자증권 인수..합병 추진",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123149"
     }
    ]
   },
@@ -81,30 +113,30 @@
     "nate",
     "daum"
    ],
-   "articles90": 68,
-   "recent20": 10,
-   "press": 48,
-   "firstArticleAt": "2026-12-01T06:36:00.000Z",
+   "articles90": 69,
+   "recent20": 13,
+   "press": 51,
+   "firstArticleAt": "2026-12-01T06:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[김정은 방중] 中, 북미 정상회담 주선 가능성에 즉답 피해…\"한반도 평...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201163950798"
+     "title": "[속보]김정은, 베이징 도착…'첫 中국빈방문' 일정 돌입",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-01T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122639?sid=104"
     },
     {
-     "title": "'최고 대우' 받고 방중한 김정은...외교부 \"中과 긴밀히 소통\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655440"
+     "title": "몸값 극대화하는 김정은식 외교를 바라보는 착잡한 심정 [사설]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771725?sid=110"
     },
     {
-     "title": "김정은 베이징 도착…44년 만의 국빈 방문",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407259?sid=104"
+     "title": "[르포]\"김정은 위원장 왔습니까\" 묻자 말없이 웃었다…베이징 北대사관...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449137?sid=104"
     }
    ]
   },
@@ -113,30 +145,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 9,
-   "press": 42,
+   "articles90": 47,
+   "recent20": 6,
+   "press": 44,
    "firstArticleAt": "2026-12-01T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이억원 금융위원장 \"내년 AI 산업에 10조원 이상 지원\"…금융 규제도 전...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155395"
+    },
+    {
+     "title": "계좌이체부터 보험 가입까지…금융위, AI 에이전트 실증 추진",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-01T08:06:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304361"
+    },
+    {
      "title": "금융위, AI 산업에 매년 10兆 이상 지원…금융권 망분리 규제도 완화",
      "press": "weekly.hankooki.com",
      "publishedAt": "2026-12-01T07:58:00.000Z",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196684"
-    },
-    {
-     "title": "은행권 AI 활용 문턱 낮춘다…망분리 규제 해제 추진",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T07:56:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612011617189005cd0bfacc1c_1"
-    },
-    {
-     "title": "금융위, AI 산업 육성에 매년 '10조' 이상 지원",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-01T07:56:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248124"
     }
    ]
   },
@@ -145,30 +177,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 11,
-   "press": 36,
+   "articles90": 43,
+   "recent20": 12,
+   "press": 42,
    "firstArticleAt": "2026-12-01T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 11월 국내외 판매 동반 감소...글로벌 판매 5.9% 줄어",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889108"
+     "title": "현대차, 11월 33만1494대 판매...전년比 5.9% 감소",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-01T08:14:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273922"
     },
     {
-     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9% 감소",
-     "press": "ezyeconomy.com",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242386"
+     "title": "완성차 5사, 11월 66.6만대 판매…기아만 내수 성장",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-01T08:12:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889202"
     },
     {
-     "title": "현대차 11월 글로벌 판매 5.9%↓",
-     "press": "bigtanews.co.kr",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.bigtanews.co.kr/article/view/big202612010025"
+     "title": "또 엇갈린 11월 車판매…현대차 5.9% 줄고 기아 6% 늘고",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449141?sid=101"
     }
    ]
   },
@@ -177,30 +209,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 15,
-   "press": 32,
+   "articles90": 52,
+   "recent20": 11,
+   "press": 36,
    "firstArticleAt": "2026-12-01T07:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[위클리오늘] 울릉군, '희망2027 나눔캠페인' 출범식 개최 등",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-01T08:04:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804170"
+     "title": "인천 사랑의열매 '희망2027 나눔캠페인' 출범… 공항공사 18억·형지 10억...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042796"
     },
     {
-     "title": "경기도 '희망·나눔캠페인' 시작…327억원 모금 목표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014356904?sid=102"
+     "title": "충남도 희망·나눔으로 '사랑의 온도탑' 밝힌다.",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114868"
     },
     {
-     "title": "[함께가자 우리ESG] 계룡건설, 희망 나눔 캠페인에 2억 전달",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141460"
+     "title": "추미애 지사, 연말 나눔캠페인 잇달아 참석…소방 인건비 국비 지원 법...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-01T08:08:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769526"
     }
    ]
   },
@@ -209,30 +241,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 27,
+   "articles90": 34,
+   "recent20": 11,
+   "press": 34,
    "firstArticleAt": "2026-12-01T07:24:00.000Z",
    "exclusive": true,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "스테이씨·언차일드 소속사 하이업 엔터, SM 레이블 합류 발표",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-01T08:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003814959"
+     "title": "SM, 스테이씨 소속 하이업 인수… 멀티 레이블 전략 강화",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-01T08:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000968886"
     },
     {
-     "title": "SM, 스테이씨 소속사 하이업엔터 인수…멀티 레이블 전략 확대",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-01T07:58:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796110644531842007"
+     "title": "SM, 라도 이끄는 하이업엔터 인수…지분 74.6% 확보",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-01T08:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762526"
     },
     {
-     "title": "SM, 라도가 이끄는 하이업 인수…스테이씨·언차일드 품는다 [공식]",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T07:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544510"
+     "title": "SM, 스테이씨 속한 하이업엔터 인수…“레이블 체제 수립 ”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486263?sid=103"
     }
    ]
   },
@@ -241,13 +273,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T06:40:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771724?sid=110"
+    },
     {
      "title": "석유 최고가격제 손실보전 1.6조원… 업계 추산은 3.6조원",
      "press": "newscj.com",
@@ -259,12 +297,38 @@
      "press": "newsian.co.kr",
      "publishedAt": "2026-12-01T07:54:00.000Z",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102410"
+    }
+   ]
+  },
+  {
+   "keyword": "렉스턴 phev",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T06:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KGM, 11월 판매 24.1% 감소…'렉스턴 PHEV'로 반등 준비",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T08:10:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090154"
     },
     {
-     "title": "석유 최고가격제 손실보전액 1조 674억 확정… \"원가·적정마진 고려\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194142?sid=101"
+     "title": "순수 전기 141km·총 1191km 달린다…KGM, '렉스턴 PHEV' 외관·스펙 공개",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-01T08:08:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730187"
+    },
+    {
+     "title": "[포토] KGM, ‘렉스턴 PHEV’ 디자인 공개…전기로 최대 141km 주행",
+     "press": "cnet.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://www.cnet.co.kr/view/?no=20261201164407"
     }
    ]
   },
@@ -274,10 +338,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T06:38:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -307,7 +371,7 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-01T06:50:00.000Z",
    "exclusive": false,
@@ -339,7 +403,7 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-01T06:49:00.000Z",
    "exclusive": false,
@@ -370,10 +434,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T06:37:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -403,10 +467,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 11,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-01T06:36:00.000Z",
+   "firstArticleAt": "2026-12-01T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -417,25 +481,57 @@
      "link": "https://n.news.naver.com/mnews/article/123/0002395227?sid=100"
     },
     {
-     "title": "질문 받는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320697?sid=100"
-    },
-    {
      "title": "대구 찾은 이재명 대통령",
      "press": "news1.kr",
      "publishedAt": "2026-12-01T07:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009320696?sid=100"
+    },
+    {
+     "title": "질문 받는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009320697?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한화시스템",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T06:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한화시스템, 국방 AI 사업 수주…한국군 'AI 지휘통제' 시대 연다",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599108263522"
+    },
+    {
+     "title": "한화시스템, 한국군 지휘통제체계 지능화 이끈다…242억 국방 AI 사업 수...",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-01T07:26:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612011620414775fa6b69a559_18"
+    },
+    {
+     "title": "한화시스템, 국방 AI 사업 수주…차세대 군 지휘통제체계에 적용",
+     "press": "todayeconomic.com",
+     "publishedAt": "2026-12-01T07:06:00.000Z",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33063"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1880,
-  "matched": 866,
-  "avgLeadMin": 743,
+  "flagged": 1879,
+  "matched": 864,
+  "avgLeadMin": 745,
   "recent": [
    {
     "keyword": "검사",
