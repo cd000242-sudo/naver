@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T20:20:12.614Z",
+ "builtAt": "2026-12-01T20:30:15.935Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,41 +15,41 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 4,
+   "articles90": 12,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-01T18:58:00.000Z",
+   "firstArticleAt": "2026-12-01T19:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 또 젠슨 황 감싸기…\"그는 베이브 루스, 매우 진실한 성명\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T20:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418579?sid=104"
+     "title": "'젠슨황 호위무사' 엔비디아 법무총괄도 청문회 선다",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547061?sid=101"
+    },
+    {
+     "title": "트럼프 “‘불륜녀 中 첩자인지 몰랐다’ 젠슨 황 발언 매우 진실해보여...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T20:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020003"
     },
     {
      "title": "젠슨 황 \"중국 스파이라 생각 안 해\"...트럼프 또 엄호",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-01T20:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002440962?sid=104"
-    },
-    {
-     "title": "美 하원, 젠슨 황 청문회서 정보위 배제… 민주 “진실 규명 방해”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705128?sid=104"
     }
    ]
   },
   {
-   "keyword": "시진핑 김정은 북중관계 강화",
+   "keyword": "시진핑 김정은 북중 관계 강화",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
    "firstArticleAt": "2026-12-01T19:41:00.000Z",
    "exclusive": true,
    "capped": false,
@@ -61,16 +61,16 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003705105?sid=104"
     },
     {
+     "title": "북중 정상회담 “전략적 공조·국경 경협 확대”…국제사회 경계 속 밀...",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-01T19:59:00.000Z",
+     "link": "https://www.voakorea.com/a/north-korea-china-summit-wrapup/8230032.html"
+    },
+    {
      "title": "시진핑, 김정은 국빈 초청 '상호 장기집권 협력' 공식화",
      "press": "goodnews1.com",
      "publishedAt": "2026-12-01T19:56:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=466887"
-    },
-    {
-     "title": "김정은 \"북중관계는 제1전략사업\"...시진핑 \"확고한 지지\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T19:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440960?sid=104"
     }
    ]
   }
