@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T05:13:35.472Z",
+ "builtAt": "2026-12-01T05:23:39.012Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,148 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "삼성 이웃사랑기탁",
+   "keyword": "NH투자증권 해킹 정보 유출",
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T03:44:00.000Z",
+   "articles90": 43,
+   "recent20": 11,
+   "press": 42,
+   "firstArticleAt": "2026-12-01T03:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성, 이웃사랑 성금 500억원 기탁…23개 관계사, 임직원 참여",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834795?sid=101"
+     "title": "NH투자증권도 해킹당했다…고객·임직원 5102명 정보 유출",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-01T05:20:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306262"
     },
     {
-     "title": "삼성 23개 관계사·임직원, 연말 성금 500억원 전달",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-01T05:10:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730137"
+     "title": "NH투자증권도 해킹 사고…고객·임직원 등 5102명 정보 유출",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-01T05:20:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68755"
     },
     {
-     "title": "삼성전자 임직원도 마음 보탰다…삼성, 28년째 이어온 연말 나눔에 500억...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-01T05:09:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114340"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 45,
-   "recent20": 14,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T03:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[심층 인터뷰] 정성장 “김정은, 김정일도 못 받은 中 국빈 예우… 中 경...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T05:08:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000286"
-    },
-    {
-     "title": "[김정은 방중] \"트럼프 카드 놓지 않는 김정은\"…日 언론, 방중 셈법 분...",
+     "title": "거래소·금투협 이어 NH투자증권도 해킹 표적…고객 60명·임직원 등 504...",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-01T05:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201114708843"
-    },
-    {
-     "title": "베이징 경계 대폭 강화‥김정은 곧 도착 예상",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-01T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539220?sid=100"
+     "publishedAt": "2026-12-01T05:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201141228152"
     }
    ]
   },
   {
-   "keyword": "이임성 특검 공정 수사",
+   "keyword": "가능한 사랑 고담어워즈 2관왕",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T03:50:00.000Z",
+   "articles90": 19,
+   "recent20": 8,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이임성 \"특검 역할, 진상규명까지...공소취소는 조항 삭제\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440627?sid=102"
+     "title": "'가능한 사랑', 고담 어워즈 2관왕…이창동 감독 \"용기 있게 살아가는 ...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T05:22:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786236"
     },
     {
-     "title": "이임성 조작기소 특검 “진상 규명까지가 역할… 공정ㆍ중립 수사”",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-01T05:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011342126500463"
+     "title": "이창동 감독, 고담 어워즈 2관왕… \"네 명의 배우들 잊지 않겠다\" ('가능...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-01T05:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000494827"
     },
     {
-     "title": "이재명 '조작기소 특검'에 검사 출신 이임성 임명 : 검수완박·조희대 탄...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-01T05:00:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262548"
+     "title": "이창동 ‘가능한 사랑’, 美 고담 어워즈 2관왕…한국 영화 최초",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T05:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655306"
     }
    ]
   },
   {
-   "keyword": "빌보드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T04:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스트레이 키즈, K팝 최초 빌보드 연말 결산 ‘앨범 판매 아티스트’ 1위",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T05:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771516"
-    },
-    {
-     "title": "BTS, 올해 빌보드 최고 그룹 등극…전체 가수 중 18위",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888523?sid=103"
-    },
-    {
-     "title": "스트레이 키즈, 美 빌보드 톱 앨범 세일즈 아티스트 1위…K팝 가수 최초",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T05:08:00.000Z",
-     "link": "http://www.joynews24.com/view/2032418"
-    }
-   ]
-  },
-  {
-   "keyword": "김도영 올해의 선수 3관왕",
+   "keyword": "김도영, 올해의 선수!",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T03:50:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김도영은 선수들 사이에서도 ‘슈퍼스타’...선수협회 선정 ‘올해의 선...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T05:15:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/081/0003704927"
+    },
     {
      "title": "[야구] KIA 김도영, 선수들이 뽑은 올해의 선수",
      "press": "newscj.com",
@@ -161,76 +103,103 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-01T05:02:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/117/0004129508"
-    },
-    {
-     "title": "선수 동료들이 뽑았다, 올해 최고의 선수는 KIA 김도영…3루수·특별상까...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T04:53:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544446"
     }
    ]
   },
   {
-   "keyword": "김보규 별세 45세",
+   "keyword": "이임성 조작기소 특검 기자회견",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T03:53:00.000Z",
-   "exclusive": false,
+   "articles90": 36,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T04:01:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'MC캉캉' 김보규 별세…향년 45세",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T05:10:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000802"
+     "title": "조작기소 특검 “명경지수 자세 수사”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369245?sid=102"
     },
     {
-     "title": "'MC 캉캉' 김보규 사망…향년 45세",
-     "press": "ajunews.com",
+     "title": "'李대통령 친분' 선 그은 이임성 조작기소 특검 \"막중한 책임감\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-01T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143383?sid=102"
+    },
+    {
+     "title": "이임성 \"특검 역할, 진상규명까지...공소취소는 조항 삭제\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440627?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "빌보드",
+   "sources": [
+    "google"
+   ],
+   "articles90": 23,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T04:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "BTS, 올해 빌보드 최고 그룹 등극…전체 가수 중 18위",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888523?sid=103"
+    },
+    {
+     "title": "스트레이 키즈, K팝 최초 빌보드 연말 결산 ‘앨범 판매 아티스트’ 1위",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771516"
+    },
+    {
+     "title": "스트레이 키즈, 美 빌보드 톱 앨범 세일즈 아티스트 1위…K팝 가수 최초",
+     "press": "joynews24.com",
      "publishedAt": "2026-12-01T05:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201140622130"
-    },
-    {
-     "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473908?sid=103"
+     "link": "http://www.joynews24.com/view/2032418"
     }
    ]
   },
   {
    "keyword": "하는 오세훈 서울시장",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 15,
+   "recent20": 6,
+   "press": 13,
    "firstArticleAt": "2026-12-01T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "실거주 1주택 종부세 공제 14억원으로…오세훈 “1주택자 노후 사다리 ...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-01T05:12:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201020597175"
+     "title": "오세훈 \"실거주 집착 못 버린 정부…국민을 부동산 지옥으로 내몰아\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-01T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143382?sid=100"
     },
     {
-     "title": "오세훈 “이 대통령, 부동산 위기 초래해놓고 책임 전가”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304597?sid=102"
-    },
-    {
-     "title": "오세훈 \"전월세난 내년 더 심각해질 것…李정부는 대책 없어\"",
+     "title": "‘주거사다리 복원’…김은혜·오세훈, 수도권 부동산 해법 모색",
      "press": "newsis.com",
-     "publishedAt": "2026-12-01T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014356143?sid=102"
+     "publishedAt": "2026-12-01T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014356165?sid=102"
+    },
+    {
+     "title": "서울 전셋값 96주째 상승…오세훈이 내년 전월세 '수요 쓰나미' 우려한...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-01T05:15:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114341"
     }
    ]
   },
@@ -240,30 +209,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T04:18:00.000Z",
+   "articles90": 14,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자 임직원도 마음 보탰다…삼성, 28년째 이어온 연말 나눔에 500억...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-01T05:09:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114340"
+     "title": "삼성전자, AI 구독 문턱 낮춘다…사업장 허용·중도해지 부담 완화",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-01T05:20:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733537"
     },
     {
-     "title": "삼성전자, 중남미 스마트폰 시장 26% 급감에도 선방…점유율 41%로 확대",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-01T05:08:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567863"
+     "title": "삼성전자, 내년 메모리 공급난 지속…HBM 가격 150% 인상 전망",
+     "press": "mstoday.co.kr",
+     "publishedAt": "2026-12-01T05:14:00.000Z",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200655"
     },
     {
-     "title": "삼성전자 주요 노조, 사측에 임단협 공문 발송…협상 절차 돌입",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T04:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062141?sid=101"
+     "title": "삼성전자 임단협 시동…교섭대표노조는?",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-01T05:14:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002277"
     }
    ]
   },
@@ -272,10 +241,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T03:52:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T04:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -305,7 +274,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-01T03:55:00.000Z",
    "exclusive": false,
@@ -332,14 +301,46 @@
    ]
   },
   {
-   "keyword": "커버드콜 ETF, 원금손실 주의",
+   "keyword": "김보규, 45세 사망",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-01T03:46:00.000Z",
+   "firstArticleAt": "2026-12-01T04:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘SNL’ 사전 MC 김보규 지병으로 사망, 향년 45세‥SNS 마지막 게시물 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T05:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001192944"
+    },
+    {
+     "title": "'MC 캉캉' 김보규 사망…향년 45세",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201140622130"
+    },
+    {
+     "title": "코미디언 김보규, 지병으로 사망…향년 45세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T05:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006418237"
+    }
+   ]
+  },
+  {
+   "keyword": "커버드콜 ETF 원금손실 주의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -364,41 +365,41 @@
    ]
   },
   {
-   "keyword": "이창동 가능한 사랑 2관왕 달성",
+   "keyword": "jyp 엔터테인먼트 주가",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T04:06:00.000Z",
+   "firstArticleAt": "2026-12-01T04:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이창동 감독 '가능한 사랑', 美 고담어워즈 2관왕…오스카 레이스 청신...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T04:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557240"
+     "title": "\"JYP 주식 무조건 사라\"던 박진영…반토막 주가에 심경 고백",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T04:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360415?sid=102"
     },
     {
-     "title": "'가능한 사랑', 美 고담어워즈 2관왕…전도연 수상은 아쉽게 불발",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-01T04:14:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110161283438"
+     "title": "박진영, JYP 주가 하락에…“어마어마한 책임감, 많이 괴롭다”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730992?sid=101"
     },
     {
-     "title": "이창동 ‘가능한 사랑’ 美고담어워즈 국제장편영화상·각본상 2관왕",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836813?sid=103"
+     "title": "JYP 주가 9만원→4만원대…박진영 “뭔가 잘못되면 많이 괴롭다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771481?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1892,
+  "flagged": 1898,
   "matched": 873,
   "avgLeadMin": 780,
   "recent": [
