@@ -70,9 +70,7 @@ export async function runIssueEndgameCollect(
     appendLogFn: (msg: string) => void,
     opts?: { onlyEmptyHeadings?: boolean },
 ): Promise<number> {
-    // [2026-11-03] Default = news / official photos only (same scope as 관련 사진 찾기); the checkbox widens it.
-    const issueCollectWide = (document.getElementById('issue-collect-wide-checkbox') as HTMLInputElement | null)?.checked
-        ?? (localStorage.getItem('issueCollectWide') === 'true');
+    // [2026-12-01] One way, no switch: news / official photos first, then only the still-empty headings are searched wider (main side).
     const consent = await ensureIssueCopyrightConsent();
     if (!consent) {
         appendLogFn('⛔ 저작권 동의가 없어 이슈 수집을 중단했습니다.');
@@ -128,7 +126,7 @@ export async function runIssueEndgameCollect(
     try {
         progressModal?.show?.('🏆 이슈 끝판왕 이미지 수집', {
             icon: '🏆',
-            initialLog: `${headingTitles.length}개 소제목 · ${issueCollectWide ? '9개 소스 추적' : '뉴스·웹 사진 위주'} 수집을 시작합니다. (1~3분)`,
+            initialLog: `${headingTitles.length}개 소제목 · 뉴스·공식 사진부터 찾고, 빈 칸만 넓혀 찾습니다. (1~3분)`,
         });
         progressModal?.update?.(2, '🚀 수집 파이프라인 시동 중...');
         unsubscribeProgress = (window as any).api?.onIssueCollectProgress?.((info: any) => {
@@ -150,7 +148,6 @@ export async function runIssueEndgameCollect(
             intro: introText,
             articleBody,
             paidVisionCheck: visionChoice.paid,
-            breadth: issueCollectWide ? 'wide' : 'news',
         };
         result = await (window as any).api.collectIssueImages(issueCollectPayload);
         // [2026-11-15] The photo-check engine could not run (limit / login): ask how to go on, then collect again from the start.
@@ -199,6 +196,9 @@ export async function runIssueEndgameCollect(
         const wmSkipped = Number(stats.watermarkRejected) || 0;
         appendLogFn(`⚠️ 고른 AI 엔진으로 이미지 검사를 할 수 없어 캡션 텍스트로 관련성을 판정했습니다(무료) — 워터마크·로고는 무료 픽셀 검사로 걸렀지만(의심 ${wmSkipped}장 제외) 옅은 워터마크는 놓칠 수 있고 구도는 미검사입니다.`);
     }
+
+    // Only a run that widened sends these lines (the notice and what it filled, or why it stopped); otherwise nothing is added.
+    for (const line of Array.isArray(result.widen?.lines) ? result.widen.lines : []) appendLogFn(String(line));
 
     const ImageManager = (window as any).ImageManager;
     const postTitle = String(

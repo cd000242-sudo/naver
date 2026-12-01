@@ -8,8 +8,11 @@
  */
 export const COLLECT_PHOTOS_ENGINE = 'collect-photos';
 export const COLLECT_PHOTOS_ENGINE_LABEL = '관련 사진 찾기 (뉴스·웹 사진 · 무료)';
-/** 2 = notice widened to news, official and other public web photos (blog, cafe, community, SNS, shop excluded). */
-export const IMAGE_COLLECT_CONSENT_VERSION = 2;
+/**
+ * 2 = notice widened to news, official and other public web photos (blog, cafe, community, SNS, shop excluded).
+ * 3 = the image tab's AI auto-collect also searches blog, cafe, community and SNS photos for headings still empty.
+ */
+export const IMAGE_COLLECT_CONSENT_VERSION = 3;
 
 export interface ImageCollectConsent {
   readonly version: number;

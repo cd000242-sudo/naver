@@ -213,7 +213,7 @@ describe('확정 — 이미지 탭 저장 경로를 탄다', () => {
   });
 
   it('이미 동의 기록이 있으면 모달 없이 바로 저장된다', async () => {
-    config.imageCollectConsent = { version: 2, agreedAt: '2026-11-15T00:00:00.000Z' };
+    config.imageCollectConsent = { version: 3, agreedAt: '2026-12-01T00:00:00.000Z' };
     const done = showStartupEngineGate('gemini-3.6-flash');
     pickImage('collect-photos');
     confirmBtn().click();

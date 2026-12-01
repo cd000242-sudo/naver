@@ -185,7 +185,7 @@ export async function collectIssueImages(
     try { options.onProgress?.({ percent: Math.min(100, Math.round(percent)), message }); } catch { /* UI only */ }
   };
 
-  const plan = await runPlanStage(payload, options, emit);
+  const plan = options.plan ?? await runPlanStage(payload, options, emit);
   // One scene source per run: its capture budget (12 shots, 3 minutes) covers the whole post.
   const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: createYoutubeSceneSource({ mainSubject: plan.mainSubject,
     programName: plan.programName, signal: options.signal, notify: options.log }), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
@@ -205,7 +205,7 @@ export async function collectIssueImages(
   let visionUsedAny = false;
   const globallyUsed = new Set<string>();
   const visionBudget = createVisionBudget(120);
-  const phashRegistry = createPhashRegistry();
+  const phashRegistry = options.phashRegistry ?? createPhashRegistry();
 
   // Headings run sequentially — human-paced against public endpoints, and
   // browser tiers launch real Chromium instances (parallel would stack them).

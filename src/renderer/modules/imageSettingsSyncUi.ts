@@ -91,16 +91,6 @@ export function imgSyncPaintRatios(): void {
   }
 }
 
-const IMG_SYNC_WIDE_BOX_ID = 'issue-collect-wide-checkbox';
-const IMG_SYNC_WIDE_KEY = 'issueCollectWide';
-
-/** 'AI 자동 수집' breadth checkbox: remembered across restarts, off (news / official only) by default. */
-export function imgSyncPaintWideCollect(): void {
-  const store = imgSyncStorage();
-  const box = typeof document === 'undefined' ? null : document.getElementById(IMG_SYNC_WIDE_BOX_ID) as HTMLInputElement | null;
-  if (store && box) box.checked = store.getItem(IMG_SYNC_WIDE_KEY) === 'true';
-}
-
 function imgSyncRefreshSummary(): void {
   try { (window as any).refreshFullAutoImageSummary?.(); } catch { /* the summary line is optional */ }
 }
@@ -110,7 +100,6 @@ export function imgSyncRefreshImageTab(): void {
   imgSyncPaintEngine();
   imgSyncPaintOpenAI();
   imgSyncPaintThumbnailChecks();
-  imgSyncPaintWideCollect();
   imgSyncRefreshSummary();
 }
 
@@ -129,7 +118,6 @@ export function imgSyncInstallListeners(): void {
   document.addEventListener('change', (event) => {
     const box = event.target as HTMLInputElement | null;
     const store = imgSyncStorage();
-    if (box && store && box.id === IMG_SYNC_WIDE_BOX_ID) { store.setItem(IMG_SYNC_WIDE_KEY, String(box.checked)); return; }
     if (!box || !store || box.tagName !== 'INPUT' || !IMG_SYNC_THUMBNAIL_CHECKBOX_IDS.includes(box.id)) return;
     imgSyncWriteThumbnailText(store, box.checked, `checkbox:${box.id}`);
   });

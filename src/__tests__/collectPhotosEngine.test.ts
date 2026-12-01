@@ -46,11 +46,12 @@ describe('관련 사진 찾기 - 엔진 등록과 동의 계약', () => {
     expect(isImageCollectConsentValid(good)).toBe(true);
   });
 
-  it('수집 범위가 넓어져 안내 버전이 2다: 버전 1 동의는 무효, 버전 2는 유효', () => {
-    expect(IMAGE_COLLECT_CONSENT_VERSION).toBe(2);
+  it('수집 범위가 넓어져 안내 버전이 3이다: 버전 1·2 동의는 무효, 버전 3은 유효', () => {
+    expect(IMAGE_COLLECT_CONSENT_VERSION).toBe(3);
     expect(isImageCollectConsentValid({ version: 1, agreedAt: '2026-11-03T00:00:00Z' })).toBe(false);
-    expect(isImageCollectConsentValid({ version: 2, agreedAt: '2026-11-15T00:00:00Z' })).toBe(true);
-    expect(good.version).toBe(2);
+    expect(isImageCollectConsentValid({ version: 2, agreedAt: '2026-11-15T00:00:00Z' })).toBe(false);
+    expect(isImageCollectConsentValid({ version: 3, agreedAt: '2026-12-01T00:00:00Z' })).toBe(true);
+    expect(good.version).toBe(3);
   });
 
   it('실사진은 AI 생성으로 판정되지 않는다 (엔진 값도 AI 허용 목록에 없다)', () => {

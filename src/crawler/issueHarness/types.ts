@@ -147,6 +147,10 @@ export interface IssueHarnessOptions {
   instagramPhotoCapture?: boolean;
   /** Stops the scene captures between moments when the run is cancelled. */
   signal?: AbortSignal;
+  /** [2026-12-01] A search plan made earlier (the second, widened run reuses the first run's plan instead of asking the model again). */
+  plan?: IssueQueryPlan;
+  /** [2026-12-01] Post-wide list of placed photos, shared across runs so a widened run cannot place the same photo twice. */
+  phashRegistry?: import('./funnel.js').PhashRegistry;
 }
 
 export interface IssueHarnessStats {

@@ -8,34 +8,48 @@ import { COLLECT_PHOTOS_SCOPE, COLLECT_PHOTOS_SOURCES } from '../main/services/c
 const read = (rel: string) => readFileSync(resolve(__dirname, '..', rel), 'utf8');
 const payload = { title: '제목', headings: [{ title: '소제목' }] };
 
-describe('이미지 탭 AI 자동 수집 범위', () => {
-  it('breadth 를 안 주면 news, wide 일 때만 wide', () => {
-    const plain = validateIssueCollectPayload(payload);
+// [2026-12-01] 사장님 "체크박스로 나눠서 넓게 좁게 하지 말고 통일시켜 줘" — the "넓게 찾기" switch is gone. One way: the narrow
+// scope first, then only the headings still empty are searched again with every source (issueCollectWiden.test.ts).
+describe('이미지 탭 AI 자동 수집 범위 — 하나로 통일', () => {
+  it('payload 에 breadth 가 더 이상 없다 — 옛 화면이 wide 를 보내도 읽지 않는다', () => {
     const wide = validateIssueCollectPayload({ ...payload, breadth: 'wide' });
-    const junk = validateIssueCollectPayload({ ...payload, breadth: 'everything' });
-    expect(plain.ok && plain.value.breadth).toBe('news');
-    expect(wide.ok && wide.value.breadth).toBe('wide');
-    expect(junk.ok && junk.value.breadth).toBe('news');
+    expect(wide.ok).toBe(true);
+    expect(wide.ok && 'breadth' in wide.value).toBe(false);
   });
 
-  it('news 범위는 관련 사진 찾기와 같은 상수(네이버·다음·뉴스 og, 공식·뉴스·통신사·방송사만)를 쓴다', () => {
+  it('먼저 찾는 범위는 관련 사진 찾기와 같은 상수(네이버·다음·뉴스 og, 공식·뉴스·통신사·방송사만)다', () => {
     expect(COLLECT_PHOTOS_SCOPE.allowedSources).toBe(COLLECT_PHOTOS_SOURCES);
     expect([...COLLECT_PHOTOS_SOURCES].sort()).toEqual(['daum', 'instagram', 'naver', 'naver-date', 'news-og', 'youtube-scene']);
     expect(typeof COLLECT_PHOTOS_SCOPE.candidateFilter).toBe('function');
     const handler = read('main/ipc/issueCollectHandlers.ts');
-    expect(handler).toContain("v.value.breadth === 'wide'");
-    expect(handler).toContain('scope: wide ? undefined : COLLECT_PHOTOS_SCOPE');
+    expect(handler).toContain('collectWithAutoWiden(v.value');
+    expect(handler).toContain('scope: COLLECT_PHOTOS_SCOPE');
+    expect(handler).not.toMatch(/breadth|const wide\b/);
   });
 
-  it('렌더러: 넓게 찾기 체크 시 wide, 기본은 news, 동의는 config 에도 기록', () => {
+  it('렌더러: 체크 칸·저장값을 읽지 않고 breadth 도 보내지 않으며, 넓힌 줄은 로그에 옮기고 출처 줄은 그대로 쓴다', () => {
     const mode = read('renderer/modules/issueCollectMode.ts');
-    expect(mode).toContain("breadth: issueCollectWide ? 'wide' : 'news'");
-    expect(mode).toContain("localStorage.getItem('issueCollectWide') === 'true'");
+    expect(mode).not.toMatch(/issue-collect-wide-checkbox|issueCollectWide|breadth/);
+    expect(mode).toContain('result.widen.lines');
     expect(mode).toContain('result.sources?.[placedUrl]');
     expect(read('renderer/modules/issueCollectConsent.ts')).toContain('imageCollectConsent: { version: ISSUE_CONSENT_CONFIG_MIN_VERSION');
+  });
+
+  it('화면: 넓게 찾기 칸이 없고 다른 칸(실시간 정보)은 그대로이며, 설정 동기화 코드도 그 칸을 더 다루지 않는다', () => {
     const html = readFileSync(resolve(__dirname, '../../public/index.html'), 'utf8');
-    expect(html).toContain('id="issue-collect-wide-checkbox"');
-    expect(html).not.toMatch(/id="issue-collect-wide-checkbox"[^>]*checked/);
+    expect(html).not.toContain('issue-collect-wide-checkbox');
+    expect(html).not.toContain('넓게 찾기');
+    expect(html).toContain('id="image-realtime-crawl"');
+    expect(html).toContain('AI 자동 수집 및 저장하기');
+    const sync = read('renderer/modules/imageSettingsSyncUi.ts');
+    expect(sync).not.toMatch(/issue-collect-wide-checkbox|issueCollectWide|WideCollect/);
+  });
+
+  it('preload 타입: breadth 는 빠지고 넓힌 결과(widen)가 생겼다', () => {
+    const pre = read('preload.ts');
+    const line = pre.split('\n').find((l) => l.includes('collectIssueImages: (payload')) ?? '';
+    expect(line).not.toContain('breadth');
+    expect(line).toContain('widen?: { emptyCount: number; filledCount: number; lines: string[] }');
   });
 });
 

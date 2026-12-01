@@ -17,6 +17,7 @@ import { resolveIssueTextGenerator, type IssuePlanCaller } from '../../crawler/i
 import { resolveSelectedEngineRoute } from './paraphraseAnalysisHandlers.js';
 import { COLLECT_PHOTOS_SCOPE } from '../services/collectPhotosEngine.js';
 import { buildIssueCollectSources } from '../services/issueCollectSources.js';
+import { collectWithAutoWiden } from '../services/issueCollectWiden.js';
 
 /**
  * The search-plan text engine and the image check the collector uses — both on the engine the owner chose.
@@ -111,11 +112,13 @@ export function registerIssueCollectHandlers(): void {
 
       console.log(`[Main] 🏆 issue:collectImages 시작: "${v.value.title}" (${v.value.headings.length}개 소제목)`);
       const { collectIssueImages } = await import('../../crawler/issueHarness/harness.js');
-      // [2026-11-03] Default = the 관련 사진 찾기 scope (news / official / press hosts); 'wide' keeps all nine sources.
-      const wide = v.value.breadth === 'wide';
-      console.log(`[Main] issue:collectImages — 범위: ${wide ? '넓게(전체 소스)' : '뉴스·웹 사진'}`);
-      const result = await collectIssueImages(v.value, {
-        scope: wide ? undefined : COLLECT_PHOTOS_SCOPE,
+      const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
+      const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
+      // [2026-12-01] One way: the 관련 사진 찾기 scope (news / official / press hosts) first, then only the headings
+      //   still empty are searched again with every source (collectWithAutoWiden). No "넓게 찾기" switch any more.
+      console.log('[Main] issue:collectImages — 범위: 뉴스·공식 사진 먼저, 빈 소제목만 전체 소스로 넓혀 찾기');
+      const result = await collectWithAutoWiden(v.value, {
+        scope: COLLECT_PHOTOS_SCOPE,
         planCaller,
         planEngineLabel,
         visionRoute,
@@ -125,7 +128,7 @@ export function registerIssueCollectHandlers(): void {
         onProgress: (info) => {
           try { _event.sender.send('issue:collectProgress', info); } catch { /* window may be gone */ }
         },
-      });
+      }, { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry });
 
       console.log(
         `[Main] ✅ issue:collectImages 완료: 후보 ${result.stats.totalCandidates} → 필터 ${result.stats.afterFilter}, 소스별 ${JSON.stringify(result.stats.perSource)}`,

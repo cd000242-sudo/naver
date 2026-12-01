@@ -59,8 +59,6 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
   articleBody?: string;
   /** [2026-09-17] 유료 AI 이미지 검사를 이번 수집에서 켰는가. 기본 false = 무료 캡션 판정. */
   paidVisionCheck?: boolean;
-  /** [2026-11-03] 'news' (default) = same scope as the 관련 사진 찾기 engine; 'wide' = every source as before. */
-  breadth?: 'news' | 'wide';
   /** [2026-11-15] How the photos are checked on a re-run the owner chose; 'selected' (default) follows the text engine. */
   photoCheckMode: PhotoCheckMode;
 }> {
@@ -105,7 +103,6 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
       intro: (p.intro as string | undefined) ?? undefined,
       articleBody: (p.articleBody as string | undefined) ?? undefined,
       paidVisionCheck: p.paidVisionCheck === true,
-      breadth: p.breadth === 'wide' ? 'wide' : 'news',
       photoCheckMode: normalizePhotoCheckMode(p.photoCheckMode),
     },
   };
