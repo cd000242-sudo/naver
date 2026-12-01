@@ -1377,6 +1377,22 @@ contextBridge.exposeInMainWorld('api', {
     ipcRenderer.invoke('genspark:check-login'),
   openGensparkLogin: (): Promise<{ loggedIn: boolean; message: string; phase: string; ready: boolean; code?: string }> =>
     ipcRenderer.invoke('genspark:open-login'),
+  // [2026-12-01] 인스타그램 세션 — 상태(읽기만) · 확인(숨긴 창) · 로그인 창 · 로그아웃(그 사이트 쿠키·저장소만)
+  instagramStatus: (): Promise<{ state: string; checkedAt?: number; expiresAt?: number; busy: boolean }> =>
+    ipcRenderer.invoke('instagram:status'),
+  instagramCheck: (): Promise<{ state: string; message: string; checkedAt?: number; expiresAt?: number; code?: string }> =>
+    ipcRenderer.invoke('instagram:check'),
+  instagramOpenLogin: (): Promise<{ state: string; message: string; checkedAt?: number; expiresAt?: number; code?: string }> =>
+    ipcRenderer.invoke('instagram:open-login'),
+  instagramLogout: (): Promise<{ success: boolean; message: string }> =>
+    ipcRenderer.invoke('instagram:logout'),
+  // [2026-12-01] 로그인 연결 [로그아웃] — 그 엔진 전용 프로필의 그 사이트 쿠키·저장소만 지움
+  dropshotLogout: (): Promise<{ success: boolean; message: string; code?: string }> =>
+    ipcRenderer.invoke('dropshot:logout'),
+  gensparkLogout: (): Promise<{ success: boolean; message: string; code?: string }> =>
+    ipcRenderer.invoke('genspark:logout'),
+  flowLogout: (): Promise<{ success: boolean; message: string; code?: string }> =>
+    ipcRenderer.invoke('flow:logout'),
   // ✅ [v1.4.80] Flow 연결 테스트 (Nano Banana Pro)
   testFlowConnection: (): Promise<{ ok: boolean; message: string; userInfo?: { email?: string; name?: string } }> =>
     ipcRenderer.invoke('flow:testConnection'),

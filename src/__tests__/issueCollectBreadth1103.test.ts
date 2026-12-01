@@ -20,7 +20,7 @@ describe('이미지 탭 AI 자동 수집 범위', () => {
 
   it('news 범위는 관련 사진 찾기와 같은 상수(네이버·다음·뉴스 og, 공식·뉴스·통신사·방송사만)를 쓴다', () => {
     expect(COLLECT_PHOTOS_SCOPE.allowedSources).toBe(COLLECT_PHOTOS_SOURCES);
-    expect([...COLLECT_PHOTOS_SOURCES].sort()).toEqual(['daum', 'naver', 'naver-date', 'news-og', 'youtube-scene']);
+    expect([...COLLECT_PHOTOS_SOURCES].sort()).toEqual(['daum', 'instagram', 'naver', 'naver-date', 'news-og', 'youtube-scene']);
     expect(typeof COLLECT_PHOTOS_SCOPE.candidateFilter).toBe('function');
     const handler = read('main/ipc/issueCollectHandlers.ts');
     expect(handler).toContain("v.value.breadth === 'wide'");

@@ -4,6 +4,7 @@ import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visio
 import { isPhotoCheckMode, type PhotoCheckMode } from '../../crawler/issueHarness/photoCheckMode.js';
 import { COLLECT_CONSENT_REQUIRED_MESSAGE, COLLECT_PHOTOS_ENGINE, isImageCollectConsentValid } from '../../runtime/collectPhotosPolicy.js';
 import { dailyImageSourceTier } from './dailyImageSourcePolicy.js';
+import { isInstagramCandidate } from '../../crawler/issueHarness/instagramPhotoFiles.js';
 import { collectDailyImages, createDailyCollectDeps, type DailyCollectDeps, type DailyCollectInput, type DailyCollectedImage } from './dailyImageCollect.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
@@ -14,11 +15,13 @@ import { createSiteNameResolver } from './collectPhotosSiteName.js';
  * suitable photo stays empty — no other engine is asked (no silent fallback) — and the log says how many were left.
  * News, official and other public web pages count; blog, cafe, community, SNS and shop pages and overseas image search do not.
  * [2026-11-29] Scenes captured from broadcasters' own YouTube clips (youtube-scene) count as official.
+ * [2026-12-01] So do photos of the person's own verified Instagram account (instagram).
  */
-export const COLLECT_PHOTOS_SOURCES: readonly string[] = ['youtube-scene', 'naver', 'naver-date', 'news-og', 'daum'];
+export const COLLECT_PHOTOS_SOURCES: readonly string[] = ['youtube-scene', 'instagram', 'naver', 'naver-date', 'news-og', 'daum'];
 
 /** Tier 0 (official), 1 (news) and 2 (unknown / image server) pass; only tier 3 (blog, cafe, community, SNS, shop) is refused. */
 export function isCollectablePhoto(candidate: IssueCandidateImage): boolean {
+  if (isInstagramCandidate(candidate)) return true;
   return dailyImageSourceTier(candidate.pageUrl || candidate.url) <= 2;
 }
 

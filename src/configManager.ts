@@ -262,6 +262,8 @@ export interface AppConfig {
   imageCollectConsent?: { version: number; agreedAt: string };
   // [2026-11-29] Capture scenes of broadcasters' own YouTube clips as real photos (youtube-scene). On unless set to false.
   youtubeSceneCapture?: boolean;
+  // [2026-12-01] Photos from the people's own Instagram posts (saved sub-account session). On unless set to false.
+  instagramPhotoCapture?: boolean;
   // ✅ USD→KRW 환율 (이미지 비용 원화 표시용, 기본 1400)
   usdToKrwRate?: number;
   // 이미지 설정 프리셋
@@ -532,7 +534,7 @@ export async function loadConfig(): Promise<AppConfig> {
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
           'customImageSavePath',
           'openaiImageModel', 'openaiImageQuality', 'usdToKrwRate',
-          'gensparkImageModel', 'imageCollectConsent', 'youtubeSceneCapture',
+          'gensparkImageModel', 'imageCollectConsent', 'youtubeSceneCapture', 'instagramPhotoCapture',
         ];
         let mergedCount = 0;
         /*
@@ -1008,6 +1010,7 @@ async function _saveConfigImpl(update: AppConfig): Promise<AppConfig> {
         'gensparkImageModel', // [2026-10-10] 부분 저장 시 젠스파크 모델 선택 보존
         'imageCollectConsent', // [2026-11-03] 관련 사진 찾기 저작권 동의 — 부분 저장으로 사라지면 무인 발행이 멈춘다
         'youtubeSceneCapture', // [2026-11-29] 방송 장면 캡처 끄기 — 부분 저장으로 사라지면 다시 켜진다
+        'instagramPhotoCapture', // [2026-12-01] 인스타그램 사진 끄기 — 부분 저장으로 사라지면 다시 켜진다
         'userDisplayName', 'userEmail',
         // ✅ [v2.10.58] 비용 절감 토글 4종 보존
         'costSaverMode', 'useCompressedPrompt', 'useCrawlSummary', 'subWorkProvider',

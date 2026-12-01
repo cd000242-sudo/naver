@@ -45,6 +45,7 @@ export function registerPlacedPhotos(registry: PhashRegistry, placed: readonly F
 /** Higher = more likely to be a clean original photo for issue content. */
 const SOURCE_WEIGHT: Record<string, number> = {
   'youtube-scene': 4, // official broadcast scene captured by us (2026-11-29 사장님: 캡처가 먼저)
+  instagram: 3.5, // the person's own verified Instagram account (2026-12-01)
   'news-og': 3,
   naver: 3,
   'naver-date': 3,

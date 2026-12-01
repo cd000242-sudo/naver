@@ -10,6 +10,7 @@ import {
 } from '../../security/secretValueUtils.js';
 import { GEMINI_TEXT_MODELS, normalizeGeminiTextModelId } from '../../runtime/modelRegistry.js';
 import { setupSettingsAgentOverview, refreshSettingsAgentUsage } from './settingsAgentOverview.js';
+import { setupSettingsLoginHub, refreshSettingsLoginHub } from './settingsLoginHub.js';
 import {
     resolvePersistedTextModelConfig,
     resolveTextModelSelection,
@@ -203,6 +204,9 @@ function configureBrowserPreviewSaveButton(saveBtn: HTMLElement | null): void {
 
 export function openSettingsModal(): void {
     setupSettingsAgentOverview();
+    // [2026-12-01] "로그인 연결" section right under the agent card. Opening only reads (no browser starts).
+    setupSettingsLoginHub();
+    void refreshSettingsLoginHub();
     document.querySelectorAll<HTMLDetailsElement>('details[data-settings-api-keys]').forEach((section) => { section.open = false; });
     void refreshSettingsAgentUsage();
     const els = getElements();
@@ -498,6 +502,7 @@ let _settingsModalInitialized = false; // ✅ [2026-02-08] 이중 초기화 방�
 
 export function initSettingsModal(): void {
     setupSettingsAgentOverview();
+    setupSettingsLoginHub();
     // ✅ [2026-02-08 FIX] 이중 초기화 방지 — 이벤트 리스너 중복 등록으로 인한 UI 깜빡거림 수정
     if (_settingsModalInitialized) {
         console.log('[SettingsModal] ⚠️ 이미 초기화됨 — 중복 호출 무시');

@@ -269,6 +269,9 @@ try {
     // [2026-11-24] 계정 목록 — settingsAgentOverview 가 import 하므로 먼저 로드. settingsAgentAcct 접두사로 유일.
     'settingsAgentAccounts.js',
     'settingsAgentOverview.js',
+    // [2026-12-01] "로그인 연결" section - imported by settingsModal, so loaded before it (View first). Prefix loginHub* keeps names unique.
+    'settingsLoginHubView.js',
+    'settingsLoginHub.js',
     'settingsModal.js',
   ];
   let utilsSource = '';

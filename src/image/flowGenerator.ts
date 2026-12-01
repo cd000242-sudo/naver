@@ -246,6 +246,11 @@ function getFlowProfileDir(): string {
     }
 }
 
+// [2026-12-01] 로그인 연결 [로그아웃] — Flow profile folder and its open browser (cookies are cleared there, not on disk).
+export function getFlowLogoutTarget(): { profileDir: string; context: BrowserContext | null } {
+    return { profileDir: getFlowProfileDir(), context: cachedContext || ownedFlowContexts[0] || null };
+}
+
 // ─── 공개 플래그 ─────────────────────────────────────────
 export function setFlowEnabled(enabled: boolean): void {
     _enabled = enabled;

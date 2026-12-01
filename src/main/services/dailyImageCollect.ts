@@ -69,7 +69,7 @@ export function createDailyCollectDeps(context: {
       const { planCaller, planEngineLabel, visionRoute } = resolveIssueCollectRoutes(config, false, context.photoCheckMode);
       if (context.photoCheckMode === 'caption') context.log?.('🆓 무료 판정(사진 설명 글 기준)으로 진행합니다 — 워터마크·구도는 확인하지 못해 정확도가 낮습니다.');
       return collectIssueImages(payload, { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}),
-        youtubeSceneCapture: config.youtubeSceneCapture !== false, signal: context.signal });
+        youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal });
     },
     async fetch(candidate) {
       const { fetchAndValidateCandidate } = await import('../../crawler/issueHarness/candidateFetcher.js');

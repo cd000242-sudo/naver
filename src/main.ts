@@ -4893,6 +4893,9 @@ registerImageSearchNaverHandlers();
 // [이슈 끝판왕 수집] issue:collectImages — 본문분석 쿼리팬아웃 + 다소스 하네스 (격리 모듈)
 import { registerIssueCollectHandlers } from './main/ipc/issueCollectHandlers.js';
 registerIssueCollectHandlers();
+// [2026-12-01] 로그인 연결 — 인스타그램 세션 · 드롭샷/젠스파크/Flow 로그아웃
+import { registerLoginHubHandlers } from './main/ipc/loginHubHandlers.js';
+registerLoginHubHandlers();
 // [공식문서 캡처] doc:captureOfficial — 경제·지원금 글 공식 페이지 캡처 (옵트인, 격리 모듈)
 import { registerDocCaptureHandlers } from './main/ipc/docCaptureHandlers.js';
 registerDocCaptureHandlers();

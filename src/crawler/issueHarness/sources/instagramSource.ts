@@ -1,0 +1,165 @@
+// src/crawler/issueHarness/sources/instagramSource.ts
+// "instagram" photo source (2026-11-29 사장님: 인스타 사진은 부계정 로그인 세션으로). For the article's people (up to two):
+// find the person's own verified account → read the newest posts once → per heading, the post whose text matches →
+// original-size picture saved as a local file → candidate with the post address and "사진 : 이름 인스타그램".
+// Without a usable session (never logged in, expired, identity check) it stays quiet: one progress line, the state is
+// recorded for the "로그인 연결" section, and publishing goes on. It never opens a visible window.
+// One source object lives for one collection run: the budget (90 s, profile once and at most 3 posts per person) covers the post.
+
+import * as fs from 'node:fs';
+import { getInstagramProfileDir } from '../../../social/instagram/instagramBrowser.js';
+import { INSTAGRAM_SOURCE, instagramPostUrl, pruneOldInstagramPhotos, saveInstagramPhoto } from '../instagramPhotoFiles.js';
+import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
+import type { InstagramPhotoBrowser } from '../../../social/instagram/instagramPageReader.js';
+import type { InstagramSessionRecord } from '../../../social/instagram/instagramSessionStore.js';
+import {
+  instagramCredit, parseInstagramPostLinks, pickInstagramAccount, pickInstagramPost, type InstagramAccount, type InstagramPostLink,
+} from '../../../social/instagram/instagramPick.js';
+
+const LOG = '[IssueSource:instagram]';
+export const INSTAGRAM_SKIP_LINE = '📷 인스타그램 사진을 건너뜁니다 — 로그인이 필요합니다(환경 설정 > 로그인 연결)';
+const DEFAULT_MAX_MS = 90_000;
+const POSTS_PER_PERSON = 3;
+const MAX_PEOPLE = 2;
+
+export interface InstagramSourceDeps {
+  readRecord(): Promise<InstagramSessionRecord | null>;
+  writeRecord(record: InstagramSessionRecord): Promise<void>;
+  profileExists(): boolean;
+  openBrowser(): Promise<InstagramPhotoBrowser>;
+  /** Stores a picture and returns its address. */
+  save(buffer: Buffer, code: string): Promise<string>;
+  /** Diagnostic log (app log file), not the owner's progress log. */
+  log(message: string): void;
+  now(): number;
+}
+
+export interface InstagramSourceOptions {
+  persons: readonly string[];
+  signal?: AbortSignal;
+  /** One short line for the owner's progress log. */
+  notify?: (message: string) => void;
+  maxMs?: number;
+  deps?: Partial<InstagramSourceDeps>;
+}
+
+interface PersonFeed { name: string; account: InstagramAccount; posts: InstagramPostLink[]; fetched: number }
+
+function defaultDeps(): InstagramSourceDeps {
+  return {
+    async readRecord() { return (await import('../../../social/instagram/instagramSessionStore.js')).readInstagramSessionRecord(); },
+    async writeRecord(record) { await (await import('../../../social/instagram/instagramSessionStore.js')).writeInstagramSessionRecord(record); },
+    profileExists: () => fs.existsSync(getInstagramProfileDir()),
+    async openBrowser() { return (await import('../../../social/instagram/instagramPageReader.js')).openInstagramPhotoBrowser(); },
+    async save(buffer, code) {
+      const { default: sharp } = await import('sharp');
+      const jpeg = await sharp(buffer).rotate().jpeg({ quality: 92 }).toBuffer();
+      return saveInstagramPhoto(jpeg, code);
+    },
+    log: (message) => {
+      void import('../../../main/utils/logger.js').then(({ Logger }) => Logger.info(message), () => undefined);
+    },
+    now: () => Date.now(),
+  };
+}
+
+export function createInstagramSource(options: InstagramSourceOptions): IssueSourceAdapter {
+  const deps: InstagramSourceDeps = { ...defaultDeps(), ...(options.deps || {}) };
+  const maxMs = options.maxMs ?? DEFAULT_MAX_MS;
+  const persons = options.persons.slice(0, MAX_PEOPLE);
+  const used = new Set<string>();
+  let feeds: PersonFeed[] | null = null;
+  let stopped = persons.length === 0;
+  let startedAt: number | null = null;
+
+  const say = (line: string): void => { deps.log(`${LOG} ${line}`); try { options.notify?.(line); } catch { /* display only */ } };
+  const timeLeft = (): boolean => startedAt === null || deps.now() - startedAt < maxMs;
+  const usable = (): boolean => !stopped && options.signal?.aborted !== true && timeLeft();
+
+  async function skipForLogin(state: InstagramSessionRecord['state'], record = true): Promise<void> {
+    stopped = true;
+    if (record) await deps.writeRecord({ state, checkedAt: deps.now() }).catch(() => undefined);
+    say(INSTAGRAM_SKIP_LINE);
+  }
+
+  /** First call: is the saved session usable, and which accounts and posts belong to the article's people. */
+  async function prepare(browser: InstagramPhotoBrowser): Promise<void> {
+    const state = await browser.checkSession();
+    if (state === 'login-required' || state === 'challenge') return skipForLogin(state);
+    if (state !== 'connected') { stopped = true; deps.log(`${LOG} 로그인 상태를 판단하지 못해 이번 글은 건너뜀`); return; }
+    const life = await browser.cookieLife();
+    await deps.writeRecord({ state, checkedAt: deps.now(), ...(life.expiresAt ? { expiresAt: life.expiresAt } : {}) }).catch(() => undefined);
+    feeds = [];
+    for (const name of persons) {
+      if (!usable()) break;
+      const account = pickInstagramAccount(await browser.searchAccounts(name), name);
+      if (!account) { deps.log(`${LOG} "${name}" 인증 계정 없음 — 건너뜀`); continue; }
+      const posts = parseInstagramPostLinks(await browser.listPosts(account.handle), account.handle);
+      feeds.push({ name, account, posts, fetched: 0 });
+    }
+    if (feeds.length === 0) { stopped = true; say('📷 인스타그램: 본인 인증 계정을 찾지 못해 건너뜁니다'); }
+  }
+
+  async function takeOne(browser: InstagramPhotoBrowser, query: string): Promise<IssueCandidateImage | null> {
+    for (const feed of feeds || []) {
+      while (feed.fetched < POSTS_PER_PERSON && usable()) {
+        const post = pickInstagramPost(feed.posts, query, used, deps.now());
+        if (!post) break;
+        used.add(post.code);
+        feed.fetched += 1;
+        const photo = await browser.fetchPostPhoto(feed.account.handle, post.code).catch(() => null);
+        if (!photo) continue;
+        const url = await deps.save(photo.buffer, post.code);
+        return {
+          url, sourceName: INSTAGRAM_SOURCE, query, width: photo.width, height: photo.height,
+          caption: `${feed.name} 인스타그램 · ${post.alt}`.slice(0, 300),
+          pageUrl: instagramPostUrl(feed.account.handle, post.code),
+          credit: instagramCredit(feed.account, feed.name),
+        };
+      }
+    }
+    return null;
+  }
+
+  async function search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
+    if (maxImages <= 0 || !usable()) return [];
+    if (feeds === null) {
+      const record = await deps.readRecord().catch(() => null);
+      // Known not to work: no browser is started for it. The "로그인 연결" section changes the record after a login.
+      if (!deps.profileExists() || record?.state === 'login-required' || record?.state === 'challenge') {
+        await skipForLogin(record?.state === 'challenge' ? 'challenge' : 'login-required', !record || record.state !== 'login-required');
+        return [];
+      }
+    }
+    let browser: InstagramPhotoBrowser;
+    try {
+      browser = await deps.openBrowser();
+    } catch (error) {
+      stopped = true;
+      deps.log(`${LOG} 인스타그램 창을 열지 못해 건너뜀: ${(error as Error).message}`);
+      return [];
+    }
+    startedAt ??= deps.now();
+    const found: IssueCandidateImage[] = [];
+    try {
+      if (feeds === null) {
+        if (!options.deps?.save) await pruneOldInstagramPhotos().catch(() => 0);
+        await prepare(browser);
+      }
+      while (found.length < maxImages && usable()) {
+        const candidate = await takeOne(browser, String(query || '').trim());
+        if (!candidate) break;
+        found.push(candidate);
+      }
+    } catch (error) {
+      deps.log(`${LOG} 실패 "${query}": ${(error as Error).message}`);
+    } finally {
+      await browser.close().catch(() => undefined);
+    }
+    if (options.signal?.aborted) return [];
+    if (found.length > 0) say(`📷 인스타그램 사진 "${query}": ${found.length}장`);
+    return found;
+  }
+
+  return { name: INSTAGRAM_SOURCE, search };
+}

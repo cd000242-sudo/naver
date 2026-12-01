@@ -7,6 +7,7 @@
 // imgnews.pstatic etc., and touching it would risk shopping-flow regressions.
 
 import { isSceneCaptureUrl } from './sceneCaptureFiles.js';
+import { isInstagramPhotoUrl } from './instagramPhotoFiles.js';
 
 /** Stock/watermark domains — always blocked regardless of mode. */
 const STOCK_WATERMARK_PATTERNS = [
@@ -37,6 +38,8 @@ export function isIssueBlockedUrl(url: string): boolean {
   if (!url || typeof url !== 'string') return true;
   // Broadcast scenes captured by the youtube-scene source are local files in their own temp folder.
   if (isSceneCaptureUrl(url)) return false;
+  // [2026-12-01] Photos of a person's own Instagram posts are local files in their own temp folder as well.
+  if (isInstagramPhotoUrl(url)) return false;
   if (!/^https?:\/\//i.test(url)) return true;
   const lower = url.toLowerCase();
   for (const p of STOCK_WATERMARK_PATTERNS) {

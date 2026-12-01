@@ -981,6 +981,8 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/renderer/utils/semiAutoImageSearch.ts',
   'src/renderer/utils/settingsAgentAccounts.ts',
   'src/renderer/utils/settingsAgentOverview.ts',
+  'src/renderer/utils/settingsLoginHub.ts',
+  'src/renderer/utils/settingsLoginHubView.ts',
   'src/renderer/utils/settingsModal.ts',
   'src/renderer/utils/shoppingCollectToPool.ts',
   'src/renderer/utils/shoppingConnectEvents.ts',

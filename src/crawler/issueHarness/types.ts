@@ -140,6 +140,11 @@ export interface IssueHarnessOptions {
    * owner's setting (config.youtubeSceneCapture, on unless turned off); left out it stays off (no browser).
    */
   youtubeSceneCapture?: boolean;
+  /**
+   * [2026-12-01] Photos from the people's own Instagram posts through the saved sub-account session (instagram source).
+   * Callers pass config.instagramPhotoCapture (on unless turned off); left out it stays off (no browser).
+   */
+  instagramPhotoCapture?: boolean;
   /** Stops the scene captures between moments when the run is cancelled. */
   signal?: AbortSignal;
 }

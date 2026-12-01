@@ -9,6 +9,7 @@
  * official only when it clearly is one; everything unrecognised sits with search results.
  */
 import { isBroadcastSceneCandidate } from '../../crawler/issueHarness/sceneCaptureFiles.js';
+import { isInstagramCandidate } from '../../crawler/issueHarness/instagramPhotoFiles.js';
 
 export type DailyImageSourceTier = 0 | 1 | 2 | 3;
 
@@ -52,5 +53,8 @@ export function dailyImageSourceTier(pageUrl: string | undefined): DailyImageSou
  */
 export function dailyCandidateRank(candidate: { sourceName?: string; pageUrl?: string; url?: string }): number {
   if (isBroadcastSceneCandidate(candidate)) return 0;
+  // [2026-12-01] The person's own verified Instagram account: after the broadcast scenes, before official sites —
+  // not with the personal SNS pages (tier 3), which are other people's posts.
+  if (isInstagramCandidate(candidate)) return 0.5;
   return 1 + dailyImageSourceTier(candidate.pageUrl || candidate.url);
 }
