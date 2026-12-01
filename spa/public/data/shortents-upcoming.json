@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T11:36:53.054Z",
+ "builtAt": "2026-12-01T11:46:56.244Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -14,15 +14,22 @@
    "keyword": "전광훈 구속영장 기각",
    "sources": [
     "signal.bz",
+    "nate",
     "daum"
    ],
-   "articles90": 36,
-   "recent20": 7,
-   "press": 33,
+   "articles90": 37,
+   "recent20": 4,
+   "press": 34,
    "firstArticleAt": "2026-12-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "교회 자금 100억원 '자유통일당 기부 의혹' 전광훈 구속영장 기각",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T11:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449221?sid=102"
+    },
     {
      "title": "교회 돈 102억원, 대여냐 기부냐…전광훈 목사 구속 면했다",
      "press": "mk.co.kr",
@@ -34,12 +41,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-01T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001208667?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 최민희 민주당 징계",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T10:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민, 최민희 징계에 \"與 망해가는 증상…윤리심판원은 사냥개\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418515?sid=101"
     },
     {
-     "title": "'교회 자금 불법 기부 혐의' 전광훈 목사 구속영장 기각",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T11:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201202220288"
+     "title": "유시민 \"최민희 징계, 민주당 망해가는 많은 증상 ...李정권, '동물농장...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-01T11:40:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=731943"
+    },
+    {
+     "title": "유시민, 최민희 중징계에 “민주당이 망해가는 증상”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T11:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705071?sid=100"
     }
    ]
   },
@@ -76,103 +109,6 @@
    ]
   },
   {
-   "keyword": "유시민 최민희 징계로 민주당 망해가는",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T10:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민, 최민희 징계에…“민주당 망해가는 증상”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888620?sid=100"
-    },
-    {
-     "title": "유시민 “최민희 징계, 민주당 망해가는 증상”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208665?sid=100"
-    },
-    {
-     "title": "유시민, 최민희 징계에 '동물농장' 꺼내며 \"與 망해가는 증상\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474874?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "기소",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T10:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조작기소 특검 \"진상 규명까지만\"…위헌 논란·인력 확보 과제",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545619"
-    },
-    {
-     "title": "전현직 충북도지사 같은 날 나란히 기소…공직사회 충격",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321151?sid=102"
-    },
-    {
-     "title": "‘인력난, 조작기소 특검 어쩌나’…공수처마저 “인력 파견은 신중히”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836894?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이호 교수 1순위 후보",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T10:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
-    },
-    {
-     "title": "법의학자 이호 교수, 전북대 총장 후보 1순위 선출",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968927?sid=102"
-    },
-    {
-     "title": "이호 교수, 전북대 제20대 총장 임용 후보자 1순위에",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T11:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179635?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "쿠팡 허위 세금계산서 수사",
    "sources": [
     "signal.bz"
@@ -205,74 +141,42 @@
    ]
   },
   {
-   "keyword": "이민정 딸에겐 가방 3개 선물",
+   "keyword": "이호 교수 총장 선출",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T10:17:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이병헌, 미국서 딸 가방만 3개 구입한 이유..\"그냥 잘 보이고 싶었어\"[이...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T11:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491409"
+     "title": "차기 전북대 총장 후보 1순위, 법의학자 이호 교수",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-01T11:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
     },
     {
-     "title": "이민정 \"♥이병헌, 내 가방 쓸데없다더니…딸에겐 3개 선물\" [마데핫리...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T10:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129621"
+     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
     },
     {
-     "title": "이병헌, 딸바보 인증..♥이민정, ‘가방’ 못 사게 하더니 “딸에게 3개...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T10:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647567"
-    }
-   ]
-  },
-  {
-   "keyword": "한강버스 의혹 불송치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T10:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
-    },
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440814?sid=102"
-    },
-    {
-     "title": "오세훈 ‘한강버스 허위사실 공표 의혹’ 혐의없음 종결…박주민 “봐...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T10:18:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612011913394385d6c92cbcc5_1"
+     "title": "법의학자 이호 교수, 전북대 총장 후보 1순위 선출",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-01T11:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968927?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1901,
-  "matched": 869,
+  "flagged": 1895,
+  "matched": 865,
   "avgLeadMin": 709,
   "recent": [
    {
