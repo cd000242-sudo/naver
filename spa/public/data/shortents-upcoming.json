@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:58:07.572Z",
+ "builtAt": "2026-12-01T15:08:11.611Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,106 +8,138 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "북중 정상회담",
+   "keyword": "강균성 신혼집 공개",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 20,
+   "articles90": 10,
    "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T13:32:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외교차관보, 중국 대사 면담…\"북중 교류, 한반도 평화 기여하길\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407347?sid=100"
-    },
-    {
-     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-01T14:52:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025859"
-    },
-    {
-     "title": "習 만난 김정은 \"북중관계, 제1전략사업\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771913?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은, 시진핑 지지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T13:32:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-01T13:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은에 최고 예우 안긴 시진핑…\"장기 집권 능력 높이자\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063509?sid=104"
+     "title": "강균성, 혼전순결 지킨다더니..결혼식 직전 ♥아내와 스킨십 위기 \"너무...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471393"
     },
     {
-     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-01T14:52:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025859"
+     "title": "김구라 \"혼전순결 지키려다 동거하면 돌아버려\" 현실 일침…강균성♥유...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-01T14:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495057"
     },
     {
-     "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
+     "title": "강균성♥유하진, 혼전순결 지켜 “결혼식 전 혼인신고 했지만 동거 NO”...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-01T14:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193130"
     }
    ]
   },
   {
-   "keyword": "대전 30대 여성 피살 사건",
+   "keyword": "조호르",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 7,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T13:30:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T14:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전 대로변서 30대 여성 흉기 피살… 30대 남성 긴급체포",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T14:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453907"
+     "title": "[현장인터뷰] 조호르 원정 석패, 황선홍 감독 \"16강 포기하지 않아...비...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004471390"
     },
     {
-     "title": "퇴근 시간 대전 주택가서 30대 여성 피살…경찰 \"두 사람 접점 없어\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063504?sid=102"
+     "title": "대전 말레이시아 원정서 무너졌다...조호르에 1-3 완패! ACLE 리그페이즈...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T14:41:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004129666"
     },
     {
-     "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486381?sid=102"
+     "title": "'안재준 멀티골' 포항, ACLE 첫 승…대전은 조호르에 완패(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T14:36:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014357330"
     }
    ]
   },
   {
-   "keyword": "귀국하는 조희대 대법원장",
+   "keyword": "대전서 30대 여성 사망",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T14:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대전 흉기피습' 30대 여성 사망…30대 남성 긴급 체포했다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T14:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360719?sid=102"
+    },
+    {
+     "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 \"금품 노렸다\"(종합3보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T14:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475045?sid=102"
+    },
+    {
+     "title": "\"금품 노렸다\"…대전 30대 여성피습 피의자 경찰 진술",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T14:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357329?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전광훈 구속영장 기각",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T13:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "취재진에 \"죽을래\" 날 세운 전광훈, 구속영장은 기각",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T15:00:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088760"
+    },
+    {
+     "title": "'불법 정치자금 의혹' 전광훈 구속영장 기각...\"도주 우려 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440900?sid=102"
+    },
+    {
+     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T14:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305059?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "귀국한 조희대 대법원장",
    "sources": [
     "nate"
    ],
@@ -137,46 +169,32 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009321216?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "전광훈 불법 정치자금 혐의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T13:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'불법 정치자금 의혹' 전광훈 구속영장 기각...\"도주 우려 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T14:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440900?sid=102"
-    },
-    {
-     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T14:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305059?sid=102"
-    },
-    {
-     "title": "불법 정치자금 102억 혐의…전광훈 목사 구속영장 기각",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T13:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771907?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1897,
-  "matched": 868,
-  "avgLeadMin": 721,
+  "flagged": 1899,
+  "matched": 870,
+  "avgLeadMin": 720,
   "recent": [
+   {
+    "keyword": "기온",
+    "hitKeyword": "제주 성산 최고기온 경신",
+    "hitAt": "2026-12-02T00:00:00+09:00",
+    "leadMin": 708
+   },
+   {
+    "keyword": "유진투자증권 다올투자증권 인수",
+    "hitKeyword": "유진투자증권 다올 인수 결정",
+    "hitAt": "2026-12-02T00:00:00+09:00",
+    "leadMin": 324
+   },
+   {
+    "keyword": "북중 정상회담",
+    "hitKeyword": "북중 정상 회담",
+    "hitAt": "2026-12-02T00:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "김우빈",
     "hitKeyword": "김우빈 살롱드립 출연",
@@ -218,24 +236,6 @@
     "hitKeyword": "박현주 장남 승진",
     "hitAt": "2026-12-01T22:30:00+09:00",
     "leadMin": 304
-   },
-   {
-    "keyword": "11월 판매 전년比",
-    "hitKeyword": "완성차 11월 판매",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 264
-   },
-   {
-    "keyword": "11월 판매 전년比 변화",
-    "hitKeyword": "완성차 11월 판매",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 234
-   },
-   {
-    "keyword": "한양대 논술 카메라 부정행위",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-01T22:30:00+09:00",
-    "leadMin": 83
    }
   ]
  }
