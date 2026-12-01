@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:27:13.827Z",
+ "builtAt": "2026-12-01T12:37:19.092Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,19 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "북중 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T11:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진] 베이징인민대회당서 북중 정상회담 개최",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T12:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001379"
+    },
+    {
+     "title": "中외교부, 북중 전략적 소통 강조⋯비핵화에는 침묵",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T12:26:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655508"
+    },
+    {
+     "title": "김정은 \"북중관계, 제1전략사업\"…시진핑 \"양국간 인프라 확충\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T12:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166349?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T11:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523444?sid=100"
+    },
+    {
+     "title": "유시민, 동물농장 꺼내 \"민주당·청와대 예언서\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-01T12:28:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545665"
+    },
+    {
+     "title": "“민주당 망해가”… 유시민 또 독설",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179660?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "전광훈 구속영장 기각",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 22,
+   "articles90": 13,
    "recent20": 0,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T10:58:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-01T11:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,102 +108,6 @@
    ]
   },
   {
-   "keyword": "유시민",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T10:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“민주당 망해가”… 유시민 또 독설",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179660?sid=100"
-    },
-    {
-     "title": "유시민 \"최민희 징계, 당 망해가는 증상…윤리심판원은 사냥개\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-01T12:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654642?sid=100"
-    },
-    {
-     "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 국힘이 총선 압승\"(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321167?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한양대 논술 카메라 부정행위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T10:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한양대 논술 부정행위 수험생, 약대 시험 2곳서도 ‘커닝 자백’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771894?sid=102"
-    },
-    {
-     "title": "한양대 논술시험 ‘초소형 카메라’ 수험생, 부정행위 2건 추가 자백",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688319?sid=102"
-    },
-    {
-     "title": "'한양대 논술 부정행위' 내일 구속 기로…대학 2곳서 추가 범행 정황",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449225?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "시진핑 공동이익 수호 결심",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T11:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑 \"北 지지 변함없다\"…김정은 \"中 관계, 최우선 전략 과제\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360703?sid=101"
-    },
-    {
-     "title": "[속보] 시진핑 \"北中 공동이익·양호한 전략환경 수호 결심 불변\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T12:14:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150411.html"
-    },
-    {
-     "title": "김정은 “北中 가장 특별한 관계로”…시진핑 “격변 속 운명 함께해”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T12:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688321?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "이호 교수, 전북대 총장 후보 1위",
    "sources": [
     "nate"
@@ -148,10 +115,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-01T11:04:00.000Z",
+   "firstArticleAt": "2026-12-01T11:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'스타 법의학자' 이호···전북대 총장 1순위 선출",
+     "press": "jtv.co.kr",
+     "publishedAt": "2026-12-01T12:30:00.000Z",
+     "link": "https://jtv.co.kr/news/article.php?id=72406"
+    },
     {
      "title": "전북대 새 총장 후보에 이호 교수… 3차 결선서 57.17% 득표",
      "press": "hansbiz.co.kr",
@@ -163,12 +136,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-01T12:04:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769270"
-    },
-    {
-     "title": "차기 전북대 총장 후보 1순위, 법의학자 이호 교수",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-01T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
     }
    ]
   },
@@ -177,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T11:00:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,40 +172,9 @@
    ]
   },
   {
-   "keyword": "쿠팡 허위 세금계산서 수사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688311?sid=102"
-    },
-    {
-     "title": "경찰, 쿠팡 '허위 세금계산서 발급' 의혹 본격 수사",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126022"
-    },
-    {
-     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "강성형 감독 작전 지시",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -252,7 +188,7 @@
      "title": "작전 지시하는 강성형 감독",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-01T11:44:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016474951"
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016474956"
     },
     {
      "title": "[포토] 강성형 감독, 작전 타임",
@@ -267,14 +203,76 @@
      "link": "https://m.sports.naver.com/volleyball/article/109/0005647617"
     }
    ]
+  },
+  {
+   "keyword": "안녕 피터팬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T11:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "다큐 너머 안녕 피터팬, 아빠 전경철의 네버랜드",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T12:10:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612010312"
+    },
+    {
+     "title": "'다큐:너머-안녕, 피터팬' 故 전경철 씨의 ‘네버랜드’는 현실이 될까",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306049"
+    },
+    {
+     "title": "말기 간암 투병 끝 떠난 '피터팬 아빠' 故 전경철 씨… 자폐 아들과 보...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T11:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769278"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1892,
-  "matched": 864,
-  "avgLeadMin": 726,
+  "flagged": 1893,
+  "matched": 869,
+  "avgLeadMin": 723,
   "recent": [
+   {
+    "keyword": "기아, 멕시코 100만대 판매",
+    "hitKeyword": "현대차 기아 판매 희비",
+    "hitAt": "2026-12-01T21:30:00+09:00",
+    "leadMin": 679
+   },
+   {
+    "keyword": "박해민",
+    "hitKeyword": "박해민 ABS 과제",
+    "hitAt": "2026-12-01T21:30:00+09:00",
+    "leadMin": 346
+   },
+   {
+    "keyword": "기아, 11월 판매 증가 6%",
+    "hitKeyword": "현대차 기아 판매 희비",
+    "hitAt": "2026-12-01T21:30:00+09:00",
+    "leadMin": 244
+   },
+   {
+    "keyword": "강릉 산불",
+    "hitKeyword": "강릉 산불 긴급 대피",
+    "hitAt": "2026-12-01T21:30:00+09:00",
+    "leadMin": 144
+   },
+   {
+    "keyword": "시진핑 공동이익 수호 결심",
+    "hitKeyword": "김정은 시진핑 회담 종료",
+    "hitAt": "2026-12-01T21:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "채권",
     "hitKeyword": "채권 개미 급증",
@@ -304,36 +302,6 @@
     "hitKeyword": "SM 하이업엔터 인수",
     "hitAt": "2026-12-01T20:30:00+09:00",
     "leadMin": 84
-   },
-   {
-    "keyword": "개그맨 MC캉캉 별세",
-    "hitKeyword": "개그맨 김보규 별세",
-    "hitAt": "2026-12-01T20:00:00+09:00",
-    "leadMin": 256
-   },
-   {
-    "keyword": "이다해·세븐 결혼 3년 만에 딸",
-    "hitKeyword": "이다해 세븐 첫 딸 출산",
-    "hitAt": "2026-12-01T20:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "북중 정상회담",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "네이버 멤버십",
-    "hitKeyword": "네이버 멤버십 개편",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "시진핑 인민대회당서 환영식",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 44
    }
   ]
  }
