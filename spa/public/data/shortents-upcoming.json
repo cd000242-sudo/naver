@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T16:18:43.082Z",
+ "builtAt": "2026-12-01T16:28:46.715Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "젠슨 황 앨리스 황 스파이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-01T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 美 의회 출석…취재진 플래시 세례 속 비공개 증언 돌입",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-01T16:00:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447514"
+    },
+    {
+     "title": "젠슨 황 “앨리스 황에 민감 정보 제공한 적 없다”",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T16:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120122530172399a1f309431_1"
+    },
+    {
+     "title": "젠슨 황 \"앨리스 황, 中스파이라고 생각 안해…기밀정보 안 줬다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449250?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "김원중",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-01T15:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "롯데 김원중, 결혼 발표",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T16:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291020"
+    },
+    {
+     "title": "롯데 김원중, 결혼 발표…미모의 예비 신부 누구? \"든든한 버팀목\" [전문...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-01T16:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410310"
+    },
+    {
      "title": "롯데 김원중, 깜짝 결혼 발표… SNS에 남긴 말 (전문)",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-01T16:00:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179528"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 민주당 청와대 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T15:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민, 민주당·청와대 작심 비판…'동물농장' 빗대 권력의 속성 지적",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-01T16:10:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632459"
     },
     {
-     "title": "롯데 자이언츠 김원중 아내 '누구?'...SNS에 공개된 미모의 그녀 '관심 ...",
-     "press": "siminilbo.co.kr",
-     "publishedAt": "2026-12-01T15:54:00.000Z",
-     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160236123856490"
+     "title": "\"李는 尹 닮아가\" \"민주당 망해가\"…유시민의 더 매서워진 '입'",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-01T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143426?sid=100"
     },
     {
-     "title": "[오피셜] 대경사 터졌다! 롯데 김원중, SNS로 결혼 깜짝 발표…\"더 성숙...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T15:18:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/076/0004471401"
+     "title": "유시민 \"이 대통령, 윤석열 닮아가\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-01T15:24:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327112/?sc=Naver"
     }
    ]
   },
@@ -77,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1903,
+  "flagged": 1904,
   "matched": 865,
   "avgLeadMin": 722,
   "recent": [
