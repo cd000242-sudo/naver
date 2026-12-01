@@ -1,9 +1,19 @@
-import { describe, expect, it, vi, afterEach } from 'vitest';
+import { describe, expect, it, vi, afterEach, beforeEach } from 'vitest';
 import { agentSetupPlatform } from '../agentCli/setupPlatform.js';
 import { AGENT_NODE_SHIM_POSIX, withAgentRuntimePath, getAgentGlobalPrefix } from '../agentCli/agentRuntime.js';
 import { delimiter, join } from 'node:path';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 
-afterEach(() => vi.unstubAllGlobals());
+// withAgentRuntimePath writes the node shim under userData. The default electron mock answers /mock/userData,
+// which can only be created where / is writable (a Windows drive root). macOS cannot, so the shim write failed
+// and PATH came back unchanged. A real temp folder works on every host and leaves no stray folder behind.
+const userData = vi.hoisted(() => ({ dir: '' }));
+vi.mock('electron', () => ({ app: { getPath: () => userData.dir } }));
+// vitest aliases 'electron' to this mock file, so the alias target has to be replaced as well.
+vi.mock('./mocks/electron', () => ({ app: { getPath: () => userData.dir } }));
+beforeEach(() => { userData.dir = mkdtempSync(join(tmpdir(), 'agent-setup-platform-')); });
+afterEach(() => { vi.unstubAllGlobals(); rmSync(userData.dir, { recursive: true, force: true }); });
 describe('explicit one-click platform contract', () => {
   it.each(['win32', 'darwin', 'linux'] as const)('supports %s only for 64-bit targets', platform => {
     for (const arch of ['x64', 'arm64']) expect(agentSetupPlatform(platform, arch, platform === 'darwin' ? '22.0.0' : '10.0.22631')).toMatchObject({ platform, arch });

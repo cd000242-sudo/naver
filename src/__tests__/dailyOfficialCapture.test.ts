@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { createHash } from 'node:crypto';
 import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -10,7 +11,9 @@ const roots: string[] = [];
 afterEach(async () => { for (const root of roots.splice(0)) await rm(root, { recursive: true, force: true }); });
 const when = '2026-01-01T00:00:00.000Z';
 async function fixture() {
-  const userDataDir = await mkdtemp(path.join(tmpdir(), 'daily-official-')); roots.push(userDataDir);
+  // macOS reports os.tmpdir() as /var/..., a link to /private/var/...; the loader rejects any path that
+  // resolves elsewhere, so the fixture must start from the real directory (a no-op on Windows).
+  const userDataDir = await mkdtemp(path.join(realpathSync.native(tmpdir()), 'daily-official-')); roots.push(userDataDir);
   const binding = { userDataDir, jobId: 'job-1', accountId: 'account-1', blogId: 'blog-1', categoryId: '3',
     captureCategory: 'issue' as const, sourceUrl: 'https://www.imbc.com/episode?b=2&a=1',
     title: '제목', headings: ['첫 장면', '두 번째 장면', '세 번째 장면', '마지막 장면'] };

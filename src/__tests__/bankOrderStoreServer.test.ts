@@ -1,12 +1,17 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
 // Bank-transfer orders, server side (2026-11-24). Approval used to look the product up by AMOUNT in an old table and
 // issued "올인원 1년" for anything it did not know: Naver 1개월 29,000원, 올인원 3개월 150,000원 and 올인원 영구제
 // 2,000,000원 all came out as a one-year ALL licence. Now the order carries its product id and approval issues that.
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const functionSource = (name: string) => {
   const found = source.match(new RegExp(`\\nfunction ${name}\\([^]*?\\n\\}`))?.[0];
   if (!found) throw new Error(`missing function ${name}`);
@@ -63,7 +68,7 @@ const order = (orderId: string, product: string, amount: number, productId?: str
   [orderId, '홍길동', 'buyer@example.test', product, amount, 'pending', '', '2026-11-24T00:00:00.000Z', '', ...(productId === undefined ? [] : [productId])];
 const approve = (orderId: string) => ({ adminToken: 'admin-fixture', orderId });
 
-describe('bank orders: what the transfer amount must be', () => {
+describeGas('bank orders: what the transfer amount must be', () => {
   it('accepts the store price before VAT (LEWORD monthly is the shown price) and the 올인원 options of the bank page', () => {
     const { fn } = server();
     expect(fn.bankOrderCheck_('naver-monthly', 29000)).toMatchObject({ ok: true });
@@ -85,7 +90,7 @@ describe('bank orders: what the transfer amount must be', () => {
   });
 });
 
-describe('bank orders: what an approval issues', () => {
+describeGas('bank orders: what an approval issues', () => {
   it('reads the product id of the order', () => {
     const { fn } = server();
     expect(fn.bankOrderShape_('naver-monthly', '')).toMatchObject({ licenseType: 'CUSTOM', customDays: 30, items: [{ platform: 'NAVER' }] });
@@ -145,7 +150,7 @@ describe('bank orders: what an approval issues', () => {
   });
 });
 
-describe('bank orders: taking the order', () => {
+describeGas('bank orders: taking the order', () => {
   it('keeps the product id with the order and refuses an amount that is not today’s price', () => {
     const { fn, sheetRows } = server();
     const ok = fn.handleBankOrder({ name: '홍길동', email: 'buyer@example.test', product: 'Better Life Naver 1개월', amount: 29000, productId: 'naver-monthly' });

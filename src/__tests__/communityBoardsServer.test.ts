@@ -1,12 +1,17 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
 // Three new boards (2026-11-25): 가입인사 (greeting), 등업신청 (levelup) and the locked 시크릿 클래스 (secret).
 // The secret board is decided on the server: only the owner and members with an 올인원 licence of a year or more
 // (or a lifetime one) get its posts; everybody else never receives a title, a body or an author of it.
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const functionSource = (name: string) => {
   const found = source.match(new RegExp(`\\nfunction ${name}\\([^]*?\\n\\}`))?.[0];
   if (!found) throw new Error(`missing function ${name}`);
@@ -110,7 +115,7 @@ function server(opts: Opts = {}) {
 
 const leak = (answer: unknown) => /비밀/.test(JSON.stringify(answer));
 
-describe('board order', () => {
+describeGas('board order', () => {
   it('lists the ten boards in the agreed order, the secret one locked', () => {
     const { run } = server();
     expect(run('COMMUNITY_BOARD_ORDER_')).toEqual(['notice', 'news', 'greeting', 'levelup', 'qna', 'request', 'inquiry', 'free', 'promo', 'secret']);
@@ -122,7 +127,7 @@ describe('board order', () => {
   });
 });
 
-describe('secret class access (licence rows)', () => {
+describeGas('secret class access (licence rows)', () => {
   const access = (userId: string, role = 'community') => server().run(`communitySecretAccess_(${JSON.stringify(userId)}, ${JSON.stringify(role)})`);
   it('lets in a year of 올인원, a lifetime licence and the owner', () => {
     expect(access('vip1')).toEqual({ allowed: true, lifetime: false });
@@ -135,7 +140,7 @@ describe('secret class access (licence rows)', () => {
   });
 });
 
-describe('secret posts never reach someone outside', () => {
+describeGas('secret posts never reach someone outside', () => {
   it('a guest gets nothing of them', () => {
     const { call } = server();
     const feed = call('handleCommunityFeed', { board: 'all' });
@@ -192,7 +197,7 @@ describe('secret posts never reach someone outside', () => {
   });
 });
 
-describe('greeting and level-up', () => {
+describeGas('greeting and level-up', () => {
   const associate = { userId: 'a1', nickname: '새내기', level: 'associate', __row: 3 };
   it('an associate writes in 가입인사 and 자유게시판 only', () => {
     const { run } = server();
