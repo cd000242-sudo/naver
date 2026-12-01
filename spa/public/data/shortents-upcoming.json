@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T15:28:21.792Z",
+ "builtAt": "2026-12-01T15:38:26.687Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "젠슨 황 앨리스 황 스파이",
+   "keyword": "젠슨 황 의회 출석",
    "sources": [
     "daum"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T14:00:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T14:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 “앨리스 황, 中 스파이라고 믿지 않아…기밀정보 안 줬다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T15:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569410?sid=104"
+     "title": "젠슨황 \"앨리스황, 中스파이라 믿지 않아...민감·기밀 정보 제공 안 해...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-01T15:28:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568025"
     },
     {
-     "title": "젠슨황 \"中 스파이 의심 안해…기밀정보 안줬다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931891?sid=104"
+     "title": "젠슨 황 미 의회 출석…\"앨리스 황, 중국 스파이로 생각 안 해\"",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-01T15:08:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026120200065974968"
     },
     {
-     "title": "젠슨황 “앨리스황에 기밀정보 안 줘…중국 스파이라 믿지 않아”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305074?sid=104"
+     "title": "젠슨 황 \"앨리스 황 中 스파이라 생각 안 해\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850499?sid=101"
     }
    ]
   },
   {
-   "keyword": "강균성 아내 유하진 공개",
+   "keyword": "한국 일본 축구",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T13:59:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T14:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"하객 800명\" 강균성, 결혼식서 ♥유하진 위한 '청혼' 축가…'눈물' ('동...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-01T15:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410306"
+     "title": "한국 U-17, 일본에 0-3 완패…FIFA 카타르 U-17 월드컵 16강 또 좌절",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T15:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291015"
+    },
+    {
+     "title": "또 일본에 0-3 패배! '불안한 후방 빌드업' 왜 고집했나[심재희의 골라...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T15:24:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004129672"
+    },
+    {
+     "title": "'3전 전승' 한국 축구의 충격적 몰락…조 3위 일본에 0-3 완패, U-17 월드...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-01T15:20:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628790"
+    }
+   ]
+  },
+  {
+   "keyword": "강균성 유하진 혼전순결",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T14:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'동상이몽2' 강균성♥유하진 \"혼전순결 가치관 잘 맞아\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-01T15:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329787"
+    },
+    {
+     "title": "강균성♥유하진, 결혼 앞두고 스킨십에 위기 \"메인 빼고 할 건 다 해\"",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T15:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647729"
     },
     {
      "title": "강균성, 혼전순결도 지켰는데…14살 연하♥아내 \"이럴 거면 혼자 살아야...",
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-01T15:12:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000787085"
-    },
-    {
-     "title": "강균성, '강민경 닮은꼴' 아내 유하진 공개(동상이몽2) [TV나우]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-01T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054723"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-01T14:09:00.000Z",
    "exclusive": false,
@@ -105,13 +137,109 @@
      "link": "https://m.sports.naver.com/kfootball/article/076/0004471390"
     }
    ]
+  },
+  {
+   "keyword": "롯데 김원중 결혼 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T14:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 대경사 터졌다! 롯데 김원중, SNS로 결혼 깜짝 발표…\"더 성숙...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T15:18:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004471401"
+    },
+    {
+     "title": "깜짝 결혼 발표! 롯데 김원중 새신랑 된다…\"인생이라는 경기의 다음 이...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-01T15:07:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/139/0002256852"
+    },
+    {
+     "title": "롯데 김원중, 결혼 발표 \"인생의 다음 이닝을 함께\"[셀럽샷]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-01T14:42:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796136045531865005"
+    }
+   ]
+  },
+  {
+   "keyword": "유엔 이스라엘 전쟁범죄",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T14:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유엔 \"이스라엘, 레바논서 전쟁범죄·반인도적 범죄 정황\"…이스라엘 \"...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612746?sid=104"
+    },
+    {
+     "title": "유엔 “이스라엘, 레바논서 반인도적 전쟁범죄 가능성”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569395?sid=104"
+    },
+    {
+     "title": "유엔 \"이스라엘, 레바논서 전쟁범죄 가능성\"...\"허위 보고서\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440920?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전광훈 구속영장 기각",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T14:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "취재진에 \"죽을래\" 날 세운 전광훈, 구속영장은 기각",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T15:00:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088760"
+    },
+    {
+     "title": "'불법 정치자금 의혹' 전광훈 구속영장 기각...\"도주 우려 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440900?sid=102"
+    },
+    {
+     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T14:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305059?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1899,
-  "matched": 868,
-  "avgLeadMin": 720,
+  "flagged": 1901,
+  "matched": 866,
+  "avgLeadMin": 721,
   "recent": [
    {
     "keyword": "기온",
