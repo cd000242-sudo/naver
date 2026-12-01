@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:07:04.304Z",
+ "builtAt": "2026-12-01T12:17:08.603Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -14,13 +14,12 @@
    "keyword": "전광훈 구속영장 기각",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 38,
-   "recent20": 1,
-   "press": 35,
-   "firstArticleAt": "2026-12-01T10:39:00.000Z",
+   "articles90": 32,
+   "recent20": 0,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,14 +44,46 @@
    ]
   },
   {
+   "keyword": "유시민",
+   "sources": [
+    "google"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T10:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 국힘이 총선 압승\"(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321167?sid=100"
+    },
+    {
+     "title": "유시민 \"'권력 중독' 이재명, 모든 증상 윤석열과 닮아간다\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-01T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139055?sid=100"
+    },
+    {
+     "title": "쪼개지는 민주당…유시민 독설에 '명청대전' 격화",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-01T12:02:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123168"
+    }
+   ]
+  },
+  {
    "keyword": "한양대 논술 카메라 부정행위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T10:39:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,60 +108,28 @@
    ]
   },
   {
-   "keyword": "유시민 최민희 민주당 징계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T10:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쪼개지는 민주당…유시민 독설에 '명청대전' 격화",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-01T12:02:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123168"
-    },
-    {
-     "title": "유시민, 최민희 징계 '동물농장'에 빗대곤…\"권력자의 숙청, 與 망해가...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-01T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043452?sid=100"
-    },
-    {
-     "title": "유시민 \"이 대통령, 윤석열 닮아가... 민주당이 최민희 숙청\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-01T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002537998?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "중국 무비자 연장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T10:39:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-01T10:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
-    },
     {
      "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
      "press": "kukinews.com",
      "publishedAt": "2026-12-01T11:34:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612010246"
+    },
+    {
+     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
     },
     {
      "title": "중국 무비자 28년까지 연장…24시간 신고",
@@ -146,12 +145,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-01T10:40:00.000Z",
+   "firstArticleAt": "2026-12-01T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전북대 새 총장 후보에 이호 교수… 3차 결선서 57.17% 득표",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-01T12:08:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889272"
+    },
     {
      "title": "이호 교수, 전북대 총장임용후보자선거 1순위…결선서 57.17%",
      "press": "gukjenews.com",
@@ -163,44 +168,6 @@
      "press": "jmbc.co.kr",
      "publishedAt": "2026-12-01T11:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
-    },
-    {
-     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김도영 야구선수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T10:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'",
-     "press": "kjmbc.co.kr",
-     "publishedAt": "2026-12-01T11:40:00.000Z",
-     "link": "https://kjmbc.co.kr/NewsArticle/1548255"
-    },
-    {
-     "title": "김도영, 선수들이 직접 뽑은 '올해의 선수상' 수상…KBO MVP 이어 2026 시...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T11:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141616"
-    },
-    {
-     "title": "팬도 동료도 \"리스펙이죠\"…슈퍼스타 김도영 '3관왕'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T11:20:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/437/0000523436"
     }
    ]
   },
@@ -235,45 +202,13 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "명동 라이트온 행사 참석자들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T10:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "명동 밤하늘 수놓은 나전칠기…롯데百, '롯데타운 라이트' 점등",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474901?sid=101"
-    },
-    {
-     "title": "“명동 지나다 눈을 못 떼” 롯데가 만든 ‘빛의 예술’, 서울 또 하나의...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731188?sid=101"
-    },
-    {
-     "title": "[현장]‘한국판 타임스스퀘어’ 꿈꾸는 명동…롯데, 77m 대형 스크린 켰...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357214?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 867,
-  "avgLeadMin": 723,
+  "flagged": 1894,
+  "matched": 865,
+  "avgLeadMin": 725,
   "recent": [
    {
     "keyword": "채권",
