@@ -1,11 +1,13 @@
 // [2026-11-10] "떡상 영상 보드" head/tail split: `items` keeps the fastest 200 (the already installed extension reads exactly that
-// many and reports the rest as "dropped"), everything after them goes into the new `more` array (up to 600 in total).
+// many and reports the rest as "dropped"), everything after them goes into the new `more` array (up to 1000 in total).
 // Loaded by youtube-rising-floor.test.mjs -> youtube-rising.test.mjs (the deploy workflow runs that one file).
+// This file loads youtube-rising-genres.test.mjs, so the genre table checks also run before every deploy.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as core from '../lib/youtube-rising-core.mjs';
-import { BOARD_MAX_ITEMS, GENRE_CAP, GENRE_FLOOR } from '../lib/youtube-rising-genres.mjs';
+import { BOARD_MAX_ITEMS, GENRES_KEY, GENRE_CAP, GENRE_FLOOR } from '../lib/youtube-rising-genres.mjs';
 import { carriedEntries, gatherSearchItems } from '../lib/youtube-rising-search.mjs';
+import './youtube-rising-genres.test.mjs';
 
 const { buildRisingBoard, readPreviousBoard } = core;
 const NOW = Date.parse('2026-11-10T09:00:00Z');
@@ -19,14 +21,14 @@ const ago = (minutes) => new Date(NOW - minutes * MIN).toISOString();
 const found = (videoId, genre) => ({ videoId, genre, source: 'search', viewCount: 100 });
 const previousOf = (extra = {}) => ({ schemaVersion: 1, builtAt: ago(60), items: [], ...extra });
 
-test('head/tail split: 600 items -> items = fastest 200, more = the other 400, one continuous fastest-first order', () => {
-  const chart = chartOf(700);
+test('head/tail split: 1000 items -> items = fastest 200, more = the other 800, one continuous fastest-first order', () => {
+  const chart = chartOf(1200);
   const built = buildRisingBoard(chart, null, NOW, OPTIONS);
   assert.equal(built.items.length, 200);
-  assert.equal(built.more.length, 400);
+  assert.equal(built.more.length, 800);
   const order = [...built.items, ...built.more].map((entry) => entry.videoId);
-  assert.deepEqual(order, chart.slice(0, 600).map((entry) => entry.videoId));
-  assert.equal(new Set(order).size, 600, 'no video is in both arrays');
+  assert.deepEqual(order, chart.slice(0, 1000).map((entry) => entry.videoId));
+  assert.equal(new Set(order).size, 1000, 'no video is in both arrays');
   assert.equal(built.schemaVersion, 1);
 });
 
@@ -40,17 +42,17 @@ test('head/tail split: 200 or fewer items give an empty more; no options keeps t
 
 test('head/tail split: genre floor and genres count the whole board, not only the head 200', () => {
   const tips = [
-    ...Array.from({ length: 10 }, (_, n) => item(id('t', n), 2_000_000 - n, 'tips')),
-    ...Array.from({ length: 15 }, (_, n) => item(id('s', n), 2_000 - n * 10, 'tips')),
+    ...Array.from({ length: 10 }, (_, n) => item(id('t', n), 2_000_000 - n, 'web-ent')),
+    ...Array.from({ length: 15 }, (_, n) => item(id('s', n), 2_000 - n * 10, 'web-ent')),
   ];
-  const history = Array.from({ length: 30 }, (_, n) => item(id('h', n), 3_000 - n * 100, 'history'));
-  const built = buildRisingBoard([...chartOf(700), ...tips, ...history], null, NOW, OPTIONS);
+  const history = Array.from({ length: 30 }, (_, n) => item(id('h', n), 3_000 - n * 100, 'web-drama'));
+  const built = buildRisingBoard([...chartOf(1200), ...tips, ...history], null, NOW, OPTIONS);
   const all = [...built.items, ...built.more];
   assert.equal(all.length, BOARD_MAX_ITEMS);
   const countIn = (list, genre) => list.filter((entry) => entry.genre === genre).length;
-  assert.deepEqual([countIn(built.items, 'tips'), countIn(built.more, 'tips')], [10, 10], 'the genre spans both arrays');
-  assert.deepEqual([countIn(built.items, 'history'), countIn(built.more, 'history')], [0, 20], 'a slow genre keeps its 20 in more');
-  assert.deepEqual(built.genres, [{ id: 'tips', name: '꿀팁', count: 20 }, { id: 'history', name: '역사', count: 20 }]);
+  assert.deepEqual([countIn(built.items, 'web-ent'), countIn(built.more, 'web-ent')], [10, 15], 'the genre spans both arrays');
+  assert.deepEqual([countIn(built.items, 'web-drama'), countIn(built.more, 'web-drama')], [0, 30], 'a slow genre keeps all 30 of its items in more');
+  assert.deepEqual(built.genres, [{ id: 'web-ent', name: '웹예능', count: 25 }, { id: 'web-drama', name: '웹드라마', count: 30 }]);
   const speeds = all.map((entry) => entry.viewsPerHour);
   assert.deepEqual(speeds, [...speeds].sort((a, b) => b - a));
 });
@@ -66,29 +68,29 @@ test('previous board: a video that sat in `more` still gets a measured (delta) s
 });
 
 test('previous board: carried search entries and numbers come from items and more together', async () => {
-  const previous = previousOf({ searchedAt: ago(120), items: [found(id('p', 1), 'tips')], more: [found(id('p', 2), 'funny'), { videoId: id('p', 3) }, found('bad', 'tips')] });
-  assert.deepEqual(carriedEntries(previous), [{ videoId: id('p', 1), genre: 'tips' }, { videoId: id('p', 2), genre: 'funny' }]);
+  const previous = previousOf({ searchedAt: ago(120), genresKey: GENRES_KEY, items: [found(id('p', 1), 'web-ent')], more: [found(id('p', 2), 'prank'), { videoId: id('p', 3) }, found('bad', 'web-ent')] });
+  assert.deepEqual(carriedEntries(previous), [{ videoId: id('p', 1), genre: 'web-ent' }, { videoId: id('p', 2), genre: 'prank' }]);
   const asked = [];
   const client = { fetchVideos: async (ids) => { asked.push(ids); return ids.map((videoId) => ({ videoId, viewCount: 1 })); }, searchGenre: async () => null };
   const reused = await gatherSearchItems(client, previous, NOW);
   assert.deepEqual(asked, [[id('p', 1), id('p', 2)]]);
-  assert.deepEqual(reused.items.map((entry) => [entry.videoId, entry.genre]), [[id('p', 1), 'tips'], [id('p', 2), 'funny']]);
+  assert.deepEqual(reused.items.map((entry) => [entry.videoId, entry.genre]), [[id('p', 1), 'web-ent'], [id('p', 2), 'prank']]);
   const failedRound = await gatherSearchItems(client, { ...previous, searchedAt: ago(400) }, NOW);
   assert.deepEqual(failedRound.items.map((entry) => entry.videoId), [id('p', 1), id('p', 2)], 'every search failed -> ids in more are carried on');
   assert.equal(failedRound.searched, false);
 });
 
 test('previous board: an old-format board (no `more`) or a broken `more` is read as items only', () => {
-  const items = [found(id('p', 1), 'tips')];
-  for (const more of [undefined, null, 'text', 42, { 0: found(id('p', 2), 'funny') }]) {
+  const items = [found(id('p', 1), 'web-ent')];
+  for (const more of [undefined, null, 'text', 42, { 0: found(id('p', 2), 'prank') }]) {
     const previous = previousOf({ items, ...(more === undefined ? {} : { more }) });
     assert.deepEqual(core.boardItems(previous), items);
-    assert.deepEqual(carriedEntries(previous), [{ videoId: id('p', 1), genre: 'tips' }]);
+    assert.deepEqual(carriedEntries(previous), [{ videoId: id('p', 1), genre: 'web-ent' }]);
     assert.equal(readPreviousBoard(previous, NOW), previous, 'still a usable previous board');
     assert.equal(buildRisingBoard([item(id('p', 1), 6_000, 'tips')], { ...previous, items: [{ videoId: id('p', 1), viewCount: 1_000 }] }, NOW).items[0].velocity, 'delta');
   }
   assert.deepEqual([core.boardItems(null), core.boardItems({}), core.boardItems({ items: 'x' })], [[], [], []]);
-  assert.equal(readPreviousBoard(previousOf({ items, more: [found(id('p', 2), 'funny')] }), NOW).more.length, 1);
+  assert.equal(readPreviousBoard(previousOf({ items, more: [found(id('p', 2), 'prank')] }), NOW).more.length, 1);
 });
 
 test('splitBoard: re-cuts any board into head 200 + more, keeps the order and the other fields, never mutates', () => {

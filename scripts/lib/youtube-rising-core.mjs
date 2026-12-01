@@ -10,12 +10,19 @@
  * - Shorts are told apart with API fields (duration + player aspect), not by probing youtube.com/shorts/.
  * - 2026-11-10: per-genre Shorts search items are added (genre/source per item, searchedAt/genres on the board). These
  *   are additions only — schemaVersion stays 1 and no existing field changes its name or meaning.
- * - 2026-11-10: the board holds up to 600 videos, but `items` keeps only the fastest HEAD_ITEMS (200): the extension that is
+ * - 2026-11-10: the board holds up to 600 videos (1,000 since 2026-11-28), but `items` keeps only the fastest HEAD_ITEMS (200): the extension that is
  *   already installed reads at most 200 items and reports every further one as "dropped". The rest goes into the new
  *   `more` array (items first, then more = one fastest-first order). Anything that reads a previous board must read both
  *   (boardItems); a board without `more` (old format) reads as items only.
+ * - 2026-11-29: every item gets `kind` ('news' | 'rework' | 'other' | '': youtube-rising-rework.mjs) and `original` (true = it came from the
+ *   original-channel table; `source` is then 'channel'). Additions only; news, rework and other items are sorted behind all the others
+ *   (so they land in `more`), never dropped. A reader that does not know the two fields ignores them.
+ * - 2026-11-27: the board header gets `genresKey` (fingerprint of the genre table of the last search round; an addition,
+ *   schemaVersion stays 1). A previous board with another or no key makes the search run at once (youtube-rising-search.mjs).
  */
 import { GENRES } from './youtube-rising-genres.mjs';
+import { channelById } from './youtube-rising-channels.mjs';
+import { reworkKind } from './youtube-rising-rework.mjs';
 
 export const BOARD_SCHEMA_VERSION = 1;
 export const MAX_ITEMS = 200;
@@ -141,18 +148,31 @@ export function summarizeGenres(items) {
 }
 
 /**
+ * The reserved items cut down to `maxItems` when there are more of them than slots (the order is kept). Who goes first: news and
+ * re-edits (kind set), then the slowest genre-search results; an item of the original-channel table is the last to go.
+ */
+function fitReserved(reserved, maxItems) {
+  if (reserved.length <= maxItems) return reserved;
+  const priority = ({ item }) => (item.kind ? 2 : item.source === 'channel' ? 0 : 1);
+  const kept = new Set(reserved.map((entry, at) => ({ entry, at })).sort((a, b) => priority(a.entry) - priority(b.entry) || a.at - b.at).slice(0, maxItems).map(({ entry }) => entry));
+  return reserved.filter((entry) => kept.has(entry));
+}
+
+/**
  * Keeps at most `genreCap` items per genre (items are already fastest first), then at most `maxItems` overall.
  * The first `genreFloor` items of each genre are reserved: they stay even when faster chart items would fill the board
- * (a slow genre must not vanish). The result keeps the fastest-first order.
+ * (a slow genre must not vanish). The result keeps the fastest-first order. An item of the original-channel table
+ * (source 'channel', at most 10 a channel) is outside the genre cap: it counts for no genre and is always reserved.
  */
 function capItems(sorted, maxItems, genreCap, genreFloor) {
   const used = new Map();
   const ranked = sorted.map((item) => {
+    if (item.source === 'channel') return { item, rank: 0 };
     if (!item.genre) return { item, rank: Infinity };
     used.set(item.genre, (used.get(item.genre) || 0) + 1);
     return { item, rank: used.get(item.genre) };
   }).filter((entry) => entry.rank === Infinity || entry.rank <= genreCap);
-  const reserved = ranked.filter((entry) => entry.rank <= genreFloor).slice(0, maxItems);
+  const reserved = fitReserved(ranked.filter((entry) => entry.rank <= genreFloor), maxItems);
   let room = maxItems - reserved.length;
   return ranked.filter((entry) => entry.rank <= genreFloor ? reserved.includes(entry) : room-- > 0).map((entry) => entry.item);
 }
@@ -160,7 +180,8 @@ function capItems(sorted, maxItems, genreCap, genreFloor) {
 /**
  * Deduplicate, attach views per hour (delta against the previous deploy when it was seen there), sort, cap.
  * options (all optional): maxItems (default MAX_ITEMS = chart-only size), genreCap (default none), genreFloor (default 0), searchedAt (ISO of
- * the last per-genre search, written to the board as is). Plain chart callers pass nothing and get the old behavior.
+ * the last per-genre search, written to the board as is), genresKey (fingerprint of the genre table the search used, written
+ * as is; null when not given). Plain chart callers pass nothing and get the old behavior.
  */
 export function buildRisingBoard(rawItems, previous, now, options = {}) {
   const { maxItems = MAX_ITEMS, genreCap = Infinity, genreFloor = 0 } = options;
@@ -168,9 +189,11 @@ export function buildRisingBoard(rawItems, previous, now, options = {}) {
   const previousAt = prior ? Date.parse(prior.builtAt) : NaN;
   const previousById = new Map(boardItems(prior).map((item) => [item.videoId, item]));
   const seen = new Set();
-  const sorted = rawItems.filter((item) => item && !seen.has(item.videoId) && seen.add(item.videoId))
-    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now) }))
+  const fastestFirst = rawItems.filter((item) => item && !seen.has(item.videoId) && seen.add(item.videoId))
+    .map((item) => ({ ...item, ...velocityOf(item, previousById.get(item.videoId), previousAt, now), kind: reworkKind(item), original: item.original === true || channelById(item.channelId) !== undefined }))
     .sort((a, b) => (b.viewsPerHour ?? -1) - (a.viewsPerHour ?? -1));
+  /* News and re-edits go behind everything else (still fastest first inside each group), before the caps, so they take the last slots. */
+  const sorted = [...fastestFirst.filter((item) => item.kind === ''), ...fastestFirst.filter((item) => item.kind !== '')];
   const all = capItems(sorted, maxItems, genreCap, genreFloor);
   return {
     schemaVersion: BOARD_SCHEMA_VERSION,
@@ -180,6 +203,7 @@ export function buildRisingBoard(rawItems, previous, now, options = {}) {
     attribution: 'YouTube 인기 차트 (YouTube Data API)',
     windowMin: prior ? Math.round((now - previousAt) / 60_000) : null,
     searchedAt: isoTime(options.searchedAt) || null,
+    genresKey: typeof options.genresKey === 'string' && options.genresKey !== '' ? options.genresKey : null,
     genres: summarizeGenres(all),
     items: all.slice(0, HEAD_ITEMS),
     more: all.slice(HEAD_ITEMS),

@@ -8,16 +8,19 @@
  * into the deploy output only. Always exits 0 — a missing board must not stop the site deploy.
  * The API key is read from YOUTUBE_API_KEY and is never printed (request URLs are not logged).
  *
- * Sources (2026-11-10): the popular chart (14 calls) + per-genre Shorts search (youtube-rising-genres.mjs; the search
- * itself runs at most once per 6 h, in between only the numbers of the last search ids are refreshed). Everything runs
+ * Sources (2026-11-10): the popular chart (14 calls) + per-genre search (youtube-rising-genres.mjs: Shorts, medium or long
+ * videos per row; the search itself runs at most once per 6 h — or at once when the genre table changed (genresKey) — and in
+ * between only the numbers of the last search ids are refreshed). 2026-11-29: the original-channel table
+ * (youtube-rising-channels.mjs: uploads of the last 14 days, long form, 15 a channel) is collected in the same rounds. Everything runs
  * one request after another inside one 100 s budget (youtube-rising-fetch.mjs), under the workflow's `timeout 120`.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { boardItems, buildRisingBoard, planRebuild, readPreviousBoard, splitBoard } from './lib/youtube-rising-core.mjs';
 import { RUN_BUDGET_MS, createBudget, createYoutubeClient } from './lib/youtube-rising-fetch.mjs';
-import { BOARD_MAX_ITEMS, GENRE_CAP, GENRE_FLOOR } from './lib/youtube-rising-genres.mjs';
-import { gatherSearchItems, mergeSources } from './lib/youtube-rising-search.mjs';
+import { CHANNELS } from './lib/youtube-rising-channels.mjs';
+import { gatherChannelItems } from './lib/youtube-rising-channel-search.mjs';
+import { boardOptionsOf, gatherSearchItems, mergeSources, planSearch } from './lib/youtube-rising-search.mjs';
 
 const argValue = (name, fallback) => {
   const at = process.argv.indexOf(name);
@@ -73,15 +76,19 @@ async function main() {
   const client = createYoutubeClient({ key: KEY, log, budget });
   const chart = [];
   for (const categoryId of CATEGORIES) chart.push(...(await client.fetchChart(categoryId)));
+  /* The channel table is collected in the same rounds as the genre search (decided before the search moves searchedAt). */
+  const searchRound = planSearch(previous, now).action === 'search';
   const search = await gatherSearchItems(client, previous, now);
   log(`분야 검색: ${search.searched ? '새로 검색' : '검색은 건너뛰고 이전 검색 목록의 숫자만 갱신'} · 검색 목록 ${search.items.length}편 · 차트 ${chart.length}편`);
-  const items = mergeSources(chart, search.items);
+  const channels = await gatherChannelItems(client, previous, now, searchRound);
+  log(`원본 채널 ${CHANNELS.length}곳: ${searchRound ? '새로 받음' : '새 업로드는 건너뛰고 이전 목록의 숫자만 갱신'} · 원본 ${channels.items.length}편`);
+  const items = mergeSources(chart, search.items, channels.items);
   if (items.length === 0) {
     if (previous && now - Date.parse(previous.builtAt) < 6 * 60 * 60_000) write(previous, '새로 받지 못해 최근 보드 유지');
     else log('새로 받지 못했고 6시간 안의 보드도 없습니다 — 이번 배포는 보드 없이 나갑니다.');
     return;
   }
-  write(buildRisingBoard(items, previous, now, { maxItems: BOARD_MAX_ITEMS, genreCap: GENRE_CAP, genreFloor: GENRE_FLOOR, searchedAt: search.searchedAt }), '새 보드');
+  write(buildRisingBoard(items, previous, now, boardOptionsOf(search, previous)), '새 보드');
 }
 
 main().catch((error) => {

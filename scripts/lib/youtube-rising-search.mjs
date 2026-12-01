@@ -7,31 +7,57 @@
  * asked again with videos.list (1 unit per 50 ids).
  */
 import { boardItems } from './youtube-rising-core.mjs';
-import { GENRES, SEARCH_CARRY_MAX_MS, SEARCH_REFRESH_MS, SEARCH_WINDOW_MS } from './youtube-rising-genres.mjs';
+import {
+  BOARD_MAX_ITEMS, GENRES, GENRES_KEY, GENRE_CAP, GENRE_FLOOR, SEARCH_CARRY_MAX_MS, SEARCH_REFRESH_MS, SEARCH_WINDOW_MS,
+} from './youtube-rising-genres.mjs';
 
 const KNOWN_GENRES = new Set(GENRES.map((genre) => genre.id));
 const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
 const ageOf = (previous, now) => now - Date.parse(previous?.searchedAt);
 
-/** reuse = the previous search is younger than 6 h; search = ask again (also: never searched, unreadable or future time). */
+/**
+ * reuse = the previous search is younger than 6 h AND was made with today's genre table (same genresKey);
+ * search = ask again (also: never searched, unreadable or future time, another or no genresKey = the table changed).
+ */
 export function planSearch(previous, now) {
   const age = ageOf(previous, now);
-  return age >= 0 && age < SEARCH_REFRESH_MS ? { action: 'reuse' } : { action: 'search' };
+  return previous?.genresKey === GENRES_KEY && age >= 0 && age < SEARCH_REFRESH_MS ? { action: 'reuse' } : { action: 'search' };
 }
 
-/** Search ids kept on a previous board (`items` and `more`): items with a known genre (an old-format board has none). */
+/**
+ * Options for buildRisingBoard. The board's genresKey is today's key only when a search round really ran; otherwise the
+ * previous board's key stays (null when it had none), so a table change keeps being searched until one round succeeds.
+ */
+export function boardOptionsOf(search, previous) {
+  const kept = typeof previous?.genresKey === 'string' ? previous.genresKey : null;
+  return {
+    maxItems: BOARD_MAX_ITEMS, genreCap: GENRE_CAP, genreFloor: GENRE_FLOOR,
+    searchedAt: search.searchedAt, genresKey: search.searched ? GENRES_KEY : kept,
+  };
+}
+
+/**
+ * Search ids kept on a previous board (`items` and `more`): items with a known genre (an old-format board has none).
+ * An item of the original-channel table (source 'channel') is not a search id: it has its own carry (youtube-rising-channel-search.mjs).
+ */
 export function carriedEntries(previous) {
   return boardItems(previous)
-    .filter((item) => item && VIDEO_ID.test(String(item.videoId)) && KNOWN_GENRES.has(item.genre))
+    .filter((item) => item && item.source !== 'channel' && VIDEO_ID.test(String(item.videoId)) && KNOWN_GENRES.has(item.genre))
     .map((item) => ({ videoId: item.videoId, genre: item.genre }));
 }
 
-/** Chart items first (a video found by both keeps its chart data and gains the genre), then search-only items. */
-export function mergeSources(chartItems, searchItems) {
+/**
+ * Original-channel items first (the channel table is the trusted source: a video it also holds from the chart or the search is
+ * that channel item), then chart items (a video found by both chart and search keeps its chart data and gains the genre),
+ * then search-only items. `channelItems` is optional (the two-argument call is the old behavior).
+ */
+export function mergeSources(chartItems, searchItems, channelItems = []) {
+  const channel = channelItems.filter(Boolean);
+  const owned = new Set(channel.map((item) => item.videoId));
   const genreById = new Map(searchItems.filter(Boolean).map((item) => [item.videoId, item.genre || '']));
-  const chart = chartItems.filter(Boolean).map((item) => ({ ...item, genre: genreById.get(item.videoId) || '', source: 'chart' }));
-  const charted = new Set(chart.map((item) => item.videoId));
-  return [...chart, ...searchItems.filter((item) => item && !charted.has(item.videoId)).map((item) => ({ ...item, source: 'search' }))];
+  const chart = chartItems.filter((item) => item && !owned.has(item.videoId)).map((item) => ({ ...item, genre: genreById.get(item.videoId) || '', source: 'chart' }));
+  const taken = new Set([...owned, ...chart.map((item) => item.videoId)]);
+  return [...channel, ...chart, ...searchItems.filter((item) => item && !taken.has(item.videoId)).map((item) => ({ ...item, source: 'search' }))];
 }
 
 /** Ids → fresh numbers, each item tagged with its genre and source 'search'. */
