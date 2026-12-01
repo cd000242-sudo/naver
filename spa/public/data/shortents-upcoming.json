@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:57:24.908Z",
+ "builtAt": "2026-12-01T13:07:28.727Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,197 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "북중 정상회담",
+   "keyword": "30대 여성 흉기 사망",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 37,
-   "recent20": 12,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T11:29:00.000Z",
-   "exclusive": true,
+   "articles90": 29,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T11:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "시진핑 만난 김정은…\"북중관계 발전, 제1전략사업\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-01T12:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980739?sid=104"
+     "title": "대전 대로변서 30대女 흉기 찔려 사망…30대男 긴급체포",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418530?sid=102"
     },
     {
-     "title": "김정은 “북중 관계 발전이 제1전략사업…中은 가장 신뢰할 수 있는 이...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T12:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208677?sid=104"
-    },
-    {
-     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-     "press": "idaegu.co.kr",
+     "title": "대전 도안동 칼부림 피해 여성 끝내 사망",
+     "press": "ggilbo.com",
      "publishedAt": "2026-12-01T12:52:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567105"
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196823"
+    },
+    {
+     "title": "대전서 '흉기 피습' 30대 여성 사망...피의자 2시간 만에 검거",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T12:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440857?sid=102"
     }
    ]
   },
   {
-   "keyword": "유시민",
+   "keyword": "흥국생명 승리!",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T11:30:00.000Z",
+   "articles90": 36,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T11:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[V리그] '자스티스 23점' 흥국생명, 5연패 탈출-4위 도약…현대건설 4연...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-01T12:52:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065615761808647"
+    },
+    {
+     "title": "김연경도 웃었다… 흥국생명, 현대건설 꺾고 5연패 탈출",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T12:51:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/023/0004012832"
+    },
+    {
+     "title": "‘5연패 탈출’ 요시하라 흥국생명 감독 “킨델란·문지윤 동시 기용, 공...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T12:48:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010259"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명, 월배시장 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-01T11:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 대구 전통시장 깜짝 방문…장바구니 물가·상권 점검",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569348?sid=100"
+    },
+    {
+     "title": "李, 대구 월배시장 깜짝 방문…상인·시민들과 소통",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766643?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 대구 전통시장 두 곳 깜짝 방문…장바구니 물가·상권 점...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850484?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 최민희 징계로 당 망해가는",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T11:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민, 최민희 징계에 \"망해가는 증상...윤심원은 사냥개\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T13:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440871?sid=100"
+    },
+    {
+     "title": "[김종석의 왜]유시민 “민주당이 망해가는 증상”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T12:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369322?sid=100"
+    },
     {
      "title": "유시민 \"李대통령, 尹 닮아가\"…최민희 징계 \"與 망해가는 증상\"(종합)",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-01T12:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016475007?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "러시아 우크라이나 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T11:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러, 우크라 대낮 공습...\"미사일 40발·드론 100대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T12:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440863?sid=104"
     },
     {
-     "title": "유시민 \"李대통령은 윤석열, 민주당은 국힘 닮아가\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-01T12:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240077"
+     "title": "\"드론 100대 동원\"…종전 협상 중 우크라이나 불바다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360707?sid=104"
     },
     {
-     "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523444?sid=100"
+     "title": "러시아, 키이우 등 우크라 주요 지역 공습…민간인 5명 사망",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T12:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201212548327"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑·김정은 회담 종료",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T11:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은·시진핑, 베이징서 정상회담 종료…44년 만의 北 국빈 방중",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194189?sid=102"
+    },
+    {
+     "title": "김정은, 習에 미중러 정상회의 언급하며 \"중국관계가 최우선 대외전략\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T12:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201211507325"
+    },
+    {
+     "title": "북중 정상회담 종료…시진핑 “공동 이익 지킬 것”·김정은 “협력 강...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304893?sid=104"
     }
    ]
   },
@@ -80,10 +208,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 3,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T11:28:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,78 +234,38 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453875"
     }
    ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T11:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010246"
-    },
-    {
-     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
-    },
-    {
-     "title": "중국 무비자 28년까지 연장…24시간 신고",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T11:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290857"
-    }
-   ]
-  },
-  {
-   "keyword": "대전 학교 안전 대책",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T11:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 교직원 피습 여파…학교 방문 땐 사전예약·신원 확인",
-     "press": "kwangju.co.kr",
-     "publishedAt": "2026-12-01T12:26:00.000Z",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796127600805929373"
-    },
-    {
-     "title": "대전교육청, 학교 외부인 출입관리 강화…긴급 안전점검 착수",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T12:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769268"
-    },
-    {
-     "title": "대전교육청도 긴급 현장 점검⋯출입 통제 등 강화",
-     "press": "tjmbc.co.kr",
-     "publishedAt": "2026-12-01T11:45:00.000Z",
-     "link": "https://tjmbc.co.kr/NewsArticle/876463"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1890,
-  "matched": 865,
-  "avgLeadMin": 722,
+  "flagged": 1894,
+  "matched": 868,
+  "avgLeadMin": 720,
   "recent": [
+   {
+    "keyword": "DL 이해욱 갑질 논란",
+    "hitKeyword": "DL 갑질 추가 폭로",
+    "hitAt": "2026-12-01T22:00:00+09:00",
+    "leadMin": 436
+   },
+   {
+    "keyword": "한일전",
+    "hitKeyword": "김현준호 한일전",
+    "hitAt": "2026-12-01T22:00:00+09:00",
+    "leadMin": 335
+   },
+   {
+    "keyword": "경주 산불 주불 진화 완료",
+    "hitKeyword": "성산면 산불 진화",
+    "hitAt": "2026-12-01T22:00:00+09:00",
+    "leadMin": 174
+   },
+   {
+    "keyword": "북중 정상회담",
+    "hitKeyword": "북중 정상회담 협력",
+    "hitAt": "2026-12-01T22:00:00+09:00",
+    "leadMin": 113
+   },
    {
     "keyword": "기아, 멕시코 100만대 판매",
     "hitKeyword": "현대차 기아 판매 희비",
@@ -213,30 +301,6 @@
     "hitKeyword": "채권 개미 급증",
     "hitAt": "2026-12-01T21:00:00+09:00",
     "leadMin": 9092
-   },
-   {
-    "keyword": "서인영 예비 남편 초혼",
-    "hitKeyword": "서인영 네일 제거",
-    "hitAt": "2026-12-01T21:00:00+09:00",
-    "leadMin": 2798
-   },
-   {
-    "keyword": "서인영 예비 남편",
-    "hitKeyword": "서인영 네일 제거",
-    "hitAt": "2026-12-01T21:00:00+09:00",
-    "leadMin": 2778
-   },
-   {
-    "keyword": "SM, 스테이씨 하이업 인수",
-    "hitKeyword": "SM 하이업엔터 인수",
-    "hitAt": "2026-12-01T20:30:00+09:00",
-    "leadMin": 114
-   },
-   {
-    "keyword": "SM, 스테이씨 소속 하이업 인수",
-    "hitKeyword": "SM 하이업엔터 인수",
-    "hitAt": "2026-12-01T20:30:00+09:00",
-    "leadMin": 84
    }
   ]
  }
