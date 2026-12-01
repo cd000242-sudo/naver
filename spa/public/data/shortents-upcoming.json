@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T13:07:28.727Z",
+ "builtAt": "2026-12-01T13:17:32.507Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
-  {
-   "keyword": "30대 여성 흉기 사망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-01T11:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 대로변서 30대女 흉기 찔려 사망…30대男 긴급체포",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418530?sid=102"
-    },
-    {
-     "title": "대전 도안동 칼부림 피해 여성 끝내 사망",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-01T12:52:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196823"
-    },
-    {
-     "title": "대전서 '흉기 피습' 30대 여성 사망...피의자 2시간 만에 검거",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440857?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "흥국생명 승리!",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T11:45:00.000Z",
+   "articles90": 37,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T11:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여자배구 흥국생명, 자스티스 23점 현대건설 꺾고 5연패 탈출",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-01T13:14:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517388"
+    },
+    {
+     "title": "5연패 끊은 요시하라 토모코 흥국생명 감독 \"문지윤·킨델란 장점 살렸...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-01T13:09:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/139/0002256848"
+    },
     {
      "title": "[V리그] '자스티스 23점' 흥국생명, 5연패 탈출-4위 도약…현대건설 4연...",
      "press": "swtvnews.com",
      "publishedAt": "2026-12-01T12:52:00.000Z",
      "link": "https://swtvnews.com/news/newsview.php?ncode=1065615761808647"
-    },
-    {
-     "title": "김연경도 웃었다… 흥국생명, 현대건설 꺾고 5연패 탈출",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-01T12:51:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/023/0004012832"
-    },
-    {
-     "title": "‘5연패 탈출’ 요시하라 흥국생명 감독 “킨델란·문지윤 동시 기용, 공...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T12:48:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010259"
     }
    ]
   },
@@ -79,15 +47,15 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 15,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T11:39:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-01T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 대구 전통시장 깜짝 방문…장바구니 물가·상권 점검",
+     "title": "순대 먹고 과메기 사고…李대통령, 대구 전통시장 깜짝 방문",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-01T13:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003569348?sid=100"
@@ -111,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T11:39:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-01T11:52:00.000Z",
    "exclusive": false,
@@ -175,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T11:38:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-01T12:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,18 +171,57 @@
    ]
   },
   {
+   "keyword": "양현민 배우",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T12:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김우빈, 또 미담 터졌다…10개월간 후배 배우 수십 명 밥값까지 사비 결...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T13:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471375"
+    },
+    {
+     "title": "김우빈, 아역배우 밥값 10개월간 부담..\"고민·진로 상담까지\"[틈만나면...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T13:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491439"
+    },
+    {
+     "title": "'신민아♥' 김우빈, 인성 이 정도라니..\"10개월간 수십명 배우 밥사줘\" ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T12:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647703"
+    }
+   ]
+  },
+  {
    "keyword": "전광훈 구속영장 기각",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-01T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전광훈, 구속영장 기각 이유?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T13:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290966"
+    },
     {
      "title": "'102억 불법 정치자금 의혹' 전광훈 구속영장 기각",
      "press": "yonhapnewstv.co.kr",
@@ -226,21 +233,15 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-01T12:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012304953?sid=102"
-    },
-    {
-     "title": "'교회돈 102억' 자유통일당에 전광훈 구속영장 기각… \"증거인멸·도주...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T11:56:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453875"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 868,
-  "avgLeadMin": 720,
+  "flagged": 1891,
+  "matched": 865,
+  "avgLeadMin": 723,
   "recent": [
    {
     "keyword": "DL 이해욱 갑질 논란",
