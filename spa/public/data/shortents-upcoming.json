@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T06:13:56.773Z",
+ "builtAt": "2026-12-01T06:24:00.080Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "김정은 베이징 도착",
+   "keyword": "빙그레 가격 인상",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 46,
-   "recent20": 26,
-   "press": 35,
-   "firstArticleAt": "2026-12-01T04:44:00.000Z",
+   "articles90": 54,
+   "recent20": 13,
+   "press": 54,
+   "firstArticleAt": "2026-12-01T05:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] '첫 中국빈방문' 김정은, 베이징 도착",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215769?sid=104"
+     "title": "빙그레, 요플레·투게더 등 가격 인상…바나나맛우유·메로나 제외",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-01T06:22:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944501"
     },
     {
-     "title": "[속보] '첫 中국빈방문' 北김정은 탑승 추정열차, 베이징 도착",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T06:12:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453759"
+     "title": "빙그레, 요플레·더단백·투게더 등 일부 제품 가격 인상…원가 부담 반...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-01T06:22:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329319"
     },
     {
-     "title": "[속보]\"김정은 탑승 추정 전용 열차, 中 베이징 시내 진입\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449009?sid=104"
+     "title": "빙그레, 요플레·투게더 등 일부 제품 가격 인상",
+     "press": "inthenews.co.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95272"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 베이징 도착",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 66,
+   "recent20": 39,
+   "press": 48,
+   "firstArticleAt": "2026-12-01T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 중국 신화통신 \"김정은, 베이징 도착\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166313?sid=104"
+    },
+    {
+     "title": "[속보] 김정은 전용열차 베이징 도착…첫 '국빈방중' 시작",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931745?sid=104"
+    },
+    {
+     "title": "김정은 위원장 탑승 열차, 오후2시(현지시간) 베이징역에 도착",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120115151071952aaae0046f_30"
     }
    ]
   },
@@ -49,7 +81,7 @@
     "nate"
    ],
    "articles90": 35,
-   "recent20": 7,
+   "recent20": 3,
    "press": 35,
    "firstArticleAt": "2026-12-01T05:00:00.000Z",
    "exclusive": false,
@@ -80,24 +112,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T04:44:00.000Z",
+   "articles90": 29,
+   "recent20": 1,
+   "press": 29,
+   "firstArticleAt": "2026-12-01T05:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대신·한양·미래에셋·삼성·NH투자증권 줄줄이 뚫려…'금전 피해 없다...",
+     "title": "NH투자증권, 고객ㆍ임직원 5102명 개인정보 유출",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-01T06:16:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371000"
+    },
+    {
+     "title": "대신·한양·미래에셋·삼성·NH투자증권까지 뚫렸다…'금전 피해 없다...",
      "press": "newsmap.co.kr",
      "publishedAt": "2026-12-01T06:02:00.000Z",
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6067"
-    },
-    {
-     "title": "NH투자증권도 뚫렸다…임직원 5042명·고객 60명 정보 유출",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-01T06:00:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612011452167502be44c0aacd_30"
     },
     {
      "title": "NH투자증권도 털렸다…고객·임직원 등 5102명 정보 유출",
@@ -112,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 29,
-   "firstArticleAt": "2026-12-01T04:44:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“나라 곳간 넘치는데 내 살림은…” 수출 호황 속 더딘 낙수효과",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161564?sid=101"
+    },
     {
      "title": "11월 수출 1216억달러 역대 최대…반도체가 절반 넘었다",
      "press": "smarttimes.co.kr",
@@ -130,44 +168,38 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-01T06:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004688131?sid=101"
-    },
-    {
-     "title": "반도체 수출 265% 폭증…코스피 5,320 찍고 주춤",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-01T06:00:00.000Z",
-     "link": "http://coinreaders.com/274802"
     }
    ]
   },
   {
-   "keyword": "빌보드",
+   "keyword": "저스트 메이크업2 참가자들",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 23,
+   "articles90": 57,
    "recent20": 8,
    "press": 19,
-   "firstArticleAt": "2026-12-01T04:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
+   "firstArticleAt": "2026-12-01T05:35:00.000Z",
+   "exclusive": false,
+   "capped": true,
    "samples": [
     {
-     "title": "코르티스, 미 빌보드 연말 결산 차트 입성…애플뮤직 한국 연간 1위",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T06:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771604"
+     "title": "이효리 ‘저스트 메이크업’ 의리 지킨다..“시즌2서 모델 참여, 본인이...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T06:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647490"
     },
     {
-     "title": "르세라핌, 빌보드 연말차트 4개 부문 입성",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T06:08:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290623"
+     "title": "태연‧윈터가 MC 하는 이유 있지...'저스트 메이크업2' 자신감 [MTN 현장...",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-01T06:18:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026120115101911475"
     },
     {
-     "title": "르세라핌, 빌보드 연말 차트서 K팝 걸그룹 최고 성적…음원·음반 모두...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T06:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786247"
+     "title": "'저스트 메이크업2' 왕과 사는 여자, 알고 보니 '흑백요리사' 윤주모 친...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T06:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009320431"
     }
    ]
   },
@@ -177,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 7,
+   "recent20": 3,
    "press": 18,
    "firstArticleAt": "2026-12-01T05:22:00.000Z",
    "exclusive": false,
@@ -204,17 +236,55 @@
    ]
   },
   {
+   "keyword": "빌보드",
+   "sources": [
+    "google"
+   ],
+   "articles90": 20,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "르세라핌, 美 빌보드 연말 결산 4개 부문 진입",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612010280"
+    },
+    {
+     "title": "코르티스, 미 빌보드 연말 결산 차트 입성…애플뮤직 한국 연간 1위",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T06:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771604"
+    },
+    {
+     "title": "르세라핌, 빌보드 연말차트 4개 부문 입성",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T06:08:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290623"
+    }
+   ]
+  },
+  {
    "keyword": "유준상 탄원서 사과",
    "sources": [
     "daum"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T04:46:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T04:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유준상, 남경주 선처 탄원서 제출 사과…\"어떤 이유로도 변명할 수 없는...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161563?sid=103"
+    },
     {
      "title": "'제자 성폭행 실형' 남경주 선처 호소한 유준상·송승환…누리꾼 비판 ...",
      "press": "queen.co.kr",
@@ -226,44 +296,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-01T06:05:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002085740"
-    },
-    {
-     "title": "유준상, '성폭행 혐의' 남경주 선처 탄원 논란에 사과…\"변명할 수 없는...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T06:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201144448300"
-    }
-   ]
-  },
-  {
-   "keyword": "저스트 메이크업2 참가자들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 51,
-   "recent20": 15,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T05:35:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "이사배, 참가자들과 함께 브이 [포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T06:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192993"
-    },
-    {
-     "title": "'저스트 메이크업2' 굽굽장인, 에스파 메이크업 담당인데…\"윈터, MC로 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T06:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471245"
-    },
-    {
-     "title": "[포토] 저스트 메이크업 시즌2 '많이 사랑해주세요'",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T06:04:00.000Z",
-     "link": "http://www.joynews24.com/view/2032472"
     }
    ]
   },
@@ -273,7 +305,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-01T05:00:00.000Z",
    "exclusive": false,
@@ -300,34 +332,34 @@
    ]
   },
   {
-   "keyword": "삼성전자",
+   "keyword": "재정",
    "sources": [
     "google"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 8,
    "press": 7,
-   "firstArticleAt": "2026-12-01T05:28:00.000Z",
+   "firstArticleAt": "2026-12-01T06:06:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "KB증권 \"삼성전자, 내년 HBM4 가격 150% 인상…메모리 공급난 더 심화\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-01T06:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567888"
+     "title": "부산시의회 예결특위, 내년도 예산안 본격 심사…재정건전성·사업 실효...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-01T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468427?sid=102"
     },
     {
-     "title": "전남광주시, 삼성전자·SK하이닉스 반도체 팹 착공 대비 하수재이용수 ...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557286?sid=102"
+     "title": "부산진구, 재정경제부 장관 기관표창 수상 “대규모 통계조사 업무 유공...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261201501093"
     },
     {
-     "title": "첫발 뗀 삼성전자 임단협, 주도권 신경전…초기업 \"대표노조\" vs 동행 \"공...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161539?sid=101"
+     "title": "서울교통공사 반복 출자에 재정안정화기금…이영숙 “본예산 반영해야...",
+     "press": "dailyt.co.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://www.dailyt.co.kr/newsView/dlt202612010011"
     }
    ]
   },
@@ -336,62 +368,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-01T05:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'MC캉캉' 코미디언 김보규, 지병으로 사망…향년 45세",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T06:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003161558"
+    },
+    {
+     "title": "김대범, 후배 개그맨 故김보규 사망에 절절 추모…\"하늘에서는 부디 편...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-01T06:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641746"
+    },
+    {
      "title": "\"뭐가 급하다고\"..'SNL 사전MC' 김보규 사망, 향년 45세 안타까운 비보",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-01T06:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005647479"
-    },
-    {
-     "title": "'MC캉캉' 코미디언 김보규, 지병으로 45세 사망…안타까움",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320250?sid=102"
-    },
-    {
-     "title": "‘SNL’ 사전 MC 김보규 지병으로 사망, 향년 45세‥SNS 마지막 게시물 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T05:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192944"
     }
    ]
   },
   {
-   "keyword": "네타냐후 이란 공격 제안",
+   "keyword": "삼성전자",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T04:50:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T05:38:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'집권연장 승부수' 네타냐후, 야권에 '이란 공격' 제안",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546956?sid=104"
+     "title": "215조 ‘실탄’ 쥔 삼성전자, ‘제2의 하만’ 로봇서 찾나",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-01T06:20:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261201027227171"
     },
     {
-     "title": "\"실각 위기 네타냐후, 野지도자에 '이번주 이란 공격하자' 제안\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320296?sid=104"
+     "title": "중남미 스마트폰 출하량 26%↓… 삼성전자, 점유율 41%로 1위 지켜",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-01T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142243?sid=101"
     },
     {
-     "title": "\"이란 공격하자\" 네타냐후의 제안…총리직 지키기 포석?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215716?sid=104"
+     "title": "KB증권 \"삼성전자, 내년 HBM4 가격 150% 인상…메모리 공급난 더 심화\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-01T06:00:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567888"
     }
    ]
   },
@@ -428,12 +460,44 @@
    ]
   },
   {
+   "keyword": "네타냐후 이란 공격 제안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T05:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'집권연장 승부수' 네타냐후, 야권에 '이란 공격' 제안",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546956?sid=104"
+    },
+    {
+     "title": "\"실각 위기 네타냐후, 野지도자에 '이번주 이란 공격하자' 제안\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009320296?sid=104"
+    },
+    {
+     "title": "\"이란 공격하자\" 네타냐후의 제안…총리직 지키기 포석?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215716?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "강유정",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T05:00:00.000Z",
    "exclusive": false,
@@ -463,8 +527,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1894,
-  "matched": 870,
-  "avgLeadMin": 770,
+  "matched": 869,
+  "avgLeadMin": 771,
   "recent": [
    {
     "keyword": "NC 토다와 재계약",
