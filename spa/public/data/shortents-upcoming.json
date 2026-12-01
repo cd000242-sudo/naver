@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:07:49.179Z",
+ "builtAt": "2026-12-01T14:17:52.734Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,55 +11,23 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 50,
-   "recent20": 9,
-   "press": 33,
-   "firstArticleAt": "2026-12-01T12:39:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 김정은, '국빈 자격' 첫 방중…북중 밀착에 '한국 패싱' 우려",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T14:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161726?sid=100"
-    },
-    {
-     "title": "김정은 방중 수행단에 당·외교 핵심 총출동… 북미대화 전략도 조율하...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T14:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453896"
-    },
-    {
-     "title": "김정은 방중 수행단, 당·외교 핵심 총출동...대미 전략 조율하나",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440892?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "김우빈",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T12:44:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T12:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "톱배우 김우빈도 '나솔' 과몰입러였다…\"오늘도 봐, 연기 영감까지 얻어...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T14:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495052"
+     "title": "유재석, 189cm 김우빈에 깜짝…\"버스에 머리가 닿아\" [틈만나면]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T14:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129664"
     },
     {
      "title": "'신민아♥' 김우빈, 본모습 드러났다…\"10개월간 후배들 점심값 내줘\" (...",
@@ -68,10 +36,106 @@
      "link": "https://m.entertain.naver.com/article/312/0000787082"
     },
     {
-     "title": "배우 양현민, 김우빈 미담 공개",
+     "title": "톱배우 김우빈도 '나솔' 과몰입러였다…\"오늘도 봐, 연기 영감까지 얻어...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-01T14:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495052"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은, 대외 관계 최우선",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T12:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은·시진핑, 북중 동맹 재정비…한반도 외교 지형 흔드나",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-01T14:08:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102416"
+    },
+    {
+     "title": "김정은 “北·中관계 최우선 전략사업”…시진핑 “北 확고한 지지 불변...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T13:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161723?sid=104"
+    },
+    {
+     "title": "시진핑·김정은 북중 정상회담 발표문 [전문]",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T13:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569349?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조운파 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T12:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘빈 잔’·‘옥경이’ 만든 작사가 조운파 별세…향년 83세",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-01T13:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762541"
+    },
+    {
+     "title": "'옥경이' 작사가 조운파, 급성 심근경색으로 별세…향년 83세",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T13:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129660"
+    },
+    {
+     "title": "'옥경이'·'칠갑산' 작사가 조운파 별세…향년 83세",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-01T13:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085877"
+    }
+   ]
+  },
+  {
+   "keyword": "유하진 배우",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T13:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"진정한 주인공 찾은 느낌\"…'동상이몽' 강균성, 14살 연하 아내 유하진...",
      "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T14:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290973"
+     "publishedAt": "2026-12-01T14:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290978"
+    },
+    {
+     "title": "강균성, ‘강민경 닮은’ 14살 연하 아내 ♥유하진 공개 “아이돌 연습...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T14:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647713"
+    },
+    {
+     "title": "'45세' 강균성, 애칭 충격 공개…♥유하진 \"내 눈엔 아기천사\"('동상이몽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-01T14:06:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796133878531862010"
     }
    ]
   },
@@ -106,45 +170,13 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002440871?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T12:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러시아 공습에 우크라 민간인 5명 사망…종전 협상 교착",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T13:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769370"
-    },
-    {
-     "title": "러, 우크라 대낮 공습...\"미사일 40발·드론 100대\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T12:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440863?sid=104"
-    },
-    {
-     "title": "\"드론 100대 동원\"…종전 협상 중 우크라이나 불바다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360707?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 871,
-  "avgLeadMin": 720,
+  "flagged": 1895,
+  "matched": 869,
+  "avgLeadMin": 721,
   "recent": [
    {
     "keyword": "흥국생명 승리!",
