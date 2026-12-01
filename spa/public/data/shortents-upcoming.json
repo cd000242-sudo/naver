@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T18:49:40.584Z",
+ "builtAt": "2026-12-01T18:59:43.904Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-01T17:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"中 스파이인지 몰랐다는 황 CEO 발언, 진실해 보여\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T18:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612757?sid=101"
+    },
     {
      "title": "\"中스파이인 줄 몰랐다\" 젠슨 황에…트럼프 \"매우 진실돼 보여\"",
      "press": "news1.kr",
@@ -33,12 +39,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-01T18:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012305087?sid=104"
-    },
-    {
-     "title": "젠슨 황, 의회 증언서 스파이 의혹 부인하면서도 ‘제가 아는 한’ 단서...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T18:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179536"
     }
    ]
   }
