@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T17:19:08.033Z",
+ "builtAt": "2026-12-01T17:29:11.495Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T15:56:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T16:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,47 +43,15 @@
    ]
   },
   {
-   "keyword": "U-17 월드컵 32강",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T15:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국 U-17 축구, 일본에 '0대3' 완패…월드컵 16강행 무산",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T16:08:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001407362"
-    },
-    {
-     "title": "'조별리그 12골' 화력 침묵…한국 U-17 축구, 월드컵 32강 한일전서 0-3 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T16:04:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/014/0005612749"
-    },
-    {
-     "title": "[IN REVIEW] '韓 최초 조별리그 전승' 패기 어디갔나...U-17 월드컵 한일...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-01T15:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227491"
-    }
-   ]
-  },
-  {
    "keyword": "김원중",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T15:54:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T16:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -104,70 +72,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-01T16:00:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179528"
-    }
-   ]
-  },
-  {
-   "keyword": "대전서 30대 여성 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T15:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 도안동 대로변서 또 흉기 참극…\"30대 여성 피습 사망, 용의자 청주...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-01T16:40:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149683"
-    },
-    {
-     "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다” (종...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T16:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705094?sid=102"
-    },
-    {
-     "title": "‘모르는 사람’…길거리서 흉기피습 당한 여성 사망, 피의자 체포(종합...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836914?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 민주당 청와대 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T15:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민, 최민희 징계 '숙청' 비유…이재명 정부 비판",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T16:44:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769403"
-    },
-    {
-     "title": "유시민, 민주당·청와대 작심 비판…'동물농장' 빗대 권력의 속성 지적",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-01T16:10:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632459"
-    },
-    {
-     "title": "\"李는 尹 닮아가\" \"민주당 망해가\"…유시민의 더 매서워진 '입'",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-01T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143426?sid=100"
     }
    ]
   }
