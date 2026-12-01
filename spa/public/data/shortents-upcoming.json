@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T10:06:09.683Z",
+ "builtAt": "2026-12-01T10:16:13.489Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "김정은 국빈 방중",
    "sources": [
     "daum"
    ],
-   "articles90": 82,
-   "recent20": 16,
-   "press": 47,
-   "firstArticleAt": "2026-12-01T08:37:00.000Z",
+   "articles90": 71,
+   "recent20": 12,
+   "press": 46,
+   "firstArticleAt": "2026-12-01T08:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "베이징 찾은 김정은, 시진핑과 회담…44년 만에 국빈 방중",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-01T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134674?sid=100"
+     "title": "김정은, 44년 만의 국빈 방중 위해 베이징 도착…집권 후 7번째 방중",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T10:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769162"
     },
     {
-     "title": "첫 국빈 방중 나선 김정은…\"정상회담 돌입\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931810?sid=104"
+     "title": "김정은 방중 발표날 움직인 中 단둥...북중 경협 확대되나",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-01T10:09:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324087"
     },
     {
-     "title": "아버지도 못 받은 예우…김정은, 첫 국빈 방중 일정 시작",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274637?sid=104"
+     "title": "김정은·시진핑, 베이징서 정상회담…6개월 만에 대좌",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230616"
+    }
+   ]
+  },
+  {
+   "keyword": "법관대표들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 27,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T08:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법관대표회의, 재판을 이유로 한 탄핵에 반대…여야 반응 엇갈려",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-01T10:14:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092815"
+    },
+    {
+     "title": "與, '조희대 탄핵안' 발의 시점 고심…野 '장외 여론전'",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T10:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201163949797"
+    },
+    {
+     "title": "“조희대 탄핵? 불 타는 동네에 휘발유 끼얹는 것”[황형준의 법정모독...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766630?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이호 교수 총장 1순위 후보",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 10,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T09:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전북대 차기 총장 1순위 후보에 이호 교수… 결선서 57.17% 득표",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T10:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012825?sid=102"
+    },
+    {
+     "title": "이 호 교수, 제20대 전북대 총장임용후보자선거 1순위 선출",
+     "press": "jeonmin.co.kr",
+     "publishedAt": "2026-12-01T10:12:00.000Z",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451506"
+    },
+    {
+     "title": "'죽은 자의 마지막 대변인' 이호 교수, 전북대총장 임용후보 1위",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474846?sid=102"
     }
    ]
   },
@@ -47,30 +111,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 7,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T08:38:00.000Z",
+   "articles90": 30,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T08:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "첫 국빈 방중 나선 김정은…\"정상회담 돌입\"",
+     "title": "김정은 방중 발표날 움직인 中 단둥...북중 경협 확대되나",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-01T10:09:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324087"
+    },
+    {
+     "title": "북중 밀착 성큼…핵보유국·북미협상 논의 주목",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931810?sid=104"
+     "publishedAt": "2026-12-01T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931813?sid=100"
     },
     {
-     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T09:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141611"
+     "title": "김정은·시진핑, 베이징서 정상회담…6개월 만에 대좌",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230616"
+    }
+   ]
+  },
+  {
+   "keyword": "기소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 22,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T09:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'선거법 위반' 신용한, 현직 충북지사로 첫 기소",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-01T10:14:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114950"
     },
     {
-     "title": "[속보]시진핑, 김정은 환영식 후 정상회담 돌입 -CCTV",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836886?sid=104"
+     "title": "스토킹 약식기소된 세종 흉기 사건 피의자 정식재판 회부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T10:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931814?sid=102"
+    },
+    {
+     "title": "신용한 충북지사 기소…차명 휴대전화로 부정경선운동 혐의",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834887?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑의 온도탑 제막",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T08:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충청에 퍼지는 온기...사랑의 온도탑 제막",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196764"
+    },
+    {
+     "title": "경북사랑의열매, ‘희망2027나눔캠페인’ 출범…목표액 201억 원",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-01T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142250?sid=102"
+    },
+    {
+     "title": "성남시, 연말연시 이웃돕기 사랑의 온도탑 100도 도전",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-01T09:58:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889244"
     }
    ]
   },
@@ -81,10 +209,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 23,
+   "articles90": 18,
    "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T08:37:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-01T08:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,143 +237,15 @@
    ]
   },
   {
-   "keyword": "기소",
-   "sources": [
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T09:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수난시대 충북 전현직 도지사 잇단 기소…현직·전직 모두 법정에 선다",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-01T10:03:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324215"
-    },
-    {
-     "title": "주낙영 경주시장 '공직선거법 위반 혐의' 로 기소돼…내년 2월 첫 재판",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-01T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043439?sid=102"
-    },
-    {
-     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440801?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "판사들 탄핵 반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T08:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 추진 ‘강행’… 두 쪽 난 정치권",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-01T10:00:00.000Z",
-     "link": "https://www.kyeongin.com/article/1775762"
-    },
-    {
-     "title": "조희대 연수원 동기 82명 뭉쳤다…\"탄핵은 판결에 대한 정치적 보복\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612664?sid=102"
-    },
-    {
-     "title": "TV조선 앵커 \"법관, 탄핵 사법부 위협 받아들여\" 김어준 \"공정성 우려 못...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-01T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139052?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강릉 산불",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T08:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강릉 산불 피해 현황 점검하는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321074?sid=100"
-    },
-    {
-     "title": "친한계 성토장 된 野의총 …장동혁 '강릉행'에 결론없이 마무리",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321072?sid=100"
-    },
-    {
-     "title": "여야 정치권, 강릉 산불에 “주민 일상 회복 위해 총력 지원”",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-01T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234808?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T08:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T09:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141611"
-    },
-    {
-     "title": "외교차관보, 주한중국대사 면담…\"한반도 문제 전략 소통 이어가야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449196?sid=100"
-    },
-    {
-     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "경주 산불 주불 진화 완료",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T08:40:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -270,17 +270,55 @@
    ]
   },
   {
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T09:56:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141611"
+    },
+    {
+     "title": "외교차관보, 주한중국대사 면담…\"한반도 문제 전략 소통 이어가야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449196?sid=100"
+    },
+    {
+     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "오세훈 불송치 결정",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-01T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 오세훈 한강버스 허위사실 공표 혐의 불송치…증거 불충분",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769158"
+    },
     {
      "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
      "press": "news.sbs.co.kr",
@@ -292,12 +330,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-01T09:32:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2655482"
-    },
-    {
-     "title": "경찰, '한강버스 의혹 선거법 위반' 오세훈 불송치…\"증거불충분\"(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T09:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321008?sid=102"
     }
    ]
   },
@@ -307,12 +339,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-01T08:41:00.000Z",
+   "firstArticleAt": "2026-12-01T08:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SM, 100억원 투입해 하이업 품는다…스테이씨·언차일드 합류",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-01T10:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849181"
+    },
     {
      "title": "SM, 하이업엔터 지분 74.6% 100억원에 인수…멀티 레이블 강화",
      "press": "mt.co.kr",
@@ -324,12 +362,6 @@
      "press": "stardailynews.co.kr",
      "publishedAt": "2026-12-01T09:28:00.000Z",
      "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603638"
-    },
-    {
-     "title": "하이업엔터 인수한 SM…소속 연예인 누구?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T08:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290780"
     }
    ]
   },
@@ -339,10 +371,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T08:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -371,13 +403,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-01T08:44:00.000Z",
+   "firstArticleAt": "2026-12-01T09:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "韓총리, 세종 흉기난동 사건에 \"학교 안전, 정부 할 일 다시 생각해야\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T10:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321111?sid=100"
+    },
     {
      "title": "韓총리, 교육감 간담회서 \"학교구성원 안전 지킬 방안 생각해야\"",
      "press": "yna.co.kr",
@@ -389,76 +427,39 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-01T09:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014357122?sid=100"
-    },
-    {
-     "title": "교육감 간담회 주재하는 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T08:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001243"
     }
    ]
   },
   {
-   "keyword": "김종철, 마약수사대장 회의 주재",
+   "keyword": "mc 캉캉",
    "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T08:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
-    },
-    {
-     "title": "전국 마약수사대장 회의 주재하는 김종철 경찰청장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357111?sid=102"
-    },
-    {
-     "title": "김종철 경찰청장, 마약수사대장 회의 주재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357078?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 판매 전년比 변화",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-01T08:38:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-01T08:58:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9%↓",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-01T08:42:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196698"
+     "title": "[추모] 웃음과 온기를 나눈 사람, MC캉캉 김보규를 기억하며",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-01T10:10:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168291"
     },
     {
-     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9% 감소",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-01T08:40:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448008"
+     "title": "'MC캉캉' 김보규, 지병으로 별세…향년 45세",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T09:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523400"
     },
     {
-     "title": "현대차, 11월 세계 시장서 33만1,494대 판매…전년比 5.9% 감소",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-01T08:38:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632350"
+     "title": "[단독]개그맨 故김보규, 혈액암 투병 중이었다..웃음 남기고 떠난 'MC캉...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491357"
     }
    ]
   },
@@ -493,12 +494,44 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005771834?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "김종철, 마약수사대장 회의 주재",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-01T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
+    },
+    {
+     "title": "전국 마약수사대장 회의 주재하는 김종철 경찰청장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357111?sid=102"
+    },
+    {
+     "title": "김종철 경찰청장, 마약수사대장 회의 주재",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357078?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1896,
-  "matched": 869,
+  "flagged": 1893,
+  "matched": 868,
   "avgLeadMin": 730,
   "recent": [
    {
