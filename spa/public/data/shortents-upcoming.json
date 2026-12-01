@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T00:51:04.003Z",
+ "builtAt": "2026-12-01T01:01:09.716Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "11월 수출 역대 최대",
+   "keyword": "삼성SDI 소듐 배터리 기술",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 21,
-   "press": 63,
-   "firstArticleAt": "2026-11-30T23:53:00.000Z",
+   "articles90": 52,
+   "recent20": 11,
+   "press": 51,
+   "firstArticleAt": "2026-11-30T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성SDI, 소듐 배터리 수명 18배 늘렸다…차세대 배터리 기술 확보",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-01T01:00:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142250"
+    },
+    {
+     "title": "삼성SDI, '소금 배터리' 수명 18배 늘렸다…\"자체 기술로 이룬 성과\"",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-01T01:00:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195538"
+    },
+    {
+     "title": "삼성SDI, 차세대 '소듐 배터리' 수명 향상 기술 개발",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-01T00:56:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1025987"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 수출 사상 최대",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 43,
+   "recent20": 9,
+   "press": 34,
+   "firstArticleAt": "2026-11-30T23:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 수출 1216억달러…월별 기준 ‘사상 최대’",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-01T00:52:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261201505165?OutUrl=naver"
+    },
     {
      "title": "11월 수출 1216억달러 사상 최대…반도체 630억달러 돌파",
      "press": "straightnews.co.kr",
@@ -29,48 +68,10 @@
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316639"
     },
     {
-     "title": "11월 수출 1,216억달러, 월간 최대...반도체 전년比 265%↑",
-     "press": "tjb.co.kr",
+     "title": "[종합] 11월 수출 1216억 달러 '역대 최대'…반도체 비중 月 기준 첫 50%...",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-01T00:48:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106733"
-    },
-    {
-     "title": "반도체 혼자 630억달러 쓸어담았다…주력품목 '동반질주' 월수출 1216억달...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-01T00:48:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304182"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성SDI 소듐 배터리 기술",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 51,
-   "recent20": 11,
-   "press": 50,
-   "firstArticleAt": "2026-11-30T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성SDI '무음극 소듐 메탈 배터리' 수명·성능 확보 기술 개발",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448769?sid=101"
-    },
-    {
-     "title": "삼성SDI, '소금 배터리' 수명 18배 늘렸다…차세대 배터리 기술 확보",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-01T00:44:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108427"
-    },
-    {
-     "title": "삼성SDI, '소금 배터리' 수명 18배 늘리는 코팅 기술 개발",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T00:42:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612010926579043139bf6e4b2_1"
+     "link": "https://www.ajunews.com/view/20261201094136149"
     }
    ]
   },
@@ -79,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-11-30T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[카드] '나토 품질 인증 획득' LIG D&A, 글로벌 시장 공략 기반 마련",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-01T00:54:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757184"
+    },
     {
      "title": "LIG D&A, ‘나토 품질보증시스템’ 인증 획득",
      "press": "biz.heraldcorp.com",
@@ -97,12 +104,38 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-01T00:36:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509887"
+    }
+   ]
+  },
+  {
+   "keyword": "발전소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-11-30T23:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "두산에너빌리티, 고양창릉에 5400억원 규모 복합발전소 수주",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-01T00:28:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888854"
     },
     {
-     "title": "LIG D&A, NATO 품질보증시스템 인증 획득",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472945?sid=104"
+     "title": "한국중부발전, 中企와 개발한 발전 부품 인도네시아 발전소서 실증",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-01T00:26:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288303"
+    },
+    {
+     "title": "SNT에너지, 고양창릉복합발전소 배열회수보일러 공급 계약",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612138?sid=101"
     }
    ]
   },
@@ -114,27 +147,60 @@
    "articles90": 11,
    "recent20": 11,
    "press": 10,
-   "firstArticleAt": "2026-12-01T00:46:00.000Z",
+   "firstArticleAt": "2026-12-01T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "디바엑스 소은, 래퍼 아웃사이더와 '2026 한류힙합문화대상' 2부 사회 진...",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-01T00:50:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=241976"
+     "title": "정숙한 일체형 수랭 쿨러, 마이크로닉스 'ICEROCK CL-360' [2026 베스트 어...",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-01T01:00:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61509"
     },
     {
-     "title": "백희나 '구멍청', 교보문고 '2026 올해의 책' 1위…독자 10만표 참여",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T00:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786156"
+     "title": "전용 NPU 내장, 델 테크놀로지스 '델 프로 프리시전 7 T1' [2026 베스트 어...",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-01T01:00:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61500"
     },
     {
-     "title": "이대뇌혈관병원, 2026 심포지엄 개최",
-     "press": "medicaltimes.com",
-     "publishedAt": "2026-12-01T00:50:00.000Z",
-     "link": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11597&ref=naverpc"
+     "title": "[2026 결산]삼양식품, 불닭 신기록 넘어 '해외 생산 시대' 연다",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-01T01:00:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268133"
+    }
+   ]
+  },
+  {
+   "keyword": "봉화군",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "봉화군, 아동 돌봄·취약계층 주거환경 개선 나서",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-01T00:58:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368250"
+    },
+    {
+     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-01T00:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261201500047"
+    },
+    {
+     "title": "[패트로] 안동시-예천박물관-봉화군-노벨리스",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-01T00:40:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261201027267016"
     }
    ]
   },
@@ -144,7 +210,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-11-30T23:47:00.000Z",
    "exclusive": false,
@@ -171,14 +237,47 @@
    ]
   },
   {
+   "keyword": "일론 머스크",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[특징주] 머스크發 훈풍에 연료전지株 급등",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T00:34:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201093143105"
+    },
+    {
+     "title": "일론 머스크 언급에 커진 RSA 해독설…XRP 지갑, 안전할까",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T00:18:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719498"
+    },
+    {
+     "title": "김주형, 트럼프·머스크와 단체 사진… 마러라고 추수감사절 모임 참석...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012707?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "탬파베이 라스무센과 계약",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T23:23:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-11-30T23:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,79 +300,13 @@
      "link": "https://m.sports.naver.com/wbaseball/article/139/0002256802"
     }
    ]
-  },
-  {
-   "keyword": "봉화군",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-01T00:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261201500047"
-    },
-    {
-     "title": "[패트로] 안동시-예천박물관-봉화군-노벨리스",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201027267016"
-    },
-    {
-     "title": "봉화군 직장·공장새마을협의회, 취약계층에 태양광 가로등 설치",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-01T00:10:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731776"
-    }
-   ]
-  },
-  {
-   "keyword": "일론 머스크",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[특징주] 머스크發 훈풍에 연료전지株 급등",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T00:34:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201093143105"
-    },
-    {
-     "title": "일론 머스크 언급에 커진 RSA 해독설…XRP 지갑, 안전할까",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-01T00:18:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719498"
-    },
-    {
-     "title": "김주형, 트럼프·머스크와 단체 사진?… 마러라고 추수감사절 모임 참석...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-01T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012707?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1912,
-  "matched": 913,
-  "avgLeadMin": 765,
+  "matched": 911,
+  "avgLeadMin": 766,
   "recent": [
    {
     "keyword": "차기 KB국민은행장 서기원",
