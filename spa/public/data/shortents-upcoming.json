@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T01:41:22.185Z",
+ "builtAt": "2026-12-01T01:51:26.725Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "게임",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 42,
+   "recent20": 25,
+   "press": 38,
+   "firstArticleAt": "2026-12-01T01:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "넷마블과 카카오그룹 원화 스테이블코인 기반 게임 결제 생태계 구축 위...",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-01T01:48:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=180889"
+    },
+    {
+     "title": "넷마블, 카카오그룹과 손잡고 원화 스테이블코인 게임 결제 생태계 구축",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T01:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201103828453"
+    },
+    {
+     "title": "배틀그라운드 최상위 국제 e스포츠 대회 ‘PGC 2026’ 개최 [쿠키 게임]",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T01:48:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010073"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성SDI 소듐 배터리 기술",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 31,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T00:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성SDI, 차세대 소듐 배터리 수명 18배 늘리는 기술 개발",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-01T01:44:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447400"
+    },
+    {
+     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 ↑…초박막 코팅 효과",
+     "press": "1conomynews.co.kr",
+     "publishedAt": "2026-12-01T01:38:00.000Z",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51726"
+    },
+    {
+     "title": "삼성SDI, 차세대 '소듐 배터리' 수명 18배 늘리는 기술 개발",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T01:32:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453327"
+    }
+   ]
+  },
+  {
+   "keyword": "2초 전기차 충전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T00:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차그룹, 전기차 충전 시작 대기시간 2초대로 단축…국내 충전기에 ...",
+     "press": "cnbizm.com",
+     "publishedAt": "2026-12-01T01:50:00.000Z",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=323281"
+    },
+    {
+     "title": "현대차그룹, 전기차 충전 시작 '2초대' 기술…국내 충전기 3사로 확대",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-01T01:46:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632170"
+    },
+    {
+     "title": "현대차그룹, EV 충전 시작 속도 개선 기술 확대…국내 충전기 제조사 3곳...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-01T01:36:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447969"
+    }
+   ]
+  },
   {
    "keyword": "서기원 KB국민은행장 후보 세대교체 중심",
    "sources": [
     "nate"
    ],
-   "articles90": 40,
-   "recent20": 6,
-   "press": 40,
-   "firstArticleAt": "2026-12-01T00:14:00.000Z",
+   "articles90": 30,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,131 +140,34 @@
    ]
   },
   {
-   "keyword": "삼성SDI 소듐 배터리 기술",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 ↑…초박막 코팅 효과",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-12-01T01:38:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51726"
-    },
-    {
-     "title": "삼성SDI, 차세대 '소듐 배터리' 수명 18배 늘리는 기술 개발",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-01T01:32:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453327"
-    },
-    {
-     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 개선…차세대 기술 확보",
-     "press": "thetracker.co.kr",
-     "publishedAt": "2026-12-01T01:29:00.000Z",
-     "link": "https://thetracker.co.kr/View.aspx?No=4337296"
-    }
-   ]
-  },
-  {
-   "keyword": "2초 전기차 충전",
+   "keyword": "원내대책회의 한병도 원내대표",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T00:12:00.000Z",
+   "articles90": 53,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T00:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차그룹, EV 충전 시작 속도 개선 기술 확대…국내 충전기 제조사 3곳...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-01T01:36:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447969"
+     "title": "한병도 \"예산안 법정시한 넘기는 일 용납 못해\"…野에 기금 대안 촉구",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612240?sid=100"
     },
     {
-     "title": "현대차그룹, 전기차 충전 대기 30초→2초…국내 제조사와 기술 확대",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-01T01:28:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123083"
+     "title": "한병도 \"정쟁에 예산안 법정시한 넘기는 일 결코 용납 안 해\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194065?sid=100"
     },
     {
-     "title": "전기차 충전 대기시간 2초대로…롯데· 현대차그룹 기술 협력",
-     "press": "thelec.kr",
-     "publishedAt": "2026-12-01T01:24:00.000Z",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66108"
-    }
-   ]
-  },
-  {
-   "keyword": "게임",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 36,
-   "recent20": 22,
-   "press": 33,
-   "firstArticleAt": "2026-12-01T01:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "넷마블 게임에 원화 스테이블코인 결제 추진…카카오그룹과 맞손",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161376?sid=105"
-    },
-    {
-     "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근...",
-     "press": "dailysecu.com",
-     "publishedAt": "2026-12-01T01:40:00.000Z",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209866"
-    },
-    {
-     "title": "삼국지14 정식 라이선스 활용. 쿠카게임즈 '삼국지 전기판' 정식 출시",
-     "press": "game.donga.com",
-     "publishedAt": "2026-12-01T01:40:00.000Z",
-     "link": "https://game.donga.com/125352/"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 국민의힘 원내대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 70,
-   "recent20": 49,
-   "press": 30,
-   "firstArticleAt": "2026-12-01T00:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국회 정보위에서 만난 한병도-정점식 여야 원내대표",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161374?sid=100"
-    },
-    {
-     "title": "[포토]정보위 나서며 이야기 나누는 여야 원내대표",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418062?sid=100"
-    },
-    {
-     "title": "대화하는 한병도-정점식 여야 원내대표",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161373?sid=100"
+     "title": "한병도 \"예산안 법정 시한 내 처리 양보할 수 없어\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T01:44:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089759"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 8,
-   "press": 21,
+   "articles90": 32,
+   "recent20": 6,
+   "press": 23,
    "firstArticleAt": "2026-12-01T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]경찰, 오늘 세종 흉기 난동 피의자 구속영장 신청… \"회복 후 본격...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-01T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194064?sid=102"
+     "title": "세종시 중학교 '흉기난동' 피습 교직원 끝내 사망",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395174?sid=102"
     },
     {
-     "title": "경찰 \"세종시 흉기난동범, 등교시각 8시 이전에 학교 몰래 들어가 2시간...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-01T01:34:00.000Z",
-     "link": "https://www.insight.co.kr/news/584262"
+     "title": "세종 중학교 흉기난동 피의자 살인 혐의로 구속영장 신청 방침",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T01:46:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088447"
     },
     {
-     "title": "세종시 중학교 흉기난동 수사 본격화…살인혐의 변경 후 구속영장 신청",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473231?sid=102"
+     "title": "민주당 ‘중학교 흉기난동’에 “안전 대책 마련·관계성범죄 입법 속도...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T01:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304470?sid=100"
     }
    ]
   },
@@ -208,30 +208,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T00:15:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T00:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "휴전선 접경지역 안보 부담을 성장 동력으로…경기도, 평화경제특구 4개...",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-01T01:48:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261201010000055"
+    },
+    {
+     "title": "경기도, 평화경제특구 '4개 도시 전략' 김포 합류로 2차 지정 경쟁 본격...",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T01:42:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196500"
+    },
     {
      "title": "경기도 평화경제특구 후보지 4곳으로 늘어... 김포시 합류",
      "press": "pointdaily.co.kr",
      "publishedAt": "2026-12-01T01:40:00.000Z",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328159"
-    },
-    {
-     "title": "[위클리오늘] 김포, 경기 평화경제특구 후보지 선정",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-01T01:40:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804094"
-    },
-    {
-     "title": "경기도, 평화경제특구 후보지에 김포 추가…도내 4곳으로",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834748?sid=102"
     }
    ]
   },
@@ -240,62 +240,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 9,
-   "press": 8,
+   "articles90": 51,
+   "recent20": 5,
+   "press": 10,
    "firstArticleAt": "2026-12-01T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"나눔단체가 복지 사각지대 메워…정부 책임 다할 것\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T01:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088441"
+     "title": "성금 전달하는 이재명 대통령 부부",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016473338?sid=100"
     },
     {
-     "title": "이 대통령, 민간 나눔단체 성금 전달…\"틈새 최소화될 수 있도록 노력\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355290?sid=100"
+     "title": "\"각박한 세상 속, 따뜻한 마음에 감사\"…이 대통령, 기부·나눔단체 청와...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523290?sid=100"
     },
     {
-     "title": "李대통령 부부, 기부·나눔단체 초청 성금 전달…“정부 부족한 틈새 메...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730831?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김병준 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'세종시 설계자' 김병준 전 정책실장 별세",
-     "press": "ccnnews.co.kr",
-     "publishedAt": "2026-12-01T01:22:00.000Z",
-     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418722"
-    },
-    {
-     "title": "[부고] 김병준(전 사랑의열매 회장)씨 별세",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-01T01:10:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644460"
-    },
-    {
-     "title": "김병준 전 자유한국당 비대위원장 별세…향년 72세",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304391?sid=100"
+     "title": "李대통령 부부, 배우 김현주와 나란히…\"따뜻한 마음 연결에 감사\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448828?sid=100"
     }
    ]
   },
@@ -332,12 +300,76 @@
    ]
   },
   {
+   "keyword": "김병준 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T00:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'세종시 설계자' 김병준 전 정책실장 별세",
+     "press": "ccnnews.co.kr",
+     "publishedAt": "2026-12-01T01:22:00.000Z",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418722"
+    },
+    {
+     "title": "[부고] 김병준(전 사랑의열매 회장)씨 별세",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-01T01:10:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644460"
+    },
+    {
+     "title": "김병준 전 자유한국당 비대위원장 별세…향년 72세",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304391?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "일론 머스크",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T00:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일론 머스크도 지적한 구글 계정 정지 사태…12월 1일부터 SMS 복구 확대",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T01:50:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719536"
+    },
+    {
+     "title": "김주형이 트럼프·머스크와 함께?…추수감사절 모임으로 추정",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569161?sid=104"
+    },
+    {
+     "title": "[특징주] 머스크發 훈풍에 연료전지株 급등",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T00:34:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201093143105"
+    }
+   ]
+  },
+  {
    "keyword": "소방관",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T01:02:00.000Z",
    "exclusive": false,
@@ -356,51 +388,19 @@
      "link": "https://m.entertain.naver.com/article/213/0001410212"
     },
     {
-     "title": "[소방관이 주워 모은 삶의 문장들] 검댕 묻은 장갑과 고사리손의 하이파...",
+     "title": "소방관 위험 의사결정의 심리학- Ⅶ",
      "press": "fpn119.co.kr",
      "publishedAt": "2026-12-01T01:02:00.000Z",
-     "link": "http://fpn119.co.kr/260281"
-    }
-   ]
-  },
-  {
-   "keyword": "일론 머스크",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T00:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김주형이 트럼프·머스크와 함께?…추수감사절 모임으로 추정",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569161?sid=104"
-    },
-    {
-     "title": "[특징주] 머스크發 훈풍에 연료전지株 급등",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T00:34:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201093143105"
-    },
-    {
-     "title": "일론 머스크 언급에 커진 RSA 해독설…XRP 지갑, 안전할까",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-01T00:18:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719498"
+     "link": "http://fpn119.co.kr/260270"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1908,
-  "matched": 906,
-  "avgLeadMin": 761,
+  "flagged": 1905,
+  "matched": 903,
+  "avgLeadMin": 764,
   "recent": [
    {
     "keyword": "한국 수출 1조 달러",
