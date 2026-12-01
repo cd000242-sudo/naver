@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T03:11:59.541Z",
+ "builtAt": "2026-12-01T03:22:03.426Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "이임성 조작기소 특검 임명",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 80,
-   "recent20": 8,
-   "press": 41,
-   "firstArticleAt": "2026-12-01T01:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'공소취소' 우려에 이임성 특검 \"증거가 가리키는 대로 수사\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-01T03:10:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122123"
-    },
-    {
-     "title": "이해충돌 조작기소특검 개문발차… 이임성 “진상규명까지가 역할”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836800?sid=102"
-    },
-    {
-     "title": "이임성 조작기소 특검 “증거대로 중립적으로 수사…진상 규명까지가 역...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-01T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162743?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 고금리 대책",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 40,
-   "recent20": 4,
-   "press": 38,
-   "firstArticleAt": "2026-12-01T01:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 “세종시 중학교 끔찍한 범죄… 흉악범엔 ‘가석방 없는’ 무...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836779?sid=100"
-    },
-    {
-     "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담은 덜어야\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468353?sid=100"
-    },
-    {
-     "title": "이 대통령, 세종 흉기 난동 유가족 위로...\"범죄 엄정 대응\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440568?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "세종 중학교 흉기 난동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 30,
-   "firstArticleAt": "2026-12-01T01:42:00.000Z",
+   "articles90": 40,
+   "recent20": 6,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "흉기난동 피습 학교 휴업 4일까지 연장…강미애 세종교육감 \"책임지고 ...",
-     "press": "cctoday.co.kr",
-     "publishedAt": "2026-12-01T03:06:00.000Z",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241258"
+     "title": "치료받던 중 끝내 사망…'세종 흉기 피습' 살인 혐의로 변경",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407167?sid=102"
     },
     {
-     "title": "이 대통령 “세종시 중학교 끔찍한 범죄… 흉악범엔 ‘가석방 없는’ 무...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836779?sid=100"
+     "title": "[속보] 보건교사, 숨진 교직원 비명 듣고 흉기 난동범 막아섰다가 흉기...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-01T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062128?sid=102"
     },
     {
-     "title": "與 '세종 학교 흉기난동'에 \"보완입법 속도\"…野 \"방지책 필요\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473715?sid=100"
+     "title": "세종 중학교 흉기 난동의 심정지 피해자 끝내 사망 : 자해한 가해자는 ...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-01T03:16:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262543"
     }
    ]
   },
@@ -112,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 30,
-   "recent20": 1,
+   "recent20": 0,
    "press": 28,
    "firstArticleAt": "2026-12-01T02:02:00.000Z",
    "exclusive": false,
@@ -139,34 +75,98 @@
    ]
   },
   {
+   "keyword": "이임성 특검 기자회견",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 59,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T02:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토]발언하는 이임성 조작기소 특검",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418201?sid=102"
+    },
+    {
+     "title": "이임성 조작기소 특검 \"진상규명까지가 역할…공정하게 수사\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009319884?sid=102"
+    },
+    {
+     "title": "[포토]인사하는 이임성 조작기소 특검",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418200?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "세븐틴 호시, 의병 전역",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 1,
+   "press": 24,
+   "firstArticleAt": "2026-12-01T01:53:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘십자인대 파열’ 전역 3개월 앞두고 의병전역…세븐틴 호시 “정상적...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704888?sid=103"
+    },
+    {
+     "title": "세븐틴 호시, 십자인대 파열로 의병 전역 [자막뉴스]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369233?sid=102"
+    },
+    {
+     "title": "\"제대 3개월 앞인데\"...세븐틴 호시, 전방십자인대 파열로 의병 전역",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T02:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768588"
+    }
+   ]
+  },
+  {
    "keyword": "커버드 콜",
    "sources": [
     "google"
    ],
    "articles90": 23,
-   "recent20": 20,
+   "recent20": 4,
    "press": 23,
-   "firstArticleAt": "2026-12-01T01:42:00.000Z",
+   "firstArticleAt": "2026-12-01T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금감원 \"커버드콜 ETF 분배금, 투자원금서 지급될 수도\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418193?sid=101"
+     "title": "2년 새 4배 커진 커버드콜 ETF…금감원 \"분배율에 현혹되지 마세요\"",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010951193990377"
     },
     {
-     "title": "26조 커버드콜 ETF 열풍…'고분배율' 뒤 원금손실 주의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612326?sid=101"
+     "title": "커버드콜 ETF 25조 9천억…분배금에 원금 섞일 수도",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55380"
     },
     {
-     "title": "'분배율에 현혹되지 말라'…금감원, 커버드콜 ETF 주의 당부",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161465?sid=101"
+     "title": "커버드콜 ETF, 분배금 받았는데 원금이 줄었다? 금감원이 짚은 이유",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-01T03:11:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114337"
     }
    ]
   },
@@ -175,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 6,
-   "press": 20,
+   "articles90": 53,
+   "recent20": 2,
+   "press": 21,
    "firstArticleAt": "2026-12-01T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 첫 국빈 방중… 국민의힘 \"핵보유국 공인 노림수\"",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-01T03:14:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239281"
+    },
     {
      "title": "정점식, 김병준 전 사랑의열매 회장 별세에 \"엄혹했던 시절, 동트는 새...",
      "press": "newsis.com",
@@ -193,44 +199,70 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-01T03:02:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150191.html"
-    },
-    {
-     "title": "[포토] 현안관련 발언하는 정점식 국민의힘 원내대표",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T03:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150193.html"
     }
    ]
   },
   {
-   "keyword": "가능한 사랑 2관왕 수상",
+   "keyword": "이창동 가능한 사랑 고담어워즈 2관왕",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 8,
-   "press": 19,
+   "articles90": 34,
+   "recent20": 11,
+   "press": 20,
    "firstArticleAt": "2026-12-01T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이창동 ‘가능한 사랑’, 美 고담 어워즈 2관왕…오스카 레이스 청신호",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771463?sid=103"
+     "title": "‘가능한 사랑’, 美 고담어워즈 2관왕…오스카 레이스 청신호",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010112"
     },
     {
-     "title": "'칸의 여왕' 전도연, 美 고담어워즈 수상 불발…'가능한 사랑'은 2관왕 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T03:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471195"
+     "title": "이창동 감독 '가능한 사랑' 美 고담어워즈 2관왕…전도연 주연상 불발[...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-01T03:18:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796092218531812011"
     },
     {
-     "title": "이창동 '가능한 사랑' 고섬어워즈 2관왕…전도연 불발(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014355891"
+     "title": "전도연, 아쉬운 수상 불발에도..이창동 '가능한 사랑', '아카데미 전초...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T03:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491295"
+    }
+   ]
+  },
+  {
+   "keyword": "전달하는 이재명 대통령",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박충권·청년주권포럼 \"조작기소 특검법은 '이재명 탈옥법'\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-01T03:16:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905093"
+    },
+    {
+     "title": "李대통령 부부, 기부·나눔 단체에 성금 전달…\"메워야 할 틈새 최소화...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009319857?sid=100"
+    },
+    {
+     "title": "이 대통령, 나눔·기부단체 청와대 초청...성금 전달",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440562?sid=100"
     }
    ]
   },
@@ -239,10 +271,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T01:45:00.000Z",
+   "articles90": 64,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -271,30 +303,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T01:50:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T01:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "SSG, '통산 45홀드' 김명신 영입…불펜 보강·육성선수 8명 합류",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436143"
+    },
+    {
+     "title": "두산 떠난 베테랑 투수 김명신, SSG에 새 둥지",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T03:16:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/081/0003704890"
+    },
     {
      "title": "“선수 생활 마지막 도전” 불펜 우완 김명신, SSG에서 새 출발",
      "press": "munhwa.com",
      "publishedAt": "2026-12-01T03:00:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/021/0002836774"
+    }
+   ]
+  },
+  {
+   "keyword": "경제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 11,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T03:06:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "경기도, 평화경제특구 후보지로 김포 추가 선정⋯연천‧파주‧포천 이...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-01T03:20:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042699"
     },
     {
-     "title": "\"선수 생활 마지막 도전\" SSG 김명신 영입으로 불펜 보강…육성선수 8명...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T02:36:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544425"
+     "title": "고양시, 행안부 '사회연대경제 혁신허브' 공모 선정",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-01T03:18:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97094"
     },
     {
-     "title": "'선수 생활 마지막 도전' 김명신, 두산 떠나 SSG행...297경기 불펜 경험...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-01T02:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/425/0000215546"
+     "title": "양주시, GTX-C 양주역 정차 경제성 확보…국토부·민간사업자 협의 추진",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T03:18:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089704"
     }
    ]
   },
@@ -303,10 +367,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 10,
    "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T01:45:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-01T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -331,130 +395,34 @@
    ]
   },
   {
-   "keyword": "경제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T03:02:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "이천시, 사회연대경제 활성화 논의…통합지원체계 구축",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-01T03:08:00.000Z",
-     "link": "https://www.viva100.com/article/20261201500730"
-    },
-    {
-     "title": "통합 앞둔 대한항공 “규모의 경제로 글로벌 경쟁력 강화”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836792?sid=101"
-    },
-    {
-     "title": "경기도 김포시 평화경제특구 추가 후보지 최종 선정",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-01T03:08:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084917"
-    }
-   ]
-  },
-  {
-   "keyword": "김병준 전 회장 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T02:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "류진 한경협 회장 \"故김병준 회장 신념과 헌신 잊지 않겠다\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161473?sid=101"
-    },
-    {
-     "title": "경제인협회, 김병준 前회장대행 추모…\"커다란 발자취\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473586?sid=101"
-    },
-    {
-     "title": "김병준 전 청와대 정책실장 별세",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730925?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "호시, 전방십자인대 파열 및 의병전역",
+   "keyword": "국민주권의 날 개막식",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T01:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전역 105일 남기고…“정상적 군 복무 어려워” 결국 '의병 전역'한 인기...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T02:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179276"
-    },
-    {
-     "title": "[공식] 세븐틴 호시, 제대 3달 남기고…\"십자인대 완전파열 의병전역\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T02:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471176"
-    },
-    {
-     "title": "[전문] 세븐틴 호시, 전방십자인대 파열로 의병전역…“당분간 재활 전...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T01:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152618"
-    }
-   ]
-  },
-  {
-   "keyword": "기온",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 15,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T01:49:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아침 영하 2도·낮 최고 20도…'널뛰기' 기온 [내일 날씨]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360380?sid=103"
+     "title": "「M포토」 조정식 국회의장 ‘12·3 국민주권의 날’ 메시지 작성",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T03:08:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73793"
     },
     {
-     "title": "[오늘 날씨] 강원·경북 동해안 건조특보…바람 70km/h 넘고, 기온 12도~...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-01T01:58:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323946"
+     "title": "「M포토」 ‘12·3 국민주권의 날 기념 전시’ 둘러보는 조정식 의장",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T03:02:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73792"
     },
     {
-     "title": "[날씨] 부울경 대체로 맑음…낮과 밤 기온차 커",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-01T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079917?sid=102"
+     "title": "국민주권의 날 기념 전시 개막식 국민의례 하는 조정식 국회의장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355775?sid=100"
     }
    ]
   }
@@ -462,8 +430,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1896,
-  "matched": 894,
-  "avgLeadMin": 778,
+  "matched": 893,
+  "avgLeadMin": 779,
   "recent": [
    {
     "keyword": "허영지 전속계약",
