@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T07:45:11.029Z",
+ "builtAt": "2026-12-01T07:55:20.518Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 84,
-   "recent20": 17,
-   "press": 73,
-   "firstArticleAt": "2026-12-01T06:37:00.000Z",
+   "articles90": 85,
+   "recent20": 13,
+   "press": 74,
+   "firstArticleAt": "2026-12-01T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스닥 '하락'...알테오젠·에코프로·주성엔지니어링·루닛 '뚝'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173676"
+     "title": "코스피, 외국인 3거래일 연속 순매수에 5280선 안착…반도체 수출 호조",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294069"
     },
     {
-     "title": "나흘째 오른 코스피…5400선 넘봤지만 뒷심 부족에 5284 마감",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215854?sid=101"
+     "title": "[KDF 시황] 등락 거듭하다 5000선 회복한 11월 코스피…AI 투자 불확실성...",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191672"
     },
     {
-     "title": "코스피, 외국인 매수로 4거래일 연속 상승…5200선 마감",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-01T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492006?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "다올투자증권",
-   "sources": [
-    "google"
-   ],
-   "articles90": 53,
-   "recent20": 26,
-   "press": 47,
-   "firstArticleAt": "2026-12-01T06:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유진투자증권, 다올투자증권 인수한다…3002억원에 경영권 인수",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141574"
-    },
-    {
-     "title": "[마켓인]유진투자증권, 3002억원에 다올투자증권 품는다…합병 추진(종...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418388?sid=101"
-    },
-    {
-     "title": "유진투자증권, 다올투자증권 경영권 확보…3002억원 투입",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-01T07:42:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155383"
+     "title": "[마감 시황] 코스피, 외국인 '사자' 행렬 속 5,280선 안착…환율은 1,320...",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282621"
     }
    ]
   },
@@ -79,62 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 14,
-   "press": 47,
-   "firstArticleAt": "2026-12-01T06:16:00.000Z",
+   "articles90": 63,
+   "recent20": 18,
+   "press": 49,
+   "firstArticleAt": "2026-12-01T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구시, ‘희망2027나눔캠페인’ 출범…102억 원 모금 도전",
+     "title": "계룡건설, '희망 2027 나눔캠페인'에 이웃돕기 성금 2억 원 기탁",
+     "press": "newsmap.co.kr",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6096"
+    },
+    {
+     "title": "계룡건설, 올해도 희망나눔캠페인 참여…2억 전달",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141580"
+    },
+    {
+     "title": "청송군, ‘희망2027나눔캠페인’ 출발…2억 2000만 원 모금 나서",
      "press": "tk.newdaily.co.kr",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/01/2026120150325.html"
-    },
-    {
-     "title": "경주시, 희망2027 나눔캠페인 시작…첫날 2억2천만원 모금",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215856?sid=102"
-    },
-    {
-     "title": "남양주시, ‘희망 2027 나눔 캠페인’ 사랑의 온도탑 제막…목표액 10억...",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-01T07:42:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922007"
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/01/2026120150328.html"
     }
    ]
   },
   {
-   "keyword": "모두의 ai",
+   "keyword": "다올투자증권",
    "sources": [
     "google"
    ],
-   "articles90": 37,
-   "recent20": 21,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T07:18:00.000Z",
+   "articles90": 55,
+   "recent20": 19,
+   "press": 48,
+   "firstArticleAt": "2026-12-01T06:36:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "‘모두의 AI’ 15일 나온다…전국민 무료 AI시대 열리나?",
-     "press": "newstree.kr",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "https://www.newstree.kr/article/view/ntr202612010017"
+     "title": "유진투자증권, 다올투자증권 지분 50% 인수 계약 체결",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730189"
     },
     {
-     "title": "김선홍, 감평사 문신·AI 부정행위 의혹 해명…\"저라도 의심할 수 있을...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T07:42:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000464"
+     "title": "유진투자증권, 다올투자증권 인수 추진…합병으로 외형 확대",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090121"
     },
     {
-     "title": "CJ제일제당, 'AI로 그린 햇반의 미래' 공모전에 3329건 접수",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-01T07:42:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363556"
+     "title": "유진투자증권, 다올투자증권 지분 50% 3002억원에 인수…2년 내 합병 추...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-01T07:48:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88722"
     }
    ]
   },
@@ -143,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 7,
-   "press": 32,
+   "articles90": 40,
+   "recent20": 10,
+   "press": 37,
    "firstArticleAt": "2026-12-01T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융위, AI 투자 늘리고 금융권 활용 규제 손질",
-     "press": "insnews.co.kr",
-     "publishedAt": "2026-12-01T07:42:00.000Z",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94163"
+     "title": "'금융권 망분리' 규제 풀린다…10조원 들여 AI산업 육성",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T07:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215861?sid=101"
     },
     {
-     "title": "금융위, AI 공급망에 매년 10조원 이상 지원…'민관합동 AX 추진단' 가동",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850385?sid=101"
+     "title": "금융위, AI산업에 매년 10조원 이상 지원",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474570?sid=101"
     },
     {
-     "title": "금융위원회, AI가 이체와 결제 지시하는 시대 준비한다 : 내년 실증 착수...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-01T07:40:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262567"
+     "title": "금융위, AI산업 인프라에 매년 10조 원 이상 지원",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545589"
     }
    ]
   },
@@ -175,30 +143,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 40,
-   "recent20": 5,
+   "articles90": 39,
+   "recent20": 7,
    "press": 32,
-   "firstArticleAt": "2026-12-01T06:16:00.000Z",
+   "firstArticleAt": "2026-12-01T06:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320745?sid=101"
+     "title": "석유 손실보전액 두고 '진통'…\"재량적 정책지원\" vs \"회계 원가 반영해...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102410"
     },
     {
-     "title": "석유 최고가격제 1차 보전액 1조674억…정유업계 '3.6조 추산'과 시각차",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-01T07:36:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733632"
+     "title": "석유 최고가격제 손실보전액 1조 674억 확정… \"원가·적정마진 고려\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194142?sid=101"
     },
     {
-     "title": "정유사 2분기 최고가격제 손실보전금 '1조674억' 확정",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T07:34:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090088"
+     "title": "석유 최고가격제 2분기 손실보전액 1조674억 확정…정유사 수용할지는 ...",
+     "press": "fieldnews.kr",
+     "publishedAt": "2026-12-01T07:52:00.000Z",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33577"
     }
    ]
   },
@@ -207,30 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
+   "articles90": 48,
    "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T06:16:00.000Z",
+   "press": 26,
+   "firstArticleAt": "2026-12-01T06:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구 찾은 李대통령 \"균형 발전, 지역 성장 매우 중요한 시대 됐다\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161621?sid=100"
+     "title": "이 대통령 \"TK, 국가 경부축 핵심 간선망…교통SOC 살려야\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155389"
     },
     {
-     "title": "이 대통령 \"대구경북, 국가 경부축 중심 간선망…잘 살려야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931761?sid=100"
+     "title": "李대통령, 대구 찾아 \"서울 두평이면 여기 집 한채 사\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-01T07:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240073"
     },
     {
-     "title": "이 대통령 \"균형 발전, 지역 성장 중요\"...대구서 시민 간담회 주재",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T07:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395227?sid=100"
+     "title": "대구 찾은 이 대통령 “TK에 교통 SOC 확충…수도권 ‘몰빵’ 유효 하지...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834837?sid=100"
     }
    ]
   },
@@ -239,30 +207,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 9,
-   "press": 19,
+   "articles90": 21,
+   "recent20": 6,
+   "press": 21,
    "firstArticleAt": "2026-12-01T06:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한화생명 홈페이지 해킹… 고객·설계사 288명 정보 유출",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-01T07:44:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002305"
+     "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474568?sid=101"
     },
     {
-     "title": "한화생명, 외부공격으로 288명 개인정보 유출…홈페이지 접속 중단",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546992?sid=101"
+     "title": "한화생명도 해킹 피해…288명 개인정보 유출",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-01T07:50:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114228"
     },
     {
-     "title": "한화생명 온라인 보험 서비스 뚫렸다…개인정보 288명분 노출",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-01T07:40:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849119"
+     "title": "한화생명, 고객·설계사 288명 개인정보 유출",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-01T07:48:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261201516348?OutUrl=naver"
     }
    ]
   },
@@ -271,30 +239,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T06:16:00.000Z",
-   "exclusive": false,
+   "articles90": 23,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T06:30:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"남자도 볼 수 있도록\"…시즌1보다 판 더 키운 '저스트 메이크업2' [종합...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-01T07:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329747"
+     "title": "'저스트 메이크업2', 이효리 단독 MC→5MC 체제⋯승부수 통할까 [종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655287"
     },
     {
-     "title": "‘저스트 메이크업2’ 왕과 사는 여자, 알고 보니 ‘술 빚는 윤주모’ ...",
+     "title": "이효리가 모델로…‘저스트 메이크업2’ “음소거로 봐도 재밌을 것” ...",
      "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T07:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152705"
+     "publishedAt": "2026-12-01T07:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152714"
     },
     {
-     "title": "'저스트 메이크업2' 왕과 사는 여자, 왠지 익숙하더라…흑백 '윤주모' 친...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-01T07:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329746"
+     "title": "‘저스트 메이크업2’ 굽굽 장인, 윈터 화장해 주다 한 무대에…“감회...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-01T07:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152710"
     }
    ]
   },
@@ -303,101 +271,69 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 22,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-01T06:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "쿠키런과 함께 맞는 크리스마스 [한강로 사진관]",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179577?sid=101"
+    },
+    {
+     "title": "롯데월드, 쿠키런과 함께하는 달콤한 크리스마스 [청계천 옆 사진관]",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766589?sid=102"
+    },
+    {
      "title": "[포토] 산타클로스-쿠키들과 '해피 크리스마스' 즐겨요 [롯데월드X쿠키...",
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-01T07:36:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150320.html"
-    },
-    {
-     "title": "롯데월드, 쿠키런과 함께하는 겨울 축제 개막…크리스마스 퍼레이드 선...",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-01T07:24:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065596782701389"
-    },
-    {
-     "title": "롯데월드에서 흰 눈을 맞으며 크리스마스 축제 즐겨요",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688180?sid=103"
     }
    ]
   },
   {
-   "keyword": "한일전",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T06:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓 U-17 월드컵, 32강서 숙명의 한일전…역대 최고 성적 갈림길",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T07:10:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/011/0004688168"
-    },
-    {
-     "title": "한일전 경계령, 일본 U17 '어엿한 프로 선수' 기타하라를 막아라!",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-01T07:03:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115415"
-    },
-    {
-     "title": "U-17 월드컵 사상 첫 한일전⋯김현준호, 오늘 밤 16강 도전",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T06:24:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655364"
-    }
-   ]
-  },
-  {
-   "keyword": "전광훈 구속영장 심사",
+   "keyword": "김병준 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T07:02:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T06:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘교회자금 빼돌렸냐’ 질문에…전광훈 “너 나한테 죽을래” 말하며 발...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771670?sid=102"
+     "title": "한국당 비대위원장 지낸 김병준 전 강원대 행정학과 교수 별세",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-01T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001234763?sid=100"
     },
     {
-     "title": "취재진에 \"너 나한테 죽을래?\"…전광훈, 정치자금법 위반 혐의 구속 기...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-01T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080094?sid=102"
+     "title": "류진 한경협 회장, 故 김병준 전 회장 추모…\"경제계 혁신과 재도약의 ...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-01T07:46:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065598499655246"
     },
     {
-     "title": "“너 나한테 죽을래”…전광훈, ‘102억 정치자금’ 묻는 취재진에 폭언",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766580?sid=102"
+     "title": "친노 핵심에서 보수 비대위원장까지… 김병준 전 회장 별세",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T06:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453767"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1875,
+  "flagged": 1872,
   "matched": 861,
   "avgLeadMin": 744,
   "recent": [
