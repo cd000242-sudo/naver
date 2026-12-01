@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-11-30T23:50:32.567Z",
+ "builtAt": "2026-12-01T00:00:35.707Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 10,
-   "press": 19,
+   "articles90": 28,
+   "recent20": 14,
+   "press": 28,
    "firstArticleAt": "2026-11-30T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI, '소금 배터리' 수명 18배 늘리는 코팅 기술 개발",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-11-30T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161252?sid=101"
+     "title": "삼성SDI, 나트륨 전지 기술 장벽 넘는다…수명 18배 늘린 독자 기술 확보",
+     "press": "jemin.com",
+     "publishedAt": "2026-11-30T23:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849068"
     },
     {
-     "title": "삼성SDI, 차세대 소듐 배터리 수명 향상 기술 개발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-11-30T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016472771?sid=101"
+     "title": "삼성SDI, '소금 배터리' 수명 18배로 늘렸다…상용화 난제 해결 실마리",
+     "press": "ziksir.com",
+     "publishedAt": "2026-11-30T23:56:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155255"
     },
     {
-     "title": "삼성SDI, 독자 코팅 기술로 차세대 소듐배터리 수명 늘렸다",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-11-30T23:47:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644417"
+     "title": "삼성SDI, 리튬보다 싼 '소금 배터리' 약점 잡았다···수명 18배 향상",
+     "press": "paxetv.com",
+     "publishedAt": "2026-11-30T23:56:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288300"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-11-30T22:29:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-11-30T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,34 +75,67 @@
    ]
   },
   {
-   "keyword": "미중정상회담 중국 주의보",
+   "keyword": "엄지원 부친상",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-11-30T22:23:00.000Z",
+   "firstArticleAt": "2026-11-30T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미·중 정상회담 2주 앞둔 美, \"중국 내 사업 위험 커졌다\"며 주의보 발...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-11-30T23:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395155?sid=104"
+     "title": "엄지원, 갑작스러운 부친상 비보...엄이웅 前 경북도 정무부지사 별세",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-11-30T23:46:00.000Z",
+     "link": "https://www.insight.co.kr/news/584204"
     },
     {
-     "title": "美, 중국과 정상회담 2주 앞두고 자국 기업에 '中 주의보' 내려",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-11-30T22:58:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147708"
+     "title": "엄지원, 부친상 비보…엄이웅 前 경북도 정무부지사 별세",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-11-30T23:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557030"
     },
     {
-     "title": "미, 미중정상회담 2주 앞두고 자국 기업에 '중국 주의보' 발령",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-11-30T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407079?sid=104"
+     "title": "엄지원, 부친상 비보… 슬픔 속 빈소 지켜",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-11-30T23:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000968726"
+    }
+   ]
+  },
+  {
+   "keyword": "김병준 별세",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김병준 전 사랑의열매 회장 '별세'…노무현 정부 정책실장·보수정치권...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-11-30T23:52:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244687"
+    },
+    {
+     "title": "'원조 친노' 김병준 전 청와대 정책실장 별세…향년 72세",
+     "press": "kado.net",
+     "publishedAt": "2026-11-30T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214394?sid=100"
+    },
+    {
+     "title": "김병준 전 사랑의열매 회장 별세…진보·보수 넘나든 정책 전문가",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-11-30T23:18:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96295"
     }
    ]
   },
@@ -112,7 +145,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-11-30T23:16:00.000Z",
    "exclusive": false,
@@ -139,76 +172,43 @@
    ]
   },
   {
-   "keyword": "김병준 별세",
+   "keyword": "미중정상회담 중국 주의보",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-11-30T23:06:00.000Z",
+   "firstArticleAt": "2026-11-30T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'원조 친노' 김병준 전 청와대 정책실장 별세…향년 72세",
-     "press": "kado.net",
-     "publishedAt": "2026-11-30T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214394?sid=100"
+     "title": "미·중 정상회담 2주 앞둔 美, \"중국 내 사업 위험 커졌다\"며 주의보 발...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-11-30T23:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395155?sid=104"
     },
     {
-     "title": "김병준 전 사랑의열매 회장 별세…진보·보수 넘나든 정책 전문가",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-11-30T23:18:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96295"
+     "title": "美, 중국과 정상회담 2주 앞두고 자국 기업에 '中 주의보' 내려",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-11-30T22:58:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147708"
     },
     {
-     "title": "[키워드 NOW] 김병준 별세",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-11-30T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654399?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "재건축",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T22:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김시은 광주시의회 의원, 경안시장 공영주차장 재건축 전반 재검토 촉구",
-     "press": "m-i.kr",
-     "publishedAt": "2026-11-30T23:42:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025347"
-    },
-    {
-     "title": "\"새집 짓는데 세금 폭탄까지?\"…분당 재건축 8개 단지 집단 반발",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-11-30T23:16:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089638"
-    },
-    {
-     "title": "분당 27억 대형 아파트 모친과 공동 매수해 ‘1+1 재건축’ 합가… 전문...",
-     "press": "newsis.com",
-     "publishedAt": "2026-11-30T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014354737?sid=101"
+     "title": "미, 미중정상회담 2주 앞두고 자국 기업에 '중국 주의보' 발령",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-11-30T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407079?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
-  "matched": 929,
-  "avgLeadMin": 762,
+  "flagged": 1919,
+  "matched": 927,
+  "avgLeadMin": 763,
   "recent": [
    {
     "keyword": "고등어 가격 상승",
