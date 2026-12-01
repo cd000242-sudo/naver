@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T23:11:33.026Z",
+ "builtAt": "2026-12-01T23:21:36.136Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 27,
  "candidates": [
   {
+   "keyword": "전도연 여우주연상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 34,
+   "recent20": 13,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T21:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전도연, 美 뉴욕비평가협회 여우주연상…아시아 배우 최초",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T23:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014357567"
+    },
+    {
+     "title": "'가능한 사랑', 뉴욕비평가협회 2관왕…전도연 아시아 최초 여우주연상",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-01T23:18:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110178046269"
+    },
+    {
+     "title": "전도연, 뉴욕영화비평가협회 여우주연상…아시아 배우 최초 쾌거",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T23:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771950"
+    }
+   ]
+  },
+  {
    "keyword": "특수하고 공고한 관계",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-01T21:45:00.000Z",
+   "articles90": 27,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 \"북중관계 발전은 대외정책 제1의 전략적 과업\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-01T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538006?sid=104"
+    },
     {
      "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
      "press": "yonhapnewstv.co.kr",
@@ -33,12 +71,6 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-01T22:58:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327121/?sc=Naver"
-    },
-    {
-     "title": "北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931984?sid=100"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
    "firstArticleAt": "2026-12-01T22:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836954?sid=102"
+    },
     {
      "title": "원주 문막읍 영동고속도 역주행 승용차, 버스와 충돌···80대 부부 숨져",
      "press": "khan.co.kr",
@@ -65,12 +103,38 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-01T23:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003705195?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 8,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자·SK하이닉스, 프리마켓 동반 강세…美 반도체주 급등 영향",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155416"
     },
     {
-     "title": "원주 영동고속도로서 역주행 차량 등 6대 충돌…80대 부부 숨져",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321397?sid=102"
+     "title": "[잠든 사이 월가] 반도체지수 4.7%↑…엔비디아·브로드컴이 상승 이끌...",
+     "press": "junggi.co.kr",
+     "publishedAt": "2026-12-01T23:12:00.000Z",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38732"
+    },
+    {
+     "title": "[박정식의 국내 주식시황] 인공지능(AI) 및 반도체 저가 매수세 지속으...",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-01T23:12:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306305"
     }
    ]
   },
@@ -80,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 5,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-01T21:47:00.000Z",
+   "firstArticleAt": "2026-12-01T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “한중일 생산 땐 엄청난 관세”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "https://www.viva100.com/article/20261202500085"
+    },
     {
      "title": "'관세 장벽' 세운 美, 현대차 로봇에 관심…보스턴다이내믹스 찾는다",
      "press": "fnnews.com",
@@ -97,12 +167,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-01T23:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161765?sid=104"
-    },
-    {
-     "title": "“관세 없으면 미국은 웃음거리”…트럼프, 한·일 겨냥 관세 압박",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-01T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369330?sid=104"
     }
    ]
   },
@@ -112,12 +176,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 3,
    "press": 9,
-   "firstArticleAt": "2026-12-01T21:48:00.000Z",
+   "firstArticleAt": "2026-12-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유조선 피격에 트럼프 강경 발언까지…국제유가 5% 가까이 급등",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-01T23:18:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82234"
+    },
     {
      "title": "중동 해상 긴장에 국제유가 급등…브렌트유 94달러 돌파",
      "press": "news.tf.co.kr",
@@ -129,12 +199,6 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-01T23:02:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088775"
-    },
-    {
-     "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-01T22:34:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977"
     }
    ]
   },
@@ -143,10 +207,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T21:42:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,12 +240,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-01T21:51:00.000Z",
+   "firstArticleAt": "2026-12-01T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국, 일본 크로스 세 번에 와르르...U-17 월드컵16강 좌절",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/018/0006418645"
+    },
     {
      "title": "U-17 월드컵 한일전 패배, 공일증 우려",
      "press": "topstarnews.net",
@@ -193,44 +263,6 @@
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-01T22:42:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/411/0000090784"
-    },
-    {
-     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179563"
-    }
-   ]
-  },
-  {
-   "keyword": "전광훈 구속영장 기각",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T21:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'불법 정치자금 혐의' 전광훈 구속영장 기각…취재진에 막말도",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-01T22:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980758?sid=102"
-    },
-    {
-     "title": "\"너 나한테 죽을래\"…전광훈, '교회 자금 102억 빼돌렸냐'는 취재진에 막...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612792?sid=102"
-    },
-    {
-     "title": "[천지일보 이슈종합] 북중 정상회담·김정은 방중·전광훈 구속 기각·세...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453921"
     }
    ]
   },
@@ -239,13 +271,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-01T22:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "9년째 예쁘게 만나는데 “결혼 안할거면 놔줘라?”…이광수♥이선빈, 커...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284864"
+    },
     {
      "title": "마스크·모자도 없이… 공원서 배드민턴 데이트 딱 걸린 '톱배우 커플'",
      "press": "wikitree.co.kr",
@@ -257,12 +295,38 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-01T22:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000787106"
+    }
+   ]
+  },
+  {
+   "keyword": "고양시",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고양시, 장항사거리 좌회전 차로 증설 완료…출퇴근길 교통혼잡 개선",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261202500005"
     },
     {
-     "title": "“결혼은 언제?” 9년 열애 이광수♥이선빈, 공원 배드민턴 데이트 목격...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T22:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647760"
+     "title": "고양시, 자족용지 활성화 TF 2차 회의 개최…공업물량 확보 총력",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261202500008"
+    },
+    {
+     "title": "고양시, 고양연구원장에 김달수·고양문화재단 대표에 최창의 임명",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-01T23:14:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261201500536"
     }
    ]
   },
@@ -271,13 +335,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-01T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "中, 韓日 등 49개국 무비자 정책 2028년 말까지 연장",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889155"
+    },
     {
      "title": "中, 韓·日 등 49개국 무비자 입국 정책 2028년 말까지 전격 연장",
      "press": "g-enews.com",
@@ -289,44 +359,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-01T22:38:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179568"
-    },
-    {
-     "title": "중국 무비자 입국 2028년 말까지 연장…입국 거부 주의",
-     "press": "dongponews.net",
-     "publishedAt": "2026-12-01T22:06:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62025"
     }
    ]
   },
   {
-   "keyword": "양홍원 원현주 엇갈린 근황",
+   "keyword": "논술",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-01T21:46:00.000Z",
+   "firstArticleAt": "2026-12-01T21:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원현주, 양홍원과 극과극 일상…딸 양육 중 근황에 \"공구 열자\"·\"유튜브...",
-     "press": "xportsnews.com",
+     "title": "[투데이 라인업] 내년도 예산안 법정 처리 시한 / '한양대 논술 부정행...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-01T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980770?sid=102"
+    },
+    {
+     "title": "\"커닝 안 걸렸는데?\"...한양대 논술 부정행위자, 약대 2곳서도 범행",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-01T23:06:00.000Z",
+     "link": "https://www.insight.co.kr/news/584381"
+    },
+    {
+     "title": "'한양대 논술 부정행위' 20대, 2건 추가 자백…오늘 구속 갈림길",
+     "press": "mbn.co.kr",
      "publishedAt": "2026-12-01T22:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085943"
-    },
-    {
-     "title": "양홍원, 원현주에 ‘5억짜리 신혼집’ 내줬나…이혼 후 엇갈린 근황",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T22:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284846"
-    },
-    {
-     "title": "양홍원은 여자 사진 올리는데…원현주는 아픈 딸 걱정",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T21:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005449326"
+     "link": "https://n.news.naver.com/mnews/article/057/0001980757?sid=102"
     }
    ]
   },
@@ -363,43 +427,43 @@
    ]
   },
   {
-   "keyword": "고양시",
+   "keyword": "인공지능",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T22:23:00.000Z",
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2026-12-01T23:12:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "고양시 자족기능 강화 핵심 '공업지역 물량' 확보 총력",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418620?sid=100"
+     "title": "하루 만에 반년 치 의뢰 거절했다…자율형 인공지능 해킹에 갇힌 보안업...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T23:16:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612020748201353fda4f5ab74_1"
     },
     {
-     "title": "고양시, 6·25전쟁 참전유공자 유가족에 ‘화랑무공훈장’ 전수",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836944?sid=102"
+     "title": "[박정식의 국내 주식시황] 인공지능(AI) 및 반도체 저가 매수세 지속으...",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-01T23:12:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306305"
     },
     {
-     "title": "민경선 고양시장, 창릉·대곡 산업용지 확보에 ‘직접 나서’",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-01T22:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/382/0001307939?sid=102"
+     "title": "[굿모닝! 글로벌 뉴욕증시] 반도체 및 인공지능(AI) 저가 매수세 지속으...",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-01T23:12:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306304"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1911,
-  "matched": 887,
-  "avgLeadMin": 727,
+  "flagged": 1913,
+  "matched": 885,
+  "avgLeadMin": 726,
   "recent": [
    {
     "keyword": "뉴욕증시 상승",
