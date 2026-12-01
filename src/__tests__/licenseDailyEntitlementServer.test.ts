@@ -1,9 +1,14 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const functionSource = (name: string) => source.match(new RegExp(`function ${name}\\([^]*?\\n\\}`))?.[0] || '';
 function fixture(patch: Record<string, unknown> = {}) {
   const headers = ['code', 'type', 'customDays', 'expiresAt', 'blocked', 'used', 'platform'];
@@ -34,7 +39,7 @@ function fixture(patch: Record<string, unknown> = {}) {
     writes: () => writes };
 }
 
-describe('read-only authenticated code-license feature endpoint', () => {
+describeGas('read-only authenticated code-license feature endpoint', () => {
   it('supports already-used non-ALL code licenses without activation or renewal writes', () => {
     const api = fixture(); const value = api.call();
     expect(value.valid).toBe(true); expect(value.entitlements.dailyPublishing).toBe(true); expect(api.writes()).toBe(0);

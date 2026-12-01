@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mkdtemp, mkdir, readFile, writeFile, rm, access } from 'node:fs/promises';
+import { realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { EventEmitter } from 'node:events';
@@ -32,7 +33,9 @@ async function noManifest() { await expect(access(path.join(directory, 'manifest
 
 beforeEach(async () => {
   vi.clearAllMocks();
-  root = await mkdtemp(path.join(tmpdir(), 'daily-producer-'));
+  // macOS reports os.tmpdir() as /var/..., a link to /private/var/...; the producer rejects any path that
+  // resolves elsewhere, so the fixture must start from the real directory (a no-op on Windows).
+  root = await mkdtemp(path.join(realpathSync.native(tmpdir()), 'daily-producer-'));
   input = { userDataDir: root, jobId: 'job-1', accountId: 'account-1', blogId: 'blog-1', categoryId: '1',
     captureCategory: 'issue', sourceUrl: 'https://capture-fixture.org/article', title: 'Fixture article', headings: ['First', 'Second', 'Third', 'Fourth'] };
   directory = getDailyOfficialCaptureBatchDirectory(root, input.jobId);

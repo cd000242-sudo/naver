@@ -1,11 +1,16 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
 // Guest (no login) reading of the community, server side: only the operator boards (notice, news) are open to a
 // visitor without a token; everything else stays LOGIN_REQUIRED. The real handlers run against fixture sheets.
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const functionSource = (name: string) => {
   const found = source.match(new RegExp(`\\nfunction ${name}\\([^]*?\\n\\}`))?.[0];
   if (!found) throw new Error(`missing function ${name}`);
@@ -90,7 +95,7 @@ const expectGuestSafe = (items: Array<Record<string, unknown>>) => {
   }
 };
 
-describe('guest reads: notice and news only', () => {
+describeGas('guest reads: notice and news only', () => {
   it('feed "all" without a token lists only notice/news posts, no profile, guest-safe items, no top-log write', () => {
     const api = server();
     const out = api.call('handleCommunityFeed', { board: 'all' });
@@ -157,7 +162,7 @@ describe('guest reads: notice and news only', () => {
   });
 });
 
-describe('member reads stay as they were', () => {
+describeGas('member reads stay as they were', () => {
   it('a member sees every board, mine/liked, grades, comments, and the view counts', () => {
     const api = server();
     const feed = api.call('handleCommunityFeed', { communityToken: 'good', board: 'all' });

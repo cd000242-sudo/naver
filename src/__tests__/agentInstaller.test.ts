@@ -381,8 +381,12 @@ describe('loginAgent', () => {
   //   stdout/stderr 0바이트, OAuth URL 미출력). 그래서 codex/claude 처럼
   //   startSpawnSession 으로 출력에서 URL을 긁는 계약이 성립하지 않는다.
   //   이전 단언(spawn 커맨드 = 'agy', args = [])은 없는 동작을 박제한 것이라 교체한다.
-  // openAgyTerminal 은 win32(cmd start)·darwin(open -a Terminal)만 안다 — 리눅스에선 설계대로 spawn_failed 를 던진다
-  it.skipIf(process.platform !== 'win32' && process.platform !== 'darwin')('gemini → 콘솔 창에서 agy 로그인 (파이프 세션 아님)', async () => {
+  // openAgyTerminal 은 win32(cmd start)·darwin(open -a Terminal)만 안다 — 리눅스에선 설계대로 spawn_failed 를 던진다.
+  // Windows-only: this case asserts the Windows launch path (resolveWindowsSpawnTarget mock, drive-letter
+  // paths). On macOS the launcher needs a real agy on PATH, which a runner does not have, so it failed with
+  // "agy not found". The macOS launcher (open -a Terminal) is covered in agyLoginLaunch.test.ts with a
+  // fake agy in a temp folder.
+  it.skipIf(process.platform !== 'win32')('gemini → 콘솔 창에서 agy 로그인 (파이프 세션 아님)', async () => {
     // 1회차: 미로그인 → 터미널을 열고 폴링. 2회차부터: 로그인 완료.
     const loggedOut = {
       provider: 'gemini', installed: true, version: '1.1.18',
@@ -408,6 +412,39 @@ describe('loginAgent', () => {
     expect(spawnArgs).not.toContain('gemini-cli');
     expect(resolveWindowsSpawnTargetMock).toHaveBeenCalled();
   }, 20_000);
+
+  // Host-neutral counterpart of the Windows case above: the console launcher is replaced, so this checks what
+  // loginAgent does around it on every host (the macOS runner has no agy for the real launcher to open).
+  // The describe's beforeEach already answers the first status probe as "not logged in".
+  it('gemini → hands the sign-in to the interactive console login and returns the verified status', async () => {
+    const login = vi.fn().mockResolvedValue(undefined);
+    vi.doMock('../agentCli/agyLogin', () => ({ loginAgyInInteractiveTerminal: login }));
+    try {
+      detectAgentMock.mockResolvedValue({
+        provider: 'gemini', installed: true, version: '1.1.18', loggedIn: true, available: true, detail: 'Antigravity 로그인됨',
+      });
+      await expect(loginAgent('gemini')).resolves.toMatchObject({ loggedIn: true, loginAction: 'authenticated' });
+      expect(login).toHaveBeenCalledOnce();
+      expect(login).toHaveBeenCalledWith(expect.any(Number));
+      expect(detectAgentMock).toHaveBeenCalledTimes(2);
+      expect(startSessionMock).not.toHaveBeenCalled();
+      expect(spawnMock).not.toHaveBeenCalled();
+    } finally { vi.doUnmock('../agentCli/agyLogin'); }
+  });
+
+  it('gemini → fails with the detected reason when the console login leaves no usable credential', async () => {
+    const login = vi.fn().mockResolvedValue(undefined);
+    vi.doMock('../agentCli/agyLogin', () => ({ loginAgyInInteractiveTerminal: login }));
+    try {
+      detectAgentMock.mockResolvedValue({
+        provider: 'gemini', installed: true, version: '1.1.18', loggedIn: false, available: false, errorCode: 'not_logged_in',
+        detail: 'Antigravity 로그인 상태를 확인하지 못했습니다.',
+      });
+      await expect(loginAgent('gemini')).rejects.toMatchObject({ code: 'not_logged_in', provider: 'gemini' });
+      expect(login).toHaveBeenCalledOnce();
+      expect(detectAgentMock).toHaveBeenCalledTimes(2);
+    } finally { vi.doUnmock('../agentCli/agyLogin'); }
+  });
 
   it('keeps login stdin interactive and reports one validated browser URL without opening it', async () => {
     const onLoginUrl = vi.fn();

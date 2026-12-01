@@ -1,13 +1,18 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
 // Correcting a licence that was issued for the wrong product (2026-11-24: bank approval issued 올인원 for
 // single-product orders). The admin action update-code could change the expiry but not the product.
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const body = source.match(/\nfunction handleUpdateCode\([^]*?\n\}/)?.[0];
-if (!body) throw new Error('missing function handleUpdateCode');
+if (gas !== null && !body) throw new Error('missing function handleUpdateCode');
 
 function server() {
   const headers = ['code', 'platform', 'type', 'used', 'expiresAt', 'customDays', 'userId', 'userPassword', 'naverId', 'naverPassword'];
@@ -29,7 +34,7 @@ function server() {
   return { update: (context as unknown as { handleUpdateCode: (d: unknown) => any }).handleUpdateCode, row: rows[1] };
 }
 
-describe('update-code: correcting the product of a licence', () => {
+describeGas('update-code: correcting the product of a licence', () => {
   it('changes the product and the expiry together and leaves the account untouched', () => {
     const { update, row } = server();
     const result = update({ code: 'BK-AAAA', platform: 'NAVER', expiresAt: '2026-10-19T00:00:00.000Z' });

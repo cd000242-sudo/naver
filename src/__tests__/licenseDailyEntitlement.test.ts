@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { resolve } from 'node:path';
 import { createDailyEntitlementGate, parseServerDailyEntitlement } from '../licenseDailyEntitlement.js';
@@ -90,8 +90,12 @@ describe('main-only entitlement gate', () => {
   });
 });
 
-describe('Apps Script issued-term authority', () => {
-  const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips this suite; the owner's PC runs it.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+describe.skipIf(gas === null)('Apps Script issued-term authority', () => {
+  const source = gas ?? '';
   const match = source.match(/function dailyPublishingEntitlements_\([^]*?\n\}/);
   const context = vm.createContext({ Date, Number, String, Boolean, Object, Array });
   if (match) vm.runInContext(match[0], context);

@@ -1,12 +1,17 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
 
 // Card payments of the store, server side (owner report 2026-11-24: paying for 올인원 by card answered
 // "올바르지 않은 상품입니다"). The store sends ids such as 'all-yearly' with the VAT-included amount; the server
 // must read that id, check the amount against today's price, and never fall back to an old product of the same name.
-const source = readFileSync(resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs'), 'utf8');
+// The Apps Script server lives OUTSIDE this repo (the admin-panel folder next to the checkout, never copied in).
+// A machine without it (macOS release runner, CI, another PC) skips these suites; the owner's PC runs them all.
+const gasPath = resolve(__dirname, '../../../admin-panel/google-apps-script-code.gs');
+const gas = existsSync(gasPath) ? readFileSync(gasPath, 'utf8') : null;
+const source = gas ?? '';
+const describeGas = describe.skipIf(gas === null);
 const functionSource = (name: string) => {
   const found = source.match(new RegExp(`\\nfunction ${name}\\([^]*?\\n\\}`))?.[0];
   if (!found) throw new Error(`missing function ${name}`);
@@ -59,7 +64,7 @@ function server(siteContent: unknown = {}, siteReads = { count: 0 }) {
   return { fn: context as unknown as Record<string, (...args: unknown[]) => any>, log };
 }
 
-describe('store card payments: reading the product id', () => {
+describeGas('store card payments: reading the product id', () => {
   it('accepts the bundle for every term at the VAT-included price (the owner report: 올인원 1년 · 영구제 were refused)', () => {
     const { fn } = server();
     expect(fn.resolveStoreOrder_('all-monthly', 55000)).toMatchObject({ ok: true, term: 'monthly', amount: 55000, platform: 'ALL' });
@@ -109,7 +114,7 @@ describe('store card payments: reading the product id', () => {
   });
 });
 
-describe('store card payments: card registration (monthly subscription)', () => {
+describeGas('store card payments: card registration (monthly subscription)', () => {
   it('a store monthly product subscribes at today’s price and is stored apart from the old id of the same name', () => {
     const { fn } = server();
     expect(fn.subscriptionProductFor_('naver-monthly', 31900)).toMatchObject({ productId: 'store:naver-monthly@NAVER', product: { amount: 31900, platform: 'NAVER', days: 30 } });
@@ -187,7 +192,7 @@ describe('store card payments: card registration (monthly subscription)', () => 
   });
 });
 
-describe('store card payments: one-time payment (instalments are chosen in the Toss window)', () => {
+describeGas('store card payments: one-time payment (instalments are chosen in the Toss window)', () => {
   const pay = (product: string, amount: number, extra: Record<string, unknown> = {}) => ({
     callback: 'cb', paymentKey: `pk_${product}_${amount}`, orderId: `LP_${amount}`, amount: String(amount), email: 'buyer@example.test', product, ...extra,
   });

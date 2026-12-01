@@ -33,15 +33,20 @@ test('image replacement and addition offer large previews without changing selec
     page.on('dialog', dialog => { void dialog.dismiss(); });
     await expect(page.locator('#refresh-posts-list-btn')).toHaveAttribute('data-listener-added', 'true', { timeout: 45_000 });
     await page.waitForFunction(() => (window as any).__ldbPostsBound === true);
-    const imageSetup = await page.evaluate(async imagePath => {
-      const api = (window as any).api;
-      const license = await api.getLicense();
-      const userId = license?.license?.userId || await api.getDeviceId();
-      await api.saveConfig({ __userId: userId, customImageSavePath: imagePath });
-      return { configured: (await api.getConfig()).customImageSavePath,
-        files: await api.readDir(imagePath), folders: await api.readDirWithStats(imagePath) };
-    }, imageBase);
-    expect(imageSetup.configured).toBe(imageBase);
+    // Startup account activation can land in the middle of this save and drop the field (seen on the
+    // macOS runner, 2026-12-01). This is fixture setup, so save again until the folder is what we set.
+    let imageSetup: any;
+    await expect(async () => {
+      imageSetup = await page.evaluate(async imagePath => {
+        const api = (window as any).api;
+        const license = await api.getLicense();
+        const userId = license?.license?.userId || await api.getDeviceId();
+        await api.saveConfig({ __userId: userId, customImageSavePath: imagePath });
+        return { configured: (await api.getConfig()).customImageSavePath,
+          files: await api.readDir(imagePath), folders: await api.readDirWithStats(imagePath) };
+      }, imageBase);
+      expect(imageSetup.configured).toBe(imageBase);
+    }).toPass({ timeout: 30_000 });
     expect(imageSetup.files).toContain(folder);
     expect(imageSetup.folders.some((entry: any) => entry.name === folder && entry.isDirectory)).toBe(true);
     await app.evaluate(({ BrowserWindow }, post) => {
