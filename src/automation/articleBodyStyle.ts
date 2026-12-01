@@ -1,10 +1,10 @@
 /**
  * [2026-11-29] Article body format switch (reference post v01~v05 measured on the same phone width).
  *
- * 'modern' (opt-in until confirmed in the real NAVER editor, 2026-12-01): coloured bold subheadings as plain paragraphs, NAVER quotation 1 for a remark,
+ * 'modern' (default; confirmed in the real NAVER editor by a draft save on 2026-12-01): coloured bold subheadings as plain paragraphs, NAVER quotation 1 for a remark,
  *   one coloured bold phrase instead of pastel highlights, the primary keyword bolded a few times,
  *   and the closing reader question in the accent colour.
- * 'classic' (default): the previous format (quotation 2 subheadings + pastel highlights).
+ * 'classic': the previous format (quotation 2 subheadings + pastel highlights).
  * Shopping (affiliate) posts always stay classic — their underline quotation 4 is a separate decision.
  *
  * Line breaking and left alignment are unchanged in both formats (richTextPaste flow mode).
@@ -44,7 +44,7 @@ export interface ModernRichFormat {
 }
 
 export function normalizeBodyStyleSetting(value: unknown): ArticleBodyStyle {
-  return String(value ?? '').trim().toLowerCase() === 'modern' ? 'modern' : 'classic';
+  return String(value ?? '').trim().toLowerCase() === 'classic' ? 'classic' : 'modern';
 }
 
 export function bodyStyleEnvValue(config: { bodyStyle?: unknown } | null | undefined): ArticleBodyStyle {

@@ -14,25 +14,25 @@ import {
 } from '../automation/articleBodyStyle';
 
 describe('article body style (2026-11-29 reference-post format)', () => {
-  it('defaults to the previous format until the new one is confirmed in the real editor; only an explicit "modern" turns it on', () => {
-    expect(normalizeBodyStyleSetting(undefined)).toBe('classic');
-    expect(normalizeBodyStyleSetting('')).toBe('classic');
-    expect(normalizeBodyStyleSetting(' Modern ')).toBe('modern');
-    expect(normalizeBodyStyleSetting('classic')).toBe('classic');
-    expect(normalizeBodyStyleSetting('anything-else')).toBe('classic');
+  it('defaults to the new format (confirmed in the real editor 2026-12-01); only an explicit "classic" restores the old one', () => {
+    expect(normalizeBodyStyleSetting(undefined)).toBe('modern');
+    expect(normalizeBodyStyleSetting('')).toBe('modern');
+    expect(normalizeBodyStyleSetting('modern')).toBe('modern');
+    expect(normalizeBodyStyleSetting(' Classic ')).toBe('classic');
+    expect(normalizeBodyStyleSetting('anything-else')).toBe('modern');
   });
 
   it('keeps shopping (affiliate) posts on the old format regardless of the setting', () => {
     expect(resolveArticleBodyStyle({ contentMode: 'affiliate' })).toBe('classic');
     expect(resolveArticleBodyStyle({ contentMode: 'seo', affiliateLink: 'https://naver.me/x' })).toBe('classic');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('classic');
-    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'modern' })).toBe('modern');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed' })).toBe('modern');
+    expect(resolveArticleBodyStyle({ contentMode: 'homefeed', setting: 'classic' })).toBe('classic');
   });
 
   it('maps the config value onto the env key the automation reads', () => {
     expect(BODY_STYLE_ENV_KEY).toBe('BLN_BODY_STYLE');
     expect(bodyStyleEnvValue({ bodyStyle: 'classic' })).toBe('classic');
-    expect(bodyStyleEnvValue({})).toBe('classic');
+    expect(bodyStyleEnvValue({})).toBe('modern');
   });
 
   it('reads the primary keyword from the embedded policy context, never a whole title', () => {
