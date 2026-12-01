@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:17:08.603Z",
+ "builtAt": "2026-12-01T22:31:07.866Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,267 +8,394 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "전광훈 구속영장 기각",
+   "keyword": "뉴욕증시 상승",
    "sources": [
-    "signal.bz",
+    "daum"
+   ],
+   "articles90": 54,
+   "recent20": 7,
+   "press": 42,
+   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
+    },
+    {
+     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
+    },
+    {
+     "title": "[뉴욕증시 마감] 반도체주 강세에 3일째 상승…나스닥 1.3%↑",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T22:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202071800660"
+    }
+   ]
+  },
+  {
+   "keyword": "나스닥 1.31% 상승",
+   "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 0,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T10:48:00.000Z",
+   "articles90": 45,
+   "recent20": 7,
+   "press": 39,
+   "firstArticleAt": "2026-12-01T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'교회돈 102억' 자유통일당에 전광훈 구속영장 기각… \"증거인멸·도주...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T11:56:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453875"
+     "title": "국채금리 5.06%도 뚫었다…AI 반도체 랠리에 나스닥 2만 4800 돌파 ·12월...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565223938934"
     },
     {
-     "title": "교회 자금 100억원 '자유통일당 기부 의혹' 전광훈 구속영장 기각",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449221?sid=102"
+     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
     },
     {
-     "title": "교회 돈 102억원, 대여냐 기부냐…전광훈 목사 구속 면했다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771889?sid=102"
+     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
     }
    ]
   },
   {
-   "keyword": "유시민",
+   "keyword": "북중정상회담 보도",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T10:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 국힘이 총선 압승\"(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321167?sid=100"
-    },
-    {
-     "title": "유시민 \"'권력 중독' 이재명, 모든 증상 윤석열과 닮아간다\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-01T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139055?sid=100"
-    },
-    {
-     "title": "쪼개지는 민주당…유시민 독설에 '명청대전' 격화",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-01T12:02:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123168"
-    }
-   ]
-  },
-  {
-   "keyword": "한양대 논술 카메라 부정행위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 2,
+   "articles90": 17,
+   "recent20": 6,
    "press": 17,
-   "firstArticleAt": "2026-12-01T10:48:00.000Z",
+   "firstArticleAt": "2026-12-01T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한양대 논술 부정행위 수험생, 약대 시험 2곳서도 ‘커닝 자백’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771894?sid=102"
-    },
-    {
-     "title": "한양대 논술시험 ‘초소형 카메라’ 수험생, 부정행위 2건 추가 자백",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688319?sid=102"
-    },
-    {
-     "title": "'한양대 논술 부정행위' 내일 구속 기로…대학 2곳서 추가 범행 정황",
+     "title": "[속보]北, 북중 정상회담 보도…\"특수·공고한 전략적 관계\"",
      "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449225?sid=102"
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449329?sid=100"
+    },
+    {
+     "title": "[속보] 北 북중정상회담 보도…\"시진핑, 北사회주의 위업 지지 불변 재...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321376?sid=100"
+    },
+    {
+     "title": "[속보] 北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T22:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088764"
     }
    ]
   },
   {
-   "keyword": "중국 무비자 연장",
+   "keyword": "호르무즈 유조선 피격 유가",
    "sources": [
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T10:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010246"
-    },
-    {
-     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
-    },
-    {
-     "title": "중국 무비자 28년까지 연장…24시간 신고",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T11:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290857"
-    }
-   ]
-  },
-  {
-   "keyword": "이호 교수, 전북대 총장 후보 1순위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T10:52:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-01T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전북대 새 총장 후보에 이호 교수… 3차 결선서 57.17% 득표",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-01T12:08:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889272"
+     "title": "국제유가, 호르무즈 유조선 잇단 기뢰 피격에 5%가량 급등",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149"
     },
     {
-     "title": "이호 교수, 전북대 총장임용후보자선거 1순위…결선서 57.17%",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T12:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769270"
+     "title": "[뉴욕유가] 트럼프 강경 발언에 전쟁 장기화 우려…WTI 4.9% 급등",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-01T22:16:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447529"
     },
     {
-     "title": "차기 전북대 총장 후보 1순위, 법의학자 이호 교수",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-01T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
+     "title": "국제유가, 호르무즈해협 유조선 잇단 기뢰 피격 등 영향 상승-WTI 5%대...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-01T22:06:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448023"
     }
    ]
   },
   {
-   "keyword": "쿠팡 허위 세금계산서 수사",
+   "keyword": "휴머노이드 로봇",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“들썩이는 로봇주, 지금이라도?”…전문가가 던진 경고는",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418616?sid=101"
+    },
+    {
+     "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-01T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002447777?sid=105"
+    },
+    {
+     "title": "[휴머노이드와 손/②]폴더블폰 기술 꺼낸 삼성…부품사도 '손' 개발",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-01T22:00:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120794"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[포토뉴스] 건양대병원 허규찬 교수 연구팀, 한국인 중간 대장암 임상·...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431097"
+    },
+    {
+     "title": "[포토뉴스] 한남대 '잔재미'팀, AI부트캠프 경진대회 교육부장관상 수상",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431096"
+    },
+    {
+     "title": "[포토뉴스] 국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:28:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431095"
+    }
+   ]
+  },
+  {
+   "keyword": "100일의 거짓말",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-01T11:11:00.000Z",
+   "firstArticleAt": "2026-12-01T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688311?sid=102"
+     "title": "'기프트'·'신의 구슬', '100일의 거짓말' 흥행 빈자리 채울 주인공은? ...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021415"
     },
     {
-     "title": "경찰, 쿠팡 '허위 세금계산서 발급' 의혹 본격 수사",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126022"
+     "title": "[인터뷰] '100일의 거짓말' 김중희 \"'이민 가라'는 반응도…응원 받는 役...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T22:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201141746172"
     },
     {
-     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
+     "title": "[조수진의 패션 잉글리쉬] 거짓 이름, 진짜 옷_'100일의 거짓말'이 입은...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-01T22:00:00.000Z",
+     "link": "http://www.joynews24.com/view/2032643"
+    }
+   ]
+  },
+  {
+   "keyword": "전광훈 구속영장 기각",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T21:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[천지일보 이슈종합] 북중 정상회담·김정은 방중·전광훈 구속 기각·세...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453921"
+    },
+    {
+     "title": "'정치자금법 위반 혐의' 전광훈 목사 구속영장 기각",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-01T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087358?sid=102"
+    },
+    {
+     "title": "[뉴스픽] 교회 돈 102억 원 자유통일당 기부 의혹 전광훈 구속영장 기각",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539378?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "새만금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357489?sid=102"
+    },
+    {
+     "title": "새만금 RE100 산단 청사진 ‘기대반 우려반’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179734?sid=102"
+    },
+    {
+     "title": "카리, 새만금에 이차전지 염폐수 자원화 공장 착공",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-01T21:04:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306349"
+    }
+   ]
+  },
+  {
+   "keyword": "조운파 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'옥경이'·'빈잔' 작사-'칠갑산' 작곡 조운파 별세...향년 83세",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T22:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786313"
+    },
+    {
+     "title": "'옥경이' 작사-'칠갑산' 작곡한 조운파 별세…향년 83세",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T21:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004215969"
+    },
+    {
+     "title": "‘칠갑산’·‘옥경이’ 남기고… 작사가 조운파 별세",
+     "press": "segye.com",
+     "publishedAt": "2026-12-01T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179739?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1894,
-  "matched": 865,
-  "avgLeadMin": 725,
+  "flagged": 1908,
+  "matched": 888,
+  "avgLeadMin": 735,
   "recent": [
    {
-    "keyword": "채권",
-    "hitKeyword": "채권 개미 급증",
-    "hitAt": "2026-12-01T21:00:00+09:00",
-    "leadMin": 9092
+    "keyword": "교통",
+    "hitKeyword": "분당 초등학교 통일교육 논란",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 6715
    },
    {
-    "keyword": "서인영 예비 남편 초혼",
-    "hitKeyword": "서인영 네일 제거",
-    "hitAt": "2026-12-01T21:00:00+09:00",
-    "leadMin": 2798
+    "keyword": "부산 도시철도",
+    "hitKeyword": "부산도시철도 운전실 침입",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 2664
    },
    {
-    "keyword": "서인영 예비 남편",
-    "hitKeyword": "서인영 네일 제거",
-    "hitAt": "2026-12-01T21:00:00+09:00",
-    "leadMin": 2778
-   },
-   {
-    "keyword": "SM, 스테이씨 하이업 인수",
-    "hitKeyword": "SM 하이업엔터 인수",
-    "hitAt": "2026-12-01T20:30:00+09:00",
-    "leadMin": 114
-   },
-   {
-    "keyword": "SM, 스테이씨 소속 하이업 인수",
-    "hitKeyword": "SM 하이업엔터 인수",
-    "hitAt": "2026-12-01T20:30:00+09:00",
-    "leadMin": 84
-   },
-   {
-    "keyword": "개그맨 MC캉캉 별세",
-    "hitKeyword": "개그맨 김보규 별세",
-    "hitAt": "2026-12-01T20:00:00+09:00",
-    "leadMin": 256
-   },
-   {
-    "keyword": "이다해·세븐 결혼 3년 만에 딸",
-    "hitKeyword": "이다해 세븐 첫 딸 출산",
-    "hitAt": "2026-12-01T20:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "북중 정상회담",
+    "keyword": "시진핑·김정은 회담 종료",
     "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 54
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 533
    },
    {
-    "keyword": "네이버 멤버십",
-    "hitKeyword": "네이버 멤버십 개편",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "시진핑 인민대회당서 환영식",
+    "keyword": "김정은 북중관계 제1전략사업",
     "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 44
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 512
+   },
+   {
+    "keyword": "김정은 국빈 방중",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 482
+   },
+   {
+    "keyword": "김정은, 대외 관계 최우선",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 462
+   },
+   {
+    "keyword": "김정은, 시진핑 지지",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 452
+   },
+   {
+    "keyword": "U-17 월드컵 32강",
+    "hitKeyword": "U17 월드컵 한일전 완패",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 311
+   },
+   {
+    "keyword": "U-17 월드컵 32강 한국 0-3 일본",
+    "hitKeyword": "U17 월드컵 한일전 완패",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 170
+   },
+   {
+    "keyword": "시진핑 김정은 북중관계 강화",
+    "hitKeyword": "김정은 시진핑 정상회담",
+    "hitAt": "2026-12-02T07:00:00+09:00",
+    "leadMin": 110
    }
   ]
  }
