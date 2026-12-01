@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T15:18:18.357Z",
+ "builtAt": "2026-12-01T15:28:21.792Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 26,
-   "recent20": 9,
+   "recent20": 3,
    "press": 22,
    "firstArticleAt": "2026-12-01T14:00:00.000Z",
    "exclusive": false,
@@ -43,22 +43,22 @@
    ]
   },
   {
-   "keyword": "강균성 유하진 혼전순결",
+   "keyword": "강균성 아내 유하진 공개",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T13:58:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T13:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강균성♥유하진, 결혼 앞두고 스킨십에 위기 \"메인 빼고 할 건 다 해\"",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T15:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647729"
+     "title": "\"하객 800명\" 강균성, 결혼식서 ♥유하진 위한 '청혼' 축가…'눈물' ('동...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-01T15:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410306"
     },
     {
      "title": "강균성, 혼전순결도 지켰는데…14살 연하♥아내 \"이럴 거면 혼자 살아야...",
@@ -67,10 +67,10 @@
      "link": "https://m.entertain.naver.com/article/312/0000787085"
     },
     {
-     "title": "강균성, 혼전순결 지킨다더니..결혼식 직전 ♥아내와 스킨십 위기 \"너무...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471393"
+     "title": "강균성, '강민경 닮은꼴' 아내 유하진 공개(동상이몽2) [TV나우]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-01T15:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054723"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 2,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-01T14:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[ACLE] 대전, 'K리그 무덤' 말레이 원정서 조호르에 1-3 대패…10위 추락",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T15:16:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001405"
+    },
     {
      "title": "'1-3 완패' 대전하나시티즌, 조호르 원정서 체력·패스·결정력 모두 밀...",
      "press": "jbnews.com",
@@ -97,109 +103,6 @@
      "press": "sportschosun.com",
      "publishedAt": "2026-12-01T15:01:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/076/0004471390"
-    },
-    {
-     "title": "대전 말레이시아 원정서 무너졌다...조호르에 1-3 완패! ACLE 리그페이즈...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T14:41:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/117/0004129666"
-    }
-   ]
-  },
-  {
-   "keyword": "대전서 30대 여성 사망",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T14:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대전 흉기피습' 30대 여성 사망…30대 남성 긴급 체포했다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360719?sid=102"
-    },
-    {
-     "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 \"금품 노렸다\"(종합3보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475045?sid=102"
-    },
-    {
-     "title": "\"금품 노렸다\"…대전 30대 여성피습 피의자 경찰 진술",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357329?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "귀국한 조희대 대법원장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T14:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 대법원장, 해외순방 마치고 귀국",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321218?sid=102"
-    },
-    {
-     "title": "귀국하는 조희대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321217?sid=102"
-    },
-    {
-     "title": "해외순방 마치고 귀국하는 조희대 대법원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321216?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "전광훈 구속영장 기각",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T14:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "취재진에 \"죽을래\" 날 세운 전광훈, 구속영장은 기각",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T15:00:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088760"
-    },
-    {
-     "title": "'불법 정치자금 의혹' 전광훈 구속영장 기각...\"도주 우려 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T14:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440900?sid=102"
-    },
-    {
-     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T14:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305059?sid=102"
     }
    ]
   }
