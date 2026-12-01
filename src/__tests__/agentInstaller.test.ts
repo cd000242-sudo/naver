@@ -413,6 +413,39 @@ describe('loginAgent', () => {
     expect(resolveWindowsSpawnTargetMock).toHaveBeenCalled();
   }, 20_000);
 
+  // Host-neutral counterpart of the Windows case above: the console launcher is replaced, so this checks what
+  // loginAgent does around it on every host (the macOS runner has no agy for the real launcher to open).
+  // The describe's beforeEach already answers the first status probe as "not logged in".
+  it('gemini → hands the sign-in to the interactive console login and returns the verified status', async () => {
+    const login = vi.fn().mockResolvedValue(undefined);
+    vi.doMock('../agentCli/agyLogin', () => ({ loginAgyInInteractiveTerminal: login }));
+    try {
+      detectAgentMock.mockResolvedValue({
+        provider: 'gemini', installed: true, version: '1.1.18', loggedIn: true, available: true, detail: 'Antigravity 로그인됨',
+      });
+      await expect(loginAgent('gemini')).resolves.toMatchObject({ loggedIn: true, loginAction: 'authenticated' });
+      expect(login).toHaveBeenCalledOnce();
+      expect(login).toHaveBeenCalledWith(expect.any(Number));
+      expect(detectAgentMock).toHaveBeenCalledTimes(2);
+      expect(startSessionMock).not.toHaveBeenCalled();
+      expect(spawnMock).not.toHaveBeenCalled();
+    } finally { vi.doUnmock('../agentCli/agyLogin'); }
+  });
+
+  it('gemini → fails with the detected reason when the console login leaves no usable credential', async () => {
+    const login = vi.fn().mockResolvedValue(undefined);
+    vi.doMock('../agentCli/agyLogin', () => ({ loginAgyInInteractiveTerminal: login }));
+    try {
+      detectAgentMock.mockResolvedValue({
+        provider: 'gemini', installed: true, version: '1.1.18', loggedIn: false, available: false, errorCode: 'not_logged_in',
+        detail: 'Antigravity 로그인 상태를 확인하지 못했습니다.',
+      });
+      await expect(loginAgent('gemini')).rejects.toMatchObject({ code: 'not_logged_in', provider: 'gemini' });
+      expect(login).toHaveBeenCalledOnce();
+      expect(detectAgentMock).toHaveBeenCalledTimes(2);
+    } finally { vi.doUnmock('../agentCli/agyLogin'); }
+  });
+
   it('keeps login stdin interactive and reports one validated browser URL without opening it', async () => {
     const onLoginUrl = vi.fn();
     spawnMock.mockImplementationOnce(async (options) => {
