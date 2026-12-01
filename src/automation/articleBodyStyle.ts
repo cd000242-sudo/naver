@@ -50,6 +50,8 @@ export interface ArticleFormatPlan {
   readonly divider: boolean;
   readonly closingQuestionColor: boolean;
   readonly pullQuote: boolean;
+  /** Body text size in px (introduction, section bodies, conclusion). */
+  readonly bodyFontSize: number;
 }
 
 export interface ArticleFormatState {
@@ -79,12 +81,17 @@ export interface RichPasteOptions {
   readonly modern: ModernRichFormat | null;
 }
 
+const DEFAULT_BODY_FONT_SIZE = 19;
+/** Sizes the NAVER editor offers; a profile value outside this list falls back to the default. */
+const EDITOR_FONT_SIZES: readonly number[] = Object.freeze([11, 13, 15, 16, 19, 24, 28, 30]);
+
 const CLASSIC_PLAN: ArticleFormatPlan = Object.freeze({
   subheading: 'quotation-line',
   emphasis: 'highlight',
   divider: true,
   closingQuestionColor: false,
   pullQuote: false,
+  bodyFontSize: DEFAULT_BODY_FONT_SIZE,
 });
 
 const MODERN_PLAN: ArticleFormatPlan = Object.freeze({
@@ -93,6 +100,7 @@ const MODERN_PLAN: ArticleFormatPlan = Object.freeze({
   divider: true,
   closingQuestionColor: true,
   pullQuote: true,
+  bodyFontSize: DEFAULT_BODY_FONT_SIZE,
 });
 
 /** A missing, retired ('mix') or unknown value means 'recommended'. */
@@ -125,7 +133,13 @@ export function planFromProfile(profile: RecommendedFormatProfile): ArticleForma
     divider: profile.divider,
     closingQuestionColor: profile.closingQuestionColor && profile.emphasis !== 'highlight',
     pullQuote: profile.pullQuote,
+    bodyFontSize: EDITOR_FONT_SIZES.includes(profile.bodyFontSize) ? profile.bodyFontSize : DEFAULT_BODY_FONT_SIZE,
   });
+}
+
+/** Body text size for this post; 19 when no format state exists (the size the app always used). */
+export function bodyFontSizeFor(state: ArticleFormatState | null | undefined): number {
+  return state ? state.plan.bodyFontSize : DEFAULT_BODY_FONT_SIZE;
 }
 
 function planFor(style: ArticleBodyStyle, profile: RecommendedFormatProfile): ArticleFormatPlan {
@@ -205,6 +219,7 @@ export function describeArticleFormat(state: ArticleFormatState): string {
     SUBHEADING_LABEL[plan.subheading],
     EMPHASIS_LABEL[plan.emphasis],
     plan.divider ? '구분선 있음' : '구분선 없음',
+    ...(plan.bodyFontSize !== DEFAULT_BODY_FONT_SIZE ? [`본문 ${plan.bodyFontSize}`] : []),
     ...(plan.closingQuestionColor ? ['끝 질문 색 글씨'] : []),
     ...(plan.pullQuote ? ['말 한마디 인용구'] : []),
   ];

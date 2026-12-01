@@ -69,7 +69,7 @@ describe('article body style (recommended by default since 2026-12-01)', () => {
   });
 
   it('logs the chosen format; the recommended line shows what the profile switches on and off', () => {
-    const RECOMMENDED = '🎨 글 서식: 추천 서식(인용구 소제목 · 강조 없음 · 구분선 없음)';
+    const RECOMMENDED = '🎨 글 서식: 추천 서식(인용구 소제목 · 강조 없음 · 구분선 없음 · 본문 16)';
     const NEW = '🎨 글 서식: 새 서식(색 소제목 · 따옴표 인용구 · 색 강조)';
     const OLD = '🎨 글 서식: 기존 서식(인용구 소제목 · 형광펜)';
     const state = (contentMode: string, setting?: string) => createArticleFormatState({ contentMode, setting });

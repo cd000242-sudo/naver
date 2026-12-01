@@ -1,9 +1,12 @@
+import { readFileSync } from 'node:fs';
+import * as path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   RECOMMENDED_FORMAT_PROFILE,
   type RecommendedFormatProfile,
 } from '../automation/recommendedFormatProfile';
 import {
+  bodyFontSizeFor,
   createArticleFormatState,
   dividerEnabledFor,
   planFromProfile,
@@ -33,12 +36,31 @@ describe('recommended format profile (2026-12-01 home-feed measurement)', () => 
     expect(RECOMMENDED_FORMAT_PROFILE.sampleSize.last7Days).toBeGreaterThanOrEqual(RECOMMENDED_FORMAT_PROFILE.sampleSize.last3Days);
   });
 
-  it('records alignment and body font size without acting on them', () => {
+  it('records alignment only; the body font size is applied (2026-12-01 사장님 "텍스트 크기도 16으로")', () => {
     expect(RECOMMENDED_FORMAT_PROFILE.alignment).toBe('left');
     expect(RECOMMENDED_FORMAT_PROFILE.bodyFontSize).toBe(16);
     const plan = createArticleFormatState({ contentMode: 'homefeed' }).plan;
     expect(plan).not.toHaveProperty('alignment');
-    expect(plan).not.toHaveProperty('bodyFontSize');
+    expect(plan.bodyFontSize).toBe(16);
+    expect(bodyFontSizeFor(createArticleFormatState({ contentMode: 'homefeed' }))).toBe(16);
+  });
+
+  it('keeps 19 for the classic and new formats, shopping posts and a missing state', () => {
+    expect(bodyFontSizeFor(createArticleFormatState({ contentMode: 'homefeed', setting: 'classic' }))).toBe(19);
+    expect(bodyFontSizeFor(createArticleFormatState({ contentMode: 'homefeed', setting: 'modern' }))).toBe(19);
+    expect(bodyFontSizeFor(createArticleFormatState({ contentMode: 'affiliate' }))).toBe(19);
+    expect(bodyFontSizeFor(null)).toBe(19);
+  });
+
+  it('falls back to 19 when the profile names a size the NAVER editor does not have', () => {
+    expect(planFromProfile(withProfile({ bodyFontSize: 17 })).bodyFontSize).toBe(19);
+    expect(planFromProfile(withProfile({ bodyFontSize: 15 })).bodyFontSize).toBe(15);
+  });
+
+  it('every body paste of the editor takes its size from the format, not a fixed 19', () => {
+    const source = readFileSync(path.resolve(__dirname, '../automation/editorHelpers.ts'), 'utf8');
+    expect(source.match(/bodyFontSizeFor\(self\.__articleFormat\)/g)?.length).toBe(5);
+    expect(source).not.toMatch(/typeBodyWithRetry\([^;]*?,\s*19,?\s*\)/);
   });
 
   it('only names input routes the editor already has', () => {
@@ -55,6 +77,7 @@ describe('the format plan a post is typed with', () => {
       divider: false,
       closingQuestionColor: false,
       pullQuote: false,
+      bodyFontSize: 16,
     });
   });
 
@@ -72,6 +95,7 @@ describe('the format plan a post is typed with', () => {
       divider: true,
       closingQuestionColor: true,
       pullQuote: true,
+      bodyFontSize: 16,
     });
   });
 
@@ -83,6 +107,7 @@ describe('the format plan a post is typed with', () => {
       divider: true,
       closingQuestionColor: false,
       pullQuote: false,
+      bodyFontSize: 19,
     });
     expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', profile }).plan).toEqual({
       subheading: 'styled-text',
@@ -90,6 +115,7 @@ describe('the format plan a post is typed with', () => {
       divider: true,
       closingQuestionColor: true,
       pullQuote: true,
+      bodyFontSize: 19,
     });
   });
 

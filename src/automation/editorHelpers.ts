@@ -25,7 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
-import { BODY_STYLE_ENV_KEY, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, bodyFontSizeFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
 import { insertDividerForFormat } from './modernEditorSteps.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
@@ -1322,7 +1322,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
         frame,
         page,
         structured.introduction.trim(),
-        19,
+        bodyFontSizeFor(self.__articleFormat),
       );
       recordMainProcessEditorCommitSemantic(resolved, {
         kind: 'introduction',
@@ -2064,13 +2064,13 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
                 }
                 if (!step.text.trim()) continue;
                 self.log(`   🧩[본문] ${s + 1}/${interleaveSteps.length}번째 조각 입력 (${step.text.length}자)...`);
-                const applied = await self.typeBodyWithRetry(bodyFrame, page, step.text, 19);
+                const applied = await self.typeBodyWithRetry(bodyFrame, page, step.text, bodyFontSizeFor(self.__articleFormat));
                 if (applied) appliedParts.push(applied);
               }
               appliedHeadingBody = appliedParts.join('\n\n');
             } else {
               self.log(`   🧩[본문] 이미지 뒤에 리치 입력 처리 (${cleanBody.length}자)...`);
-              appliedHeadingBody = await self.typeBodyWithRetry(bodyFrame, page, cleanBody, 19);
+              appliedHeadingBody = await self.typeBodyWithRetry(bodyFrame, page, cleanBody, bodyFontSizeFor(self.__articleFormat));
             }
           } else {
             self.log(`   ⚠️ 본문 내용이 비어있어 타이핑 건너뜀 (소제목: "${heading.title}")`);
@@ -2440,7 +2440,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           cBody = stripBoundaryHeading(cBody, heading.title, 'start');
           if (cBody.trim()) {
             self.log(`   🧩 본문 리치 입력 우선 처리(이미지 없음)...`);
-            appliedHeadingBody = await self.typeBodyWithRetry(cFrame, page, cBody, 19);
+            appliedHeadingBody = await self.typeBodyWithRetry(cFrame, page, cBody, bodyFontSizeFor(self.__articleFormat));
           }
           recordMainProcessEditorCommitSemantic(resolved, {
             kind: 'heading-body',
@@ -2547,7 +2547,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
         currentFrame,
         page,
         structured.conclusion.trim(),
-        19,
+        bodyFontSizeFor(self.__articleFormat),
       );
       if (self.__articleFormat) self.__articleFormat = withFormatStage(self.__articleFormat, 'body');
       await self.delay(self.DELAYS.MEDIUM);

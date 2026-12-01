@@ -15,8 +15,8 @@
  *   closingQuestionColor needs the coloured-phrase paste route, which replaces pastel highlights, so it is
  *   ignored when emphasis is 'highlight'.
  *
- * alignment and bodyFontSize are recorded only: alignment already matches the app (left) and the font size
- * change is a separate piece of work, so neither is acted on.
+ * alignment is recorded only (it already matches the app: left). bodyFontSize is applied to the introduction,
+ * the section bodies and the conclusion; it must be a size the NAVER editor offers (11/13/15/16/19/24/28/30).
  */
 
 export type RecommendedSubheading = 'quotation-line' | 'quotation-default' | 'styled-text';
@@ -37,7 +37,7 @@ export interface RecommendedFormatProfile {
   readonly pullQuote: boolean;
   /** Recorded only (not applied). */
   readonly alignment: 'left';
-  /** Recorded only (not applied). */
+  /** Body text size in px (applied). */
   readonly bodyFontSize: number;
 }
 
