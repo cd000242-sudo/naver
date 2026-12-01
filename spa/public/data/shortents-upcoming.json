@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T20:00:05.288Z",
+ "builtAt": "2026-12-01T20:10:09.371Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 10,
    "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T18:32:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-01T18:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'젠슨황의 투견' 법무총괄도 청문회 증언대…칩로비 진두지휘",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T19:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475084?sid=104"
+     "title": "트럼프, 또 젠슨 황 감싸기…\"그는 베이브 루스, 매우 진실한 성명\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T20:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418579?sid=104"
     },
     {
-     "title": "트럼프, 젠슨 황 해명에 \"매우 진실해\"…美 의회는 초당적 압박",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T19:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850502?sid=104"
+     "title": "美 하원, 젠슨 황 청문회서 정보위 배제… 민주 “진실 규명 방해”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705128?sid=104"
     },
     {
-     "title": "트럼프 \"젠슨 황, 의회 증언 후 복귀시켜야…그 세계의 베이브 루스\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-01T19:46:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447523"
+     "title": "젠슨 황, \"앨리스가 스파이라 생각 안 해…美 법률 준수\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T20:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202040552564"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑 김정은 북중관계 강화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T19:41:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비핵화 언급 없었다… “북중 고위급 교류·경제협력 강화”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705105?sid=104"
+    },
+    {
+     "title": "시진핑, 김정은 국빈 초청 '상호 장기집권 협력' 공식화",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-01T19:56:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466887"
+    },
+    {
+     "title": "김정은 \"북중관계는 제1전략사업\"...시진핑 \"확고한 지지\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T19:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440960?sid=104"
     }
    ]
   }
@@ -46,7 +78,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1902,
-  "matched": 863,
+  "matched": 862,
   "avgLeadMin": 723,
   "recent": [
    {
