@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T01:11:12.663Z",
+ "builtAt": "2026-12-01T01:21:16.242Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "11월 수출 역대 최대",
+   "keyword": "11월 수출 최대",
    "sources": [
     "nate"
    ],
-   "articles90": 78,
-   "recent20": 12,
-   "press": 68,
-   "firstArticleAt": "2026-12-01T00:01:00.000Z",
+   "articles90": 67,
+   "recent20": 17,
+   "press": 61,
+   "firstArticleAt": "2026-12-01T00:18:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "11월 수출 1216억달러 '역대 최대'…전년대비 100.2% 증가",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T01:10:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089720"
+     "title": "11월 수출 1216억달러 '사상 최대'…수출 1조시대 \"활짝\"",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467192"
     },
     {
-     "title": "11월 수출 1,216억달러 사상 최대…올해 1조518억달러",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-01T01:09:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=1&idx_800=3538883&seq_800=20531784"
+     "title": "韓 수출 새 역사 썼다…11월 1216억 달러 '역대 최대'",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375512"
     },
     {
-     "title": "11월 수출 1216억 달러 '사상 최대'…반도체 265% 급증",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000546854?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "기아, 멕시코 100만대 판매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 57,
-   "recent20": 12,
-   "press": 56,
-   "firstArticleAt": "2026-11-30T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기아, 멕시코 판매 100만대…현지 최단 달성",
-     "press": "news.dealsitetv.com",
-     "publishedAt": "2026-12-01T01:08:00.000Z",
-     "link": "https://news.dealsitetv.com/articles/179436"
-    },
-    {
-     "title": "기아, 멕시코서 '100만대 신화'…완성차 브랜드 최단 기록",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-01T01:08:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574953782570"
-    },
-    {
-     "title": "기아, 멕시코 진출 11년 만에 누적 판매 100만대…현지 완성차 ‘최단 기...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687980?sid=101"
+     "title": "한국 수출액, 11월 사상 첫 1천200억 달러 돌파",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122049"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 9,
-   "press": 49,
-   "firstArticleAt": "2026-11-30T23:42:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 45,
+   "firstArticleAt": "2026-11-30T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성SDI, 소듐 배터리 수명 18배 늘린다...초박막 코팅기술 개발",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273762"
+    },
     {
      "title": "삼성SDI, 차세대 '소금 배터리' 수명 18배 늘렸다… 무음극 난제 돌파",
      "press": "ddaily.co.kr",
@@ -97,44 +71,102 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-01T01:08:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088415"
-    },
-    {
-     "title": "삼성SDI, 차세대 소듐 배터리 수명 18배 늘리는 기술 개발",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-01T01:02:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=125953"
     }
    ]
   },
   {
-   "keyword": "미청구 퇴직연금 1710억원",
+   "keyword": "전기차 충전 시간 단축",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-01T00:00:00.000Z",
+   "articles90": 36,
+   "recent20": 7,
+   "press": 36,
+   "firstArticleAt": "2026-11-30T23:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"잊고 있던 퇴직연금 찾아가세요\"…미청구 적립금 1710억원",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-01T01:08:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944479"
+     "title": "현대차그룹·채비, 전기차 ‘충전 시작’ 앞당긴다…대기시간 2초대로",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002250476?sid=101"
     },
     {
-     "title": "7만명이 안 찾아간 퇴직연금 1710억원, 온라인으로 청구하세요",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215547?sid=101"
+     "title": "전기차 초고속 충전 경쟁 가열…美서 800kW 충전기 등장 예고",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T01:14:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719528"
     },
     {
-     "title": "“못 받은 퇴직연금 찾아가세요”…대규모 환급 캠페인 실시",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-01T01:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010942361400369"
+     "title": "현대차그룹, 전기차 충전 시작 시간 단축 기술 국내 충전기에 확대 적용",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-01T01:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122047"
+    }
+   ]
+  },
+  {
+   "keyword": "DL이앤씨 근로감독 착수",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 11,
+   "press": 33,
+   "firstArticleAt": "2026-12-01T00:17:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'직원 400명 심야 소집' 논란…노동부, DL이앤씨 근로감독 '착수'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T01:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000382"
+    },
+    {
+     "title": "직원 400명 회장에 호출 당한 DL이앤씨, 노동부 기획 감독 받는다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166241?sid=101"
+    },
+    {
+     "title": "'심야 직원 400명 소집' DL이앤씨…노동부, 기획감독 착수",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005448795?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 국민의힘 원내대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 44,
+   "recent20": 13,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T00:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식, '曺탄핵 추진 비판' 법원에 \"이 대통령 재판 진행해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931611?sid=100"
+    },
+    {
+     "title": "나경원, 4일 이명박 전 대통령과 오찬…국민의힘 의원 30여명 참석 전망",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010056"
+    },
+    {
+     "title": "정점식, 법원에 '대통령 재판 재개' 요구‥\"성명 낼 단계 지나\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539165?sid=100"
     }
    ]
   },
@@ -143,62 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-11-30T23:44:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김포시, 평화경제특구 후보지 선정…2조5000억원 경제효과 기대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319241?sid=102"
+     "title": "경기도, 평화경제특구 후보지에 김포 추가",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004687988?sid=102"
     },
     {
-     "title": "김포시, 경기도 평화경제특구 추가 후보지 선정…통일부 지정 추진",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T00:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089742"
+     "title": "경기도, 평화경제특구 후보지로 김포시 추가…총 4곳 신청",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003704819?sid=102"
     },
     {
-     "title": "경기도, 평화경제특구 후보지에 김포 추가 선정…도내 4곳으로",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-01T00:54:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120109473825884c878f8fa1_30"
-    }
-   ]
-  },
-  {
-   "keyword": "DL이앤씨 기획감독",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T00:16:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "밤 10시 직원 400명 긴급소집 논란…노동부, DL그룹 기획감독 착수",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161339?sid=102"
-    },
-    {
-     "title": "고용노동부, '심야 직원 호출' DL이앤씨 기획감독 착수",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360325?sid=101"
-    },
-    {
-     "title": "노동부, '400명 전 직원 심야 소집' DL이앤씨 기획감독 착수",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-01T01:04:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177356?division=NAVER"
+     "title": "김포시 평화경제특구 경기도 후보지 선정…남북 경제협력 거점 조성",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888465?sid=102"
     }
    ]
   },
@@ -207,62 +207,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 14,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T01:06:00.000Z",
+   "articles90": 13,
+   "recent20": 13,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T01:16:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "JIMTOF 2026에서 본 사용 편의성을 높이기 위한 노력",
-     "press": "mfgkr.com",
-     "publishedAt": "2026-12-01T01:10:00.000Z",
-     "link": "https://www.mfgkr.com/news/articleView.html?idxno=28549"
+     "title": "WEDNESDAY, Dec. 2, 2026",
+     "press": "koreatimes.co.kr",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://www.koreatimes.co.kr/path/A2026112810130001964"
     },
     {
-     "title": "JIMTOF 2026, 일본의 스마트 팩토리",
-     "press": "mfgkr.com",
-     "publishedAt": "2026-12-01T01:10:00.000Z",
-     "link": "https://www.mfgkr.com/news/articleView.html?idxno=28550"
+     "title": "서울성모병원 장기이식센터, 'ATW 2026' 3관왕…연구 경쟁력 입증",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255075"
     },
     {
-     "title": "[AWS 리인벤트 2026] 중국에 뒤처진 완성차 엔비디아 \"격차 빠르게 좁혀...",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-01T01:10:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=758982"
+     "title": "부산시상수도사업본부, '2026년 물 산업 미래비전포럼' 성료",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004215559?sid=102"
     }
    ]
   },
   {
-   "keyword": "고현정 15년만 예능 복귀",
+   "keyword": "봉화군",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-11-30T23:44:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-01T00:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배우 고현정, 15년 만의 예능 MC 귀환 '최애의 최애'로 시동",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T01:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290264"
+     "title": "최기영 봉화군수, 농업 보조사업 개편 나서…농업행정 대전환",
+     "press": "idaegu.com",
+     "publishedAt": "2026-12-01T01:16:00.000Z",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667398"
     },
     {
-     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애' 진행",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T00:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557069"
+     "title": "봉화군, 아동 돌봄·취약계층 주거환경 개선 나서",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-01T00:58:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368250"
     },
     {
-     "title": "고현정, 15년 만에 예능 MC 컴백…'고쇼' CP와 다시 손잡았다",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T00:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494727"
+     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-01T00:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261201500047"
     }
    ]
   },
@@ -271,10 +271,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-11-30T23:47:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,82 +299,24 @@
    ]
   },
   {
-   "keyword": "봉화군",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "봉화군, 아동 돌봄·취약계층 주거환경 개선 나서",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-01T00:58:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368250"
-    },
-    {
-     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-01T00:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261201500047"
-    },
-    {
-     "title": "[패트로] 안동시-예천박물관-봉화군-노벨리스",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-01T00:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201027267016"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 원내대표 원내대책회의 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T00:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[헤럴드pic] 회의에 참석하는 정점식 국민의힘 원내대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730777?sid=100"
-    },
-    {
-     "title": "회의 참석하는 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319139?sid=100"
-    },
-    {
-     "title": "원내대책회의 참석하는 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319140?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "일론 머스크",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-01T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김주형이 트럼프·머스크와 함께?…추수감사절 모임으로 추정",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569161?sid=104"
+    },
     {
      "title": "[특징주] 머스크發 훈풍에 연료전지株 급등",
      "press": "ajunews.com",
@@ -386,19 +328,45 @@
      "press": "digitaltoday.co.kr",
      "publishedAt": "2026-12-01T00:18:00.000Z",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719498"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 부부 성금 전달",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 5,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T00:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부스러기사랑나눔회에 성금 전달하는 이 대통령 부부",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355159?sid=100"
     },
     {
-     "title": "김주형, 트럼프·머스크와 단체 사진… 마러라고 추수감사절 모임 참석...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-01T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012707?sid=104"
+     "title": "사랑의 열매에 성금 전달하는 이 대통령 부부",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355160?sid=100"
+    },
+    {
+     "title": "소방가족희망나눔에 성금 전달하는 이 대통령 부부",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355154?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1911,
+  "flagged": 1915,
   "matched": 907,
   "avgLeadMin": 768,
   "recent": [
