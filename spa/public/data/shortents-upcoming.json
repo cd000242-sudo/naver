@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T02:41:48.937Z",
+ "builtAt": "2026-12-01T02:51:52.385Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "강릉산불 진화 완료",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 71,
+   "articles90": 59,
    "recent20": 4,
-   "press": 51,
-   "firstArticleAt": "2026-12-01T01:13:00.000Z",
+   "press": 43,
+   "firstArticleAt": "2026-12-01T01:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강릉 산불 7시간 만에 주불 진화 완료.. 산림 37㏊ 불 타",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://chmbc.co.kr/article/14164788"
+    },
+    {
+     "title": "강릉 산불, 7시간 만에 \"주불 진화\"…축구장 53개 면적 탔다",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931663?sid=102"
+    },
     {
      "title": "강원도 강릉 산불, 주불 진화 완료···주민들 대피하기도",
      "press": "dgmbc.com",
      "publishedAt": "2026-12-01T02:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/657/0000058040?sid=102"
-    },
-    {
-     "title": "강릉 산불 7시간 만에 주불 진화…축구장 53개 면적 피해·512명 대피",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T02:36:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786200"
-    },
-    {
-     "title": "강릉 산불 7시간 만에 주불 진화 완료…산림 37㏊ 피해(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473579?sid=102"
     }
    ]
   },
   {
-   "keyword": "이임성 조작기소 특검 임명",
+   "keyword": "이임성 조작기소 특검 수사",
    "sources": [
     "daum"
    ],
-   "articles90": 67,
-   "recent20": 31,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T01:15:00.000Z",
+   "articles90": 57,
+   "recent20": 15,
+   "press": 42,
+   "firstArticleAt": "2026-12-01T01:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고개 숙여 인사하는 이임성 특검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319754?sid=102"
+     "title": "이임성 조작기소특검 \"李와 친분 없다...명명백백 수사할 것\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612313?sid=102"
     },
     {
-     "title": "기자회견 전 인사하는 이임성 특검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319746?sid=102"
+     "title": "이임성 조작기소 특검 \"진상규명까지가 특검 역할\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539192?sid=102"
     },
     {
-     "title": "기자회견 갖는 이임성 특별검사",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009319753?sid=102"
+     "title": "이임성 조작기소 특검 \"검사도 사람…실수와 검찰권 남용 구분하겠다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355785?sid=102"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 10,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T01:13:00.000Z",
+   "articles90": 41,
+   "recent20": 8,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T01:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종 학교 흉기 참변에 충북 교육계 '비상'…윤건영 \"외부인 출입관리 ...",
-     "press": "cc.newdaily.co.kr",
-     "publishedAt": "2026-12-01T02:38:00.000Z",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/01/2026120150175.html"
+     "title": "‘흉기 난동’ 세종 중학교 보건교사, 가해자 제압하다 중상",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208499?sid=102"
     },
     {
-     "title": "이런 유형이 잠재적 스토커...표창원의 '흉기 난동' 경고",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931659?sid=102"
+     "title": "\"비명 듣고 복도로 뛰쳐나가\"…세종 중학교 보건교사, 흉기범 막아서다...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194085?sid=102"
     },
     {
-     "title": "‘전직 교육공무원 흉기 난동’ 여파…부산 학교, 수업시간엔 출입문 모...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T02:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010099"
+     "title": "세종 중학교 외부인 흉기난동…충북교육감 \"안전재점검\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355748?sid=102"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T02:04:00.000Z",
+   "articles90": 21,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-01T02:11:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "페이커가 만든 'T1 사옥 쌓기' 게임, 인방 화제몰이",
-     "press": "gameple.co.kr",
-     "publishedAt": "2026-12-01T02:38:00.000Z",
-     "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217110"
+     "title": "넷마블, 카카오그룹과 원화 스테이블코인 게임 결제 생태계 구축",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003491770?sid=105"
     },
     {
-     "title": "쿠카게임즈, 전략 신작 '삼국지 전기판' 출시",
-     "press": "khgames.co.kr",
-     "publishedAt": "2026-12-01T02:36:00.000Z",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310904"
+     "title": "카카오게임즈 '오딘Q' 티저 영상 공개…29일 사전예약 돌입",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001079952?sid=105"
     },
     {
-     "title": "카카오게임즈, 신작 '오딘Q' 티저 공개…한·대·일 출시 준비",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-01T02:30:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719558"
+     "title": "카카오게임즈, 신작 '오딘Q' 티저 공개…내년 1월 출시 목표",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-01T02:46:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261201500142"
+    }
+   ]
+  },
+  {
+   "keyword": "전달하는 이재명 대통령",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T01:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 나눔·기부단체 청와대 초청...성금 전달",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440562?sid=100"
+    },
+    {
+     "title": "李대통령 부부, 나눔·기부단체 청와대 초청…성금 전달식도",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000546897?sid=101"
+    },
+    {
+     "title": "이 대통령, 정부 틈새 메워주는 기부·나눔단체 헌신에 감사",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395183?sid=100"
     }
    ]
   },
@@ -145,29 +177,29 @@
     "nate"
    ],
    "articles90": 55,
-   "recent20": 30,
+   "recent20": 7,
    "press": 18,
    "firstArticleAt": "2026-12-01T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "여야 원내대표, 예산안 첫 회동 '빈손'…오후 추가 협상",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418174?sid=100"
+    },
+    {
+     "title": "[포토] 국민의힘 원내대책회의",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T02:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453659"
+    },
+    {
      "title": "[포토] 정점식, 원내대책회의 발언",
      "press": "newscj.com",
      "publishedAt": "2026-12-01T02:40:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453658"
-    },
-    {
-     "title": "[포토] 원내대책회의 발언하는 정점식",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T02:38:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453657"
-    },
-    {
-     "title": "[포토] 발언하는 정점식 원내대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T02:38:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453655"
     }
    ]
   },
@@ -177,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 1,
+   "recent20": 0,
    "press": 18,
    "firstArticleAt": "2026-12-01T01:24:00.000Z",
    "exclusive": false,
@@ -204,66 +236,34 @@
    ]
   },
   {
-   "keyword": "전달하는 이재명 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T01:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 정부 틈새 메워주는 기부·나눔단체 헌신에 감사",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395183?sid=100"
-    },
-    {
-     "title": "李대통령 부부, 기부·나눔단체에 성금 전달…“따뜻한 마음 연결하는 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418129?sid=100"
-    },
-    {
-     "title": "李대통령 부부, 나눔·기부단체 청와대 초청…성금 전달식도",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473489?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이창동 가능한 사랑 고담어워즈 2관왕",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 19,
    "recent20": 5,
-   "press": 15,
+   "press": 17,
    "firstArticleAt": "2026-12-01T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이창동 '가능한 사랑', 美 고담 어워즈 2관왕…국제영화상·각본상 수상",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786209"
+    },
+    {
+     "title": "'가능한 사랑', 美 고담어워즈 각본상·국제장편영화상 2관왕",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-01T02:42:00.000Z",
+     "link": "http://www.joynews24.com/view/2032346"
+    },
+    {
      "title": "가능한 사랑', 고담 어워즈 2관왕…이창동 \"정말 이상한 밤이다\"",
      "press": "dispatch.co.kr",
      "publishedAt": "2026-12-01T02:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/433/0000132783"
-    },
-    {
-     "title": "이창동 ‘가능한 사랑’ 美고담어워즈 국제장편영화상 등 2관왕",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888503?sid=103"
-    },
-    {
-     "title": "'가능한 사랑', 고담어워즈 2관왕…이창동 \"상 기대 안 했는데\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005448871?sid=103"
     }
    ]
   },
@@ -272,30 +272,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 72,
-   "recent20": 28,
-   "press": 13,
+   "articles90": 73,
+   "recent20": 5,
+   "press": 15,
    "firstArticleAt": "2026-12-01T01:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "“데이터 덜 쓰면 포인트 많이 돌려줘”… KT, 신규 통신 브랜드 ‘냅냅...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208498?sid=105"
+    },
+    {
+     "title": "KT, 신규 브랜드 'nap nap(냅냅)' 출시…'신경 쓰지 않아도 누리는 통신...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557191?sid=101"
+    },
+    {
      "title": "[포토] KT 신규 서비스 ‘냅냅(nap nap)’",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-01T02:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062104?sid=105"
-    },
-    {
-     "title": "[포토] KT, 신규 디지털 통신 브랜드 ‘냅냅(nap nap)’ 출시",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062100?sid=105"
-    },
-    {
-     "title": "데이터 덜 쓰면 포인트로 돌려준다…KT ‘냅냅’, SKT ‘에어’와 맞대...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161443?sid=105"
     }
    ]
   },
@@ -304,13 +304,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 13,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-01T01:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김병준 前사랑의열매 회장 별세[부고]",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836759?sid=102"
+    },
     {
      "title": "류진 한경협 회장 \"故 김병준 전 대행 헌신 잊지 않겠다\"",
      "press": "fnnews.com",
@@ -322,12 +328,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-01T02:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016473586?sid=101"
-    },
-    {
-     "title": "김병준 전 청와대 정책실장 별세",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730925?sid=102"
     }
    ]
   },
@@ -336,30 +336,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 9,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T02:32:00.000Z",
+   "articles90": 5,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T02:42:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "지방소멸 시대, 진주는 달랐다…경제·일자리 등 5개 분야 성장 가능성...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557190?sid=102"
+     "title": "[인사] 에너지경제연구원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009319772?sid=102"
     },
     {
-     "title": "김태현 상생나무 상임이사, ‘사회연대경제 활성화’ 대통령 표창 수상",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-01T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/382/0001307808?sid=102"
+     "title": "“배신자” 공방 격화…국힘, 당권파·친한계 갈등 증폭 [아침&매일경제...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-01T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980654?sid=100"
     },
     {
-     "title": "故 김병준 전 회장, 존립 위기 놓인 전경련 개혁 주도…“韓 경제단체 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730957?sid=101"
+     "title": "성북구, 대규모 통계조사 유공기관 선정… 재정경제부장관상 수상",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T02:44:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768568"
     }
    ]
   },
@@ -399,9 +399,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1895,
-  "matched": 900,
-  "avgLeadMin": 774,
+  "flagged": 1893,
+  "matched": 897,
+  "avgLeadMin": 767,
   "recent": [
    {
     "keyword": "2026년 11월 28일 운세",
