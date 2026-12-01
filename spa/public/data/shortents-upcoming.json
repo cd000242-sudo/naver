@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:48:03.258Z",
+ "builtAt": "2026-12-01T14:58:07.572Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "북중 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 20,
    "recent20": 3,
    "press": 18,
-   "firstArticleAt": "2026-12-01T13:19:00.000Z",
+   "firstArticleAt": "2026-12-01T13:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "외교차관보, 중국 대사 면담…\"북중 교류, 한반도 평화 기여하길\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T14:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407347?sid=100"
+    },
+    {
+     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-01T14:52:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025859"
+    },
     {
      "title": "習 만난 김정은 \"북중관계, 제1전략사업\"",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T14:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771913?sid=100"
-    },
-    {
-     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T14:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547037?sid=104"
-    },
-    {
-     "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T13:20:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-01T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김정은에 최고 예우 안긴 시진핑…\"장기 집권 능력 높이자\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-01T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063509?sid=104"
+    },
+    {
      "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T14:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547037?sid=104"
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-01T14:52:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025859"
     },
     {
      "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
      "press": "sedaily.com",
      "publishedAt": "2026-12-01T14:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
-    },
-    {
-     "title": "김정은 \"中과 관계, 대외 제1사업\"…시진핑 \"金 체제 지지\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-01T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360717?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "귀국하는 조희대 대법원장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T14:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "귀국하는 조희대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321217?sid=102"
-    },
-    {
-     "title": "조희대 대법원장, 해외순방 마치고 귀국",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321218?sid=102"
-    },
-    {
-     "title": "해외순방 마치고 귀국하는 조희대 대법원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321216?sid=102"
     }
    ]
   },
@@ -112,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-01T13:30:00.000Z",
    "exclusive": false,
@@ -135,6 +103,38 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-01T14:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003486381?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "귀국하는 조희대 대법원장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T14:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "귀국하는 조희대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321217?sid=102"
+    },
+    {
+     "title": "조희대 대법원장, 해외순방 마치고 귀국",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321218?sid=102"
+    },
+    {
+     "title": "해외순방 마치고 귀국하는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321216?sid=102"
     }
    ]
   },
@@ -169,45 +169,13 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005771907?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "조운파 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T13:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘빈 잔’·‘옥경이’ 만든 작사가 조운파 별세…향년 83세",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-01T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762541"
-    },
-    {
-     "title": "'옥경이' 작사가 조운파, 급성 심근경색으로 별세…향년 83세",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T13:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129660"
-    },
-    {
-     "title": "'옥경이'·'칠갑산' 작사가 조운파 별세…향년 83세",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-01T13:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002085877"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1898,
-  "matched": 869,
-  "avgLeadMin": 720,
+  "flagged": 1897,
+  "matched": 868,
+  "avgLeadMin": 721,
   "recent": [
    {
     "keyword": "김우빈",
