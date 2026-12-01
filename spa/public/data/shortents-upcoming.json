@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T09:15:51.196Z",
+ "builtAt": "2026-12-01T09:25:55.026Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "김정은, 베이징 도착",
    "sources": [
     "nate"
    ],
-   "articles90": 68,
-   "recent20": 14,
-   "press": 50,
-   "firstArticleAt": "2026-12-01T07:46:00.000Z",
+   "articles90": 73,
+   "recent20": 15,
+   "press": 52,
+   "firstArticleAt": "2026-12-01T07:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'첫 中 국빈방문' 일정 돌입한 北김정은…김일성 방중 이후 44년만",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-01T09:14:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567013"
+     "title": "북한 김정은, 베이징 도착…‘첫 中 국빈방문’ 일정 돌입",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-01T09:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162785?sid=100"
     },
     {
-     "title": "[사설] 김정은 ‘핵카드’ 쥐고 베이징 도착… 한미 ‘확장억제’ 빈틈...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-01T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062247?sid=110"
+     "title": "시진핑·김정은, 베이징 인민대회당서 정상회담…44년 만의 국빈 예우",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357131?sid=104"
     },
     {
-     "title": "시진핑, 베이징 인민대회당서 김정은 환영식 후 회담 개최(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320987?sid=104"
+     "title": "김정은, 첫 국빈 방중 일정 돌입…정상회담 전망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931801?sid=104"
     }
    ]
   },
   {
-   "keyword": "크래프톤, AI 센터 설립 5270억 투자",
+   "keyword": "크래프톤, AI 데이터센터 설립",
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 6,
-   "press": 42,
-   "firstArticleAt": "2026-12-01T07:46:00.000Z",
+   "articles90": 38,
+   "recent20": 2,
+   "press": 38,
+   "firstArticleAt": "2026-12-01T07:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "크래프톤, AI에 5270억 투자…데이터센터 자회사 설립",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569322?sid=105"
+    },
+    {
+     "title": "크래프톤, 5270억 투자해 AI 신사업 확장…자회사 설립해 AI 데이터센터...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-01T09:16:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769516"
+    },
     {
      "title": "크래프톤, AI 신사업에 5270억원 투자…자체 데이터센터 구축",
      "press": "ftoday.co.kr",
      "publishedAt": "2026-12-01T09:04:00.000Z",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371044"
+    }
+   ]
+  },
+  {
+   "keyword": "한화생명 개인정보 유출",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 37,
+   "recent20": 5,
+   "press": 37,
+   "firstArticleAt": "2026-12-01T07:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한화생명, 고객·설계사 288명 개인정보 유출",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-01T09:24:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322628&inflow=N"
     },
     {
-     "title": "크래프톤, AI 신사업 확장 위해 5270억원 투자",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179596?sid=101"
+     "title": "한화생명도 뚫렸다…고객·설계사 288명 개인정보 유출",
+     "press": "1conomynews.co.kr",
+     "publishedAt": "2026-12-01T09:14:00.000Z",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51745"
     },
     {
-     "title": "크래프톤, AI 자회사 만든다…신사업 확장 위해 5270억원 투자",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T09:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010223"
+     "title": "한화생명 다이렉트 홈페이지 해킹…고객·설계사 288명 개인정보 유출",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-01T09:10:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126016"
     }
    ]
   },
@@ -79,62 +111,95 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-01T07:46:00.000Z",
+   "articles90": 36,
+   "recent20": 6,
+   "press": 32,
+   "firstArticleAt": "2026-12-01T07:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "여야, 예산 벼랑끝 협상 돌입…막판 담판 시도",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-01T09:22:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1796116736444150093"
+    },
+    {
+     "title": "정점식 “미래대응기금 전액 삭감해야”...예산안 합의 처리 원칙 강조",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T09:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73847"
+    },
     {
      "title": "예산안 시한 D-1, 여야 막판 줄다리기…與 \"합의 불발돼도 처리\"[CBS뉴스...",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-01T09:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004215915?sid=100"
-    },
-    {
-     "title": "정점식 \"내년도 예산안 합의 처리 원칙…실리 최대한 확보\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-01T09:12:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321326"
-    },
-    {
-     "title": "예산안 법정시한 D-1…여야 두 차례 회동에도 합의 불발",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-01T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468502?sid=100"
     }
    ]
   },
   {
-   "keyword": "법무부 차관 서정민 임명",
+   "keyword": "서정민 법무부 차관 임명",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 41,
+   "articles90": 43,
    "recent20": 4,
-   "press": 30,
+   "press": 32,
    "firstArticleAt": "2026-12-01T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이재명 대통령, 법무부 차관에 서정민 서울동부공소청장 임명",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-01T09:22:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230438"
+    },
+    {
+     "title": "이 대통령, 법무부 차관에 서정민 동부공소청장 임명…검찰총장 후보 ‘...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T09:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486287?sid=100"
+    },
+    {
      "title": "[프로필] 서정민 법무차관…형사·국제소송 두루 능통한 '만능 실무형'",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-01T09:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016474783?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "법관대표들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 29,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T07:58:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵안 막바지 조율…법조계 반발에 여야 공방",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-01T09:22:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757353"
     },
     {
-     "title": "이 대통령, 신임 법무부 차관에 서정민 서울동부공소청장 임명",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-01T09:06:00.000Z",
-     "link": "https://www.viva100.com/article/20261201501393"
+     "title": "법관들 '탄핵 반대'에 여야 정면충돌",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-01T09:22:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108494"
     },
     {
-     "title": "신임 법무부 차관에 서정민 서울동부공소청장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688269?sid=102"
+     "title": "“부당한 탄핵” 날 세운 법관, 법원장회의가 분수령",
+     "press": "busan.com",
+     "publishedAt": "2026-12-01T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409936?sid=102"
     }
    ]
   },
@@ -143,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T07:46:00.000Z",
+   "articles90": 23,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T07:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -163,42 +228,42 @@
      "link": "http://www.segyebiz.com/newsView/20261201517761?OutUrl=naver"
     },
     {
-     "title": "현대차, 11월 글로벌 33만 1494대 판매…전년比 5.9% 감소",
-     "press": "cstimes.com",
+     "title": "GM 한국사업장, 11월 4만3881대 판매…전년比 0.2%↑",
+     "press": "weekly.hankooki.com",
      "publishedAt": "2026-12-01T08:44:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730201"
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196706"
     }
    ]
   },
   {
-   "keyword": "신용한 충북지사",
+   "keyword": "중국 무비자 연장",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 10,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T07:52:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-01T08:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신용한 충북지사, 불법 경선운동 혐의 재판行… 차명폰·수당·식사 제공...",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-01T09:14:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=261959"
+     "title": "中, 한국 등 49개국 무비자 '2년 더'",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612626?sid=104"
     },
     {
-     "title": "[속보] '불법 선거운동 혐의' 신용한 충북지사 기소",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-01T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033773?sid=102"
+     "title": "中 무비자 2년 더 연장…여행업계, 중국 여행 상품 확대 기대",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688286?sid=103"
     },
     {
-     "title": "'불법선거운동 혐의' 신용한, 현직 충북지사 첫 기소됐다(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357120?sid=102"
+     "title": "中, 49개국 무비자 정책 2028년까지 연장⋯한국ㆍ일본 포함",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T09:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655479"
     }
    ]
   },
@@ -209,12 +274,18 @@
     "nate"
    ],
    "articles90": 29,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T07:53:00.000Z",
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T07:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식 “미래대응기금 전액 삭감해야”...예산안 합의 처리 원칙 강조",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T09:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73847"
+    },
     {
      "title": "정점식 \"미래대응기금 전면 삭감해야\"…예산안 합의 처리 원칙 강조",
      "press": "metroseoul.co.kr",
@@ -226,76 +297,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-01T08:40:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769077"
-    },
-    {
-     "title": "「M포토」 의총서 발언하는 정점식 원내대표",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-01T08:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73843"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T07:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 한국 등 49개국 무비자 입국 정책 2년 연장",
-     "press": "kado.net",
-     "publishedAt": "2026-12-01T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214513?sid=104"
-    },
-    {
-     "title": "中, 韓日 등 49개국 무비자 2028년 말까지 연장",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-01T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547020?sid=104"
-    },
-    {
-     "title": "中, 韓日 등 49개국 무비자 정책 2028년 말까지 연장(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474744?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 한강버스 불송치",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T08:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 오세훈 ‘한강버스 허위사실 공표’ 의혹 불송치",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834867?sid=102"
-    },
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치 결정(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474769?sid=102"
-    },
-    {
-     "title": "경찰, 공소시효 앞두고 오세훈 불송치…선거법 수사 마무리",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-01T08:58:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322574&inflow=N"
     }
    ]
   },
@@ -305,10 +306,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T07:50:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T07:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -337,13 +338,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T07:46:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전기로만 141㎞, 충전·주유하면 1191㎞…KGM '렉스턴 PHEV' 1월 출시",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-01T09:22:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329385"
+    },
     {
      "title": "KGM, '렉스턴 PHEV' 베일 벗었다… 전기 주행거리 141㎞",
      "press": "it.chosun.com",
@@ -355,17 +362,43 @@
      "press": "breaknews.com",
      "publishedAt": "2026-12-01T09:02:00.000Z",
      "link": "http://www.breaknews.com/1255756"
-    },
-    {
-     "title": "KGM, ‘렉스턴 PHEV’ 공개…완충·주유 시 1191㎞ 주행",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001284680?sid=101"
     }
    ]
   },
   {
-   "keyword": "교육감 간담회 한성숙",
+   "keyword": "박현주",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T08:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박현주 경남도의원 \"달빛어린이병원 협력약국 운영비 편성 환영\"",
+     "press": "gndomin.com",
+     "publishedAt": "2026-12-01T09:18:00.000Z",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499165"
+    },
+    {
+     "title": "미래에셋증권 박현주 장남 박준범 성장투자팀장으로 승진, 성장기업 투...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T09:18:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453424"
+    },
+    {
+     "title": "박현주 회장 장남 박준범, 미래에셋증권 입사 1년 만에 팀장 승진",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-01T09:10:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126014"
+    }
+   ]
+  },
+  {
+   "keyword": "한성숙 교육감 간담회",
    "sources": [
     "nate"
    ],
@@ -401,10 +434,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T07:48:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -429,34 +462,35 @@
    ]
   },
   {
-   "keyword": "박현주",
+   "keyword": "성과급",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T08:04:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박현주 회장 장남 박준범, 미래에셋증권 입사 1년 만에 팀장 승진",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-01T09:10:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126014"
+     "title": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시… 이번에도 ‘성과급’...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888587?sid=101"
     },
     {
-     "title": "박현주 미래에셋 회장 장남, PI 팀장 선임 '초고속 승진'",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-01T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080191?sid=101"
+     "title": "“성과급·광고비 빼고 보상”...정유사 손실 1조 보전",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274632?sid=101"
     },
     {
-     "title": "박현주 장남 팀장 승진, 미래에셋 \"성과 인정한 인사, 경영수업 아냐\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567970"
+     "title": "삼성전자 주요 노조, 내년 임단협 돌입… 공동교섭 여부·성과급 격차 변...",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-01T08:36:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=261954"
     }
    ]
   },
@@ -465,10 +499,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T07:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -491,76 +525,11 @@
      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51079"
     }
    ]
-  },
-  {
-   "keyword": "성과급",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T07:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“성과급·광고비 빼고 보상”...정유사 손실 1조 보전",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-01T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274632?sid=101"
-    },
-    {
-     "title": "삼성전자 주요 노조, 내년 임단협 돌입… 공동교섭 여부·성과급 격차 변...",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-01T08:36:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=261954"
-    },
-    {
-     "title": "배당·성과급·법인세 줄줄이…환율 더 떨어지나",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T07:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449113?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한랭질환 응급실 감시체계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T07:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전북도, 겨울철 한랭질환 감시체계 가동",
-     "press": "jeonmin.co.kr",
-     "publishedAt": "2026-12-01T08:42:00.000Z",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451492"
-    },
-    {
-     "title": "전북자치도, 내년 2월까지 한랭질환 응급실 감시체계 가동",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-01T08:34:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818460"
-    },
-    {
-     "title": "질병청, 내년 2월까지 한랭질환 응급실감시체계 운영",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566999"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1890,
+  "flagged": 1891,
   "matched": 868,
   "avgLeadMin": 722,
   "recent": [
