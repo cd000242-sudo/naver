@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T20:10:09.371Z",
+ "builtAt": "2026-12-01T20:20:12.614Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,9 +15,9 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-12-01T18:58:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -29,16 +29,16 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006418579?sid=104"
     },
     {
+     "title": "젠슨 황 \"중국 스파이라 생각 안 해\"...트럼프 또 엄호",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T20:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440962?sid=104"
+    },
+    {
      "title": "美 하원, 젠슨 황 청문회서 정보위 배제… 민주 “진실 규명 방해”",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-01T20:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003705128?sid=104"
-    },
-    {
-     "title": "젠슨 황, \"앨리스가 스파이라 생각 안 해…美 법률 준수\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T20:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202040552564"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-01T19:41:00.000Z",
    "exclusive": true,
