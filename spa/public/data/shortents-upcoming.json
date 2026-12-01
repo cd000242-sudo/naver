@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T04:43:24.251Z",
+ "builtAt": "2026-12-01T04:53:28.095Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,45 +15,83 @@
    "sources": [
     "nate"
    ],
-   "articles90": 38,
+   "articles90": 40,
    "recent20": 14,
-   "press": 38,
-   "firstArticleAt": "2026-12-01T03:14:00.000Z",
+   "press": 40,
+   "firstArticleAt": "2026-12-01T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해킹 당한 NH투자증권, 5102명 정보 유출…99%는 임직원·협력사",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-01T04:42:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011323082430458"
+     "title": "NH투자증권 해킹에 5102명 정보 유출…고객 60명 포함",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-01T04:52:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51061"
     },
     {
-     "title": "NH투자증권도 해킹 피해… 임직원·고객 등 5102명 정보 유출",
-     "press": "news.dealsitetv.com",
-     "publishedAt": "2026-12-01T04:42:00.000Z",
-     "link": "https://news.dealsitetv.com/articles/179455"
+     "title": "NH투자증권 해킹 공격…고객 등 5천102명 정보 유출",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-01T04:50:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545571"
     },
     {
-     "title": "[핫이슈] NH투자증권서 해킹 피해 발생…고객·임직원 등 5102명 정보 유...",
-     "press": "newswatch.kr",
-     "publishedAt": "2026-12-01T04:40:00.000Z",
-     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82161"
+     "title": "뚫린 자본시장 보안망…한국거래소 이어 NH투자증권 5102명 정보 유출",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-01T04:48:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=486040"
     }
    ]
   },
   {
-   "keyword": "이임성 특검 공정수사 역할",
+   "keyword": "김도영 올해의 선수상",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 23,
+   "articles90": 22,
    "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T03:16:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-01T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프로야구 KIA 김도영, 선수들이 뽑은 올해의 선수상 수상",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T04:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/055/0001407188"
+    },
+    {
+     "title": "'프로야구 MVP' 김도영, 선수들이 뽑은 '올해의 선수'로도 선정",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T04:43:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/214/0001539215"
+    },
+    {
+     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'…리얼 글러브 어워드 3관왕",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T04:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786226"
+    }
+   ]
+  },
+  {
+   "keyword": "이임성 조작기소 특검 기자회견",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 37,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T03:25:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이임성 조작기소 특검 “李 대통령 직접 친분도 청와대 접촉도 없다”[...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730994?sid=102"
+    },
     {
      "title": "이임성 특검 “진상규명이 역할”…이해충돌엔 “유념하겠다”",
      "press": "mk.co.kr",
@@ -61,13 +99,7 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005771487?sid=102"
     },
     {
-     "title": "‘조작기소 특검’ 이임성 “공정하게 수사…진상규명까지가 역할”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704912?sid=102"
-    },
-    {
-     "title": "이임성 '조작기소' 특검, 李 이해충돌에 선긋기...\"명명백백 수사\"",
+     "title": "이임성 '조작기소' 특검, 李 이해충돌에 선긋기...\"원칙대로 수사\"",
      "press": "fnnews.com",
      "publishedAt": "2026-12-01T04:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005612359?sid=102"
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T03:14:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-01T03:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,34 +139,34 @@
    ]
   },
   {
-   "keyword": "김도영 올해의 선수",
+   "keyword": "돈",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T03:33:00.000Z",
+   "articles90": 13,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-01T03:50:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'…리얼 글러브 어워드 3관왕",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T04:42:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786226"
+     "title": "돈 선거 막는다… 전북체육회장 선거, 제보 즉시 선관위로",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-01T04:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/450/0000155750"
     },
     {
-     "title": "[프로야구] '동료들도 인정한 MVP' KIA 김도영, 리얼 글러브 어워드 3관...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T04:39:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000757"
+     "title": "‘니돈내산’ 김숙·이준·최미나수, ‘NEON’ 챌린지에 AI로 합류…첫 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T04:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179374"
     },
     {
-     "title": "김도영, 선수들이 뽑은 올해의 선수…스토브리그 수상 행진 이어가",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T04:38:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088563"
+     "title": "스테이블코인 발행은행 망하면 누가 돈 내나…美 FDIC, 지니어스법 수정...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T04:50:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719609"
     }
    ]
   },
@@ -144,10 +176,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 6,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T03:18:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,46 +204,14 @@
    ]
   },
   {
-   "keyword": "돈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T03:15:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "컷슬린 포 다이어트 용돈퀴즈 이벤트 실시",
-     "press": "rapportian.com",
-     "publishedAt": "2026-12-01T04:34:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243124"
-    },
-    {
-     "title": "지나, ‘성매매 벌금형’에 10년 만에 입 열었다 “돈 없었지만 그런 일...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T04:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544441"
-    },
-    {
-     "title": "\"애 많고 돈 없으면 연락\"…특별공급 노린 청약 브로커 118명 적발",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612350?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "NC 토다와 재계약",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T03:22:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -241,12 +241,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-01T03:14:00.000Z",
+   "firstArticleAt": "2026-12-01T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인공기는 없고 경비는 삼엄… 국빈 김정은 맞는 베이징",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012759?sid=104"
+    },
     {
      "title": "'핵보유' 접을 이유 없는 김정은…시진핑은 뭐라 답할까",
      "press": "news1.kr",
@@ -258,12 +264,6 @@
      "press": "naeil.com",
      "publishedAt": "2026-12-01T04:04:00.000Z",
      "link": "https://www.naeil.com/news/read/610728?ref=naver"
-    },
-    {
-     "title": "\"김정은, 시진핑에 핵보유국 지위 인정 요청할 듯\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161483?sid=104"
     }
    ]
   },
@@ -272,13 +272,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T03:17:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘해트트릭’ 강원 최병찬, K리그1 37라운드 MVP 선정",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T04:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655276"
+    },
     {
      "title": "[축구] 강원 최병찬, K리그1 37라운드 MVP",
      "press": "newscj.com",
@@ -290,12 +296,38 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-01T04:25:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088553"
+    }
+   ]
+  },
+  {
+   "keyword": "맘스터치",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T04:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[유통 브리핑] 도미노피자·제너시스BBQ·맘스터치",
+     "press": "niceeconomy.co.kr",
+     "publishedAt": "2026-12-01T04:50:00.000Z",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92094"
     },
     {
-     "title": "[오피셜] 순위를 바꾼 '두 공격수의 결정력!'…최병찬·김현, K리그1·2 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/445/0000494807"
+     "title": "블루 아카이브, 맘스터치와 함께 '메리 크리스마스'",
+     "press": "gameshot.net",
+     "publishedAt": "2026-12-01T04:46:00.000Z",
+     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b0e494800044"
+    },
+    {
+     "title": "[포토] \"선생님. 히나가 맘스터치에서 기다릴게.\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-01T04:12:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321290"
     }
    ]
   },
@@ -304,10 +336,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T03:14:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T03:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -330,45 +362,13 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005771468?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이재명 대통령 재외공관 외교",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[스틸컷] 이재명 대통령 \"금리인상과 관련해서...\"[전문]",
-     "press": "dailybrief.co.kr",
-     "publishedAt": "2026-12-01T04:38:00.000Z",
-     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7464"
-    },
-    {
-     "title": "李대통령 \"외교도 예외 없다\"…재외공관 업무보고 첫 생중계",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T03:22:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430820"
-    },
-    {
-     "title": "이 대통령 \"흉악범 영구격리 '가석방 없는 무기형' 도입 신속 추진\"(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355917?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1892,
-  "matched": 881,
-  "avgLeadMin": 774,
+  "flagged": 1889,
+  "matched": 878,
+  "avgLeadMin": 776,
   "recent": [
    {
     "keyword": "퇴직",
