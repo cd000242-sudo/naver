@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T02:21:40.205Z",
+ "builtAt": "2026-12-01T02:31:45.711Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,126 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 62,
-   "recent20": 15,
-   "press": 57,
+   "articles90": 66,
+   "recent20": 9,
+   "press": 61,
    "firstArticleAt": "2026-12-01T01:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "가석방 없는 무기형 속도전…가정폭력범에 반의사불벌죄 배제",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-01T02:16:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322482&inflow=N"
+     "title": "李대통령 “고금리 파장 최소화 대책 강구”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730930?sid=100"
     },
     {
-     "title": "李대통령, 세종시 흉기 피해자 사망에 \"엄정·치밀 대응해야\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-01T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468336?sid=100"
+     "title": "李 대통령 \"고금리 대책 적극 강구…강력범죄 대응 체계 강화\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173384"
     },
     {
-     "title": "李 \"세종서 끔직한 범죄...가석방 없는 무기형 도입해야\"",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T02:14:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430760"
-    }
-   ]
-  },
-  {
-   "keyword": "KT 냅냅 서비스 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 62,
-   "recent20": 10,
-   "press": 41,
-   "firstArticleAt": "2026-12-01T00:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT NAPNAP 출시",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355616?sid=101"
-    },
-    {
-     "title": "'신규 디지털 통신 브랜드 냅냅 굿즈'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355594?sid=101"
-    },
-    {
-     "title": "KT, 디지털 통신 브랜드 '냅냅' 출시",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355603?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "게임",
-   "sources": [
-    "google"
-   ],
-   "articles90": 37,
-   "recent20": 26,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T01:46:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[게임월드] 넥슨ㆍ크래프톤ㆍ넷마블ㆍNHNㆍ카카오게임즈ㆍ네오위즈ㆍ조...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011102000780409"
-    },
-    {
-     "title": "11월 게임주, 크래프톤 웃고 엔씨 울고",
-     "press": "tgdaily.co.kr",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408309"
-    },
-    {
-     "title": "카카오그룹, 넷마블과 원화 스테이블코인 기반 게임 결제 협력",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=268407"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 수출 사상 최대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 31,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T00:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 AI 랠리에 韓 수출 신기록…코스피 5300선",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200648"
-    },
-    {
-     "title": "11월 수출 '사상 최대' 1216억달러…올해 누적 1조518억달러",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-01T02:08:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90533"
-    },
-    {
-     "title": "수출 1216억달러 ‘사상 최대’…반도체 쏠림·보호무역은 과제",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-01T02:08:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261201500139"
+     "title": "이 대통령 \"흉악범 영구 격리… '가석방 없는 무기형' 신속 추진\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-01T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968776?sid=100"
     }
    ]
   },
@@ -144,61 +48,125 @@
     "signal.bz"
    ],
    "articles90": 46,
-   "recent20": 10,
-   "press": 28,
-   "firstArticleAt": "2026-12-01T00:53:00.000Z",
+   "recent20": 11,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종 학교 흉기 난동 사망 교직원 부검…보건교사는 의사소통 가능",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194082?sid=102"
+     "title": "세종 중학교 흉기 난동에...제주교사노조 \"학교 외부인 침입 차단 대책...",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603046"
     },
     {
-     "title": "“스토킹, 처벌 이후가 더 위험”…표창원이 본 세종 중학교 흉기 난동",
+     "title": "세종 글벗중학교 흉기난동 교직원 피습사망...스토킹 피해자는 학교에 ...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/378991"
+    },
+    {
+     "title": "세종 흉기난동 피의자 “진술 거부”…경찰, 한 차례 조사 뒤 송치",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569189?sid=102"
-    },
-    {
-     "title": "세종 40대 교직원 살해범, 아침부터 학교 침입해 숨어있었다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-01T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143369?sid=102"
+     "publishedAt": "2026-12-01T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569193?sid=102"
     }
    ]
   },
   {
-   "keyword": "정점식 국민의힘 원내대표",
+   "keyword": "11월 수출 사상 최대",
    "sources": [
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 9,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T01:33:00.000Z",
+   "articles90": 32,
+   "recent20": 4,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T01:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식 \"이젠 행동해야 할 때\"…사법부에 이 대통령 재판 재개 촉구",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322489&inflow=N"
+     "title": "11월 수출 1216억달러 '역대 최대'…반도체 사상 첫 600억달러 돌파",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141398"
     },
     {
-     "title": "[포토] 국민의힘 '입틀막' 언론장악 4법, 무엇이 문제인가! 긴급 토론회",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000192"
+     "title": "수출 1216억弗 신기록…반도체 비중 50% 돌파",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730926?sid=101"
     },
     {
-     "title": "이 대통령 ‘조작기소 특검’ 임명에 거센 반발… 국민의힘 “법치주의...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-01T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409796?sid=100"
+     "title": "11월 수출 1천216억달러 사상 최대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016473557?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "KT 냅냅 서비스 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 57,
+   "recent20": 17,
+   "press": 29,
+   "firstArticleAt": "2026-12-01T01:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'냅냅' 소개하는 박현진 부사장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T02:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000644"
+    },
+    {
+     "title": "5G무제한 쓰고, 덜 쓰면 포인트로 돌려받는다…KT, 새 브랜드 '냅냅' 출...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T02:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612300?sid=105"
+    },
+    {
+     "title": "'데이터 아껴 쓰면 포인트로'···KT, 신규 통신 브랜드 '냅냅' 공개[한...",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-01T02:26:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120111232399255"
+    }
+   ]
+  },
+  {
+   "keyword": "게임",
+   "sources": [
+    "google"
+   ],
+   "articles90": 29,
+   "recent20": 14,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T02:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "카카오게임즈, 신작 '오딘Q' 티저 공개…한·대·일 출시 준비",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719558"
+    },
+    {
+     "title": "게임 개발자 10명 중 9명 AI 쓴다…그런데 절반은 일자리 걱정",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-01T02:24:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63052"
+    },
+    {
+     "title": "[게임월드] 넥슨ㆍ크래프톤ㆍ넷마블ㆍNHNㆍ카카오게임즈ㆍ네오위즈ㆍ조...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-01T02:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011102000780409"
     }
    ]
   },
@@ -207,30 +175,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 25,
    "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T00:54:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-01T01:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김포시, 경기도 평화경제특구 후보지 최종 선정",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T02:14:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000117"
+     "title": "경기도, 평화경제특구 후보지에 김포 추가… 연천·파주·포천 포함 4곳...",
+     "press": "ngetnews.com",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556437"
     },
     {
-     "title": "경기도, 평화경제특구 추가 후보지로 김포시 선정",
-     "press": "sisaon.co.kr",
-     "publishedAt": "2026-12-01T02:12:00.000Z",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206549"
+     "title": "이기형, 김포 북부권에 1.2조 경제특구 추진",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360372?sid=102"
     },
     {
-     "title": "김포시, 경기도 평화경제특구 후보지 선정···내년 8월 정부 지정 신청",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486145?sid=100"
+     "title": "김포 평화경제특구 경기도 후보지 선정…216만㎡ 북부권 개발 본격화",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-01T02:26:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722202"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 국민의힘 원내대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 57,
+   "recent20": 30,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T01:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이임성 특검에 날 선 비판한 정점식 \"공소청 검사 빼가지 말고 혼자 하...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329224"
+    },
+    {
+     "title": "[포토] 국민의힘 원내대책회의",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368258"
+    },
+    {
+     "title": "법관들에 결단 촉구한 정점식 \"대통령 부부 신속 공정 재판 진행\"",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329222"
     }
    ]
   },
@@ -239,30 +239,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-01T00:52:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-01T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI, 소듐메탈 배터리 수명 18배 늘렸다…초박막 코팅 개발",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-01T02:18:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025562"
+     "title": "삼성SDI, 소듐 배터리 수명 18배 늘리는 기술 개발…음극 표면 코팅으로...",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90552"
     },
     {
-     "title": "삼성SDI, ‘소듐 배터리’ 수명 연장 기술 개발",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002730878?sid=101"
+     "title": "삼성SDI, '무음극 소듐 메탈 배터리' 수명 한계 돌파…자체 R&D로 원천 기...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-01T02:28:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329244"
     },
     {
-     "title": "삼성SDI, 차세대 소듐 배터리 수명 18배 향상...초박막 코팅 기술 개발",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-01T02:10:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324012"
+     "title": "삼성SDI, 차세대 소듐 배터리 수명 향상 기술 개발",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T02:22:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196544"
     }
    ]
   },
@@ -271,13 +271,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 4,
-   "press": 14,
+   "articles90": 38,
+   "recent20": 3,
+   "press": 15,
    "firstArticleAt": "2026-12-01T01:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전광훈 '교회돈 불법 정치자금 제공' 구속심사",
+     "press": "kado.net",
+     "publishedAt": "2026-12-01T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214411?sid=102"
+    },
     {
      "title": "‘불법 정치자금 의혹’ 전광훈 구속 기로…취재진에 “정신 나간 소리...",
      "press": "sedaily.com",
@@ -289,12 +295,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-01T02:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004215625?sid=102"
-    },
-    {
-     "title": "'불법 정치자금 혐의' 전광훈 구속 기로…취재진 질문에 \"정신 나간 소리...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931637?sid=102"
     }
    ]
   },
@@ -303,30 +303,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 7,
-   "press": 8,
+   "articles90": 12,
+   "recent20": 9,
+   "press": 11,
    "firstArticleAt": "2026-12-01T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "류진 한경협 회장, 故 김병준 前 대행 애도···\"조직 혁신 기틀 다지신...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-01T02:20:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644470"
+     "title": "김병준 전 청와대 정책실장 별세",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730925?sid=102"
     },
     {
-     "title": "김병준 전 사랑의열매 회장 별세…향년 72세",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-01T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001079944?sid=101"
+     "title": "류진 한경협 회장, 고 김병준 전 회장 추모… “새 출발 디딤돌 되어주...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T02:24:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141410"
     },
     {
-     "title": "'친노'서 '보수 비대위원장'까지…김병준 전 회장 별세",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-01T02:16:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322488&inflow=N"
+     "title": "'원조 친노'에서 보수정당 수장까지, 김병준 별세",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-01T02:22:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255079"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지원 부친상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T01:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[부고] 엄지원(배우)씨 부친상",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-01T02:30:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317671"
+    },
+    {
+     "title": "[부음] 엄지원 부친, 이석로 모친",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T02:22:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453364"
+    },
+    {
+     "title": "엄지원, 부친상 비보..슬픔 속 빈소 지켜",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-01T01:14:00.000Z",
+     "link": "http://www.breaknews.com/1255500"
     }
    ]
   },
@@ -361,13 +393,45 @@
      "link": "https://m.entertain.naver.com/article/213/0001410212"
     }
    ]
+  },
+  {
+   "keyword": "커버드 콜",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T01:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한화운용 'PLUS 200커버드콜액티브', 분배금 기준일 매월 15일로 변경",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-01T01:46:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153757"
+    },
+    {
+     "title": "신한운용, 위클리 커버드콜 ETF, 이달 주당 110원 지급",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T01:44:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196526"
+    },
+    {
+     "title": "신한자산운용, SOL 200타겟위클리커버드콜 ETF 11월 분배금 지급",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-01T01:42:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370966"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1898,
-  "matched": 900,
-  "avgLeadMin": 763,
+  "flagged": 1896,
+  "matched": 898,
+  "avgLeadMin": 765,
   "recent": [
    {
     "keyword": "김장훈",
