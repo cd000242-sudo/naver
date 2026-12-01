@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T11:56:59.474Z",
+ "builtAt": "2026-12-01T12:07:04.304Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "전광훈 구속영장 기각",
@@ -17,13 +17,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 37,
-   "recent20": 0,
-   "press": 34,
+   "articles90": 38,
+   "recent20": 1,
+   "press": 35,
    "firstArticleAt": "2026-12-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'교회돈 102억' 자유통일당에 전광훈 구속영장 기각… \"증거인멸·도주...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T11:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453875"
+    },
     {
      "title": "교회 자금 100억원 '자유통일당 기부 의혹' 전광훈 구속영장 기각",
      "press": "mt.co.kr",
@@ -35,27 +41,59 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T11:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771889?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한양대 논술 카메라 부정행위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T10:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한양대 논술 부정행위 수험생, 약대 시험 2곳서도 ‘커닝 자백’",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771894?sid=102"
     },
     {
-     "title": "‘불법 정치자금 혐의’ 전광훈 목사 구속영장 기각",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208667?sid=102"
+     "title": "한양대 논술시험 ‘초소형 카메라’ 수험생, 부정행위 2건 추가 자백",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688319?sid=102"
+    },
+    {
+     "title": "'한양대 논술 부정행위' 내일 구속 기로…대학 2곳서 추가 범행 정황",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449225?sid=102"
     }
    ]
   },
   {
    "keyword": "유시민 최민희 민주당 징계",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T10:27:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T10:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "쪼개지는 민주당…유시민 독설에 '명청대전' 격화",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-01T12:02:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123168"
+    },
     {
      "title": "유시민, 최민희 징계 '동물농장'에 빗대곤…\"권력자의 숙청, 與 망해가...",
      "press": "imaeil.com",
@@ -67,12 +105,6 @@
      "press": "ohmynews.com",
      "publishedAt": "2026-12-01T11:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002537998?sid=100"
-    },
-    {
-     "title": "유시민, 최민희 징계에 \"與 망해가는 증상…윤리심판원은 사냥개\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418515?sid=101"
     }
    ]
   },
@@ -81,10 +113,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T10:31:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,34 +141,66 @@
    ]
   },
   {
-   "keyword": "기소",
+   "keyword": "이호 교수, 전북대 총장 후보 1순위",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T10:31:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘사상 초유’ 전·현직 충북지사 동시 기소",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-01T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033776?sid=102"
+     "title": "이호 교수, 전북대 총장임용후보자선거 1순위…결선서 57.17%",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T12:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769270"
     },
     {
-     "title": "\"특정 교육감 공개 지지 혐의\"…전문학 대전 서구청장 불구속 기소",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-01T11:54:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106789"
+     "title": "차기 전북대 총장 후보 1순위, 법의학자 이호 교수",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-01T11:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
     },
     {
-     "title": "권영세 \"조희대 탄핵은 법치주의 흔드는 일…조작기소 특검도 사법체계...",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-01T11:50:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514705"
+     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김도영 야구선수",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T10:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KIA 김도영, 선수들이 뽑은 '올해의 선수'",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-12-01T11:40:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1548255"
+    },
+    {
+     "title": "김도영, 선수들이 직접 뽑은 '올해의 선수상' 수상…KBO MVP 이어 2026 시...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T11:26:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141616"
+    },
+    {
+     "title": "팬도 동료도 \"리스펙이죠\"…슈퍼스타 김도영 '3관왕'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T11:20:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/437/0000523436"
     }
    ]
   },
@@ -145,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T10:30:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-01T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -165,52 +229,70 @@
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126022"
     },
     {
-     "title": "경찰, '거짓 세금계산서 발급 의혹' 쿠팡 수사한다",
-     "press": "mt.co.kr",
+     "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449216?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
     }
    ]
   },
   {
-   "keyword": "이호 교수 총장 선출",
+   "keyword": "명동 라이트온 행사 참석자들",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
    "firstArticleAt": "2026-12-01T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차기 전북대 총장 후보 1순위, 법의학자 이호 교수",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-01T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049191?sid=102"
+     "title": "명동 밤하늘 수놓은 나전칠기…롯데百, '롯데타운 라이트' 점등",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T11:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474901?sid=101"
     },
     {
-     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
+     "title": "“명동 지나다 눈을 못 떼” 롯데가 만든 ‘빛의 예술’, 서울 또 하나의...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731188?sid=101"
     },
     {
-     "title": "법의학자 이호 교수, 전북대 총장 후보 1순위 선출",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968927?sid=102"
+     "title": "[현장]‘한국판 타임스스퀘어’ 꿈꾸는 명동…롯데, 77m 대형 스크린 켰...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357214?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1895,
-  "matched": 865,
-  "avgLeadMin": 709,
+  "flagged": 1896,
+  "matched": 867,
+  "avgLeadMin": 723,
   "recent": [
+   {
+    "keyword": "채권",
+    "hitKeyword": "채권 개미 급증",
+    "hitAt": "2026-12-01T21:00:00+09:00",
+    "leadMin": 9092
+   },
+   {
+    "keyword": "서인영 예비 남편 초혼",
+    "hitKeyword": "서인영 네일 제거",
+    "hitAt": "2026-12-01T21:00:00+09:00",
+    "leadMin": 2798
+   },
+   {
+    "keyword": "서인영 예비 남편",
+    "hitKeyword": "서인영 네일 제거",
+    "hitAt": "2026-12-01T21:00:00+09:00",
+    "leadMin": 2778
+   },
    {
     "keyword": "SM, 스테이씨 하이업 인수",
     "hitKeyword": "SM 하이업엔터 인수",
@@ -252,24 +334,6 @@
     "hitKeyword": "김정은 시진핑 정상회담",
     "hitAt": "2026-12-01T19:30:00+09:00",
     "leadMin": 44
-   },
-   {
-    "keyword": "김정은 국빈 방중",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-01T19:30:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "서울시 자치구 이양 법안",
-    "hitKeyword": "송승환 서울시 문화상 수상",
-    "hitAt": "2026-12-01T19:00:00+09:00",
-    "leadMin": 8861
-   },
-   {
-    "keyword": "서울시 중등교사 임용시험",
-    "hitKeyword": "송승환 서울시 문화상 수상",
-    "hitAt": "2026-12-01T19:00:00+09:00",
-    "leadMin": 4879
    }
   ]
  }
