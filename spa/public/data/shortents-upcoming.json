@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T22:51:24.717Z",
+ "builtAt": "2026-12-01T23:01:28.203Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "북중 정상회담",
+   "keyword": "뉴욕증시 상승",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 39,
-   "recent20": 10,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T21:22:00.000Z",
+   "articles90": 58,
+   "recent20": 13,
+   "press": 48,
+   "firstArticleAt": "2026-12-01T21:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北 \"조중, 공고한 전략관계 발전\"..북중회담 늑장 보도",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612797?sid=100"
+     "title": "[3분증시] 뉴욕증시, 3거래일 연속 상승",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931986?sid=101"
     },
     {
-     "title": "北, 정상회담 결과 공개…김정은 \"북중관계 발전, 대외정책 제1과업\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449332?sid=100"
+     "title": "뉴욕증시, 반도체주 훈풍에 사흘째 상승…나스닥 1.31%↑",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T22:56:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088774"
     },
     {
-     "title": "[오늘의 신문] 북중 정상 전략적 밀착 재확인·내년도 예산안 처리 법정...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-01T22:46:00.000Z",
-     "link": "http://kor.theasian.asia/archives/423933"
+     "title": "젠슨 혐의 부인하고 트럼프는 \"진실\" 감싸…반도체 기술주 상승",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-01T22:54:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55429"
     }
    ]
   },
   {
-   "keyword": "공고한 전략적 관계",
+   "keyword": "북중 정상회담",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 8,
-   "press": 24,
+   "articles90": 46,
+   "recent20": 14,
+   "press": 33,
    "firstArticleAt": "2026-12-01T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北 \"조중, 공고한 전략관계 발전\"..북중회담 늑장 보도",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-01T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612797?sid=100"
+     "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931987?sid=100"
     },
     {
-     "title": "北, 정상회담 결과 공개…김정은 \"북중관계 발전, 대외정책 제1과업\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449332?sid=100"
+     "title": "[속보] 北, 북중정상회담 보도...\"조중, 특수하고 공고한 전략적 관계\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-01T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122677?sid=104"
     },
     {
-     "title": "北, 북중정상회담 보도…“가장 특수하고 진실하며 공고한 전략적 관계...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T22:44:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020009"
+     "title": "북한 \"북중정상, 중요문제 토의‥주권·안보 공동수호 견해일치\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539401?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "특수하고 공고한 관계",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T21:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 北, 북중정상회담 보도...\"조중, 특수하고 공고한 전략적 관계\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-01T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122677?sid=104"
+    },
+    {
+     "title": "김정은 \"북중, 특수하고 공고한 전략적 관계로 발전\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931987?sid=100"
+    },
+    {
+     "title": "북 매체 “조-중, 특수하고 공고한 전략적 관계 발전...제1 과업”",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327121/?sc=Naver"
     }
    ]
   },
@@ -79,30 +111,63 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T21:28:00.000Z",
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"한국·일본서 생산하며 엄청난 관세 내야 해\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-01T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166375?sid=104"
+     "title": "“관세 없으면 미국은 웃음거리”…트럼프, 한·일 겨냥 관세 압박",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-01T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369330?sid=104"
     },
     {
-     "title": "\"관세 없었다면 美 웃음거리 됐을 것\"…트럼프, 韓 거론 투자 압박",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850545?sid=104"
+     "title": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889152"
     },
     {
-     "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407399?sid=104"
+     "title": "트럼프 \"한국서 생산하면 고율 관세\"…압박 지속",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T22:52:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088765"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스클레임 사설]유가 35% 떨어져도 휘발유는 3원, 가격 통제 걷어내야",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-01T23:00:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085076"
+    },
+    {
+     "title": "[전국 주요 신문 톱뉴스](2일 조간)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475244?sid=102"
+    },
+    {
+     "title": "[카드뉴스] 문 닫은 서점가는데 경쟁률 85대 1?",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-01T23:00:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201000939127"
     }
    ]
   },
@@ -111,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T21:30:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,14 +204,14 @@
    ]
   },
   {
-   "keyword": "한국 U-17 일본에 0-3 패배",
+   "keyword": "U-17 월드컵 0-3",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T21:30:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -157,81 +222,16 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291097"
     },
     {
-     "title": "한일전 무실점 3-0 틀어막더니…일본 센터백 자신감 \"한국 9번과 20번 끝...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-01T22:42:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000090784"
-    },
-    {
-     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179563"
-    }
-   ]
-  },
-  {
-   "keyword": "강균성 유하진 결혼식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T21:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[스브스夜] '동상이몽2' 노을 강균성, \"청혼의 진짜 주인공 찾았다\"···...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-01T22:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328429"
-    },
-    {
-     "title": "14살 차이 결혼에 '혼전순결'까지…강균성♥유하진, 러브 스토리 공개했...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787104"
-    },
-    {
-     "title": "애칭은 '아기공주'…강균성, '강민경 닮은꼴' 14살 연하 아내 유하진 최...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T22:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129723"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "12/2 투데이 주요 뉴스",
-     "press": "kjmbc.co.kr",
-     "publishedAt": "2026-12-01T22:45:00.000Z",
-     "link": "https://kjmbc.co.kr/NewsArticle/1548317"
-    },
-    {
-     "title": "[포토뉴스] 고제열 대전시의원, 민주노총 대전본부 감사패 받아",
-     "press": "daily.hankooki.com",
+     "title": "'우울한' 한국 축구, U-17 월드컵서 일본에 '참패'",
+     "press": "newdaily.co.kr",
      "publishedAt": "2026-12-01T22:38:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431109"
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250020.html"
     },
     {
-     "title": "동두천시, 시민이 직접 뽑은 ‘2026년 동두천 10대 뉴스’ 선정",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836947?sid=102"
+     "title": "[U-17 월드컵] 한국, 일본과 32강전 0-3 참패 '탈락'…조별리그 전체 2위...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141637"
     }
    ]
   },
@@ -241,7 +241,7 @@
     "daum"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-01T21:38:00.000Z",
    "exclusive": false,
@@ -268,42 +268,106 @@
    ]
   },
   {
-   "keyword": "휴머노이드 로봇",
+   "keyword": "kt",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T21:22:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“들썩이는 로봇주, 지금이라도?”…전문가가 던진 경고는",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418616?sid=101"
+     "title": "데이터 무제한 쓰고 남으면 포인트로…KT, 통신 브랜드 '냅냅' 공개",
+     "press": "itbiznews.com",
+     "publishedAt": "2026-12-01T23:00:00.000Z",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233383"
     },
     {
-     "title": "[르포] AI 반도체부터 휴머노이드까지…AWS 리인벤트 현장 가보니",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-01T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002447777?sid=105"
+     "title": "IBK證, “KT, 무선사업 회복에 데이터센터 성장⋯주가 반등 기대↑”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T23:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655558"
     },
     {
-     "title": "[휴머노이드와 손/②]폴더블폰 기술 꺼낸 삼성…부품사도 '손' 개발",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120794"
+     "title": "KT, AI 인프라·기업 AX 수익화-KB證",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-01T22:44:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87395"
+    }
+   ]
+  },
+  {
+   "keyword": "이광수 이선빈 배드민턴 데이트",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마스크·모자도 없이… 공원서 배드민턴 데이트 딱 걸린 '톱배우 커플'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179569"
+    },
+    {
+     "title": "이광수♥이선빈, '공원 데이트' 목격담 또 나왔다…9년 째 변함없는 애...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-01T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787106"
+    },
+    {
+     "title": "“결혼은 언제?” 9년 열애 이광수♥이선빈, 공원 배드민턴 데이트 목격...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-01T22:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005647760"
+    }
+   ]
+  },
+  {
+   "keyword": "양홍원 원현주 엇갈린 근황",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T21:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원현주, 양홍원과 극과극 일상…딸 양육 중 근황에 \"공구 열자\"·\"유튜브...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-01T22:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002085943"
+    },
+    {
+     "title": "양홍원, 원현주에 ‘5억짜리 신혼집’ 내줬나…이혼 후 엇갈린 근황",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T22:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284846"
+    },
+    {
+     "title": "양홍원은 여자 사진 올리는데…원현주는 아픈 딸 걱정",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T21:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005449326"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1906,
-  "matched": 887,
+  "flagged": 1910,
+  "matched": 886,
   "avgLeadMin": 735,
   "recent": [
    {
