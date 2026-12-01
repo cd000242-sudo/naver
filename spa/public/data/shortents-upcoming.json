@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T04:13:11.553Z",
+ "builtAt": "2026-12-01T04:23:15.440Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이임성 특검 수사할 것",
+   "keyword": "NH투자증권 고객정보 유출",
    "sources": [
     "nate"
    ],
-   "articles90": 40,
+   "articles90": 30,
    "recent20": 8,
-   "press": 33,
-   "firstArticleAt": "2026-12-01T02:46:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-01T02:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "NH투자증권도 뚫렸다...외부 해킹으로 5천명 개인정보 유출",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T04:22:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430842"
+    },
+    {
+     "title": "NH투자증권, 해킹으로 직원·고객 5102명 정보 유출",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-01T04:22:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905096"
+    },
+    {
+     "title": "NH투자증권도 해킹 피해…임직원·고객 5102명 정보 유출",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T04:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612011312558418923c501012_1"
+    }
+   ]
+  },
+  {
+   "keyword": "이임성 특검 역할은 공정 수사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이임성 조작기소 특검 \"중립적으로 수사…진상 규명\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-01T04:22:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545563"
+    },
+    {
+     "title": "이임성 조작기소 특검, '공소취소' 질문에 “진상규명까지가 특검 역할...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418216?sid=102"
+    },
     {
      "title": "이임성 조작기소 특검 “진상규명까지가 역할…대통령과 친분 없다”",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-01T04:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001888514?sid=102"
-    },
-    {
-     "title": "이임성 조작기소 특검 “李대통령과 친분 없다”…이해충돌 지적엔 “법...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850235?sid=102"
-    },
-    {
-     "title": "이임성 조작기소 특검 \"李 관련 수사 관여한 적 없어…공정하게 수사\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-01T04:06:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173386"
-    }
-   ]
-  },
-  {
-   "keyword": "시몬스 공정위 제재",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공정위 \"할인 판매하면 대리점 계약 해지\" 시몬스 제재",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440603?sid=101"
-    },
-    {
-     "title": "시몬스 ‘갑질 계약서’ 제동… 사전 통지 없는 즉시 해지·장비 사찰 철...",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-01T03:50:00.000Z",
-     "link": "https://theopiniontimes.news/%ec%8b%9c%eb%aa%ac%ec%8a%a4-%ea%b0%91%ec%a7%88-%ea%b3%84%ec%95%bd%ec%84%9c-%ec%a0%9c%eb%8f%99-%ec%82%ac%ec%a0%84-%ed%86%b5%ec%a7%80-%ec%97%86%eb%8a%94-%ec%a6%89%ec%8b%9c/"
-    },
-    {
-     "title": "“멋대로 할인하면 계약 해지”…시몬스, 대리점 불공정 계약으로 공정...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569216?sid=101"
     }
    ]
   },
   {
    "keyword": "가능한 사랑 2관왕",
    "sources": [
-    "nate",
     "daum"
    ],
    "articles90": 23,
    "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-01T02:50:00.000Z",
+   "firstArticleAt": "2026-12-01T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'가능한 사랑', 美 고담어워즈 2관왕…전도연 수상은 아쉽게 불발",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-01T04:14:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110161283438"
+    },
     {
      "title": "이창동 ‘가능한 사랑’ 美고담어워즈 국제장편영화상·각본상 2관왕",
      "press": "munhwa.com",
@@ -98,44 +103,6 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-01T03:54:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001152653"
-    },
-    {
-     "title": "“상 기대 안 했는데…” 이창동 ‘가능한 사랑’, 韓 영화 최초 美 고...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-01T03:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762495"
-    }
-   ]
-  },
-  {
-   "keyword": "돈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T03:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "'라디오스타' 베이비돈크라이 이현, 아이유 유세송 지원 일화 (라스)",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-01T04:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612010241"
-    },
-    {
-     "title": "“아이 계좌로 수상한 돈이”…토스, 청소년 보호활동 강화",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-01T04:08:00.000Z",
-     "link": "https://www.naeil.com/news/read/610748?ref=naver"
-    },
-    {
-     "title": "가스라이팅도 정도껏이지…자해로 가족 협박, 돈도 안 벌면서 아내에 밥...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T04:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000786988"
     }
    ]
   },
@@ -144,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T02:51:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T02:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,6 +139,38 @@
    ]
   },
   {
+   "keyword": "돈",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T03:04:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "나이 들고, 돈은 없고, 만날 사람도 줄었다… 76세 이상 절반이 빈곤층",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-01T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087319?sid=101"
+    },
+    {
+     "title": "'라디오스타' 베이비돈크라이 이현, 아이유 유세송 지원 일화 (라스)",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-01T04:08:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612010241"
+    },
+    {
+     "title": "“아이 계좌로 수상한 돈이”…토스, 청소년 보호활동 강화",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-01T04:08:00.000Z",
+     "link": "https://www.naeil.com/news/read/610748?ref=naver"
+    }
+   ]
+  },
+  {
    "keyword": "하는 오세훈 서울시장",
    "sources": [
     "nate"
@@ -179,10 +178,16 @@
    "articles90": 12,
    "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-01T02:44:00.000Z",
+   "firstArticleAt": "2026-12-01T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈 \"박원순이 주택 43만호 공급 물량 없앴는데, 李는 내 탓\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654490?sid=100"
+    },
     {
      "title": "14개 환경·시민사회단체, “녹지축 훼손하는 용산공원 주택공급 철회하...",
      "press": "lak.co.kr",
@@ -194,23 +199,49 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771473?sid=100"
-    },
-    {
-     "title": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473766?sid=102"
     }
    ]
   },
   {
-   "keyword": "KT NAPNAP 출시 기자간담회",
+   "keyword": "11월 수출 사상 최대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 2,
-   "press": 9,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 수출, 전년 동월 대비 두 배 늘어 사상 최대 1,216억 달러…반도체...",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-01T04:18:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282599"
+    },
+    {
+     "title": "반도체가 끌고 AI가 밀었다… 수출 사상 첫 '1조 달러' 돌파",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-01T04:16:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=921929"
+    },
+    {
+     "title": "수출 1,216억 달러 ‘역대 최고’… 누적 수출 1조 달러 시대 열었다",
+     "press": "theopiniontimes.news",
+     "publishedAt": "2026-12-01T03:59:00.000Z",
+     "link": "https://theopiniontimes.news/%ec%88%98%ec%b6%9c-1216%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ec%97%ad%eb%8c%80-%ec%b5%9c%ea%b3%a0-%eb%88%84%ec%a0%81-%ec%88%98%ec%b6%9c-1%ec%a1%b0-%eb%8b%ac%eb%9f%ac-%ec%8b%9c/"
+    }
+   ]
+  },
+  {
+   "keyword": "KT 신규 서비스 NAPNAP 출시",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
    "firstArticleAt": "2026-12-01T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -236,14 +267,78 @@
    ]
   },
   {
+   "keyword": "최병찬 37라운드 MVP",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T02:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 순위를 바꾼 '두 공격수의 결정력!'…최병찬·김현, K리그1·2 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-01T03:40:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/445/0000494807"
+    },
+    {
+     "title": "K리그1 올 시즌 국내 선수 첫 '해트트릭' 강원 최병찬, 37라운드 MVP",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T03:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001407169"
+    },
+    {
+     "title": "[오피셜] ‘해트트릭 작렬’ 최병찬, K리그1 37라운드 MVP…4위 올라선 ...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-01T03:17:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/216/0000144092"
+    }
+   ]
+  },
+  {
+   "keyword": "KT 냅냅 출범",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T02:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "5G 무제한에 덜 쓰면 포인트로… KT, 신규 통신 브랜드 '냅냅' 출범",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T04:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453687"
+    },
+    {
+     "title": "\"요금제 고민 없이 5G 무제한\"…KT, 디지털 통신 브랜드 '냅냅' 공개",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-01T03:26:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142273"
+    },
+    {
+     "title": "KT, 요금제 고민 없애고 덜 쓰면 돌려준다…신규 통신 브랜드 '냅냅' 출...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557226?sid=105"
+    }
+   ]
+  },
+  {
    "keyword": "이재명 대통령 성금 전달",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T02:46:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T03:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,108 +363,12 @@
    ]
   },
   {
-   "keyword": "11월 수출 사상 최대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T03:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수출 1,216억 달러 ‘역대 최고’… 누적 수출 1조 달러 시대 열었다",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-01T03:59:00.000Z",
-     "link": "https://theopiniontimes.news/%ec%88%98%ec%b6%9c-1216%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ec%97%ad%eb%8c%80-%ec%b5%9c%ea%b3%a0-%eb%88%84%ec%a0%81-%ec%88%98%ec%b6%9c-1%ec%a1%b0-%eb%8b%ac%eb%9f%ac-%ec%8b%9c/"
-    },
-    {
-     "title": "반도체가 절반 먹여 살렸다…韓 11월 수출 1천216억달러 '사상 최대'",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-01T03:20:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120112022793330"
-    },
-    {
-     "title": "월별 수출액 또다시 사상 최대치 11월 1216억달러 달해",
-     "press": "babytimes.co.kr",
-     "publishedAt": "2026-12-01T03:16:00.000Z",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74832"
-    }
-   ]
-  },
-  {
-   "keyword": "장원영 사랑스러워요",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T02:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[HD포토] 아이브 장원영, '12월의 첫날에도 럭키비키한 예쁨' (어그 포토...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T03:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290523"
-    },
-    {
-     "title": "[HD포토] 아이브 장원영, '173cm 장신 토끼' (어그 포토월)",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T03:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290521"
-    },
-    {
-     "title": "장원영, 롱부츠 신어도 다리가 한참 남네‥2m 각선미 뽐낸 인형 미모",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-01T03:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001192925"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 긴급 토론회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“기자의 펜을 꺾는 흉기”…국민의힘이 ‘언론 4법’에 반기 든 이유",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771475?sid=100"
-    },
-    {
-     "title": "국민의힘, 與추진 '언론 4법' 저지 토론회 개최… \"언론 자유 독립성 흔...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-01T03:58:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612011256021643b3279dfb36_12"
-    },
-    {
-     "title": "[포토] 언론장악 4법 관련 발언하는 정점식 국민의힘 원내대표",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T03:00:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150190.html"
-    }
-   ]
-  },
-  {
    "keyword": "계엄",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-01T03:11:00.000Z",
    "exclusive": false,
@@ -431,9 +430,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1893,
-  "matched": 890,
-  "avgLeadMin": 768,
+  "flagged": 1895,
+  "matched": 889,
+  "avgLeadMin": 769,
   "recent": [
    {
     "keyword": "퇴직",
