@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T05:03:31.982Z",
+ "builtAt": "2026-12-01T05:13:35.472Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 7,
-   "press": 27,
-   "firstArticleAt": "2026-12-01T03:34:00.000Z",
+   "articles90": 31,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "28년간 9700억 기부한 삼성…이재용의 '동행'은 계속된다",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-01T05:02:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612010011"
+     "title": "삼성, 이웃사랑 성금 500억원 기탁…23개 관계사, 임직원 참여",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834795?sid=101"
     },
     {
-     "title": "올해도 이웃사랑성금 500억 원 기부한 삼성… \"28년간 이어온 나눔\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000968808?sid=105"
+     "title": "삼성 23개 관계사·임직원, 연말 성금 500억원 전달",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-01T05:10:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730137"
     },
     {
-     "title": "삼성, 연말 이웃사랑 성금 기탁-28년째 나눔 실천",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-01T04:58:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96340"
+     "title": "삼성전자 임직원도 마음 보탰다…삼성, 28년째 이어온 연말 나눔에 500억...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-01T05:09:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114340"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 45,
+   "recent20": 14,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T03:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[심층 인터뷰] 정성장 “김정은, 김정일도 못 받은 中 국빈 예우… 中 경...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000286"
+    },
+    {
+     "title": "[김정은 방중] \"트럼프 카드 놓지 않는 김정은\"…日 언론, 방중 셈법 분...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201114708843"
+    },
+    {
+     "title": "베이징 경계 대폭 강화‥김정은 곧 도착 예상",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-01T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539220?sid=100"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 21,
    "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T03:34:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-01T03:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이임성 \"특검 역할, 진상규명까지...공소취소는 조항 삭제\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440627?sid=102"
+    },
     {
      "title": "이임성 조작기소 특검 “진상 규명까지가 역할… 공정ㆍ중립 수사”",
      "press": "dnews.co.kr",
@@ -65,12 +103,38 @@
      "press": "huffingtonpost.kr",
      "publishedAt": "2026-12-01T05:00:00.000Z",
      "link": "https://www.huffingtonpost.kr/article/262548"
+    }
+   ]
+  },
+  {
+   "keyword": "빌보드",
+   "sources": [
+    "google"
+   ],
+   "articles90": 23,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T04:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스트레이 키즈, K팝 최초 빌보드 연말 결산 ‘앨범 판매 아티스트’ 1위",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005771516"
     },
     {
-     "title": "前검사장들, '조작기소 특검'에 맞선다…\"자기 사건 특검 임명은 폭거\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-01T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143378?sid=102"
+     "title": "BTS, 올해 빌보드 최고 그룹 등극…전체 가수 중 18위",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888523?sid=103"
+    },
+    {
+     "title": "스트레이 키즈, 美 빌보드 톱 앨범 세일즈 아티스트 1위…K팝 가수 최초",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "http://www.joynews24.com/view/2032418"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T03:35:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-01T03:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,38 +171,6 @@
    ]
   },
   {
-   "keyword": "빌보드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T04:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4년 공백 깬 BTS, 미국 빌보드 그룹 1위…전체 순위도 18위",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T04:58:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088579"
-    },
-    {
-     "title": "방탄소년단, 2026 美 빌보드 연말 결산 1위 휩쓸었다",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T04:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647433"
-    },
-    {
-     "title": "방탄소년단, 2026 美 빌보드 연말 결산 차트 접수",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T04:54:00.000Z",
-     "link": "http://www.joynews24.com/view/2032408"
-    }
-   ]
-  },
-  {
    "keyword": "김보규 별세 45세",
    "sources": [
     "nate"
@@ -146,59 +178,59 @@
    "articles90": 12,
    "recent20": 4,
    "press": 12,
-   "firstArticleAt": "2026-12-01T03:34:00.000Z",
+   "firstArticleAt": "2026-12-01T03:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'MC캉캉' 김보규 별세…향년 45세",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T05:10:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201000802"
+    },
+    {
+     "title": "'MC 캉캉' 김보규 사망…향년 45세",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201140622130"
+    },
     {
      "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-01T05:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016473908?sid=103"
-    },
-    {
-     "title": "방송계 안타까운 비보…'MC캉캉·SNL 사전 진행' 코미디언 김보규, 향년...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-01T04:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000494819"
-    },
-    {
-     "title": "갑작스러운 비보… 개그맨 김보규 병환으로 별세, 향년 45세",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T04:46:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179341"
     }
    ]
   },
   {
-   "keyword": "한양대 논술 카메라 부정행위",
+   "keyword": "하는 오세훈 서울시장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T03:34:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 한양대 논술시험 중 초소형카메라 소지한 수험생 구속영장 신청",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161500?sid=102"
+     "title": "실거주 1주택 종부세 공제 14억원으로…오세훈 “1주택자 노후 사다리 ...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261201020597175"
     },
     {
-     "title": "경찰, 한양대 논술 부정행위 20대 구속영장 신청",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003704914?sid=102"
+     "title": "오세훈 “이 대통령, 부동산 위기 초래해놓고 책임 전가”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304597?sid=102"
     },
     {
-     "title": "한양대 논술고사 초소형 카메라 부정행위… 20대 수험생 구속영장 신청",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-01T04:39:00.000Z",
-     "link": "https://theopiniontimes.news/%ed%95%9c%ec%96%91%eb%8c%80-%eb%85%bc%ec%88%a0%ea%b3%a0%ec%82%ac-%ec%b4%88%ec%86%8c%ed%98%95-%ec%b9%b4%eb%a9%94%eb%9d%bc-%eb%b6%80%ec%a0%95%ed%96%89%ec%9c%84-20%eb%8c%80-%ec%88%98%ed%97%98/"
+     "title": "오세훈 \"전월세난 내년 더 심각해질 것…李정부는 대책 없어\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014356143?sid=102"
     }
    ]
   },
@@ -208,62 +240,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 4,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2026-12-01T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "삼성전자 임직원도 마음 보탰다…삼성, 28년째 이어온 연말 나눔에 500억...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-01T05:09:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114340"
+    },
+    {
+     "title": "삼성전자, 중남미 스마트폰 시장 26% 급감에도 선방…점유율 41%로 확대",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-01T05:08:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=567863"
+    },
+    {
      "title": "삼성전자 주요 노조, 사측에 임단협 공문 발송…협상 절차 돌입",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-01T04:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062141?sid=101"
-    },
-    {
-     "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구…협상절차 본격화",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-01T04:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012304579?sid=101"
-    },
-    {
-     "title": "삼성전자 노조, 내년 임단협 절차 본격화…노노갈등 변수",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-01T04:52:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261201500155"
     }
    ]
   },
   {
-   "keyword": "하는 오세훈 서울시장",
+   "keyword": "한양대 논술 카메라 부정행위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T03:54:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 인사말하는 김선교 국민의힘 의원",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T04:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150219.html"
+     "title": "경찰, 한양대 논술고사서 부정행위 시도한 20대 구속영장 신청",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T05:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453720"
     },
     {
-     "title": "[포토] 인사말하는 양향자 국힘 최고위원",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T04:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150218.html"
+     "title": "[속보] '한양대 논술시험 부정행위 의혹' 수험생, 구속영장 신청",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-01T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080016?sid=102"
     },
     {
-     "title": "수원서 만난 김은혜·오세훈…李 정부 부동산 정책 작심 비판",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215703?sid=102"
+     "title": "경찰, 한양대 논술시험 중 초소형카메라 소지한 수험생 구속영장 신청",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161500?sid=102"
     }
    ]
   },
@@ -273,7 +305,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-01T03:55:00.000Z",
    "exclusive": false,
@@ -286,16 +318,16 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004215716?sid=104"
     },
     {
-     "title": "네타냐후, 야권에 '이번 주 이란 공격' 제안…\"트럼프와 3자 통화도 제안...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407189?sid=104"
-    },
-    {
      "title": "네타냐후, 야권에 이란 공격 제안…총리직 연장 요구까지",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-01T04:50:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088571"
+    },
+    {
+     "title": "네타냐후, 야권에 '이번 주 이란 공격' 제안…\"트럼프와 3자 통화도 제안...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407189?sid=104"
     }
    ]
   },
@@ -304,13 +336,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-01T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'26조 대박' 월배당 커버드콜 ETF 인기…금감원 \"원금 손실, 투자 주의\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-01T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122615?sid=101"
+    },
     {
      "title": "금감원 \"커버드콜 ETF, 고분배율에도 원금손실 주의\"",
      "press": "srtimes.kr",
@@ -322,12 +360,6 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-01T04:36:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=20261201133236266153ddfb15a_1"
-    },
-    {
-     "title": "금감원 \"커버드콜 ETF, 높은 분배율 유의해야\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T04:00:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201000395"
     }
    ]
   },
@@ -366,9 +398,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1898,
-  "matched": 877,
-  "avgLeadMin": 777,
+  "flagged": 1892,
+  "matched": 873,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "퇴직",
