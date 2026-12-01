@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T14:37:59.883Z",
+ "builtAt": "2026-12-01T14:48:03.258Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "북중 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 21,
    "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T13:08:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-01T13:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "習 만난 김정은 \"북중관계, 제1전략사업\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771913?sid=100"
+    },
+    {
+     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T14:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547037?sid=104"
+    },
     {
      "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
      "press": "sedaily.com",
      "publishedAt": "2026-12-01T14:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004688327?sid=100"
-    },
-    {
-     "title": "북중 정상회담서 사라진 '비핵화'…중국, 북핵 용인 속에 북은 경제 실...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523449?sid=100"
-    },
-    {
-     "title": "공동성명 없는 북중 정상회담 발언 전문",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-01T14:18:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000562"
     }
    ]
   },
   {
    "keyword": "김정은, 시진핑 지지",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 17,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-01T13:08:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-01T13:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-01T14:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547037?sid=104"
+    },
     {
      "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
      "press": "sedaily.com",
@@ -66,89 +71,82 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-01T14:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005360717?sid=104"
-    },
-    {
-     "title": "김정은 \"북중 관계 발전은 제1전략사업\" … 시진핑 \"장기 집권 능력 향상...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-01T14:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150422.html"
     }
    ]
   },
   {
-   "keyword": "강균성 유하진 결혼",
+   "keyword": "귀국하는 조희대 대법원장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 10,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T13:36:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T14:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'8개월 만 결혼' 강균성♥유하진, ‘혼전순결’ 가치관 맞았다 “너무 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T14:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647718"
+     "title": "귀국하는 조희대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321217?sid=102"
     },
     {
-     "title": "\"이러면 혼자 살아야 돼\"…'동상이몽' 강균성♥유하진, 신혼집 갈등 발...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T14:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290988"
+     "title": "조희대 대법원장, 해외순방 마치고 귀국",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321218?sid=102"
     },
     {
-     "title": "'혼전순결' 강균성, ♥14세 연하 아내와 초밀착 스킨십에 위기..\"안 되겠...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-01T14:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491446"
+     "title": "해외순방 마치고 귀국하는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321216?sid=102"
     }
    ]
   },
   {
-   "keyword": "유시민 최민희 징계 비판",
+   "keyword": "대전 30대 여성 피살 사건",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T13:29:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-01T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유시민, 최민희 징계에 “윤리심판원은 개…민주당 망해가는 증상”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T14:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688331?sid=100"
+     "title": "대전 대로변서 30대 여성 흉기 피살… 30대 남성 긴급체포",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T14:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453907"
     },
     {
-     "title": "유시민 \"나는 국가공인 반명 수괴\"…\"李, 점점 더 윤석열 닮아가\"",
+     "title": "퇴근 시간 대전 주택가서 30대 여성 피살…경찰 \"두 사람 접점 없어\"",
      "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063503?sid=100"
+     "publishedAt": "2026-12-01T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063504?sid=102"
     },
     {
-     "title": "유시민 \"李, 尹 닮아가 … 민주 윤심원은 사냥개\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771909?sid=100"
+     "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-01T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486381?sid=102"
     }
    ]
   },
   {
    "keyword": "전광훈 불법 정치자금 혐의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T13:16:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T13:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -169,39 +167,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-01T13:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005771907?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "대전 30대 여성 피살 사건",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T13:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "퇴근 시간 대전 주택가서 30대 여성 피살…경찰 \"두 사람 접점 없어\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-01T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063504?sid=102"
-    },
-    {
-     "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486381?sid=102"
-    },
-    {
-     "title": "또 흉기 피살…'코드제로' 발령에도 30대 여성 참변(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357297?sid=102"
     }
    ]
   },
@@ -240,8 +205,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1900,
-  "matched": 870,
+  "flagged": 1898,
+  "matched": 869,
   "avgLeadMin": 720,
   "recent": [
    {
