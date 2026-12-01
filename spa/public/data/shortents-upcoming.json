@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T00:10:41.232Z",
+ "builtAt": "2026-12-01T00:20:53.392Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "차기 KB국민은행장 서기원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 74,
+   "recent20": 26,
+   "press": 34,
+   "firstArticleAt": "2026-11-30T23:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장] 서기원 KB국민은행장 내정자 “고객 신뢰 최우선”…'One KB' 실현...",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-01T00:20:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261201500019"
+    },
+    {
+     "title": "서기원 KB국민은행장 내정자 \"AI에이전틱, KB가 첫 번째 선택이 되도록...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-01T00:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010905116670348"
+    },
+    {
+     "title": "도어스테핑서 소감 밝히는 서기원 KB국민은행장 최종 후보자 [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557045?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "세종 중학교 흉기 난동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 6,
+   "articles90": 26,
+   "recent20": 4,
    "press": 24,
-   "firstArticleAt": "2026-11-30T22:41:00.000Z",
+   "firstArticleAt": "2026-11-30T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세종 중학교 흉기난동 피습 피해 교직원 끝내 숨져",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-01T00:10:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=456866"
+    },
     {
      "title": "세종 중학교 흉기 난동 참극...40대 여성 교직원 끝내 숨져",
      "press": "dynews.co.kr",
@@ -33,44 +71,38 @@
      "press": "pressian.com",
      "publishedAt": "2026-12-01T00:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/002/0002468321?sid=102"
-    },
-    {
-     "title": "‘세종 중학교 흉기난동’ 피해 40대 행정직원 끝내 사망… 심정지 이송...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004687935?sid=102"
     }
    ]
   },
   {
-   "keyword": "2026",
+   "keyword": "변호사",
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 15,
    "recent20": 8,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T00:02:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-11-30T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "2026 Gotham Awards - Arrivals",
-     "press": null,
-     "publishedAt": "2026-12-01T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007253921?sid=104"
+     "title": "DB손보, 보행자사고 변호사자문 특약 100만건 돌파",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-01T00:20:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87327"
     },
     {
-     "title": "아트코리아랩, 日 미디어 산업 전시회 ‘Inter BEE 2026’ 참가",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-01T00:08:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261201090437990646a9e4dd7f_30"
+     "title": "李대통령, ‘조작기소 특검’에 이임성 변호사 임명",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T00:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010019"
     },
     {
-     "title": "방탄소년단(BTS), 빌보드 '2026 올해의 아티스트' 그룹 부문 1위…케데헌...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-01T00:08:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214803"
+     "title": "[강화 드림+ ⑫] 임금체불·상속·채무 고민…무료로 변호사 상담받는다",
+     "press": "incheonnews.com",
+     "publishedAt": "2026-12-01T00:16:00.000Z",
+     "link": "http://www.incheonnews.com/news/articleView.html?idxno=443681"
     }
    ]
   },
@@ -81,7 +113,7 @@
     "daum"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-11-30T23:06:00.000Z",
    "exclusive": false,
@@ -108,7 +140,7 @@
    ]
   },
   {
-   "keyword": "탬파베이 라스무센 3년 계약",
+   "keyword": "탬파베이 라스무센과 연장 계약",
    "sources": [
     "nate"
    ],
@@ -140,14 +172,78 @@
    ]
   },
   {
-   "keyword": "엄지원 부친상",
+   "keyword": "법관대표 탄핵반대",
    "sources": [
     "daum"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 4,
    "press": 6,
-   "firstArticleAt": "2026-11-30T22:50:00.000Z",
+   "firstArticleAt": "2026-11-30T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석, '조희대 탄핵 반대' 법관회의에 \"재판 공정성 지키는 노력했는...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161286?sid=100"
+    },
+    {
+     "title": "김민석, 전국법관대표회의에 “조희대 헌법위반 아닌지 사법부 내 성찰...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-01T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012711?sid=100"
+    },
+    {
+     "title": "김민석, 법관회의 '조희대 탄핵 반대'에 \"사법부 성찰부터 해야\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-01T00:12:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089681"
+    }
+   ]
+  },
+  {
+   "keyword": "2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동국제약, '2026 올리브영 어워즈' 2관왕",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-01T00:20:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141370"
+    },
+    {
+     "title": "서브컬처의 내년 트렌드는? ‘AGF 2026’ 4~6일 일산 킨텍스서 ‘팬심 공...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-01T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/144/0001152575"
+    },
+    {
+     "title": "플래티어, '국내 쇼핑몰 에이전틱 커머스 준비도 조사 2026' 발간…“AI는...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-01T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003491635?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지원 부친상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-11-30T23:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,145 +268,23 @@
    ]
   },
   {
-   "keyword": "법관대표 탄핵반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T22:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당, 법관대표회의 '조희대 탄핵 반대'에 \"제 식구 감싸기\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T00:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201085611901"
-    },
-    {
-     "title": "법관대표회의 강한 반발…일간지들 \"조희대 탄핵 중단해야\"",
-     "press": "mediaus.co.kr",
-     "publishedAt": "2026-11-30T23:58:00.000Z",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319257"
-    },
-    {
-     "title": "법관대표들 \"부당한 탄핵 반대\" 성명…민주 \"반성 없어\" 비난",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-11-30T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523241?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "지민",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-11-30T22:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'亞 솔로곡 최초' 방탄소년단 지민 'Who', 스포티파이 26억 돌파",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-30T23:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491236"
-    },
-    {
-     "title": "AOA 출신 지민, 란제리로 충격 주더니..다음 날은 또 ‘멀쩡’",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-11-30T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003814880"
-    },
-    {
-     "title": "'에픽하이' 투컷, 존박에 '쌍욕' 영상 남겨…BTS 지민도 관전 '올 게 왔...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-30T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129356"
-    }
-   ]
-  },
-  {
-   "keyword": "100일의 거짓말",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-11-30T22:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김유정·박진영 '100일의 거짓말', 굿즈로 만난다…카스테라→반달 목걸...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T00:08:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786124"
-    },
-    {
-     "title": "100일의 사토가 10년 위성락 지웠다",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152570"
-    },
-    {
-     "title": "김유정의 이가영... 능청스러운 연기 + 거침없는 액션 (100일의 거짓말)",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-11-30T23:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082509"
-    }
-   ]
-  },
-  {
-   "keyword": "채영인 40KG 감량 근황",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-11-30T23:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"민소희 맞아…?\" 채영인, 폭식으로 95kg 찍은 근황",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-11-30T23:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129379"
-    },
-    {
-     "title": "'아내의 유혹' 채영인, 의사 前남편이 딸 양육 중..\"이혼 후 95kg까지 쪄...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-11-30T23:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471126"
-    },
-    {
-     "title": "“누군지 몰라보겠어” 민소희의 변신…채영인, 너무 바뀐 얼굴에 ‘술...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-11-30T23:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284508"
-    }
-   ]
-  },
-  {
    "keyword": "라일리 뉴욕 메츠 계약",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-11-30T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "NC, 에이스 잃었다… 라일리 MLB 메츠행 “2년 700만 달러”",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-01T00:20:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/144/0001152579"
+    },
     {
      "title": "'충격 대반전' 에이전트 둘러대기인가 \"라일리 메츠행? 아직 확정 아닙...",
      "press": "sportschosun.com",
@@ -322,12 +296,6 @@
      "press": "spochoo.com",
      "publishedAt": "2026-11-30T23:33:00.000Z",
      "link": "https://m.sports.naver.com/wbaseball/article/529/0000079416"
-    },
-    {
-     "title": "[속보] 라일리, NC 떠나 뉴욕 메츠 간다! 2년 700만 달러 다년 계약 합의...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-11-30T23:24:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/108/0003491239"
     }
    ]
   }
@@ -335,8 +303,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1923,
-  "matched": 928,
-  "avgLeadMin": 762,
+  "matched": 925,
+  "avgLeadMin": 765,
   "recent": [
    {
     "keyword": "미세먼지",
