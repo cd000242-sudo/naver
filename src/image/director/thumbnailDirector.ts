@@ -14,7 +14,7 @@ import type { GeneratedImage, ImageRequestItem } from '../types.js';
 import type { ComposeResult } from './thumbnailComposer.js';
 import type { ThumbnailJudgeCandidate, ThumbnailJudgeContext, ThumbnailJudgeVerdict } from './thumbnailJudge.js';
 import type { ArticleVisualKind } from './sectionRolePlanner.js';
-import { chooseThumbnailDirection, coverDirectionLines, posterCoverLines, stockCoverLines, type ThumbnailDirection } from './thumbnailStrategy.js';
+import { allowsReactionCut, chooseThumbnailDirection, coverDirectionLines, posterCoverLines, stockCoverLines, type ThumbnailDirection } from './thumbnailStrategy.js';
 import { decidePosterTitleText, decideThumbnailText, type ThumbnailTextDecision, type ThumbnailTextMode } from './thumbnailText.js';
 
 export type CandidateKind =
@@ -113,10 +113,10 @@ export function buildCoverItem(
       .join(' / ')
       .slice(0, 900) || undefined,
     coverDirection: input.imageLook === 'stock'
-      ? stockCoverLines({ cardPromise: input.cardPromise })
+      ? stockCoverLines({ cardPromise: input.cardPromise, reaction: allowsReactionCut(input.title, input.cardPromise) })
       : poster
         ? posterCoverLines(direction, { cardPromise: input.cardPromise })
-        : coverDirectionLines(direction, { titleBandPlanned, cardPromise: input.cardPromise }),
+        : coverDirectionLines(direction, { titleBandPlanned, cardPromise: input.cardPromise, reaction: allowsReactionCut(input.title, input.cardPromise) }),
     ...(input.imageLook ? { imageLook: input.imageLook } : {}),
   };
 }

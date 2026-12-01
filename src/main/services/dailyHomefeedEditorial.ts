@@ -68,7 +68,10 @@ function performanceBlock(performance: unknown): string {
   if (typeof encoded !== 'string' || encoded.length > MAX_PROFILE_CHARS) throw new Error('DAILY_EDITORIAL_PERFORMANCE_INVALID: 성과 요약 자료 크기를 확인해 주세요.');
   return `
 blogPerformance는 이 블로그 글들의 실제 관측(같은 관측 구간끼리)이다. 잘된 글과 약한 글의 독자 질문·소재 차이를 후보 비교의 참고로만 쓴다.
-관측 비교일 뿐 인과가 아니며, 숫자로 노출·클릭 확률을 추정하지 않는다. 이미 다룬 질문과 같은 후보는 duplicate_question으로 거절한다.`;
+관측 비교일 뿐 인과가 아니며, 숫자로 노출·클릭 확률을 추정하지 않는다.
+이미 쓴 글과 같은 사건·같은 질문인 후보는 duplicate_question으로 거절한다. 이미 쓴 글의 인물·소재라도 새 사건·새 장면이면 거절하지 않는다.
+top에 있는 글의 인물·소재가 새 소식으로 나온 후보는 다른 조건이 비슷할 때 앞에 둔다. low에 있는 인물·소재라는 이유만으로 버리지 않는다.
+이 때문에 위 선정 기준을 낮추지 않는다.`;
 }
 
 function buildPrompt(topic: string, packets: readonly DailyEditorialPacket[], blogProfile?: unknown, blogPerformance?: unknown): string {
@@ -93,7 +96,8 @@ date가 UNKNOWN_USER_SELECTED이면 사용자가 직접 선택한 URL의 실제 
 이미 공개된 구체적인 말·행동·물건·관계가 직접 답이 되는 질문으로 좁힐 수 있으면 그 장면만 선택한다. 나머지 일화는 보조 자료일 뿐이다.
 단순 신제품/행사 발표·홍보문·나이/재산만 나열·이미 결론만 되풀이·맥락 없는 자극은 버린다.
 강한 표현을 더해 밋밋한 소재를 통과시키지 않는다. 놀라운 행동·역할 역전·비용 대비 결과·숨은 선택의 이유 등
-실제 대비가 더 뚜렷하고 독자가 답을 확인할 이유가 있는 후보를 우선한다. 같은 인물/질문/장면의 반복도 버린다.
+실제 대비가 더 뚜렷하고 독자가 답을 확인할 이유가 있는 후보를 우선한다.
+같은 사건·같은 장면·같은 질문을 다룬 후보가 겹치면 하나만 남기고 나머지는 duplicate_question으로 거절한다. 같은 인물이라도 사건·장면이 다르면 반복이 아니다.
 모두 약하면 전부 reject하라. 글 수를 채우려고 최신 후보를 남기지 않는다. 점수·CTR·노출 확률은 출력하지 않는다.
 
 출력은 JSON 한 개만: {"reviews":[{"sourceId":"D1","decision":"select","reason":"선택한 구체 이유",

@@ -580,14 +580,15 @@ function buildCompactContextualImagePrompt(input: ContextualImagePromptInput): s
     ? `COVER: ${input.coverDirection.join(' ')}`
     : '';
 
-  const compose = (visualHint: string): string => [
+  const compose = (visualHint: string, evidence: string = sectionContent): string => [
     CONTEXTUAL_PROMPT_MARKER,
     `GLOBAL SUBJECT: ${quoted(globalSubject)}`,
     `SECTION HEADING: ${quoted(sectionHeading)}`,
-    `SECTION EVIDENCE: ${quoted(sectionContent)}`,
+    `SECTION EVIDENCE: ${quoted(evidence)}`,
     `ARTICLE TITLE: ${quoted(articleTitle)}`,
     visualHint ? `VISUAL HINT: ${quoted(visualHint)}` : '',
-    isPosterCover(input)
+    // [v2.11.415] A cover brief that asks for a reacting person (thumbnailStrategy REACTION_LINE) must not also say "omit posed people".
+    isPosterCover(input) || Boolean(input.isThumbnail && input.coverDirection?.some((line) => /person reacting to it/iu.test(line)))
       ? 'Create one physically plausible cover scene in which the section evidence is visually recognizable. Keep the subject dominant and omit unrelated generic interiors.'
       : 'Create one literal, physically plausible scene in which the section evidence is visually recognizable. Keep the subject dominant and omit unrelated generic interiors or posed people.',
     compactRoleLine,
@@ -601,7 +602,11 @@ function buildCompactContextualImagePrompt(input: ContextualImagePromptInput): s
   // visual hint before letting the text policy fall off the end.
   const full = compose(existingPrompt);
   const fitted = full.length <= COMPACT_PROMPT_CHARS ? full : compose('');
-  return fitted.slice(0, COMPACT_PROMPT_CHARS);
+  if (fitted.length <= COMPACT_PROMPT_CHARS) return fitted;
+  // [v2.11.415] Still over the cap (a long cover brief with full evidence): shorten the evidence by the overflow,
+  // never the tail. Measured before this: such a brief lost its text policy to the head-slice.
+  const shorterEvidence = compactText(sectionContent, Math.max(120, sectionContent.length - (fitted.length - COMPACT_PROMPT_CHARS)));
+  return compose('', shorterEvidence).slice(0, COMPACT_PROMPT_CHARS);
 }
 
 export function prepareProviderContextualImagePrompt(
@@ -714,7 +719,7 @@ export function buildContextualImagePrompt(input: ContextualImagePromptInput): s
     '- No unrelated or generic scene. Never substitute a decorative generic living room, generic kitchen, generic sofa, dining setup, ornamental decor, or aspirational interior for the stated subject.',
     stock
       ? STOCK_PEOPLE_LINE
-      : posterCover ? '' : '- No posed person, smiling family, lounging person, cooking person, or decorative human figure unless the section evidence explicitly requires that exact human action.',
+      : posterCover || Boolean(input.isThumbnail && input.coverDirection?.some((line) => /person reacting to it/iu.test(line))) ? '' : '- No posed person, smiling family, lounging person, cooking person, or decorative human figure unless the section evidence explicitly requires that exact human action.',
     '- Do not omit, generalize, beautify away, or contradict the article subject and section evidence.',
     ...roleConstraintLines,
     stock ? `- ${STOCK_PHOTO_LOOK}` : '',
