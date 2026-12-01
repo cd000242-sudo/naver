@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T18:59:43.904Z",
+ "builtAt": "2026-12-01T19:09:47.641Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황 앨리스 황 스파이",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T17:37:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-01T17:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,11 +41,43 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012305087?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "U-17 월드컵 32강 한국 0-3 일본",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T18:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "日 \"옛날 韓 축구 보는 듯, 우물 안 개구리였다\" 조롱 폭발... U-17 한일전...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-01T19:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/108/0003491461"
+    },
+    {
+     "title": "“흠잡을 데 없는 경기력”, “새로운 역사 새겼다”…U-17 한일전 3-0 완...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-01T18:53:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152769"
+    },
+    {
+     "title": "'집중력과 결정력 모두 졌다' 퇴보하는 韓 축구, U-17 WC 숙적 일본에 3...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-01T18:31:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/216/0000144115"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1902,
+  "flagged": 1903,
   "matched": 863,
   "avgLeadMin": 723,
   "recent": [
