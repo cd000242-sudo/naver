@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:37:19.092Z",
+ "builtAt": "2026-12-01T12:47:21.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "북중 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T11:12:00.000Z",
+   "articles90": 33,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-01T11:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[사진] 베이징인민대회당서 북중 정상회담 개최",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T12:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001379"
+     "title": "김정은 “북중관계 발전은 제1전략사업”…시진핑, 전략적 공조 강조",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395240?sid=100"
     },
     {
-     "title": "中외교부, 북중 전략적 소통 강조⋯비핵화에는 침묵",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T12:26:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655508"
+     "title": "외교차관보, 中대사 만나 “북중 교류, 한반도 평화 안정에 기여하길”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569346?sid=100"
     },
     {
-     "title": "김정은 \"북중관계, 제1전략사업\"…시진핑 \"양국간 인프라 확충\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-01T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166349?sid=100"
+     "title": "김정은 국빈 방중 첫날…6개월 만의 정상회담",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931854?sid=161"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 월배시장 방문",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-01T11:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李, 대구 월배시장 깜짝 방문…상인·시민들과 소통",
+     "press": "donga.com",
+     "publishedAt": "2026-12-01T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766643?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 대구 전통시장 두 곳 깜짝 방문…장바구니 물가·상권 점...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850484?sid=100"
+    },
+    {
+     "title": "李 대통령, 대구 전통시장 깜짝 방문…장바구니 물가·상권 점검",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208673?sid=100"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T11:14:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T11:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T11:08:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-01T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,60 +140,28 @@
    ]
   },
   {
-   "keyword": "이호 교수, 전북대 총장 후보 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T11:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'스타 법의학자' 이호···전북대 총장 1순위 선출",
-     "press": "jtv.co.kr",
-     "publishedAt": "2026-12-01T12:30:00.000Z",
-     "link": "https://jtv.co.kr/news/article.php?id=72406"
-    },
-    {
-     "title": "전북대 새 총장 후보에 이호 교수… 3차 결선서 57.17% 득표",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-01T12:08:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889272"
-    },
-    {
-     "title": "이호 교수, 전북대 총장임용후보자선거 1순위…결선서 57.17%",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T12:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769270"
-    }
-   ]
-  },
-  {
    "keyword": "중국 무비자 연장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T11:11:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612010246"
-    },
     {
      "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-01T11:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
+    },
+    {
+     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010246"
     },
     {
      "title": "중국 무비자 28년까지 연장…24시간 신고",
@@ -172,35 +172,34 @@
    ]
   },
   {
-   "keyword": "강성형 감독 작전 지시",
+   "keyword": "대전 학교 안전 대책",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T11:10:00.000Z",
+   "firstArticleAt": "2026-12-01T11:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "작전 지시하는 강성형 감독",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T11:44:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016474956"
+     "title": "세종 교직원 피습 여파…학교 방문 땐 사전예약·신원 확인",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-12-01T12:26:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796127600805929373"
     },
     {
-     "title": "[포토] 강성형 감독, 작전 타임",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T11:12:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004471343"
+     "title": "대전교육청, 학교 외부인 출입관리 강화…긴급 안전점검 착수",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T12:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769268"
     },
     {
-     "title": "[사진]작전 지시하는 강성형 감독",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-01T11:10:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005647617"
+     "title": "대전교육청도 긴급 현장 점검⋯출입 통제 등 강화",
+     "press": "tjmbc.co.kr",
+     "publishedAt": "2026-12-01T11:45:00.000Z",
+     "link": "https://tjmbc.co.kr/NewsArticle/876463"
     }
    ]
   },
@@ -235,13 +234,45 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769278"
     }
    ]
+  },
+  {
+   "keyword": "하하 나이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T12:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"아빠는 껌이지\"…'옥문아' 하하♥별, 아들 드림이 근황 공개",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T12:20:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290937"
+    },
+    {
+     "title": "'옥문아' 김종국, 아내 꽁꽁 감추는 이유 있나? 하하 \"이렇게 친한데 부...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-01T12:16:00.000Z",
+     "link": "http://www.joynews24.com/view/2032693"
+    },
+    {
+     "title": "별 \"첫째 드림이, 하하 키 따라잡는 건 껌이라고\" 폭소",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T12:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009321165"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1893,
-  "matched": 869,
-  "avgLeadMin": 723,
+  "flagged": 1891,
+  "matched": 866,
+  "avgLeadMin": 721,
   "recent": [
    {
     "keyword": "기아, 멕시코 100만대 판매",
