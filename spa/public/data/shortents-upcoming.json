@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T16:58:58.544Z",
+ "builtAt": "2026-12-01T17:09:02.884Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T15:36:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T15:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,41 +43,9 @@
    ]
   },
   {
-   "keyword": "대전서 30대 여성 사망",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T15:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 도안동 대로변서 또 흉기 참극…\"30대 여성 피습 사망, 용의자 청주...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-01T16:40:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149683"
-    },
-    {
-     "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다” (종...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T16:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705094?sid=102"
-    },
-    {
-     "title": "‘모르는 사람’…길거리서 흉기피습 당한 여성 사망, 피의자 체포(종합...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836914?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "U-17 월드컵 32강",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -103,6 +71,38 @@
      "press": "interfootball.co.kr",
      "publishedAt": "2026-12-01T15:54:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/413/0000227491"
+    }
+   ]
+  },
+  {
+   "keyword": "대전서 30대 여성 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T15:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전 도안동 대로변서 또 흉기 참극…\"30대 여성 피습 사망, 용의자 청주...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-01T16:40:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149683"
+    },
+    {
+     "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다” (종...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T16:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705094?sid=102"
+    },
+    {
+     "title": "‘모르는 사람’…길거리서 흉기피습 당한 여성 사망, 피의자 체포(종합...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836914?sid=102"
     }
    ]
   },
@@ -138,13 +138,45 @@
      "link": "https://www.wikitree.co.kr/articles/1179528"
     }
    ]
+  },
+  {
+   "keyword": "유시민 민주당 청와대 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T15:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민, 최민희 징계 '숙청' 비유…이재명 정부 비판",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T16:44:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769403"
+    },
+    {
+     "title": "유시민, 민주당·청와대 작심 비판…'동물농장' 빗대 권력의 속성 지적",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-01T16:10:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632459"
+    },
+    {
+     "title": "\"李는 尹 닮아가\" \"민주당 망해가\"…유시민의 더 매서워진 '입'",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-01T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143426?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1904,
-  "matched": 864,
-  "avgLeadMin": 722,
+  "flagged": 1903,
+  "matched": 863,
+  "avgLeadMin": 723,
   "recent": [
    {
     "keyword": "기온",
