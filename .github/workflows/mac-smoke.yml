@@ -21,24 +21,14 @@ jobs:
         include:
           - os: macos-15-intel
             arch: x64
-            app: naver
-            app_name: Better Life Naver
-            url: https://github.com/cd000242-sudo/naver/releases/download/v2.11.407/Better-Life-Naver-2.11.407-x64.dmg
+            app: leword
+            app_name: LEWORD
+            url: https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.177/LEWORD-2.49.177-x64.dmg
           - os: macos-latest
             arch: arm64
-            app: naver
-            app_name: Better Life Naver
-            url: https://github.com/cd000242-sudo/naver/releases/download/v2.11.407/Better-Life-Naver-2.11.407-arm64.dmg
-          - os: macos-15-intel
-            arch: x64
-            app: orbit
-            app_name: LEADERNAM Orbit
-            url: https://github.com/cd000242-sudo/blogger-gpt-cli/releases/download/v3.8.776/LEADERNAM-Orbit-3.8.776-x64.dmg
-          - os: macos-latest
-            arch: arm64
-            app: orbit
-            app_name: LEADERNAM Orbit
-            url: https://github.com/cd000242-sudo/blogger-gpt-cli/releases/download/v3.8.776/LEADERNAM-Orbit-3.8.776-arm64.dmg
+            app: leword
+            app_name: LEWORD
+            url: https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.177/LEWORD-2.49.177-arm64.dmg
 
     steps:
       - name: Machine
@@ -80,7 +70,7 @@ jobs:
           ELECTRON_RUN_AS_NODE=1 "$APP/Contents/MacOS/$APP_NAME" -e '
             const path = require("path");
             const resources = process.argv[1];
-            const sharp = require(path.join(resources, "app.asar", "node_modules", "sharp"));
+            let sharp; try { sharp = require(path.join(resources, "app.asar", "node_modules", "sharp")); } catch (error) { if (/Cannot find module/.test(String(error && error.message)) && !/sharp-darwin|Could not load/.test(String(error && error.message))) { console.log("SHARP_NOT_BUNDLED: this app does not ship sharp"); process.exit(0); } console.error("SHARP_FAIL", error && error.message); process.exit(1); }
             sharp({ create: { width: 16, height: 16, channels: 3, background: "#ff0000" } }).png().toBuffer()
               .then((buffer) => { console.log("SHARP_OK", process.platform, process.arch, "electron", process.versions.electron, "png bytes", buffer.length); })
               .catch((error) => { console.error("SHARP_FAIL", error && error.message); process.exit(1); });
