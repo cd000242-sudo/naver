@@ -21,6 +21,7 @@ import {
     type UserKeys,
 } from '../../lib/userKeys';
 import { TabIntro } from './LewordShared';
+import { isKeyFieldLocked, keyFieldInputType } from '../../lib/keyFieldLock';
 import { boardPreferenceNote, boardPreferenceState, subscribeBoardPreference } from '../../lib/boardPreferences';
 
 /*
@@ -88,6 +89,8 @@ function KeysTab() {
     const [boardPreference, setBoardPreference] = useState(boardPreferenceState);
     useEffect(() => subscribeBoardPreference(setBoardPreference), []);
     const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+    // Fields typed into since the last load or save: they stay open, everything else that holds a saved key is locked.
+    const [edited, setEdited] = useState<Record<string, boolean>>({});
     /*
      * AI 추론은 API 키가 아니라 **클로드코드 연동**이다(사장님 지시 2026-08-17).
      * 이 페이지가 사용자 PC 의 LEWORD 앱 브리지에 접속해 그 사람의 클로드코드
@@ -240,6 +243,7 @@ function KeysTab() {
 
     const update = (field: string, value: string) => {
         setKeys((previous) => ({ ...previous, [field]: value }));
+        setEdited((previous) => ({ ...previous, [field]: true }));
         setSaved(false);
     };
 
@@ -271,6 +275,9 @@ function KeysTab() {
         if (problems.length > 0) return;
         saveUserKeys(keys);
         setKeys(loadUserKeys());
+        // Saved: every filled key goes back to masked and locked.
+        setEdited({});
+        setRevealed({});
         setSaved(true);
         window.setTimeout(() => setSaved(false), 2600);
     };
@@ -278,6 +285,8 @@ function KeysTab() {
     const removeAll = () => {
         clearUserKeys();
         setKeys({});
+        setEdited({});
+        setRevealed({});
         setSaved(false);
     };
 
@@ -522,7 +531,9 @@ function KeysTab() {
                                  * 두고 화면에 그대로 띄웠는데, 그것도 남이 보면 안 되는 값이다.
                                  * 지금은 sub_id 같은 꼬리표만 열어 둔다.
                                  */
-                                const showing = Boolean(revealed[field.key]) || !field.secret;
+                                const lockState = { secret: Boolean(field.secret), hasValue: Boolean(keys[field.key]), revealed: Boolean(revealed[field.key]), edited: Boolean(edited[field.key]) };
+                                const showing = keyFieldInputType(lockState) === 'text';
+                                const locked = isKeyFieldLocked(lockState);
                                 return (
                                     <label key={field.key} className="lw-key-field">
                                         <span>{field.label}</span>
@@ -530,6 +541,7 @@ function KeysTab() {
                                             <input
                                                 type={showing ? 'text' : 'password'}
                                                 value={keys[field.key] || ''}
+                                                readOnly={locked}
                                                 onChange={(event) => update(field.key, event.target.value)}
                                                 placeholder={field.placeholder}
                                                 /*
