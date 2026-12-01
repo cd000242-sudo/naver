@@ -33,7 +33,8 @@ describe('daily title review', () => {
   it('asks for concise front-loaded headlines and a concrete gap already answered in the body', async () => {
     const callText = caller(); await reviewDailyPublishingTitle(input, { callText });
     const prompt = callText.mock.calls[0][0], criticPrompt = callText.mock.calls[1][0];
-    expect(prompt).toContain('30~48자'); expect(prompt).toContain('60자');
+    // [2026-12-01] 길이 기준은 titleLengthPolicy 한 곳(폭 25~40)에서 온다 — 예전 "30~48자 · 60자 안" 은 강의와 어긋났다.
+    expect(prompt).toContain('폭 25~40'); expect(prompt).not.toContain('30~48자'); expect(prompt).not.toContain('60자');
     expect(prompt).toContain('앞부분'); expect(prompt).toContain('본문에 이미');
     expect(criticPrompt).toContain('아직 공개되지 않았다');
     expect(criticPrompt).toContain('눈시울을 붉혔다');

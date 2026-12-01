@@ -8,14 +8,18 @@ import type { SubScore, EvaluationInput } from '../qualityEvaluator';
 import { evaluateOfficialExposure } from '../officialExposureRubric';
 import { auditEvidenceIntegrity } from '../evidenceIntegrity';
 import { QUOTE_COVERAGE_ISSUE, QUOTE_COVERAGE_SUGGESTION, assessQuoteCoverage } from '../quoteCoverage.js';
+import { isWithinTitleLength } from '../titleLengthPolicy.js';
 
-const CLICKBAIT = /충격|경악|소름|대박|레전드|폭로|진실\s*공개|알고보니|난리|실화|100%|무조건/gi;
+// [2026-12-01] '알고보니' 는 뺐다 — 사장님이 강의에서 스무 번 넘게 이어 쓴 제목 틀이다.
+const CLICKBAIT = /충격|경악|소름|대박|레전드|폭로|진실\s*공개|난리|실화|100%|무조건/gi;
 export const VALUE_CUES = /확인|기준|순서|차이|이유|체크|주의|비교|방법|줄일|피할|고르는|판단|check|criterion|order|difference|reason|caution|compare|method|avoid|decision|useful clue|next action/i;
 export const SITUATION_CUES = /처음|먼저|버튼|신청|고민|헷갈|불편|놓치|다시|막히|필요|찾을|때|하면|first|before|form|application|delay|mistake|miss|need|when|again|blocking/i;
 const EMOTION_CUES = /걱정|답답|당황|헷갈|다행|아쉽|불편|편하|놀라|기쁘|속상|부담|frustrating|worried|confused|relieved|uncomfortable/gi;
 
 function titleLengthFits(title: string): boolean {
-  if (/[가-힣]/.test(title)) return title.length >= 20 && title.length <= 42;
+  // [2026-12-01] Korean titles use the same width policy as the title gate (25~40 width, the upper bound
+  // relaxes with 3+ hook devices) instead of a separate 20~42 character count.
+  if (/[가-힣]/.test(title)) return isWithinTitleLength(title, 'homefeed');
   const wordCount = title.trim().split(/\s+/).filter(Boolean).length;
   return title.length >= 20 && title.length <= 90 && wordCount >= 4 && wordCount <= 16;
 }
@@ -47,7 +51,8 @@ export function evaluateHomefeed(input: EvaluationInput): SubScore {
   const titleHasTopic = input.primaryKeyword
     ? title.toLowerCase().includes(input.primaryKeyword.toLowerCase())
     : title.length >= 12;
-  const titleHasValue = VALUE_CUES.test(title) || /[?]/.test(title);
+  // [2026-12-01] A question mark is not a value signal — the lecture says not to write 왜·누구의·정체는 question titles.
+  const titleHasValue = VALUE_CUES.test(title);
   const titleLengthFit = titleLengthFits(title);
   let titleScore = (titleHasTopic ? 7 : 2) + (titleHasValue ? 6 : 2) + (titleLengthFit ? 5 : 2);
   if (titleClickbaitCount > 0) {

@@ -6,13 +6,15 @@
  *
  * 레이어 책임:
  *  1. 홈판 특화 훅 라이브러리 (카테고리 × 감정 패턴 매트릭스)
- *  2. 제목 골든존(28~35자) + 감정 강도 + 숫자 + 대비 점수
+ *  2. 제목 길이(25~40폭, titleLengthPolicy) + 감정 강도 + 숫자 + 대비 점수
  *  3. 썸네일 4축 공식 (얼굴/숫자/대비색/감정표정) — 이미지 생성 프롬프트 가이드
  *  4. 카테고리별 CTR 벤치마크 (홈판 피드 경험값)
  *
  * 주의: 본 모듈은 "가이드"를 제공하며, 실제 A/B 결정은 contentGenerator의
  *       evaluateTitleQuality + selectTitleFormula와 결합되어 동작.
  */
+
+import { isWithinTitleLength, measureTitleWidth, resolveTitleLengthRange } from './titleLengthPolicy.js';
 
 export type CTRCategory =
   | 'food'         // 맛집·카페·요리
@@ -291,8 +293,8 @@ ${renderPack('💡 발견형', hooks.discovery)}
   - 제목은 공감+실용 또는 반전+발견 조합이 CTR 높음
   - 같은 결 훅을 3글 연속 쓰지 말 것 (피드 중복 감지)
 
-■ 제목 골든존 규칙 (홈판 메인 노출 조건):
-  - 28~35자 (피드에서 잘리지 않는 한계)
+■ 제목 길이 규칙 (홈판 메인 노출 조건):
+  - 폭 25~40 (한글 1, 공백·숫자·영문 0.5로 센 폭. 후킹 장치 3개 이상이면 40을 넘겨도 된다)
   - 숫자 1개 이상 포함 ("3가지", "5분", "TOP 10")
   - 감정어 1개 이상 ("진짜", "대박 아닌 표현으로 놀라움", "드디어")
   - 뻔한 AI 훅 금지 (충격/경악/소름/폭로)
@@ -365,18 +367,18 @@ export function scoreTitleForHomefeed(title: string, categoryHint?: string): {
   const breakdown: Record<string, number> = {};
   const suggestions: string[] = [];
 
-  // 1. 길이 골든존 (28~35자)
-  const len = t.length;
-  if (len >= 28 && len <= 35) {
-    breakdown['길이 골든존'] = 25;
-  } else if (len >= 24 && len <= 40) {
-    breakdown['길이 근접'] = 15;
-  } else if (len < 24) {
+  // 1. 길이 — [2026-12-01] 제목 게이트와 같은 정책 함수(titleLengthPolicy)로 잰다: 폭 25~40, 후킹 장치 3개 이상이면 상한 면제.
+  //   예전에는 글자 수 28~35 를 따로 두어 게이트(25~40 폭)와 어긋났다.
+  const range = resolveTitleLengthRange('homefeed');
+  const width = measureTitleWidth(t);
+  if (isWithinTitleLength(t, 'homefeed')) {
+    breakdown[`길이 적정 (${range.min}~${range.max}폭)`] = 25;
+  } else if (width < range.min) {
     breakdown['길이 부족'] = 5;
-    suggestions.push(`제목이 ${len}자로 짧음 — 28~35자 권장 (홈판 피드에서 눈길 덜 끌림)`);
+    suggestions.push(`제목 폭이 ${width}로 짧음 — ${range.min}~${range.max}폭 권장 (홈판 피드에서 눈길 덜 끌림)`);
   } else {
     breakdown['길이 초과'] = 3;
-    suggestions.push(`제목이 ${len}자로 길음 — 잘릴 위험`);
+    suggestions.push(`제목 폭이 ${width}로 길음 — ${range.min}~${range.max}폭 권장, 잘릴 위험`);
   }
 
   // 2. 구체 수치 — [2026-08-26] 리스트형 숫자는 계약이 금지한다.
@@ -417,10 +419,12 @@ export function scoreTitleForHomefeed(title: string, categoryHint?: string): {
     suggestions.push(`AI 뻔한 표현 감지: ${cliHits.join(', ')} — 제거 필수`);
   }
 
-  // 5. 호기심·의문 (괄호·? 또는 암시)
+  // 5. 호기심 (차이·방법 암시)
   // [2026-08-26] "비밀"·"방법"을 뺐다. situationTitleContract가 비밀 공개형과
   //   "○○ 방법"을 금지어로 명시하는데 여기서 가산점을 주고 있었다.
-  if (/[?]|이유|차이|어떻게|왜/.test(t)) {
+  // [2026-12-01] "?"·"이유"·"왜"를 뺐다. 강의: "왜, 누구의, 정체는, 하고 묻는 제목은 4%, 아닌 제목이 14%" —
+  //   그래서 정체는 가리되 질문형 제목으로는 만들지 않는다. 질문형에는 가점을 주지 않는다.
+  if (/차이|어떻게/.test(t)) {
     breakdown['호기심 유발'] = 10;
   }
 

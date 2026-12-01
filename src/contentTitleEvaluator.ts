@@ -127,8 +127,9 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     // ✅ [v1.4.48 Stage A.4] 홈피드 AI티 패턴 대폭 확장 (5개 → 14개)
     //   추가: 반전, 소름, 난리, 대박, 공개, 충격적, 경악적, 진실, 폭로
     //   원인: 기존 5개만으로는 AI 생성 제목의 90%를 못 잡음
-    //   [2026-08-05] '진짜 이유·알고보니·반전'은 이슈픽 정체숨김·추측형(골격 2·3공식) 어휘라 이슈픽에서만 허용.
-    { condition: mode === 'homefeed' && (/(충격|경악|눈물바다|소름|난리|대박 공개|충격적|경악적|폭로|진실 공개|이게 가능|실화)/.test(t) || (!usesIssueStorySkeleton && /(진짜 이유|알고보니|반전)/.test(t))), points: 40, reason: '홈판: 뻔한 AI티 표현' },
+    //   [2026-08-05] '진짜 이유·반전'은 이슈픽 정체숨김·추측형(골격 2·3공식) 어휘라 이슈픽에서만 허용.
+    //   [2026-12-01] '알고보니·알고 보니'는 뺐다 — 사장님이 강의에서 21편 연속으로 쓴 제목 틀이고, 그 틀로 하루 2,396건이 들어왔다.
+    { condition: mode === 'homefeed' && (/(충격|경악|눈물바다|소름|난리|대박 공개|충격적|경악적|폭로|진실 공개|이게 가능|실화)/.test(t) || (!usesIssueStorySkeleton && /(진짜 이유|반전)/.test(t))), points: 40, reason: '홈판: 뻔한 AI티 표현' },
     // [2026-08-20] 홈판: 요약 명사 종결 — 보도자료·AI 요약 문형이라 클릭 사유가 없다.
     //   위 -35(템플릿 종결어)는 서브키워드 +10과 길이 +5 가점에 상쇄돼 75점 게이트를
     //   통과해 왔다(발행 실측: "~재개일 정리", "~재고 현황", "~관전 포인트"). 상쇄 불가한 -50.
@@ -164,7 +165,9 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     { condition: /[:：]\s*["'\u201C\u201D\u2018\u2019\u300C\u300D]/.test(t), points: 50, reason: '콜론+따옴표 패턴' },
     // ✅ [2026-02-10 FIX] 제목에 따옴표 포함 — 블로그 제목에 부적절
     // [2026-08-05] 이슈픽 인용 훅형(골격 1공식)은 따옴표가 공식 그 자체다 — 이슈픽에서만 감점 해제.
-    { condition: !usesIssueStorySkeleton && /["\u201C\u201D\u300C\u300D\u300E\u300F]/.test(t), points: 20, reason: '제목에 따옴표 포함' },
+    // [2026-12-01] 홈판 전체로 넓힌다 — 강의 장치 ⑤ 인용("당사자의 말을 따옴표 그대로"). 지어낸 인용은 제목 정제 단계가
+    //   자료 대조로 걷어 내고(titleQuoteKeep), 이 채점기는 인용 실재 여부를 판단하지 못한다. SEO·쇼핑 감점은 그대로다.
+    { condition: mode !== 'homefeed' && /["\u201C\u201D\u300C\u300D\u300E\u300F]/.test(t), points: 20, reason: '제목에 따옴표 포함' },
   ];
 
   // ✅ [v1.4.48 Stage A.2] 정적 import 사용 — require 제거

@@ -16,6 +16,10 @@
  *
  * Verified against the 37 published titles before wiring: the 11 that fail are exactly
  * the bland ones, and all 4 judged hooked pass. No false positives.
+ *
+ * [2026-12-01] The detected devices are the five the owner teaches in the lecture (홈판 1탄):
+ * 예상 뒤집기 · 결론 차단(범주로 가림) · 시간 간격 · 대조 · 인용. Question words (왜 · 누구 · 정체 ·
+ * 무엇일까) and the ellipsis are not lecture devices and no longer count.
  */
 
 /** A real quoted fragment, not a stray quote mark. */
@@ -26,33 +30,45 @@ function hasQuote(title: string): boolean {
   return /["“”].{2,}["“”]/.test(title) || /[‘'].{1,}[’']/.test(title);
 }
 
-/** Two terms standing in opposition: negation pairing, state transition, or a numeric gap. */
+/**
+ * Two terms standing in opposition (lecture device ④ 대조): negation pairing, state transition, or a numeric gap.
+ * "~인 줄 알았는데" lives in hasExpectationReversal and "8년 만에" in hasTimeGap — they are separate devices.
+ */
 function hasContrast(title: string): boolean {
   if (/(아니고|아니라|아닌|없이|없어도|빠진|말고|대신|보다|안 \S|못 \S)/.test(title)) return true;
-  if (/(\d+\s*년 전|\d+\s*일 만에|하루도|했더니|하더니|줄 알|인 줄|떠나는|끝내고|앞둔|넘기 전|\S기 전|\S 전 )/.test(title)) {
+  if (/(\d+\s*년 전|하루도|떠나는|끝내고|앞둔|넘기 전|\S기 전|\S 전 )/.test(title)) {
     return true;
   }
+  // `만(?!에)` — "8년 만에" is the time-gap device, not a numeric contrast. `배(?!우)` — "40대 배우" is the
+  // category device, not a "배" (times) unit; counting it here made one phrase score two devices.
   const digits = title.match(/\d+/g) ?? [];
-  return digits.length >= 2 && /(만|억|원|개|위|배|%|kWh)/.test(title);
-}
-
-/** Names the reason, background or identity without answering it in the title. */
-function hasWithheldConclusion(title: string): boolean {
-  return /(이유|배경|정체|공통점|비결|사연|무엇일까|이게맞나|누구|뭘까|맞죠|왜 )/.test(title);
+  return digits.length >= 2 && /(만(?!에)|억|원|개|위|배(?!우)|%|kWh)/.test(title);
 }
 
 /**
- * [2026-09-17] 말줄임으로 끊기. 홈판 1,299편 51% vs 미진입 794편 35% — 1.45배.
- * 기존 3신호에 없어서, 실측상 두 번째로 흔한 장치가 바닥 판정에서 빠져 있었다.
+ * Lecture device ① 예상 뒤집기: the title overturns a premise the reader takes for granted
+ * ("~인 줄 알았는데", "정작", "알고 보니"). The body has to deliver the reversal.
  */
-function hasEllipsis(title: string): boolean {
-  return /\.\.|…/.test(title);
+function hasExpectationReversal(title: string): boolean {
+  return /(줄 알았|줄로 알|줄만 알|인 줄|정작|알고\s*보니|했더니|하더니)/.test(title);
 }
 
 /**
- * [2026-09-17] 이름 대신 범주로 지칭. 홈판 40% vs 미진입 23% — 1.77배로 실측 최상위권.
- * hasWithheldConclusion 의 '정체·이유' 어휘와 겹치지 않는 축이다: 저쪽은 "무엇을 안 밝혔나",
- * 이쪽은 "누구인지를 범주로만 가리켰나" 를 본다.
+ * Lecture device ③ 시간 간격: a verified gap written as a number ("8년 만에", "3개월 만의 복귀").
+ * The number must come from the material — an unverified "8년" is a lie, not a device (the prompt and the
+ * source checks enforce that; this only recognises the shape).
+ */
+function hasTimeGap(title: string): boolean {
+  return /\d+\s*(?:년|개월|달|주|일|시간)\s*만(?:에|의)?(?![가-힣])/.test(title);
+}
+
+/**
+ * Lecture device ② 결론 차단: the name is replaced by a category ("그 배우", "40대 배우", "이것").
+ * 홈판 40% vs 미진입 23% — 1.77x in the owner's own measurement.
+ *
+ * This is NOT the interrogative title. A title that hides WHO or WHY behind a category noun is the device;
+ * a title that ASKS "왜 · 누구의 · 정체는 · 무엇일까 · 뭘까" is the question form the lecture says not to write
+ * (질문형 4% vs 아닌 제목 14%). Question words therefore never count here, whatever else the title carries.
  */
 function hasCategoryIdentity(title: string): boolean {
   // 지시대명사 은폐('이것'·'그 사람')도 같은 축이다 — 이름을 안 주고 범주만 준다.
@@ -62,7 +78,7 @@ function hasCategoryIdentity(title: string): boolean {
 
 const SUMMARY_TAILS = [
   '정리', '현황', '포인트', '확정', '정보', '목록', '일정',
-  '총정리', '기준표', '모음', '안내', '요약', '내역', '비교',
+  '총정리', '기준표', '모음', '안내', '요약', '내역', '비교', '근황',
 ] as const;
 
 /** The title ends by summarizing its own content, leaving no reason to click. */
@@ -85,15 +101,22 @@ const MIN_HOOK_SIGNALS = 2;
  * 후킹이 강한 제목은 길어도 실측상 불리하지 않았다(42~48 1.05배, 48 초과 1.57배).
  */
 export function countHomefeedTitleHookSignals(title: string): number {
-  const t = String(title || '').trim();
-  if (!t) return 0;
+  return detectHookSignals(String(title || '').trim()).length;
+}
+
+/**
+ * The lecture's five devices (홈판 1탄 16~21), by name. Ellipsis is not one of them — the lecture never
+ * teaches it — so it no longer counts here even though it appeared in many published titles.
+ */
+function detectHookSignals(t: string): string[] {
+  if (!t) return [];
   return [
-    hasQuote(t),
-    hasContrast(t),
-    hasWithheldConclusion(t),
-    hasEllipsis(t),
-    hasCategoryIdentity(t),
-  ].filter(Boolean).length;
+    hasExpectationReversal(t) && '예상 뒤집기',
+    hasCategoryIdentity(t) && '결론 차단',
+    hasTimeGap(t) && '시간 간격',
+    hasContrast(t) && '대조',
+    hasQuote(t) && '인용',
+  ].filter((label): label is string => typeof label === 'string');
 }
 
 /** 길이 상한을 면제받는 후킹 장치 개수. 3개 이상은 실측 1.88배 구간이다. */
@@ -109,13 +132,7 @@ export function computeHomefeedTitleHookFloorIssues(title: string): string[] {
     issues.push('요약형 종결 — 제목에서 정보가 끝나 클릭 이유가 없음');
   }
 
-  const signals = [
-    hasQuote(t) && '인용',
-    hasContrast(t) && '대조',
-    hasWithheldConclusion(t) && '결론차단',
-    hasEllipsis(t) && '말줄임',
-    hasCategoryIdentity(t) && '정체범주',
-  ].filter(Boolean);
+  const signals = detectHookSignals(t);
 
   // [2026-09-17 실측] 장치 개수별 lift(홈판 등장률 ÷ 미진입 등장률):
   //   0개 0.31 / 1개 0.79 / 2개 0.95 / 3개 이상 1.51
@@ -127,7 +144,7 @@ export function computeHomefeedTitleHookFloorIssues(title: string): string[] {
   //     실제로는 대조가 아니고, 장치 0개짜리 제목이었다(lift 0.31 구간).
   if (signals.length < MIN_HOOK_SIGNALS) {
     issues.push(
-      `후킹 구조 부족 — 대조·인용·결론차단·말줄임·정체범주 중 ${signals.length}개`
+      `후킹 구조 부족 — 예상 뒤집기·결론 차단·시간 간격·대조·인용 중 ${signals.length}개`
       + `(최소 ${MIN_HOOK_SIGNALS}개 필요${signals.length > 0 ? `, 현재: ${signals.join('·')}` : ''})`,
     );
   }

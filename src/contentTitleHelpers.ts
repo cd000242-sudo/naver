@@ -9,6 +9,7 @@
  */
 
 import { normalizeTitleWhitespace, removeEmojis } from './contentTextHelpers';
+import { protectGroundedQuotes, type TitleQuoteKeepOptions } from './content/titleQuoteKeep.js';
 
 /**
  * 소제목 prefix 제거 — "첫 번째 소제목:", "제 1 번째 소제목:", "소제목:" 패턴 제거.
@@ -153,12 +154,21 @@ export function cleanupTrailingTitleTokens(raw: string): string {
  * AI가 프롬프트의 `{키워드} + {설명}` 구조를 리터럴로 해석해 출력하는 케이스 후처리.
  * 다양한 따옴표 (큰따옴표, 작은따옴표, 한글 따옴표 「」『』) 모두 대응.
  *
+ * [2026-12-01] 홈판 강의 장치 ⑤ 인용("당사자의 말을 따옴표 그대로"): options.groundingText 에 그 문구가 실제로
+ * 있으면 따옴표를 지우지 않는다. 자료에 없는 따옴표는 예전처럼 지운다(지어낸 인용 방지 그대로).
+ * options 를 안 주면(다른 모드 · 자료 없음) 예전 동작과 같다.
+ *
  * @param raw - 정제 대상 제목
+ * @param options - 근거 자료. 있으면 그 안에 실재하는 인용만 남긴다.
  * @returns 패턴이 제거된 제목. 입력이 falsy면 빈 문자열.
  */
-export function cleanupColonQuotePattern(raw: string): string {
+export function cleanupColonQuotePattern(raw: string, options?: TitleQuoteKeepOptions): string {
   let t = String(raw || '').trim();
   if (!t) return '';
+
+  // Grounded quoted spans are swapped for markers so the removal below cannot touch them.
+  const guarded = options?.groundingText ? protectGroundedQuotes(t, options.groundingText) : null;
+  if (guarded && guarded.kept > 0) t = guarded.text;
 
   // 1) 콜론+따옴표 구분자 제거
   t = t.replace(/\s*[:：]\s*["'“”‘’「」『』]+\s*/g, ' ');
@@ -169,7 +179,7 @@ export function cleanupColonQuotePattern(raw: string): string {
   // 3) 이중 공백 정리
   t = t.replace(/\s{2,}/g, ' ').trim();
 
-  return t;
+  return guarded && guarded.kept > 0 ? guarded.restore(t) : t;
 }
 
 /**

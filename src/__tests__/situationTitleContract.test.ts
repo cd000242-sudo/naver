@@ -66,9 +66,11 @@ describe('situation title contract', () => {
     expect(c).toContain('키워드를 뒤로 밀어내면서까지 상황을 앞세우지 마라');
   });
 
-  it('홈판은 키워드 강제 배치를 하지 않는다 (검색어 매칭 대상이 아님)', () => {
+  it('홈판은 키워드 강제 배치를 하지 않고, 순서는 앞쪽에 이름과 사건 · 뒤쪽에 이야기다 (검색어 매칭 대상이 아님)', () => {
     const c = buildSituationTitleContract('homefeed', {});
-    expect(c).toContain('키워드를 억지로 앞으로 끌어오지 마라');
+    // [2026-12-01] 강의 1탄: "순서는 앞쪽에 이름과 사건, 뒤쪽에 이야기" — 예전 "억지로 앞으로 끌어오지 마라" 를 대체했다.
+    expect(c).toContain('앞쪽에 이름과 사건, 뒤쪽에 이야기');
+    expect(c).not.toContain('키워드를 억지로 앞으로 끌어오지 마라');
     expect(c).not.toContain('메인 키워드는 제목 맨 앞에 그대로 둔다');
   });
 

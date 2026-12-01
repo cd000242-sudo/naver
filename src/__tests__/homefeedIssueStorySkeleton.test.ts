@@ -16,11 +16,12 @@ const ROOT = path.resolve(__dirname, '..');
 describe('issue-story 골격 파일', () => {
   const prompt = fs.readFileSync(path.join(ROOT, 'prompts/homefeed/issue-story.prompt'), 'utf-8');
 
-  it('제목 3공식·도입 3유형·타임라인 본문·마무리 규칙을 담는다', () => {
+  it('제목 2공식·도입 3유형·타임라인 본문·마무리 규칙을 담는다', () => {
     expect(prompt).toContain('[ISSUE-STORY]');
     expect(prompt).toContain('인용 훅형');
     expect(prompt).toContain('정체 숨김형');
-    expect(prompt).toContain('추측 질문형');
+    // [2026-12-01] 추측 질문형 공식은 뺐다 — 강의: "왜, 누구의, 정체는" 하고 묻는 제목은 만들지 않는다.
+    expect(prompt).not.toContain('추측 질문형');
     expect(prompt).toContain('뉴스 리드형');
     // [2026-09-17 실측] 같은 사건에서 시간순 정리는 18~20위, 모순 한 지점을 파고든 글이 1위였다.
     // 타임라인은 '각도를 못 고른 경우의 기본값'으로 내려가고 [각도] 선택이 앞에 왔다.

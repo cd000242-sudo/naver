@@ -1,5 +1,6 @@
 import { assertTitleGrounding, failTitle, parseTitleCandidates, parseTitleCritique, type DailyTitleInput, type DailyTitleCandidate } from './dailyPublishingTitleReviewContract.js';
 import { runTitleTournament } from './dailyTitleTournament.js';
+import { resolveTitleLengthRange } from '../../content/titleLengthPolicy.js';
 export type { DailyTitleInput, DailyTitleCandidate, DailyTitleCritique } from './dailyPublishingTitleReviewContract.js';
 type DailyTitleStage = 'candidates' | 'candidate-repair' | 'review' | 'review-repair' | 'locked-review' | 'locked-review-repair' | 'mining' | 'tournament';
 export interface DailyTitleCaller {
@@ -9,13 +10,15 @@ export interface DailyTitleCaller {
   tournament?: boolean;
 }
 const schema = '{"selectedId":"선정 후보 id 또는 null","reviews":[{"id":"후보 id","eligible":true,"concreteSubject":true,"specificCuriosity":true,"realScene":true,"faithful":true,"payoff":true,"notRoutineAnnouncement":true,"distinctQuestion":true,"reason":"검수 이유","sourceAnchors":["원문 실제 문장"],"bodyAnchors":["본문 실제 문장"]}]}';
+// [2026-12-01] Length comes from the single title-length policy (25~40 width), not from numbers typed here.
+const titleRange = resolveTitleLengthRange('homefeed');
 const policy = `실제 자료 안의 의외인 행동·선택·금액의 대비를 가장 선명하게 드러내는 홈피드 제목 편집이다.
 강한 긴장과 궁금증을 허용한다. 유명인 이름 나열, 새 소식, 일정 소개만으로 재미있다고 판정하지 않는다.
 말줄임표·따옴표·이유·그 사람 같은 표면 장치 개수는 품질 근거가 아니다.
 독자가 알아볼 대상/행동을 보여주고, 그 행동의 배경·뜻밖의 차이에 대한 구체적 질문을 남긴다.
 알아볼 인물·돈·관계·선택의 이해관계, 기대와 다른 실제 장면, 아직 풀리지 않은 구체적 인과 질문이 동시에 작동하게 만든다. 한 장면에서 겹치는 실제 동기를 골라야 하며 억지 장치 개수를 채우는 것은 금지한다.
 첫 부분부터 실제로 벌어진 의외의 행동·금액·선택을 보여 주고, 독자가 가진 예상과 충돌하는 이유를 읽고 싶게 만든다. 분노·논란·스캔들을 새로 지어내서 긴장을 만들지 않는다.
-제목은 모바일 한눈에 읽히는 한국어 헤드라인으로 쓴다. 편집 권장 길이는 30~48자이며 가급적 60자 안에 담는다. 길이를 맞추려고 조사를 빼거나 모호한 말로 줄이지 않는다. 가장 센 실제 장면·선택·금액을 앞부분에 놓는다.
+제목은 모바일 한눈에 읽히는 한국어 헤드라인으로 쓴다. 편집 길이는 폭 ${titleRange.min}~${titleRange.max}을 기준으로 한다(한글 1, 공백·숫자·영문 0.5로 센 폭). 장치를 세 개 넘게 담았으면 ${titleRange.max}을 넘겨도 된다. 길이를 맞추려고 조사를 빼거나 모호한 말로 줄이지 않는다. 가장 센 실제 장면·선택·금액을 앞부분에 놓는다.
 한 제목에는 인과적으로 연결된 핵심 궁금증 하나를 남긴다. 인물 이력·숫자·장면을 길게 나열하거나 기사 한 문장을 통째로 가져오지 않는다. 물음표는 필요 없지만 읽고 확인할 대상은 구체적이어야 한다.
 정보 갭의 답은 본문에 이미 구체적 사실로 있어야 한다. 아직 미공개인 편지 내용·금액·이유를 알아낼 수 있을 듯 예고하거나, 모른다는 사실 자체를 답으로 삼지 않는다. 확인된 일부만 답하면 제목의 약속도 그 범위로 좁힌다.
 실제 인용·숫자·금액 단위·시점·관계·사건 맥락을 바꾸거나 없는 체험·대중 반응·의혹을 만들지 않는다.

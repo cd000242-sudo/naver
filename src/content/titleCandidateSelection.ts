@@ -15,6 +15,8 @@ import { isWithinTitleLength, type TitleLengthMode } from './titleLengthPolicy.j
 export interface TitleCandidateLike {
   readonly text?: unknown;
   readonly score?: unknown;
+  /** One sentence on why a reader clicks this title (homefeed schema). */
+  readonly whyClick?: unknown;
 }
 
 export interface TitleSelectionInput {
@@ -72,9 +74,15 @@ export function isKeywordEcho(title: string, keyword: string): boolean {
   return t === k;
 }
 
-function readCandidates(value: unknown): string[] {
+interface ReadCandidate {
+  readonly text: string;
+  /** whyClick is a non-blank sentence. */
+  readonly reasoned: boolean;
+}
+
+function readCandidateEntries(value: unknown): ReadCandidate[] {
   if (!Array.isArray(value)) return [];
-  const out: string[] = [];
+  const out: ReadCandidate[] = [];
   const seen = new Set<string>();
   for (const entry of value) {
     const text = normalize((entry as TitleCandidateLike)?.text);
@@ -82,9 +90,19 @@ function readCandidates(value: unknown): string[] {
     const key = comparisonKey(text);
     if (seen.has(key)) continue;
     seen.add(key);
-    out.push(text);
+    out.push({ text, reasoned: normalize((entry as TitleCandidateLike)?.whyClick).length > 0 });
   }
   return out;
+}
+
+/**
+ * [2026-12-01] Lecture (홈판 1탄 58): "누를 이유가 한 문장으로 안 써지는 제목은 버립니다."
+ * Homefeed only: a candidate whose whyClick is blank is skipped when choosing. If every candidate is blank
+ * (or the schema has no whyClick at all) nothing is dropped, so the pool never becomes empty.
+ */
+function reasonedPool(entries: readonly ReadCandidate[], mode: TitleLengthMode | undefined): string[] {
+  const reasoned = mode === 'homefeed' ? entries.filter((entry) => entry.reasoned) : [];
+  return (reasoned.length > 0 ? reasoned : entries).map((entry) => entry.text);
 }
 
 /**
@@ -100,8 +118,9 @@ function readCandidates(value: unknown): string[] {
 export function selectBestTitleCandidate(input: TitleSelectionInput): TitleSelectionResult {
   const selected = normalize(input.selectedTitle);
   const keyword = normalize(input.keyword);
-  const candidates = readCandidates(input.candidates).filter(
-    (text) => comparisonKey(text) !== comparisonKey(selected),
+  const candidates = reasonedPool(
+    readCandidateEntries(input.candidates).filter((entry) => comparisonKey(entry.text) !== comparisonKey(selected)),
+    input.mode,
   );
 
   const score = (title: string): number => {

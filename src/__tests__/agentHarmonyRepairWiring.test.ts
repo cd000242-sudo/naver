@@ -264,7 +264,9 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
   });
 
   describe('[TitleSelect] keeps the session title under harmony', () => {
-    const QUOTED = '"오래 전부터 하려던 일"이라는 말 뒤에 숨은 1억 원 기부의 이유';
+    // [2026-12-01] The quote itself is no longer penalized on the homefeed (lecture device ⑤ 인용), so the selected title now
+    //   loses on its summary-noun ending ("정리", -50) instead. The swap / no-swap logic under test is unchanged.
+    const QUOTED = '"오래 전부터 하려던 일"이라는 말 뒤에 숨은 1억 원 기부 사연 정리';
     const BETTER = '김모씨가 병원에 건넨 1억 원, 왜 하필 소아병동이었을까';
     const titled = (harmony: boolean, selectedTitle: string): Json => article({
       ...(harmony ? harmonyFields() : {}),

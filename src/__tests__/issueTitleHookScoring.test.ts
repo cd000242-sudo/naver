@@ -50,10 +50,16 @@ describe('이슈픽 — 승자 공식이 감점되지 않는다', () => {
 });
 
 describe('비이슈 — 기존 채점 유지 (회귀)', () => {
-  it('일반 홈판에서 따옴표는 여전히 감점된다', () => {
-    const withQuote = score('"정말 좋았어요" 후기가 반복된 사료의 조건', plainHomefeed);
-    const without = score('후기가 반복된 사료의 조건과 확인 지점', plainHomefeed);
-    expect(withQuote).toBeLessThan(without);
+  // [2026-12-01] 강의 장치 ⑤ 인용("당사자의 말을 따옴표 그대로") — 홈판은 이슈픽이 아니어도 따옴표를 감점하지 않는다.
+  //   지어낸 인용은 제목 정제 단계가 자료 대조로 걷어 낸다(titleQuoteKeep). SEO·쇼핑 감점은 그대로다.
+  it('일반 홈판에서도 따옴표는 감점되지 않는다', () => {
+    const title = '"정말 좋았어요" 후기가 반복된 사료의 조건';
+    expect(evaluateTitleQuality(title, '재벌X형사2 박지현 하차', 'homefeed', plainHomefeed[1]).issues).not.toContain('제목에 따옴표 포함');
+  });
+
+  it('SEO 에서는 따옴표 감점이 그대로다', () => {
+    const title = '"정말 좋았어요" 후기가 반복된 사료의 조건';
+    expect(evaluateTitleQuality(title, '사료', 'seo', plainHomefeed[1]).issues).toContain('제목에 따옴표 포함');
   });
 
   it('SEO 에서 "진짜 이유"는 여전히 자극어가 아니다? — SEO 목록은 홈판 전용이므로 무감점 유지 확인', () => {

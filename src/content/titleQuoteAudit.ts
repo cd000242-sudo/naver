@@ -60,7 +60,7 @@ const MIN_QUOTE_CHARS = 6;
 const MIN_NGRAM_COVERAGE = 0.75;
 const MAX_REPORTED = 4;
 
-function normalize(text: string): string {
+export function normalize(text: string): string {
   return String(text || '')
     .replace(/<[^>]+>/gu, ' ')
     .replace(/[\s"“”„‘’'`.,!?…·\-~()[\]{}:;]/gu, '')
@@ -76,7 +76,7 @@ function extractQuotes(title: string): string[] {
 }
 
 /** True when the quoted span is present in the material, allowing dropped particles / added ellipsis. */
-function quoteIsInSource(quote: string, source: string): boolean {
+export function quoteIsInSource(quote: string, source: string): boolean {
   const q = normalize(quote);
   if (q.length === 0) return true;
   if (source.includes(q)) return true;

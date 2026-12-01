@@ -244,6 +244,8 @@ import { describePipelineMetricLeaks, findPipelineMetricLeaks } from './content/
 import { describeMaterialLabelLeaks, findMaterialLabelLeaks } from './content/materialLabelLeak.js';
 import { auditAttributionVoice, describeAttributionVoice } from './content/attributionVoiceAudit.js';
 import { auditTitleQuote, describeTitleQuote } from './content/titleQuoteAudit.js';
+import { resolveTitleQuoteKeep } from './content/titleQuoteKeep.js';
+import { buildTitlePeriodRule } from './content/titlePeriodGrounding.js';
 import { describeFutureDatedPastClaims, findFutureDatedPastClaims } from './content/futureDatedPastClaim.js';
 import { buildFactVerificationReport } from './content/factVerificationReport.js';
 import { buildRecentWinnersBlock } from './contentRecentWinnersBlock.js';
@@ -1015,8 +1017,10 @@ async function generateTitleOnlyPatch(
     console.log(`[TitleGen] 🔧 프롬프트 기간 예시 마스킹: ${beforeLen}자 → ${titlePrompt.length}자`);
 
     // 강제 금지 지시 주입
+    // [2026-12-01] Homefeed: a period number that the material itself states is allowed (lecture: "확인된 공백 기간을 숫자로");
+    //   one that it does not state stays banned. Other modes keep the blanket ban.
     titlePrompt += '\n\n🚫🚫🚫 [v1.4.47 강제 규칙 — 위반 시 0점]\n' +
-      '1. 제목에 숫자+기간 단위(N주/N개월/N년/한 달/반년) 절대 사용 금지\n' +
+      buildTitlePeriodRule(mode, source.rawText) +
       '2. 실제 경험 근거가 없는 체험·기간·가족 반응을 만들지 않기\n' +
       '3. 구체성이 필요하면 금액/비율/개수/조건/방법/대상/비교 등을 사용\n' +
       '4. 위 규칙 위반 시 제목 후보는 0점 처리됩니다.\n';
@@ -1284,15 +1288,17 @@ JSON:
       // ✅ [2026-02-09 FIX] 품질 평가 전에 제목 정제 실행!
       // 기존: AI 원본 → 품질 평가 → (나중) 정제 → 중복/빈괄호가 검증을 우회
       // 수정: AI 원본 → 정제 → 품질 평가 → 정제된 제목으로 반환
+      // [2026-12-01] Homefeed: quotes that exist in the collected material are the lecture's 인용 device — keep them.
+      const titleQuoteKeep = resolveTitleQuoteKeep(mode, source?.rawText);
       selectedTitle = removeDuplicatePhrasesFromTitle(
-        cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(selectedTitle))))
+        cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(selectedTitle))), titleQuoteKeep)
       ).trim();
 
       if (titleCandidates) {
         titleCandidates = titleCandidates.map((c: { text: string; score: number; reasoning: string }) => ({
           ...c,
           text: removeDuplicatePhrasesFromTitle(
-            cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(c.text))))
+            cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(c.text))), titleQuoteKeep)
           ).trim(),
         })).filter((c: { text: string }) => c.text);
       }
@@ -1884,23 +1890,25 @@ export function finalizeStructuredContent(
     return finalContent;
   }
 
+  // [2026-12-01] Homefeed: quotes that exist in the collected material are the lecture's 인용 device — keep them.
+  const titleQuoteKeep = resolveTitleQuoteKeep(source.contentMode, source.rawText);
   try {
     if (shouldRunLegacySemanticPostDraftMutation(promptVariant, 'cleanup-title-tokens')) {
       if (finalContent.selectedTitle) {
-        finalContent.selectedTitle = collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(finalContent.selectedTitle)))));
+        finalContent.selectedTitle = collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(finalContent.selectedTitle))), titleQuoteKeep));
       }
       if ((finalContent as any).title) {
-        (finalContent as any).title = collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars((finalContent as any).title)))));
+        (finalContent as any).title = collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars((finalContent as any).title))), titleQuoteKeep));
       }
       if (Array.isArray(finalContent.titleAlternatives)) {
         finalContent.titleAlternatives = finalContent.titleAlternatives
-          .map((t) => collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(t))))))
+          .map((t) => collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(t))), titleQuoteKeep)))
           .filter(Boolean);
       }
       if (Array.isArray(finalContent.titleCandidates)) {
         finalContent.titleCandidates = finalContent.titleCandidates.map((c: any) => ({
           ...c,
-          text: collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(c?.text))))),
+          text: collapseDuplicateLeadingYearTitle(cleanupColonQuotePattern(cleanupTrailingTitleTokens(cleanupStartingTitleTokens(sanitizeTitleSpecialChars(c?.text))), titleQuoteKeep)),
         }));
       }
     }
@@ -8644,7 +8652,7 @@ async function generateStructuredContentInternal(
               const _bodyForUnpaid = [String((optimized as any)?.introduction || ''), ..._taHeadings.map((h: any) => `${h?.title || ''} ${h?.content || ''}`), String((optimized as any)?.conclusion || '')].join(' ');
               const _unpaid = _ta.promised.filter((word) => !_bodyForUnpaid.includes(word));
               console.warn(`[TitleAnswer] 🔁 제목 약속 미이행 — 재생성 1회 (응답 ${Math.round(_ta.answerRate * 100)}%, 미상환: ${_unpaid.join(', ') || _ta.echoedOnly.join(', ')})`);
-              extraInstruction = `${buildTitleAnswerRetryInstruction(_taTitle, _ta, _unpaid.length > 0 ? _unpaid : _ta.echoedOnly)}\n${extraInstruction}`;
+              extraInstruction = `${buildTitleAnswerRetryInstruction(_taTitle, _ta, _unpaid.length > 0 ? _unpaid : _ta.echoedOnly, source.contentMode)}\n${extraInstruction}`;
               keepArtifactBeforeRegeneration(optimized, attempt, 'TitleAnswer 제목 약속 미이행', Boolean(_quality90Assessment) && !_quality90Assessment?.miss);
               continue; // 같은 attempt 카운트 보존 — Fidelity 재시도와 같은 규칙
             }

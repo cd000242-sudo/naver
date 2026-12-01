@@ -282,7 +282,9 @@ describe('Content Quality V3 evidence attestation', () => {
         //   contentGenerator · contentVoiceProfile · content/homefeedPlainRegister(신규)도 함께 바뀜
         // [2026-11-16] 홈판 주제 장치 블록(9개 주제, content/homefeedTopicCraft) 배선 — promptLoader 로 재계산
         // [2026-11-17] 홈판 제목 규칙 한 줄(숫자에는 대상을 붙인다) — homefeed/base.prompt 로 재계산
-        '16a786ef6cced11ed7f1bb20bbe8a17de1e46904ed8e9a3de41e4ff72e31214a',
+        // [2026-12-01] 홈판 제목을 강의와 맞춤 — homefeed/base.prompt(순서: 앞쪽에 이름과 사건, 뒤쪽에 이야기) ·
+        //   evaluators/homefeedEval(질문 표시 가치 신호 · 알고보니 · 길이 폭 정책)로 재계산
+        '09352702fc800290d898ac1cf78d41d666dc847ac10461816f4f4107eda823eb',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

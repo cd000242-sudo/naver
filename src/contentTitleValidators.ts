@@ -155,7 +155,8 @@ export function computeHomefeedTitleCriticalIssues(title: string, primaryKeyword
   const hasValueTrigger = valueTriggers.some(x => t.includes(x));
   if (!hasValueTrigger) issues.push('독자 가치/판단 기준이 제목에 드러나지 않음');
 
-  if (/(충격|경악|소름|대박|폭로|진실\s*공개|알고보니|난리|실화)/.test(t)) {
+  // [2026-12-01] '알고보니·알고 보니'는 결함이 아니다 — 사장님이 강의에서 스무 번 넘게 이어 쓴 제목 틀이다.
+  if (/(충격|경악|소름|대박|폭로|진실\s*공개|난리|실화)/.test(t)) {
     issues.push('과장·클릭베이트 표현 포함');
   }
 
