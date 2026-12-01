@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T12:47:21.908Z",
+ "builtAt": "2026-12-01T12:57:24.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "북중 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T11:21:00.000Z",
+   "articles90": 37,
+   "recent20": 12,
+   "press": 26,
+   "firstArticleAt": "2026-12-01T11:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 “북중관계 발전은 제1전략사업”…시진핑, 전략적 공조 강조",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395240?sid=100"
+     "title": "시진핑 만난 김정은…\"북중관계 발전, 제1전략사업\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-01T12:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980739?sid=104"
     },
     {
-     "title": "외교차관보, 中대사 만나 “북중 교류, 한반도 평화 안정에 기여하길”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569346?sid=100"
-    },
-    {
-     "title": "김정은 국빈 방중 첫날…6개월 만의 정상회담",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T12:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000931854?sid=161"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 월배시장 방문",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-01T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李, 대구 월배시장 깜짝 방문…상인·시민들과 소통",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766643?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 대구 전통시장 두 곳 깜짝 방문…장바구니 물가·상권 점...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850484?sid=100"
-    },
-    {
-     "title": "李 대통령, 대구 전통시장 깜짝 방문…장바구니 물가·상권 점검",
+     "title": "김정은 “북중 관계 발전이 제1전략사업…中은 가장 신뢰할 수 있는 이...",
      "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208673?sid=100"
+     "publishedAt": "2026-12-01T12:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208677?sid=104"
+    },
+    {
+     "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-01T12:52:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567105"
     }
    ]
   },
@@ -82,27 +50,27 @@
    "articles90": 17,
    "recent20": 2,
    "press": 17,
-   "firstArticleAt": "2026-12-01T11:22:00.000Z",
+   "firstArticleAt": "2026-12-01T11:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유시민 \"李대통령, 尹 닮아가\"…최민희 징계 \"與 망해가는 증상\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475007?sid=100"
+    },
+    {
+     "title": "유시민 \"李대통령은 윤석열, 민주당은 국힘 닮아가\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-01T12:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240077"
+    },
     {
      "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상...",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-01T12:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523444?sid=100"
-    },
-    {
-     "title": "유시민, 동물농장 꺼내 \"민주당·청와대 예언서\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-01T12:28:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545665"
-    },
-    {
-     "title": "“민주당 망해가”… 유시민 또 독설",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179660?sid=100"
     }
    ]
   },
@@ -112,30 +80,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T11:20:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'102억 불법 정치자금 의혹' 전광훈 구속영장 기각",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T12:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931857?sid=102"
+    },
+    {
+     "title": "‘교회 돈’으로 자유통일당 불법 지원?…전광훈 구속 면해",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-01T12:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012304953?sid=102"
+    },
     {
      "title": "'교회돈 102억' 자유통일당에 전광훈 구속영장 기각… \"증거인멸·도주...",
      "press": "newscj.com",
      "publishedAt": "2026-12-01T11:56:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453875"
-    },
-    {
-     "title": "교회 자금 100억원 '자유통일당 기부 의혹' 전광훈 구속영장 기각",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449221?sid=102"
-    },
-    {
-     "title": "교회 돈 102억원, 대여냐 기부냐…전광훈 목사 구속 면했다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771889?sid=102"
     }
    ]
   },
@@ -152,16 +120,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-01T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
-    },
-    {
      "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
      "press": "kukinews.com",
      "publishedAt": "2026-12-01T11:34:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612010246"
+    },
+    {
+     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
     },
     {
      "title": "중국 무비자 28년까지 연장…24시간 신고",
@@ -202,77 +170,13 @@
      "link": "https://tjmbc.co.kr/NewsArticle/876463"
     }
    ]
-  },
-  {
-   "keyword": "안녕 피터팬",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T11:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "다큐 너머 안녕 피터팬, 아빠 전경철의 네버랜드",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-01T12:10:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612010312"
-    },
-    {
-     "title": "'다큐:너머-안녕, 피터팬' 故 전경철 씨의 ‘네버랜드’는 현실이 될까",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306049"
-    },
-    {
-     "title": "말기 간암 투병 끝 떠난 '피터팬 아빠' 故 전경철 씨… 자폐 아들과 보...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T11:52:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769278"
-    }
-   ]
-  },
-  {
-   "keyword": "하하 나이",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T12:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"아빠는 껌이지\"…'옥문아' 하하♥별, 아들 드림이 근황 공개",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-01T12:20:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290937"
-    },
-    {
-     "title": "'옥문아' 김종국, 아내 꽁꽁 감추는 이유 있나? 하하 \"이렇게 친한데 부...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-01T12:16:00.000Z",
-     "link": "http://www.joynews24.com/view/2032693"
-    },
-    {
-     "title": "별 \"첫째 드림이, 하하 키 따라잡는 건 껌이라고\" 폭소",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T12:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009321165"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1891,
-  "matched": 866,
-  "avgLeadMin": 721,
+  "flagged": 1890,
+  "matched": 865,
+  "avgLeadMin": 722,
   "recent": [
    {
     "keyword": "기아, 멕시코 100만대 판매",
