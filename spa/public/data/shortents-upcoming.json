@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T22:31:07.866Z",
+ "builtAt": "2026-12-01T22:41:14.644Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,98 +11,66 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "뉴욕증시 상승",
+   "keyword": "북중 정상회담",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 7,
-   "press": 42,
-   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "articles90": 36,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T21:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
+     "title": "김정은·시진핑, 6개월 만에 회담…\"북중관계 발전, 대외관계 제1전략사...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316719"
     },
     {
-     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
+     "title": "북중 밀착에 침묵한 트럼프…시진핑 메시지 기다리나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931980?sid=104"
     },
     {
-     "title": "[뉴욕증시 마감] 반도체주 강세에 3일째 상승…나스닥 1.3%↑",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T22:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202071800660"
+     "title": "北, 북중회담 보도…김정은 \"북중관계 발전, 대외정책 제1의 전략적 과...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321384?sid=100"
     }
    ]
   },
   {
-   "keyword": "나스닥 1.31% 상승",
+   "keyword": "공고한 전략적 관계",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
+   "articles90": 25,
    "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-12-01T21:04:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-01T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국채금리 5.06%도 뚫었다…AI 반도체 랠리에 나스닥 2만 4800 돌파 ·12월...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565223938934"
+     "title": "김정은·시진핑, 6개월 만에 회담…\"북중관계 발전, 대외관계 제1전략사...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316719"
     },
     {
-     "title": "엔비디아·AMD 급등에 나스닥 1.31% 상승…국채금리 5% 돌파에도 반도체...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769445"
+     "title": "김정은·시진핑, 전략적 협력 강화...“주권·안보·발전이익 공동 수호...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73853"
     },
     {
-     "title": "[오늘의 증시]美 반도체주 '훈풍'…코스피 상승 기대감 ↑",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357513?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "북중정상회담 보도",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T21:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]北, 북중 정상회담 보도…\"특수·공고한 전략적 관계\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449329?sid=100"
-    },
-    {
-     "title": "[속보] 北 북중정상회담 보도…\"시진핑, 北사회주의 위업 지지 불변 재...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T22:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321376?sid=100"
-    },
-    {
-     "title": "[속보] 北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T22:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088764"
+     "title": "북 매체 \"김정은, 북·중 전략적 관계 강조…대외정책 제1 전략적 과업\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-01T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166372?sid=104"
     }
    ]
   },
@@ -111,30 +79,95 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T21:08:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-01T22:34:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977"
+    },
+    {
+     "title": "뉴욕증시, AI 기술주 강세·나스닥 1.31%↑...국제유가 WTI 4.87% 급등",
+     "press": "public25.com",
+     "publishedAt": "2026-12-01T22:32:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59494"
+    },
     {
      "title": "국제유가, 호르무즈 유조선 잇단 기뢰 피격에 5%가량 급등",
      "press": "getnews.co.kr",
      "publishedAt": "2026-12-01T22:28:00.000Z",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 관세 정책",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-01T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"관세 없었다면 美 웃음거리 됐을 것\"…트럼프, 韓 거론 투자 압박",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850545?sid=104"
     },
     {
-     "title": "[뉴욕유가] 트럼프 강경 발언에 전쟁 장기화 우려…WTI 4.9% 급등",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-01T22:16:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447529"
+     "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407399?sid=104"
     },
     {
-     "title": "국제유가, 호르무즈해협 유조선 잇단 기뢰 피격 등 영향 상승-WTI 5%대...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-01T22:06:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448023"
+     "title": "트럼프 \"한중일서 생산하면 막대한 관세…미국에 공장 지으면 관세 면제...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395246?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 10,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T22:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[포토뉴스] 고제열 대전시의원, 민주노총 대전본부 감사패 받아",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T22:38:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431109"
+    },
+    {
+     "title": "동두천시, 시민이 직접 뽑은 ‘2026년 동두천 10대 뉴스’ 선정",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836947?sid=102"
+    },
+    {
+     "title": "[KFT 모닝 브리프] 2026.12.02 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-01T22:34:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18"
     }
    ]
   },
@@ -143,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T21:02:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,66 +204,98 @@
    ]
   },
   {
-   "keyword": "뉴스",
+   "keyword": "강균성 유하진 결혼식",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 8,
-   "recent20": 6,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-01T22:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[포토뉴스] 건양대병원 허규찬 교수 연구팀, 한국인 중간 대장암 임상·...",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T22:30:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431097"
-    },
-    {
-     "title": "[포토뉴스] 한남대 '잔재미'팀, AI부트캠프 경진대회 교육부장관상 수상",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431096"
-    },
-    {
-     "title": "[포토뉴스] 국립한밭대, 2027학년도 학생자치기구 회장단 임명장 수여",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T22:28:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431095"
-    }
-   ]
-  },
-  {
-   "keyword": "100일의 거짓말",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T21:50:00.000Z",
+   "firstArticleAt": "2026-12-01T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'기프트'·'신의 구슬', '100일의 거짓말' 흥행 빈자리 채울 주인공은? ...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-01T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021415"
+     "title": "14살 차이 결혼에 '혼전순결'까지…강균성♥유하진, 러브 스토리 공개했...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787104"
     },
     {
-     "title": "[인터뷰] '100일의 거짓말' 김중희 \"'이민 가라'는 반응도…응원 받는 役...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T22:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261201141746172"
+     "title": "애칭은 '아기공주'…강균성, '강민경 닮은꼴' 14살 연하 아내 유하진 최...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T22:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129723"
     },
     {
-     "title": "[조수진의 패션 잉글리쉬] 거짓 이름, 진짜 옷_'100일의 거짓말'이 입은...",
-     "press": "joynews24.com",
+     "title": "'유하진♥' 강균성, 14살 차이 문제없다...\"남성 호르몬 수치는 20대\" (동...",
+     "press": "xportsnews.com",
      "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "http://www.joynews24.com/view/2032643"
+     "link": "https://m.entertain.naver.com/article/311/0002085922"
+    }
+   ]
+  },
+  {
+   "keyword": "한국 U-17 일본에 0-3 패배",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "또 졌다… 일본에 '0-3' 대패, 비상 걸린 한국 축구 현재 상황",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179563"
+    },
+    {
+     "title": "한국 U-17 축구, 일본에 0-3 패배…월드컵 16강 무산",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-01T22:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786319"
+    },
+    {
+     "title": "조별리그 3전 전승의 기세, ‘한일전’서 멈췄다…U-17 또 32강 탈락",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T21:51:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/011/0004688388"
+    }
+   ]
+  },
+  {
+   "keyword": "기아 스포티지",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T21:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'세단 밀어낸 RV' 현대차·기아 국내 고객 10명 중 6명 선택, 이유는?",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321381?sid=103"
+    },
+    {
+     "title": "현대차 11%↓·기아 역대최고...미 시장 11월 판매 엇갈린 성적표",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440988?sid=104"
+    },
+    {
+     "title": "'형보다 나은 아우' 기아, 9개월 연속 성장…현대차는 14개월째 판매 감...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-01T22:02:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327110/?sc=Naver"
     }
    ]
   },
@@ -239,13 +304,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-01T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"너 나한테 죽을래\"…전광훈, '교회 자금 102억 빼돌렸냐'는 취재진에 막...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612792?sid=102"
+    },
     {
      "title": "[천지일보 이슈종합] 북중 정상회담·김정은 방중·전광훈 구속 기각·세...",
      "press": "newscj.com",
@@ -257,76 +328,38 @@
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-01T21:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087358?sid=102"
-    },
-    {
-     "title": "[뉴스픽] 교회 돈 102억 원 자유통일당 기부 의혹 전광훈 구속영장 기각",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-01T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539378?sid=102"
     }
    ]
   },
   {
-   "keyword": "새만금",
+   "keyword": "2026년 12월 2일 운세",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T21:04:00.000Z",
+   "firstArticleAt": "2026-12-01T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357489?sid=102"
+     "title": "[오늘의 운세] 2026년 12월 2일 수요일 띠별 운세… 호랑이·말·토끼띠 ...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-01T22:18:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085068"
     },
     {
-     "title": "새만금 RE100 산단 청사진 ‘기대반 우려반’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179734?sid=102"
+     "title": "[오늘의 운세] 2일 수요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-01T21:26:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196254"
     },
     {
-     "title": "카리, 새만금에 이차전지 염폐수 자원화 공장 착공",
-     "press": "todayenergy.kr",
-     "publishedAt": "2026-12-01T21:04:00.000Z",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306349"
-    }
-   ]
-  },
-  {
-   "keyword": "조운파 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T21:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'옥경이'·'빈잔' 작사-'칠갑산' 작곡 조운파 별세...향년 83세",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-01T22:00:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786313"
-    },
-    {
-     "title": "'옥경이' 작사-'칠갑산' 작곡한 조운파 별세…향년 83세",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T21:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004215969"
-    },
-    {
-     "title": "‘칠갑산’·‘옥경이’ 남기고… 작사가 조운파 별세",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179739?sid=103"
+     "title": "[오늘의 운세] 2026년 12월 2일 (수) 띠별운세 '급한 일부터 차근차근 풀...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-01T21:16:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105043"
     }
    ]
   }
@@ -335,8 +368,26 @@
   "days": 7,
   "flagged": 1908,
   "matched": 888,
-  "avgLeadMin": 735,
+  "avgLeadMin": 734,
   "recent": [
+   {
+    "keyword": "조운파 별세",
+    "hitKeyword": "작사가 조운파 별세",
+    "hitAt": "2026-12-02T07:30:00+09:00",
+    "leadMin": 492
+   },
+   {
+    "keyword": "한국 U-17 32강 탈락",
+    "hitKeyword": "U17 한국 16강 탈락",
+    "hitAt": "2026-12-02T07:30:00+09:00",
+    "leadMin": 90
+   },
+   {
+    "keyword": "나스닥 1.31% 상승",
+    "hitKeyword": "나스닥 기술주 반등",
+    "hitAt": "2026-12-02T07:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "교통",
     "hitKeyword": "분당 초등학교 통일교육 논란",
@@ -378,24 +429,6 @@
     "hitKeyword": "김정은 시진핑 정상회담",
     "hitAt": "2026-12-02T07:00:00+09:00",
     "leadMin": 452
-   },
-   {
-    "keyword": "U-17 월드컵 32강",
-    "hitKeyword": "U17 월드컵 한일전 완패",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 311
-   },
-   {
-    "keyword": "U-17 월드컵 32강 한국 0-3 일본",
-    "hitKeyword": "U17 월드컵 한일전 완패",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 170
-   },
-   {
-    "keyword": "시진핑 김정은 북중관계 강화",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-02T07:00:00+09:00",
-    "leadMin": 110
    }
   ]
  }
