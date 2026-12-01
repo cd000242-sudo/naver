@@ -4925,6 +4925,7 @@ import { trackingFactFromContentSource, trackingFactFromKeywordPick } from './an
 import { createDailyPublishingIpc } from './main/ipc/dailyPublishingHandlers.js';
 import { discoverDailySources, expandDailyKeywords } from './main/services/dailyPublishingDiscovery.js';
 import { createUserDataLewordSource } from './main/services/dailyLewordSource.js';
+import { FORMAT_PROFILE_REFRESH_MS, createUserDataFormatProfileSource } from './main/services/formatProfileSource.js';
 import { createDailyEditorialCaller } from './main/services/dailyEditorialCaller.js';
 import { reviewDailyHomefeedMaterial } from './main/services/dailyHomefeedEditorial.js';
 import { generateReviewedDailyHomefeedArticle } from './main/services/dailyEditorialPipeline.js';
@@ -9758,6 +9759,10 @@ app.whenReady().then(async () => {
     // ✅ [LDB] 확장 연결은 선택 기능이다. 환경설정에서 켠 사용자만 로컬 포트가 열린다.
     //   쓰지 않는 사용자의 PC에는 아무 포트도 열리지 않는다.
     void startLdbBridgeIfEnabled();
+    // [v2.11.416] 추천 서식: 매일 측정한 값을 받아 편집기 서식에 쓴다. 못 받으면 앱에 든 값 그대로(글쓰기를 막지 않는다).
+    const formatProfileSource = createUserDataFormatProfileSource(() => app.getPath('userData'));
+    void formatProfileSource.refresh();
+    setInterval(() => { void formatProfileSource.refresh(); }, FORMAT_PROFILE_REFRESH_MS).unref();
     // 환경설정에서 켜면 재시작 없이 바로 열고, 토큰을 확인할 수 있게 한다.
     ipcMain.handle('ldb:get-bridge-token', async () => {
       await startLdbBridgeIfEnabled();

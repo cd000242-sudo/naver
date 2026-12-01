@@ -1,0 +1,83 @@
+name: Homefeed Format Profile
+
+# 홈판에 뜬 최근 7일 글의 편집 서식을 하루 한 번 재서 "추천 서식" 파일을 올린다.
+#   scripts/homefeed-format/measure.mjs         글 목록(저장소의 homefeed-benchmarks.json · homefeed-ledger)에서 표본을 뽑아
+#                                               공개 글을 한 편씩 1~2초 간격으로 읽는다(로그인 없음, 읽기만).
+#   scripts/homefeed-format/publish-profile.mjs 7일 묶음의 1위가 바뀔 때만 값을 바꿔 spa/public/data/homefeed-format.json 을 쓴다.
+# 앱(v2.11.416~)은 이 파일을 받아 소제목 · 강조 · 구분선 세 가지만 따른다. 글자 크기 · 색은 앱 값 그대로다.
+# 측정한 글이 150편에 못 미치면 아무것도 올리지 않는다(올려 둔 파일 유지).
+
+on:
+  schedule:
+    # 매일 19:10 UTC = 한국 04:10. GitHub 스케줄러는 밀릴 수 있다.
+    - cron: '10 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: homefeed-format
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    name: Measure and publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies (cheerio)
+        run: npm ci --ignore-scripts
+
+      - name: Measure the last 7 days
+        run: node scripts/homefeed-format/measure.mjs --days=7 --fetch-min=22
+
+      - name: Decide and write the profile
+        run: node scripts/homefeed-format/publish-profile.mjs
+
+      - name: Commit and push
+        id: commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          published=false
+          if [ ! -f spa/public/data/homefeed-format.json ]; then
+            echo "올릴 파일이 없습니다(측정 기준 미달) — 커밋 생략"
+          else
+            git add spa/public/data/homefeed-format.json
+            if git diff --cached --quiet; then
+              echo "변경 없음 — 커밋 생략"
+            else
+              git commit -m "chore(format): 홈판 서식 측정 갱신 $(date -u '+%Y-%m-%d %H:%M UTC')"
+              for attempt in 1 2 3; do
+                if git push; then published=true; break; fi
+                git pull --rebase --autostash origin main || true
+              done
+            fi
+          fi
+          echo "changed=$published" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy the updated file
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
+
+      - name: Keep the measurement summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: homefeed-format-${{ github.run_id }}
+          path: |
+            .cache/homefeed-format/summary.md
+            .cache/homefeed-format/result.json
+          if-no-files-found: ignore
+          retention-days: 14

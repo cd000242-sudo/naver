@@ -116,6 +116,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/automation/editorVisibleSnapshot.ts',
   'src/automation/editorWriterTextSemantics.ts',
   'src/automation/expectedBlogIdentity.ts',
+  'src/automation/formatProfileRemote.ts',
   'src/automation/ftcDisclosurePresets.ts',
   'src/automation/imageCaption.ts',
   'src/automation/imageHelpers.ts',

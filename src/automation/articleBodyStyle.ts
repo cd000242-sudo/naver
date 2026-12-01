@@ -15,8 +15,8 @@
  * Line breaking and left alignment are unchanged in every format (richTextPaste flow mode).
  * The state is per post and replaced, never mutated, when a budget is spent.
  */
+import { activeRecommendedFormatProfile } from './formatProfileRemote.js';
 import {
-  RECOMMENDED_FORMAT_PROFILE,
   resolveBodyTextColor,
   type BodyTextColor,
   type RecommendedEmphasis,
@@ -192,13 +192,13 @@ export function createArticleFormatState(input: {
   setting?: unknown;
   structured?: unknown;
   title?: string;
-  /** Tests only; production always reads RECOMMENDED_FORMAT_PROFILE. */
+  /** Tests only; production reads the active profile (the daily measurement when received, else the built-in one). */
   profile?: RecommendedFormatProfile;
 }): ArticleFormatState {
   const style = resolveArticleBodyStyle(input);
   return Object.freeze({
     style,
-    plan: planFor(style, input.profile ?? RECOMMENDED_FORMAT_PROFILE),
+    plan: planFor(style, input.profile ?? activeRecommendedFormatProfile()),
     accentColor: MODERN_ACCENT_COLOR,
     primaryKeyword: resolvePrimaryKeyword(input.structured, input.title),
     emphasisLeft: MODERN_EMPHASIS_PER_POST,
