@@ -17,6 +17,8 @@
  *
  * alignment is recorded only (it already matches the app: left). bodyFontSize is applied to the introduction,
  * the section bodies and the conclusion; it must be a size the NAVER editor offers (11/13/15/16/19/24/28/30).
+ * bodyTextColor is applied to the pasted body paragraphs and the blank lines between them: 'default' = the editor's
+ * own text colour, or '#rrggbb'. Any other value reads as the app's old brown (resolveBodyTextColor below).
  */
 
 export type RecommendedSubheading = 'quotation-line' | 'quotation-default' | 'styled-text';
@@ -39,6 +41,18 @@ export interface RecommendedFormatProfile {
   readonly alignment: 'left';
   /** Body text size in px (applied). */
   readonly bodyFontSize: number;
+  /** Body text colour (applied): 'default' (the editor's own colour) or '#rrggbb'. */
+  readonly bodyTextColor: string;
+}
+
+/** What a post is pasted with: 'legacy' = the app's old brown, 'default' = the editor's own colour, or '#rrggbb'. */
+export type BodyTextColor = 'legacy' | 'default' | `#${string}`;
+
+/** 'default' and '#rrggbb' pass (hex lower-cased); anything else, a malformed profile value included, is 'legacy'. */
+export function resolveBodyTextColor(value: unknown): BodyTextColor {
+  if (value === 'default') return 'default';
+  if (typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value)) return value.toLowerCase() as BodyTextColor;
+  return 'legacy';
 }
 
 export const RECOMMENDED_FORMAT_PROFILE: RecommendedFormatProfile = Object.freeze({
@@ -51,4 +65,5 @@ export const RECOMMENDED_FORMAT_PROFILE: RecommendedFormatProfile = Object.freez
   pullQuote: false,
   alignment: 'left',
   bodyFontSize: 16,
+  bodyTextColor: 'default',
 });

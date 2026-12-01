@@ -78,6 +78,7 @@ describe('the format plan a post is typed with', () => {
       closingQuestionColor: false,
       pullQuote: false,
       bodyFontSize: 16,
+      bodyTextColor: 'default',
     });
   });
 
@@ -96,6 +97,7 @@ describe('the format plan a post is typed with', () => {
       closingQuestionColor: true,
       pullQuote: true,
       bodyFontSize: 16,
+      bodyTextColor: 'default',
     });
   });
 
@@ -108,6 +110,7 @@ describe('the format plan a post is typed with', () => {
       closingQuestionColor: false,
       pullQuote: false,
       bodyFontSize: 19,
+      bodyTextColor: 'legacy',
     });
     expect(createArticleFormatState({ contentMode: 'homefeed', setting: 'modern', profile }).plan).toEqual({
       subheading: 'styled-text',
@@ -116,6 +119,7 @@ describe('the format plan a post is typed with', () => {
       closingQuestionColor: true,
       pullQuote: true,
       bodyFontSize: 19,
+      bodyTextColor: 'legacy',
     });
   });
 

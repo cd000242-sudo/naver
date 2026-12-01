@@ -17,6 +17,8 @@
  */
 import {
   RECOMMENDED_FORMAT_PROFILE,
+  resolveBodyTextColor,
+  type BodyTextColor,
   type RecommendedEmphasis,
   type RecommendedFormatProfile,
   type RecommendedSubheading,
@@ -52,6 +54,7 @@ export interface ArticleFormatPlan {
   readonly pullQuote: boolean;
   /** Body text size in px (introduction, section bodies, conclusion). */
   readonly bodyFontSize: number;
+  readonly bodyTextColor: BodyTextColor;
 }
 
 export interface ArticleFormatState {
@@ -92,6 +95,7 @@ const CLASSIC_PLAN: ArticleFormatPlan = Object.freeze({
   closingQuestionColor: false,
   pullQuote: false,
   bodyFontSize: DEFAULT_BODY_FONT_SIZE,
+  bodyTextColor: 'legacy',
 });
 
 const MODERN_PLAN: ArticleFormatPlan = Object.freeze({
@@ -101,6 +105,7 @@ const MODERN_PLAN: ArticleFormatPlan = Object.freeze({
   closingQuestionColor: true,
   pullQuote: true,
   bodyFontSize: DEFAULT_BODY_FONT_SIZE,
+  bodyTextColor: 'legacy',
 });
 
 /** A missing, retired ('mix') or unknown value means 'recommended'. */
@@ -134,12 +139,17 @@ export function planFromProfile(profile: RecommendedFormatProfile): ArticleForma
     closingQuestionColor: profile.closingQuestionColor && profile.emphasis !== 'highlight',
     pullQuote: profile.pullQuote,
     bodyFontSize: EDITOR_FONT_SIZES.includes(profile.bodyFontSize) ? profile.bodyFontSize : DEFAULT_BODY_FONT_SIZE,
+    bodyTextColor: resolveBodyTextColor(profile.bodyTextColor),
   });
 }
 
 /** Body text size for this post; 19 when no format state exists (the size the app always used). */
 export function bodyFontSizeFor(state: ArticleFormatState | null | undefined): number {
   return state ? state.plan.bodyFontSize : DEFAULT_BODY_FONT_SIZE;
+}
+
+export function bodyTextColorFor(state: ArticleFormatState | null | undefined): BodyTextColor {
+  return state ? state.plan.bodyTextColor : 'legacy';
 }
 
 function planFor(style: ArticleBodyStyle, profile: RecommendedFormatProfile): ArticleFormatPlan {

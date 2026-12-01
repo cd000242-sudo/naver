@@ -25,7 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
-import { BODY_STYLE_ENV_KEY, bodyFontSizeFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, bodyFontSizeFor, bodyTextColorFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
 import { insertDividerForFormat } from './modernEditorSteps.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
@@ -444,6 +444,8 @@ export async function typeBodyWithRetry(self: any,
     const richOptions = richPasteOptionsFor(self.__articleFormat);
     const rich = buildMobileRichHtml(normalizedText, {
       fontSizePx: fontSize,
+      // [2026-12-01] Body colour follows the format plan too (recommended = the editor's default colour).
+      bodyTextColor: bodyTextColorFor(self.__articleFormat),
       highlight: richOptions.highlight,
       // [v2.11.144] 38 오버라이드 제거 → 기본 22자(2026-06-11 사용자 레퍼런스 실측).
       // 38자는 모바일 폭(19px ~20자/줄)을 넘어 브라우저가 단어 중간에서 재줄바꿈

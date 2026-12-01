@@ -78,4 +78,4 @@
 //   환원한다. 저널·가드의 상태 파일 교체는 EPERM/EBUSY/EACCES 에서 최대 5회(≤650ms) 재시도하고
 //   그래도 실패하면 종전처럼 멈춘다.
 export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256 =
-  'deb6d7313b3eaadddc97096a1dc88d2e3c12b8a90c2356f3302e9e971b76787d' as const;
+  '60a7b90ad98fafdcb3d11553dcc890d3701490827fe6d0feef99304c2d6fe3c4' as const;

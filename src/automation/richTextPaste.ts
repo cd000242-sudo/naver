@@ -9,6 +9,8 @@ import {
   waitForPasteArrival,
 } from './pasteArrival.js';
 import type { ModernRichFormat } from './articleBodyStyle.js';
+// Type-only on purpose: this file is inlined into the renderer bundle (copy-static), where a value import would be missing.
+import type { BodyTextColor } from './recommendedFormatProfile.js';
 import { renderModernParagraph, type ModernParagraphTools } from './modernInlineFormat.js';
 
 export interface MobileRichHtmlOptions {
@@ -26,6 +28,8 @@ export interface MobileRichHtmlOptions {
   flowParagraphs?: boolean;
   /** [2026-11-29] Modern article format (articleBodyStyle.ts). Absent = classic pastel highlights. */
   modern?: ModernRichFormat | null;
+  /** [2026-12-01] Colour of the pasted body paragraphs and the blank lines between them. Absent = the app's old brown. */
+  bodyTextColor?: BodyTextColor;
 }
 
 export interface MobileRichHtmlResult {
@@ -714,14 +718,34 @@ function highlightStyle(theme: SoftHighlightTheme, strong = false): string {
 const SENTENCE_GAP_PX = 6;
 const PARAGRAPH_END_GAP_PX = 30;
 
-function paragraphStyle(fontSizePx: number, centerAlign: boolean, endsParagraph = true): string {
+const LEGACY_BODY_TEXT_COLOR = '#5f4b45';
+/**
+ * [2026-12-01] What the editor's own body colour ('default') pastes as. This one constant switches between the
+ * two ways of getting it, whichever the real editor keeps as its plain default colour:
+ *   '#000000' - paste an explicit black (today)
+ *   null      - paste no colour at all
+ */
+const EDITOR_DEFAULT_BODY_COLOR: string | null = '#000000';
+
+/** Colour declaration of a body paragraph or blank line: the old brown, the editor default or a profile colour. */
+export function bodyColorDeclarations(
+  color: BodyTextColor | undefined,
+  editorDefault: string | null = EDITOR_DEFAULT_BODY_COLOR,
+): string[] {
+  if (color === 'default') return editorDefault === null ? [] : [`color:${editorDefault}`];
+  // Anything that is not 'default' or #rrggbb (a missing or malformed value) is the old brown.
+  if (typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color)) return [`color:${color.toLowerCase()}`];
+  return [`color:${LEGACY_BODY_TEXT_COLOR}`];
+}
+
+function paragraphStyle(fontSizePx: number, centerAlign: boolean, endsParagraph = true, bodyColor?: BodyTextColor): string {
   return [
     `font-size:${fontSizePx}px`,
     'line-height:1.95',
     `margin:0 auto ${endsParagraph ? PARAGRAPH_END_GAP_PX : SENTENCE_GAP_PX}px`,
     'max-width:520px',
     centerAlign ? 'text-align:center' : 'text-align:left',
-    'color:#5f4b45',
+    ...bodyColorDeclarations(bodyColor),
     'background-color:#ffffff',
     'word-break:keep-all',
     'overflow-wrap:break-word',
@@ -765,14 +789,14 @@ export async function pasteTypingStyleReset(page: Page, frame: Frame): Promise<b
   }
 }
 
-function paragraphSpacerHtml(fontSizePx: number, centerAlign: boolean): string {
+function paragraphSpacerHtml(fontSizePx: number, centerAlign: boolean, bodyColor?: BodyTextColor): string {
   return `<p data-rich-spacer="true" style="${[
     `font-size:${fontSizePx}px`,
     'line-height:1.4',
     'margin:0 auto 18px',
     'max-width:520px',
     centerAlign ? 'text-align:center' : 'text-align:left',
-    'color:#5f4b45',
+    ...bodyColorDeclarations(bodyColor),
     'background-color:#ffffff',
     'word-break:keep-all',
     'overflow-wrap:break-word',
@@ -1545,7 +1569,7 @@ function isReadableListBlock(lines: string[]): boolean {
   return lines.length > 1 && lines.every(line => /^\s*(?:[-*\u2022]|\d+[.)])\s+/u.test(line));
 }
 
-function readableListBlockToHtml(lines: string[], terms: string[], theme: SoftHighlightTheme): { html: string; plain: string } {
+function readableListBlockToHtml(lines: string[], terms: string[], theme: SoftHighlightTheme, bodyColor?: BodyTextColor): { html: string; plain: string } {
   const ordered = lines.every(line => /^\s*\d+[.)]\s+/.test(line));
   const items = lines.map((line) => {
     const markerMatch = line.match(/^\s*(?:(\d+)[.)]|[-*\u2022])\s+/u);
@@ -1556,7 +1580,7 @@ function readableListBlockToHtml(lines: string[], terms: string[], theme: SoftHi
 
   return {
     html: items
-      .map(item => `<p style="${paragraphStyle(17, true)}">${formatInline(`${item.marker} ${item.content}`, terms, false, theme)}</p>`)
+      .map(item => `<p style="${paragraphStyle(17, true, true, bodyColor)}">${formatInline(`${item.marker} ${item.content}`, terms, false, theme)}</p>`)
       .join('\n'),
     plain: items.map(item => `${item.marker} ${stripInlineMarkdown(item.content)}`).join('\n\n'),
   };
@@ -1749,6 +1773,7 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
   const maxChunkChars = options.maxChunkChars ?? DEFAULT_MAX_CHUNK_CHARS;
   const maxHighlights = options.maxHighlights ?? DEFAULT_MAX_HIGHLIGHTS;
   const fontSizePx = options.fontSizePx ?? 19;
+  const bodyTextColor = options.bodyTextColor;
   const enableHighlight = options.highlight !== false;
   const terms: string[] = [];
   // [Phase 7.2 / R13] The theme set is resolved ONCE per post by the flow
@@ -1870,7 +1895,7 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     if (lines.length === 0) continue;
 
     if (isReadableListBlock(lines)) {
-      const list = readableListBlockToHtml(lines, terms, highlightTheme);
+      const list = readableListBlockToHtml(lines, terms, highlightTheme, bodyTextColor);
       nodes.push({ type: 'list', html: list.html, plain: list.plain, count: lines.length });
       continue;
     }
@@ -2035,20 +2060,20 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
       }, modernTools);
       emphasisCount += rendered.emphasized ? 1 : 0;
       keywordBoldCount += rendered.keywordBolds;
-      htmlParts.push(`<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph)}">${rendered.html}</p>`);
+      htmlParts.push(`<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph, bodyTextColor)}">${rendered.html}</p>`);
       plainParts.push(node.plain);
       paragraphCount += 1;
       return;
     }
     htmlParts.push(
-      `<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph)}">${(important ? formatInlineHighlightBestSentence(node.text, terms, highlightTheme) : formatInline(node.text, terms, false, highlightTheme))}</p>`
+      `<p${paraEnd} style="${paragraphStyle(fontSizePx, centerAlign, endsParagraph, bodyTextColor)}">${(important ? formatInlineHighlightBestSentence(node.text, terms, highlightTheme) : formatInline(node.text, terms, false, highlightTheme))}</p>`
     );
     plainParts.push(node.plain);
     paragraphCount += 1;
   });
 
   return {
-    html: joinHtmlPartsWithParagraphSpacers(htmlParts, paragraphSpacerHtml(fontSizePx, centerAlign)),
+    html: joinHtmlPartsWithParagraphSpacers(htmlParts, paragraphSpacerHtml(fontSizePx, centerAlign, bodyTextColor)),
     plainText: plainParts.join('\n\n'),
     highlightCount: modernFormat ? emphasisCount : selectedHighlights.size,
     tableCount,
