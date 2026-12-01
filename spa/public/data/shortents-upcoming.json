@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T11:26:48.903Z",
+ "builtAt": "2026-12-01T11:36:53.054Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,81 +8,83 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "전광훈 구속영장 기각",
    "sources": [
+    "signal.bz",
     "daum"
    ],
-   "articles90": 33,
-   "recent20": 9,
-   "press": 30,
+   "articles90": 36,
+   "recent20": 7,
+   "press": 33,
    "firstArticleAt": "2026-12-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘불법 정치자금 의혹’ 전광훈 구속영장 기각… “증거인멸 우려 없어...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688307?sid=102"
+     "title": "교회 돈 102억원, 대여냐 기부냐…전광훈 목사 구속 면했다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771889?sid=102"
     },
     {
-     "title": "전광훈 목사 구속영장 기각에 사랑제일교회 “사법부의 양심 있는 판단...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-01T11:22:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379011"
+     "title": "‘불법 정치자금 혐의’ 전광훈 목사 구속영장 기각",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208667?sid=102"
     },
     {
-     "title": "'불법 정치자금 102억원 기부 의혹' 전광훈·고영일 구속영장 기각",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-01T11:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043450?sid=102"
+     "title": "'교회 자금 불법 기부 혐의' 전광훈 목사 구속영장 기각",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T11:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201202220288"
     }
    ]
   },
   {
-   "keyword": "북중 정상회담",
+   "keyword": "중국 무비자 연장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-01T10:01:00.000Z",
-   "exclusive": true,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T10:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 시진핑과 베이징서 정상회담…44년 만 국빈 방문(종합)",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T11:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557444?sid=100"
+     "title": "북중 밀착 속 한중 외교 접촉…외교부, 주한중국대사 만나 한반도 평화...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612010246"
     },
     {
-     "title": "김정은, 시진핑과 정상회담 종료…44년 만의 국빈방중",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-01T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166347?sid=100"
+     "title": "중국, 한일 등 49개국 무비자 정책 2028년 말까지 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161714?sid=104"
     },
     {
-     "title": "북중 정상회담 종료…中CCTV “김정은, 회담장 떠나”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-01T11:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569338?sid=104"
+     "title": "중국 무비자 28년까지 연장…24시간 신고",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T11:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290857"
     }
    ]
   },
   {
    "keyword": "유시민 최민희 징계로 민주당 망해가는",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 14,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T10:00:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-01T10:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,16 +95,48 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001888620?sid=100"
     },
     {
-     "title": "유시민 “최민희 숙청, 민주당 망해가는 증상”",
+     "title": "유시민 “최민희 징계, 민주당 망해가는 증상”",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-01T11:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001208665?sid=100"
     },
     {
-     "title": "유시민, 최민희 징계에 \"민주당이 망해가는 많은 증상 중 하나\"",
-     "press": "newsis.com",
+     "title": "유시민, 최민희 징계에 '동물농장' 꺼내며 \"與 망해가는 증상\"",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357231?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016474874?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "기소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T10:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조작기소 특검 \"진상 규명까지만\"…위헌 논란·인력 확보 과제",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-01T11:30:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545619"
+    },
+    {
+     "title": "전현직 충북도지사 같은 날 나란히 기소…공직사회 충격",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321151?sid=102"
+    },
+    {
+     "title": "‘인력난, 조작기소 특검 어쩌나’…공수처마저 “인력 파견은 신중히”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836894?sid=102"
     }
    ]
   },
@@ -111,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T09:57:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T10:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "4000구 부검한 법의학자 이호 교수, 전북대 새 총장 후보 선출",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-01T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569341?sid=102"
+    },
     {
      "title": "법의학자 이호 교수, 전북대 총장 후보 1순위 선출",
      "press": "hankookilbo.com",
@@ -129,108 +169,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-01T11:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004179635?sid=102"
-    },
-    {
-     "title": "'법의학자' 이호 교수, 전북대총장 임용후보 1위",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T10:52:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655496"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 무비자 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T10:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 한국 등 49개국 무비자 입국 28년까지 연장",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-01T11:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889263"
-    },
-    {
-     "title": "중국 무비자 여행 내년에도 가능하다…한국 등 49개국 대상 연장",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486309?sid=104"
-    },
-    {
-     "title": "중국, 한국 등 49개국 국민 무비자 입국 2028년 말까지 연장",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-01T11:00:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453432"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 조작징계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T10:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "70명 모였다 25명 남아…친한계 성토장 된 국힘 의총, '조작징계 공전'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449214?sid=100"
-    },
-    {
-     "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486302?sid=110"
-    },
-    {
-     "title": "'조작징계' 늪 빠진 국힘 의총 … 장동혁은 산불현장行",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T10:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771881?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "기소",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T10:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘인력난, 조작기소 특검 어쩌나’…공수처마저 “인력 파견은 신중히”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-01T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002836894?sid=102"
-    },
-    {
-     "title": "신용한 충북지사, 불법 선거운동 혐의로 불구속 기소",
-     "press": "ccreview.co.kr",
-     "publishedAt": "2026-12-01T10:54:00.000Z",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364198"
-    },
-    {
-     "title": "‘불법 선거운동 혐의’ 신용한 충북지사 불구속 기소",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766636?sid=102"
     }
    ]
   },
@@ -239,94 +177,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 2,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-01T10:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-01T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688311?sid=102"
+    },
+    {
+     "title": "경찰, 쿠팡 '허위 세금계산서 발급' 의혹 본격 수사",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-01T11:30:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126022"
+    },
+    {
      "title": "\"할인행사 손실 자회사에 떠넘겼나\"…쿠팡, '매출 부풀리기' 의혹 경찰...",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-01T11:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005850466?sid=102"
-    },
-    {
-     "title": "경찰, '거짓 세금계산서 발급 의혹' 쿠팡 수사한다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449216?sid=102"
-    },
-    {
-     "title": "경찰, 쿠팡 '허위 세금계산서' 의혹 수사 착수",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T10:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418493?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "법무부 차관 서정민 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신임 법무부 차관에 서정민 동부지방공소청장 임명",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T10:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440827?sid=100"
-    },
-    {
-     "title": "새 법무 차관에 서정민",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T10:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771878?sid=100"
-    },
-    {
-     "title": "李, 법무부 차관에 서정민 서울동부지방공소청장 임명",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766637?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한강버스 의혹 불송치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T10:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
-    },
-    {
-     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-01T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002440814?sid=102"
-    },
-    {
-     "title": "오세훈 ‘한강버스 허위사실 공표 의혹’ 혐의없음 종결…박주민 “봐...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-01T10:18:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612011913394385d6c92cbcc5_1"
     }
    ]
   },
@@ -363,34 +237,34 @@
    ]
   },
   {
-   "keyword": "오세훈 신동빈 대화",
+   "keyword": "한강버스 의혹 불송치",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T10:00:00.000Z",
+   "firstArticleAt": "2026-12-01T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대화 나누는 오세훈-신동빈",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-01T10:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261201001309"
+     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 시장 불송치 결정",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-01T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850462?sid=100"
     },
     {
-     "title": "대화하는 오세훈 서울시장과 신동빈 롯데그룹 회장 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557439?sid=103"
+     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440814?sid=102"
     },
     {
-     "title": "대화 나누는 오세훈 서울시장과 신동빈 롯데그룹 회장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321093?sid=102"
+     "title": "오세훈 ‘한강버스 허위사실 공표 의혹’ 혐의없음 종결…박주민 “봐...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T10:18:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612011913394385d6c92cbcc5_1"
     }
    ]
   }
@@ -398,9 +272,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 1901,
-  "matched": 867,
-  "avgLeadMin": 711,
+  "matched": 869,
+  "avgLeadMin": 709,
   "recent": [
+   {
+    "keyword": "SM, 스테이씨 하이업 인수",
+    "hitKeyword": "SM 하이업엔터 인수",
+    "hitAt": "2026-12-01T20:30:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "SM, 스테이씨 소속 하이업 인수",
+    "hitKeyword": "SM 하이업엔터 인수",
+    "hitAt": "2026-12-01T20:30:00+09:00",
+    "leadMin": 84
+   },
    {
     "keyword": "개그맨 MC캉캉 별세",
     "hitKeyword": "개그맨 김보규 별세",
@@ -448,18 +334,6 @@
     "hitKeyword": "송승환 서울시 문화상 수상",
     "hitAt": "2026-12-01T19:00:00+09:00",
     "leadMin": 4879
-   },
-   {
-    "keyword": "서울시 출산가구 주거비 지원",
-    "hitKeyword": "송승환 서울시 문화상 수상",
-    "hitAt": "2026-12-01T19:00:00+09:00",
-    "leadMin": 3322
-   },
-   {
-    "keyword": "HD하이드로젠 국민성장펀드 4000억 투자",
-    "hitKeyword": "국민성장펀드 AI 지원",
-    "hitAt": "2026-12-01T19:00:00+09:00",
-    "leadMin": 1644
    }
   ]
  }
