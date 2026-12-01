@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T01:31:19.367Z",
+ "builtAt": "2026-12-01T01:41:22.185Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "11월 수출 최대",
+   "keyword": "서기원 KB국민은행장 후보 세대교체 중심",
    "sources": [
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 19,
-   "press": 61,
-   "firstArticleAt": "2026-12-01T00:24:00.000Z",
+   "articles90": 40,
+   "recent20": 6,
+   "press": 40,
+   "firstArticleAt": "2026-12-01T00:14:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "11월 수출 1천216억 달러…반도체 630억 달러",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-01T01:30:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545536"
+     "title": "서기원 국민은행장 후보 \"젊음은 나이 아닌 생각과 행동…미래 준비가 ...",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328124"
     },
     {
-     "title": "韓 수출 또 신기록…11월 반도체 앞세워 1216억달러 달성",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025488"
+     "title": "서기원 KB국민은행장 후보 \"AI시대 선택받는 금융플랫폼 만들 것\"",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-01T01:36:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065574085206395"
     },
     {
-     "title": "11월 한국 수출 1216억 달러로 역대 최대, 반도체 수출 630억 달러 육박",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453342"
+     "title": "'70년대생' 젊은 행장 나온다...KB가 쏘아 올린 세대교체 신호탄",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-01T01:28:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97679"
     }
    ]
   },
@@ -47,158 +47,159 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 2,
-   "press": 39,
-   "firstArticleAt": "2026-12-01T00:02:00.000Z",
+   "articles90": 34,
+   "recent20": 4,
+   "press": 34,
+   "firstArticleAt": "2026-12-01T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI, 소듐 메탈 배터리 수명 18배 늘렸다…난제 해결 실마리",
-     "press": "busan.com",
+     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 ↑…초박막 코팅 효과",
+     "press": "1conomynews.co.kr",
+     "publishedAt": "2026-12-01T01:38:00.000Z",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51726"
+    },
+    {
+     "title": "삼성SDI, 차세대 '소듐 배터리' 수명 18배 늘리는 기술 개발",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-01T01:32:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453327"
+    },
+    {
+     "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 개선…차세대 기술 확보",
+     "press": "thetracker.co.kr",
+     "publishedAt": "2026-12-01T01:29:00.000Z",
+     "link": "https://thetracker.co.kr/View.aspx?No=4337296"
+    }
+   ]
+  },
+  {
+   "keyword": "2초 전기차 충전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 36,
+   "recent20": 3,
+   "press": 34,
+   "firstArticleAt": "2026-12-01T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차그룹, EV 충전 시작 속도 개선 기술 확대…국내 충전기 제조사 3곳...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-01T01:36:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447969"
+    },
+    {
+     "title": "현대차그룹, 전기차 충전 대기 30초→2초…국내 제조사와 기술 확대",
+     "press": "4th.kr",
      "publishedAt": "2026-12-01T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001409770?sid=101"
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123083"
     },
     {
-     "title": "삼성SDI, 소듐 배터리 수명 18배 늘린다...초박막 코팅기술 개발",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-01T01:18:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273762"
-    },
-    {
-     "title": "삼성SDI, 차세대 '소금 배터리' 수명 18배 늘렸다… 무음극 난제 돌파",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-01T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250465?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "DL이앤씨 근로감독 착수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 38,
-   "firstArticleAt": "2026-12-01T00:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고용부, '전 직원 심야 호출' 논란 DL이앤씨 본사 기획감독 착수",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88684"
-    },
-    {
-     "title": "노동부, DL이앤씨 근로감독 착수…심야 근무·갑질 의혹 들여다본다",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850115?sid=101"
-    },
-    {
-     "title": "노동부, ‘밤10시 직원 400명 소집’ DL이앤씨 기획감독 착수",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-01T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888470?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "전기차 충전 시간 단축",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 33,
-   "firstArticleAt": "2026-12-01T00:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "채비, \"현대차그룹과 EV 충전 시작 속도 개선 나선다\"",
-     "press": "autotimes.co.kr",
-     "publishedAt": "2026-12-01T01:22:00.000Z",
-     "link": "http://autotimes.co.kr/detail.php?number=690178&thread=27"
-    },
-    {
-     "title": "현대차그룹·채비, 전기차 ‘충전 시작’ 앞당긴다…대기시간 2초대로",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-01T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250476?sid=101"
-    },
-    {
-     "title": "전기차 초고속 충전 경쟁 가열…美서 800kW 충전기 등장 예고",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-01T01:14:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719528"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 국민의힘 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 48,
-   "recent20": 20,
-   "press": 27,
-   "firstArticleAt": "2026-12-01T00:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "참석자들과 인사하는 정점식 원내대표",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215573?sid=100"
-    },
-    {
-     "title": "대화하는 여야 원내대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473193?sid=100"
-    },
-    {
-     "title": "인사하는 여야 원내대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016473197?sid=100"
+     "title": "전기차 충전 대기시간 2초대로…롯데· 현대차그룹 기술 협력",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-01T01:24:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66108"
     }
    ]
   },
   {
    "keyword": "게임",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 26,
-   "recent20": 18,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T00:59:00.000Z",
+   "articles90": 36,
+   "recent20": 22,
+   "press": 33,
+   "firstArticleAt": "2026-12-01T01:10:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "카카오그룹, 넷마블과 원화 스테이블코인 기반 게임 결제 생태계 구축",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973985"
+     "title": "넷마블 게임에 원화 스테이블코인 결제 추진…카카오그룹과 맞손",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161376?sid=105"
     },
     {
-     "title": "NHN, 총상금 18억원 규모 제7회 한게임 포커 투어 개최",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208454?sid=105"
+     "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근...",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=209866"
     },
     {
-     "title": "넷마블·카카오, 원화 스테이블코인 게임 결제 인프라 '맞손'",
-     "press": "meconomynews.com",
-     "publishedAt": "2026-12-01T01:24:00.000Z",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204333"
+     "title": "삼국지14 정식 라이선스 활용. 쿠카게임즈 '삼국지 전기판' 정식 출시",
+     "press": "game.donga.com",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "https://game.donga.com/125352/"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 국민의힘 원내대표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 70,
+   "recent20": 49,
+   "press": 30,
+   "firstArticleAt": "2026-12-01T00:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국회 정보위에서 만난 한병도-정점식 여야 원내대표",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161374?sid=100"
+    },
+    {
+     "title": "[포토]정보위 나서며 이야기 나누는 여야 원내대표",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418062?sid=100"
+    },
+    {
+     "title": "대화하는 한병도-정점식 여야 원내대표",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-01T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161373?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 흉기 난동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 28,
+   "recent20": 8,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T00:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]경찰, 오늘 세종 흉기 난동 피의자 구속영장 신청… \"회복 후 본격...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194064?sid=102"
+    },
+    {
+     "title": "경찰 \"세종시 흉기난동범, 등교시각 8시 이전에 학교 몰래 들어가 2시간...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-01T01:34:00.000Z",
+     "link": "https://www.insight.co.kr/news/584262"
+    },
+    {
+     "title": "세종시 중학교 흉기난동 수사 본격화…살인혐의 변경 후 구속영장 신청",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016473231?sid=102"
     }
    ]
   },
@@ -207,94 +208,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T00:02:00.000Z",
+   "articles90": 21,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경기도 평화경제특구 후보지 4곳으로 늘어... 김포시 합류",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328159"
+    },
+    {
+     "title": "[위클리오늘] 김포, 경기 평화경제특구 후보지 선정",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-01T01:40:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804094"
+    },
     {
      "title": "경기도, 평화경제특구 후보지에 김포 추가…도내 4곳으로",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-01T01:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002834748?sid=102"
-    },
-    {
-     "title": "경기도, 평화경제특구 후보지로 연천·파주·포천이어 김포시 추가 선정",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327000/?sc=Naver"
-    },
-    {
-     "title": "경기도, 평화경제특구 후보지 총4곳...김포시 추가",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-01T01:26:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889034"
     }
    ]
   },
   {
-   "keyword": "소방관",
+   "keyword": "전달하는 이재명 대통령",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T00:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천시의회 행안위, 소방관 모욕 발언 사과…관계 회복 나서",
-     "press": "discoverynews.kr",
-     "publishedAt": "2026-12-01T01:24:00.000Z",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108383"
-    },
-    {
-     "title": "'지숙♥' 이두희, '이진호 명예훼손 소송' 배상금 484만원 전액 소방관 ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-01T01:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410212"
-    },
-    {
-     "title": "[소방관이 주워 모은 삶의 문장들] 검댕 묻은 장갑과 고사리손의 하이파...",
-     "press": "fpn119.co.kr",
-     "publishedAt": "2026-12-01T01:02:00.000Z",
-     "link": "http://fpn119.co.kr/260281"
-    }
-   ]
-  },
-  {
-   "keyword": "봉화군",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T00:10:00.000Z",
+   "articles90": 49,
+   "recent20": 9,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최기영 봉화군수, 농업 보조사업 개편 나서…농업행정 대전환",
-     "press": "idaegu.com",
-     "publishedAt": "2026-12-01T01:16:00.000Z",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667398"
+     "title": "이 대통령 \"나눔단체가 복지 사각지대 메워…정부 책임 다할 것\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T01:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088441"
     },
     {
-     "title": "봉화군, 아동 돌봄·취약계층 주거환경 개선 나서",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-01T00:58:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368250"
+     "title": "이 대통령, 민간 나눔단체 성금 전달…\"틈새 최소화될 수 있도록 노력\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014355290?sid=100"
     },
     {
-     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-01T00:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261201500047"
+     "title": "李대통령 부부, 기부·나눔단체 초청 성금 전달…“정부 부족한 틈새 메...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002730831?sid=100"
     }
    ]
   },
@@ -303,10 +272,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T00:04:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-01T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -331,13 +300,76 @@
    ]
   },
   {
+   "keyword": "봉화군",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T00:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최기영 봉화군수, 농업 보조사업 개편 나서…농업행정 대전환",
+     "press": "idaegu.com",
+     "publishedAt": "2026-12-01T01:16:00.000Z",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667398"
+    },
+    {
+     "title": "봉화군, 아동 돌봄·취약계층 주거환경 개선 나서",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-01T00:58:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368250"
+    },
+    {
+     "title": "태강환경, 봉화군 봉성면 어르신 식사 나눔… 고향사랑 실천 이어가",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-01T00:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261201500047"
+    }
+   ]
+  },
+  {
+   "keyword": "소방관",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T01:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천시의회 행안위, 소방관 모욕 발언 사과…관계 회복 나서",
+     "press": "discoverynews.kr",
+     "publishedAt": "2026-12-01T01:24:00.000Z",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108383"
+    },
+    {
+     "title": "'지숙♥' 이두희, '이진호 명예훼손 소송' 배상금 484만원 전액 소방관 ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-01T01:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410212"
+    },
+    {
+     "title": "[소방관이 주워 모은 삶의 문장들] 검댕 묻은 장갑과 고사리손의 하이파...",
+     "press": "fpn119.co.kr",
+     "publishedAt": "2026-12-01T01:02:00.000Z",
+     "link": "http://fpn119.co.kr/260281"
+    }
+   ]
+  },
+  {
    "keyword": "일론 머스크",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T00:18:00.000Z",
    "exclusive": false,
@@ -362,46 +394,56 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719498"
     }
    ]
-  },
-  {
-   "keyword": "이재명 부부 성금 전달",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T00:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부스러기사랑나눔회에 성금 전달하는 이 대통령 부부",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355159?sid=100"
-    },
-    {
-     "title": "사랑의 열매에 성금 전달하는 이 대통령 부부",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355160?sid=100"
-    },
-    {
-     "title": "소방가족희망나눔에 성금 전달하는 이 대통령 부부",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355154?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1911,
-  "matched": 902,
-  "avgLeadMin": 764,
+  "flagged": 1908,
+  "matched": 906,
+  "avgLeadMin": 761,
   "recent": [
+   {
+    "keyword": "한국 수출 1조 달러",
+    "hitKeyword": "한국 수출 월간 최대",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 8721
+   },
+   {
+    "keyword": "김병만",
+    "hitKeyword": "김병만 재혼 고백",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 230
+   },
+   {
+    "keyword": "교도소서 수능 반입",
+    "hitKeyword": "이진우 수능 문제집 반입",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 160
+   },
+   {
+    "keyword": "채영인 40KG 감량 근황",
+    "hitKeyword": "채영인 체중 감량",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "11월 수출 역대 최대",
+    "hitKeyword": "한국 수출 월간 최대",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "11월 수출 사상 최대",
+    "hitKeyword": "한국 수출 월간 최대",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "11월 수출 최대",
+    "hitKeyword": "한국 수출 월간 최대",
+    "hitAt": "2026-12-01T10:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "차기 KB국민은행장 서기원",
     "hitKeyword": "서기원 국민은행장 후보",
@@ -419,48 +461,6 @@
     "hitKeyword": "강릉 산불 국가동원령",
     "hitAt": "2026-12-01T09:00:00+09:00",
     "leadMin": 30
-   },
-   {
-    "keyword": "나스닥 지수",
-    "hitKeyword": "나스닥 AI주 반등",
-    "hitAt": "2026-12-01T09:00:00+09:00",
-    "leadMin": 30
-   },
-   {
-    "keyword": "고등어 가격 상승",
-    "hitKeyword": "고등어 가격 급등",
-    "hitAt": "2026-12-01T08:30:00+09:00",
-    "leadMin": 2511
-   },
-   {
-    "keyword": "고등어·오징어 가격 상승",
-    "hitKeyword": "고등어 가격 급등",
-    "hitAt": "2026-12-01T08:30:00+09:00",
-    "leadMin": 2501
-   },
-   {
-    "keyword": "나스닥 1.45% 상승",
-    "hitKeyword": "나스닥 기술주 반등",
-    "hitAt": "2026-12-01T08:30:00+09:00",
-    "leadMin": 40
-   },
-   {
-    "keyword": "강릉 산불 확산",
-    "hitKeyword": "강릉 산불 국가동원령",
-    "hitAt": "2026-12-01T08:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "배당",
-    "hitKeyword": "삼성전자 배당 안내",
-    "hitAt": "2026-12-01T08:00:00+09:00",
-    "leadMin": 1536
-   },
-   {
-    "keyword": "AI주 반등에 나스닥 상승",
-    "hitKeyword": "뉴욕증시 AI주 강세",
-    "hitAt": "2026-12-01T08:00:00+09:00",
-    "leadMin": 20
    }
   ]
  }
