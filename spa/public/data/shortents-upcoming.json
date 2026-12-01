@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T08:15:27.823Z",
+ "builtAt": "2026-12-01T10:06:09.683Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,590 +8,558 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "코스피 상승, 코스닥 하락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 86,
-   "recent20": 7,
-   "press": 79,
-   "firstArticleAt": "2026-12-01T06:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 4거래일 연속 '상승'…원엔 환율 19년 만에 '최저'",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230611"
-    },
-    {
-     "title": "[증시 오늘] 코스피 1.21% 상승",
-     "press": "bigtanews.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://www.bigtanews.co.kr/article/view/big202612010022"
-    },
-    {
-     "title": "코스피, 4거래일 연속 상승 마감···5284.58",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-01T08:08:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93919"
-    }
-   ]
-  },
-  {
-   "keyword": "크래프톤 AI 신사업 투자",
+   "keyword": "김정은 국빈 방중",
    "sources": [
     "daum"
    ],
-   "articles90": 79,
-   "recent20": 20,
-   "press": 78,
-   "firstArticleAt": "2026-12-01T06:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "크래프톤, AI 신사업 확장 위해 5270억원 투자...AIDC 자회사 설립",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026120117100463740a47484cf8_23"
-    },
-    {
-     "title": "크래프톤, AI 사업 확장에 5천270억원 투자…데이터센터 자회사 설립",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134466"
-    },
-    {
-     "title": "크래프톤, AI에 5270억원 추가 베팅…자체 데이터센터도 구축",
-     "press": "thelec.kr",
-     "publishedAt": "2026-12-01T08:08:00.000Z",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66148"
-    }
-   ]
-  },
-  {
-   "keyword": "다올투자증권",
-   "sources": [
-    "google"
-   ],
-   "articles90": 67,
-   "recent20": 14,
-   "press": 61,
-   "firstArticleAt": "2026-12-01T06:54:00.000Z",
+   "articles90": 82,
+   "recent20": 16,
+   "press": 47,
+   "firstArticleAt": "2026-12-01T08:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "유진투자증권, 다올투자증권 품는다…지분 50% 3002억에 인수",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196693"
+     "title": "베이징 찾은 김정은, 시진핑과 회담…44년 만에 국빈 방중",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-01T10:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134674?sid=100"
     },
     {
-     "title": "유진투자증권, 다올투자증권 3000억원 규모…합병 추진",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87392"
+     "title": "첫 국빈 방중 나선 김정은…\"정상회담 돌입\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931810?sid=104"
     },
     {
-     "title": "유진투자증권, 3002억원 다올투자증권 인수..합병 추진",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123149"
+     "title": "아버지도 못 받은 예우…김정은, 첫 국빈 방중 일정 시작",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-01T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274637?sid=104"
     }
    ]
   },
   {
-   "keyword": "김정은 베이징 도착",
+   "keyword": "북중 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 31,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T08:38:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "첫 국빈 방중 나선 김정은…\"정상회담 돌입\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000931810?sid=104"
+    },
+    {
+     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T09:56:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141611"
+    },
+    {
+     "title": "[속보]시진핑, 김정은 환영식 후 정상회담 돌입 -CCTV",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-01T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002836886?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "서정민 법무부 차관 임명",
    "sources": [
     "signal.bz",
     "nate",
     "daum"
    ],
-   "articles90": 69,
-   "recent20": 13,
-   "press": 51,
-   "firstArticleAt": "2026-12-01T06:47:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]김정은, 베이징 도착…'첫 中국빈방문' 일정 돌입",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-01T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122639?sid=104"
-    },
-    {
-     "title": "몸값 극대화하는 김정은식 외교를 바라보는 착잡한 심정 [사설]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771725?sid=110"
-    },
-    {
-     "title": "[르포]\"김정은 위원장 왔습니까\" 묻자 말없이 웃었다…베이징 北대사관...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449137?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "금융위 AI 지원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 47,
-   "recent20": 6,
-   "press": 44,
-   "firstArticleAt": "2026-12-01T07:00:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-01T08:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이억원 금융위원장 \"내년 AI 산업에 10조원 이상 지원\"…금융 규제도 전...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155395"
+     "title": "대구 출신 서정민 서울동부공소청장, 법무부 차관 발탁",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-01T10:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043442?sid=100"
     },
     {
-     "title": "계좌이체부터 보험 가입까지…금융위, AI 에이전트 실증 추진",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-01T08:06:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304361"
+     "title": "신임 법무부 차관에 서정민 서울동부지방공소청장",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-01T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000968919?sid=100"
     },
     {
-     "title": "금융위, AI 산업에 매년 10兆 이상 지원…금융권 망분리 규제도 완화",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-01T07:58:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196684"
+     "title": "신임 법무부 차관에 서정민 동부지방공소청장",
+     "press": "kado.net",
+     "publishedAt": "2026-12-01T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214518?sid=100"
     }
    ]
   },
   {
-   "keyword": "11월 판매 변화",
+   "keyword": "기소",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 43,
-   "recent20": 12,
-   "press": 42,
-   "firstArticleAt": "2026-12-01T06:48:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-01T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 11월 33만1494대 판매...전년比 5.9% 감소",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273922"
+     "title": "수난시대 충북 전현직 도지사 잇단 기소…현직·전직 모두 법정에 선다",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-01T10:03:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324215"
     },
     {
-     "title": "완성차 5사, 11월 66.6만대 판매…기아만 내수 성장",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-01T08:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889202"
+     "title": "주낙영 경주시장 '공직선거법 위반 혐의' 로 기소돼…내년 2월 첫 재판",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-01T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043439?sid=102"
     },
     {
-     "title": "또 엇갈린 11월 車판매…현대차 5.9% 줄고 기아 6% 늘고",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449141?sid=101"
+     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002440801?sid=102"
     }
    ]
   },
   {
-   "keyword": "희망 2027 캠페인 출범식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 52,
-   "recent20": 11,
-   "press": 36,
-   "firstArticleAt": "2026-12-01T07:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 사랑의열매 '희망2027 나눔캠페인' 출범… 공항공사 18억·형지 10억...",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042796"
-    },
-    {
-     "title": "충남도 희망·나눔으로 '사랑의 온도탑' 밝힌다.",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114868"
-    },
-    {
-     "title": "추미애 지사, 연말 나눔캠페인 잇달아 참석…소방 인건비 국비 지원 법...",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-01T08:08:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769526"
-    }
-   ]
-  },
-  {
-   "keyword": "하이업",
+   "keyword": "판사들 탄핵 반대",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 11,
-   "press": 34,
-   "firstArticleAt": "2026-12-01T07:24:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "SM, 스테이씨 소속 하이업 인수… 멀티 레이블 전략 강화",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000968886"
-    },
-    {
-     "title": "SM, 라도 이끄는 하이업엔터 인수…지분 74.6% 확보",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-01T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762526"
-    },
-    {
-     "title": "SM, 스테이씨 속한 하이업엔터 인수…“레이블 체제 수립 ”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486263?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "석유 최고가격제 2분기",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
+   "articles90": 17,
    "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-01T06:46:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-01T08:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771724?sid=110"
+     "title": "조희대 탄핵 추진 ‘강행’… 두 쪽 난 정치권",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-01T10:00:00.000Z",
+     "link": "https://www.kyeongin.com/article/1775762"
     },
     {
-     "title": "석유 최고가격제 손실보전 1.6조원… 업계 추산은 3.6조원",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T08:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453782"
+     "title": "조희대 연수원 동기 82명 뭉쳤다…\"탄핵은 판결에 대한 정치적 보복\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-01T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612664?sid=102"
     },
     {
-     "title": "석유 손실보전액 두고 '진통'…\"재량적 정책지원\" vs \"회계 원가 반영해...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102410"
+     "title": "TV조선 앵커 \"법관, 탄핵 사법부 위협 받아들여\" 김어준 \"공정성 우려 못...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139052?sid=100"
     }
    ]
   },
   {
-   "keyword": "렉스턴 phev",
+   "keyword": "강릉 산불",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 13,
+   "articles90": 16,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-01T06:48:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-01T08:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KGM, 11월 판매 24.1% 감소…'렉스턴 PHEV'로 반등 준비",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T08:10:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090154"
+     "title": "강릉 산불 피해 현황 점검하는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321074?sid=100"
     },
     {
-     "title": "순수 전기 141km·총 1191km 달린다…KGM, '렉스턴 PHEV' 외관·스펙 공개",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-01T08:08:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730187"
+     "title": "친한계 성토장 된 野의총 …장동혁 '강릉행'에 결론없이 마무리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321072?sid=100"
     },
     {
-     "title": "[포토] KGM, ‘렉스턴 PHEV’ 디자인 공개…전기로 최대 141km 주행",
-     "press": "cnet.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://www.cnet.co.kr/view/?no=20261201164407"
+     "title": "여야 정치권, 강릉 산불에 “주민 일상 회복 위해 총력 지원”",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001234808?sid=100"
     }
    ]
   },
   {
-   "keyword": "적금",
+   "keyword": "중국 무비자 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T08:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북중 정상회담 앞 외교부 차관보-중국대사 면담...\"전략적 소통 지속\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-01T09:56:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1141611"
+    },
+    {
+     "title": "외교차관보, 주한중국대사 면담…\"한반도 문제 전략 소통 이어가야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449196?sid=100"
+    },
+    {
+     "title": "\"중국 출장·여행 편해지네\"…무비자 30일 체류 2028년까지 연장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360662?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "경주 산불 주불 진화 완료",
    "sources": [
     "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T06:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우리은행, 고객 맞춤형 우대금리 적용 '우리 FIT 적금' 출시…최고 연 8...",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-01T08:04:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431036"
-    },
-    {
-     "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-01T07:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088398"
-    },
-    {
-     "title": "우리금융·우리은행, 다문화-소외계층 아동에 공부방 지원·주요 예적금...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-01T07:36:00.000Z",
-     "link": "http://www.wsobi.com/news/articleView.html?idxno=322960"
-    }
-   ]
-  },
-  {
-   "keyword": "외교부 북중정상회담 소통",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T06:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'최고 대우' 받고 방중한 김정은...외교부 \"中과 긴밀히 소통\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T08:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655440"
-    },
-    {
-     "title": "외교부 \"김정은 방중 관련 중국과 긴밀하게 소통 중\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-01T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194145?sid=100"
-    },
-    {
-     "title": "외교부 \"한중 간 북중회담 결과 공유할 것…모든 가능성 대비\"",
-     "press": "konas.net",
-     "publishedAt": "2026-12-01T07:46:00.000Z",
-     "link": "https://www.konas.net/article/article.asp?idx=64829"
-    }
-   ]
-  },
-  {
-   "keyword": "롯데월드 크리스마스 퍼레이드",
-   "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-01T06:49:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-01T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쿠키런과 함께 맞는 크리스마스 [한강로 사진관]",
-     "press": "segye.com",
-     "publishedAt": "2026-12-01T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179577?sid=101"
+     "title": "경주 강동면 산불 4시간여 만에 주불 진화…야간 잔불 정리 중",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-01T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468511?sid=102"
     },
     {
-     "title": "롯데월드, 쿠키런과 함께하는 달콤한 크리스마스 [청계천 옆 사진관]",
-     "press": "donga.com",
-     "publishedAt": "2026-12-01T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766589?sid=102"
+     "title": "경주 강동면산불 포항시로 넘어올라…국가유산 달전재사 대비",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321075?sid=102"
     },
     {
-     "title": "[포토] 산타클로스-쿠키들과 '해피 크리스마스' 즐겨요 [롯데월드X쿠키...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-01T07:36:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150320.html"
+     "title": "경주 강동면 산불 4시간 5분 만에 진화 완료",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-01T09:26:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=562937"
     }
    ]
   },
   {
-   "keyword": "저스트 메이크업2 이효리 모델 출연",
+   "keyword": "오세훈 불송치 결정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T06:46:00.000Z",
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-01T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이효리가 모델로…‘저스트 메이크업2’ “음소거로 봐도 재밌을 것” ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T07:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152714"
+     "title": "경찰, '한강버스 허위사실 공표 의혹' 오세훈 불송치",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407293?sid=102"
     },
     {
-     "title": "[현장] \"메이크업 몰라도 빠져든다\"...판 커진 '저스트 메이크업2'",
-     "press": "startuptoday.co.kr",
-     "publishedAt": "2026-12-01T07:22:00.000Z",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820636"
+     "title": "경찰 ‘한강버스 허위사실 공표 의혹’ 오세훈 서울시장 불송치",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T09:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655482"
     },
     {
-     "title": "'저스트 메이크업2', 5MC·다양성으로 확장한 K-뷰티 서바이벌(종합)",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T07:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557355"
+     "title": "경찰, '한강버스 의혹 선거법 위반' 오세훈 불송치…\"증거불충분\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T09:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321008?sid=102"
     }
    ]
   },
   {
-   "keyword": "이재명 대구경북발전 시민간담회",
+   "keyword": "SM, 스테이씨 소속 하이업 인수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T08:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SM, 하이업엔터 지분 74.6% 100억원에 인수…멀티 레이블 강화",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449190?sid=101"
+    },
+    {
+     "title": "SM, 프로듀서 '라도' 소속 하이업엔터테인먼트 인수",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-01T09:28:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603638"
+    },
+    {
+     "title": "하이업엔터 인수한 SM…소속 연예인 누구?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-01T08:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16290780"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 정점식 원내대표",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T06:46:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"균형 발전, 지역 성장 중요\"...대구서 시민 간담회 주재",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-01T07:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395227?sid=100"
+     "title": "[이슈] '반도체 초과세수' 놓고…김민석 '국민배당' 제안에 정점식 '미래...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-01T10:01:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749744"
     },
     {
-     "title": "대구 찾은 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320696?sid=100"
+     "title": "정점식 “미래대응기금 전액 삭감해야”...예산안 합의 처리 원칙 강조",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-01T09:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73847"
     },
     {
-     "title": "질문 받는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-01T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009320697?sid=100"
+     "title": "정점식 \"미래대응기금 전면 삭감해야\"…예산안 합의 처리 원칙 강조",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-01T08:54:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261201500583"
     }
    ]
   },
   {
-   "keyword": "한화시스템",
+   "keyword": "교육감 간담회 한성숙 총리",
    "sources": [
-    "google"
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓총리, 교육감 간담회서 \"학교구성원 안전 지킬 방안 생각해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016474820?sid=100"
+    },
+    {
+     "title": "한 총리 \"내신에도 우려 있어…AI 대전환, 양질의 교육 고민 필요한 시...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357122?sid=100"
+    },
+    {
+     "title": "교육감 간담회 주재하는 한성숙 국무총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-01T08:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261201001243"
+    }
+   ]
+  },
+  {
+   "keyword": "김종철, 마약수사대장 회의 주재",
+   "sources": [
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T06:58:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한화시스템, 국방 AI 사업 수주…한국군 'AI 지휘통제' 시대 연다",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599108263522"
+     "title": "마약과의 전쟁 시작됐다…김종철 경찰청장, 전국 마약수사대장 회의 소...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731178?sid=102"
     },
     {
-     "title": "한화시스템, 한국군 지휘통제체계 지능화 이끈다…242억 국방 AI 사업 수...",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-01T07:26:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612011620414775fa6b69a559_18"
+     "title": "전국 마약수사대장 회의 주재하는 김종철 경찰청장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357111?sid=102"
     },
     {
-     "title": "한화시스템, 국방 AI 사업 수주…차세대 군 지휘통제체계에 적용",
-     "press": "todayeconomic.com",
-     "publishedAt": "2026-12-01T07:06:00.000Z",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33063"
+     "title": "김종철 경찰청장, 마약수사대장 회의 주재",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357078?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 판매 전년比 변화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9%↓",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T08:42:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196698"
+    },
+    {
+     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9% 감소",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-01T08:40:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448008"
+    },
+    {
+     "title": "현대차, 11월 세계 시장서 33만1,494대 판매…전년比 5.9% 감소",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-01T08:38:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632350"
+    }
+   ]
+  },
+  {
+   "keyword": "네이버 멤버십",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T08:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네이버, 멤버십 개편…'스무살클럽' 신설",
+     "press": "kfenews.co.kr",
+     "publishedAt": "2026-12-01T09:44:00.000Z",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669122"
+    },
+    {
+     "title": "이름 바꾼 '네이버 멤버십', 20~24세 1년 무료 혜택",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-01T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360618?sid=105"
+    },
+    {
+     "title": "6년 만에 확 달라지는 ‘네이버 멤버십’…플러스 떼더니 이것 붙였다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-01T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005771834?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1879,
-  "matched": 864,
-  "avgLeadMin": 745,
+  "flagged": 1896,
+  "matched": 869,
+  "avgLeadMin": 730,
   "recent": [
    {
-    "keyword": "검사",
-    "hitKeyword": "혈액검사 금식 연구",
-    "hitAt": "2026-12-01T17:00:00+09:00",
-    "leadMin": 2045
+    "keyword": "서울시 자치구 이양 법안",
+    "hitKeyword": "송승환 서울시 문화상 수상",
+    "hitAt": "2026-12-01T19:00:00+09:00",
+    "leadMin": 8861
    },
    {
-    "keyword": "김도영 올해의 선수",
-    "hitKeyword": "김도영 리얼글러브 3관왕",
-    "hitAt": "2026-12-01T17:00:00+09:00",
-    "leadMin": 207
+    "keyword": "서울시 중등교사 임용시험",
+    "hitKeyword": "송승환 서울시 문화상 수상",
+    "hitAt": "2026-12-01T19:00:00+09:00",
+    "leadMin": 4879
    },
    {
-    "keyword": "김도영 올해의 선수상",
-    "hitKeyword": "김도영 리얼글러브 3관왕",
-    "hitAt": "2026-12-01T17:00:00+09:00",
-    "leadMin": 187
+    "keyword": "서울시 출산가구 주거비 지원",
+    "hitKeyword": "송승환 서울시 문화상 수상",
+    "hitAt": "2026-12-01T19:00:00+09:00",
+    "leadMin": 3322
    },
    {
-    "keyword": "김도영 올해의 선수 3관왕",
-    "hitKeyword": "김도영 리얼글러브 3관왕",
-    "hitAt": "2026-12-01T17:00:00+09:00",
-    "leadMin": 176
+    "keyword": "HD하이드로젠 국민성장펀드 4000억 투자",
+    "hitKeyword": "국민성장펀드 AI 지원",
+    "hitAt": "2026-12-01T19:00:00+09:00",
+    "leadMin": 1644
    },
    {
-    "keyword": "김도영, 올해의 선수!",
-    "hitKeyword": "김도영 리얼글러브 3관왕",
-    "hitAt": "2026-12-01T17:00:00+09:00",
-    "leadMin": 156
-   },
-   {
-    "keyword": "김정은 핵보유국 인정 요구",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-01T16:30:00+09:00",
-    "leadMin": 228
-   },
-   {
-    "keyword": "김정은 방중",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-01T16:30:00+09:00",
-    "leadMin": 136
-   },
-   {
-    "keyword": "jyp 엔터테인먼트 주가",
-    "hitKeyword": "JYP 주가 하락 심경",
-    "hitAt": "2026-12-01T16:30:00+09:00",
-    "leadMin": 126
+    "keyword": "금융위 AI 지원",
+    "hitKeyword": "국민성장펀드 AI 지원",
+    "hitAt": "2026-12-01T19:00:00+09:00",
+    "leadMin": 145
    },
    {
     "keyword": "김정은 베이징 도착",
     "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-01T16:30:00+09:00",
-    "leadMin": 116
+    "hitAt": "2026-12-01T18:30:00+09:00",
+    "leadMin": 24
    },
    {
-    "keyword": "김보규 별세 45세",
-    "hitKeyword": "김보규 지병 별세",
-    "hitAt": "2026-12-01T15:30:00+09:00",
-    "leadMin": 86
+    "keyword": "코스피 4거래일째 상승",
+    "hitKeyword": "코스피 나흘 연속 상승",
+    "hitAt": "2026-12-01T18:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "김정은, 베이징 도착",
+    "hitKeyword": "김정은 중국 국빈 방문",
+    "hitAt": "2026-12-01T18:30:00+09:00",
+    "leadMin": 14
+   },
+   {
+    "keyword": "투자",
+    "hitKeyword": "유진투자증권 다올 인수 결정",
+    "hitAt": "2026-12-01T18:00:00+09:00",
+    "leadMin": 680
+   },
+   {
+    "keyword": "저스트 메이크업2 참가자들",
+    "hitKeyword": "저스트 메이크업2",
+    "hitAt": "2026-12-01T18:00:00+09:00",
+    "leadMin": 176
    }
   ]
  }
