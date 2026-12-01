@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T07:55:20.518Z",
+ "builtAt": "2026-12-01T08:05:24.396Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "코스피 상승, 코스닥 하락",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 85,
-   "recent20": 13,
-   "press": 74,
+   "articles90": 88,
+   "recent20": 9,
+   "press": 78,
    "firstArticleAt": "2026-12-01T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 외국인 3거래일 연속 순매수에 5280선 안착…반도체 수출 호조",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294069"
+     "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731144?sid=101"
     },
     {
-     "title": "[KDF 시황] 등락 거듭하다 5000선 회복한 11월 코스피…AI 투자 불확실성...",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191672"
+     "title": "오늘도 1조 순매수한 외국인···코스피 5280선 마감",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644516"
     },
     {
-     "title": "[마감 시황] 코스피, 외국인 '사자' 행렬 속 5,280선 안착…환율은 1,320...",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282621"
-    }
-   ]
-  },
-  {
-   "keyword": "희망 2027 나눔캠페인 기탁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 63,
-   "recent20": 18,
-   "press": 49,
-   "firstArticleAt": "2026-12-01T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "계룡건설, '희망 2027 나눔캠페인'에 이웃돕기 성금 2억 원 기탁",
-     "press": "newsmap.co.kr",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6096"
-    },
-    {
-     "title": "계룡건설, 올해도 희망나눔캠페인 참여…2억 전달",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141580"
-    },
-    {
-     "title": "청송군, ‘희망2027나눔캠페인’ 출발…2억 2000만 원 모금 나서",
-     "press": "tk.newdaily.co.kr",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/01/2026120150328.html"
+     "title": "[마감시황] 외국인 강한 매수세 속 코스피·코스닥 엇갈린 흐름",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-01T08:00:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204376"
     }
    ]
   },
@@ -79,30 +47,64 @@
    "sources": [
     "google"
    ],
-   "articles90": 55,
-   "recent20": 19,
-   "press": 48,
+   "articles90": 64,
+   "recent20": 15,
+   "press": 57,
    "firstArticleAt": "2026-12-01T06:36:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "유진투자증권, 다올투자증권 지분 50% 인수 계약 체결",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730189"
+     "title": "다올투자증권 품는 유진투자증권…중소형 증권사 판도 흔든다",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-01T08:04:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120116341594831"
     },
     {
-     "title": "유진투자증권, 다올투자증권 인수 추진…합병으로 외형 확대",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090121"
+     "title": "유진투자증권, 3002억원에 다올투자증권 지분 50% 인수 계약 체결…2년 ...",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-01T08:04:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168308"
     },
     {
-     "title": "유진투자증권, 다올투자증권 지분 50% 3002억원에 인수…2년 내 합병 추...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-01T07:48:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88722"
+     "title": "유진투자증권, 'IB 강자' 다올투자증권 인수...자기자본 2조 도약",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-01T08:04:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147763"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 베이징 도착",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "daum"
+   ],
+   "articles90": 68,
+   "recent20": 10,
+   "press": 48,
+   "firstArticleAt": "2026-12-01T06:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[김정은 방중] 中, 북미 정상회담 주선 가능성에 즉답 피해…\"한반도 평...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261201163950798"
+    },
+    {
+     "title": "'최고 대우' 받고 방중한 김정은...외교부 \"中과 긴밀히 소통\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655440"
+    },
+    {
+     "title": "김정은 베이징 도착…44년 만의 국빈 방문",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407259?sid=104"
     }
    ]
   },
@@ -111,45 +113,147 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 10,
-   "press": 37,
+   "articles90": 45,
+   "recent20": 9,
+   "press": 42,
    "firstArticleAt": "2026-12-01T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'금융권 망분리' 규제 풀린다…10조원 들여 AI산업 육성",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T07:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215861?sid=101"
+     "title": "금융위, AI 산업에 매년 10兆 이상 지원…금융권 망분리 규제도 완화",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-01T07:58:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196684"
     },
     {
-     "title": "금융위, AI산업에 매년 10조원 이상 지원",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474570?sid=101"
+     "title": "은행권 AI 활용 문턱 낮춘다…망분리 규제 해제 추진",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-01T07:56:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612011617189005cd0bfacc1c_1"
     },
     {
-     "title": "금융위, AI산업 인프라에 매년 10조 원 이상 지원",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545589"
+     "title": "금융위, AI 산업 육성에 매년 '10조' 이상 지원",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-01T07:56:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248124"
     }
    ]
   },
   {
-   "keyword": "석유 최고가격제 확정",
+   "keyword": "11월 판매 변화",
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T06:26:00.000Z",
+   "articles90": 36,
+   "recent20": 11,
+   "press": 36,
+   "firstArticleAt": "2026-12-01T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차, 11월 국내외 판매 동반 감소...글로벌 판매 5.9% 줄어",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889108"
+    },
+    {
+     "title": "현대차, 11월 글로벌 판매 33만1494대…전년比 5.9% 감소",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242386"
+    },
+    {
+     "title": "현대차 11월 글로벌 판매 5.9%↓",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612010025"
+    }
+   ]
+  },
+  {
+   "keyword": "희망 2027 캠페인 출범식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 49,
+   "recent20": 15,
+   "press": 32,
+   "firstArticleAt": "2026-12-01T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[위클리오늘] 울릉군, '희망2027 나눔캠페인' 출범식 개최 등",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-01T08:04:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804170"
+    },
+    {
+     "title": "경기도 '희망·나눔캠페인' 시작…327억원 모금 목표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014356904?sid=102"
+    },
+    {
+     "title": "[함께가자 우리ESG] 계룡건설, 희망 나눔 캠페인에 2억 전달",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141460"
+    }
+   ]
+  },
+  {
+   "keyword": "하이업",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 27,
+   "recent20": 8,
+   "press": 27,
+   "firstArticleAt": "2026-12-01T07:24:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스테이씨·언차일드 소속사 하이업 엔터, SM 레이블 합류 발표",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-01T08:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003814959"
+    },
+    {
+     "title": "SM, 스테이씨 소속사 하이업엔터 인수…멀티 레이블 전략 확대",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-01T07:58:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796110644531842007"
+    },
+    {
+     "title": "SM, 라도가 이끄는 하이업 인수…스테이씨·언차일드 품는다 [공식]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-01T07:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544510"
+    }
+   ]
+  },
+  {
+   "keyword": "석유 최고가격제 2분기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-01T06:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "석유 최고가격제 손실보전 1.6조원… 업계 추산은 3.6조원",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-01T08:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453782"
+    },
     {
      "title": "석유 손실보전액 두고 '진통'…\"재량적 정책지원\" vs \"회계 원가 반영해...",
      "press": "newsian.co.kr",
@@ -161,108 +265,71 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-01T07:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000194142?sid=101"
-    },
-    {
-     "title": "석유 최고가격제 2분기 손실보전액 1조674억 확정…정유사 수용할지는 ...",
-     "press": "fieldnews.kr",
-     "publishedAt": "2026-12-01T07:52:00.000Z",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33577"
     }
    ]
   },
   {
-   "keyword": "대통령 대구경북발전 시민간담회",
+   "keyword": "적금",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 48,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-01T06:27:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T06:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"TK, 국가 경부축 핵심 간선망…교통SOC 살려야\"",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155389"
+     "title": "우리은행, 고객 맞춤형 우대금리 적용 '우리 FIT 적금' 출시…최고 연 8...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-01T08:04:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431036"
     },
     {
-     "title": "李대통령, 대구 찾아 \"서울 두평이면 여기 집 한채 사\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-01T07:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240073"
+     "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-01T07:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088398"
     },
     {
-     "title": "대구 찾은 이 대통령 “TK에 교통 SOC 확충…수도권 ‘몰빵’ 유효 하지...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-01T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834837?sid=100"
+     "title": "우리금융·우리은행, 다문화-소외계층 아동에 공부방 지원·주요 예적금...",
+     "press": "wsobi.com",
+     "publishedAt": "2026-12-01T07:36:00.000Z",
+     "link": "http://www.wsobi.com/news/articleView.html?idxno=322960"
     }
    ]
   },
   {
-   "keyword": "한화생명 개인정보 유출",
+   "keyword": "외교부 북중정상회담 소통",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T06:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016474568?sid=101"
-    },
-    {
-     "title": "한화생명도 해킹 피해…288명 개인정보 유출",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-01T07:50:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114228"
-    },
-    {
-     "title": "한화생명, 고객·설계사 288명 개인정보 유출",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-01T07:48:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261201516348?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "저스트 메이크업2 PD",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
+   "articles90": 9,
    "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-01T06:30:00.000Z",
-   "exclusive": true,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T06:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'저스트 메이크업2', 이효리 단독 MC→5MC 체제⋯승부수 통할까 [종합]",
+     "title": "'최고 대우' 받고 방중한 김정은...외교부 \"中과 긴밀히 소통\"",
      "press": "etoday.co.kr",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655287"
+     "publishedAt": "2026-12-01T08:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655440"
     },
     {
-     "title": "이효리가 모델로…‘저스트 메이크업2’ “음소거로 봐도 재밌을 것” ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T07:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152714"
+     "title": "외교부 \"김정은 방중 관련 중국과 긴밀하게 소통 중\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-01T07:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194145?sid=100"
     },
     {
-     "title": "‘저스트 메이크업2’ 굽굽 장인, 윈터 화장해 주다 한 무대에…“감회...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-01T07:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152710"
+     "title": "외교부 \"한중 간 북중회담 결과 공유할 것…모든 가능성 대비\"",
+     "press": "konas.net",
+     "publishedAt": "2026-12-01T07:46:00.000Z",
+     "link": "https://www.konas.net/article/article.asp?idx=64829"
     }
    ]
   },
@@ -272,7 +339,7 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-01T06:49:00.000Z",
    "exclusive": false,
@@ -299,44 +366,107 @@
    ]
   },
   {
-   "keyword": "김병준 별세",
+   "keyword": "저스트 메이크업2 이효리 모델 출연",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T06:26:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T06:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국당 비대위원장 지낸 김병준 전 강원대 행정학과 교수 별세",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-01T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001234763?sid=100"
+     "title": "이효리가 모델로…‘저스트 메이크업2’ “음소거로 봐도 재밌을 것” ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-01T07:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152714"
     },
     {
-     "title": "류진 한경협 회장, 故 김병준 전 회장 추모…\"경제계 혁신과 재도약의 ...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-01T07:46:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065598499655246"
+     "title": "[현장] \"메이크업 몰라도 빠져든다\"...판 커진 '저스트 메이크업2'",
+     "press": "startuptoday.co.kr",
+     "publishedAt": "2026-12-01T07:22:00.000Z",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820636"
     },
     {
-     "title": "친노 핵심에서 보수 비대위원장까지… 김병준 전 회장 별세",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-01T06:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453767"
+     "title": "'저스트 메이크업2', 5MC·다양성으로 확장한 K-뷰티 서바이벌(종합)",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T07:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557355"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대구경북발전 시민간담회",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T06:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"균형 발전, 지역 성장 중요\"...대구서 시민 간담회 주재",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-01T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395227?sid=100"
+    },
+    {
+     "title": "질문 받는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009320697?sid=100"
+    },
+    {
+     "title": "대구 찾은 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-01T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009320696?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1872,
-  "matched": 861,
-  "avgLeadMin": 744,
+  "flagged": 1880,
+  "matched": 866,
+  "avgLeadMin": 743,
   "recent": [
+   {
+    "keyword": "검사",
+    "hitKeyword": "혈액검사 금식 연구",
+    "hitAt": "2026-12-01T17:00:00+09:00",
+    "leadMin": 2045
+   },
+   {
+    "keyword": "김도영 올해의 선수",
+    "hitKeyword": "김도영 리얼글러브 3관왕",
+    "hitAt": "2026-12-01T17:00:00+09:00",
+    "leadMin": 207
+   },
+   {
+    "keyword": "김도영 올해의 선수상",
+    "hitKeyword": "김도영 리얼글러브 3관왕",
+    "hitAt": "2026-12-01T17:00:00+09:00",
+    "leadMin": 187
+   },
+   {
+    "keyword": "김도영 올해의 선수 3관왕",
+    "hitKeyword": "김도영 리얼글러브 3관왕",
+    "hitAt": "2026-12-01T17:00:00+09:00",
+    "leadMin": 176
+   },
+   {
+    "keyword": "김도영, 올해의 선수!",
+    "hitKeyword": "김도영 리얼글러브 3관왕",
+    "hitAt": "2026-12-01T17:00:00+09:00",
+    "leadMin": 156
+   },
    {
     "keyword": "김정은 핵보유국 인정 요구",
     "hitKeyword": "김정은 중국 국빈 방문",
@@ -366,36 +496,6 @@
     "hitKeyword": "김보규 지병 별세",
     "hitAt": "2026-12-01T15:30:00+09:00",
     "leadMin": 86
-   },
-   {
-    "keyword": "김보규, 45세 사망",
-    "hitKeyword": "김보규 지병 별세",
-    "hitAt": "2026-12-01T15:30:00+09:00",
-    "leadMin": 66
-   },
-   {
-    "keyword": "김보규 별세",
-    "hitKeyword": "김보규 지병 별세",
-    "hitAt": "2026-12-01T15:30:00+09:00",
-    "leadMin": 56
-   },
-   {
-    "keyword": "김보규 45세 사망",
-    "hitKeyword": "김보규 지병 별세",
-    "hitAt": "2026-12-01T15:30:00+09:00",
-    "leadMin": 46
-   },
-   {
-    "keyword": "유준상 탄원서 사과",
-    "hitKeyword": "유준상 탄원서 논란",
-    "hitAt": "2026-12-01T15:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "NC 토다와 재계약",
-    "hitKeyword": "NC 토다 재계약",
-    "hitAt": "2026-12-01T15:00:00+09:00",
-    "leadMin": 77
    }
   ]
  }
