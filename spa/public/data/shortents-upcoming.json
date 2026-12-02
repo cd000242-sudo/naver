@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T03:15:43.211Z",
+ "builtAt": "2026-12-02T03:25:46.209Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,30 +17,30 @@
     "nate",
     "daum"
    ],
-   "articles90": 88,
-   "recent20": 15,
+   "articles90": 89,
+   "recent20": 7,
    "press": 60,
-   "firstArticleAt": "2026-12-02T02:00:00.000Z",
+   "firstArticleAt": "2026-12-02T02:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[T나는 투자철학] '절대 돈을 잃지 마라'…버핏, 85년 투자 시종 '가치투...",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106812"
+     "title": "15만원→214조원…숫자로 본 '14억배' 버핏 투자법칙",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449562?sid=104"
     },
     {
-     "title": "'버핏과 점심' 중국인 총 4명…\"더는 개별종목 얘기 안해\" 선언까지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322357?sid=104"
+     "title": "211조원 부자가 꼽은 '공짜 투자'…버핏이 강조한 '친절의 가치'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-02T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274708?sid=101"
     },
     {
-     "title": "100년 고택 살면서 전용기는 포기 못한 버핏…그만의 소비 철학 [워런 버...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360924?sid=104"
+     "title": "퇴진·기부·승계…하나씩 내려놓은 버핏의 1년7개월",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476197?sid=101"
     }
    ]
   },
@@ -50,30 +50,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 53,
-   "recent20": 5,
-   "press": 50,
+   "articles90": 55,
+   "recent20": 4,
+   "press": 51,
    "firstArticleAt": "2026-12-02T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "상장사·PEF 임원 얽힌 M&A 정보 카르텔…200억 부당이득 혐의",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-02T03:06:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261202500150"
+     "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476199?sid=101"
     },
     {
-     "title": "코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T03:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447654"
+     "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407493?sid=101"
     },
     {
-     "title": "미공개 M&A정보 이용 200억원대 부당이득…“알 만한 코스닥 상장사”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-02T03:02:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202023047659"
+     "title": "미공개 M&A 정보로 200억대 부당이득…1명이 100억 넘게 챙겨(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322359?sid=101"
     }
    ]
   },
@@ -81,16 +81,21 @@
    "keyword": "여야 예산안 합의",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 57,
+   "articles90": 52,
    "recent20": 8,
-   "press": 45,
-   "firstArticleAt": "2026-12-02T01:46:00.000Z",
+   "press": 42,
+   "firstArticleAt": "2026-12-02T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여야 내년도 예산 합의, 인천·경기 국비 확보 청신호",
+     "press": "incheonilbo.com",
+     "publishedAt": "2026-12-02T03:20:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338364"
+    },
     {
      "title": "與野, 2027년도 예산안 825조원 합의…정부안보다 4조1천억원 순증",
      "press": "ppss.kr",
@@ -102,44 +107,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-02T03:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837101?sid=100"
-    },
-    {
-     "title": "여야, 역대 최대 규모 내년도 예산안 '825조 원' 합의…오늘 저녁 처리",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407490?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "비즈니스 얼라이언스 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 44,
-   "recent20": 9,
-   "press": 40,
-   "firstArticleAt": "2026-12-02T01:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대한항공, 한미 항공우주 공급망 강화 공로 인정… 암참 어워즈 수상",
-     "press": "the-biz.co.kr",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732606"
-    },
-    {
-     "title": "현대차그룹, 암참 '2026 한·미 비즈니스 얼라이언스 어워드' 수상",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-02T03:12:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329480"
-    },
-    {
-     "title": "[대기업 Pick] 대한항공·현대차그룹, '비즈니스 얼라이언스 어워즈' 수...",
-     "press": "lcnews.co.kr",
-     "publishedAt": "2026-12-02T03:10:00.000Z",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212425"
     }
    ]
   },
@@ -148,18 +115,18 @@
    "sources": [
     "google"
    ],
-   "articles90": 45,
-   "recent20": 4,
-   "press": 40,
-   "firstArticleAt": "2026-12-02T01:48:00.000Z",
+   "articles90": 43,
+   "recent20": 5,
+   "press": 39,
+   "firstArticleAt": "2026-12-02T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임병택 시흥시장, 일자리 10만 개 창출 목표…철도망 확충에 200억원 편...",
-     "press": "fieldnews.kr",
-     "publishedAt": "2026-12-02T03:08:00.000Z",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33600"
+     "title": "당정 \"5차 철도망 계획 103조6000억원 규모로…이전보다 2.4배 확대\"",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-02T03:18:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294093"
     },
     {
      "title": "당정 \"5차 철도망 계획에 104조원 투입…비수도권 60% 반영\"",
@@ -168,10 +135,10 @@
      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82900"
     },
     {
-     "title": "103.6조 쏟아붓는 ‘5차 철도망’… GTX D·E·F ‘속도’",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837096?sid=101"
+     "title": "임병택 시흥시장, 일자리 10만 개 창출 목표…철도망 확충에 200억원 편...",
+     "press": "fieldnews.kr",
+     "publishedAt": "2026-12-02T03:08:00.000Z",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33600"
     }
    ]
   },
@@ -181,62 +148,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 8,
-   "press": 39,
-   "firstArticleAt": "2026-12-02T01:47:00.000Z",
+   "articles90": 45,
+   "recent20": 7,
+   "press": 36,
+   "firstArticleAt": "2026-12-02T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유시민 \"이재명은 윤석열, 민주당은 국민의힘 닮아가\" 비판",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T03:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769879"
+     "title": "이 대통령 \"재외공관, 문턱 낮춰 '주민센터'같은 역할 해야\" 당부",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395291?sid=100"
     },
     {
-     "title": "이 대통령, 재외공관 업무보고 주재…\"문화·기업활동 전초기지\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932091?sid=100"
+     "title": "李대통령 “재외공관, 한국 문화·기업 활동의 전초기지 돼야”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-02T03:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73877"
     },
     {
-     "title": "李대통령, 주이란 대사에 \"폭탄 떨어진 일은 없었죠?\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322350?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 외국인 관광객 소비액",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T02:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 외국인 관광객 1480만명 역대 최대…카드 소비 9조9922억원",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T03:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769873"
-    },
-    {
-     "title": "올 1~10월 서울 찾은 외국인 관광객 1480만명…역대 최대",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161973?sid=102"
-    },
-    {
-     "title": "올해 서울 외국인 신용카드 소비액 10조원 눈앞에…지난해 대비 50%이상...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407483?sid=102"
+     "title": "李대통령 \"재외공관을 문화·기업활동의 전초기지로 만들어야\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476198?sid=100"
     }
    ]
   },
@@ -246,93 +181,29 @@
     "daum"
    ],
    "articles90": 22,
-   "recent20": 0,
+   "recent20": 2,
    "press": 20,
-   "firstArticleAt": "2026-12-02T01:46:00.000Z",
+   "firstArticleAt": "2026-12-02T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주당, 법관 집단 반발에도 조희대 탄핵 추진",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-02T03:20:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368333"
+    },
+    {
+     "title": "민주당, 조희대 대법원장 탄핵 초읽기…탄핵 추진에 사법부 독립 논쟁 ...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-02T03:19:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324384"
+    },
     {
      "title": "野, '조희대 탄핵 저지' 총력전…장외집회·단식까지 '단일대오'",
      "press": "news1.kr",
      "publishedAt": "2026-12-02T02:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009322312?sid=100"
-    },
-    {
-     "title": "與, 조희대 탄핵안 완성·지도부 보고받기로…탄핵타이머 가동 태세",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850844?sid=100"
-    },
-    {
-     "title": "‘임성근 사례’ 담긴 260쪽 ‘조희대 탄핵안’…곧 與 원내 검토",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-02T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369359?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 최고위원",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T01:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희, 신천지 논란 끝내기 핵심 방안 제시",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T03:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769858"
-    },
-    {
-     "title": "'재산 99% 기부' 약속 남기고 영면 / 유시민, 최민희 징계 언급하며 또 ...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980813?sid=104"
-    },
-    {
-     "title": "박범계 \"최민희, 자기 중심적 확증편향…성찰이 없다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322347?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 청문회 11일 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호·강유정 장관 후보자 인사청문회 10·11일 각각 개최",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407487?sid=100"
-    },
-    {
-     "title": "문체위, 강유정 문체부 장관 후보자 인사청문회 11일 개최",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705289?sid=100"
-    },
-    {
-     "title": "행안 한준호·문체 강유정 인사청문회 10·11일 각각 개최",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932069?sid=100"
     }
    ]
   },
@@ -369,66 +240,194 @@
    ]
   },
   {
-   "keyword": "축구 감독",
+   "keyword": "강유정 청문회 11일 개최",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
+   "articles90": 12,
+   "recent20": 0,
    "press": 12,
-   "firstArticleAt": "2026-12-02T01:55:00.000Z",
+   "firstArticleAt": "2026-12-02T01:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "감독 잘라도 안 되니까 단장까지 잘랐다! 맨유, 19위 추락에 수뇌부 숙...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-02T03:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/529/0000079431"
+     "title": "한준호·강유정 장관 후보자 인사청문회 10·11일 각각 개최",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407487?sid=100"
     },
     {
-     "title": "U-17 축구, 일본에 0-3 완패…월드컵 16강행 무산",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-02T03:00:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=544259"
+     "title": "문체위, 강유정 문체부 장관 후보자 인사청문회 11일 개최",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705289?sid=100"
     },
     {
-     "title": "韓 0-3 완패했는데...\"한국과 함께 성장하고 싶다\" 日 감독 진심 고백, ...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-02T02:55:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000090792"
+     "title": "행안 한준호·문체 강유정 인사청문회 10·11일 각각 개최",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932069?sid=100"
     }
    ]
   },
   {
-   "keyword": "현대제철 한수원 기술협력",
+   "keyword": "하츠투하츠 유튜브 1위",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 0,
    "press": 12,
-   "firstArticleAt": "2026-12-02T01:46:00.000Z",
+   "firstArticleAt": "2026-12-02T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한수원·현대제철, 탄소포집·활용 협력… 저탄소 사업모델 발굴",
-     "press": "the-biz.co.kr",
+     "title": "'충주맨' 김선태도 제쳤다…올해 유튜브 구독자 증가 1위는 '거제 야호...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-02T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063524?sid=103"
+    },
+    {
+     "title": "유튜브 선정 올해 韓 최고 인기 크리에이터는 '리센느' 원이",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-02T02:56:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=180917"
+    },
+    {
+     "title": "하츠투하츠 'RUDE!', 올해 유튜브 코리아 최고 인기곡 1위",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-02T02:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002441131"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 최고위원 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T02:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희, 신천지 논란 끝내기 핵심 방안 제시",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T03:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769858"
+    },
+    {
+     "title": "'재산 99% 기부' 약속 남기고 영면 / 유시민, 최민희 징계 언급하며 또 ...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980813?sid=104"
+    },
+    {
+     "title": "박범계 \"최민희, 자기 중심적 확증편향…성찰이 없다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322347?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이태현 인사청문보고서 채택",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T02:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이태현 KBS 사장 후보자 청문보고서 채택…국민의힘 반발 퇴장",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T03:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786514"
+    },
+    {
+     "title": "국회 과방위, 이태현 KBS 사장 후보 청문보고서 민주 주도 채택",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441138?sid=100"
+    },
+    {
+     "title": "이태현 KBS 사장 후보자 인사청문보고서 與주도 채택…국힘 퇴장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476135?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "지옥에서 온 판사2 김재영",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T02:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식] '둘째 출산' 박신혜, 복귀작에 뜻밖의 소식…'지옥판사2' 파트너...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T03:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086012"
+    },
+    {
+     "title": "[공식] 박신혜 파트너 바뀐다…'더글로리' 김건우, '지옥판사2' 주연 물...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-02T03:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787168"
+    },
+    {
+     "title": "박신혜, 출산 후 복귀작 남주 바뀐다 ‘지옥판사2’ 김재영→김건우 “...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T02:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193245"
+    }
+   ]
+  },
+  {
+   "keyword": "與 정년연장 입법 추진",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T02:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與 정년연장특위, 마무리 수순…노사 막판까지 평행선",
+     "press": "etoday.co.kr",
      "publishedAt": "2026-12-02T03:12:00.000Z",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732604"
+     "link": "https://www.etoday.co.kr/news/view/2655794"
     },
     {
-     "title": "현대제철·한수원, 탄소포집 넘어 청정수소까지 기술협력 확대",
-     "press": "snmnews.com",
-     "publishedAt": "2026-12-02T02:50:00.000Z",
-     "link": "http://www.snmnews.com/news/articleView.html?idxno=578219"
+     "title": "與 정년연장 특위, 노사 합의 불발…‘2029년부터 정년 연장’ 입법 추...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688549?sid=100"
     },
     {
-     "title": "한국수력원자력-현대제철, 탄소 포집·활용 기술 개발 협력",
-     "press": "digitalchosun.dizzo.com",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280074.html"
+     "title": "65세 정년연장 막판까지 노사 합의 불발…與 “특위안 입법 추진”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208835?sid=100"
     }
    ]
   },
@@ -437,10 +436,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T01:48:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -465,34 +464,66 @@
    ]
   },
   {
-   "keyword": "남주혁 한소희 하트비트 주연",
+   "keyword": "윤석열",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T02:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남주혁·한소희, '하트비트'로 로맨스 호흡…'선재 업고 튀어' 제작진 재...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628974"
+     "title": "유시민 \"이재명은 윤석열, 민주당은 국민의힘 닮아가\" 비판",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T03:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769879"
     },
     {
-     "title": "남주혁·한소희, '선업튀' 제작진 신작 '하트비트' 주연 낙점",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436203"
+     "title": "유시민 “이재명, 윤석열 닮아가” 비판… 李 “권력 잃고 극단적 광인...",
+     "press": "siminilbo.co.kr",
+     "publishedAt": "2026-12-02T02:58:00.000Z",
+     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160276077222831"
     },
     {
-     "title": "남주혁♥한소희, 이 비주얼 조합이 성사됐다…동갑내기 로맨스 호흡",
-     "press": "atstar1.com",
-     "publishedAt": "2026-12-02T02:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/415/0000054416"
+     "title": "\"이 대통령, 윤석열 닮아간다\" 유시민 발언에 민주 발끈…\"저주의 망언...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980811?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "남주혁 한소희 하트비트 출연",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T02:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남주혁·한소희, '선업튀' 감독→작가 만난다..새 드라마 '하트비트' 출...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-02T02:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491541"
+    },
+    {
+     "title": "남주혁X한소희, 로코 호흡…'하트비트', 주연 캐스팅",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-02T02:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132812"
+    },
+    {
+     "title": "'하트비트' 남주혁·한소희, '선재 업고 튀어' 신드롬 이을까",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T02:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557564"
     }
    ]
   },
@@ -501,10 +532,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T01:48:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -527,11 +558,43 @@
      "link": "https://n.news.naver.com/mnews/article/006/0000139061?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "황선오 주가조작 근절 브리핑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-02T02:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "브리핑하는 황선오 주가조작 근절 합동대응단장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476009?sid=101"
+    },
+    {
+     "title": "주가조작 근절 합동대응단, 부당이득 집단 적발 브리핑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358438?sid=101"
+    },
+    {
+     "title": "황선오 주가조작 근절 합동대응단장 브리핑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358443?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1942,
+  "flagged": 1950,
   "matched": 900,
   "avgLeadMin": 737,
   "recent": [
