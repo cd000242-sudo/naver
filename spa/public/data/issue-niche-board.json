@@ -1,20 +1,499 @@
 {
-  "publishedAt": "2026-12-02T09:43:11.093Z",
+  "publishedAt": "2026-12-02T21:40:26.799Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 240,
+    "candidates": 212,
     "niche": 0,
-    "preemption": 2,
+    "preemption": 8,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "오픈ai 김정원",
+      "issue": "오픈AI",
+      "topic": "오픈AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 130,
+      "documentCountMeasured": true,
+      "searchVolume": 520,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 520",
+        "문서수 130",
+        "선점 후보 — 경쟁 문서 130건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "traffic",
+          "text": "검색광고 월 검색량 520 실측 — 트래픽 하한 통과"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김예진 외지주",
+      "issue": "김예진",
+      "topic": "김예진",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 14,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 14",
+        "선점 후보 — 경쟁 문서 14건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 10,
+      "kinTop": [
+        {
+          "title": "외지주 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=304&docId=407509596&answerNo=2",
+          "views": 502,
+          "answers": 2
+        },
+        {
+          "title": "외지주 김기명은 왜 김예진이라고 자기",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=428090945&answerNo=2",
+          "views": 386,
+          "answers": 2
+        },
+        {
+          "title": "외지주에서 왜 이건우는 자신의 꿈이네",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30511&docId=417758645&answerNo=1",
+          "views": 291,
+          "answers": 1
+        },
+        {
+          "title": "외지주 김기띵",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30304&docId=467355838&answerNo=0",
+          "views": 218,
+          "answers": 1
+        },
+        {
+          "title": "외지주 권지태 중학교",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30511&docId=440830345&answerNo=1",
+          "views": 63,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "qai ventures",
+      "issue": "QAI",
+      "topic": "QAI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 19,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 19",
+        "선점 후보 — 경쟁 문서 19건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "qai hub",
+      "issue": "QAI",
+      "topic": "QAI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 65,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 65",
+        "선점 후보 — 경쟁 문서 65건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "QAI ASIA",
+      "issue": "QAI",
+      "topic": "QAI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 58,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 58",
+        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "엠보 밴딩 뜻",
+      "issue": "엠보",
+      "topic": "엠보",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 118,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 118",
+        "선점 후보 — 경쟁 문서 118건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "qai etf",
+      "issue": "QAI",
+      "topic": "QAI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 175,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 175",
+        "선점 후보 — 경쟁 문서 175건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "대치동 은마아파트 우편번호",
+      "issue": "대치동은마아파트",
+      "topic": "대치동은마아파트",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 207,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 207",
+        "선점 후보 — 경쟁 문서 207건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 26,
+      "kinTop": [
+        {
+          "title": "대치동은마아파트 우체국 문화상품권 구매",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=81301&docId=319416051&answerNo=6",
+          "views": 1110,
+          "answers": 6
+        },
+        {
+          "title": "대치동은마아파트 우체국 문화상품권 구매",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=81301&docId=319415995&answerNo=6",
+          "views": 1000,
+          "answers": 6
+        },
+        {
+          "title": "택배 주소지 검색하면 왜 우편번호가 두 개가 뜨는건가요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=81301&docId=473431476&answerNo=1",
+          "views": 73,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-02T21:39:39.300Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "박상용 검사 징계위",
       "issue": "박상용 검사 징계위",
@@ -103,75 +582,8 @@
       "monetize": null,
       "measuredAt": "2026-12-02T09:41:07.259Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "역외탈세 엄단",
-      "issue": "안덕수 국세청장 취임",
-      "topic": "안덕수 국세청장 취임",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 266,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 266",
-        "선점 후보 — 경쟁 문서 266건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "안덕수가 28대 국세청장으로 취임해 자본시장·부동산 탈세 엄단을 예고했다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "역외탈세 엄단 안덕수 28대 국세청장 취임사 자본시장 탈세",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "역외탈세 엄단 내세운 안덕수 국세청장이 자본시장 탈세부터 겨눈 이유가 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "역외탈세 뜻",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-02T09:41:07.259Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "제주 퀵배달 침입",
@@ -2886,87 +3298,8 @@
       "carried": true
     }
   ],
-  "rejectedCount": 0,
+  "rejectedCount": 1,
   "issues": [
-    {
-      "issue": "안덕수 국세청장 취임",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "안덕수가 28대 국세청장으로 취임해 자본시장·부동산 탈세 엄단을 예고했다",
-      "headlines": [
-        {
-          "title": "안덕수 신임 국세청장 \"'민생체감 세정혁신단' 출범해 체계적 세정지원...",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-02T07:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851024?sid=101"
-        },
-        {
-          "title": "안덕수 \"자본시장·부동산 탈세 끝까지 추적\"",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-02T08:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005772334?sid=102"
-        },
-        {
-          "title": "안덕수 28대 국세청장 취임…“든든한 국세청 만들겠다” 약속",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-02T07:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003569618?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "안덕수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "안덕수 국세청장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "발언하는 장동혁 대표",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "이재명의 '광인' 발언에 장동혁이 반박하며 G20 북핵 대응을 우려했다",
-      "headlines": [
-        {
-          "title": "李, 유시민 겨냥 '광인' 발언…장동혁 \"거울보며 쓴 글인가\"",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-02T02:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001080357?sid=100"
-        },
-        {
-          "title": "발언하는 장동혁 대표",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T06:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016476943?sid=100"
-        },
-        {
-          "title": "장동혁 \"李, G20가서 북핵 '최후방어용' 동조하지 않을지 걱정\"",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2026-12-02T01:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000654741?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "장동혁",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
     {
       "issue": "박상용 검사 징계위",
       "issueType": "fresh",
@@ -3007,992 +3340,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "한양대 논술 부정행위",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "단추형 카메라로 AI 부정행위한 한양대 논술 수험생이 구속됐다",
-      "headlines": [
-        {
-          "title": "[단독]‘단추형 카메라’ 한양대 논술 수험생, 집서 커닝 예행연습",
-          "press": "donga.com",
-          "publishedAt": "2026-12-02T07:33:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003766936?sid=102"
-        },
-        {
-          "title": "한양대 논술 부정행위자 구속…성균관대·가천대서도 시도(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T08:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016477245?sid=102"
-        },
-        {
-          "title": "'한양대 논술 부정행위' 20대 구속…\"범죄 중대성 인정\"",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T08:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009323308?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "한양대 논술",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한양대",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "SSG",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "SSG가 에레디아와 작별하고 새 외인 타자 하인즈를 영입했다",
-      "headlines": [
-        {
-          "title": "프로야구 SSG, 새 타자 하인즈 영입…외국인 구성 완료",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T06:58:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/001/0016476945"
-        },
-        {
-          "title": "SSG, 'MLB 통산 64경기' 외야수 하인즈 영입",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-02T08:50:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/055/0001407603"
-        },
-        {
-          "title": "SSG, 새 외인 타자로 호타준족 외야수 하인즈 영입",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T07:22:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/003/0014359496"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "ssg 랜더스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 랜더스 선수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 구자욱",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 최지훈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "SSG 택배조회방법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 야구",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 치어리더",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ssg 쓱",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "SSG 2026 라인업",
-          "reason": "외인 완성 뒤",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "SSG 스프링캠프",
-          "reason": "시즌 준비 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 연속 상승",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "코스피가 외인 매수에 5거래일 연속 올라 5400선을 회복했다",
-      "headlines": [
-        {
-          "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T00:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475505?sid=101"
-        },
-        {
-          "title": "코스피 1.22% 올라 5,300선 회복...5거래일 연속 상승",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-02T07:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002441319?sid=101"
-        },
-        {
-          "title": "[마켓뷰] 코스피, 5거래일 연속 상승… 기관 매도에 1% 상승 마감",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-02T07:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001208925?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "남경주 탄원서 논란",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "남경주 선처 탄원서에 유준상·송승환이 사과하고 탄원서를 철회했다",
-      "headlines": [
-        {
-          "title": "'남경주 선처 탄원서 논란' 일파만파…유준상·송승환 고개 숙였다",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-01T20:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001274650?sid=103"
-        },
-        {
-          "title": "남경주 ‘선처 탄원’ 논란… 유준상·송승환 “피해자에 상처” 사과",
-          "press": "kmib.co.kr",
-          "publishedAt": "2026-12-01T21:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/005/0001888713?sid=103"
-        },
-        {
-          "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-01T23:49:00.000Z",
-          "link": "https://m.entertain.naver.com/article/055/0001407430"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "아동수당",
-      "issueType": "policy",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "아동수당이 두 배로 오르고 18세까지 월 20만원 지급이 추진된다",
-      "headlines": [
-        {
-          "title": "[단독] 매달 받던 돈 두 배로, 돌 안 된 아기는 1000만원까지…내년 우리...",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-02T02:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005850830?sid=100"
-        },
-        {
-          "title": "출산수당 앞서 '임신수당'…서영교, 저출생 대책 도입 제안",
-          "press": "imaeil.com",
-          "publishedAt": "2026-12-02T03:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/088/0001043553?sid=100"
-        },
-        {
-          "title": "미래기금 수정됐다···아동수당 일반회계로, 국채상환 늘려, 초과세수...",
-          "press": "khan.co.kr",
-          "publishedAt": "2026-12-02T08:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/032/0003486564?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "27년 아동수당",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 언제까지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 계좌변경",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 지급일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "2027 아동수당",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 개편",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 금액",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아동수당 20만원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "아동수당 시행일",
-          "reason": "인상 적용 시점",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "아동수당 소급",
-          "reason": "기존 대상 적용",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "전주 유치원 버스",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "졸음운전 SUV가 중앙선 침범해 유치원 버스와 충돌, 22명이 다쳤다",
-      "headlines": [
-        {
-          "title": "전주서 유치원 버스·SUV 충돌…어린이 19명 등 22명 병원 이송(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T07:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016477051?sid=102"
-        },
-        {
-          "title": "전주서 유치원 버스-SUV 충돌...21명 병원 이송",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-02T07:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002441301?sid=102"
-        },
-        {
-          "title": "전주서 유치원 버스·SUV 충돌…어린이 19명 등 22명 병원 이송",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-02T07:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001407578?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "있지",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "있지가 일본 데뷔 5주년 기념 베스트 앨범 ALL IN을 22일 발매한다",
-      "headlines": [
-        {
-          "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T08:04:00.000Z",
-          "link": "https://m.entertain.naver.com/article/001/0016477199"
-        },
-        {
-          "title": "있지, 22일 日 데뷔 5주년 기념 베스트 앨범 발매…발자취 담는다",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T08:19:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009323316"
-        },
-        {
-          "title": "있지, 5년 발자취 담았다..日 베스트 앨범 '올인' 발매",
-          "press": "starnewskorea.com",
-          "publishedAt": "2026-12-02T06:44:00.000Z",
-          "link": "https://m.entertain.naver.com/article/108/0003491586"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "있지 채령",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 유나",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 예지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 류진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 리아",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 데뷔",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "있지 콘서트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "있지 올인 수록곡",
-          "reason": "앨범 구성 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "있지 국내 컴백",
-          "reason": "다음 활동 기대",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "있지 일본 투어",
-          "reason": "5주년 공연 여부",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "있지 재계약",
-          "reason": "계약 상황 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "GPT-6.2 아스트라",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "GPT-6.2 아스트라가 5개월 설계 해킹 시험을 5시간 만에 돌파했다",
-      "headlines": [
-        {
-          "title": "5개월 걸려 만든 英 해킹 시험, AI가 5시간여 만에 풀었다",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T08:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014359693?sid=104"
-        },
-        {
-          "title": "챗GPT-6.2, 200년 넘은 역사 미스터리 20분 만에 풀었다",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-01T02:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002447636?sid=105"
-        },
-        {
-          "title": "5개월 설계한 해킹 시험, AI가 5시간 만에 뚫었다…비용 50달러",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T07:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009323201?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "미국 학부모들이 학교 제미나이 보급에 반발해 구글을 제소했다",
-      "headlines": [
-        {
-          "title": "\"학교서 제미나이 빼라\" 美 학부모들, 구글에 소송",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002447791?sid=105"
-        },
-        {
-          "title": "서울시향-구글, AI 음악 창작 협력…12일 첫 공연",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-01T07:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012304677?sid=103"
-        },
-        {
-          "title": "두 아이 키우던 ‘토종 문과생’, 구글 계약직서 부사장 오르다 [팩플]",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-01T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003569441?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 홈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "오픈AI 올해 현금지출이 60조원으로 연초 예상보다 80% 늘었다",
-      "headlines": [
-        {
-          "title": "[단독]'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-02T07:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005449740?sid=101"
-        },
-        {
-          "title": "AI 커닝으로 얼룩진 대학 입시…대학생 절반 \"올해 대입 신뢰 못 해\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T00:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014357851?sid=105"
-        },
-        {
-          "title": "대학생 2명 중 1명 \"올해 대입 신뢰 못 해\"…AI 부정행위에 우려",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-02T01:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001980793?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 김정원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 상장일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "오픈AI 상장 시점",
-          "reason": "IPO 가능성 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오픈AI 추가 투자",
-          "reason": "자금조달 방식",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오픈AI 흑자 전환",
-          "reason": "수익 전망 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오픈AI 자금난",
-          "reason": "지출 지속 우려",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "엠보",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "로봇 AI 기업 엠보가 350억 매개변수 휴머노이드 AI를 공개했다",
-      "headlines": [
-        {
-          "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-02T08:04:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218034"
-        },
-        {
-          "title": "벽지와 필름의 감각적인 조화, 톤온톤 인테리어 인기",
-          "press": "woman.donga.com",
-          "publishedAt": "2026-12-01T02:12:00.000Z",
-          "link": "https://woman.donga.com/3/all/12/6485209/1"
-        },
-        {
-          "title": "엔비디아가 선택한 로봇 AI 기업 엠보…초기 투자금 1억 1,000만 달러 확...",
-          "press": "jemin.com",
-          "publishedAt": "2026-11-29T06:44:00.000Z",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=848837"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엠보 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 가제 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 관리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 네일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 로고",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 물때",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 반지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엠보 앰보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "엠보 상용화",
-          "reason": "로봇 출시 시점",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엠보 경쟁사",
-          "reason": "휴머노이드 경쟁",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엠보 모델 성능",
-          "reason": "역량 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "QAI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "QAI가 생명연과 첨단바이오 양자 알고리즘 실증에 착수했다",
-      "headlines": [
-        {
-          "title": "QAI, 한국생명공학연구원과 바이오 분야 양자 알고리즘 실증",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-02T06:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005772231?sid=105"
-        },
-        {
-          "title": "QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수",
-          "press": "datanet.co.kr",
-          "publishedAt": "2026-12-02T00:34:00.000Z",
-          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300777"
-        },
-        {
-          "title": "QAI, 생명연 미래형동물자원센터 연구팀과 첨단바이오 양자 알고리즘 실...",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-02T08:34:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720113"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "qai etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "qai hub",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "qai 2026",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "QAI ASIA",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "qai ventures",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "QAI 상장",
-          "reason": "IPO 일정 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "QAI 실증 성과",
-          "reason": "결과 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "QAI 추가 협력",
-          "reason": "다음 파트너",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "K-전력기기",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "K-전력기기가 AI 전력난 수혜로 미국 수입시장 점유율 2위에 올랐다",
-      "headlines": [
-        {
-          "title": "K전력기기, 美 변전·송전 수입 시장점유율 2위…\"최근 5년간 수출 2배 ...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-01T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014357463?sid=101"
-        },
-        {
-          "title": "K-전력기기 수출 5년 새 2배…\"수출가도 이어가려면 품목 다변화 필요\"",
-          "press": "m-i.kr",
-          "publishedAt": "2026-12-02T01:58:00.000Z",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2026062"
-        },
-        {
-          "title": "AI 전력난에 송전망까지 푼다…미국발 훈풍 탄 K전력기기주",
-          "press": "magazine.hankyung.com",
-          "publishedAt": "2026-12-02T07:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/050/0000114075?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "메타",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "메타가 299달러 AI 디바이스 '뮤즈 참'을 공개하고 한국 출시를 예고했다",
-      "headlines": [
-        {
-          "title": "제각각 행정 데이터 명칭 통일…서울시, 지자체 첫 표준사전 구축",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T02:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014358428?sid=102"
-        },
-        {
-          "title": "한양대, 영상 속 움직임 읽는 AI 개발…메타·구글 모델 성능 앞서",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T00:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009321741?sid=102"
-        },
-        {
-          "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-02T05:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003492437?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메타 ai 글라스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 AI",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 뮤즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 인스타",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 안경",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타(주)",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "메타 뮤즈 출시일",
-          "reason": "한국 상륙 시점",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메타 뮤즈 사용법",
-          "reason": "조작 방식 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "클로드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "클로드에 '본사 폭파'를 협박한 남양주 40대가 FBI 공조로 적발됐다",
-      "headlines": [
-        {
-          "title": "클로드 대화창에 \"본사 폭파한다\"…FBI 공조로 남양주 경찰 출동",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T09:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014359784?sid=102"
-        },
-        {
-          "title": "AI 답변에 화나 \"본사 폭파\" 메시지…FBI 거쳐 경찰 출동 소동",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T05:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016476602?sid=102"
-        },
-        {
-          "title": "클로드 '본사 폭파' 협박한 한국인...FBI, 경찰에 공조 요청",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-02T06:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000523569?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클로드 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 모네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 리만가설",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 코워크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 난제 해결",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 토큰 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "클로드 안전장치",
-          "reason": "유사 사건 우려",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "제주 퀵배달 침입",
