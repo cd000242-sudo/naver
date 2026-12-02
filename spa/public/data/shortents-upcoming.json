@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T20:04:44.259Z",
+ "builtAt": "2026-12-02T20:14:47.537Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-02T19:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘100번 손길’ 한지, 세계유산 오르다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T20:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705553?sid=102"
+    },
     {
      "title": "경북 한지, 유네스코 인류무형문화유산 등재…전통기술 세계 인정",
      "press": "ajunews.com",
@@ -65,12 +71,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-02T19:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767047?sid=103"
-    },
-    {
-     "title": "태권도, 북한 인류무형유산으로 오늘 단독 등재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T19:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360164?sid=103"
     }
    ]
   },
