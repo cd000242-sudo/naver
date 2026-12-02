@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T23:36:05.684Z",
+ "builtAt": "2026-12-02T23:46:08.896Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "김정은 톈진 방문",
+   "keyword": "내년 예산 역대 최대",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 54,
-   "recent20": 15,
-   "press": 26,
-   "firstArticleAt": "2026-12-02T22:08:00.000Z",
+   "articles90": 57,
+   "recent20": 17,
+   "press": 39,
+   "firstArticleAt": "2026-12-02T22:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 유람선 타고 中 톈진 야경 시찰",
+     "title": "내년 농식품부 예산 22조 8536억 원 확정…증가율·증가액 모두 '역대 최...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216429?sid=103"
+    },
+    {
+     "title": "사상 최대 825조원 내년도 예산안 국회 통과…민생·일자리·안전 분야 ...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-02T23:44:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59601"
+    },
+    {
+     "title": "성평등부 예산 '역대 최대' 2조 1648억…스토킹 피해자 보호 강화",
      "press": "news1.kr",
-     "publishedAt": "2026-12-02T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323967?sid=100"
-    },
-    {
-     "title": "김정은에 톈진 발전상 소개하는 중국 지도부",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323956?sid=100"
-    },
-    {
-     "title": "톈진 고문화거리 둘러보는 김정은",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323958?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "워런 버핏 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T22:08:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "버핏 \"내가 죽으면 주가 오를 것\"…버크셔 주가 실제 올라",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-02T23:34:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106848"
-    },
-    {
-     "title": "애플 홈의 흑백 첫 화면…워런 버핏 향한 추모 물결 [소셜픽]",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523695?sid=104"
-    },
-    {
-     "title": "버핏 “내가 죽으면 주가 오를 것” 예언했는데…버크셔해서웨이, 안정...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772593?sid=101"
+     "publishedAt": "2026-12-02T23:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009324023?sid=102"
     }
    ]
   },
@@ -79,24 +47,120 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T22:08:00.000Z",
+   "articles90": 21,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T22:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국제유가, 호르무즈 유조선 추가 피격에 이틀째 상승",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T23:30:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089281"
+     "title": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-02T23:40:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261203503335?OutUrl=naver"
     },
     {
-     "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승‥WTI 0.7%↑",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539684?sid=104"
+     "title": "[굿모닝 마켓] 뉴욕, AI주 약세 속 혼조세…다우 7거래일 연속 상승",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547370?sid=101"
+    },
+    {
+     "title": "호르무즈 해협 유조선 잇단 피격에 원유 수송 차질 우려...국제유가 이틀...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T23:38:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568385"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 시찰",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T22:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 톈진까지 찾아 중국 발전상 시찰…북중 밀착 경제협력으로 이어...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-02T23:44:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102533"
+    },
+    {
+     "title": "北 “김정은·시진핑, 새로운 중요 문제에 일치한 공동 인식 이룩”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767136?sid=100"
+    },
+    {
+     "title": "北 김정은, 中 텐진서 도시계획관·고문화거리 등 방문…귀국길 오른 듯",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T23:36:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030013"
+    }
+   ]
+  },
+  {
+   "keyword": "전력",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T23:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "급등하는 전력株...美 데이터센터 리스크 완화에 인허가 법안 통과로 투...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013198?sid=101"
+    },
+    {
+     "title": "[모닝 리포트] \"한온시스템, 美 전력 인허가 간소화 호재…5거래일간 18...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T23:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000092"
+    },
+    {
+     "title": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492652?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T22:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국증시 주도권 바뀌었나…반도체주 줄하락 속 웃음 지은 '이곳'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T23:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179922"
+    },
+    {
+     "title": "뉴욕증시 3대 지수 혼조 마감…엔비디아 등 반도체주 일제히 하락",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T23:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770717"
     },
     {
      "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시...",
@@ -107,66 +171,34 @@
    ]
   },
   {
-   "keyword": "아틀레티코 패배",
+   "keyword": "젠슨 황 GTC 깜짝 등장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T22:28:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T22:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"야말이 우리 팀에서 뛰었으면\"...비교 당한 이강인, 아틀레티코 입단 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-02T23:32:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227573"
+     "title": "젠슨 황, 엔비디아 행사 깜짝 등장... 패널 세션서 20분 발언",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-02T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002447994?sid=105"
     },
     {
-     "title": "'슈팅 0개' 이강인, 후반 7분에 교체…아틀레티코, 바르사에 1-2 패배",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T23:28:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/422/0000932447"
+     "title": "“2주 정도 자리 비워 미안”…GTC에 ‘깜짝 등장’ 젠슨 황이 소개한 물...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772587?sid=104"
     },
     {
-     "title": "엘체전서 골맛 본 이강인, 바르셀로나전은 침묵… AT 마드리드, 1-2 패배",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-02T23:27:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000762670"
-    }
-   ]
-  },
-  {
-   "keyword": "산업부 내년 예산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T22:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업부 내년 예산 13조4281억원 확정…첨단산업·통상 대응 증액",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-02T23:20:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001184"
-    },
-    {
-     "title": "산업부 내년 예산 13조4281억원 확정…출범 이후 최대 규모",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T23:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162259?sid=101"
-    },
-    {
-     "title": "산업부 내년 예산, 13.4조 ‘역대 최대’... 반도체·자원안보에 집중",
-     "press": "viva100.com",
+     "title": "[굿모닝! 글로벌 뉴욕증시] 젠슨 황 AI반도체 중국 우회 반출 인정 소식...",
+     "press": "newsquest.co.kr",
      "publishedAt": "2026-12-02T23:14:00.000Z",
-     "link": "https://www.viva100.com/article/20261203500088"
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306407"
     }
    ]
   },
@@ -176,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-02T22:31:00.000Z",
    "exclusive": false,
@@ -189,96 +221,37 @@
      "link": "https://www.etoday.co.kr/news/view/2656135"
     },
     {
-     "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
-    },
-    {
      "title": "중국 AI 기업들, 규제 우회로 찾았나…\"엔비디아 PC용 칩으로 훈련\"",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-02T23:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980958?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "필라델피아 반도체 지수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T22:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시 3대 지수 혼조 마감…엔비디아 등 반도체주 일제히 하락",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T23:20:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770717"
     },
     {
-     "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시...",
-     "press": "newspim.com",
+     "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
+     "press": "fnnews.com",
      "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000061"
-    },
-    {
-     "title": "코스피 5일 랠리, 美 반도체주 급락에 숨 고르나",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-02T23:16:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261203500021"
-    }
-   ]
-  },
-  {
-   "keyword": "전력",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T22:54:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "美 송전망 인허가 빗장 푼다…K-전력기기 시장 확대 기대",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-02T23:30:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356211"
-    },
-    {
-     "title": "다올證, “전력기기 호황 기대⋯美 BAAJA로 송전망 건설 속도↑”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T23:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656131"
-    },
-    {
-     "title": "효성重 등 전력기기株, 美 송전망 투자 확대 수혜-다올투자證",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-02T23:20:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87516"
+     "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
     }
    ]
   },
   {
    "keyword": "진자림 깜짝 결혼 발표",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 2,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-02T22:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "상도덕 논란 2년만..90만 유튜버 진자림, 결혼 발표 \"연애 공개도 안 했...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-02T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491729"
+    },
     {
      "title": "'90만 유튜버' 진자림, 깜짝 결혼 발표…내년 1월 결혼식",
      "press": "celuvmedia.com",
@@ -290,76 +263,70 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-02T23:17:00.000Z",
      "link": "https://m.entertain.naver.com/article/009/0005772582"
-    },
-    {
-     "title": "‘90만 유튜버’ 진자림, 은퇴 5개월 만에 결혼 발표…“몰카인 줄 알았...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-02T23:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285125"
     }
    ]
   },
   {
-   "keyword": "정영주 재혼 황후",
+   "keyword": "김현이 추모",
    "sources": [
     "daum"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'재혼 황후' 정영주 \"'라스타'를 한글로…'왜?'만 서른 번 외쳤다\" [인터...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054908"
-    },
-    {
-     "title": "가드 5명이 운반한 30억짜리 왕관인데…정영주 \"테무에서 4500원에 팔더...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T23:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787286"
-    },
-    {
-     "title": "'재혼 황후' 정영주 \"주지훈 '엑설런트 의상' 대단해, 섹시해서 이슈될...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T23:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054907"
-    }
-   ]
-  },
-  {
-   "keyword": "박민영 김현이 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-02T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "박민영, 액션배우 故김현이 추모…\"다시 만나자\" 먹먹한 인사",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-02T23:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642087"
+    },
+    {
+     "title": "“다시 만나자”…박민영, 교통사고 사망 액션배우 故 김현이 추모",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T23:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005772596"
+    },
+    {
      "title": "박민영, 세상 떠난 액션 배우 故김현이와의 추억 회상 \"마지막 촬영..다...",
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-02T23:16:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003491724"
+    }
+   ]
+  },
+  {
+   "keyword": "양홍원 몸싸움 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'양홍원과 길거리 난투극' 류하이프, 직접 \"화해\" 알렸다..SNS에 투샷·좋...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T23:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648367"
     },
     {
-     "title": "\"다시 만나자\"… 박민영이 오늘 올린 먹먹한 글, 방송가도 '추모' 잇따라",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T23:02:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179913"
+     "title": "\"이혼한 지 얼마 됐다고...\"...래퍼 양홍원, 웃통 벗고 길거리 난투극 [...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441587?sid=102"
     },
     {
-     "title": "박민영, 故김현이와 마지막 촬영 사진 공개…\"다시 만나자\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-02T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130046"
+     "title": "'양홍원 몸싸움' 류하이프, 반나절 만에 화해 \"이 새X 드디어 자네\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-02T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471805"
     }
    ]
   },
@@ -370,7 +337,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-02T23:22:00.000Z",
    "exclusive": false,
@@ -399,9 +366,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
-  "matched": 963,
-  "avgLeadMin": 737,
+  "flagged": 2010,
+  "matched": 962,
+  "avgLeadMin": 733,
   "recent": [
    {
     "keyword": "정년연장 노사 합의 불발",
