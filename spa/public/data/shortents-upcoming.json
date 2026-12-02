@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T09:51:00.308Z",
+ "builtAt": "2026-12-02T10:01:03.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 5,
-   "press": 48,
+   "articles90": 50,
+   "recent20": 4,
+   "press": 49,
    "firstArticleAt": "2026-12-02T08:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "포스코 노사, 단체교섭 조인식 개최…5개월 만에 마무리",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557809?sid=101"
+    },
     {
      "title": "포스코 노사, 임금 인상 등 단체교섭 마무리",
      "press": "econotelling.com",
@@ -33,27 +39,59 @@
      "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-02T09:44:00.000Z",
      "link": "https://www.thebigdata.co.kr/view.php?ud=20261202183954482570d99e4c8_23"
-    },
-    {
-     "title": "포스코 노사, 5개월 만에 단체교섭 마무리···기본급 2.6% 인상 확정",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288515"
     }
    ]
   },
   {
-   "keyword": "한양대 부정행위 20대 구속",
+   "keyword": "고경표 음주운전 송치",
    "sources": [
     "nate"
    ],
-   "articles90": 41,
+   "articles90": 37,
+   "recent20": 5,
+   "press": 35,
+   "firstArticleAt": "2026-12-02T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘면허취소 수준’으로 음주운전하다 청소차 들이받은 배우 고경표 공소...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T09:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235081?sid=102"
+    },
+    {
+     "title": "'음주운전' 고경표, 사고 18일 만에 송치⋯치상 혐의는 제외",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T09:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656047"
+    },
+    {
+     "title": "‘음주운전 사고’ 고경표 불구속 송치…치상 혐의 제외",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-02T09:56:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261202185458906038169980b3_1"
+    }
+   ]
+  },
+  {
+   "keyword": "한양대 논술 부정행위 20대 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
    "recent20": 1,
-   "press": 37,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-02T08:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[단독] 한양대 논술 부정행위자 ‘가천대, 성대서도’ 진술했지만…“...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835097?sid=102"
+    },
     {
      "title": "[단독] 리트 부정행위 3년 새 4배↑…응시 제한은 ‘제각각’",
      "press": "news.kbs.co.kr",
@@ -65,92 +103,27 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-02T09:26:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545763"
-    },
-    {
-     "title": "한양대 논술 부정행위자 구속…성균관대·가천대서도 시도",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-02T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162899?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울중앙지법 단독판사회의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T08:32:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울중앙지법 판사들도 움직인다… “재판 독립 흔드는 탄핵 시도 반대...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062494?sid=100"
-    },
-    {
-     "title": "서울중앙지법 단독판사회의 7일 열려‥'탄핵 반대' 안건 상정",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539560?sid=102"
-    },
-    {
-     "title": "서울중앙지법 단독판사 7일 회의…'대법원장 탄핵 반대' 논의",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361221?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T08:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당 정년연장특위 정년연장·재고용 결합한 법안 3일 발의",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197079"
-    },
-    {
-     "title": "정년연장 노사 합의 불발…정부, 추진단 꾸려 입법 지원",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-02T09:38:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322807&inflow=N"
-    },
-    {
-     "title": "[사설] 정년연장 노사 합의 불발, 노동시장 양극화 심화 막아야",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-02T09:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021808298250725"
-    }
-   ]
-  },
-  {
-   "keyword": "업체 대표 3명 구속",
+   "keyword": "선거물품 업체 3명 구속영장",
    "sources": [
     "nate"
    ],
-   "articles90": 25,
+   "articles90": 23,
    "recent20": 2,
    "press": 19,
-   "firstArticleAt": "2026-12-02T08:36:00.000Z",
+   "firstArticleAt": "2026-12-02T08:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, 선거물품 업체 대표 3명 구속영장 청구",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-02T09:58:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230478"
+    },
     {
      "title": "선관위 특검, '입찰비리' 선거물품 공급업체 대표 3명 구속영장 청구",
      "press": "hankookilbo.com",
@@ -162,25 +135,51 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-02T09:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004216373?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "정년연장",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T08:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441419?sid=100"
     },
     {
-     "title": "선관위 특검, '150억 선거물품' 업체 대표 3명 구속영장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361204?sid=162"
+     "title": "민주당 정년연장특위 정년연장·재고용 결합한 법안 3일 발의",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T09:42:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197079"
+    },
+    {
+     "title": "정년연장 노사 합의 불발…정부, 추진단 꾸려 입법 지원",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-02T09:38:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322807&inflow=N"
     }
    ]
   },
   {
    "keyword": "안덕수 국세청장 취임",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-02T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,17 +204,55 @@
    ]
   },
   {
+   "keyword": "스토킹",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스토킹 파면 7일 만에 흉기 참극…세종 교직원 살해 피의자 구속",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-02T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194320?sid=102"
+    },
+    {
+     "title": "학교 안전망 전면 개편…보안관 확대부터 스토킹 피해 교원 보호까지",
+     "press": "domin.co.kr",
+     "publishedAt": "2026-12-02T09:42:00.000Z",
+     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577664"
+    },
+    {
+     "title": "스토킹 잠정조치만으론 한계…지속적인 관리체계 과제",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T09:42:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197070"
+    }
+   ]
+  },
+  {
    "keyword": "전주 유치원 버스 충돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T08:28:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]유치원 버스·SUV 충돌해 원생 19명 등 22명 병원 이송",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235079?sid=102"
+    },
     {
      "title": "중앙선 침범 SUV, 유치원 버스 충돌...22명 중·경상",
      "press": "ytn.co.kr",
@@ -227,76 +264,6 @@
      "press": "safetimes.co.kr",
      "publishedAt": "2026-12-02T09:40:00.000Z",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248171"
-    },
-    {
-     "title": "유치원생 19명 탄 버스에 SUV '쾅'…6세 원아 중상",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419211?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "스토킹",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T08:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스토킹 잠정조치만으론 한계…지속적인 관리체계 과제",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197070"
-    },
-    {
-     "title": "학교 안전망 전면 개편…보안관 확대부터 스토킹 피해 교원 보호까지",
-     "press": "domin.co.kr",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577664"
-    },
-    {
-     "title": "스토킹 파면된 지 일주일 만에 범행…세종 중학교 흉기 난동범 구속 [세...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731738?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "육군 헬기 부품 낙하",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“아찔” 하늘서 2m 물체 경부고속道 추락…육군 수리온 헬기 부품 [포착...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705461?sid=100"
-    },
-    {
-     "title": "비행하던 육군 수리온 헬기서 부품 떨어져 '낙하'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441401?sid=100"
-    },
-    {
-     "title": "육군 수리온 헬기 부품 낙하…경부고속도로 중앙분리대 떨어져, 계열 기...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-02T09:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632692"
     }
    ]
   },
@@ -306,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-02T08:40:00.000Z",
    "exclusive": false,
@@ -333,120 +300,17 @@
    ]
   },
   {
-   "keyword": "항공편 정보까지 경고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“박보검 항공편, 숙소 정보 팔아요”…‘항공권 정보 장사’에 박보검...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731740?sid=103"
-    },
-    {
-     "title": "박보검, 항공편·숙소 정보 불법 판매에 경고…“형사처벌 가능”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-02T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369400?sid=102"
-    },
-    {
-     "title": "'형사처벌'까지 언급…박보검, 결국 칼 빼 들었다→항공편·숙소 정보 판...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-02T08:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495286"
-    }
-   ]
-  },
-  {
-   "keyword": "성호전자",
-   "sources": [
-    "google",
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성호전자 \"불공정 해당 인물 강등·해임 조치…연초부터 조사 협조 중\"",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T09:20:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020220"
-    },
-    {
-     "title": "성호전자 미공개 M&A 정보로 200억대 부당이득…금융당국, 11명 압수수색",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T09:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089237"
-    },
-    {
-     "title": "성호전자, 미공개정보 이용 임원 적발…조사 밖 사채 권리가 더 커",
-     "press": "fieldnews.kr",
-     "publishedAt": "2026-12-02T08:36:00.000Z",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33613"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 라이온즈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“힘이 되어주고 응원해 주는 사람 만나 감사”…삼성 이병헌, 6일 결혼",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T09:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001148957"
-    },
-    {
-     "title": "\"우승이 좋긴 하네요\" 최고포수 등극한 삼성 강민호, \"우승 못 하는 포수...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-02T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544824"
-    },
-    {
-     "title": "“힘들 거야”…삼성 박진만, 이적 관련해 FA 구자욱·원태인 뼈있는 ‘...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T09:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179656"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T08:29:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-02T09:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[포토] '이재명 탈옥법' 규탄하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454147"
-    },
     {
      "title": "[포토] 발언하는 장동혁 대표",
      "press": "newscj.com",
@@ -454,10 +318,16 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454143"
     },
     {
-     "title": "[포토] \"이재명 재판재개\" 발언하는 장동혁 대표",
+     "title": "[포토] '이재명 탈옥법' 규탄하는 장동혁 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T09:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454147"
+    },
+    {
+     "title": "[포토] 장동혁 대표 \"이재명 재판재개\"",
      "press": "newscj.com",
      "publishedAt": "2026-12-02T09:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454154"
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454149"
     }
    ]
   }
