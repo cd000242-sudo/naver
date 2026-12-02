@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T14:52:53.681Z",
+ "builtAt": "2026-12-02T15:02:57.525Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,35 +11,34 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "국회 본회의 통과",
+   "keyword": "내년도 예산 국회 통과",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 66,
-   "recent20": 66,
-   "press": 34,
-   "firstArticleAt": "2026-12-02T14:40:00.000Z",
+   "articles90": 78,
+   "recent20": 58,
+   "press": 42,
+   "firstArticleAt": "2026-12-02T13:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청와대, 825조 내년도 예산안 통과에 \"민생 개선에 총력 기울일 것\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T14:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001393"
-    },
-    {
-     "title": "내년 예산안 825조원 국회 본회의 통과…정부안比 4.1조원 순증",
+     "title": "靑, 내년 예산안 국회 통과에 \"2년 연속 법정 기한 준수 높이 평가\"",
      "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T14:50:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090714"
+     "publishedAt": "2026-12-02T15:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090717"
     },
     {
-     "title": "내년 예산 825조 원 국회 본회의 통과…2년 연속 법정 시한 준수",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-02T14:50:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2021206"
+     "title": "[사설] '사상 최대' 예산 더 늘린 여야… 견제 기능 포기",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-02T15:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000975"
+    },
+    {
+     "title": "청와대, 내년 예산안 통과에 \"민생 개선 체감 위해 집행에 총력\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932351?sid=100"
     }
    ]
   },
@@ -48,13 +47,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 26,
+   "articles90": 23,
    "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-02T13:24:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-02T13:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T14:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407669?sid=100"
+    },
     {
      "title": "'미래대응기금 신설' '실거주 1주택 종부세 공제 14억' 국회 통과",
      "press": "dailian.co.kr",
@@ -62,48 +67,10 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003162201?sid=100"
     },
     {
-     "title": ";미래대응기금; 설치법, 국회 통과…실거주 1주택 종부세 공제 14억원",
+     "title": "미래대응기금 설치법, 국회 통과…실거주 1주택 종부세 공제 14억원",
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-02T14:38:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321409"
-    },
-    {
-     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835119?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "차기 하나은행장에 강성묵",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T13:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차기 하나은행장에 강성묵…하나카드는 '홍보맨' 오정택 발탁",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-02T14:44:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612020015"
-    },
-    {
-     "title": "하나금융, 차기 하나은행장 강성묵·하나카드 오정택…7개 관계사 CEO는...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-02T14:12:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612021951421876be44c0aacd_30"
-    },
-    {
-     "title": "차기 하나은행장에 강성묵 하나증권 사장, 하나카드 사장에 오정택 추천",
-     "press": "bravo.etoday.co.kr",
-     "publishedAt": "2026-12-02T14:06:00.000Z",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20656"
     }
    ]
   },
@@ -112,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T13:31:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T13:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'유퀴즈' 베스티, 8년 만에 컴백 \"송혜교·강동원 덕분→사고 친 멤버 없...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-02T14:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329906"
+    },
     {
      "title": "“이력서에 쓸 수 있는 게 ‘고졸’ 두 글자뿐” 베스티 해령, 공백기 고...",
      "press": "sports.khan.co.kr",
@@ -130,12 +103,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-02T14:16:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005449893"
-    },
-    {
-     "title": "베스티, 5년 활동 정산금 0원·빚만 1억…해령 \"이력서에 '고졸' 밖에 못...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T14:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054898"
     }
    ]
   },
@@ -176,30 +143,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 4,
+   "articles90": 8,
+   "recent20": 8,
+   "press": 5,
    "firstArticleAt": "2026-12-02T14:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미래대응기금 법률안, 국회 본회의 가결",
+     "title": "[속보]‘역대 최대 규모’ 825조 예산안 가결…원안보다 4조 증가",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-02T14:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837221?sid=100"
+    },
+    {
+     "title": "예산안 가결 뒤 인사말 하는 한성숙 총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477508?sid=100"
+    },
+    {
+     "title": "지방교육재정교부금법 일부개정법률안 수정안, 국회 본회의 가결",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T14:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162204?sid=100"
-    },
+     "publishedAt": "2026-12-02T14:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162205?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "문희경 이재율",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T14:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
-     "title": "2027년도 예산안 가결 후 인사말하는 한성숙 총리",
-     "press": "news1.kr",
+     "title": "문희경, 딸 디스곡 발표 “나 무시하길래 화나서” 딸 반응은?(라스)",
+     "press": "newsen.com",
      "publishedAt": "2026-12-02T14:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323739?sid=100"
+     "link": "https://m.entertain.naver.com/article/609/0001193518"
     },
     {
-     "title": "2027년도 예산안에 대한 수정안 본회의 가결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323725?sid=100"
+     "title": "문희경, '故 이창호 손자' 이재율에 팩트폭력…\"전혀 안 닮아, 섭섭하게...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T14:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648291"
+    },
+    {
+     "title": "이재율, 탈모 예고하는 김구라에 \"A급 아니라고 악담하세요?\" (라스)",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T14:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086298"
+    }
+   ]
+  },
+  {
+   "keyword": "박홍근 장관의 예산안 설명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T14:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'825조' 역대 최대 내년 예산안, 국회 본회의 통과",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-02T14:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447733"
+    },
+    {
+     "title": "국회, '사상 최대' 825조 규모 내년도 예산안 처리…정부안 대비 4.1조 순...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T14:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001378"
+    },
+    {
+     "title": "2027년도 예산안 등 제안설명하는 박홍근 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T14:34:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001381"
     }
    ]
   },
@@ -234,45 +265,13 @@
      "link": "https://m.entertain.naver.com/article/109/0005648286"
     }
    ]
-  },
-  {
-   "keyword": "박정수, 정을영과 애정 표현",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T13:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'유퀴즈' 박정수, 알고보니 정을영과 혐관로맨스→박정수식 애정 표현 ...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-02T14:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2033216"
-    },
-    {
-     "title": "[TVis] 박정수, 보톡스로 다툰 감독과 25년째♥ “남편 건물? 등기상 내...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-02T14:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544844"
-    },
-    {
-     "title": "'사실혼 25년' 박정수, ♥정을영에 압구정 건물 선물 \"얼마든지 해준다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-02T13:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491681"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2002,
-  "matched": 939,
-  "avgLeadMin": 717,
+  "flagged": 1999,
+  "matched": 934,
+  "avgLeadMin": 715,
   "recent": [
    {
     "keyword": "한국거래소 정보 유출",
