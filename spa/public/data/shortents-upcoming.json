@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T10:31:15.446Z",
+ "builtAt": "2026-12-02T10:41:18.746Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "DL회장 심야 소집 수사",
+   "keyword": "이해욱 회장 사건 배당",
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 26,
+   "articles90": 35,
+   "recent20": 4,
+   "press": 33,
    "firstArticleAt": "2026-12-02T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[종합] '금요일 밤 직원소집' 이해욱 DL그룹 회장 고발사건…강서경찰서...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304637"
+    },
+    {
+     "title": "경찰, '갑질' 이해욱 DL 회장 수사",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361252?sid=102"
+    },
+    {
      "title": "경찰, '심야 소집' DL 이해욱 사건 강서서 배당",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-02T10:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000557812?sid=102"
-    },
-    {
-     "title": "'직원 400명 심야 소집' 이해욱 DL그룹 회장…강서경찰서 수사 착수",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202191359538"
-    },
-    {
-     "title": "경찰, '직원 심야 소집' DL 이해욱 회장 수사 착수…강서서 배당",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449857?sid=102"
     }
    ]
   },
   {
-   "keyword": "포스코 노사 단체교섭 마무리",
+   "keyword": "DL회장 심야 소집 수사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
+   "articles90": 29,
    "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T09:04:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-02T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[종합] '금요일 밤 직원소집' 이해욱 DL그룹 회장 고발사건…강서경찰서...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304637"
+    },
+    {
+     "title": "경찰, '갑질' 이해욱 DL 회장 수사",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361252?sid=102"
+    },
+    {
+     "title": "경찰, '심야 소집' DL 이해욱 사건 강서서 배당",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557812?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한지 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 28,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T09:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[이슈5] 백 번의 손길로 빚은 '한지'의 가치…유네스코 인류무형문화유...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932287?sid=102"
+    },
+    {
+     "title": "한지, 유네스코 인류무형문화유산 됐다(종합)",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-02T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162945?sid=103"
+    },
+    {
+     "title": "한지, 유네스코 인류무형문화유산 등재…경북도·안동시 한지 보존·산...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-02T10:22:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261202022154317"
+    }
+   ]
+  },
+  {
+   "keyword": "포스코 노사, 단체교섭 마무리",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T09:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 포스코 노사, 5개월 만에 교섭 마무리",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772510?sid=101"
+    },
     {
      "title": "포스코 노사, 2026년 단체교섭 조인식…5개월 교섭 마무리",
      "press": "m-i.kr",
@@ -65,56 +135,82 @@
      "press": "kyongbuk.co.kr",
      "publishedAt": "2026-12-02T10:20:00.000Z",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092978"
-    },
-    {
-     "title": "포스코, 5개월만 단체교섭 마무리…기본급 2.6%↑",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-02T10:12:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431528"
     }
    ]
   },
   {
    "keyword": "고경표 음주 송치",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T09:02:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T09:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고경표, 음주운전 불구속 송치",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291624"
+     "title": "고경표, '대탈출'서 분량 대폭 삭제→자막에 이름도 없어",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T10:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648137"
     },
     {
-     "title": "고경표 음주운전 사고, 공소청行…치상 혐의는 제외",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796206559531931006"
+     "title": "‘만취 운전’ 고경표, 피해자 진술에 갈린 운명…‘치상 혐의’ 가중처...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-02T10:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285065"
     },
     {
-     "title": "고경표, 눈물 사과 9일 만…'만취 사고' 불구속 송치, 치상 혐의는 제외",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T10:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086257"
+     "title": "눈물 사과 9일 만에 송치…고경표, ‘음주운전’ 혐의만 남았다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001148988"
     }
    ]
   },
   {
-   "keyword": "선거물품 대표 3명 구속영장",
+   "keyword": "이태현 KBS 사장 임명",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T09:03:00.000Z",
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T09:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, KBS 사장에 'PD 출신' 이태현 임명",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-02T10:32:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453546"
+    },
+    {
+     "title": "이 대통령, 이태현 KBS 사장 임명안 재가",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407620?sid=100"
+    },
+    {
+     "title": "李대통령, 이태현 KBS 사장 임명안 재가",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569656?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "특검, 업체 대표 3명 구속영장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T09:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,204 +235,106 @@
    ]
   },
   {
-   "keyword": "부산 조성환 감독 준PO",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T09:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] K리그2 준PO에서 서울 이랜드 상대하는 조성환 감독",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-02T10:13:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115440"
-    },
-    {
-     "title": "[K리그2 준PO 인터뷰] 비겨도 되는 서울 이랜드…김도균 감독은 \"유리한...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-02T09:58:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227535"
-    },
-    {
-     "title": "[kpo.live] '비겨도 탈락하는 부산' 조성환 감독 \"불리한 평가를 받는 건...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-02T09:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000090809"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T09:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주, ‘65살 정년연장+퇴직자 재고용 병행’ 법안 내일 발의",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T10:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835107?sid=102"
-    },
-    {
-     "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441419?sid=100"
-    },
-    {
-     "title": "민주당 정년연장특위 정년연장·재고용 결합한 법안 3일 발의",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197079"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 중앙당교 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T09:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'트럼프급' 김정은, 중국 권력 심장부서 \"배우고 싶다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523626?sid=104"
-    },
-    {
-     "title": "시진핑, 김정은에 '트럼프급' 파격 예우... 이후 톈진 방문에 무게",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969179?sid=104"
-    },
-    {
-     "title": "김정은 방중 이틀째, 중난하이서 차담…트럼프·푸틴급 예우(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359820?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "한동훈 제명 소송",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-02T09:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "의총 패싱한 장동혁 '조작 기소 특검' 규탄 집회…한동훈 제명효력정지...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-02T10:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980900?sid=100"
+    },
+    {
+     "title": "한동훈, '제명 징계' 법정으로…인용여부 따라 복당 갈림길(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477366?sid=100"
+    },
+    {
      "title": "“험난한 전쟁”…한동훈, 제명 10개월 만에 법적 대응",
      "press": "ichannela.com",
      "publishedAt": "2026-12-02T10:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369425?sid=100"
-    },
-    {
-     "title": "한동훈, 국힘 제명 무효 소송·효력정지 가처분 신청…징계 10개월 만",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T09:46:00.000Z",
-     "link": "https://www.viva100.com/article/20261202501512"
-    },
-    {
-     "title": "韓 '국힘 제명 징계' 불복…가처분 소송 제기",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197073"
     }
    ]
   },
   {
-   "keyword": "안덕수 국세청장 취임",
+   "keyword": "티오더",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T09:11:00.000Z",
-   "exclusive": false,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T09:38:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "안덕수 \"민생침해 탈세 엄정 대응\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361189?sid=101"
+     "title": "전국 35만대 보급 ‘티오더’ 외부 해킹…가맹점주 비번·고객 휴대전화...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-02T10:38:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261202519596?OutUrl=naver"
     },
     {
-     "title": "안덕수 신임 국세청장 “자본시장·부동산·민생 탈세 엄정 대응”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705460?sid=101"
+     "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359839?sid=101"
     },
     {
-     "title": "안덕수 국세청장 취임 \"신뢰받는 국세청 구현\"",
-     "press": "gndomin.com",
-     "publishedAt": "2026-12-02T09:11:00.000Z",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=499436"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 전작권 전환",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T09:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "吳 “북핵 고도화… 전작권 전환 신중해야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888887?sid=102"
-    },
-    {
-     "title": "주한미군 사령관 앞에선 오세훈 \"전작권 전환, 서두르는 것 능사 아냐\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449851?sid=102"
-    },
-    {
-     "title": "오세훈 \"전작권 서두르는 것 능사 아냐…동맹 신뢰가 최우선\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980873?sid=100"
+     "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+     "press": "boannews.com",
+     "publishedAt": "2026-12-02T09:52:00.000Z",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=147722"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1953,
-  "matched": 916,
-  "avgLeadMin": 720,
+  "flagged": 1958,
+  "matched": 921,
+  "avgLeadMin": 721,
   "recent": [
+   {
+    "keyword": "전광훈 영장심사 출석",
+    "hitKeyword": "세종 흉기난동 영장심사",
+    "hitAt": "2026-12-02T19:30:00+09:00",
+    "leadMin": 1928
+   },
+   {
+    "keyword": "전광훈 구속 영장심사",
+    "hitKeyword": "세종 흉기난동 영장심사",
+    "hitAt": "2026-12-02T19:30:00+09:00",
+    "leadMin": 1908
+   },
+   {
+    "keyword": "김유정",
+    "hitKeyword": "김유정 촬영 영상 공개",
+    "hitAt": "2026-12-02T19:30:00+09:00",
+    "leadMin": 567
+   },
+   {
+    "keyword": "SSG, 하인즈 영입 완료",
+    "hitKeyword": "하인즈 SSG 입단",
+    "hitAt": "2026-12-02T19:30:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "한양대 논술 부정행위 20대 구속",
+    "hitKeyword": "한양대 논술 부정행위",
+    "hitAt": "2026-12-02T19:30:00+09:00",
+    "leadMin": 29
+   },
    {
     "keyword": "우체국 73만명 개인정보 유출",
     "hitKeyword": "박보검 개인정보 거래 경고",
@@ -366,36 +364,6 @@
     "hitKeyword": "박보검 개인정보 거래 경고",
     "hitAt": "2026-12-02T19:00:00+09:00",
     "leadMin": 1585
-   },
-   {
-    "keyword": "20대 논술 부정행위 구속",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 69
-   },
-   {
-    "keyword": "한양대 논술 부정행위 구속",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "한양대 부정행위 20대 구속",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "mlb 직장폐쇄",
-    "hitKeyword": "MLB 직장폐쇄",
-    "hitAt": "2026-12-02T18:30:00+09:00",
-    "leadMin": 59
-   },
-   {
-    "keyword": "유준상 남경주 탄원 철회",
-    "hitKeyword": "남경주 선처 탄원 논란",
-    "hitAt": "2026-12-02T18:30:00+09:00",
-    "leadMin": 29
    }
   ]
  }
