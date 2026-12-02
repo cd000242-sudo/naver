@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T04:26:14.509Z",
+ "builtAt": "2026-12-02T04:36:17.773Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 61,
-   "recent20": 18,
-   "press": 43,
+   "articles90": 69,
+   "recent20": 15,
+   "press": 46,
    "firstArticleAt": "2026-12-02T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'백 번의 손길' 한지, 유네스코 인류무형유산 됐다...한국 24번째",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T04:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568174"
+     "title": "한지, 한국 24번째 인류무형유산 등재",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T04:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786524"
     },
     {
-     "title": "전통 한지 유네스코 인류무형유산 등재",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-02T04:22:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122466"
+     "title": "한지 등재 현장 찾은 전주·안동 시의장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476285?sid=103"
     },
     {
-     "title": "한지, 유네스코 등재…문화적 가치 국내외 알린다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358692?sid=103"
+     "title": "축하받은 한지 유네스코 등재 추진단",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476283?sid=103"
     }
    ]
   },
@@ -48,45 +48,117 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T02:58:00.000Z",
+   "articles90": 25,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-02T03:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "20년 묵은 광주공항 이전 난제 풀리나…특별시·무안군 3대 조건 전격 합...",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-02T04:18:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326404"
+     "title": "전남광주시·무안군, 광주 군공항 이전부지 조기 확정 ‘공동합의’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179820?sid=102"
     },
     {
-     "title": "광주 군·민간공항 무안 이전 ‘전격 합의’…호남반도체 청신호",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705301?sid=102"
+     "title": "전남광주시-무안군, 군공항 이전부지 조속 선정 전격 합의",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-02T04:32:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026257"
     },
     {
-     "title": "전남광주시-무안군, 군공항 이전부지 빠른 선정 전격 합의",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-02T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492346?sid=102"
+     "title": "李대통령 \"정치적 운명\" 이어 군공항 이전 합의…반도체 산단 탄력",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322515?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "양홍원 길거리 몸싸움 경찰 출동",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T03:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양홍원 근황, 이혼 후 길거리 몸싸움",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T04:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291381"
+    },
+    {
+     "title": "래퍼 양홍원, 웃통 벗고 길거리 난투극…경찰 앞 흡연까지",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654767?sid=102"
+    },
+    {
+     "title": "불륜 의혹→이혼→폭행 시비까지…양홍원, 잇단 구설",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-02T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274714?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "정년연장 합의 불발",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T03:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 합의 ‘불발’ 정년연장...민주당 3일 ‘2037년 65세’ 법안 발의",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-02T04:30:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259333"
+    },
+    {
+     "title": "與 정년연장특위 노사합의 불발…내일 중재안 발의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932106?sid=100"
+    },
+    {
+     "title": "노사 합의 끝내 불발…민주당, ‘2037년 정년 65세’ 법안 내일 발의 [종...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T04:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655806"
     }
    ]
   },
   {
    "keyword": "이재명 대통령 발언",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T02:57:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T03:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령 \"재외공관의 본질 역할은 대한민국 문화와 기업 활동의 ...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-02T04:30:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244920"
+    },
     {
      "title": "이 대통령 \"재외공관 역할 본질은 韓문화·기업 전초기지…장기적으론...",
      "press": "newsis.com",
@@ -98,76 +170,38 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-12-02T04:16:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632592"
-    },
-    {
-     "title": "李대통령 \"재외공관, 문화·기업 활동 전초기지 돼야\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T04:10:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568171"
     }
    ]
   },
   {
-   "keyword": "양홍원 길거리 몸싸움 경찰 출동",
+   "keyword": "엔비디아",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 18,
+   "articles90": 8,
    "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T03:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "불륜 의혹→이혼→폭행 시비까지…양홍원, 잇단 구설",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-02T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274714?sid=103"
-    },
-    {
-     "title": "[속보] ‘원현주와 이혼’ 양홍원, 상의 탈의한 채 길거리 난투극…결국...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T04:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152854"
-    },
-    {
-     "title": "'불륜 의혹' 양홍원, 상의 탈의한 채 길거리 몸싸움, 경찰까지 출동…파...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T04:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787178"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장 특위 소병훈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 0,
    "press": 8,
-   "firstArticleAt": "2026-12-02T03:05:00.000Z",
+   "firstArticleAt": "2026-12-02T03:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당 정년연장특위 본위원회의 '결론은?'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322414?sid=100"
+     "title": "엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개...내년 발사...",
+     "press": "aitimes.com",
+     "publishedAt": "2026-12-02T04:32:00.000Z",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218016"
     },
     {
-     "title": "민주당 정년연장특위 본위원회의 발언하는 소병훈 위원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322417?sid=100"
+     "title": "밴스 부통령, 엔비디아 이사회에 젠슨 황 복귀 설득 전화",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-02T04:24:00.000Z",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/447683"
     },
     {
-     "title": "정년연장특위 본위원회의 주재하는 소병훈 위원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322412?sid=100"
+     "title": "'네이버 참여' 엔비디아 차세대 AI '네모트론4'…내년 초 공개",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418919?sid=105"
     }
    ]
   },
@@ -176,13 +210,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 3,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-02T03:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘수능서 AI 활용 부정행위 시 최대 10년 응시 제한’ 법안…교육위, 통...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134750?sid=100"
+    },
     {
      "title": "수능 부정행위땐 응시 제한 10년으로 대폭 상향",
      "press": "hidomin.com",
@@ -194,12 +234,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-02T04:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395293?sid=102"
-    },
-    {
-     "title": "수능 AI 부정행위 땐 10년간 응시 제한…소급 적용도 추진",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418915?sid=100"
     }
    ]
   },
@@ -208,13 +242,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
+   "articles90": 13,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-02T03:00:00.000Z",
+   "firstArticleAt": "2026-12-02T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "과방위, 이태현 KBS 사장 후보자 인사청문보고서 與 주도 채택",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932108?sid=100"
+    },
     {
      "title": "위장전입·조세포탈·업무방해 등 혐의...이태현 KBS 사장 후보 고발한 ...",
      "press": "thepublic.kr",
@@ -226,44 +266,70 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T04:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009322386?sid=100"
-    },
-    {
-     "title": "'위장전입·조세포탈·업무방해' 이태현 KBS사장 후보자 고발 밝히는 국...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322384?sid=100"
     }
    ]
   },
   {
-   "keyword": "중국",
+   "keyword": "조희대 탄핵소추안 보고",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T04:06:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T03:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중국 인민일보 '1면'에 실린 김정은 방중…'첫 국빈 방문' 예우",
-     "press": "hankyung.com",
+     "title": "與, 조희대 대법원장 탄핵소추안 완성…법조계 움직임도 확산",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-02T04:32:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173474"
+    },
+    {
+     "title": "예산안 처리 마친 민주당, 조희대 탄핵 속도…260쪽 소추안 완성",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179819?sid=100"
+    },
+    {
+     "title": "민주당, 조희대 탄핵안 완성 \"오늘 지도부에 소추안 보고\"...김민석 \"조...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-02T04:00:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749785"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 외국인 관광객 1480만명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T04:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 외국인 관광객 10개월 만에 역대 최다…카드 소비 10조원 눈앞",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T04:34:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202131916105"
+    },
+    {
+     "title": "서울 외국인 관광객 1480만명 '역대 최다'...소비액 10조 육박",
+     "press": "slist.kr",
      "publishedAt": "2026-12-02T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360937?sid=100"
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786520"
     },
     {
-     "title": "중국 인민일보, 김정은 방중 소식 1면에 배치...\"첫 국빈 방문 예우\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441181?sid=104"
-    },
-    {
-     "title": "[한지, 유네스코 등재] 한지, 중국 선지·일본 화지와 무엇이 다른가",
-     "press": "dongponews.net",
-     "publishedAt": "2026-12-02T04:18:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62033"
+     "title": "서울 찾은 외국인 관광객 1480만영...역대 최다",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322452?sid=103"
     }
    ]
   },
@@ -272,10 +338,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T03:04:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -298,78 +364,38 @@
      "link": "https://m.entertain.naver.com/article/076/0004471542"
     }
    ]
-  },
-  {
-   "keyword": "서울 외국인 관광객 1480만명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 7,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T03:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 외국인 관광객 1480만명 '역대 최다'...소비액 10조 육박",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T04:22:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786520"
-    },
-    {
-     "title": "경복궁에 쏠린 외국인들의 시선",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322453?sid=103"
-    },
-    {
-     "title": "서울 찾은 외국인 관광객 1480만영...역대 최다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009322459?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "남주혁 한소희 하트비트 주연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T03:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남주혁X한소희, ‘하트비트’ 출연 확정…‘선업튀’ 제작진과 로맨스...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T04:14:00.000Z",
-     "link": "https://www.viva100.com/article/20261202500762"
-    },
-    {
-     "title": "남주혁·한소희, tvN ‘하트비트’ 주연 확정..애틋하고 달콤한 누아르...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-02T03:30:00.000Z",
-     "link": "http://www.breaknews.com/1255976"
-    },
-    {
-     "title": "남주혁·한소희, '하트비트'로 로맨스 호흡…'선재 업고 튀어' 제작진 재...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628974"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1954,
-  "matched": 899,
-  "avgLeadMin": 740,
+  "flagged": 1951,
+  "matched": 901,
+  "avgLeadMin": 729,
   "recent": [
+   {
+    "keyword": "100일의 거짓말",
+    "hitKeyword": "100일의 거짓말 종영",
+    "hitAt": "2026-12-02T13:30:00+09:00",
+    "leadMin": 1780
+   },
+   {
+    "keyword": "하츠투하츠 유튜브 1위",
+    "hitKeyword": "리센느 유튜브 인기 1위",
+    "hitAt": "2026-12-02T13:30:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "숭실대",
+    "hitKeyword": "숭실대 여학생 폭행",
+    "hitAt": "2026-12-02T13:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "하츠투하츠 유튜브 1위!",
+    "hitKeyword": "리센느 유튜브 인기 1위",
+    "hitAt": "2026-12-02T13:30:00+09:00",
+    "leadMin": 44
+   },
    {
     "keyword": "탬파베이 라스무센과 연장 계약",
     "hitKeyword": "밀러 샌디에이고 연장 계약",
@@ -405,30 +431,6 @@
     "hitKeyword": "클라라 상하이 집 공개",
     "hitAt": "2026-12-02T12:30:00+09:00",
     "leadMin": 832
-   },
-   {
-    "keyword": "논술",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-02T12:30:00+09:00",
-    "leadMin": 248
-   },
-   {
-    "keyword": "김건우 지옥에서 온 판사2",
-    "hitKeyword": "판사2 남자 주인공 교체",
-    "hitAt": "2026-12-02T12:30:00+09:00",
-    "leadMin": 55
-   },
-   {
-    "keyword": "지옥에서 온 판사2 김재영",
-    "hitKeyword": "판사2 남자 주인공 교체",
-    "hitAt": "2026-12-02T12:30:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "남경필 장남 구속심사 진행",
-    "hitKeyword": "세종 교직원 살해 구속심사",
-    "hitAt": "2026-12-02T12:00:00+09:00",
-    "leadMin": 5629
    }
   ]
  }
