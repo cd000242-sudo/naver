@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T11:31:38.831Z",
+ "builtAt": "2026-12-02T11:41:42.288Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "차기 하나은행장에 강성묵",
+   "keyword": "오정택 하나카드 대표",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 84,
-   "recent20": 27,
-   "press": 72,
+   "articles90": 66,
+   "recent20": 10,
+   "press": 55,
    "firstArticleAt": "2026-12-02T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차기 하나은행장 강성묵 내정…카드 사장엔 오정택",
-     "press": "kukinews.com",
+     "title": "하나카드 새 수장에 오정택...청라 시대 앞두고 ‘세대교체’",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-02T11:38:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261202027547956"
+    },
+    {
+     "title": "하나은행장 후보에 강성묵…하나카드 대표 후보에 오정택",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-02T11:38:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55465"
+    },
+    {
+     "title": "하나은행장에 강성묵 하나금융 부회장 내정…하나카드는 오정택 부사장",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T11:32:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026440"
+    }
+   ]
+  },
+  {
+   "keyword": "dl 이앤씨",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T10:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10년 만에 다시 경찰수사 받는 이해욱 DL그룹 회장...이번에도 '갑질' 혐...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-02T11:38:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207186"
+    },
+    {
+     "title": "'갑질' DL 이해욱 회장, 서울 강서경찰서에서 수사",
+     "press": "hansbiz.co.kr",
      "publishedAt": "2026-12-02T11:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020238"
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889723"
     },
     {
-     "title": "하나금융, 차기 하나은행장에 강성묵 내정…하나카드 사장에 오정택",
-     "press": "smarttimes.co.kr",
-     "publishedAt": "2026-12-02T11:28:00.000Z",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51138"
-    },
-    {
-     "title": "차기 하나은행장에 강성묵…카드 사장엔 오정택 발탁",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-02T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053209?sid=101"
+     "title": "경찰, '금요일 밤 직원 400명 소집' 이해욱 DL그룹 회장 고발 사건 수사...",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-02T11:26:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219317"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 15,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T10:02:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-02T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁, 여야 합의에도 미래기금 비판… \"대통령 한 사람이 1년에 100조...",
-     "press": "ujeil.com",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396321"
+     "title": "막판 타결로 '825조' 예산안 완성…본회의 의결만 남아",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T11:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932303?sid=100"
+    },
+    {
+     "title": "혁신당 \"내년 예산, 투명한 심사 거치지 않아\"…본회의 기권 예고",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323590?sid=100"
     },
     {
      "title": "與野, 예산안 시한 당일 '825조' 전격 합의",
      "press": "ujeil.com",
      "publishedAt": "2026-12-02T11:14:00.000Z",
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396318"
-    },
-    {
-     "title": "내년도 예산안 825조 원…지방재정에 10조 8천억 추가",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T11:08:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545787"
     }
    ]
   },
@@ -79,42 +111,75 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 1,
+   "articles90": 16,
+   "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-12-02T10:07:00.000Z",
+   "firstArticleAt": "2026-12-02T10:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한지, 세계유산 됐지만… 현실은 생존의 기로",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-02T11:36:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556504"
+    },
+    {
+     "title": "한지, 유네스코 인류무형문화유산에…한국 총 24건",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486618?sid=103"
+    },
     {
      "title": "천 년의 역사, 백 번의 손길…'한지' 인류무형유산 됐다",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-02T11:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523658?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "강성묵 차기 하나은행장 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T10:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하나은행장에 강성묵 낙점…카드 대표에 오정택",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-02T11:26:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975690"
     },
     {
-     "title": "문경 전통한지 제작기술, 유네스코 인류무형유산 대표목록 등재",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T11:10:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770445"
+     "title": "차기 하나은행장에 강성묵 하나금융 부회장…“신사업 추진 안목 갖춰”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T11:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766974?sid=101"
     },
     {
-     "title": "전통 한지, 한국 24번째 인류무형유산 등재",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T11:08:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545773"
+     "title": "차기 하나은행장에 강성묵 하나증권 대표…\"미래 신사업 추진할 안목\"",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-02T11:16:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065611181866123"
     }
    ]
   },
   {
    "keyword": "구속영장",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T10:06:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,46 +204,14 @@
    ]
   },
   {
-   "keyword": "포스코 노사 단체교섭 마무리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포스코 노사, 창사 첫 파업 진통 끝에 임금협상 마무리",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-02T11:22:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5062458"
-    },
-    {
-     "title": "포스코 노사, 2026년 단체교섭 마무리…기본급 2.6% 인상 타결",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-02T11:12:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321399"
-    },
-    {
-     "title": "포스코, 첫 파업 진통 끝 노사 교섭 마무리… 기본급 2.6% 인상",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-02T11:04:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45909"
-    }
-   ]
-  },
-  {
-   "keyword": "이태현 KBS 사장 임명 재가",
+   "keyword": "이태현 KBS 사장",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T10:06:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-02T10:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,77 +236,44 @@
    ]
   },
   {
-   "keyword": "유준상 남경주 탄원 철회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T10:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"성폭행 남경주 선처 탄원 철회하겠다\"...유준상, 피해자에 재차 사과",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419232?sid=102"
-    },
-    {
-     "title": "'남경주 옹호' 유준상, 구독자 4천 유튜브 '딸깍' 사과 역풍..46만 인스타...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T10:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648126"
-    },
-    {
-     "title": "유준상, 결국 ‘남경주 선처’ 탄원 철회 “친분에 치우쳐 경솔했다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569658?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정원오 의혹 김재섭 무혐의",
+   "keyword": "직보하라 자본시장 대전환위원장에",
    "sources": [
     "nate"
    ],
    "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-02T10:03:00.000Z",
+   "firstArticleAt": "2026-12-02T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘정원오 칸쿤 의혹’ 제기한 김재섭, 무혐의 결론에 “민주당 패배”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569663?sid=102"
+     "title": "\"부처 반대하면 직보하라\"…李대통령, 김용범 자본시장대전환위원장에...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-02T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122745?sid=101"
     },
     {
-     "title": "정원오 ‘칸쿤 출장 의혹’ 제기한 김재섭, 선거법 위반 무혐의",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062503?sid=100"
+     "title": "김용범 힘 실어준 李 \"자본시장 정책 제안 수용 안되면 직보하라\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361257?sid=100"
     },
     {
-     "title": "공소청, '정원오 칸쿤 의혹 제기' 김재섭 선거법 위반 무혐의 결론",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539565?sid=102"
+     "title": "李 대통령, 김용범 자본시장대전환위원장에 “부처 미수용 땐 직보하라...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T10:56:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656062"
     }
    ]
   },
   {
    "keyword": "티오더",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-12-02T10:17:00.000Z",
    "exclusive": false,
@@ -302,15 +302,21 @@
   {
    "keyword": "고경표 음주사고 송치",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-02T10:05:00.000Z",
+   "firstArticleAt": "2026-12-02T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "고경표, 음주운전 혐의 불구속 송치",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-02T11:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129971"
+    },
     {
      "title": "눈물 사과 9일 만에 송치…고경표, ‘음주운전’ 혐의만 남았다",
      "press": "mk.co.kr",
@@ -322,50 +328,13 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-02T10:18:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291624"
-    },
-    {
-     "title": "고경표 음주운전 사고, 공소청行…치상 혐의는 제외",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796206559531931006"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 전작권 전환",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T10:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오세훈, \"전작권 전환 서둘러선 안 돼..북핵이 판단 기준\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T11:08:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545779"
-    },
-    {
-     "title": "吳 “북핵 고도화… 전작권 전환 신중해야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888887?sid=102"
-    },
-    {
-     "title": "주한미군 사령관 앞에선 오세훈 \"전작권 전환, 서두르는 것 능사 아냐\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449851?sid=102"
     }
    ]
   },
   {
    "keyword": "서울 박재용 동점골",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 5,
@@ -398,10 +367,52 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1965,
-  "matched": 919,
-  "avgLeadMin": 715,
+  "flagged": 1967,
+  "matched": 924,
+  "avgLeadMin": 712,
   "recent": [
+   {
+    "keyword": "기아",
+    "hitKeyword": "미등기 아파트 전수조사",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 829
+   },
+   {
+    "keyword": "靑 북중 정상회담",
+    "hitKeyword": "북중 정상회담 협력",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 363
+   },
+   {
+    "keyword": "靑 북중 정상회담 기대",
+    "hitKeyword": "북중 정상회담 협력",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 333
+   },
+   {
+    "keyword": "집값 띄우기 전수조사",
+    "hitKeyword": "미등기 아파트 전수조사",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 303
+   },
+   {
+    "keyword": "김정은 시진핑 정상회담",
+    "hitKeyword": "북중 정상회담 협력",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 179
+   },
+   {
+    "keyword": "이해욱 회장 수사",
+    "hitKeyword": "이해욱 갑질 의혹",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "유준상 남경주 탄원 철회",
+    "hitKeyword": "유준상 남경주 탄원 철회",
+    "hitAt": "2026-12-02T20:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "이해욱 회장 사건 배당",
     "hitKeyword": "이해욱 갑질 의혹",
@@ -419,48 +430,6 @@
     "hitKeyword": "세종 흉기난동 영장심사",
     "hitAt": "2026-12-02T19:30:00+09:00",
     "leadMin": 1908
-   },
-   {
-    "keyword": "김유정",
-    "hitKeyword": "김유정 촬영 영상 공개",
-    "hitAt": "2026-12-02T19:30:00+09:00",
-    "leadMin": 567
-   },
-   {
-    "keyword": "SSG, 하인즈 영입 완료",
-    "hitKeyword": "하인즈 SSG 입단",
-    "hitAt": "2026-12-02T19:30:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "한양대 논술 부정행위 20대 구속",
-    "hitKeyword": "한양대 논술 부정행위",
-    "hitAt": "2026-12-02T19:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "우체국 73만명 개인정보 유출",
-    "hitKeyword": "박보검 개인정보 거래 경고",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 2689
-   },
-   {
-    "keyword": "우체국 개인정보 유출",
-    "hitKeyword": "박보검 개인정보 거래 경고",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 2663
-   },
-   {
-    "keyword": "우체국 개인정보 73만 유출",
-    "hitKeyword": "박보검 개인정보 거래 경고",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 2592
-   },
-   {
-    "keyword": "우체국 해킹 개인정보 유출",
-    "hitKeyword": "박보검 개인정보 거래 경고",
-    "hitAt": "2026-12-02T19:00:00+09:00",
-    "leadMin": 2512
    }
   ]
  }
