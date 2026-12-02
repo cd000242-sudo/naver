@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-01T23:51:54.545Z",
+ "builtAt": "2026-12-02T00:01:58.913Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "워런 버핏 별세, 96세.",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 85,
+   "recent20": 39,
+   "press": 73,
+   "firstArticleAt": "2026-12-01T23:23:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[워런 버핏 별세] 11세에 주식 산 소년에서 ‘오마하의 현인’까지",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655591"
+    },
+    {
+     "title": "“가치투자로 1조달러 기업 일궜다”…워런 버핏, 96세로 별세",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-01T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002250608?sid=101"
+    },
+    {
+     "title": "60년간 610만% 수익률…워런 버핏, 투자 역사에 남다",
+     "press": "peoplewatch.co.kr",
+     "publishedAt": "2026-12-01T23:58:00.000Z",
+     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612020001"
+    }
+   ]
+  },
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 19,
-   "press": 47,
+   "articles90": 72,
+   "recent20": 16,
+   "press": 50,
    "firstArticleAt": "2026-12-01T22:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "11월 물가 2.7%↑…석 달째 둔화에도 근원물가 2.9%로 반등",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418690?sid=101"
+     "title": "11월 물가 2.7% 올라…석유류 11.1%↑, 가공식품도 상승세",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-01T23:54:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244883"
     },
     {
-     "title": "재경차관 \"내년 물가 상승세 완화 전망에도 경계심 늦춰선 안 돼\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216002?sid=101"
+     "title": "11월 물가 2.7% 석 달째 둔화…가공식품·외식은 오히려 뛰었다",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/117/0004129754?sid=103"
     },
     {
-     "title": "석유류·가공식품에 소비자물가 2.7%↑…근원물가 더 올라 역전(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475340?sid=101"
+     "title": "11월 소비자물가 2.7% 상승…3개월 연속 2%대 중후반",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-01T23:52:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020016"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 47,
-   "recent20": 9,
-   "press": 41,
-   "firstArticleAt": "2026-12-01T22:22:00.000Z",
+   "articles90": 41,
+   "recent20": 7,
+   "press": 36,
+   "firstArticleAt": "2026-12-01T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,48 +93,48 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006418689?sid=101"
     },
     {
-     "title": "뉴욕증시, AI 기술주 강세에 3거래일 연속 상승…나스닥 1.3%↑",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020011"
-    },
-    {
      "title": "[마켓 프리뷰] 기술주 오른 美증시에...코스피, 5거래일 연속 상승 기대",
      "press": "ajunews.com",
      "publishedAt": "2026-12-01T23:50:00.000Z",
      "link": "https://www.ajunews.com/view/20261202084730946"
+    },
+    {
+     "title": "뉴욕증시, AI 기술주 강세에 3거래일 연속 상승…나스닥 1.3%↑",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-01T23:50:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020011"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 의회 출석",
+   "keyword": "트럼프 관세 정책",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-01T22:30:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T22:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 국가안보 위협 부인 \"기밀정보 안 줬다\"",
-     "press": "ohmynews.com",
+     "title": "“트럼프만 관리하면 돼” 손쉽게 대미외교 해결해 온 中, 젠슨 황이 가...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-01T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731305?sid=104"
+    },
+    {
+     "title": "트럼프 \"한국·일본·중국서 생산하면 고율 관세···미국 공장 건설 유...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-01T23:56:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161223"
+    },
+    {
+     "title": "中 전기차, 아르헨티나 자동차 관세 인하에 최대 수혜",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-01T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538008?sid=104"
-    },
-    {
-     "title": "11월 물가 2.7% 상승과 엔비디아 젠슨황 의회출석 등 이시각 주요뉴스",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-01T23:46:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447534"
-    },
-    {
-     "title": "외신들 \"러트닉 美상무장관, '엔비디아 사태' 의회 증언 불응\"",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-01T23:42:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209399"
+     "link": "https://n.news.naver.com/mnews/article/011/0004688434?sid=104"
     }
    ]
   },
@@ -111,13 +143,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 18,
    "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-01T22:27:00.000Z",
+   "firstArticleAt": "2026-12-01T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은·시진핑, 6개월 만에 회담… \"북중관계 발전, 제1전략사업\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453930"
+    },
     {
      "title": "김정은 \"북중, 가장 특수하고 공고한 전략적 관계\"…양국 밀착 과시",
      "press": "newsian.co.kr",
@@ -129,49 +167,43 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-01T23:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005850587?sid=100"
-    },
-    {
-     "title": "김정은 \"가장 특수한 전략관계\"…시진핑 \"김정은 영도 조선 지지\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004215979?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 관세 정책",
+   "keyword": "철도망계획 발표 관련",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-01T22:34:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-01T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[로드뷰] 트럼프, 중간선거 참패에도 \"관세가 미국 살려\"…경제적 역설...",
-     "press": "newsroad.co.kr",
+     "title": "당정 \"5차 국가철도망 계획, 103.6조 규모 확정...기존의 2.4배\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-01T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449361?sid=100"
+    },
+    {
+     "title": "[속보] 당정, 5차 철도망 계획 103.6조 규모 확정.. 비수도권 60% 반영",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-01T23:48:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68803"
+     "link": "https://n.news.naver.com/mnews/article/018/0006418684?sid=100"
     },
     {
-     "title": "트럼프 “관세 없었다면 미국은 세계의 웃음거리···한·중·일과 달리...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-01T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486413?sid=104"
-    },
-    {
-     "title": "'트럼프 로봇 포고령 한 달 만'…美 통상 수장, 현대차 보스턴다이내믹...",
-     "press": "theguru.co.kr",
-     "publishedAt": "2026-12-01T23:36:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=110469"
+     "title": "당정 “5차 철도망 계획 103.6조 규모 확정”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-01T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705212?sid=100"
     }
    ]
   },
   {
-   "keyword": "여자축구 벨기에 1-3 패배",
+   "keyword": "여자축구 벨기에에 1-3 패배",
    "sources": [
     "nate"
    ],
@@ -207,63 +239,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:28:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은·시진핑, 6개월 만에 회담… \"북중관계 발전, 제1전략사업\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453930"
+    },
+    {
+     "title": "김정은 국빈 방중 \"의전은 화려, 실속은 빈약\"…'한국 패싱' 지적도",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-01T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418694?sid=104"
+    },
     {
      "title": "北 \"김정은·시진핑, 회담서 주권·안보 공동 수호 뜻 모아\"",
      "press": "ajunews.com",
      "publishedAt": "2026-12-01T23:36:00.000Z",
      "link": "https://www.ajunews.com/view/20261202082804840"
-    },
-    {
-     "title": "북미회담 구애하던 트럼프, 김정은 방중에 이틀째 침묵…왜?",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357582?sid=104"
-    },
-    {
-     "title": "김정은 방중 환영연회 진행",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-01T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475236?sid=100"
     }
    ]
   },
   {
    "keyword": "승리 아내 응급실행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T22:23:00.000Z",
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공항서 얼굴 가렸던 승리 '만삭 아내'…그날 밤 자궁수축에 응급실행",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-01T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654706?sid=102"
+    },
+    {
+     "title": "승리 만삭 아내, 신상노출에 응급실行 \"스트레스 '자궁수축'\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T23:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014357634"
+    },
     {
      "title": "승리 만삭 아내, '신상 노출' 공항 취재에 응급실行…\"스트레스로 자궁...",
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-01T23:45:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000641868"
+    }
+   ]
+  },
+  {
+   "keyword": "이광수♥이선빈 배드민턴 데이트",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-01T22:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'열애 9년차' 이광수♥이선빈, 공원서 배드민턴 데이트 포착",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-01T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129749"
     },
     {
-     "title": "승리 아내, 공항 취재 후 응급실행…“극심한 스트레스에 자궁수축”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-01T23:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005771964"
+     "title": "9년째 예쁘게 만나는데 “결혼 안할거면 놔줘라?”…이광수♥이선빈, 커...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T23:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001284864"
     },
     {
-     "title": "승리 \"임신 8개월 아내, 공항 취재 후 복부 통증으로 응급실행\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-01T23:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769483"
+     "title": "마스크·모자도 없이… 공원서 배드민턴 데이트 딱 걸린 '톱배우 커플'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179569"
     }
    ]
   },
@@ -272,10 +335,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T22:26:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -305,7 +368,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-01T22:58:00.000Z",
    "exclusive": false,
@@ -332,12 +395,44 @@
    ]
   },
   {
+   "keyword": "김민재 결장 뮌헨 8강행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T22:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이영준, 시즌 2호 도움…뮌헨 김민재는 꿀맛 휴식",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T23:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/422/0000932007"
+    },
+    {
+     "title": "김민재 결장 뮌헨, 헤르타 꺾고 포칼컵 8강행",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T23:31:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014357590"
+    },
+    {
+     "title": "'김민재 결장' 뮌헨, 베를린 6대 1 대파하고 포칼 8강행",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-01T22:58:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/055/0001407408"
+    }
+   ]
+  },
+  {
    "keyword": "상어",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-01T23:10:00.000Z",
    "exclusive": false,
@@ -350,23 +445,23 @@
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114351"
     },
     {
+     "title": "[날씨] 아기상어의 깜짝 변신!…\"낮엔 포근, 오후부터 비\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-01T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523467?sid=103"
+    },
+    {
      "title": "\"숏폼 드라마부터 아기상어까지\"…삼성 TV 플러스, 콘텐츠 라인업 강화",
      "press": "ajunews.com",
      "publishedAt": "2026-12-01T23:10:00.000Z",
      "link": "https://www.ajunews.com/view/20261202080526742"
-    },
-    {
-     "title": "[닐씨] 아기상어의 깜짝 변신!…\"낮엔 포근, 오후부터 비\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523467?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1918,
+  "flagged": 1923,
   "matched": 884,
   "avgLeadMin": 733,
   "recent": [
