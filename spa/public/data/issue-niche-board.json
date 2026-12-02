@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-01T21:33:21.284Z",
+  "publishedAt": "2026-12-02T03:32:56.960Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 17,
     "candidates": 240,
     "niche": 0,
-    "preemption": 3,
+    "preemption": 4,
     "pending": 0
   },
   "freeSample": {
@@ -15,6 +15,354 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "제주 퀵배달 침입",
+      "issue": "제주 퀵배달 침입",
+      "topic": "제주 퀵배달 침입",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 108,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 108",
+        "선점 후보 — 경쟁 문서 108건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "퀵배달이라 속여 여성 집에 침입·폭행한 30대가 마약 양성 반응을 보여서",
+        "basis": "뉴스 헤드라인 3건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "제주 퀵배달 침입 30대 마약 양성 사건 경위",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "제주 퀵배달 침입 수법 듣고 나서 한밤중에 문 함부로 못 열겠더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T03:30:17.535Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "렌즈 제로 4B",
+      "issue": "렌즈 제로",
+      "topic": "렌즈 제로",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 106,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 106",
+        "선점 후보 — 경쟁 문서 106건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "샤오미가 픽셀 단위 공간을 인식하는 4B 모델 '렌즈 제로'를 공개해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "렌즈 제로 4B 샤오미 공간 인식 AI 모델 성능 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "렌즈 제로 4B가 픽셀 단위로 공간을 읽는다는데 여기서 좀 갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T03:30:17.535Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오유진 역전극",
+      "issue": "오유진",
+      "topic": "오유진",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 119,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 119",
+        "선점 후보 — 경쟁 문서 119건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오유진 역전극 5년 만에 되찾은 여자기성전 통산 7번째 우승",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오유진 역전극 1패 뒤 흐름이 묘하게 바뀌던데 9단 바둑 다시 봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오유진 프로필",
+          "searchVolume": 6750,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오유진 바둑",
+          "searchVolume": 1610,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오유진 9단",
+          "searchVolume": 120,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오유진 프로필",
+          "searchVolume": 6750,
+          "documentCount": 2463,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 바둑",
+          "searchVolume": 1610,
+          "documentCount": 3903,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 9단",
+          "searchVolume": 120,
+          "documentCount": 5415,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 바둑기사",
+          "searchVolume": 50,
+          "documentCount": 2559,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T03:30:17.535Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오유진 통산 타이틀",
+      "issue": "오유진",
+      "topic": "오유진",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 198,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 198",
+        "선점 후보 — 경쟁 문서 198건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오유진 통산 타이틀 7번째, 5년 만에 여자기성전 우승",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오유진 통산 타이틀 숫자 늘어가는 걸 보다가 바둑 이력을 다시 찾아봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오유진 프로필",
+          "searchVolume": 6750,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오유진 나이",
+          "searchVolume": 3680,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오유진 바둑",
+          "searchVolume": 1610,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오유진 프로필",
+          "searchVolume": 6750,
+          "documentCount": 2463,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 나이",
+          "searchVolume": 3680,
+          "documentCount": 4628,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 바둑",
+          "searchVolume": 1610,
+          "documentCount": 3903,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 9단",
+          "searchVolume": 120,
+          "documentCount": 5415,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오유진 바둑기사",
+          "searchVolume": 50,
+          "documentCount": 2559,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-02T03:30:17.535Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "크루온에이아이 모티프",
       "issue": "크루온에이아이",
@@ -88,7 +436,8 @@
       "monetize": null,
       "measuredAt": "2026-12-01T21:30:13.701Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "간호조무사 라운딩 뜻",
@@ -216,7 +565,8 @@
       },
       "measuredAt": "2026-12-01T21:30:13.701Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "크루온에이아이 협력",
@@ -278,7 +628,8 @@
       "monetize": null,
       "measuredAt": "2026-12-01T21:30:13.701Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "크루온에이아이 AI동료",
@@ -328,69 +679,6 @@
         },
         "home": {
           "text": "크루온에이아이 AI동료가 모티프랑 손잡은 이유 많이들 궁금해하더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-01T09:51:27.301Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "렌즈제로 4B",
-      "issue": "렌즈 제로",
-      "topic": "렌즈 제로",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 105,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 105",
-        "선점 후보 — 경쟁 문서 105건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "샤오미가 공간 인식 4B 모델 렌즈 제로 공개",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "렌즈제로 4B 샤오미가 공개한 픽셀 단위 공간인식",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "샤오미 렌즈제로 4B 픽셀 단위 공간인식에서 다들 놓치는 게 있더라고요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -2439,30 +2727,30 @@
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "귀국한 조희대 대법원장",
+      "issue": "여야 예산안 합의",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
-      "isHot": true,
-      "why": "순방 마친 대법원장이 탄핵 격랑 속 일주일 만에 출근",
+      "isHot": false,
+      "why": "여야가 정부안보다 4.1조 순증한 825조 예산안에 합의해서",
       "headlines": [
         {
-          "title": "귀국한 조희대 대법원장",
+          "title": "여야, 내년도 예산안 합의…정부안 比 4.1조 순증",
           "press": "newsis.com",
-          "publishedAt": "2026-12-01T14:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014357326?sid=102"
+          "publishedAt": "2026-12-02T00:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014357908?sid=100"
         },
         {
-          "title": "조희대 대법원장 귀국",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T14:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475041?sid=102"
+          "title": "여야, 2년 연속 예산안 기한 내 합의‥정부안보다 4.1조 순증",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-02T00:23:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001539416?sid=100"
         },
         {
-          "title": "'대법원장 탄핵' 격랑 속 순방 마친 조희대…오늘 일주일만에 출근",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-01T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009321325?sid=102"
+          "title": "여야, 내년도 예산안 합의…정부안보다 4.1조 순증한 825조",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-02T01:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001980797?sid=100"
         }
       ],
       "concentrated": [],
@@ -2470,211 +2758,35 @@
       "rowCount": 0
     },
     {
-      "issue": "강균성 아내 유하진",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "강균성이 동상이몽2에서 14살 연하 아내 유하진 공개",
-      "headlines": [
-        {
-          "title": "강균성, 옷으로 신혼집 점령…♥유하진 \"혼자 살아\"",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-01T14:18:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009321214"
-        },
-        {
-          "title": "강균성, '강민경 닮은' 14살 연하 아내 ♥유하진 공개 \"아이돌 연습생 출...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-01T14:25:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004471384"
-        },
-        {
-          "title": "‘동상이몽2' 강균성 와이프 유하진, 신혼집→결혼식 현장 공개",
-          "press": "enter.etoday.co.kr",
-          "publishedAt": "2026-12-01T13:36:00.000Z",
-          "link": "https://enter.etoday.co.kr/news/view/306044"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "강균성",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "남경주 탄원서 논란",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "제자 성폭행 남경주 선처 탄원서에 유준상·송승환 사과",
-      "headlines": [
-        {
-          "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T12:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475010?sid=103"
-        },
-        {
-          "title": "유준상, 결국 고개 숙였다…\"남경주 탄원서, 신중치 못한 판단\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-01T01:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005360348?sid=102"
-        },
-        {
-          "title": "'남경주 선처 탄원서 논란' 일파만파…유준상·송승환 고개 숙였다",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-01T20:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001274650?sid=103"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "남경주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "남경주 탄원서",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "한국 U-17 32강",
+      "issue": "조희대 탄핵소추안",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "한국 U-17 월드컵 32강 한일전 0-3 완패로 탈락",
+      "why": "여당이 조희대 대법원장 탄핵소추안을 완성해 지도부에 보고해서",
       "headlines": [
         {
-          "title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-01T14:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004012834?sid=104"
+          "title": "김민석 \"조희대 탄핵소추안, 거의 정리된 단계\"",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-01T01:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001980635?sid=100"
         },
         {
-          "title": "'조별리그 12골' 화력 침묵…한국 U-17 축구, 월드컵 32강 한일전서 0-3 ...",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-01T16:04:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/014/0005612749"
-        },
-        {
-          "title": "축구 막내들도 일본 벽 못 넘었다…U-17 월드컵서 0-3 완패",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-01T15:15:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/025/0003569408"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "세종 중학교 구속영장",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "세종 중학교 흉기 난동 30대에 살인 혐의 구속영장 신청",
-      "headlines": [
-        {
-          "title": "세종 중학교 흉기 난동 30대 구속영장…살인·살인미수 혐의",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-01T12:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009321185?sid=102"
-        },
-        {
-          "title": "경찰, '세종 중학교 흉기 난동' 피의자 구속영장 신청…살인 혐의",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-01T13:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000523447?sid=102"
-        },
-        {
-          "title": "세종 중학교 흉기 난동범 구속영장 신청…살인·살인미수 혐의",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-01T13:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006418535?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "정책",
-      "issueType": "policy",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "미국 인구 236년 만에 첫 감소, 중국 무비자 2028년 연장",
-      "headlines": [
-        {
-          "title": "미국 인구 사상 첫 감소 예상…강경 이민정책탓 236년만에 줄어",
+          "title": "변협·여변 前회장 성명 \"조희대 탄핵, 국회가 상급심되겠다는 것\"",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T19:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475080?sid=104"
+          "publishedAt": "2026-12-02T00:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475483?sid=102"
         },
         {
-          "title": "中, 한국 등 무비자 정책 2028년 말까지 연장",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-01T08:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004688217?sid=104"
-        },
-        {
-          "title": "李대통령, 민생정책 제안 '민생대전환위' 구성…위원장에 우원식",
+          "title": "조희대 탄핵 초읽기…與 \"지도부에 소추안 보고\"",
           "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-01T05:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004215740?sid=100"
+          "publishedAt": "2026-12-02T02:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004216114?sid=100"
         }
       ],
       "concentrated": [
         {
-          "keyword": "정책 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "3s 정책",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 평가 기준",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 개념",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 결정",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "정책 논제",
+          "keyword": "조희대",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -2683,40 +2795,1054 @@
       "rowCount": 0
     },
     {
-      "issue": "북중 정상회담",
+      "issue": "발언하는 이재명 대통령",
       "issueType": "fresh",
       "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "이재명 대통령이 재외공관 업무보고에서 발언해서",
+      "headlines": [
+        {
+          "title": "재외공관 업무보고에서 발언하는 이재명 대통령",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-02T01:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475740?sid=100"
+        },
+        {
+          "title": "재외공관 업무보고 발언하는 이재명 대통령",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-02T01:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009321918?sid=100"
+        },
+        {
+          "title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지...",
+          "press": "donga.com",
+          "publishedAt": "2026-12-02T02:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003766834?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이재명",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이재명 대통령",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "워런 버핏 별세",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "'오마하의 현인' 워런 버핏이 향년 96세로 별세해서",
+      "headlines": [
+        {
+          "title": "[2보] '오마하의 현인' 워런 버핏 별세…향년 96세",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-01T23:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475274?sid=104"
+        },
+        {
+          "title": "'투자의 귀재' 워런 버핏 별세…향년 96세",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-01T23:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000654688?sid=104"
+        },
+        {
+          "title": "‘전설적 투자자’ 워런 버핏 별세…향년 96세",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-01T23:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012305168?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "워런버핏",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "워런",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "제주 퀵배달 침입",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "퀵배달이라 속여 여성 집에 침입·폭행한 30대가 마약 양성 반응을 보여서",
+      "headlines": [
+        {
+          "title": "\"퀵배달 왔다\" 여성 집 침입·폭행 30대, 마약 간이검사 양성",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-02T02:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475857?sid=102"
+        },
+        {
+          "title": "\"퀵배달\"이라 속여 한밤중 혼자 있는 여성 집 침입·폭행한 30대",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-02T01:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009322005?sid=102"
+        },
+        {
+          "title": "[기획]3社\"M2M<모바일 對기계>시장 우리가 왕\"3色",
+          "press": null,
+          "publishedAt": "2005-09-28T06:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0000186539?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "위장 결혼",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "dead",
+      "isHot": true,
+      "why": "우크라이나 남성들이 징집을 피하려 장모와 위장결혼하는 사례가 속출해서",
+      "headlines": [
+        {
+          "title": "\"우크라 남성들 징집 피하려 장모와도 위장결혼\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-11-29T09:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016469931?sid=104"
+        },
+        {
+          "title": "“우크라 남성들, 징집 피하려 장모와 위장결혼 사례 속출”",
+          "press": "segye.com",
+          "publishedAt": "2026-11-29T21:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004179116?sid=104"
+        },
+        {
+          "title": "아내와 이혼하고 58년생 장모와 결혼… '징집 기피' 우크라 남성들, 위장...",
+          "press": "fnnews.com",
+          "publishedAt": "2026-11-29T22:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005611367?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "위장결혼 처벌",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "위장결혼 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "위장결혼 영어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "위장결혼 벌금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "위장결혼 혼인무효",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "위장결혼 적발",
+          "reason": "단속 여부 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "체코 원전 시공사",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "dead",
+      "isHot": true,
+      "why": "산업부 차관이 체코 원전의 신규 시공사를 신속·공정하게 선정해야 한다고 밝혀서",
+      "headlines": [
+        {
+          "title": "산업부 차관 \"체코 원전 신규 시공사, 신속·공정하게 선정해야\"",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-02T02:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005612982?sid=101"
+        },
+        {
+          "title": "산업차관, 체코 원전사업 점검 \"역량있는 새 시공사 선정돼야\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-02T02:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475851?sid=101"
+        },
+        {
+          "title": "산업부, “체코 원전 사업 새 시공사 이른 시일 내 찾을 터”",
+          "press": "kookje.co.kr",
+          "publishedAt": "2026-12-02T02:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/658/0000162861?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "체코원전 시공사 포기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오유진",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
+      "headlines": [
+        {
+          "title": "오유진, 5년 만에 여자기성전 우승…통산 7번째 타이틀",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-01T22:05:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/001/0016475187"
+        },
+        {
+          "title": "바둑 오유진, 5년 만에 여자기성전 정상…통산 7번째 우승",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-02T02:37:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/003/0014358496"
+        },
+        {
+          "title": "오유진 9단, 5년 만에 여자기성전 정상 탈환…통산 7번째 우승",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-02T01:15:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/421/0009321878"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "트로트가수 오유진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오유진 바둑",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오유진 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오유진 배우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가수 오유진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바둑 오유진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오유진 출연료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오유진 키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오유진 다음 대회",
+          "reason": "차기 일정 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오유진 랭킹",
+          "reason": "순위 변동 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오유진 인터뷰",
+          "reason": "우승 소감 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "미공개 M&A 정보",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "미공개 M&A 정보를 이용해 200억대 부당이득을 챙긴 상장사·PEF 임원이 적발돼서",
+      "headlines": [
+        {
+          "title": "미공개 M&A 정보 이용 200억 부당이득…상장사 임원 등 압수수색",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-02T02:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012305331?sid=101"
+        },
+        {
+          "title": "M&A 정보 빼돌려 200억 꿀꺽…상장사·PEF 운용사 임원들 딱 걸렸다",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-02T02:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449493?sid=101"
+        },
+        {
+          "title": "미공개 M&A 정보로 200억대 부당이득…상장사·PEF 임원 적발",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-02T02:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009322097?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "미공개",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "트럼프",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "트럼프가 젠슨 황의 '불륜녀 중국 첩자' 관련 발언을 진실해 보인다며 감쌌기 때문",
+      "headlines": [
+        {
+          "title": "트럼프, 젠슨 황 또 감싸…\"매우 진실한 진술\"",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-01T19:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001407368?sid=104"
+        },
+        {
+          "title": "트럼프 \"'불륜녀 中첩자인줄 몰랐다' 젠슨황 발언 진실해보여\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-01T17:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475078?sid=104"
+        },
+        {
+          "title": "트럼프 \"'불륜녀 중국 첩자인줄 몰랐다' 젠슨황 진실해보여\"",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-01T21:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005360749?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "트럼프 임기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 이란",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 젠슨황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 김정은",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 중간선거",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 코인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 탄핵",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "트럼프 반도체 지분",
+          "reason": "정책 방향 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "44년 만 김정은 국빈 방중, 시진핑과 베이징 정상회담",
+      "why": "오픈AI의 올해 현금 소모액이 60조원으로 연초 전망보다 80% 늘어서",
       "headlines": [
         {
-          "title": "방중 첫날 북중 정상회담…내일 단독 회담 추가 가능성",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-01T11:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001407305?sid=104"
+          "title": "AI 커닝으로 얼룩진 대학 입시…대학생 절반 \"올해 대입 신뢰 못 해\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-02T00:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014357851?sid=105"
         },
         {
-          "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T12:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475006?sid=104"
+          "title": "아마존, 오픈웨이트 AI '에르고' 공개…17조 추가 자금조달",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-01T22:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449328?sid=101"
         },
         {
-          "title": "[속보] ‘44년 만의 국빈 방문’ 김정은·시진핑 베이징서 정상회담",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-01T09:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005771844?sid=100"
+          "title": "대학생 2명 중 1명 \"올해 대입 신뢰 못 해\"…AI 부정행위에 우려",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-02T01:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001980793?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "북중",
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 김정원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 상장일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai ceo",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
+      "nextWave": [
+        {
+          "keyword": "오픈AI 상장일",
+          "reason": "IPO 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 추가 투자",
+          "reason": "자금 조달 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 수익성",
+          "reason": "흑자 전환 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 구독료 인상",
+          "reason": "비용 전가 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "노타",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "AI 추론 효율화 기업 노타가 SBVA·SK네트웍스 등에서 334억원 투자를 유치해서",
+      "headlines": [
+        {
+          "title": "SBVA, AI 추론 효율화 기업 노타에 재투자…\"상장 이후 성장 지원\"",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-02T02:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449536?sid=101"
+        },
+        {
+          "title": "노타, SBVA·SK네트웍스 등에서 334억원 투자 유치",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-01T08:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016474717?sid=101"
+        },
+        {
+          "title": "SBVA, 노타에 재투자…254억원 CB 인수로 상장 후 지원",
+          "press": "bloter.net",
+          "publishedAt": "2026-12-02T02:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/293/0000094141?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "노타 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 주가 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 ai 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 교통",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 실적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노타 적자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "노타 상장일",
+          "reason": "IPO 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "노타 공모가",
+          "reason": "청약 조건 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "노타 주관사",
+          "reason": "상장 절차 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "노타 실적",
+          "reason": "기업 가치 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "노타 보호예수",
+          "reason": "물량 부담 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "미국 학부모들이 학교의 제미나이 AI 보급에 반발해 구글에 소송을 제기해서",
+      "headlines": [
+        {
+          "title": "\"학교서 제미나이 빼라\" 美 학부모들, 구글에 소송",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002447791?sid=105"
+        },
+        {
+          "title": "서울시향-구글, AI 음악 창작 협력…12일 첫 공연",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-01T07:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012304677?sid=103"
+        },
+        {
+          "title": "두 아이 키우던 ‘토종 문과생’, 구글 계약직서 부사장 오르다 [팩플]",
+          "press": "joongang.co.kr",
+          "publishedAt": "2026-12-01T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/025/0003569441?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 홈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 청소년 보호",
+          "reason": "조치 내용 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "렌즈 제로",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "샤오미가 픽셀 단위 공간을 인식하는 4B 모델 '렌즈 제로'를 공개해서",
+      "headlines": [
+        {
+          "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-01T08:42:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217991"
+        },
+        {
+          "title": "“세무사 수석 도와” “적발 제로”… 2만3000명 채널에 은밀한 광고",
+          "press": "segye.com",
+          "publishedAt": "2026-11-18T01:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004176110?sid=102"
+        },
+        {
+          "title": "\"수능 끝났다, 내년엔 AI 콘택트렌즈 나올 것\"... 안민석 \"인간 고유 역...",
+          "press": "hankookilbo.com",
+          "publishedAt": "2026-11-23T19:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/469/0000967326?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "렌즈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "렌즈 제로 공개",
+          "reason": "출시 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "렌즈 제로 탑재",
+          "reason": "적용 기기 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "렌즈 제로 활용",
+          "reason": "용도 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "샤오미",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "삼성이 중남미 스마트폰 1위를 지킨 가운데 2위 샤오미 물량이 31% 줄어서",
+      "headlines": [
+        {
+          "title": "삼성전자, 스마트폰 중남미 1위 수성…2위 샤오미 물량 31%↓",
+          "press": "econovill.com",
+          "publishedAt": "2026-12-01T02:04:00.000Z",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=759029"
+        },
+        {
+          "title": "샤오미 인상 배경은 메모리값 4배 가까이…512GB 폰 부품 원가 1,500위안...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-01T18:40:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1179538"
+        },
+        {
+          "title": "샤오미 첫 소형 OLED 태블릿 나오나…아이패드 미니에 도전장",
+          "press": "kbench.com",
+          "publishedAt": "2026-12-01T07:08:00.000Z",
+          "link": "https://kbench.com/?q=node/283791"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "샤오미 워치",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 전기차",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 폰",
+          "searchVolume": 3720,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 보조배터리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 로봇청소기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 yu7",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 공기청정기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "샤오미 가습기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "샤오미 신제품",
+          "reason": "출시 라인업 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "샤오미 태블릿 출시",
+          "reason": "출시일 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "샤오미 18 폴드",
+          "reason": "폴더블 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "딥시크",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "딥시크가 미국과의 AI 기술 격차가 3~6개월에서 9개월로 벌어졌다고 밝혀서",
+      "headlines": [
+        {
+          "title": "中 딥시크와 오픈 모델 맞불…아마존 '빠르고 싼 AI' 에르고 공개",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-02T01:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014358026?sid=105"
+        },
+        {
+          "title": "아마존, 오픈웨이트 AI 모델 ‘에르고’ 공개… 자체 칩 앞세워 딥시크...",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-01T17:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001208692?sid=105"
+        },
+        {
+          "title": "딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-01T08:20:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217993"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "딥시크 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 맨즈헤어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "중국 딥시크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 유료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 쇼크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 한국어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "딥시크 v4 출시",
+          "reason": "신모델 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "딥시크 격차 원인",
+          "reason": "칩 규제 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "딥시크 에이전트",
+          "reason": "사업 확장 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "EU",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "프랑스가 EU '메이드 인 유럽' 우대에 한국·일본을 포함하는 데 반대해서",
+      "headlines": [
+        {
+          "title": "프랑스, EU '메이드 인 유럽' 우대에 한국·일본 포함 반대",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-01T17:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016475077?sid=104"
+        },
+        {
+          "title": "프랑스, EU '메이드 인 유럽 우대'에 한일 포함 반발…법안 저지 경고",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-01T20:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014357430?sid=104"
+        },
+        {
+          "title": "유로존, 11월 인플레이션 완화…그래도 금리인상 가능성 \"96%\"",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-01T13:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005360711?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "eu 신발사이즈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "eu 플러그",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "EU 한국 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "eu 입국 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "eu 국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "eu 돈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "EU 관세",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "eu 국가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "한국 EU 수출",
+          "reason": "국내 영향 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "프랑스 EU 반대",
+          "reason": "저지 성패 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -2804,710 +3930,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "러시아",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "나토가 러시아에 경고, 에스토니아 국경 전면 폐쇄",
-      "headlines": [
-        {
-          "title": "나토 수장, 러시아에 \"우리가 더 강력…적대행위 멈춰라\"(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T17:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475069?sid=104"
-        },
-        {
-          "title": "러시아 공습에 키이우 英 대사관저도 피해",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-01T15:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001208685?sid=104"
-        },
-        {
-          "title": "에스토니아, 러시아 국경 전면폐쇄…라트비아도 버스운행 금지",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-01T06:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005449014?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "러시아 우크라이나",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 전투기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 군용기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 전쟁",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 대통령",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 여행",
-          "searchVolume": 5150,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 환율",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "러시아 네덜란드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "러시아 국경 재개",
-          "reason": "폐쇄 기간 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "러시아 제재",
-          "reason": "추가 제재 전망",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽 IPO 최대 피해자로 오픈AI 거론, GPT-6 AWS 적용",
-      "headlines": [
-        {
-          "title": "\"앤트로픽 IPO 최대 피해자는 오픈AI\" 평가, 이유는?",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-01T13:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005449240?sid=104"
-        },
-        {
-          "title": "샘 올트먼 \"AI 혁신 내년 더 가속\"…AWS에 'GPT-6 사이버' 적용",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T20:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475092?sid=105"
-        },
-        {
-          "title": "샘 올트먼 \"AWS에 GPT6 사이버 제공...AI해킹 공포 속 한 줄기 빛\"",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-01T19:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006418566?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 김정원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 상장일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "오픈AI 상장",
-          "reason": "상장 여부 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "노타",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "노타가 SBVA·SK네트웍스서 334억 전략적 투자 유치",
-      "headlines": [
-        {
-          "title": "노타, SBVA·SK네트웍스 등에서 334억원 투자 유치",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T08:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016474717?sid=101"
-        },
-        {
-          "title": "노타, 334억원 전략적 투자 유치…AI 최적화 사업 확장",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-01T08:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002447757?sid=105"
-        },
-        {
-          "title": "노타, 334억원 규모 투자 유치…글로벌 AI 추론 시장 공략",
-          "press": "news.mtn.co.kr",
-          "publishedAt": "2026-12-01T08:00:00.000Z",
-          "link": "https://news.mtn.co.kr/article/2026120116584235905"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "노타 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 ai 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 교통",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 실적",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 적자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노타 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "노타 상장일",
-          "reason": "IPO 시점 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "노타 공모가",
-          "reason": "상장 조건 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "노타 주가 전망",
-          "reason": "투자자 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "노타 기술력",
-          "reason": "사업 경쟁력 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "노타 엔비디아",
-          "reason": "협력 관계 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "서울시향과 구글이 AI 음악 창작 협력, 12일 첫 공연",
-      "headlines": [
-        {
-          "title": "서울시향-구글, AI 음악 창작 협력…12일 첫 공연",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-01T07:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012304677?sid=103"
-        },
-        {
-          "title": "교육부, 구글·메타와 청소년 불법영상물·온라인 도박 대응",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-01T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014355862?sid=102"
-        },
-        {
-          "title": "제미나이로 만든 관현악캐럴 '서울의 고요한 밤'…서울시향 초연",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T07:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016474432?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 홈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "구글 메타 협력",
-          "reason": "불법영상 대응",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "렌즈 제로",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "샤오미가 픽셀 단위 공간 인식 4B 모델 렌즈 제로 공개",
-      "headlines": [
-        {
-          "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-01T08:42:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217991"
-        },
-        {
-          "title": "“세무사 수석 도와” “적발 제로”… 2만3000명 채널에 은밀한 광고",
-          "press": "segye.com",
-          "publishedAt": "2026-11-18T01:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004176110?sid=102"
-        },
-        {
-          "title": "\"수능 끝났다, 내년엔 AI 콘택트렌즈 나올 것\"... 안민석 \"인간 고유 역...",
-          "press": "hankookilbo.com",
-          "publishedAt": "2026-11-23T19:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/469/0000967326?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "렌즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "렌즈 제로 적용",
-          "reason": "탑재 기기 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "렌즈 제로 공개일",
-          "reason": "출시 시점 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "렌즈 제로 비교",
-          "reason": "경쟁 모델 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "샤오미",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "샤오미 중남미 2위, 물량 31% 감소하고 메모리값 인상",
-      "headlines": [
-        {
-          "title": "삼성전자, 스마트폰 중남미 1위 수성…2위 샤오미 물량 31%↓",
-          "press": "econovill.com",
-          "publishedAt": "2026-12-01T02:04:00.000Z",
-          "link": "https://www.econovill.com/news/articleView.html?idxno=759029"
-        },
-        {
-          "title": "샤오미 인상 배경은 메모리값 4배 가까이…512GB 폰 부품 원가 1,500위안...",
-          "press": "wikitree.co.kr",
-          "publishedAt": "2026-12-01T18:40:00.000Z",
-          "link": "https://www.wikitree.co.kr/articles/1179538"
-        },
-        {
-          "title": "샤오미 첫 소형 OLED 태블릿 나오나…아이패드 미니에 도전장",
-          "press": "kbench.com",
-          "publishedAt": "2026-12-01T07:08:00.000Z",
-          "link": "https://kbench.com/?q=node/283791"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "샤오미 워치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 전기차",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 폰",
-          "searchVolume": 3720,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 보조배터리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 로봇청소기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 yu7",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 공기청정기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샤오미 가습기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "샤오미 폰 인상폭",
-          "reason": "가격 변동 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "샤오미 태블릿 출시",
-          "reason": "신제품 시점",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "샤오미 신제품",
-          "reason": "라인업 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "딥시크",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "딥시크가 미국과 격차 9개월로 벌어졌다며 에이전트 확대",
-      "headlines": [
-        {
-          "title": "아마존, 오픈웨이트 AI 모델 ‘에르고’ 공개… 자체 칩 앞세워 딥시크...",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-01T17:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001208692?sid=105"
-        },
-        {
-          "title": "딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-01T08:20:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217993"
-        },
-        {
-          "title": "KT, 추론과 AI 에이전트 역량 높인 AI 모델 내놨다",
-          "press": "hankookilbo.com",
-          "publishedAt": "2026-11-30T02:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/469/0000968540?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "딥시크 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 맨즈헤어",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "중국 딥시크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 쇼크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 중국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥시크 한국어",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "딥시크 v4 출시",
-          "reason": "신버전 시점 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥시크 에이전트 기능",
-          "reason": "활용 방식 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥시크 보안",
-          "reason": "검열 우려 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥시크 무료",
-          "reason": "이용 조건 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "EU",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "프랑스가 EU 유럽산 우대에 한국·일본 포함 반대",
-      "headlines": [
-        {
-          "title": "프랑스, EU '메이드 인 유럽' 우대에 한국·일본 포함 반대",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T17:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475077?sid=104"
-        },
-        {
-          "title": "유로존, 11월 인플레이션 완화…그래도 금리인상 가능성 \"96%\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-01T13:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005360711?sid=101"
-        },
-        {
-          "title": "프랑스, EU 유럽산 우대에 한국·일본 포함 반대",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-01T18:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012305086?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "eu 신발사이즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "eu 플러그",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "EU 한국 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "eu 입국 신청",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "eu 국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "eu 돈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "EU 관세",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "eu 국가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "EU 법안 통과",
-          "reason": "입법 결과 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "한국 EU 교역",
-          "reason": "영향 범위 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "EU 수출통제",
-          "reason": "미국 매치법 관련",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "크루온에이아이",
@@ -3538,7 +3962,8 @@
       ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "한성숙 교육감 간담회",
