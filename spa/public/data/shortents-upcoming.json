@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T11:51:45.782Z",
+ "builtAt": "2026-12-02T12:01:50.648Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "차기 하나은행장에 강성묵",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 86,
+   "recent20": 9,
+   "press": 78,
+   "firstArticleAt": "2026-12-02T10:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하나은행장에 강성묵…은행·증권 시너지 노린다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T12:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688770?sid=101"
+    },
+    {
+     "title": "강성묵 하나금융 부회장, 차기 하나은행장 내정",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-02T11:58:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431576"
+    },
+    {
+     "title": "하나금융, 차기 하나은행장에 강성묵 부회장 추천…하나카드엔 오정택...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492635?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "오정택 하나카드 대표",
    "sources": [
     "daum"
    ],
-   "articles90": 65,
-   "recent20": 8,
+   "articles90": 66,
+   "recent20": 6,
    "press": 57,
-   "firstArticleAt": "2026-12-02T10:43:00.000Z",
+   "firstArticleAt": "2026-12-02T10:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하나금융, 차기 하나은행장에 강성묵 부회장 추천…하나카드엔 오정택...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492635?sid=101"
+    },
     {
      "title": "하나은행장 강성묵·하나카드 대표 오정택 내정⋯7개 관계사 CEO 연임 [종...",
      "press": "inews24.com",
      "publishedAt": "2026-12-02T11:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001080653?sid=101"
-    },
-    {
-     "title": "신임 하나은행장에 강성묵·하나카드 대표에 오정택...하나금융 7개 계...",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-02T11:50:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769636"
     },
     {
      "title": "차기 하나카드 대표에 오정택",
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T10:24:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-02T10:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "역대 최대 '825조' 예산안 곧 처리‥이 시각 국회",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T11:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539596?sid=100"
+    },
     {
      "title": "막판 타결로 '825조' 예산안 완성…본회의 의결만 남아",
      "press": "yonhapnewstv.co.kr",
@@ -65,44 +103,39 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T11:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323590?sid=100"
-    },
-    {
-     "title": "與野, 예산안 시한 당일 '825조' 전격 합의",
-     "press": "ujeil.com",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396318"
     }
    ]
   },
   {
-   "keyword": "강성묵 차기 하나은행장 확정",
+   "keyword": "서울 박재용 동점골",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T10:24:00.000Z",
+   "articles90": 13,
+   "recent20": 10,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T10:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차기 하나은행장에 강성묵 지주 부회장…“미래 신사업 추진 안목”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T11:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835117?sid=101"
+     "title": "‘박재용 동점골’ 서울 이랜드, 부산과 1-1 무승부…창단 첫 1부 승격 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T11:58:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152948"
     },
     {
-     "title": "하나은행장, 파격보다는 안정...64년생 비은행 계열 대표",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-02T11:46:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114270"
+     "title": "'박재용 천금 동점골' 서울 E, 부산 따돌리고 승격 도전 계속! 1-1 무승부...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005648223"
     },
     {
-     "title": "하나은행장에 강성묵 낙점…카드 대표에 오정택",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-02T11:26:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975690"
+     "title": "'비겨도 진출' 서울 이랜드가 웃었다! '박재용 동점골' 부산과 혈투 끝...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-02T11:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004129975"
     }
    ]
   },
@@ -112,12 +145,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-02T10:22:00.000Z",
+   "firstArticleAt": "2026-12-02T10:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "천 년 숨결 불어넣는 장인 손길…한지, 유산 등재",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T11:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407647?sid=103"
+    },
     {
      "title": "한지, 세계유산 됐지만… 현실은 생존의 기로",
      "press": "knnews.co.kr",
@@ -129,12 +168,38 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-02T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003486618?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무부 장관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T11:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 법무장관 국회 첫인사서 \"새 형사사법체계 안착시킬 것\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361265?sid=100"
     },
     {
-     "title": "천 년의 역사, 백 번의 손길…'한지' 인류무형유산 됐다",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523658?sid=103"
+     "title": "재범 우려 고위험군 집중관리한다… 법무부, 흉기 소지 금지·감독 강화",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-02T11:50:00.000Z",
+     "link": "https://www.kyeongin.com/article/1775892"
+    },
+    {
+     "title": "송영길 의원과 대화 나누는 이용철 법무부 장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T11:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477414?sid=100"
     }
    ]
   },
@@ -144,10 +209,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T10:27:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T10:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,14 +237,78 @@
    ]
   },
   {
-   "keyword": "이태현 KBS 사장",
+   "keyword": "티오더",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T10:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹에 손님 정보·점주 비...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208982?sid=102"
+    },
+    {
+     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
+    },
+    {
+     "title": "티오더 보안 '와르르'…점주 계좌번호·고객 방문기록까지 털렸다",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-02T11:22:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020239"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 아이파크 첫 골",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘박재용 동점골’ 서울 이랜드, 부산과 1-1 무승부…창단 첫 1부 승격 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T11:58:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152948"
+    },
+    {
+     "title": "'박재용 천금 동점골' 서울 E, 부산 따돌리고 승격 도전 계속! 1-1 무승부...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005648223"
+    },
+    {
+     "title": "서울 이랜드, 부산과 1-1 무승부로 PO 진출…창단 첫 승격 보인다 [쿠키...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T11:56:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020246"
+    }
+   ]
+  },
+  {
+   "keyword": "이태현 KBS 사장 임명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T10:23:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T10:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,110 +331,13 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453546"
     }
    ]
-  },
-  {
-   "keyword": "직보하라 자본시장 대전환위원장에",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T10:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"부처 반대하면 직보하라\"…李대통령, 김용범 자본시장대전환위원장에...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-02T11:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122745?sid=101"
-    },
-    {
-     "title": "김용범 힘 실어준 李 \"자본시장 정책 제안 수용 안되면 직보하라\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361257?sid=100"
-    },
-    {
-     "title": "李 대통령, 김용범 자본시장대전환위원장에 “부처 미수용 땐 직보하라...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T10:56:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656062"
-    }
-   ]
-  },
-  {
-   "keyword": "티오더",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T10:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
-    },
-    {
-     "title": "티오더 보안 '와르르'…점주 계좌번호·고객 방문기록까지 털렸다",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T11:22:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020239"
-    },
-    {
-     "title": "티오더도 해킹…고객 방문 매장·이용시간 유출",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123263"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 박재용 동점골",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T10:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 박재용 동점골에 환호하는 서울 이랜드",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-02T10:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115453"
-    },
-    {
-     "title": "[포토] 박재용의 슬라이딩 세리머니",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-02T10:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115452"
-    },
-    {
-     "title": "서울 박재용 동점골 환호",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T10:33:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016477367"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1965,
-  "matched": 923,
-  "avgLeadMin": 712,
+  "matched": 921,
+  "avgLeadMin": 711,
   "recent": [
    {
     "keyword": "기아",
