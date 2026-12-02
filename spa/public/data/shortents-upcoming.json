@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T05:56:51.195Z",
+ "builtAt": "2026-12-02T06:06:54.965Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,342 +8,316 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한지 유네스코 등재",
+   "keyword": "한지 등재",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 74,
-   "recent20": 12,
+   "articles90": 68,
+   "recent20": 7,
    "press": 53,
-   "firstArticleAt": "2026-12-02T04:29:00.000Z",
+   "firstArticleAt": "2026-12-02T04:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전주한지, 유네스코 인류무형유산 등재…전주시, 전승·세계화 본격 추...",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120214154415973dfcd109a8_7"
+    },
+    {
+     "title": "한지, 유네스코 인류무형문화유산 됐다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772212?sid=103"
+    },
     {
      "title": "[N2초점] 문경 한지, 세계의 유산이 되다…70년 장인의 외길이 빚어낸 역...",
      "press": "news2day.co.kr",
      "publishedAt": "2026-12-02T05:54:00.000Z",
      "link": "https://www.news2day.co.kr/article/20261202500286"
-    },
-    {
-     "title": "'한지 문화' 유네스코 인류무형문화유산 등재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359084?sid=103"
-    },
-    {
-     "title": "천년의 한지, 세계유산 되다…원주시, 한지문화 글로벌 도약 시동",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T05:52:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020164"
     }
    ]
   },
   {
-   "keyword": "한반도 평화 기대",
+   "keyword": "현대엘리베이터 이상훈 대표 선임",
    "sources": [
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 5,
-   "press": 40,
-   "firstArticleAt": "2026-12-02T04:37:00.000Z",
+   "articles90": 42,
+   "recent20": 3,
+   "press": 41,
+   "firstArticleAt": "2026-12-02T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청와대, 김정은 방중·북중 정상회담 개최에…\"한반도 평화 기여 기대\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449641?sid=100"
+     "title": "현대엘리베이터, 이상훈 신임 대표이사 선임",
+     "press": "newsmap.co.kr",
+     "publishedAt": "2026-12-02T06:06:00.000Z",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6161"
     },
     {
-     "title": "청와대, \"북중 간 교류가 한반도 평화·안정에 기여하길\"",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-02T05:40:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218430"
+     "title": "현대엘리베이터, 새 대표이사로 이상훈 경영지원본부장 선임",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932168?sid=101"
     },
     {
-     "title": "靑, 김정은·시진핑 정상회담에 \"한반도 평화·안정 기여 기대\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T05:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786550"
+     "title": "현대엘리베이터, 이상훈 대표 선임..32년 재무통",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613137?sid=101"
     }
    ]
   },
   {
-   "keyword": "정년 65세 법안 발의",
+   "keyword": "북중 교류, 한반도 평화 기대",
    "sources": [
     "nate"
    ],
    "articles90": 41,
-   "recent20": 11,
-   "press": 36,
-   "firstArticleAt": "2026-12-02T04:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경제6단체 \"법정 정년연장 입법 중단해야…청년 일자리 위축\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043599?sid=101"
-    },
-    {
-     "title": "공노총 “연금은 늦추고 정년은 그대로”…65세 정년 연장 입법 촉구",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T05:48:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020160"
-    },
-    {
-     "title": "경제6단체 “일률적 정년연장 입법 중단해야”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062411?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "광주 군공항 이전 합의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 12,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T04:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "靑 \"전남광주-무안 군공항 이전 공동합의 환영…후속절차 적극 협력\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T05:52:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089090"
-    },
-    {
-     "title": "전남광주시·무안군, 군공항 이전 부지 선정 속도낸다",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-02T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538074?sid=102"
-    },
-    {
-     "title": "1조원 지원에 광주 군공항 무안 이전 합의…내년 초 주민투표 추진",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569556?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "靑 북중 정상회담 기대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 25,
+   "recent20": 3,
+   "press": 37,
    "firstArticleAt": "2026-12-02T04:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑, 김정은·시진핑 정상회담에 \"한반도 평화·안정 기여 기대\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T05:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786550"
+     "title": "청와대 \"김정은 방중 관련 동향 주목… 한반도 평화·안정 기여 기대\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T06:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454103"
     },
     {
-     "title": "'비핵화' 빠진 북중 정상회담…靑 \"中, 건설적 역할 기대\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-02T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274730?sid=100"
+     "title": "靑 \"김정은 방중 동향 주목…한반도 평화·안정 기여 기대\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-02T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468605?sid=100"
     },
     {
-     "title": "靑 \"북중 정상회담, 한반도 평화 기여하는 방향으로 이뤄지길\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T05:32:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090514"
+     "title": "청와대, 김정은 방중·북중 정상회담 개최에…\"한반도 평화 기여 기대\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449641?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울중앙지법 부장판사회의 소집",
+   "keyword": "정년연장 법안 발의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T04:28:00.000Z",
-   "exclusive": true,
+   "articles90": 36,
+   "recent20": 5,
+   "press": 33,
+   "firstArticleAt": "2026-12-02T04:38:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 부장판사회의 소집…'대법원장 탄핵 반대' 전국 확산되나",
-     "press": "mt.co.kr",
+     "title": "정년 65세 연장 법안·시행 시기",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-02T06:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020243"
+    },
+    {
+     "title": "정년 65세 연장, 노사 합의 없이 입법으로...與 특위 3일 발의",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568225"
+    },
+    {
+     "title": "경제6단체 \"법정 정년연장 입법 중단해야…청년 일자리 위축\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-02T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043599?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "모레노, 2027 아시안컵까지 정식 감독",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 7,
+   "press": 27,
+   "firstArticleAt": "2026-12-02T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘임시’ 꼬리표 뗀 모레노, 한국 축구 정식 사령탑 선임",
+     "press": "busan.com",
+     "publishedAt": "2026-12-02T05:59:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/082/0001410051"
+    },
+    {
+     "title": "모레노, 2027 아시안컵까지 韓 축구대표팀 정식 사령탑 선임",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-02T05:56:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020216"
+    },
+    {
+     "title": "‘생명 연장’ 모레노, 결국 아시안컵까지 지휘봉···‘66년 우승 갈증...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T05:53:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152874"
+    }
+   ]
+  },
+  {
+   "keyword": "2026 프로야구대상 김도영",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T04:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로야구 '슈퍼스타' 김도영, 연말 시상식 겹경사 돌풍",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-02T06:04:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41991"
+    },
+    {
+     "title": "\"동료도 팬도 김도영을 선택했다, 3관왕 등극\"…컴투스프로야구 리얼글...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079441"
+    },
+    {
+     "title": "[포토]마르디 메크르디 프로야구대상 시상식 대상은 역시 김도영",
+     "press": "isplus.com",
      "publishedAt": "2026-12-02T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449638?sid=102"
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544781"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 집값 띄우기 제재",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 7,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미등기 아파트 1518건 전수 조사... 李대통령 “집값 띄우기 제재 강화해...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-02T06:04:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261202513528?OutUrl=naver"
     },
     {
-     "title": "서울중앙지법 부장판사회의 '대법원장 탄핵 반대' 회의 소집",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-02T05:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732019"
+     "title": "이 대통령, '집값 띄우기' 적발에 \"제재 너무 약해\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932161?sid=100"
     },
     {
-     "title": "서울중앙지법, 부장판사회의 열어 조희대 탄핵 관련 안건 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T05:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202143410413"
+     "title": "李 “‘집값 띄우기’ 적발시 과태료, 대폭 강화해야”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208884?sid=100"
     }
    ]
   },
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-02T04:38:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "11월 소비자물가 대구 2.4% · 경북 3.0%↑...기름값 부담 지속",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732028"
+    },
+    {
+     "title": "11월 물가 2.7%↑···석유류·가공식품 상승·농산물은 하락",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-02T05:56:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269390"
+    },
+    {
      "title": "11월 물가 2.7%↑…신선식품 5년여 만에 최대 하락",
      "press": "newsis.com",
      "publishedAt": "2026-12-02T05:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014359095?sid=101"
-    },
-    {
-     "title": "가공식품·내구재 들썩 11월 소비자물가 2.7%↑...근원물가가 더 높아",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441243?sid=101"
-    },
-    {
-     "title": "물가 상승률 석 달째 낮아졌는데 근원물가는 반등…컴퓨터·국제항공료...",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-02T05:46:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356187"
     }
    ]
   },
   {
-   "keyword": "마르디 메크르디 프로야구대상",
+   "keyword": "국채",
    "sources": [
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T04:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]마르디 메크르디 프로야구대상 시상식 대상은 역시 김도영",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-02T05:50:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544781"
-    },
-    {
-     "title": "[포토]마르디 메크르디 프로야구대상 시상식 MC",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-02T05:49:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003544780"
-    },
-    {
-     "title": "KIA 김도영, 프로야구 대상 수상…하현승 '초구 직구' 도전에 재치 응수",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T05:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291424"
-    }
-   ]
-  },
-  {
-   "keyword": "박보검, 형사처벌 경고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T04:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박보검, 항공편·숙소 정보 판매에 직접 경고…\"형사처벌 대상 될 수 있...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T05:22:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786543"
-    },
-    {
-     "title": "박보검, 칼 빼들었다→항공권·호텔 정보 판매자에 \"형사처벌 대상\" 엄...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410368"
-    },
-    {
-     "title": "“즉시 중단하길” 박보검, 항공편·숙소 정보 판매에 직접 경고…연예...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731614?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "스포츠",
-   "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 6,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T05:30:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T04:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "15일 ‘이스포츠 명예의 전당 헌액식’…‘스타즈’ 팬 투표 실시",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T05:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772207?sid=105"
+     "title": "예탁원, 흩어진 국채 정보 한곳에 … 외국인 겨냥 '국채통합계좌 플랫폼...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250248.html"
     },
     {
-     "title": "“넘어져도 또 타고 싶다!” 외국 인플루언서, 창춘서 겨울 스포츠 즐거...",
-     "press": "kr.people.com.cn",
-     "publishedAt": "2026-12-02T05:52:00.000Z",
-     "link": "http://kr.people.com.cn/n3/2026/1202/c203281-20525241.html"
+     "title": "미래대응기금, 정부안 골격 유지…자체변경 20%·국채상환 근거 신설",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-02T06:00:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261202500336"
     },
     {
-     "title": "이근호 앞세워 스포츠 가치 교육 나선 체육공단, 학생 선수 대상 불법 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-02T05:47:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000641962"
+     "title": "예탁결제원, 국채통합계좌 정보 플랫폼 개설…외국인 투자 편의 제고",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613103?sid=101"
     }
    ]
   },
   {
    "keyword": "일본",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 6,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T05:36:00.000Z",
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "일본 대학·기업 갈 때 JPT 525점 넘으면 비자 어학 증빙",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613152?sid=102"
+    },
     {
      "title": "48개국 중 2위가 31위에 무너졌다…한국 축구, 일본에 0-3 참패",
      "press": "ftimes.kr",
@@ -355,150 +329,128 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-02T05:50:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2655889"
-    },
-    {
-     "title": "중국 유학생 '전철역 밀침' 사망 파장…일본서 재조명된 25년 전 의인 이...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T05:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523557?sid=104"
     }
    ]
   },
   {
-   "keyword": "박위 송지은, 44일 만에 방송 복귀",
+   "keyword": "12·3 내란청산 촉구 기자회견",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 24,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T04:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T05:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“기다렸어요” 댓글 쏟아졌다…박위 와이프 송지은, 44일 만에 ‘이곳...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T05:34:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179696"
+     "title": "'비상계엄 2주년' 참여연대 등 조희대 대법원장 사퇴 촉구",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T05:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476545?sid=102"
     },
     {
-     "title": "9월엔 악플에 댓글창까지 닫았는데…‘박위♥’ 송지은, 12월엔 “두 팔...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-02T05:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284958"
+     "title": "법원 규탄하며 내란청산 촉구하는 시민사회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322728?sid=102"
     },
     {
-     "title": "송지은, ♥박위 논란 딛고 44일만 ‘새롭게 하소서’ MC 복귀..“환영해...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-02T05:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815042"
+     "title": "내란청산 촉구하는 시민사회단체",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322725?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울시 심야 아이돌봄",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T04:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "소상공인 위한 서울시 '심야 아이돌봄'… 내년부터 연중 운영",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850928?sid=102"
-    },
-    {
-     "title": "서울 '심야 아이 돌봄' 내년부터 연중 운영",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T05:20:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090481"
-    },
-    {
-     "title": "서울시, 심야돌봄서비스 내년부터 연중 운영",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-02T05:12:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564519"
-    }
-   ]
-  },
-  {
-   "keyword": "국채",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T04:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "예탁결제원, 국채통합계좌 정보 플랫폼 개설…외국인 투자 편의 제고",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613103?sid=101"
-    },
-    {
-     "title": "여야, 내년도 예산안 합의…“국채 발행 줄이고 지방 지원 확대”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305438?sid=100"
-    },
-    {
-     "title": "여야, 미래대응기금 한발씩 양보…지방 재정 늘리고, 국채 발행 줄여",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208860?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이수현",
+   "keyword": "영동 고속도로",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-02T04:32:00.000Z",
+   "firstArticleAt": "2026-12-02T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "도쿄 전철역 중국인 살인에…한국인 의인 이수현 재조명",
+     "title": "영동고속도로서 역주행 승용차-버스 정면충돌.. 2명 사망",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-02T05:30:00.000Z",
+     "link": "https://chmbc.co.kr/article/14167005"
+    },
+    {
+     "title": "영동고속도로 역주행 차량, 버스와 정면충돌…80대 부부 숨져",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523542?sid=102"
+    },
+    {
+     "title": "영동고속도로에서 역주행 차량에 7중 추돌…80대 부부 사망",
      "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T05:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654795?sid=102"
-    },
-    {
-     "title": "中 유학생 전철역 살인에…日서 소환된 '의인 이수현'",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466912"
-    },
-    {
-     "title": "日 ‘전철역 참변’에 떠오른 25년 전 한국인 의인…故 이수현 재조명",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-02T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134752?sid=104"
+     "publishedAt": "2026-12-02T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654772?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1953,
-  "matched": 903,
-  "avgLeadMin": 729,
+  "flagged": 1960,
+  "matched": 909,
+  "avgLeadMin": 733,
   "recent": [
+   {
+    "keyword": "스토킹 혐의 구속",
+    "hitKeyword": "숭실대 스토킹 폭행",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 4059
+   },
+   {
+    "keyword": "남경필 장남 스토킹 혐의 구속",
+    "hitKeyword": "숭실대 스토킹 폭행",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 3938
+   },
+   {
+    "keyword": "남경필 스토킹 혐의",
+    "hitKeyword": "숭실대 스토킹 폭행",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 3838
+   },
+   {
+    "keyword": "남경필 장남 폭행·스토킹 구속",
+    "hitKeyword": "숭실대 스토킹 폭행",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 3255
+   },
+   {
+    "keyword": "김재영 배우",
+    "hitKeyword": "김재영 지옥판사2 하차",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 348
+   },
+   {
+    "keyword": "지옥판사2 김재영 하차",
+    "hitKeyword": "김재영 지옥판사2 하차",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 338
+   },
+   {
+    "keyword": "김재영 지옥판사2 하차",
+    "hitKeyword": "김재영 지옥판사2 하차",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 257
+   },
+   {
+    "keyword": "김재영 하차",
+    "hitKeyword": "김재영 지옥판사2 하차",
+    "hitAt": "2026-12-02T15:00:00+09:00",
+    "leadMin": 205
+   },
    {
     "keyword": "美 관세 인상 가능성",
     "hitKeyword": "NC 원태인 영입 가능성",
@@ -510,54 +462,6 @@
     "hitKeyword": "코스피 외국인 순매수",
     "hitAt": "2026-12-02T14:30:00+09:00",
     "leadMin": 227
-   },
-   {
-    "keyword": "서울 외국인 관광객 소비액",
-    "hitKeyword": "코스피 외국인 순매수",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 144
-   },
-   {
-    "keyword": "양홍원 길거리 몸싸움",
-    "hitKeyword": "양홍원 거리 난투극",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 94
-   },
-   {
-    "keyword": "서울 외국인 관광객 1480만",
-    "hitKeyword": "코스피 외국인 순매수",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 74
-   },
-   {
-    "keyword": "양홍원 길거리 몸싸움 경찰 출동",
-    "hitKeyword": "양홍원 거리 난투극",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "서울 외국인 관광객 1480만명",
-    "hitKeyword": "코스피 외국인 순매수",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "모레노, 2027 아시안컵까지 감독",
-    "hitKeyword": "모레노 정식 감독 선임",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "숭실대 강의실서 폭행",
-    "hitKeyword": "숭실대 여학생 폭행",
-    "hitAt": "2026-12-02T14:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "이광수 이선빈 배드민턴 데이트",
-    "hitKeyword": "이광수 이선빈 열애 목격",
-    "hitAt": "2026-12-02T14:00:00+09:00",
-    "leadMin": 359
    }
   ]
  }
