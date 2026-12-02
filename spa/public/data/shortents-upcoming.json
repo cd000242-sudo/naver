@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T16:03:19.426Z",
+ "builtAt": "2026-12-02T16:13:23.336Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 80,
-   "recent20": 7,
+   "articles90": 77,
+   "recent20": 6,
    "press": 51,
-   "firstArticleAt": "2026-12-02T14:49:00.000Z",
+   "firstArticleAt": "2026-12-02T14:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내년 예산 '역대 최대' 825조원 국회 통과…정부안 대비 4.1조↑",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-02T15:58:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106843"
+     "title": "국회 본회의, 825조 내년도 예산안 통과...정부안보다 4.1조 증액",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-02T16:12:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922259"
+    },
+    {
+     "title": "이 대통령, 여야 예산안 합의에 \"오랜만에 훈훈\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T16:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932363?sid=100"
     },
     {
      "title": "내년 예산 825조원 확정…농어촌상생협력기금 2조원으로 확대",
      "press": "youngnong.co.kr",
      "publishedAt": "2026-12-02T15:58:00.000Z",
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72446"
-    },
-    {
-     "title": "2년째 법정 시한 지켰다…825조 규모 예산안 통과",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407679?sid=100"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-02T15:06:00.000Z",
    "exclusive": false,
@@ -103,6 +103,38 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-02T15:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005361305?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "5차 국가철도망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T14:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GTX-D·E·F 노선 만든다… 국가철도망에 103조 투입",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013153?sid=102"
+    },
+    {
+     "title": "당정 “5차 국가철도망 계획, 103조6000억원 규모 확정”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888926?sid=100"
+    },
+    {
+     "title": "'춘원선' 국가철도망 반영…단절된 남북축 잇는다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-02T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214869?sid=100"
     }
    ]
   },
@@ -195,10 +227,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002441515?sid=102"
     },
     {
-     "title": "'매관매직' 김건희, 12·3 비상계엄 2주년에 대법 선고",
-     "press": "news.tf.co.kr",
+     "title": "대법원, 김건희 '매관매직 의혹' 오늘 상고심 선고...2심 징역 5년",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-02T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557846?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/052/0002441510?sid=102"
     }
    ]
   },
