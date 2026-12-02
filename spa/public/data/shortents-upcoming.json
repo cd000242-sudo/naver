@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T11:21:34.845Z",
+ "builtAt": "2026-12-02T11:31:38.831Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 80,
+   "articles90": 84,
    "recent20": 27,
-   "press": 69,
-   "firstArticleAt": "2026-12-02T10:26:00.000Z",
+   "press": 72,
+   "firstArticleAt": "2026-12-02T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나은행장에 강성묵 낙점…하나금융, 관계사 7곳 대표 연임",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T11:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261202501531"
+     "title": "차기 하나은행장 강성묵 내정…카드 사장엔 오정택",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T11:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020238"
     },
     {
-     "title": "하나금융 '변화 속 안정'…은행에 강성묵, 카드는 오정택",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T11:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162187?sid=101"
+     "title": "하나금융, 차기 하나은행장에 강성묵 내정…하나카드 사장에 오정택",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-02T11:28:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51138"
     },
     {
-     "title": "강성묵 하나증권 대표, 차기 하나은행장 내정…오정택 부행장, 하나카드...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-02T11:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612022005171660732"
+     "title": "차기 하나은행장에 강성묵…카드 사장엔 오정택 발탁",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-02T11:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053209?sid=101"
     }
    ]
   },
@@ -47,24 +47,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T09:58:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "與野, 예산안 시한 당일 '825조' 전격 합의",
-     "press": "ujeil.com",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396318"
-    },
     {
      "title": "장동혁, 여야 합의에도 미래기금 비판… \"대통령 한 사람이 1년에 100조...",
      "press": "ujeil.com",
      "publishedAt": "2026-12-02T11:14:00.000Z",
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396321"
+    },
+    {
+     "title": "與野, 예산안 시한 당일 '825조' 전격 합의",
+     "press": "ujeil.com",
+     "publishedAt": "2026-12-02T11:14:00.000Z",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396318"
     },
     {
      "title": "내년도 예산안 825조 원…지방재정에 10조 8천억 추가",
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T09:56:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T10:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "천 년의 역사, 백 번의 손길…'한지' 인류무형유산 됐다",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523658?sid=103"
+    },
     {
      "title": "문경 전통한지 제작기술, 유네스코 인류무형유산 대표목록 등재",
      "press": "gukjenews.com",
@@ -97,12 +103,6 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-02T11:08:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545773"
-    },
-    {
-     "title": "백 번 손길 닿은 '한지' 인류무형유산 됐다…한국 24번째 등재",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-02T10:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980910?sid=103"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T09:58:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-02T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,14 +139,46 @@
    ]
   },
   {
+   "keyword": "포스코 노사 단체교섭 마무리",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T10:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포스코 노사, 창사 첫 파업 진통 끝에 임금협상 마무리",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-02T11:22:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5062458"
+    },
+    {
+     "title": "포스코 노사, 2026년 단체교섭 마무리…기본급 2.6% 인상 타결",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-02T11:12:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321399"
+    },
+    {
+     "title": "포스코, 첫 파업 진통 끝 노사 교섭 마무리… 기본급 2.6% 인상",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-02T11:04:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45909"
+    }
+   ]
+  },
+  {
    "keyword": "이태현 KBS 사장 임명 재가",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T09:52:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T09:56:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-02T10:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -203,46 +235,14 @@
    ]
   },
   {
-   "keyword": "포스코 노사 단체교섭 마무리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포스코 노사, 2026년 단체교섭 마무리…기본급 2.6% 인상 타결",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-02T11:12:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321399"
-    },
-    {
-     "title": "포스코, 첫 파업 진통 끝 노사 교섭 마무리… 기본급 2.6% 인상",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-02T11:04:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45909"
-    },
-    {
-     "title": "[포토] 포스코 노사, 5개월 만에 교섭 마무리",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772510?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "정원오 의혹 김재섭 무혐의",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T10:01:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T10:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,14 +267,47 @@
    ]
   },
   {
+   "keyword": "티오더",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T10:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
+    },
+    {
+     "title": "티오더 보안 '와르르'…점주 계좌번호·고객 방문기록까지 털렸다",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-02T11:22:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020239"
+    },
+    {
+     "title": "티오더도 해킹…고객 방문 매장·이용시간 유출",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-02T11:14:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123263"
+    }
+   ]
+  },
+  {
    "keyword": "고경표 음주사고 송치",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T09:56:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T10:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,45 +332,12 @@
    ]
   },
   {
-   "keyword": "티오더",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T09:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "티오더도 해킹당했다…고객 방문 매장·이용시간까지 유출",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123263"
-    },
-    {
-     "title": "전국 35만대 보급 ‘티오더’ 외부 해킹…가맹점주 비번·고객 휴대전화...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-02T10:38:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261202519596?OutUrl=naver"
-    },
-    {
-     "title": "\"밥 먹은 시간까지 털렸다\"…고객정보 샌 티오더",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T10:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359839?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "오세훈 전작권 전환",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-02T10:03:00.000Z",
    "exclusive": false,
@@ -360,38 +360,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-02T10:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005449851?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "부산 아이파크 선제골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T09:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산 아이파크 선제골",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T10:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016477353"
-    },
-    {
-     "title": "\"유리하다고 생각 안해\"…김도균 서울E 감독, 부산전 긴장 유지[준PO]",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-02T09:54:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944590"
-    },
-    {
-     "title": "[kpo.live] '비겨도 탈락하는 부산' 조성환 감독 \"불리한 평가를 받는 건...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-02T09:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000090809"
     }
    ]
   },
@@ -430,7 +398,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1966,
+  "flagged": 1965,
   "matched": 919,
   "avgLeadMin": 715,
   "recent": [
