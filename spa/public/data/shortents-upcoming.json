@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T05:26:40.123Z",
+ "builtAt": "2026-12-02T05:36:43.763Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,71 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 95,
-   "recent20": 17,
-   "press": 62,
-   "firstArticleAt": "2026-12-02T03:57:00.000Z",
+   "articles90": 78,
+   "recent20": 12,
+   "press": 57,
+   "firstArticleAt": "2026-12-02T04:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우리 집에도 있는 건데?!…오늘(2일) 유네스코 무형유산 된 한국의 ‘이...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T05:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179728"
+     "title": "안동·문경 전통한지, 유네스코 인류무형유산 등재…장인들의 70년 외길...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557657?sid=102"
     },
     {
-     "title": "백번의 손길이 필요한 ‘한지’, 韓 24번째 유네스코 인류무형유산으로",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-02T05:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250688?sid=103"
+     "title": "한지, 유네스코 인류무형유산 등재",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://www.naeil.com/news/read/610939?ref=naver"
     },
     {
-     "title": "인류무형문화유산 한지의 우수성, 전시·다큐로 만난다",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476422?sid=103"
+     "title": "[한지, 유네스코 등재] \"천년 한지, 세계가 인정했다\"…샤먼에 터진 환...",
+     "press": "dongponews.net",
+     "publishedAt": "2026-12-02T05:30:00.000Z",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62036"
     }
    ]
   },
   {
-   "keyword": "모레노, 2027 아시안컵까지 감독",
+   "keyword": "민주당 정년연장 법안 발의",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 39,
-   "recent20": 6,
-   "press": 35,
-   "firstArticleAt": "2026-12-02T03:58:00.000Z",
-   "exclusive": true,
+   "articles90": 32,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-02T04:10:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'정식 사령탑' 모레노 감독 \"대한민국 위해 함께 큰일 이루겠습니다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014358906"
+     "title": "정년연장 노사 합의 끝내 불발… 민주당, 3일 자체 법안 발의",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T05:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454093"
     },
     {
-     "title": "‘정식 사령탑’ 모레노 “대한민국 위해 함께 큰일 이루겠다”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T05:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655857"
+     "title": "민주당 정년연장특위, '2037년 정년 65세' 법안 3일 발의",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321368"
     },
     {
-     "title": "'임시 꼬리표 뗐다' 모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아...",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922136"
+     "title": "'65세 정년 연장' 노사 합의 무산...민주, 내일 법안 발의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T05:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441229?sid=100"
     }
    ]
   },
@@ -82,94 +81,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 1,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T03:57:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-02T04:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "광주 군공항 무안 이전 '급물살'…호남 반도체 클러스터 조성 탄력",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449615?sid=102"
+     "title": "광주 군공항 이전 내년 초 주민투표…2028년 6월 새 공항 착공 목표",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005360969?sid=102"
     },
     {
-     "title": "반도체 단지 들어설 광주 군공항…무안 이전 속도 낸다",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002834994?sid=102"
-    },
-    {
-     "title": "'7614억원 규모' 무안 국가산단 탄력…\"전남광주시 협력\"",
+     "title": "광주 군공항 이전 주민투표, 청구·의무·정족수는?(종합)",
      "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358847?sid=102"
+     "publishedAt": "2026-12-02T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358956?sid=102"
+    },
+    {
+     "title": "광주 군공항 무안 이전 합의, 2027년이 분수령... 정부 협의 필요한 돈은...",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-02T05:28:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108491"
     }
    ]
   },
   {
-   "keyword": "엔비디아",
-   "sources": [
-    "google"
-   ],
-   "articles90": 23,
-   "recent20": 10,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T04:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황 엔비디아 CEO, 의회 비공개 질의 출석",
-     "press": "koreadaily.com",
-     "publishedAt": "2026-12-02T05:24:00.000Z",
-     "link": "https://www.koreadaily.com/article/20261201212359567"
-    },
-    {
-     "title": "AI 데이터센터도 조립식 시대…지멘스·엔비디아, 100MW 표준모델 공동...",
-     "press": "impacton.net",
-     "publishedAt": "2026-12-02T05:22:00.000Z",
-     "link": "https://www.impacton.net/news/articleView.html?idxno=30943"
-    },
-    {
-     "title": "서학개미, 11월 순매수 올해 최대…속슬·엔비디아 집중",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T05:22:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568210"
-    }
-   ]
-  },
-  {
-   "keyword": "靑 북중 정상회담",
+   "keyword": "김정은 방중 동향",
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T04:46:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T04:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑 \"북중 교류, 한반도 평화·안정 기여하는 방향 기대\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557648?sid=100"
+     "title": "청와대 “북중 정상회담, 한반도 평화와 안정에 기여하길…동향 주시 중...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305450?sid=100"
     },
     {
-     "title": "靑 \"김정은 방중 동향 주목…북중 교류, 한반도 평화 기여하길\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547213?sid=101"
+     "title": "靑, 김정은 국빈 방중에 “한반도 평화·안정 기여 기대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T05:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013011?sid=100"
     },
     {
-     "title": "靑, 김정은 방중에 “북중 교류, 한반도 평화·안정에 기여하길”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655851"
+     "title": "청와대, 김정은 방중에 \"북핵 문제 등 중국 등과 소통할 것\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T05:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654785?sid=100"
     }
    ]
   },
@@ -179,7 +146,7 @@
     "nate"
    ],
    "articles90": 18,
-   "recent20": 1,
+   "recent20": 0,
    "press": 14,
    "firstArticleAt": "2026-12-02T04:09:00.000Z",
    "exclusive": false,
@@ -206,46 +173,15 @@
    ]
   },
   {
-   "keyword": "11월 물가 2.7% 상승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T04:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[그래픽] 신선식품 물가 5년 만에 최대 하락",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358865?sid=101"
-    },
-    {
-     "title": "11월 소비자물가 2.7% 상승… 석유제품 최고가격제로 0.5%포인트 억제",
-     "press": "mtnews.net",
-     "publishedAt": "2026-12-02T05:06:00.000Z",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26725"
-    },
-    {
-     "title": "한은, 잠재성장률 2.4%로 상향…경기 회복에 물가 압력도 커져",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-02T05:00:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147808"
-    }
-   ]
-  },
-  {
    "keyword": "서울중앙지법 부장판사회의 소집",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 5,
+   "articles90": 13,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-02T04:04:00.000Z",
+   "firstArticleAt": "2026-12-02T04:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -270,34 +206,99 @@
    ]
   },
   {
-   "keyword": "숭실대 강의실서 폭행",
+   "keyword": "권력",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T04:26:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T04:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "숭실대 강의실서 20대 남성, 여학생 폭행…경찰 \"조사 중\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-02T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166465?sid=102"
+     "title": "정권이 바뀌어도? 권력 행사 방식이 그대로 유지되겠나?",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-02T05:34:00.000Z",
+     "link": "http://www.breaknews.com/1256033"
     },
     {
-     "title": "숭실대 강의실서 수업 중 여학생 폭행…20대 男 현행범 체포",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-02T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134765?sid=102"
+     "title": "이재명 \"권력 얻거나 잃을 때 극단적 행태\"…유시민 비판에 우회 응수했...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102481"
     },
     {
-     "title": "숭실대 강의실서 여학생 폭행 20대 체포…스토킹 혐의도",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557647?sid=102"
+     "title": "[속보] 국힘 “권력 얻거나 잃을 때 광인… 李 대통령 자서전 대목인 줄...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179842?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "일본",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 9,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "건양사이버대, 일본 세이토쿠대와 교육·학술협력 논의",
+     "press": "dhnews.co.kr",
+     "publishedAt": "2026-12-02T05:34:00.000Z",
+     "link": "https://dhnews.co.kr/news/view/1065590986699535"
+    },
+    {
+     "title": "K농기자재, 일본·튀르키예서 116만달러 수출협약",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492417?sid=101"
+    },
+    {
+     "title": "K드라마 위협하는 일본 '아니메'",
+     "press": "yonhapmidas.com",
+     "publishedAt": "2026-12-02T05:32:00.000Z",
+     "link": "https://www.yonhapmidas.com/news/articleView.html?idxno=10768"
+    }
+   ]
+  },
+  {
+   "keyword": "서울시 심야 아이돌봄",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T04:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "소상공인 위한 서울시 '심야 아이돌봄'… 내년부터 연중 운영",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850928?sid=102"
+    },
+    {
+     "title": "서울 '심야 아이 돌봄' 내년부터 연중 운영",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-02T05:20:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090481"
+    },
+    {
+     "title": "서울시, 심야돌봄서비스 내년부터 연중 운영",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-12-02T05:12:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564519"
     }
    ]
   },
@@ -306,195 +307,99 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T05:01:00.000Z",
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'2026 e스포츠 명예의 전당 헌액식' 15일 개최, '스타즈' 후보 팬 투표 개...",
+     "press": "fomos.kr",
+     "publishedAt": "2026-12-02T05:30:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/236/0000258361"
+    },
+    {
+     "title": "'K리그 최초 디지털 취약계층석 도입' 부천FC1995, 대한민국 스포츠산업...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T05:25:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005647940"
+    },
     {
      "title": "이스포츠 명예의 전당 '스타즈' 후보 19명 공개, 7일까지 팬 투표",
      "press": "khgames.co.kr",
      "publishedAt": "2026-12-02T05:24:00.000Z",
      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310961"
-    },
-    {
-     "title": "서동원 바른세상병원장, 한국 사회공헌 스포츠 대상 수상",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T05:22:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020137"
-    },
-    {
-     "title": "[현장] 스포츠카 DNA를 SUV에…로터스 '2027년식 엘레트라' 공개",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T05:16:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889368"
-    }
-   ]
-  },
-  {
-   "keyword": "일본",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 8,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T05:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[ANDA 칼럼] \"일본은 왜 무기를 파는 나라가 되려 하는가\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T05:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000924"
-    },
-    {
-     "title": "일본 여행 필수 간식 '자가리코'…한국서 한 달 만에 52만봉 완판",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-02T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492404?sid=103"
-    },
-    {
-     "title": "수출 1조달러 돌파…일본 넘어 4대 무역강국",
-     "press": "yonhapmidas.com",
-     "publishedAt": "2026-12-02T05:20:00.000Z",
-     "link": "https://www.yonhapmidas.com/news/articleView.html?idxno=10754"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장 중단해야",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T04:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경제6단체 \"일률적 법정 정년연장 입법 추진 중단해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476428?sid=101"
-    },
-    {
-     "title": "경제계 \"법정 정년연장 입법 추진 중단해야…청년 일자리 위축 우려\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557650?sid=101"
-    },
-    {
-     "title": "정년연장 합의 불발…한국노총 \"중재안 미흡하지만 연내 입법해야\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358829?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "지귀연 술접대 첫 재판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T03:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'술접대 의혹' 지귀연, 첫 재판서 공소기각 주장 … \"공수처 기소권 없...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-02T05:12:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250216.html"
-    },
-    {
-     "title": "‘술접대 의혹’ 지귀연 측 “공수처 기소 위법”…내년 4월 재판 본격...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T04:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688573?sid=102"
-    },
-    {
-     "title": "'술접대 의혹' 지귀연 부장판사 첫 재판…\"100만원 초과 접대 아냐\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216165?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1955,
-  "matched": 900,
-  "avgLeadMin": 724,
+  "flagged": 1954,
+  "matched": 907,
+  "avgLeadMin": 728,
   "recent": [
+   {
+    "keyword": "美 관세 인상 가능성",
+    "hitKeyword": "NC 원태인 영입 가능성",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 8302
+   },
+   {
+    "keyword": "코스피 5400선 회복",
+    "hitKeyword": "코스피 외국인 순매수",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 227
+   },
+   {
+    "keyword": "서울 외국인 관광객 소비액",
+    "hitKeyword": "코스피 외국인 순매수",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 144
+   },
+   {
+    "keyword": "양홍원 길거리 몸싸움",
+    "hitKeyword": "양홍원 거리 난투극",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 94
+   },
+   {
+    "keyword": "서울 외국인 관광객 1480만",
+    "hitKeyword": "코스피 외국인 순매수",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 74
+   },
+   {
+    "keyword": "양홍원 길거리 몸싸움 경찰 출동",
+    "hitKeyword": "양홍원 거리 난투극",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "서울 외국인 관광객 1480만명",
+    "hitKeyword": "코스피 외국인 순매수",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "모레노, 2027 아시안컵까지 감독",
+    "hitKeyword": "모레노 정식 감독 선임",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "숭실대 강의실서 폭행",
+    "hitKeyword": "숭실대 여학생 폭행",
+    "hitAt": "2026-12-02T14:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "이광수 이선빈 배드민턴 데이트",
     "hitKeyword": "이광수 이선빈 열애 목격",
     "hitAt": "2026-12-02T14:00:00+09:00",
     "leadMin": 359
-   },
-   {
-    "keyword": "이광수와 이선빈 배드민턴 데이트",
-    "hitKeyword": "이광수 이선빈 열애 목격",
-    "hitAt": "2026-12-02T14:00:00+09:00",
-    "leadMin": 328
-   },
-   {
-    "keyword": "수능 AI 부정행위 응시제한 10년",
-    "hitKeyword": "한양대 논술 AI 부정행위",
-    "hitAt": "2026-12-02T14:00:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "100일의 거짓말",
-    "hitKeyword": "100일의 거짓말 종영",
-    "hitAt": "2026-12-02T13:30:00+09:00",
-    "leadMin": 1780
-   },
-   {
-    "keyword": "하츠투하츠 유튜브 1위",
-    "hitKeyword": "리센느 유튜브 인기 1위",
-    "hitAt": "2026-12-02T13:30:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "숭실대",
-    "hitKeyword": "숭실대 여학생 폭행",
-    "hitAt": "2026-12-02T13:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "하츠투하츠 유튜브 1위!",
-    "hitKeyword": "리센느 유튜브 인기 1위",
-    "hitAt": "2026-12-02T13:30:00+09:00",
-    "leadMin": 44
-   },
-   {
-    "keyword": "탬파베이 라스무센과 연장 계약",
-    "hitKeyword": "밀러 샌디에이고 연장 계약",
-    "hitAt": "2026-12-02T13:00:00+09:00",
-    "leadMin": 1659
-   },
-   {
-    "keyword": "미공개 M&A 정보 부당이득",
-    "hitKeyword": "상장사 임원 부당이득",
-    "hitAt": "2026-12-02T13:00:00+09:00",
-    "leadMin": 85
-   },
-   {
-    "keyword": "워런 버핏 별세",
-    "hitKeyword": "워런 버핏 별세 추모",
-    "hitAt": "2026-12-02T13:00:00+09:00",
-    "leadMin": 54
    }
   ]
  }
