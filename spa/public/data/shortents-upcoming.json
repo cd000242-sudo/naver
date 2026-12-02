@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:42:25.764Z",
+ "builtAt": "2026-12-02T00:52:29.356Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 7,
-   "press": 45,
+   "articles90": 58,
+   "recent20": 3,
+   "press": 46,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이형일 \"전기차 골든타임…2028년 선도국 수준 자율주행 상용화\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-02T00:44:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905226"
+    },
     {
      "title": "전기차·핵심부품 '국내 생산세액공제' 도입…자율주행 실증차 3000대로...",
      "press": "inews24.com",
@@ -33,12 +39,38 @@
      "press": "4th.kr",
      "publishedAt": "2026-12-02T00:36:00.000Z",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2123182"
+    }
+   ]
+  },
+  {
+   "keyword": "여야 예산안 합의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 58,
+   "recent20": 46,
+   "press": 40,
+   "firstArticleAt": "2026-12-02T00:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與野, 2년 연속 예산안 법정시한 내 '극적 합의'",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-02T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080305?sid=100"
     },
     {
-     "title": "전기차·부품 생산세액공제 도입하고 배터리 리스제 허용...정부, 산업 ...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-02T00:30:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207143"
+     "title": "[속보]여야, 내년도 예산안 전격 합의...오후 6시 본회의 처리",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-02T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122690?sid=100"
+    },
+    {
+     "title": "여야, 내년 예산 825조원 전격 합의…정부안보다 4.1조원 순증",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-02T00:50:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307513"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
+   "articles90": 46,
    "recent20": 10,
-   "press": 33,
+   "press": 37,
    "firstArticleAt": "2026-12-01T23:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정 \"5차 철도망 계획 103.6조 원 규모로…비수도권 60% 반영\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407445?sid=100"
+     "title": "당정, 5차 철도망 103.6조로 확대...비수도권에 60% 배정",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-02T00:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240084"
     },
     {
-     "title": "당정 \"5차 철도망 계획 103.6조원 규모로 대폭 늘려…비수도권 60% 반영\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850699?sid=100"
+     "title": "당정, 5차 철도망 구축에 103.6조…\"비수도권에 60% 반영\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-02T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143433?sid=100"
     },
     {
-     "title": "5차 철도망 계획, 예산 103.6조 확정... 與 “정부의 확대 의지 반영”(...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418749?sid=100"
+     "title": "당·정, '5차 철도망 계획' 103.6조 확정...\"4차의 2.4배, 비수도권 60% 반...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395262?sid=100"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 31,
+   "articles90": 35,
+   "recent20": 6,
+   "press": 34,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "88개 품목 할당관세 9278억 지원…부정 추천업체 최대 3년 배제",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-02T00:38:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82890"
+     "title": "내년 88개 품목에 9278억 할당관세…반도체·철강·자동차에 '집중'",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395261?sid=101"
     },
     {
-     "title": "정부, 내년 할당관세 88개 품목 지원…'산업경쟁력·민생 부담' 완화",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-02T00:36:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322643&inflow=N"
+     "title": "정부, 내년 반도체·자동차 등 88개 품목에 할당관세 적용…9278억 원 지...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-02T00:46:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173446"
     },
     {
-     "title": "설탕 할당관세 물량 3만t 확대…먹거리 9개 품목 관세 혜택 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161849?sid=101"
+     "title": "반도체·이차전지부터 설탕·커피까지...내년 88개 품목 할당관세",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441046?sid=101"
     }
    ]
   },
@@ -113,60 +145,28 @@
    ],
    "articles90": 41,
    "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T23:19:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-01T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5차 철도망 계획, 예산 103.6조 확정... 與 “정부의 확대 의지 반영”(...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418749?sid=100"
+     "title": "“5차 철도망 계획 103조6000억원”…4차 계획의 2.4배 규모로 당정 협의",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134715?sid=100"
+    },
+    {
+     "title": "당정, 5차 국가철도망 계획 발표... \"103.6조원 규모 비수도권 60% 반영\"",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-02T00:48:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612020945025396b3279dfb36_12"
     },
     {
      "title": "당정 \"5차 철도망 계획 103.6조원 규모로 대폭 늘려…비수도권 60% 반영\"",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-02T00:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005850699?sid=100"
-    },
-    {
-     "title": "제5차 철도망계획 발표 관련 당정협의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357813?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T23:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유시민 \"李, 점점 尹 닮아가\"…최민희 징계한 윤리심판원엔 \"사냥개\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043508?sid=100"
-    },
-    {
-     "title": "유시민 \"李대통령 점점 尹과 닮아가… 지금 민주당 이성 마비\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T00:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453949"
-    },
-    {
-     "title": "\"민주당은 이미 동물농장\"...유시민 \"현역 의원들, 민주당 정신 상실\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523486?sid=100"
     }
    ]
   },
@@ -175,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-01T23:28:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "러시아는 '우호', 일본은 '비핵화 생략', 미국은 '무역'···김정은·시...",
+     "press": "womaneconomy.co.kr",
+     "publishedAt": "2026-12-02T00:46:00.000Z",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261822"
+    },
     {
      "title": "방중 둘쨋날 김정은 일정은? 추가 회담 할까?",
      "press": "ytn.co.kr",
@@ -189,16 +195,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002441043?sid=104"
     },
     {
-     "title": "40여년 만에 국빈 대접받은 김정은…“北 비핵화에 사실상 사망선고”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731326?sid=104"
-    },
-    {
-     "title": "도착 당일 환영식·회담·만찬까지 후다닥, 김정은 오늘은 어디로",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418717?sid=104"
+     "title": "김정은, 중국 첫 국빈 방문…공식 환영식·정상회담 진행",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305225?sid=104"
     }
    ]
   },
@@ -208,7 +208,7 @@
     "nate"
    ],
    "articles90": 16,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-01T23:50:00.000Z",
    "exclusive": false,
@@ -231,71 +231,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-02T00:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016475447?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "퇴직",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T23:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 퇴직연금에 비트코인 담기나…401(k) 적립 구조 주목",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-02T00:10:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719844"
-    },
-    {
-     "title": "토스뱅크, 500조 퇴직연금 시장 공략…정기예금 최고 연 3.75% 제공",
-     "press": "public25.com",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59453"
-    },
-    {
-     "title": "美 가족 돌봄 직장인 15% 퇴직… “내 노후는 뒷전”",
-     "press": "bravo.etoday.co.kr",
-     "publishedAt": "2026-12-01T23:44:00.000Z",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20642"
-    }
-   ]
-  },
-  {
-   "keyword": "워렌버핏",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T23:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'투자의 전설' 워렌 버핏 별세…향년 96세",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-02T00:16:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219217"
-    },
-    {
-     "title": "워렌 버핏, 96세로 영면…버크셔 주가 '550만%' 키운 가치투자의 거목",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-02T00:06:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49444"
-    },
-    {
-     "title": "'오마하의 현인' 워렌 버핏 별세…향년 96세",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-02T00:02:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90623"
     }
    ]
   },
@@ -328,6 +263,71 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-12-01T23:45:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001307975"
+    }
+   ]
+  },
+  {
+   "keyword": "퇴직",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 퇴직연금에 비트코인 담기나…401(k) 적립 구조 주목",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-02T00:10:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719844"
+    },
+    {
+     "title": "토스뱅크, 500조 퇴직연금 시장 공략…정기예금 최고 연 3.75% 제공",
+     "press": "public25.com",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59453"
+    },
+    {
+     "title": "美 가족 돌봄 직장인 15% 퇴직… “내 노후는 뒷전”",
+     "press": "bravo.etoday.co.kr",
+     "publishedAt": "2026-12-01T23:44:00.000Z",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20642"
+    }
+   ]
+  },
+  {
+   "keyword": "워렌버핏",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T23:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'투자의 전설' 워렌 버핏 별세…향년 96세",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-02T00:16:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219217"
+    },
+    {
+     "title": "워렌 버핏, 96세로 영면…버크셔 주가 '550만%' 키운 가치투자의 거목",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-02T00:06:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49444"
+    },
+    {
+     "title": "'오마하의 현인' 워렌 버핏 별세…향년 96세",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-02T00:02:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90623"
     }
    ]
   },
@@ -396,43 +396,43 @@
    ]
   },
   {
-   "keyword": "warren buffett",
+   "keyword": "가수 강태풍",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-01T23:16:00.000Z",
+   "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "(FILE) CHINA WARREN BUFFETT OBIT",
-     "press": null,
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010383919?sid=104"
+     "title": "'아침마당' 강태풍 '도전 꿈의 무대' 4승 성공 \"母 행복의 눈물, 나도 행...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "http://www.joynews24.com/view/2032758"
     },
     {
-     "title": "(FILE) USA WARREN BUFFETT OBIT",
-     "press": null,
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010383918?sid=104"
+     "title": "'아침마당' 해피마 \"몽골서 K팝 들으며 상처 달래…언젠간 韓 가수 되고...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "http://www.joynews24.com/view/2032737"
     },
     {
-     "title": "Berkshire Hathaway Confirms Warren Buffett’s Death at 96",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-01T23:22:00.000Z",
-     "link": "https://econotimes.com/Berkshire-Hathaway-Confirms-Warren-Buffett-s-Death-at-96-1782369"
+     "title": "'아침마당-도전 꿈의 무대' 강태풍 4승 도전…심현우·여동렬·진정의·...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-01T23:30:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769497"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
-  "matched": 890,
-  "avgLeadMin": 727,
+  "flagged": 1923,
+  "matched": 889,
+  "avgLeadMin": 720,
   "recent": [
    {
     "keyword": "소비자",
