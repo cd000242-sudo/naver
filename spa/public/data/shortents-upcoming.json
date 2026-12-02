@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:22:14.979Z",
+ "builtAt": "2026-12-02T00:32:18.214Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "11월 물가 2.7% 상승",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 83,
-   "recent20": 16,
-   "press": 60,
-   "firstArticleAt": "2026-12-01T23:00:00.000Z",
+   "articles90": 80,
+   "recent20": 25,
+   "press": 59,
+   "firstArticleAt": "2026-12-01T23:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "11월 소비자물가 2.7%로 석 달째 둔화…근원물가는 2.9%로 올라",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-02T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080287?sid=101"
+     "title": "한은 “12월 물가 상승률 2%대 중후반 지속…근원물가는 3% 안팎 이어갈...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062319?sid=101"
     },
     {
-     "title": "11월 물가 2.7%, 석달째 둔화…농산물값 내렸지만 근원물가는 상승",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731324?sid=101"
+     "title": "11월 소비자물가 2.7% 상승…석 달 연속 상승폭 둔화",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173443"
     },
     {
-     "title": "한은 “12월 물가 2%대 중후반 수준 지속…근원물가는 3% 내외”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305220?sid=101"
+     "title": "11월 물가 2.7% 상승…채소값 내렸지만 기름값 여전히 부담",
+     "press": "fortunekorea.co.kr",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54954"
     }
    ]
   },
@@ -48,30 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 17,
-   "press": 39,
+   "articles90": 55,
+   "recent20": 12,
+   "press": 43,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국내 車 생산 절반 전기차로…車·배터리·철강 반색",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731325?sid=101"
+     "title": "전기차·부품 생산세액공제 도입하고 배터리 리스제 허용...정부, 산업 ...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207143"
     },
     {
-     "title": "이형일 \"전기차 전환의 골든타임…자율주행 상용화 기반 구축\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005612870?sid=101"
+     "title": "국산 전기차 구매 부담 낮아진다…배터리 리스 2000대·생산세액공제 신...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161831?sid=101"
     },
     {
-     "title": "中 저가 전기차 공세에 맞불…정부, 국산차 생산공제·배터리 리스 추진",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T00:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705224?sid=101"
+     "title": "정부, 전기차 배터리 리스제 도입···초기 구매가격 부담 낮춘다",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-02T00:24:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161231"
     }
    ]
   },
@@ -80,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
+   "articles90": 29,
    "recent20": 5,
-   "press": 25,
+   "press": 29,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305221?sid=101"
+     "title": "설탕 할당관세 물량 3만t 확대…먹거리 9개 품목 관세 혜택 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003161849?sid=101"
     },
     {
-     "title": "전기차·주거·바이오에 3각 지원…정부, 산업 체질 바꾼다",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395254?sid=101"
+     "title": "정부, 내년도 88개 품목에 할당관세 적용…'반도체, 철강, 자동차산업' ...",
+     "press": "sejungilbo.com",
+     "publishedAt": "2026-12-02T00:28:00.000Z",
+     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61391"
     },
     {
-     "title": "내년 할당관세 88개 품목에 9천278억원 지원",
-     "press": "taxtimes.co.kr",
-     "publishedAt": "2026-12-02T00:08:00.000Z",
-     "link": "https://www.taxtimes.co.kr/news/article.html?no=278055"
+     "title": "정부, 도심 기존 주택 사들여 공공임대 전환…최대 20년 거주 지원",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-02T00:24:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68809"
     }
    ]
   },
@@ -112,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 8,
-   "press": 11,
+   "articles90": 41,
+   "recent20": 3,
+   "press": 12,
    "firstArticleAt": "2026-12-01T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정협의 발언하는 홍지선 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T00:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000222"
-    },
-    {
-     "title": "당정협의 참석하는 김민석 대표와 홍지선 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000211"
-    },
-    {
      "title": "제5차 철도망계획 발표 관련 당정협의",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000212"
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357813?sid=100"
+    },
+    {
+     "title": "당정 \"5차 철도망 계획에 103.6조 투입…예산 2.4배 증액\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557484?sid=100"
+    },
+    {
+     "title": "더불어민주당 제5차 철도망계획 발표 관련 당정협의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014357776?sid=100"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-01T22:54:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-01T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은-시진핑 회담...'전략적 사회주의 국가간 관계 강화' [노동신문]",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-12-02T00:22:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218424"
+    },
     {
      "title": "김정은 \"북중관계 발전은 최우선 과업\"…시진핑 \"北에 대한 확고한 지지...",
      "press": "iminju.net",
@@ -162,12 +168,38 @@
      "press": "joongangenews.com",
      "publishedAt": "2026-12-02T00:14:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=568057"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 민주당 정신 상실",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유시민 \"李, 점점 尹 닮아가\"…최민희 징계한 윤리심판원엔 \"사냥개\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-02T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043508?sid=100"
     },
     {
-     "title": "[뉴스초점] 최고 예우 속 김정은 방중…\"특수·공고한 관계“",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932013?sid=104"
+     "title": "유시민 \"李대통령 점점 尹과 닮아가… 지금 민주당 이성 마비\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T00:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453949"
+    },
+    {
+     "title": "\"민주당은 이미 동물농장\"\"...유시민 \"현역 의원들, 민주당 정신 상실\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523486?sid=100"
     }
    ]
   },
@@ -176,10 +208,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T22:53:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,10 +240,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T22:56:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,34 +268,34 @@
    ]
   },
   {
-   "keyword": "조운파",
+   "keyword": "여자축구 벨기에 1-3 패배",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T22:53:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "가요계 안타까운 비보...'옥경이'·'칠갑산' 작사가 조운파, 향년 83세 '...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-02T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495114"
+     "title": "신상우호, 벨기에에 1-3 패배…스페인 전지훈련 마무리",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T00:26:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/018/0006418729"
     },
     {
-     "title": "'칠갑산'·'빈 잔' 작사가 조운파 별세…향년 83세",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-01T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557472"
+     "title": "'강채림 골' 여자 축구, 벨기에와 평가전에서 1-3 패배",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T23:25:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004215981"
     },
     {
-     "title": "조운파 별세, '옥경이'-'칠갑산'-'빈 잔'까지 800곡 주인공",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-01T23:26:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96351"
+     "title": "‘강채림 만회골’ 신상우호, 벨기에에 1-3 패배…스페인 원정 1승1패 마...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T23:21:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001284866"
     }
    ]
   },
@@ -272,10 +304,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T22:58:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T23:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -296,70 +328,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T00:00:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
-    }
-   ]
-  },
-  {
-   "keyword": "여자축구 벨기에 1-3 패배",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'강채림 골' 여자 축구, 벨기에와 평가전에서 1-3 패배",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T23:25:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/079/0004215981"
-    },
-    {
-     "title": "‘강채림 만회골’ 신상우호, 벨기에에 1-3 패배…스페인 원정 1승1패 마...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T23:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001284866"
-    },
-    {
-     "title": "'강채림 만회골' 한국 여자축구, 벨기에와 평가전 1-3 패배…스페인 전...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-01T23:16:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065567858155704"
-    }
-   ]
-  },
-  {
-   "keyword": "이광수♥이선빈 배드민턴 데이트",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'열애 9년차' 이광수♥이선빈, 공원서 배드민턴 데이트 포착",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129749"
-    },
-    {
-     "title": "9년째 예쁘게 만나는데 “결혼 안할거면 놔줘라?”…이광수♥이선빈, 커...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001284864"
-    },
-    {
-     "title": "마스크·모자도 없이… 공원서 배드민턴 데이트 딱 걸린 '톱배우 커플'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-01T22:58:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179569"
     }
    ]
   },
@@ -401,23 +369,23 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-01T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "(FILE) USA WARREN BUFFETT OBIT",
-     "press": null,
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010383917?sid=104"
-    },
-    {
      "title": "(FILE) CHINA WARREN BUFFETT OBIT",
      "press": null,
      "publishedAt": "2026-12-02T00:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/091/0010383919?sid=104"
+    },
+    {
+     "title": "(FILE) USA WARREN BUFFETT OBIT",
+     "press": null,
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010383918?sid=104"
     },
     {
      "title": "Berkshire Hathaway Confirms Warren Buffett’s Death at 96",
@@ -430,9 +398,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
-  "matched": 888,
-  "avgLeadMin": 726,
+  "flagged": 1920,
+  "matched": 883,
+  "avgLeadMin": 728,
   "recent": [
    {
     "keyword": "김민석 대표, 반도체 기업 방문",
