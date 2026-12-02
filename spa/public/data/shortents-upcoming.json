@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T20:44:58.275Z",
+ "builtAt": "2026-12-02T20:55:01.752Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-02T19:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 방문해 “국가안보” 강조...“2주 자리 비운 것 몰랐...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T20:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688813?sid=104"
+    },
     {
      "title": "'트레이드마크' 가죽재킷 벗은 젠슨 황, '엔비디아 GTC' 깜짝 등장",
      "press": "view.asiae.co.kr",
@@ -33,12 +39,38 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-02T20:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001888979?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 예산안 통과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T19:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사상 최대 ‘825조원’ 예산안 본회의 통과",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-02T20:46:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261203500009"
     },
     {
-     "title": "젠슨 황, 워싱턴 기술행사 깜짝 방문…엔비디아 AI 사업 정상화 행보",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T20:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849499"
+     "title": "청와대 \"예산안 합의 통과 감사…집행에 총력\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T20:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932370?sid=100"
+    },
+    {
+     "title": "내년 825조 슈퍼예산… 여야, 4.1조 더 불렸다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705498?sid=101"
     }
    ]
   },
@@ -75,60 +107,28 @@
    ]
   },
   {
-   "keyword": "내년 예산안 통과",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T19:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청와대 \"예산안 합의 통과 감사…집행에 총력\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T20:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932370?sid=100"
-    },
-    {
-     "title": "내년 825조 슈퍼예산… 여야, 4.1조 더 불렸다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705498?sid=101"
-    },
-    {
-     "title": "민주 \"2년 연속 예산안 법정시한 준수…민생·성장 모두 잡아\"",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-02T19:42:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466941"
-    }
-   ]
-  },
-  {
    "keyword": "김건희 매관매직 상고심",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'12·3계엄 2년' 대법, 김건희 '매관매직' 선고…TV 생중계",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323813?sid=102"
-    },
-    {
      "title": "김건희 '매관매직' 오늘 대법선고 생중계…'바쉐론시계'가 쟁점",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-02T20:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016477554?sid=102"
+    },
+    {
+     "title": "'12·3계엄 2년' 대법, 김건희 '매관매직' 선고…TV 생중계",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323813?sid=102"
     },
     {
      "title": "김건희 '매관매직' 대법 선고 생중계…2심 징역 5년",
