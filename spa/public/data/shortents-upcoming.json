@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T18:44:16.013Z",
+ "builtAt": "2026-12-02T18:54:19.412Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,10 +18,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-02T17:23:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-02T17:58:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…美의회 청문회 직후 공식행사 복귀",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-02T18:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094185?sid=101"
+    },
     {
      "title": "젠슨 황, 미 의회 출석 다음 날 \"국가 안보 항상 염두에 둬야\"",
      "press": "ytn.co.kr",
@@ -33,12 +39,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-02T18:10:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179887"
-    },
-    {
-     "title": "젠슨 황, 복귀 후 첫 공개 발언 '몇 주 자리 비워 미안'…AI 개발 가속 촉...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-02T17:58:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001156"
     }
    ]
   }
