@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T22:35:37.295Z",
+ "builtAt": "2026-12-02T22:45:42.020Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "예산",
    "sources": [
     "google"
    ],
-   "articles90": 33,
-   "recent20": 13,
-   "press": 26,
-   "firstArticleAt": "2026-12-02T21:24:00.000Z",
+   "articles90": 32,
+   "recent20": 11,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T21:44:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[경제 직썰] 825조원 내년 예산안 국회 통과…사상 최대·5년 만의 순증",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-02T22:32:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155577"
+     "title": "신현녀 용인특레시의원, “시민 안전과 탄소중립, 용인시 예산과 행정 ...",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-02T22:44:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026120212580493045f69d33b22_29"
     },
     {
-     "title": "트럼프 \"1.5조달러 국방 예산 승인해야…중국은 4조달러\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547355?sid=101"
+     "title": "트럼프 \"중국은 군사비 4조달러…美 의회, 1.5조달러 국방예산 승인해야...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395338?sid=104"
     },
     {
-     "title": "[오늘의 신문] 12·3 비상계엄 2년·825조원 새해 예산안 국회 통과·소비...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-02T22:28:00.000Z",
-     "link": "http://kor.theasian.asia/archives/424047"
+     "title": "내년 산업부 예산 역대 최대인 13.4조 확정…제조 AI 전환·메가프로젝트...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449965?sid=101"
     }
    ]
   },
   {
-   "keyword": "김정은 톈진 방문",
+   "keyword": "젠슨 황 GTC 깜짝 등장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 39,
-   "recent20": 17,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T21:08:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 시진핑과 밀착 과시하고 톈진 시찰…귀국길 오른 듯",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162250?sid=104"
+     "title": "젠슨 황, GTC 깜짝 등장…\"미국 AI 개발 더 빨라져야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449966?sid=101"
     },
     {
-     "title": "김정은, 톈진 방문 위해 베이징 출발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477668?sid=100"
+     "title": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 ...",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975752"
     },
     {
-     "title": "톈진시 방문한 김정은",
-     "press": "yna.co.kr",
+     "title": "젠슨 황, GTC 깜짝 등장⋯“국가안보 항상 염두에 둬야”",
+     "press": "viva100.com",
      "publishedAt": "2026-12-02T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477664?sid=100"
+     "link": "https://www.viva100.com/article/20261203500044"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 시진핑 공동인식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T21:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[동북아 정세 브리핑] 중국군, 일본 겨냥 동중국해 경계순찰·시진핑 “...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "http://kor.theasian.asia/archives/424051"
+    },
+    {
+     "title": "北 “김정은, 방중 마지막 날 톈진 방문…도시개발 성과 둘러봐”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569784?sid=104"
+    },
+    {
+     "title": "북한 \"김정은·시진핑, 새로운 중요 문제에 공동 인식 이룩\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T22:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523678?sid=100"
     }
    ]
   },
@@ -79,24 +111,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 10,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T21:11:00.000Z",
+   "articles90": 19,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T21:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 ...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-02T22:34:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975752"
-    },
     {
      "title": "유가·달러·美국채금리 '상승'에도...국제금값 1.75% '상승', 무슨 일?",
      "press": "choicenews.co.kr",
      "publishedAt": "2026-12-02T22:34:00.000Z",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173719"
+    },
+    {
+     "title": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 ...",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975752"
     },
     {
      "title": "[마켓 브리핑] AI 관련주들 상승 제동…엔비디아 사태 불확실성 여전",
@@ -109,16 +141,21 @@
   {
    "keyword": "젠슨 황, AI와 국가안보",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 16,
    "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-02T21:12:00.000Z",
+   "firstArticleAt": "2026-12-02T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…\"미국 AI 개발 더 빨라져야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449966?sid=101"
+    },
     {
      "title": "젠슨 황, GTC 깜짝 등장⋯“국가안보 항상 염두에 둬야”",
      "press": "viva100.com",
@@ -130,12 +167,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-02T22:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395335?sid=104"
-    },
-    {
-     "title": "‘불륜’ 젠슨 황, 성관계 횟수까지 추궁…“모른다” 반복 속 中 칩 유...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-02T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134892?sid=104"
     }
    ]
   },
@@ -172,14 +203,46 @@
    ]
   },
   {
+   "keyword": "이강인 바르셀로나전 선발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'60분도 아닌 50분 조기 교체' 이강인 대굴욕! 73일 만의 득점 상승세 이...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/445/0000495372"
+    },
+    {
+     "title": "'야말 마법'에 막힌 이강인의 설욕...'골대 불운' ATM, 바르사에 1-2 敗",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T22:29:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/629/0000557853"
+    },
+    {
+     "title": "이강인, 바르셀로나전 선발 출전…후반 8분 조기 교체",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:24:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786678"
+    }
+   ]
+  },
+  {
    "keyword": "러트닉 상원 증언",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T21:14:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,79 +267,14 @@
    ]
   },
   {
-   "keyword": "이강인 바르셀로나전 선발",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'60분도 아닌 50분 조기 교체' 이강인 대굴욕! 73일 만의 득점 상승세 이...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-02T22:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000495372"
-    },
-    {
-     "title": "'야말 마법'에 막힌 이강인의 설욕...'골대 불운' 아틀레티코, 바르사에...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T22:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/629/0000557853"
-    },
-    {
-     "title": "이강인, 바르셀로나전 선발 출전…후반 8분 조기 교체",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786678"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 12월 3일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T21:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
-    },
-    {
-     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 3일 (목) 띠별운세 '작은 약속을 먼저 지키자...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-02T21:16:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105044"
-    }
-   ]
-  },
-  {
    "keyword": "100일의 거짓말",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T21:09:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,73 +299,41 @@
    ]
   },
   {
-   "keyword": "rsv 바이러스",
+   "keyword": "2026년 12월 3일 운세",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-02T21:43:00.000Z",
+   "firstArticleAt": "2026-12-02T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "RSV 감염증 유행, 2주 만에 감염자 2배 늘어…영유아 취약",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-02T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166532?sid=102"
+     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
     },
     {
-     "title": "RSV 감염증 입원환자 3주 만에 2.3배 증가…87%가 영유아",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:10:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786668"
+     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
     },
     {
-     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "윤다훈 안면 거상 고백",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T21:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤다훈, 안면 거상 고백 \"분위기도 얼굴도 가끔 끌어올려\" 너스레 (라스...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T22:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054904"
-    },
-    {
-     "title": "61세 윤다훈, 안면 거상 고백 \"정신 차리니 수술실\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-02T21:52:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96391"
-    },
-    {
-     "title": "윤다훈, '안면 거상' 솔직 고백 \"정신 차려보니 수술방\"(라스)[텔리뷰]",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-02T21:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110194041713"
+     "title": "[오늘의 운세] 2026년 12월 3일 (목) 띠별운세 '작은 약속을 먼저 지키자...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-02T21:16:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105044"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
+  "flagged": 2009,
   "matched": 953,
   "avgLeadMin": 731,
   "recent": [
