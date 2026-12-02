@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T10:41:18.746Z",
+ "builtAt": "2026-12-02T10:51:21.871Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,28 +17,28 @@
    ],
    "articles90": 35,
    "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-02T09:20:00.000Z",
+   "press": 34,
+   "firstArticleAt": "2026-12-02T09:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이해욱 DL그룹 회장 '심야 직원 소집' 경찰 수사 착수",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-02T10:48:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123261"
+    },
+    {
+     "title": "경찰, 직원 심야 호출 DL그룹 회장 '수사'",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-02T10:44:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248177"
+    },
     {
      "title": "[종합] '금요일 밤 직원소집' 이해욱 DL그룹 회장 고발사건…강서경찰서...",
      "press": "financialpost.co.kr",
      "publishedAt": "2026-12-02T10:34:00.000Z",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304637"
-    },
-    {
-     "title": "경찰, '갑질' 이해욱 DL 회장 수사",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361252?sid=102"
-    },
-    {
-     "title": "경찰, '심야 소집' DL 이해욱 사건 강서서 배당",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557812?sid=102"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T09:20:00.000Z",
+   "articles90": 30,
+   "recent20": 4,
+   "press": 29,
+   "firstArticleAt": "2026-12-02T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "근로감독·경찰 수사…DL이앤씨, 오너 리스크 부담 확대",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-02T10:48:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120219375108304"
+    },
+    {
+     "title": "이해욱 DL그룹 회장 '심야 직원 소집' 경찰 수사 착수",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-02T10:48:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123261"
+    },
     {
      "title": "[종합] '금요일 밤 직원소집' 이해욱 DL그룹 회장 고발사건…강서경찰서...",
      "press": "financialpost.co.kr",
      "publishedAt": "2026-12-02T10:34:00.000Z",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304637"
-    },
-    {
-     "title": "경찰, '갑질' 이해욱 DL 회장 수사",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361252?sid=102"
-    },
-    {
-     "title": "경찰, '심야 소집' DL 이해욱 사건 강서서 배당",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557812?sid=102"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
+   "articles90": 23,
    "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T09:12:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-02T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한지, 유네스코 인류무형문화유산 등재…전주, 세계 한지문화 중심지 도...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179962?sid=102"
+    },
     {
      "title": "[이슈5] 백 번의 손길로 빚은 '한지'의 가치…유네스코 인류무형문화유...",
      "press": "yonhapnewstv.co.kr",
@@ -97,44 +103,6 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-02T10:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000162945?sid=103"
-    },
-    {
-     "title": "한지, 유네스코 인류무형문화유산 등재…경북도·안동시 한지 보존·산...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-02T10:22:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261202022154317"
-    }
-   ]
-  },
-  {
-   "keyword": "포스코 노사, 단체교섭 마무리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T09:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 포스코 노사, 5개월 만에 교섭 마무리",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772510?sid=101"
-    },
-    {
-     "title": "포스코 노사, 2026년 단체교섭 조인식…5개월 교섭 마무리",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-02T10:24:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026432"
-    },
-    {
-     "title": "포스코 노사, 5개월여 만에 단체교섭 타결…기본임금 2.6% 인상",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-02T10:20:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092978"
     }
    ]
   },
@@ -143,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-02T09:13:00.000Z",
+   "firstArticleAt": "2026-12-02T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,13 +143,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T09:26:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T09:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 이태현 KBS 사장 임명안 재가",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T10:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656055"
+    },
     {
      "title": "이재명 대통령, KBS 사장에 'PD 출신' 이태현 임명",
      "press": "businesspost.co.kr",
@@ -193,12 +167,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-02T10:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001407620?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "포스코 노사, 단체교섭 마무리",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T09:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 포스코 노사, 5개월 만에 교섭 마무리",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772510?sid=101"
     },
     {
-     "title": "李대통령, 이태현 KBS 사장 임명안 재가",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569656?sid=100"
+     "title": "포스코 노사, 2026년 단체교섭 조인식…5개월 교섭 마무리",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T10:24:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026432"
+    },
+    {
+     "title": "포스코 노사, 5개월여 만에 단체교섭 타결…기본임금 2.6% 인상",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-02T10:20:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092978"
     }
    ]
   },
@@ -207,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T09:17:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T09:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위특검, 선거물품 업체 3명 구속영장 청구…신병 확보 2번째",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-02T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062504?sid=100"
+    },
     {
      "title": "선관위 특검, ‘150억 입찰 비리’ 납품업자 3명에 구속영장 청구",
      "press": "chosun.com",
@@ -225,12 +231,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-02T10:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005851087?sid=102"
-    },
-    {
-     "title": "선관위 특검, '150억 선거물품 납품 의혹' 업체 대표 3명 구속영장",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449854?sid=102"
     }
    ]
   },
@@ -239,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T09:13:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
