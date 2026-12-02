@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T03:45:54.013Z",
+ "builtAt": "2026-12-02T03:56:00.743Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,41 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "축구 감독",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 52,
+   "recent20": 11,
+   "press": 44,
+   "firstArticleAt": "2026-12-02T02:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "모레노, 한국 축구대표팀 정식 사령탑…2027 아시안컵까지 지휘",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T03:54:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/277/0005850874"
+    },
+    {
+     "title": "임시 감독 모레노, 내년 아시안컵까지 축구대표팀 감독으로 선임",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T03:52:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/023/0004012995"
+    },
+    {
+     "title": "한일전은 0-3 끝났지만...\"韓 축구 정말 감사하다\" 日 감독 인사→\"아시...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T03:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005647905"
+    }
+   ]
+  },
   {
    "keyword": "워런 버핏 별세",
    "sources": [
@@ -17,13 +50,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 79,
-   "recent20": 8,
-   "press": 54,
-   "firstArticleAt": "2026-12-02T02:16:00.000Z",
+   "articles90": 61,
+   "recent20": 6,
+   "press": 44,
+   "firstArticleAt": "2026-12-02T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"절대 돈 잃지 말라\"던 버핏…지금 주식시장에 남긴 말은",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-02T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043558?sid=104"
+    },
     {
      "title": "'오마하의 현인' 워런 버핏 별세···향년 96",
      "press": "thereport.co.kr",
@@ -35,45 +74,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-02T03:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005360933?sid=104"
-    },
-    {
-     "title": "버핏의 생전 마지막 인터뷰…\"주식시장이 '카지노'로 변했다\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T03:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447663"
-    }
-   ]
-  },
-  {
-   "keyword": "축구 감독",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 51,
-   "recent20": 24,
-   "press": 43,
-   "firstArticleAt": "2026-12-02T02:16:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LAFC 감독 '오피셜' 작심 발언, 손흥민 멀티골 활약에도 만족 없나...\"4대...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T03:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004471547"
-    },
-    {
-     "title": "[속보] 축구협회. 모레노 감독과 재계약 승인…2027 아시안컵까지",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/015/0005360934"
-    },
-    {
-     "title": "로베르트 모레노, 한국 축구대표팀 정식 감독 선임…2027 AFC 아시안컵까...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T03:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291361"
     }
    ]
   },
@@ -82,10 +82,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-02T02:16:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T02:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,10 +114,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 1,
-   "press": 28,
-   "firstArticleAt": "2026-12-02T02:20:00.000Z",
+   "articles90": 32,
+   "recent20": 0,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -146,10 +146,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
+   "articles90": 25,
    "recent20": 0,
-   "press": 28,
-   "firstArticleAt": "2026-12-02T02:20:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-02T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -178,13 +178,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 0,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T02:21:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 \"재외공관 경제·문화 전초기지\"…해외 공관 통합·ODA 구조조정 주문",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850872?sid=100"
+    },
     {
      "title": "李대통령 “재외공관을 문화·기업활동 전초기지로 만들어야”",
      "press": "joongang.co.kr",
@@ -196,12 +202,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-02T03:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395291?sid=100"
-    },
-    {
-     "title": "李대통령 “재외공관, 한국 문화·기업 활동의 전초기지 돼야”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-02T03:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73877"
     }
    ]
   },
@@ -210,30 +210,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 17,
+   "articles90": 19,
    "recent20": 3,
-   "press": 14,
+   "press": 16,
    "firstArticleAt": "2026-12-02T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "만 65세 정년연장 노사 합의 끝내 불발..與, 자체 중재안 3일 발의키로",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T03:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613043?sid=100"
+    },
+    {
+     "title": "'65세 정년연장' 노사합의 불발...\"노인빈곤\" vs \"경영부담\" 입장차 팽팽",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395292?sid=100"
+    },
+    {
      "title": "與정년연장특위 노사합의 불발…3일 특위 중재안 발의",
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-02T03:44:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447664"
-    },
-    {
-     "title": "與특위 노사합의없이 종료…'2037년 65세 정년' 법안 내일 발의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T03:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476210?sid=100"
-    },
-    {
-     "title": "與 정년연장특위, 65세 정년 중재안 마련…노사 합의는 불발",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T03:34:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889458"
     }
    ]
   },
@@ -244,11 +244,17 @@
    ],
    "articles90": 18,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T02:26:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-02T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "노사 정년연장 대타협 끝내 실패…국회안으로 3일 법 발의된다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449567?sid=102"
+    },
     {
      "title": "與정년연장특위 노사합의 불발…3일 특위 중재안 발의",
      "press": "news.einfomax.co.kr",
@@ -260,44 +266,38 @@
      "press": "hansbiz.co.kr",
      "publishedAt": "2026-12-02T03:34:00.000Z",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889458"
-    },
-    {
-     "title": "與정년연장특위, 노사 합의 불발…3일 '2037년 정년 65세' 중재안 발의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358616?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울중앙지법 부장판사회의",
+   "keyword": "양홍원 길거리 몸싸움",
    "sources": [
     "daum"
    ],
-   "articles90": 14,
-   "recent20": 2,
+   "articles90": 16,
+   "recent20": 7,
    "press": 12,
-   "firstArticleAt": "2026-12-02T02:37:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "firstArticleAt": "2026-12-02T02:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 부장판사회의 소집…‘대법원장 탄핵 반대’ 논의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305404?sid=102"
+     "title": "'이혼' 양홍원, 아침부터 상의 벗고 길거리 몸싸움…결국 '경찰 출동' [...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T03:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086019"
     },
     {
-     "title": "[속보] 서울중앙지법 부장판사회의 소집...조희대 탄핵 입장 주목",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441156?sid=102"
+     "title": "[속보] '원현주와 이혼' 양홍원, 상의 벗고 길거리서 몸싸움..경찰까지...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-02T03:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471550"
     },
     {
-     "title": "'조희대 탄핵 반대' 논의한다 …서울중앙지법, 부장판사회의 소집",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980814?sid=102"
+     "title": "[속보]'원현주와 이혼' 양홍원, 웃통 벗고 노상 난투극 '포착'",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-02T03:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641921"
     }
    ]
   },
@@ -306,10 +306,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T02:16:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,77 +334,13 @@
    ]
   },
   {
-   "keyword": "남주혁 한소희 하트비트 주연",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T02:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남주혁·한소희, tvN ‘하트비트’ 주연 확정..애틋하고 달콤한 누아르...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-02T03:30:00.000Z",
-     "link": "http://www.breaknews.com/1255976"
-    },
-    {
-     "title": "남주혁·한소희, '하트비트'로 로맨스 호흡…'선재 업고 튀어' 제작진 재...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628974"
-    },
-    {
-     "title": "남주혁·한소희, '선업튀' 제작진 신작 '하트비트' 주연 낙점",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436203"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 청문회 11일 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T02:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호·강유정 장관 후보자 인사청문회 10·11일 각각 개최",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407487?sid=100"
-    },
-    {
-     "title": "문체위, 강유정 문체부 장관 후보자 인사청문회 11일 개최",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705289?sid=100"
-    },
-    {
-     "title": "행안 한준호·문체 강유정 인사청문회 10·11일 각각 개최",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932069?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "김혜윤",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T02:40:00.000Z",
    "exclusive": false,
@@ -479,7 +415,7 @@
      "title": "MLB 직장 폐쇄 현실로…구자욱·원태인 협상 속도 붙을까",
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001152852"
+     "link": "https://m.sports.naver.com/wbaseball/article/144/0001152852"
     },
     {
      "title": "MLB 직장폐쇄 초읽기…샐러리캡 갈등에 내년 시즌도 불투명",
@@ -492,6 +428,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-02T02:44:00.000Z",
      "link": "https://m.sports.naver.com/wbaseball/article/003/0014358521"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정 청문회 11일 개최",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T02:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호·강유정 장관 후보자 인사청문회 10·11일 각각 개최",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407487?sid=100"
+    },
+    {
+     "title": "문체위, 강유정 문체부 장관 후보자 인사청문회 11일 개최",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705289?sid=100"
+    },
+    {
+     "title": "행안 한준호·문체 강유정 인사청문회 10·11일 각각 개최",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932069?sid=100"
     }
    ]
   },
@@ -526,77 +494,13 @@
      "link": "https://m.entertain.naver.com/article/477/0000641911"
     }
    ]
-  },
-  {
-   "keyword": "오세훈 시장 인사말 전달",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T02:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "적십자사 특별회비 전달식서 인사말 하는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000758"
-    },
-    {
-     "title": "따뜻한 실천 강조하는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000757"
-    },
-    {
-     "title": "인사말 하는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T03:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000759"
-    }
-   ]
-  },
-  {
-   "keyword": "주가조작 근절 합동대응단장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T02:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "브리핑하는 황선오 주가조작 근절 합동대응단장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476010?sid=101"
-    },
-    {
-     "title": "주가조작 근절 합동대응단, 부당이득 집단 적발 브리핑",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358438?sid=101"
-    },
-    {
-     "title": "황선오 주가조작 근절 합동대응단장 브리핑",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358443?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1953,
-  "matched": 899,
-  "avgLeadMin": 738,
+  "flagged": 1950,
+  "matched": 898,
+  "avgLeadMin": 739,
   "recent": [
    {
     "keyword": "클라라 허리 부상",
