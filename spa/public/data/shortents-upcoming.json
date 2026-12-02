@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T17:33:51.895Z",
+ "builtAt": "2026-12-02T17:43:55.017Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,14 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "내년 예산안 통과",
+   "keyword": "국회 예산안 통과",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T16:07:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T16:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,14 @@
    ]
   },
   {
-   "keyword": "gtc",
+   "keyword": "젠슨 황, 의회와 GTC에서 깜짝 등장",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-02T16:12:00.000Z",
+   "firstArticleAt": "2026-12-02T16:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,27 +61,26 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
     },
     {
+     "title": "젠슨 황, 불참 예고 뒤 엔비디아 연례 기술행사 깜짝 등장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T16:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360155?sid=104"
+    },
+    {
      "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T16:53:00.000Z",
      "link": "https://www.newspim.com/news/view/20261203000020"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…스캔들엔 침묵, '미국' 12번 넘게 외쳐",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419288?sid=101"
     }
    ]
   },
   {
    "keyword": "젠슨 황 의회 출석 영향",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T16:30:00.000Z",
    "exclusive": false,
@@ -111,8 +110,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2003,
-  "matched": 932,
-  "avgLeadMin": 706,
+  "matched": 931,
+  "avgLeadMin": 702,
   "recent": [
    {
     "keyword": "중국",
