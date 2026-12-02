@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T12:11:54.291Z",
+ "builtAt": "2026-12-02T12:21:57.578Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "차기 하나은행장에 강성묵",
    "sources": [
     "nate"
    ],
-   "articles90": 86,
-   "recent20": 7,
-   "press": 79,
-   "firstArticleAt": "2026-12-02T10:49:00.000Z",
+   "articles90": 87,
+   "recent20": 8,
+   "press": 81,
+   "firstArticleAt": "2026-12-02T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "역대급 실적에도 하나은행장 교체....강성묵 부회장 내정",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-02T12:10:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304653"
+     "title": "차기 하나은행장에 강성묵…하나카드 대표엔 오정택",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-02T12:16:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327240/?sc=Naver"
     },
     {
-     "title": "하나금융, 하나은행장에 강성묵 부회장 낙점…하나카드 사장엔 오정택 ...",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-02T12:06:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321402"
+     "title": "하나은행장에 강성묵 하나증권 대표…하나카드 대표엔 오정택 부행장",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-02T12:16:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219319"
     },
     {
-     "title": "하나금융, 차기 하나은행장에 강성묵 부회장 내정",
-     "press": "dailyt.co.kr",
-     "publishedAt": "2026-12-02T12:04:00.000Z",
-     "link": "https://www.dailyt.co.kr/newsView/dlt202612020022"
+     "title": "하나은행장 후보에 강성묵…하나금융, 9개 관계사 CEO 인사",
+     "press": "dongponews.net",
+     "publishedAt": "2026-12-02T12:16:00.000Z",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62051"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 시찰",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-02T10:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“김정은, 톈진 도착한 듯…도시계획 전시시설 시찰”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162193?sid=104"
+    },
+    {
+     "title": "\"김정은 톈진 계획전람관 방문\"...中과 신도시 건설 채비",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T12:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202210820658"
+    },
+    {
+     "title": "[그래픽] 북한 김정은 7차 방중 주요 일정",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477437?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 아이파크 선제골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 8,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선제골 맞고도 1대1 무승부… 서울 이랜드·대구, 벼랑 끝 승격 PO 격돌",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T12:19:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/023/0004013075"
+    },
+    {
+     "title": "내년에도 부산 이끄는 조성환 감독 \"물러나는게 책임은 아니다, 반드시...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-02T12:18:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004471742"
+    },
+    {
+     "title": "'내년에도 K리그2 잔류' 부산 조성환 감독 \"올 상반기 같은 시즌, 내년 ...",
+     "press": "news.monsterzym.com",
+     "publishedAt": "2026-12-02T12:18:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/409/0000023109"
     }
    ]
   },
@@ -48,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 16,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T10:49:00.000Z",
+   "articles90": 16,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,49 +140,23 @@
    ]
   },
   {
-   "keyword": "김정은 방중 중난하이",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T10:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, ‘중국 권력심장’서 차담…‘트럼프급 예우’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305756?sid=104"
-    },
-    {
-     "title": "푸틴·트럼프 찾았던 중난하이서 부부동반 회동…\"당 결속 강화\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654882?sid=104"
-    },
-    {
-     "title": "‘국빈 방중’ 이틀째…차담에 오찬까지 북중 ‘밀착’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305754?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "이해욱 회장 갑질 수사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T10:44:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T10:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘갑질 의혹’ 이해욱 DL 회장 수사 착수",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179986?sid=102"
+    },
     {
      "title": "경찰, ‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사 착수",
      "press": "munhwa.com",
@@ -130,55 +168,81 @@
      "press": "livebiz.today",
      "publishedAt": "2026-12-02T11:38:00.000Z",
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207186"
-    },
-    {
-     "title": "'갑질' DL 이해욱 회장, 서울 강서경찰서에서 수사",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T11:30:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889723"
     }
    ]
   },
   {
-   "keyword": "부산 아이파크 첫 골",
+   "keyword": "법원 판사 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 8,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울E·대구, 부산·화성 따돌리고 K리그2 PO 진출…승격까지 한걸음",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T12:08:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009323628"
+     "title": "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654890?sid=102"
     },
     {
-     "title": "[SD 리뷰 in 목동] ‘창단 첫 승격까지 한 걸음 더!’ 서울 이랜드, 부산...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-02T12:07:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/382/0001308156"
+     "title": "'조희대 탄핵' 논란 속 사법연수원 '사법부 독립 수호' 선언문 채택",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419242?sid=102"
     },
     {
-     "title": "K리그2 이랜드, 준PO서 부산과 1-1 무…PO서 대구 상대",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T12:05:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014359966"
+     "title": "서울중앙지법, ‘조희대 탄핵 반대’ 첫 판사회의 …전국 법원 확산되나",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766980?sid=102"
     }
    ]
   },
   {
-   "keyword": "이용철 법무부 장관",
+   "keyword": "모레노 감독",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 29,
+   "articles90": 7,
    "recent20": 2,
    "press": 7,
+   "firstArticleAt": "2026-12-02T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[축구] 모레노, 한국 대표팀 정식 감독 선임… 2027 아시안컵까지 지휘",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T12:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454215"
+    },
+    {
+     "title": "‘임시’ 꼬리표 뗀 모레노, 67년만의 아시안컵 우승 과업 달성하나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T12:07:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/119/0003162191"
+    },
+    {
+     "title": "'정식 사령탑' 된 모레노…\"큰일 이루겠다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001407649"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무부 장관 인사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-02T11:10:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -196,10 +260,42 @@
      "link": "https://n.news.naver.com/mnews/article/015/0005361265?sid=100"
     },
     {
-     "title": "재범 우려 고위험군 집중관리한다… 법무부, 흉기 소지 금지·감독 강화",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-02T11:50:00.000Z",
-     "link": "https://www.kyeongin.com/article/1775892"
+     "title": "신임 국무위원 인사하는 이용철 법무부 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323601?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "티오더",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T11:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'테이블 주문 1위' 티오더 해킹…손님 번호에 식당·방문 시간까지 샜다",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T12:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001337"
+    },
+    {
+     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹에 손님 정보·점주 비...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208982?sid=102"
+    },
+    {
+     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
     }
    ]
   },
@@ -208,10 +304,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T10:45:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T11:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,73 +332,73 @@
    ]
   },
   {
-   "keyword": "티오더",
+   "keyword": "대구 대 화성",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T11:14:00.000Z",
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘어디서 언제 밥 먹었는지까지’… 티오더 해킹에 손님 정보·점주 비...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208982?sid=102"
+     "title": "선제골 맞고도 1대1 무승부… 서울 이랜드·대구, 벼랑 끝 승격 PO 격돌",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T12:19:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/023/0004013075"
     },
     {
-     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
+     "title": "3위 이랜드 vs 4위 대구, K리그1 승격권 두고 PO 격돌",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T12:10:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016477435"
     },
     {
-     "title": "티오더 보안 '와르르'…점주 계좌번호·고객 방문기록까지 털렸다",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-02T11:22:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020239"
+     "title": "'나란히 1-1 무승부' 서울E-대구FC, 천신만고 끝에 PO행...이제 승격까지...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-02T12:06:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004471739"
     }
    ]
   },
   {
-   "keyword": "이태현 KBS 사장 임명",
+   "keyword": "박광현 배",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-02T10:57:00.000Z",
+   "firstArticleAt": "2026-12-02T11:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 이태현 KBS 사장 임명안 재가",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T12:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932314?sid=100"
+     "title": "박광현, \"나이 드니 갑자기 살 쪄\" 후덕 근황→트로트 가수 변신까지 \"딸...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-02T12:12:00.000Z",
+     "link": "http://www.joynews24.com/view/2033201"
     },
     {
-     "title": "이재명 대통령, 이태현 KBS 사장 임명…국민추천위 임명 첫 사례",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-02T11:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492634?sid=100"
+     "title": "박광현 금손이었네‥직접 만든 수납장 공개 “집 리모델링도 아내와 함...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T11:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193503"
     },
     {
-     "title": "李대통령, 이태현 KBS 사장 임명안 재가",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-02T10:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002447976?sid=105"
+     "title": "'꽃미남 청춘스타'의 반전…박광현, 후덕해진 40대 시절 공개(퍼라)[TV캡...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-02T11:50:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110192987025"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1965,
+  "flagged": 1971,
   "matched": 923,
   "avgLeadMin": 712,
   "recent": [
