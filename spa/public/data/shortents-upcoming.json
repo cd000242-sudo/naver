@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T01:02:32.584Z",
+ "builtAt": "2026-12-02T01:12:36.783Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "내년도 예산안 합의",
+   "keyword": "11월 물가 2.7% 상승",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 57,
-   "recent20": 48,
-   "press": 40,
-   "firstArticleAt": "2026-12-02T00:35:00.000Z",
+   "articles90": 77,
+   "recent20": 12,
+   "press": 59,
+   "firstArticleAt": "2026-12-01T23:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 \"근원물가 3% 내외 높은 오름세 이어갈 것\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407455?sid=101"
+    },
+    {
+     "title": "소비자물가 2.7%로 둔화했지만…근원물가 2.9%로 다시 역전",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-02T01:07:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9113"
+    },
+    {
+     "title": "'석유류·가공식품·내구재 들썩' 물가 2.7%↑…근원물가 2.9%↑(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475650?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "여야 내년도 예산안 합의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 71,
+   "recent20": 46,
+   "press": 49,
+   "firstArticleAt": "2026-12-02T00:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여야, 2027년도 예산안 합의…오후 6시 본회의 처리",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771341"
+     "title": "여야, 내년도 예산안 정부안 대비 4.1조원 순증 합의",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557530?sid=100"
     },
     {
-     "title": "여야, 내년도 예산 정부안보다 4.1조원 순증…미래대응기금 자체변경 3...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.viva100.com/article/20261202500406"
+     "title": "여야, 2027년 예산안 '합의'... 오후 6시 본회의 처리",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-02T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538024?sid=100"
     },
     {
-     "title": "여야, 내년도 예산안 합의…4조 1 천억 순증",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545688"
+     "title": "여야, 내년도 예산안 합의…정부안보다 4.1조 순증",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322650&inflow=N"
     }
    ]
   },
@@ -47,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 44,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-01T23:34:00.000Z",
+   "articles90": 40,
+   "recent20": 3,
+   "press": 36,
+   "firstArticleAt": "2026-12-01T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조원 규모…비수도권에 60%\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932043?sid=100"
+    },
     {
      "title": "'GTX-D Y자' 들어갔나…103조 철도망, 4일 공청회가 분수령",
      "press": "newsworks.co.kr",
@@ -65,12 +104,6 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-02T00:54:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088834"
-    },
-    {
-     "title": "당·정, '5차 철도망 계획' 103.6조 확정...\"4차의 2.4배, 비수도권 60% 반...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395262?sid=100"
     }
    ]
   },
@@ -79,30 +112,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 32,
-   "firstArticleAt": "2026-12-01T23:34:00.000Z",
+   "articles90": 28,
+   "recent20": 9,
+   "press": 28,
+   "firstArticleAt": "2026-12-01T23:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "크리스 에반스·헴스워스, 내한에 '유퀴즈'까지",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291215"
+     "title": "'어벤져스' 크리스 에반스·헴스워스, 유재석 만난다…'유퀴즈' 출연",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T01:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006418786"
     },
     {
-     "title": "[공식] 유재석, 할리우드까지 접수하나…'어벤져스' 크리스 에반스·헴...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787138"
+     "title": "'어벤저스' 크리스 에반스·크리스 헴스워스, '유퀴즈' 출연",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T01:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000932041"
     },
     {
-     "title": "크리스 에번스·헴스워스, '유퀴즈' 뜬다…16일 방송",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628907"
+     "title": "크리스 에번스·크리스 헴스워스, '유퀴즈' 뜬다...16일 방송",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-02T01:04:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61654"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-01T23:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박지원, ‘이 대통령 윤석열 닮아가’ 유시민 겨냥 “보수로 넘어간 배...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002834959?sid=100"
+    },
+    {
+     "title": "유시민 \"尹 닮아가\" 직격 이튿날…이 대통령 \"권력 얻거나 잃고 극단적...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001409976?sid=100"
+    },
+    {
+     "title": "유시민 “이 대통령·민주당, 윤석열·국민의힘 닮아가”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-02T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369340?sid=100"
     }
    ]
   },
@@ -111,30 +176,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 27,
    "recent20": 6,
-   "press": 13,
+   "press": 15,
    "firstArticleAt": "2026-12-02T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해외 순방 후 출근한 조희대 대법원장, ‘탄핵 추진’에 “드릴 말씀 없...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004012957?sid=102"
+     "title": "해외 출장서 돌아온 조희대 대법원장, 탄핵 국면에도 여전히 말 아껴",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020053"
     },
     {
-     "title": "조희대 대법원장, 해외 출장 후 출근…\"드릴 말 없어\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545690"
+     "title": "귀국 후 첫 출근 조희대, 탄핵 추진에 \"특별히 드릴 말씀 없어\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T01:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395266?sid=100"
     },
     {
-     "title": "조희대 대법원장, 일주일 만에 출근…\"드릴 말씀 없다\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557518?sid=102"
+     "title": "조희대 \"당분간 드릴 말 없어…\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358014?sid=102"
     }
    ]
   },
@@ -143,13 +208,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 13,
+   "articles90": 26,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-01T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이형일 \"글로벌 패권경쟁 승부처는 기업 현장…경쟁력 확보 총력 지원\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216056?sid=101"
+    },
     {
      "title": "이형일 경제부총리 “올해 연간 수출 1.1兆달러 첫 돌파 전망”",
      "press": "biz.chosun.com",
@@ -161,12 +232,6 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-02T00:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000162852?sid=101"
-    },
-    {
-     "title": "비상경제장관 회의 주재하는 이형일 부총리",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005771997?sid=100"
     }
    ]
   },
@@ -175,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T23:33:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T23:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "5차 국가철도망 계획 103.6조 규모…비수도권 사업 약 60%",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375569"
+    },
     {
      "title": "“5차 철도망 계획 103조6000억원”…4차 계획의 2.4배 규모로 당정 협의",
      "press": "kyeonggi.com",
@@ -193,12 +264,6 @@
      "press": "lawissue.co.kr",
      "publishedAt": "2026-12-02T00:48:00.000Z",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612020945025396b3279dfb36_12"
-    },
-    {
-     "title": "당정 \"5차 철도망 계획 103.6조원 규모로 대폭 늘려…비수도권 60% 반영\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850699?sid=100"
     }
    ]
   },
@@ -210,10 +275,16 @@
    "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-01T23:42:00.000Z",
+   "firstArticleAt": "2026-12-01T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "보험사, 금감원 경고에도 퇴직연금 고금리 유치경쟁",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-02T01:10:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026120209581744647cc35ccc5c_29"
+    },
     {
      "title": "[퇴직 후에야 보이는 것들] 31. 나의 인문서재, 집현전지킴이 세우다",
      "press": "financialreview.co.kr",
@@ -225,12 +296,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-02T00:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012305247?sid=104"
-    },
-    {
-     "title": "美 퇴직연금에 비트코인 담기나…401(k) 적립 구조 주목",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-02T00:10:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719844"
     }
    ]
   },
@@ -286,149 +351,85 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014357875?sid=100"
     },
     {
-     "title": "국민의힘, 굿모닝 수요 정책 아카데미",
+     "title": "굿모닝 수요 정책 아카데미 참석한 장동혁 대표",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T00:23:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000269"
+     "link": "https://www.newspim.com/news/view/20261202000274"
     },
     {
-     "title": "국힘, 굿모닝 수요 정책 아카데미",
+     "title": "굿모닝 수요 정책 아카데미 참석하는 장동혁 대표",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T00:23:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000270"
-    }
-   ]
-  },
-  {
-   "keyword": "워렌버핏",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T23:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'투자의 전설' 워렌 버핏 별세…향년 96세",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-02T00:16:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219217"
-    },
-    {
-     "title": "워렌 버핏, 96세로 영면…버크셔 주가 '550만%' 키운 가치투자의 거목",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-02T00:06:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49444"
-    },
-    {
-     "title": "'오마하의 현인' 워렌 버핏 별세…향년 96세",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-02T00:02:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90623"
-    }
-   ]
-  },
-  {
-   "keyword": "지옥판사2 김재영 하차",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'지옥에서 온 판사2', 김재영 떠나고 김건우가 남자 주인공",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96355"
-    },
-    {
-     "title": "박신혜 출산 후 복귀작, 남주 교체된다…'지옥판사2' 김재영 대신 김건...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-01T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787122"
-    },
-    {
-     "title": "박신혜, 출산 후 복귀작에 변화 생겼다…'지옥판사2' 김재영 하차→김건...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471449"
+     "link": "https://www.newspim.com/news/view/20261202000267"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1928,
-  "matched": 888,
-  "avgLeadMin": 721,
+  "flagged": 1927,
+  "matched": 897,
+  "avgLeadMin": 737,
   "recent": [
    {
-    "keyword": "소비자",
-    "hitKeyword": "11월 소비자물가 상승",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 4081
+    "keyword": "정영란 9급 시험 발언",
+    "hitKeyword": "김선태 9급 발언 반발",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 7076
    },
    {
-    "keyword": "ai",
-    "hitKeyword": "뉴욕증시 AI주 상승",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 230
+    "keyword": "남경필 아들 폭행·스토킹 혐의",
+    "hitKeyword": "봉툿값 폭행 혐의 재판",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 4352
    },
    {
-    "keyword": "트럼프 관세 정책",
-    "hitKeyword": "트럼프 관세 부과 압박",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 109
+    "keyword": "남경필 장남 폭행 혐의 구속",
+    "hitKeyword": "봉툿값 폭행 혐의 재판",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 3739
    },
    {
-    "keyword": "한국 U-17 일본에 0-3 패배",
-    "hitKeyword": "한국 U17 일본전 패배",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 109
+    "keyword": "전기차 세액공제 통과",
+    "hitKeyword": "전기차 경쟁력 방안 발표",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 2644
    },
    {
-    "keyword": "11월 소비자물가 2.7%",
-    "hitKeyword": "11월 소비자물가 상승",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 58
+    "keyword": "전기차 충전 시간 단축",
+    "hitKeyword": "전기차 경쟁력 방안 발표",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 1419
    },
    {
-    "keyword": "11월 물가 2.7% 상승",
-    "hitKeyword": "11월 소비자물가 상승",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 48
+    "keyword": "2초 전기차 충전",
+    "hitKeyword": "전기차 경쟁력 방안 발표",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 1399
    },
    {
-    "keyword": "워런 버핏 별세, 96세.",
-    "hitKeyword": "워런 버핏 96세 사망",
-    "hitAt": "2026-12-02T09:30:00+09:00",
-    "leadMin": 28
+    "keyword": "유하진 배우",
+    "hitKeyword": "강균성 유하진 혼전순결",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 642
    },
    {
-    "keyword": "김민석 대표, 반도체 기업 방문",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 2454
+    "keyword": "유하진 아내 공개",
+    "hitKeyword": "강균성 유하진 혼전순결",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 551
    },
    {
-    "keyword": "김민석, 반도체 기업 방문",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 2433
+    "keyword": "강균성 유하진 혼전순결 로맨틱",
+    "hitKeyword": "강균성 유하진 혼전순결",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 199
    },
    {
-    "keyword": "정유사 손실보전",
-    "hitKeyword": "석유 손실보전 갈등",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 1046
+    "keyword": "강균성 유하진 결혼식",
+    "hitKeyword": "강균성 유하진 혼전순결",
+    "hitAt": "2026-12-02T10:00:00+09:00",
+    "leadMin": 159
    }
   ]
  }
