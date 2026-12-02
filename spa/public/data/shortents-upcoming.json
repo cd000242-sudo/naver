@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T15:23:04.443Z",
+ "builtAt": "2026-12-02T15:33:08.387Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "국회 예산안 통과",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 76,
-   "recent20": 24,
-   "press": 45,
-   "firstArticleAt": "2026-12-02T14:46:00.000Z",
+   "articles90": 77,
+   "recent20": 20,
+   "press": 47,
+   "firstArticleAt": "2026-12-02T14:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "825조 내년 예산안 통과에 靑 \"민생 개선 체감되도록 집행 총력\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547306?sid=101"
+     "title": "靑 \"825조 예산안 여야 합의 통과 감사…민생 개선 집행 총력\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-02T15:32:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905388"
     },
     {
-     "title": "825조 내년도 예산안 본회의 통과…2년 연속 법정 시한 준수",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-02T15:20:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514720"
+     "title": "내년 예산 825조원 국회 통과…정부안보다 4.1조 증액 '역대 최대'",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-02T15:32:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102516"
     },
     {
-     "title": "국민의힘, 예산안 처리에 \"아쉽지만 나름 최선\"…\"국힘은 들러리\"",
+     "title": "사상 최대 예산안 통과...여야 지도부 지역구 예산 대거 증액",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441521?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "미래대응기금 신설",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T14:43:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[그래픽] 미래대응기금 개요 및 사업규모",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477520?sid=101"
+    },
+    {
+     "title": "'역대 최대' 825조 내년도 예산안 국회 통과…미래대응기금도 신설",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-02T15:30:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905389"
+    },
+    {
+     "title": "미래기금 신설·실거주 1주택자 종부세 공제 14억…국회 통과",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T15:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932358?sid=100"
+     "publishedAt": "2026-12-02T15:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932357?sid=100"
     }
    ]
   },
@@ -48,17 +81,17 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-02T14:02:00.000Z",
+   "firstArticleAt": "2026-12-02T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
+     "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
     },
     {
      "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
@@ -67,42 +100,10 @@
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
     },
     {
-     "title": "하나금융그룹, 하나은행장 강성묵·하나카드 대표 오정택 추천",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T15:02:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089242"
-    }
-   ]
-  },
-  {
-   "keyword": "한지 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T13:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원주한지, 세계유산 등재 넘어 산업화 과제 산적",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-02T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235149?sid=102"
-    },
-    {
-     "title": "한지, 유네스코 인류무형문화유산 등재⋯\"한지문화도시 원주가 중심\"",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-02T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235126?sid=102"
-    },
-    {
-     "title": "천년 전통 깃든 '한지' 유네스코 무형유산 등재",
-     "press": "kado.net",
-     "publishedAt": "2026-12-02T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214857?sid=103"
+     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
     }
    ]
   },
@@ -111,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T13:59:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T14:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,12 +140,44 @@
    ]
   },
   {
+   "keyword": "서울 박재용 동점골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T14:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[GOAL 목동] 서울 이랜드 '12년의 숙원'까지 단 한 걸음…김도균 감독의...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-02T15:31:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/216/0000144146"
+    },
+    {
+     "title": "'대팍의 왕' 세징야, 또 당신입니까...탈락 위기에서 환상 동점골! 대구...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005648296"
+    },
+    {
+     "title": "서울 이랜드·대구, K리그2 PO 진출…5일 승격 놓고 맞대결",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-02T14:52:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110193949045"
+    }
+   ]
+  },
+  {
    "keyword": "문희경 이재율",
    "sources": [
     "daum"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T14:05:00.000Z",
    "exclusive": false,
@@ -171,9 +204,41 @@
    ]
   },
   {
-   "keyword": "서울 박재용 동점골",
+   "keyword": "루비오 우크라전 나토 경고",
    "sources": [
-    "nate"
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T15:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "루비오 美국무 \"우크라전, 나토 영토 확산 위험 커져…미사일 격추는 당...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613471?sid=104"
+    },
+    {
+     "title": "美국무 \"우크라전, 나토 영토로 번질 위험 커져\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216395?sid=104"
+    },
+    {
+     "title": "루비오 美국무 \"우크라전, 나토 영토로 번질 위험 커져\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477510?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "나스닥 지수",
+   "sources": [
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -183,31 +248,63 @@
    "capped": false,
    "samples": [
     {
-     "title": "'대팍의 왕' 세징야, 또 당신입니까...탈락 위기에서 환상 동점골! 대구...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005648296"
+     "title": "[속보]미국 뉴욕증시 혼조세 출발…다우 210포인트 상승, 나스닥 0.72% 하...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-02T15:00:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632765"
     },
     {
-     "title": "서울 이랜드·대구, K리그2 PO 진출…5일 승격 놓고 맞대결",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-02T14:52:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110193949045"
+     "title": "뉴욕증시 3대 지수 혼조 출발…워런 버핏 별세 비보 속 엔비디아 3.4% 급...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T14:46:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770647"
     },
     {
-     "title": "서울 이랜드·대구, K리그1 승격 놓고 맞대결",
-     "press": "hansbiz.co.kr",
+     "title": "[뉴욕개장] AI 관련주 반등세 둔화 속 S&P 500·나스닥 하락 출발",
+     "press": "news1.kr",
      "publishedAt": "2026-12-02T14:44:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889777"
+     "link": "https://n.news.naver.com/mnews/article/421/0009323723?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김건희 매관매직 상고심",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-02T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김건희 '매관매직' 오늘 대법 선고...징역 5년 유지될까",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441515?sid=102"
+    },
+    {
+     "title": "대법원, 김건희 '매관매직 의혹' 오늘 상고심 선고...2심 징역 5년",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441510?sid=102"
+    },
+    {
+     "title": "'매관매직' 김건희, 12·3 비상계엄 2주년에 대법 선고",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557846?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2000,
-  "matched": 937,
-  "avgLeadMin": 714,
+  "flagged": 2002,
+  "matched": 936,
+  "avgLeadMin": 713,
   "recent": [
    {
     "keyword": "중국",
