@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T21:35:15.720Z",
+ "builtAt": "2026-12-02T21:45:18.934Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "외환보유액 증가",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 28,
-   "recent20": 4,
+   "recent20": 1,
    "press": 27,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
@@ -47,30 +47,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 8,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T20:11:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T20:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 증시, AI주 차익 실현 속 혼조…버핏 타계 속 기술주 규제 리스크 주...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-02T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274794?sid=101"
+     "title": "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209022?sid=104"
     },
     {
-     "title": "[외신 헤드라인] 美 정계부터 재계까지…워런 버핏 애도 물결",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547340?sid=101"
-    },
-    {
-     "title": "워런버핏, 자녀 상속은 0.5% 이하…나머지는 기부",
+     "title": "콜라 하루 5캔 마신 워런버핏…96세 장수 비결은",
      "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-02T21:24:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612030017"
+     "publishedAt": "2026-12-02T21:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612030019"
+    },
+    {
+     "title": "‘투자의 귀재’ 워런 버핏 별세…소탈한 생활·기부 ‘존경’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305974?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김건희 매관매직 상고심",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T20:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "명품 목걸이·금거북이·디올백…김건희 ‘매관매직 의혹’ 오늘 결론",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134891?sid=102"
+    },
+    {
+     "title": "'바쉐론 시계·디올 가방'은 청탁 대가였나…김건희 '매관매직' 오늘 대...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654915?sid=102"
+    },
+    {
+     "title": "김건희 ‘매관매직’ 상고심 오늘 생중계…1·2심 엇갈린 판결 어디로",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772553?sid=102"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-02T20:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 상무, 엔비디아 스캔들 청문회 비공개 증언...외압 의혹",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613496?sid=104"
+    },
     {
      "title": "‘젠슨황 스캔들’ 여파 당황했나…러트닉 美 상무장관 급기야",
      "press": "biz.heraldcorp.com",
@@ -97,77 +135,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-02T21:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005449949?sid=101"
-    },
-    {
-     "title": "美 상무장관, 17일 상원서 '엔비디아 대중 우회 수출' 비공개 증언",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T21:20:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447752"
     }
    ]
   },
   {
-   "keyword": "김건희 매관매직 상고심",
+   "keyword": "2026년 12월 3일 운세",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T20:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김건희 ‘매관매직’ 대법 선고 오늘 생중계…2심 징역 5년",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T21:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837234?sid=102"
-    },
-    {
-     "title": "대법, 김건희 ‘매관매직’ 오늘 선고…TV 생중계",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T21:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030002"
-    },
-    {
-     "title": "3990만원 시계, 청탁 대가였나…김건희 오늘 대법 선고",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T21:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361321?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티 5년 1억 빚",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T20:10:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "베스티, 13년 전 못 뜬 이유 “BTS 아이유와 활동”→그룹 첫수입 기부 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T20:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193527"
+     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
     },
     {
-     "title": "베스티, 해체 당시 빚만 1억…\"매일 술 마셨다\"(유퀴즈)[텔리뷰]",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-02T20:24:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110194113324"
+     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
     },
     {
-     "title": "베스티 \"5년 활동 수익 0원→결과는 빚\"…기적의 역주행 [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T20:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323806"
+     "title": "[오늘의 운세] 2026년 12월 3일 (목) 띠별운세 '작은 약속을 먼저 지키자...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-02T21:16:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105044"
     }
    ]
   },
@@ -202,13 +201,45 @@
      "link": "https://m.entertain.naver.com/article/421/0009323811"
     }
    ]
+  },
+  {
+   "keyword": "박정수 정을영 압구정 건물 선물",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-02T21:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박정수, ♥정을영 장미꽃 이벤트에 “난 T라서” 말 대신 230억 건물에 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T21:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193556"
+    },
+    {
+     "title": "박정수, 230억 압구정 건물 해명 “정을영 감독에 선물? 내 명의, 증여세...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T21:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193541"
+    },
+    {
+     "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T21:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014360251"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 956,
-  "avgLeadMin": 727,
+  "flagged": 2007,
+  "matched": 955,
+  "avgLeadMin": 726,
   "recent": [
    {
     "keyword": "김희영",
