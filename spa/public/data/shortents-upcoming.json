@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T19:54:40.681Z",
+ "builtAt": "2026-12-02T20:04:44.259Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "keyword": "내년 예산안 본회의 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T18:33:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T19:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년 825조 슈퍼예산… 여야, 4.1조 더 불렸다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705498?sid=101"
+    },
+    {
+     "title": "민주 \"2년 연속 예산안 법정시한 준수…민생·성장 모두 잡아\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-02T19:42:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466941"
+    },
+    {
+     "title": "내년 예산 825조로 증액… 미래기금 201조",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767083?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한지 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T19:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북 한지, 유네스코 인류무형문화유산 등재…전통기술 세계 인정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T20:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203025247931"
+    },
+    {
+     "title": "한지, 이젠 인류의 유산… 韓 24번째 등재",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767047?sid=103"
+    },
+    {
+     "title": "태권도, 북한 인류무형유산으로 오늘 단독 등재",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T19:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360164?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, GTC 깜짝 등장!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T18:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -41,43 +105,11 @@
      "link": "https://n.news.naver.com/mnews/article/293/0000094185?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "내년 예산안 본회의 통과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T19:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주 \"2년 연속 예산안 법정시한 준수…민생·성장 모두 잡아\"",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-02T19:42:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466941"
-    },
-    {
-     "title": "내년 예산 825조로 증액… 미래기금 201조",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767083?sid=100"
-    },
-    {
-     "title": "총지출 825조원 사상 최대 규모 내년도 예산안, 국회 본회의 통과",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-02T19:32:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209430"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
+  "flagged": 2006,
   "matched": 930,
   "avgLeadMin": 703,
   "recent": [
