@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T06:47:13.240Z",
+ "builtAt": "2026-12-02T06:57:17.133Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
-  {
-   "keyword": "김정은 시진핑 정상회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 60,
-   "recent20": 14,
-   "press": 43,
-   "firstArticleAt": "2026-12-02T05:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑, '中 권력 핵심부'에 김정은 부부 초대",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T06:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216263?sid=104"
-    },
-    {
-     "title": "김정은-시진핑, 65년 맞은 북중동맹 재정립",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T06:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043635?sid=100"
-    },
-    {
-     "title": "\"시진핑, 사실상 북핵 용인…김정은 '왕따' 이미지 벗고 국제무대 주역...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043633?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "nate"
    ],
    "articles90": 62,
-   "recent20": 25,
-   "press": 41,
-   "firstArticleAt": "2026-12-02T05:30:00.000Z",
+   "recent20": 18,
+   "press": 43,
+   "firstArticleAt": "2026-12-02T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "밴 번의 손길로 빚은 한지, 韓 24번째 인류무형문화유산 등재",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-02T06:44:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106818"
+     "title": "경북 한지, 전통기술 보유 넘어 세계화 '신호탄'",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-02T06:56:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563021"
     },
     {
-     "title": "전통한지 제작기술, 유네스코 인류무형유산 등재됐다",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-02T06:42:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=589619"
+     "title": "우리 한지, 유네스코 세계유산 됐다…전통 넘어 산업·디자인으로 확장",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=244874"
     },
     {
-     "title": "손끝으로 만나는 '한지'",
+     "title": "한지, 유네스코 인류무형문화유산 등재",
      "press": "newsis.com",
-     "publishedAt": "2026-12-02T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359338?sid=102"
+     "publishedAt": "2026-12-02T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359396?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 시진핑 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 61,
+   "recent20": 7,
+   "press": 43,
+   "firstArticleAt": "2026-12-02T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은·시진핑, 부부 동반 차담…\"中 도시 건설 경험 배울 것\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557710?sid=100"
+    },
+    {
+     "title": "'국빈' 김정은, 中권력 심장 중난하이 첫 방문…\"트럼프급 대접\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323062?sid=104"
+    },
+    {
+     "title": "김정은·시진핑, 이틀 연속 회동…\"교류·협력 매우 중시\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476914?sid=104"
     }
    ]
   },
@@ -80,29 +80,29 @@
     "nate"
    ],
    "articles90": 80,
-   "recent20": 48,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T06:09:00.000Z",
+   "recent20": 11,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T06:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"노력은 재능을 이길 수 있을까?\"…'기프트' 김우빈, 꼴찌 야구팀이 일...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-02T06:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641977"
+     "title": "[종합] 김우빈의 재능 vs 서은수의 노력…'기프트'가 말하려는 것",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-02T06:54:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503269"
     },
     {
-     "title": "나비에 현실 남편 김우빈, ‘기프트’로 원맨쇼‥♥신민아 ‘재혼황후...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T06:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193358"
+     "title": "김우빈, 외계인·지니→초능력 야구 감독…초능력 연기의 달인이 된 사...",
+     "press": "the-biz.co.kr",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732643"
     },
     {
-     "title": "신민아 '재혼 황후' 끝나자 김우빈 등판, '기프트'로 부부 흥행 이을까...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-02T06:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021444"
+     "title": "김우빈, 꼴찌 야구부 감독으로 안방극장 복귀",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000982"
     }
    ]
   },
@@ -111,45 +111,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T05:18:00.000Z",
-   "exclusive": true,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T05:30:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미래에셋, 신규 ETF 상장 첫날 180억원 순매수…현장 이벤트 진행",
+     "press": "intn.co.kr",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000688"
+    },
+    {
+     "title": "미래에셋증권, 기관 넘어 개인투자자까지…영국 ETF 시장 공략 본격화",
+     "press": "thefirstmedia.net",
+     "publishedAt": "2026-12-02T06:50:00.000Z",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215393"
+    },
     {
      "title": "미래에셋증권 런던법인, 영국 개인투자자 ETF 시장 진출",
      "press": "newscape.co.kr",
      "publishedAt": "2026-12-02T06:40:00.000Z",
      "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126263"
-    },
-    {
-     "title": "미래에셋증권, 英 ETF 시장 유동성 공급... 현지 거래망 '아이레스' 올라...",
-     "press": "lkp.news",
-     "publishedAt": "2026-12-02T06:38:00.000Z",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=86742"
-    },
-    {
-     "title": "미래에셋증권 런던법인, 英리테일 ETF 시장 유동성 공급 개시",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T06:36:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68826"
     }
    ]
   },
   {
-   "keyword": "한반도 평화 기대",
+   "keyword": "북중 교류, 평화 기여 기대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 16,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T05:18:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-02T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'북중 회담' 이튿날도 파격 대우...\"전략적 협력관계 과시\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655952"
+    },
     {
      "title": "中은 ‘비핵화’ 침묵 북핵 용인…韓은 “평화 기여 기대” 원론만",
      "press": "dt.co.kr",
@@ -157,16 +163,10 @@
      "link": "https://n.news.naver.com/mnews/article/029/0003062438?sid=100"
     },
     {
-     "title": "청와대 \"김정은 방중 및 북중 정상회담 동향 주목…한반도 평화와 안정...",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-02T06:34:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042910"
-    },
-    {
-     "title": "청와대 \"김정은 방중, 한반도 평화·안정 기여 기대\"",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-02T06:24:00.000Z",
-     "link": "http://www.breaknews.com/1256057"
+     "title": "북중 정상회담 \"각자의 전략적 이익 수호\" 북핵 용인 신호?",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-02T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162877?sid=100"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
+   "articles90": 30,
    "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-02T05:26:00.000Z",
+   "firstArticleAt": "2026-12-02T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -195,10 +195,10 @@
      "link": "https://www.newspim.com/news/view/20261202001066"
     },
     {
-     "title": "재외공관장-경제 6단체 오찬 간담회, 답사하는 윤순구 주인도네시아 대...",
+     "title": "재외공관장-경제 6단체 오찬 간담회, 환영사 하는 김정일 대한상의 상근...",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T06:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001063"
+     "link": "https://www.newspim.com/news/view/20261202001064"
     }
    ]
   },
@@ -207,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T05:21:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김도영, 2026 컴투스프로야구 리얼글러브 어워드 3관왕…올해의 선수·3...",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-02T06:48:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3168553"
+    },
     {
      "title": "김도영의 몰아치기, 이번엔 홈런 아닌 트로피다",
      "press": "seoul.co.kr",
@@ -225,12 +231,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-02T06:14:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=732037"
-    },
-    {
-     "title": "김도영 직접 극찬 남기다니 \"이 선수 안 나왔다면 KIA 하위권\"…8푼 타율...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-02T06:12:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004129880"
     }
    ]
   },
@@ -239,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T05:22:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,7 +272,7 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-02T05:28:00.000Z",
    "exclusive": false,
@@ -303,30 +303,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T05:20:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "시민사회 \"내란 청산 퇴행 가장 큰 책임은 법원…조희대 사퇴 이유\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T06:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202154757738"
+    },
+    {
+     "title": "\"내란 청산 법원 규탄\"...300개의 시민단체 한 목소리 높여 [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557708?sid=102"
+    },
     {
      "title": "[오마이포토] 12.3 내란청산 촉구 및 법원 규탄 시국선언",
      "press": "ohmynews.com",
      "publishedAt": "2026-12-02T06:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002538081?sid=102"
-    },
-    {
-     "title": "12·3 계엄 2년 앞둔 시민단체 \"법원이 내란 청산 가로막아\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T06:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419040?sid=102"
-    },
-    {
-     "title": "법원 규탄하는 시민단체",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T06:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001047"
     }
    ]
   },
@@ -335,30 +335,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T05:22:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈, 서울 안보포럼서 \"안보역량 지속 강화\"…유엔군사령관 첫 참석",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T06:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202145559504"
+    },
+    {
+     "title": "유엔군사령관이 서울시청 찾은 이유…수도 서울의 안보, 국제연대서 해...",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-02T06:48:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=486185"
+    },
     {
      "title": "오세훈 \"전작권 전환 서두르는 게 능사 아냐…北 핵 위협 억제가 판단 ...",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T06:17:00.000Z",
      "link": "https://www.newspim.com/news/view/20261202000993"
+    }
+   ]
+  },
+  {
+   "keyword": "거점 국립 대학교",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T05:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "80년 민립대학 조선대, ‘지방대 존립’ 위해 국립대 전환 추진",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835031?sid=102"
     },
     {
-     "title": "26년 서울시 안보포럼 참석한 제이비어 브런슨 사령관과 오세훈 서울시...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T06:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001033"
+     "title": "에너지공단·국립군산대, 해상풍력 O&M 기술·인력 양성 맞손",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T06:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655924"
     },
     {
-     "title": "오세훈 \"전작권 전환, 서두르는 것이 능사는 아냐\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359197?sid=102"
+     "title": "정시도 지방거점국립대 몰린다",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-02T05:52:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=946185"
     }
    ]
   },
@@ -397,9 +429,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1955,
-  "matched": 905,
-  "avgLeadMin": 714,
+  "flagged": 1950,
+  "matched": 903,
+  "avgLeadMin": 716,
   "recent": [
    {
     "keyword": "이광수♥이선빈 배드민턴 데이트",
