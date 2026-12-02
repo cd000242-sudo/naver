@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T22:15:29.964Z",
+ "builtAt": "2026-12-02T22:25:33.743Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "외환보유액 증가",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 0,
-   "press": 28,
-   "firstArticleAt": "2026-12-02T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외환보유액 4492억6000만달러…두 달 연속 증가, 세계 9위 유지",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-02T21:48:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632819"
-    },
-    {
-     "title": "11월 외환보유액 4492.6억 달러…4년 7개월 만에 최대",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T21:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547342?sid=101"
-    },
-    {
-     "title": "11월 외환보유액 …4년 7개월 만에 최대",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-02T21:24:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304665"
-    }
-   ]
-  },
   {
    "keyword": "워런 버핏 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T20:47:00.000Z",
+   "articles90": 30,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "워런 버핏 별세 96년 인생…투자자를 넘어 시대의 스승으로",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-02T22:22:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632825"
+    },
+    {
+     "title": "“내가 오늘 밤 죽으면 내일 주가 오를 것”… 버핏 예언대로, 그가 떠...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T22:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013191?sid=101"
+    },
     {
      "title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-02T22:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005851155?sid=101"
-    },
-    {
-     "title": "흑백사진 걸었다…애플, '오마하의 현인' 워런 버핏 추모 헌정",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T22:11:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089260"
-    },
-    {
-     "title": "버핏이 아내에게 남긴 유언…\"현금 90% 여기에 '몰빵'하라\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-02T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410158?sid=101"
     }
    ]
   },
@@ -81,29 +49,61 @@
     "nate"
    ],
    "articles90": 20,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T20:46:00.000Z",
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T20:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'역대 최대' 825조 내년도 예산안 통과…미래대응기금 절충",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-02T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980930?sid=100"
+    },
+    {
+     "title": "내년 예산 825조 국회 통과…빚 안 내고 역대 최대",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T22:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656103"
+    },
     {
      "title": "靑, 내년도 예산안 통과에 \"2년 연속 법정기한 준수, 높이 평가\"",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-02T22:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005449958?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가 호르무즈 상승",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 7,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T20:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, AI주 약세에 혼조 마…다우 7거래일째 상승",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-02T22:22:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889320"
     },
     {
-     "title": "사상 첫 800조 돌파…825조 '슈퍼예산' 어디에 쓰이나",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547346?sid=101"
-    },
-    {
-     "title": "반도체 세수로 825조원 풀고 국채 줄였다…슈퍼예산, 7대 전략산업 '훈풍...",
+     "title": "[국제유가] 호르무즈 공급 불안에 상승 지속…WTI 87달러",
      "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-02T22:02:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304670"
+     "publishedAt": "2026-12-02T22:18:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304673"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아 3% 하락에 기술주 약세… 다우는 7일째 상승",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209024?sid=104"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 6,
-   "press": 16,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건희 '매관매직' 오늘 대법원 최종 선고…TV·유튜브로 생중계",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T22:20:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179895"
+    },
     {
      "title": "김건희 '매관매직' 대법원 오늘 선고…고가 시계 수수 쟁점",
      "press": "jnilbo.com",
@@ -130,76 +136,38 @@
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-02T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087429?sid=102"
-    },
-    {
-     "title": "[오늘의 주요일정·3일] 김건희 '매관매직' 상고심 선고",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-02T22:04:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248138"
     }
    ]
   },
   {
-   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "keyword": "젠슨 황, AI와 국가안보",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T20:53:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 상원 청문회 하루 앞두고 엔비디아 GTC 깜짝 등장",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395335?sid=104"
+    },
+    {
+     "title": "‘불륜’ 젠슨 황, 성관계 횟수까지 추궁…“모른다” 반복 속 中 칩 유...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134892?sid=104"
+    },
     {
      "title": "\"젠슨 황 CEO, 마침내 AI 반도체 우회 유출 인정\"...美 여야, 비판 이어가...",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-02T22:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001274800?sid=101"
-    },
-    {
-     "title": "[MUST KNOW5]젠슨 황, GTC서 여유로운 모습…“엔비디아, 2주간 그리웠다...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419338?sid=101"
-    },
-    {
-     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786661"
-    }
-   ]
-  },
-  {
-   "keyword": "국제유가 호르무즈 상승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T20:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 혼조세 다우 0.63%↑·나스닥 0.45%↓...국제유가 WTI 0.7%↑",
-     "press": "public25.com",
-     "publishedAt": "2026-12-02T22:10:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59590"
-    },
-    {
-     "title": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361331?sid=101"
-    },
-    {
-     "title": "국제유가, 호르무즈해협 선박 피격 등 영향 상승세 지속-WTI 배럴당 86달...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-02T22:08:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448079"
     }
    ]
   },
@@ -248,16 +216,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
-    },
-    {
      "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
      "press": "ggilbo.com",
      "publishedAt": "2026-12-02T21:30:00.000Z",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
+    },
+    {
+     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
     },
     {
      "title": "[오늘의 운세] 2026년 12월 3일 (목) 띠별운세 '작은 약속을 먼저 지키자...",
@@ -305,13 +273,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-02T21:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'100일의 거짓말' 진선규 \"길가다 '언제 죽어요?' 소리 많이 들어\" [인터...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-02T22:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021454"
+    },
     {
      "title": "'100일의 거짓말' 명품과 이별하는 김유정의 자세 \"그날의 우리\"",
      "press": "mediafine.co.kr",
@@ -323,12 +297,6 @@
      "press": "ohmynews.com",
      "publishedAt": "2026-12-02T22:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002538133?sid=103"
-    },
-    {
-     "title": "“마지막까지 가경이답다” 김유정, 그 끝에 더 큰 감동이… ‘100일의 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-02T21:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130024"
     }
    ]
   },
@@ -367,8 +335,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 954,
+  "flagged": 2005,
+  "matched": 953,
   "avgLeadMin": 735,
   "recent": [
    {
