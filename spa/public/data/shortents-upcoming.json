@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T16:43:33.985Z",
+ "builtAt": "2026-12-02T16:53:37.552Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2026-12-02T15:15:00.000Z",
+   "articles90": 28,
+   "recent20": 0,
+   "press": 24,
+   "firstArticleAt": "2026-12-02T15:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,11 +41,43 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001888948?sid=110"
     }
    ]
+  },
+  {
+   "keyword": "gtc",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T15:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…스캔들엔 침묵, '미국' 12번 넘게 외쳐",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419288?sid=101"
+    },
+    {
+     "title": "GTC 깜짝 등장 젠슨 황 \"실리콘밸리에 고립됐었다\"…앨리스 황엔 침묵",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323763?sid=104"
+    },
+    {
+     "title": "Fox Business Reports Nvidia CEO Jensen Huang Appeared at GTC",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-02T16:12:00.000Z",
+     "link": "https://econotimes.com/Fox-Business-Reports-Nvidia-CEO-Jensen-Huang-Appeared-at-GTC-1782641"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
+  "flagged": 2004,
   "matched": 935,
   "avgLeadMin": 713,
   "recent": [
