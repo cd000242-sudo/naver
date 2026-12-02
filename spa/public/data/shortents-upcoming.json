@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T04:56:26.629Z",
+ "builtAt": "2026-12-02T05:06:31.711Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,116 +8,123 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 84,
-   "recent20": 17,
-   "press": 56,
-   "firstArticleAt": "2026-12-02T03:33:00.000Z",
+   "articles90": 89,
+   "recent20": 22,
+   "press": 63,
+   "firstArticleAt": "2026-12-02T03:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경북 '한지', 유네스코 인류무형유산 등재",
-     "press": "wikitree.co.kr",
+     "title": "유네스코 기준 모두 충족…한지 문화가 인류무형유산 된 이유는",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731609?sid=103"
+    },
+    {
+     "title": "한지, 유네스코 인류무형문화유산 등재",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-02T05:04:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93949"
+    },
+    {
+     "title": "전통한지 유네스코 인류무형문화유산 등재",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-02T05:04:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=244856"
+    }
+   ]
+  },
+  {
+   "keyword": "모레노, 2027 아시안컵까지 감독",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 40,
+   "recent20": 4,
+   "press": 38,
+   "firstArticleAt": "2026-12-02T03:37:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "모레노, 한국 축구대표팀 정식 감독 선임…2027 아시안컵까지 지휘",
+     "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-02T04:54:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179734"
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628992"
     },
     {
-     "title": "품앗이로 이어온 한지, 유네스코 인류무형유산 됐다",
-     "press": "fnnews.com",
+     "title": "모레노 감독, 2027 아시안컵까지 축구대표팀 지휘..정식 사령탑 선임",
+     "press": "breaknews.com",
      "publishedAt": "2026-12-02T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613081?sid=103"
+     "link": "http://www.breaknews.com/1256014"
     },
     {
-     "title": "'백 번의 손길'로 완성한 천년의 종이... 한지, 인류무형유산 됐다",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-02T04:50:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250923"
+     "title": "축구협회, 모레노 감독 '정식 사령탑'으로 선임…아시안컵까지 지휘",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-02T04:52:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173478"
     }
    ]
   },
   {
    "keyword": "광주 군공항 이전 합의",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T03:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "광주 군공항 이전 합의, 무안행 물꼬 텄다…1조원 지원에 지역 상생 약...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T04:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849302"
-    },
-    {
-     "title": "20년 묵은 광주 군공항 이전 물꼬…전남광주특별시·무안군 합의",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T04:50:00.000Z",
-     "link": "https://www.viva100.com/article/20261202500845"
-    },
-    {
-     "title": "김산 무안군수 \"호남권 반도체 국가산단 조성·군공항 이전에 적극 협조...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T04:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557627?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "양홍원 길거리 몸싸움 경찰 출동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T03:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "양홍원 길거리 몸싸움 경찰 출동, 서교동서 남성과 충돌…시민 신고로 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T04:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849301"
-    },
-    {
-     "title": "‘이혼’ 양홍원, 상의 탈의하고 길거리 몸싸움 포착…경찰까지 출동",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T04:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193269"
-    },
-    {
-     "title": "양홍원, 원현주와 파경 8일 만에 상의 벗고 몸싸움…경찰까지 출동",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-02T04:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308054"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장 중재안 발의",
-   "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T03:34:00.000Z",
+   "articles90": 32,
+   "recent20": 11,
+   "press": 27,
+   "firstArticleAt": "2026-12-02T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전남광주통합특별시-무안군, 군공항 이전부지 빠른 선정 전격 합의",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-02T05:00:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261202500182"
+    },
+    {
+     "title": "“내년 말까지 광주공항 국내선 무안공항 이전”…전남광주시-무안군, ...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-02T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837127?sid=102"
+    },
+    {
+     "title": "전남광주시·무안군, 군공항 이전부지 조기 선정 합의",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-02T04:58:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431326"
+    }
+   ]
+  },
+  {
+   "keyword": "정년 65세 법안 발의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-02T03:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정년연장 합의 불발…한국노총 \"중재안 미흡하지만 연내 입법해야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T05:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358829?sid=102"
+    },
     {
      "title": "정년연장 '2029년 61세→2037년 65세'…노사 합의 불발에 민주당 내일(3일...",
      "press": "imaeil.com",
@@ -129,27 +136,60 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-02T04:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000134759?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김도영 프로야구대상 수상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 11,
+   "press": 23,
+   "firstArticleAt": "2026-12-02T03:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김도영! 김도영! 김도영!…홈런왕, 이번엔 트로피 몰아치기",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T05:02:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004216177"
     },
     {
-     "title": "노사합의는 결국 불발…與, '65세 정년’ 법안 내일 발의한다",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888801?sid=100"
+     "title": "트로피 수집 중인 KIA 김도영, 2026 마르디 메크르디 프로야구대상 대상...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T05:01:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001148905"
+    },
+    {
+     "title": "'45홈런' 김도영, KBO MVP 이어 프로야구대상⋯구자욱ㆍ곽빈도 수상",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T05:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655836"
     }
    ]
   },
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T03:34:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T03:38:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한은, 잠재성장률 2.4%로 상향…경기 회복에 물가 압력도 커져",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-02T05:00:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147808"
+    },
     {
      "title": "한국은행 \"12월 근원물가, 3% 내외 높은 오름세 이어갈 것\"…수요 측 물...",
      "press": "widedaily.com",
@@ -161,44 +201,6 @@
      "press": "newskr.kr",
      "publishedAt": "2026-12-02T04:48:00.000Z",
      "link": "http://www.newskr.kr/news/articleView.html?idxno=108487"
-    },
-    {
-     "title": "2026년 11월 인천광역시 소비자물가 동향",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-02T04:44:00.000Z",
-     "link": "http://www.breaknews.com/1256012"
-    }
-   ]
-  },
-  {
-   "keyword": "이태현 KBS 사장 고발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T03:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 과방위원들, 이태현 KBS 사장 후보자 경찰 '고발'",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-02T04:54:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905293"
-    },
-    {
-     "title": "국힘 과방위, ‘위장전입’ 의혹 이태현 KBS 사장 후보자 경찰에 고발",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013003?sid=102"
-    },
-    {
-     "title": "이태현 KBS 사장 후보자 인사청문보고서 與 주도 채택",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216170?sid=100"
     }
    ]
   },
@@ -207,136 +209,122 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 14,
+   "recent20": 7,
+   "press": 12,
    "firstArticleAt": "2026-12-02T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속",
-     "press": "aitimes.com",
-     "publishedAt": "2026-12-02T04:50:00.000Z",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218017"
+     "title": "델-엔비디아, AI 데이터 플랫폼 고도화…처리 속도·보안 강화",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492384?sid=105"
     },
     {
-     "title": "엔비디아, 주요 기술 기업과 AI 에이전트 속도·안전성 강화 맞손",
-     "press": "datanet.co.kr",
-     "publishedAt": "2026-12-02T04:48:00.000Z",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300805"
+     "title": "트럼프, 미 정부의 엔비디아 지분 취득 방안 언급...실현 가능성은?",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-02T05:02:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147813"
     },
     {
-     "title": "트럼프는 젠슨 황을 지켰다…엔비디아는 중국 수출통제 강화 '엇갈린 행...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547204?sid=101"
+     "title": "엔비디아, 세레브라스와 손잡고 AI 에이전트 추론 성능 높인다",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T05:00:00.000Z",
+     "link": "https://www.viva100.com/article/20261202500871"
     }
    ]
   },
   {
-   "keyword": "수능 AI 부정행위 응시제한 10년",
+   "keyword": "서울중앙지법 부장판사회의 소집",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T03:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수능 AI 부정행위 응시제한 10년 못 본다…국회, 입시 제재 강화 추진",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T04:42:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849298"
-    },
-    {
-     "title": "시험장 뚫은 'AI 안경' 다음 표적은? 기업 채용·핵심기술도 '비상'",
-     "press": "yonhapmidas.com",
-     "publishedAt": "2026-12-02T04:36:00.000Z",
-     "link": "https://www.yonhapmidas.com/news/articleView.html?idxno=10735"
-    },
-    {
-     "title": "수능 중대 부정행위 응시 제한 1년→10년…법안 교육위 통과",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T04:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000842"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 발언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 3,
    "press": 8,
    "firstArticleAt": "2026-12-02T04:04:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁, 李 '권력에 광인 행태' 발언에 \"놀라운 자기 고백\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-02T04:48:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250205.html"
+     "title": "서울중앙지법, '曺 탄핵' 부장판사회의 소집...단독판사도 의견 수렴",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395297?sid=100"
     },
     {
-     "title": "이 대통령, 재외공관 업무보고서 “팀 코리아 현장 지휘관” 역할 당부",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-02T04:42:00.000Z",
-     "link": "https://vop.co.kr/A00001697866.html"
+     "title": "서울중앙지법 부장판사들 모인다…‘대법원장 탄핵 반대’ 공동의견 논...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569537?sid=102"
     },
     {
-     "title": "李대통령 \"팀 코리아 현장 지휘관\"…재외공관 통합·인력 확충 추진",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T04:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202132639119"
+     "title": "'대법원장 탄핵 규탄' 서울중앙지법 부장판사 회의 소집",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T04:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932126?sid=102"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵소추안 보고",
+   "keyword": "지귀연 술접대 첫 재판",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T04:00:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與, 조희대 대법원장 탄핵소추안 완성…법조계 움직임도 확산",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-02T04:32:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173474"
+     "title": "‘술접대 의혹’ 지귀연 측 “공수처 기소 위법”…내년 4월 재판 본격...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T04:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688573?sid=102"
     },
     {
-     "title": "예산안 처리 마친 민주당, 조희대 탄핵 속도…260쪽 소추안 완성",
-     "press": "segye.com",
-     "publishedAt": "2026-12-02T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179819?sid=100"
+     "title": "'술접대 의혹' 지귀연 부장판사 첫 재판…\"100만원 초과 접대 아냐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216165?sid=102"
     },
     {
-     "title": "민주당, 조희대 탄핵안 완성 \"오늘 지도부에 소추안 보고\"...김민석 \"조...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-02T04:00:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749785"
+     "title": "지귀연 부장판사 ‘술접대 의혹’ 첫 재판…공소기각 주장",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-02T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162868?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1949,
-  "matched": 900,
-  "avgLeadMin": 729,
+  "flagged": 1952,
+  "matched": 902,
+  "avgLeadMin": 723,
   "recent": [
+   {
+    "keyword": "이광수 이선빈 배드민턴 데이트",
+    "hitKeyword": "이광수 이선빈 열애 목격",
+    "hitAt": "2026-12-02T14:00:00+09:00",
+    "leadMin": 359
+   },
+   {
+    "keyword": "이광수와 이선빈 배드민턴 데이트",
+    "hitKeyword": "이광수 이선빈 열애 목격",
+    "hitAt": "2026-12-02T14:00:00+09:00",
+    "leadMin": 328
+   },
+   {
+    "keyword": "수능 AI 부정행위 응시제한 10년",
+    "hitKeyword": "한양대 논술 AI 부정행위",
+    "hitAt": "2026-12-02T14:00:00+09:00",
+    "leadMin": 54
+   },
    {
     "keyword": "100일의 거짓말",
     "hitKeyword": "100일의 거짓말 종영",
@@ -378,24 +366,6 @@
     "hitKeyword": "워런 버핏 별세 추모",
     "hitAt": "2026-12-02T13:00:00+09:00",
     "leadMin": 54
-   },
-   {
-    "keyword": "MLB 5년 만에 직장폐쇄",
-    "hitKeyword": "MLB 직장폐쇄 선언",
-    "hitAt": "2026-12-02T13:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "클라라 허리 부상",
-    "hitKeyword": "클라라 상하이 집 공개",
-    "hitAt": "2026-12-02T12:30:00+09:00",
-    "leadMin": 3999
-   },
-   {
-    "keyword": "포항 상하이 2-1 승리",
-    "hitKeyword": "클라라 상하이 집 공개",
-    "hitAt": "2026-12-02T12:30:00+09:00",
-    "leadMin": 832
    }
   ]
  }
