@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T18:04:02.044Z",
+ "builtAt": "2026-12-02T18:14:05.370Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-02T16:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황 CEO, 앱 알림 한 통으로 등장 암시…600명 앞에서 11일 공백을 농담으...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T18:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179887"
+    },
     {
      "title": "젠슨 황, 복귀 후 첫 공개 발언 '몇 주 자리 비워 미안'…AI 개발 가속 촉...",
      "press": "asiatoday.co.kr",
@@ -33,12 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-02T17:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
-    },
-    {
-     "title": "젠슨 황, 불참 예고 뒤 엔비디아 연례 기술행사 깜짝 등장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T16:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360155?sid=104"
     }
    ]
   }
