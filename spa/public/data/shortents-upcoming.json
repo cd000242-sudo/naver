@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T08:20:11.590Z",
+ "builtAt": "2026-12-02T08:30:31.965Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "코스피 5거래일 상승",
+   "keyword": "한지 유네스코 인류무형문화유산",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 80,
-   "recent20": 6,
-   "press": 72,
-   "firstArticleAt": "2026-12-02T06:52:00.000Z",
+   "articles90": 70,
+   "recent20": 12,
+   "press": 48,
+   "firstArticleAt": "2026-12-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 1.22% 오른 5348.86 마감…외국인 8055억원 순매수에 5거래일 연속...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-02T08:15:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749820"
+     "title": "전통한지 제작기술, 유네스코 인류무형유산 등재",
+     "press": "dandinews.com",
+     "publishedAt": "2026-12-02T08:28:00.000Z",
+     "link": "http://www.dandinews.com/news/articleView.html?idxno=17976"
     },
     {
-     "title": "'돌아온 외국인'에 코스피 5거래일 연속 상승…5300선 회복",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-02T08:14:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368360"
+     "title": "한국 24번째 인류무형유산 ‘한지’…어떻게 만들길래 ‘천년’ 가나",
+     "press": "nongmin.com",
+     "publishedAt": "2026-12-02T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/662/0000109819?sid=103"
     },
     {
-     "title": "삼성전자 1.19%·SK하이닉스 2.46% 주가 상승 마감",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-02T08:14:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1796199132694146276"
+     "title": "경북 한지, 유네스코 인류무형문화유산 등재 쾌거",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-02T08:26:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889286"
     }
    ]
   },
   {
-   "keyword": "한지 유네스코 등재",
+   "keyword": "김정은 시진핑 정상회담",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 70,
-   "recent20": 19,
-   "press": 50,
-   "firstArticleAt": "2026-12-02T06:51:00.000Z",
+   "articles90": 52,
+   "recent20": 5,
+   "press": 39,
+   "firstArticleAt": "2026-12-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경북의 '한지' 유네스코 인류무형문화유산 대표 목록에 등재",
-     "press": "dgmbc.com",
+     "title": "“확고한 지지” 재확인한 김정은-시진핑, 이틀 연속 회동 “교류·협력...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235055?sid=100"
+    },
+    {
+     "title": "‘블루칩’ 떠오른 김정은…북핵 외교도 우세 굳히기",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888855?sid=100"
+    },
+    {
+     "title": "김정은, 베이징 떠나 톈진행 관측…시진핑과 '경협·당 교류' 강화",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449806?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "안덕수 국세청장 취임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 61,
+   "recent20": 6,
+   "press": 38,
+   "firstArticleAt": "2026-12-02T07:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안덕수 국세청장 취임 일성…\"자본시장·부동산 탈세 엄단\"",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-02T08:27:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324482"
+    },
+    {
+     "title": "안덕수 신임 국세청장 \"자본시장·투기성 부동산·민생침해 탈세 엄정 ...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-02T08:22:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250319.html"
+    },
+    {
+     "title": "안덕수 신임 국세청장 \"변화·혁신 동력은 직원들…갑질·악성민원에서...",
+     "press": "newsis.com",
      "publishedAt": "2026-12-02T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058096?sid=102"
-    },
-    {
-     "title": "한지, 유네스코 인류무형유산 등재…문경 한지 장인들의 70년 전승 결실",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-02T08:14:00.000Z",
-     "link": "http://www.breaknews.com/1256137"
-    },
-    {
-     "title": "세계가 인정한 한지...한지 고장 원주, 유네스코 등재 \"환영\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-02T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214730?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014359676?sid=101"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 3,
-   "press": 37,
-   "firstArticleAt": "2026-12-02T06:55:00.000Z",
+   "articles90": 41,
+   "recent20": 4,
+   "press": 36,
+   "firstArticleAt": "2026-12-02T07:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 부장·단독판사 회의 각 소집…'탄핵규탄' 논의",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851054?sid=102"
+     "title": "민주, ‘조희대 탄핵안’ 260쪽 완성…지도부 보고 후 발의 수순",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-02T08:24:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922233"
     },
     {
-     "title": "서울중앙지법 부장-단독판사도 모인다…‘조희대 탄핵 반대’ 확산",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766948?sid=102"
+     "title": "민주 \"조희대 탄핵소추안 완성...지도부에 보고\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441359?sid=100"
     },
     {
-     "title": "\"민주당, 조희대 대법원장 탄핵 자신?…기각 땐 정치적 책임 밝혀야\"[박...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-02T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122734?sid=100"
+     "title": "서울중앙지법도 부장판사회의 소집...조희대 탄핵 반대 논의",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-02T08:20:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122574"
     }
    ]
   },
@@ -111,42 +143,139 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
+   "articles90": 40,
    "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-02T06:58:00.000Z",
+   "press": 33,
+   "firstArticleAt": "2026-12-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유치원 버스 충돌 사고…원아 19명 등 23명 부상",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613302?sid=102"
+    },
+    {
+     "title": "70대 몰던 SUV, 유치원 버스에 '쾅'...원생 등 22명 다쳐",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-02T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122736?sid=102"
+    },
     {
      "title": "전주서 유치원 통학버스-SUV 충돌…어린이 19명 병원 이송",
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-02T08:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000654851?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 제명 무효",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-02T07:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈 ‘국힘, 제명 징계’…무효 소송·가처분 신청",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-02T08:22:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922235"
     },
     {
-     "title": "전주서 유치원 버스·SUV 충돌…3명 중상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932234?sid=102"
+     "title": "'친한' 안상훈 \"한동훈, 복당 후 전대 출마 의사…즉시 판 바뀔 것\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-02T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143493?sid=100"
     },
     {
-     "title": "[속보] 중앙선 침범 SUV와 유치원 통학버스 충돌…22명 중·경상",
-     "press": "cjb.co.kr",
+     "title": "한동훈 \"절차·내용 모두 잘못됐다\"…국민의힘 '제명' 가처분·무효 소송...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523603?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 구속 사건",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T07:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세종 학교 흉기피습 피의자 구속",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-02T08:28:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261202010000829"
+    },
+    {
+     "title": "“심리 안정 필요” 흉기난동 세종 중학교, 휴업 4일까지 연장",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T08:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486570?sid=102"
+    },
+    {
+     "title": "‘흉기피습’ 세종시 중학교, 휴업 4일까지 연장한다…심리상담 지원",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731712?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "박상용 검사 10일 징계위 출석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T07:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "8개월간 직무 막더니 \"출석 여부 OX로 답하라\" … 법무부, 박상용 징계위...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-02T08:16:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250309.html"
+    },
+    {
+     "title": "법무부, 박상용 검사에 10일 징계위 출석 통보",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569626?sid=102"
+    },
+    {
+     "title": "법무부, 10일 박상용 검사 징계위 열어…\"촉박하고 부적절…출석할 것\"",
+     "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-02T08:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033791?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/057/0001980863?sid=102"
     }
    ]
   },
   {
    "keyword": "김건희 매관매직 생중계",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T06:54:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,47 +300,14 @@
    ]
   },
   {
-   "keyword": "세종 중학교 흉기 난동 구속",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T06:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘흉기 난동’ 세종 중학교, 4일까지 휴업 연장… 학생·교직원 심리 치...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208956?sid=102"
-    },
-    {
-     "title": "중학교 침입 흉기 난동 '2명 사상' 전 세종교육청 직원 구속",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-02T08:08:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106823"
-    },
-    {
-     "title": "'세종 중학교 흉기 난동' 전 교육청 직원 구속",
-     "press": "kado.net",
-     "publishedAt": "2026-12-02T08:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214726?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T06:56:00.000Z",
+   "articles90": 25,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -228,74 +324,43 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004216327?sid=100"
     },
     {
-     "title": "판사 출신 장동혁의 폐부 뚫는 한마디 \"피고인 이재명에 대한 재판을 재...",
-     "press": "thepublic.kr",
+     "title": "장동혁 \"李 재판 재개 실탄 발사해야…국민이 발포 명령 내려\"",
+     "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-02T08:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329574"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 민주당 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T07:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 유시민 '권력 중독' 비판에 맞불",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-02T08:18:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239317"
-    },
-    {
-     "title": "박용진, 유시민에 \"정권 비판, 너무 열심…통계 없어 경제 말 안했다? 핑...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449764?sid=100"
-    },
-    {
-     "title": "유시민 \"윤석열 닮아가\" 발언 하루 뒤… 李 \"권력 잃고 광인 행태\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969133?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/079/0004216318?sid=100"
     }
    ]
   },
   {
    "keyword": "성호전자",
    "sources": [
-    "google"
+    "google",
+    "daum"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-02T06:52:00.000Z",
+   "firstArticleAt": "2026-12-02T07:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "성호전자 \"미공개 M&A 혐의자에 대주주 일가 없어\"",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-02T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094177?sid=101"
+    },
+    {
+     "title": "미공개 M&A 정보로 200억 챙긴 일당에 성호전자 임직원 2명 있었다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T08:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202171451221"
+    },
     {
      "title": "성호전자 전·현직 직원 2명 미공개 M&A 정보 이용 혐의…대주주 일가 제...",
      "press": "handmk.com",
      "publishedAt": "2026-12-02T08:08:00.000Z",
      "link": "https://www.handmk.com/news/articleView.html?idxno=45710"
-    },
-    {
-     "title": "성호전자 임원, 미공개 M&A 정보로 부당이득 혐의…주가 15% 폭락",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-02T08:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329567"
-    },
-    {
-     "title": "성호전자 미공개 정보로 200억대 차익 혐의…11명 조사",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-02T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143492?sid=101"
     }
    ]
   },
@@ -305,7 +370,7 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-02T07:07:00.000Z",
    "exclusive": false,
@@ -339,10 +404,16 @@
    "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-02T06:54:00.000Z",
+   "firstArticleAt": "2026-12-02T07:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전교조 제주 \"스토킹 피해자 보호·학교 안전망 강화해야\"",
+     "press": "jejusori.net",
+     "publishedAt": "2026-12-02T08:24:00.000Z",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=508900"
+    },
     {
      "title": "반복되는 스토킹 보복범죄… \"구금·치료감호 필요\"",
      "press": "newscj.com",
@@ -354,44 +425,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-02T07:59:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003491599"
-    },
-    {
-     "title": "숭실대 강의실서 여학생 폭행한 남학생 체포‥스토킹 혐의에 전자발찌...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539531?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김우빈 기프트가 기대돼!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T06:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"과몰입 중\" … 김우빈, 나비에 황후 남편의 '기프트' 등판",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-02T08:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250290.html"
-    },
-    {
-     "title": "‘야알못’ 입덕 예고…초능력자 감독 김우빈의 원맨쇼 ‘기프트’ [쿠...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T08:04:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020199"
-    },
-    {
-     "title": "“실기 테스트 거쳐” ‘기프트’ 김우빈, 야구 콘텐츠 흥행 합류할까[...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T07:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152891"
     }
    ]
   },
@@ -400,10 +433,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T06:51:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -426,73 +459,106 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000557717?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "mlb 직장폐쇄",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T07:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이럴수가' 메이저리그 직장폐쇄 돌입→이정후, 오타니 등 선수 프로필...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-02T08:14:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/477/0000641991"
+    },
+    {
+     "title": "MLB 5년 만의 ‘셧다운’…한국인 빅리거도 영향 촉각",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T07:38:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/005/0001888844"
+    },
+    {
+     "title": "MLB 노사, 샐러리캡 이견 좁히지 못하고 직장폐쇄…구자욱-원태인에게도...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T07:04:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/020/0003766919"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1950,
-  "matched": 901,
-  "avgLeadMin": 722,
+  "flagged": 1957,
+  "matched": 910,
+  "avgLeadMin": 718,
   "recent": [
+   {
+    "keyword": "크리스 에반스와 헴스워스 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 438
+   },
+   {
+    "keyword": "크리스 헴스워스 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 417
+   },
+   {
+    "keyword": "크리스 헴스워스와 에반스 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 397
+   },
+   {
+    "keyword": "크리스 헴스워스 에반스 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 377
+   },
+   {
+    "keyword": "크리스 에반스·헴스워스 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 357
+   },
+   {
+    "keyword": "크리스들, 유퀴즈 출연",
+    "hitKeyword": "유퀴즈 박정수 출연",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 325
+   },
+   {
+    "keyword": "박보검, 형사처벌 경고",
+    "hitKeyword": "박보검 정보 판매 경고",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 133
+   },
+   {
+    "keyword": "박보검 정보 거래 경고",
+    "hitKeyword": "박보검 정보 판매 경고",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "코스피 5300선 회복",
+    "hitKeyword": "코스피 9300 전망",
+    "hitAt": "2026-12-02T17:00:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "항소",
     "hitKeyword": "박수홍 손배소 항소",
     "hitAt": "2026-12-02T16:30:00+09:00",
     "leadMin": 7265
-   },
-   {
-    "keyword": "김도영 야구선수",
-    "hitKeyword": "김도영 프로야구대상 수상",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 1163
-   },
-   {
-    "keyword": "김정은 방중 환영 진행",
-    "hitKeyword": "김정은 대사관 숙박",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 468
-   },
-   {
-    "keyword": "김정은 방중 진행",
-    "hitKeyword": "김정은 대사관 숙박",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 408
-   },
-   {
-    "keyword": "김도영 프로야구대상 수상",
-    "hitKeyword": "김도영 프로야구대상 수상",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 143
-   },
-   {
-    "keyword": "일본",
-    "hitKeyword": "일본 여대생 선로 살인",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 133
-   },
-   {
-    "keyword": "김정은 방중 동향",
-    "hitKeyword": "김정은 대사관 숙박",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "마르디 메크르디 프로야구대상",
-    "hitKeyword": "김도영 프로야구대상 수상",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 103
-   },
-   {
-    "keyword": "2026 프로야구대상 김도영",
-    "hitKeyword": "김도영 프로야구대상 수상",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 83
-   },
-   {
-    "keyword": "김정은 시진핑 정상회담",
-    "hitKeyword": "김정은 대사관 숙박",
-    "hitAt": "2026-12-02T16:30:00+09:00",
-    "leadMin": 53
    }
   ]
  }
