@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T16:13:23.336Z",
+ "builtAt": "2026-12-02T16:23:26.750Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 77,
-   "recent20": 6,
-   "press": 51,
-   "firstArticleAt": "2026-12-02T14:50:00.000Z",
+   "articles90": 68,
+   "recent20": 4,
+   "press": 48,
+   "firstArticleAt": "2026-12-02T14:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 예산안 법정시한만 지키고 ‘졸속·밀실’ 반복한 국회",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T16:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888948?sid=110"
+    },
+    {
+     "title": "김민석, 예산안 통과에 “당정 원팀 돼 민생 입법에 박차”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T16:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569751?sid=100"
+    },
     {
      "title": "국회 본회의, 825조 내년도 예산안 통과...정부안보다 4.1조 증액",
      "press": "kgnews.co.kr",
      "publishedAt": "2026-12-02T16:12:00.000Z",
      "link": "https://www.kgnews.co.kr/news/article.html?no=922259"
-    },
-    {
-     "title": "이 대통령, 여야 예산안 합의에 \"오랜만에 훈훈\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932363?sid=100"
-    },
-    {
-     "title": "내년 예산 825조원 확정…농어촌상생협력기금 2조원으로 확대",
-     "press": "youngnong.co.kr",
-     "publishedAt": "2026-12-02T15:58:00.000Z",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72446"
-    }
-   ]
-  },
-  {
-   "keyword": "차기 하나은행장에 강성묵",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T14:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
-    },
-    {
-     "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
-    },
-    {
-     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
     }
    ]
   },
@@ -103,6 +71,38 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-02T15:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005361305?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "차기 하나은행장에 강성묵",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
+    },
+    {
+     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
+    },
+    {
+     "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
     }
    ]
   },
@@ -171,34 +171,34 @@
    ]
   },
   {
-   "keyword": "서울 박재용 동점골",
+   "keyword": "경찰, DL 회장 수사",
    "sources": [
     "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-02T14:44:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-02T15:06:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[GOAL 목동] 서울 이랜드 '12년의 숙원'까지 단 한 걸음…김도균 감독의...",
-     "press": "goal.com",
-     "publishedAt": "2026-12-02T15:31:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/216/0000144146"
+     "title": "DL그룹 이해욱 '심야 소집' 후폭풍…긴급이사회",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-02T15:58:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304663"
     },
     {
-     "title": "'대팍의 왕' 세징야, 또 당신입니까...탈락 위기에서 환상 동점골! 대구...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005648296"
+     "title": "‘심야 호출’ 회장 갑질 후폭풍…DL이앤씨, 3일 이사회 결과 공개",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569749?sid=102"
     },
     {
-     "title": "서울 이랜드·대구, K리그2 PO 진출…5일 승격 놓고 맞대결",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-02T14:52:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110193949045"
+     "title": "[단독] DL이앤씨, '이해욱 갑질 논란' 오늘 입장 발표...경찰 수사 착수",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441520?sid=102"
     }
    ]
   },
@@ -208,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-02T15:01:00.000Z",
    "exclusive": false,
@@ -231,38 +231,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-02T15:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002441510?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T14:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'유퀴즈' 베스티 해령 \"해체 후 이력서에 '고졸' 말고 쓸 경력이 없어\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-02T15:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329908"
-    },
-    {
-     "title": "베스티 \"5년 활동했지만 수익 0원…인당 1억 원의 빚\" (유퀴즈)",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-02T15:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329907"
-    },
-    {
-     "title": "'유퀴즈' 베스티, 8년 만에 컴백 \"송혜교·강동원 덕분→사고 친 멤버 없...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-02T14:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329906"
     }
    ]
   }
