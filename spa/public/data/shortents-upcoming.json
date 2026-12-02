@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T09:10:45.284Z",
+ "builtAt": "2026-12-02T09:20:49.130Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "안덕수 국세청장 취임",
@@ -16,42 +16,75 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 43,
-   "recent20": 1,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T07:43:00.000Z",
+   "articles90": 27,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T07:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안덕수 국세청장 \"AI 기반 맞춤형 세무 컨설팅\"…주식·부동산 탈세 엄...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-02T09:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329603"
+     "title": "안덕수 \"민생침해 탈세 엄정 대응\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361189?sid=101"
     },
     {
-     "title": "안덕수 28대 국세청장 취임…조세정의·공정한 국세청·납세 편의 강조",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T08:48:00.000Z",
-     "link": "https://www.viva100.com/article/20261202501489"
+     "title": "안덕수 신임 국세청장 “자본시장·부동산·민생 탈세 엄정 대응”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705460?sid=101"
     },
     {
-     "title": "안덕수 신임 국세청장 \"자본시장·부동산 탈세에 엄정하게 대응\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323372?sid=101"
+     "title": "안덕수 국세청장 취임 \"신뢰받는 국세청 구현\"",
+     "press": "gndomin.com",
+     "publishedAt": "2026-12-02T09:11:00.000Z",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499436"
+    }
+   ]
+  },
+  {
+   "keyword": "정년연장",
+   "sources": [
+    "google"
+   ],
+   "articles90": 25,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-02T07:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與 '65세 정년연장' 법안 3일 발의…경영계 \"청년 취업난 가중\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361172?sid=102"
+    },
+    {
+     "title": "[그래픽] 정년연장특위 정년연장법안 개요",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T09:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477303?sid=102"
+    },
+    {
+     "title": "정부, 여당 정년연장 법안 발의 맞춰 '범정부 추진단' 출범",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441389?sid=100"
     }
    ]
   },
   {
    "keyword": "전주 유치원 버스 사고",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T07:41:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T07:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,14 +109,174 @@
    ]
   },
   {
+   "keyword": "육군 헬기 부품 낙하",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T07:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“아찔” 경부고속道 하늘서 뚝…육군 수리온 헬기 부품 [포착]",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705461?sid=100"
+    },
+    {
+     "title": "비행하던 육군 수리온 헬기서 부품 떨어져 '낙하'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T09:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441401?sid=100"
+    },
+    {
+     "title": "육군 수리온 헬기 부품 낙하…경부고속도로 중앙분리대 떨어져, 계열 기...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-02T09:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632692"
+    }
+   ]
+  },
+  {
+   "keyword": "임광현 비서실장 회의 주재",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T07:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임광현, 세종 흉기 피습에 '학교 안전사고 대응 TF' 지시… \"세부 대책 ...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-02T09:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194311?sid=100"
+    },
+    {
+     "title": "임광현 “학교 안전 빈틈없어야”…교육부·경찰 합동 TF 지시",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T08:58:00.000Z",
+     "link": "https://www.viva100.com/article/20261202501505"
+    },
+    {
+     "title": "학교 신고에 ‘코드 제로’ 검토…임광현, 안전 대응 TF 설치 지시",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569633?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "스토킹",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T07:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세종 피습 사건이 드러낸 정보 단절…스토킹 징계 공유 체계 마련 시급",
+     "press": "cctoday.co.kr",
+     "publishedAt": "2026-12-02T09:18:00.000Z",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241397"
+    },
+    {
+     "title": "숭실대 폭행 남성 체포…스토킹 혐의까지",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T09:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291566"
+    },
+    {
+     "title": "숭실대 강의실에서 스토킹하던 여학생 폭행...경찰, 잠정조치 신청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441384?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "mlb",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"NC 투수 라일리, MLB 메츠 구단과 2년 700만달러 계약\"",
+     "press": "gndomin.com",
+     "publishedAt": "2026-12-02T09:10:00.000Z",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=499254"
+    },
+    {
+     "title": "‘샐러리캡 갈등’ MLB, 5년 만에 직장폐쇄",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T09:02:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/011/0004688720"
+    },
+    {
+     "title": "SSG, 'MLB 통산 64경기' 외야수 하인즈 영입",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T08:50:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/055/0001407603"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 전용열차 베이징 출발",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T07:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 전용열차, 베이징 출발…“톈진행 가능성”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T08:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162159?sid=104"
+    },
+    {
+     "title": "김정은-시진핑 관저 차담...'태양호' 타고 톈진행",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441375?sid=104"
+    },
+    {
+     "title": "김정은 전용열차, 베이징 출발…소식통 \"톈진행 가능성\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547273?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "박상용 검사 10일 징계위 출석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 7,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T07:41:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-02T07:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,15 +301,48 @@
    ]
   },
   {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T07:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 발언하는 장동혁 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T09:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454143"
+    },
+    {
+     "title": "[포토] '이재명 탈옥법' 규탄하는 장동혁 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T09:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454147"
+    },
+    {
+     "title": "[포토] 장동혁 대표 \"이재명 재판재개\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T09:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454149"
+    }
+   ]
+  },
+  {
    "keyword": "성호전자",
    "sources": [
     "google",
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T07:42:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T08:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,77 +367,12 @@
    ]
   },
   {
-   "keyword": "발언하는 장동혁 대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T07:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] '이재명 탈옥법' 규탄하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454147"
-    },
-    {
-     "title": "[포토] 발언하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454143"
-    },
-    {
-     "title": "[포토] \"이재명 재판재개\" 발언하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454154"
-    }
-   ]
-  },
-  {
-   "keyword": "스토킹",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "숭실대 강의실에서 스토킹하던 여학생 폭행...경찰, 잠정조치 신청",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441384?sid=102"
-    },
-    {
-     "title": "조국혁신당 \"스토킹 범죄 사전 예방 촉구\"",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514701"
-    },
-    {
-     "title": "세종여성연대 \"스토킹 피해자 보호체계 전면 점검해야\"",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-02T08:36:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261202010000947"
-    }
-   ]
-  },
-  {
    "keyword": "삼성 라이온즈",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-02T08:10:00.000Z",
    "exclusive": false,
@@ -236,108 +397,11 @@
      "link": "https://m.sports.naver.com/kbaseball/article/241/0003544819"
     }
    ]
-  },
-  {
-   "keyword": "mlb 직장폐쇄",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T08:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘샐러리캡 갈등’ MLB, 5년 만에 직장폐쇄",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/011/0004688720"
-    },
-    {
-     "title": "MLB, 5년 만에 직장폐쇄 돌입…샐러리캡 갈등에 FA 계약·트레이드 전면...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T08:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179828"
-    },
-    {
-     "title": "'이럴수가' 메이저리그 직장폐쇄 돌입→이정후, 오타니 등 선수 프로필...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-02T08:14:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/477/0000641991"
-    }
-   ]
-  },
-  {
-   "keyword": "SSG, 하인즈 영입 완료",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SSG, 에레디아와 결별하고 새 외국인 타자 하인즈 영입…2027 외국인 선수...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-02T08:06:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141906"
-    },
-    {
-     "title": "[오피셜] '2024 타격왕' 결국 SSG와 4년 동행 마친다…'트리플A 20-20 클럽...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T08:00:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002086135"
-    },
-    {
-     "title": "스무 번 넘기고 스무 번 훔쳤다... SSG, 하인즈에 100만 달러",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-02T07:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/450/0000155772"
-    }
-   ]
-  },
-  {
-   "keyword": "한서희, 마약 다큐 출연",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한서희, 넷플릭스 마약 다큐 출연 “필로폰 투약 가장 후회”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-02T08:04:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020285"
-    },
-    {
-     "title": "'탑과 대마초' 한서희, 넷플 마약 다큐 출연 \"필로폰 제일 후회\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T08:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005449783"
-    },
-    {
-     "title": "한서희, 넷플릭스 마약 다큐 등장…\"필로폰 투약 제일 후회해\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T07:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086133"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1947,
+  "flagged": 1952,
   "matched": 910,
   "avgLeadMin": 717,
   "recent": [
