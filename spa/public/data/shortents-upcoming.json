@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:32:18.214Z",
+ "builtAt": "2026-12-02T00:42:25.764Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "11월 물가 2.7% 상승",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 80,
-   "recent20": 25,
-   "press": 59,
-   "firstArticleAt": "2026-12-01T23:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한은 “12월 물가 상승률 2%대 중후반 지속…근원물가는 3% 안팎 이어갈...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062319?sid=101"
-    },
-    {
-     "title": "11월 소비자물가 2.7% 상승…석 달 연속 상승폭 둔화",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-02T00:30:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173443"
-    },
-    {
-     "title": "11월 물가 2.7% 상승…채소값 내렸지만 기름값 여전히 부담",
-     "press": "fortunekorea.co.kr",
-     "publishedAt": "2026-12-02T00:30:00.000Z",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54954"
-    }
-   ]
-  },
   {
    "keyword": "전기차 생산세액공제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 12,
-   "press": 43,
+   "articles90": 57,
+   "recent20": 7,
+   "press": 45,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "전기차·핵심부품 '국내 생산세액공제' 도입…자율주행 실증차 3000대로...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-02T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080298?sid=101"
+    },
+    {
+     "title": "전기차 국내 생산에 세액공제…2030년 200만대 목표",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123182"
+    },
+    {
      "title": "전기차·부품 생산세액공제 도입하고 배터리 리스제 허용...정부, 산업 ...",
      "press": "livebiz.today",
      "publishedAt": "2026-12-02T00:30:00.000Z",
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207143"
+    }
+   ]
+  },
+  {
+   "keyword": "5차 철도망 103.6조 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 42,
+   "recent20": 10,
+   "press": 33,
+   "firstArticleAt": "2026-12-01T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조 원 규모로…비수도권 60% 반영\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407445?sid=100"
     },
     {
-     "title": "국산 전기차 구매 부담 낮아진다…배터리 리스 2000대·생산세액공제 신...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003161831?sid=101"
+     "title": "당정 \"5차 철도망 계획 103.6조원 규모로 대폭 늘려…비수도권 60% 반영\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850699?sid=100"
     },
     {
-     "title": "정부, 전기차 배터리 리스제 도입···초기 구매가격 부담 낮춘다",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-02T00:24:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161231"
+     "title": "5차 철도망 계획, 예산 103.6조 확정... 與 “정부의 확대 의지 반영”(...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418749?sid=100"
     }
    ]
   },
@@ -80,106 +79,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
+   "articles90": 31,
    "recent20": 5,
-   "press": 29,
+   "press": 31,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "88개 품목 할당관세 9278억 지원…부정 추천업체 최대 3년 배제",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-02T00:38:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82890"
+    },
+    {
+     "title": "정부, 내년 할당관세 88개 품목 지원…'산업경쟁력·민생 부담' 완화",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322643&inflow=N"
+    },
+    {
      "title": "설탕 할당관세 물량 3만t 확대…먹거리 9개 품목 관세 혜택 연장",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-02T00:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003161849?sid=101"
-    },
-    {
-     "title": "정부, 내년도 88개 품목에 할당관세 적용…'반도체, 철강, 자동차산업' ...",
-     "press": "sejungilbo.com",
-     "publishedAt": "2026-12-02T00:28:00.000Z",
-     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61391"
-    },
-    {
-     "title": "정부, 도심 기존 주택 사들여 공공임대 전환…최대 20년 거주 지원",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T00:24:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68809"
     }
    ]
   },
   {
    "keyword": "철도망계획 발표 당정협의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 41,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T23:03:00.000Z",
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T23:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "5차 철도망 계획, 예산 103.6조 확정... 與 “정부의 확대 의지 반영”(...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418749?sid=100"
+    },
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조원 규모로 대폭 늘려…비수도권 60% 반영\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850699?sid=100"
+    },
     {
      "title": "제5차 철도망계획 발표 관련 당정협의",
      "press": "newsis.com",
      "publishedAt": "2026-12-02T00:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014357813?sid=100"
-    },
-    {
-     "title": "당정 \"5차 철도망 계획에 103.6조 투입…예산 2.4배 증액\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557484?sid=100"
-    },
-    {
-     "title": "더불어민주당 제5차 철도망계획 발표 관련 당정협의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357776?sid=100"
     }
    ]
   },
   {
-   "keyword": "공고한 전략적 관계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-01T23:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은-시진핑 회담...'전략적 사회주의 국가간 관계 강화' [노동신문]",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-02T00:22:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218424"
-    },
-    {
-     "title": "김정은 \"북중관계 발전은 최우선 과업\"…시진핑 \"北에 대한 확고한 지지...",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-02T00:18:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173441"
-    },
-    {
-     "title": "北 \"북중정상, 전략적 소통 강화...주권·안보 공동 수호에 뜻 모아\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T00:14:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568057"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 민주당 정신 상실",
+   "keyword": "유시민 비판",
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 11,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T23:30:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-01T23:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -196,7 +163,7 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453949"
     },
     {
-     "title": "\"민주당은 이미 동물농장\"\"...유시민 \"현역 의원들, 민주당 정신 상실\"",
+     "title": "\"민주당은 이미 동물농장\"...유시민 \"현역 의원들, 민주당 정신 상실\"",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-02T00:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523486?sid=100"
@@ -204,46 +171,79 @@
    ]
   },
   {
-   "keyword": "김정은 방중 환영 진행",
+   "keyword": "김정은 방중 진행",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-01T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "방중 둘쨋날 김정은 일정은? 추가 회담 할까?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441043?sid=104"
+    },
+    {
+     "title": "40여년 만에 국빈 대접받은 김정은…“北 비핵화에 사실상 사망선고”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731326?sid=104"
+    },
+    {
      "title": "도착 당일 환영식·회담·만찬까지 후다닥, 김정은 오늘은 어디로",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-02T00:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006418717?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이형일 부총리 회의 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이형일 \"올해가 잠재성장률 반등의 원년이 될 것\"",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-02T00:30:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134469"
     },
     {
-     "title": "김정은-시진핑 ‘밀월강화’…비핵화 언급없이 “서로의 체제 확고히 보...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731318?sid=100"
+     "title": "비상경제 장관회의 참석하는 이형일 부총리와 김정관 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009321656?sid=101"
     },
     {
-     "title": "[뉴스초점] 최고 예우 속 김정은 방중…\"특수·공고한 관계“",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932013?sid=104"
+     "title": "비상경제장관 회의 참석한 이형일 부총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475447?sid=101"
     }
    ]
   },
   {
    "keyword": "퇴직",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T23:05:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T23:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,66 +268,98 @@
    ]
   },
   {
-   "keyword": "여자축구 벨기에 1-3 패배",
+   "keyword": "워렌버핏",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-01T23:04:00.000Z",
+   "firstArticleAt": "2026-12-01T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신상우호, 벨기에에 1-3 패배…스페인 전지훈련 마무리",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T00:26:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/018/0006418729"
+     "title": "'투자의 전설' 워렌 버핏 별세…향년 96세",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-02T00:16:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219217"
     },
     {
-     "title": "'강채림 골' 여자 축구, 벨기에와 평가전에서 1-3 패배",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T23:25:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/079/0004215981"
+     "title": "워렌 버핏, 96세로 영면…버크셔 주가 '550만%' 키운 가치투자의 거목",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-02T00:06:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49444"
     },
     {
-     "title": "‘강채림 만회골’ 신상우호, 벨기에에 1-3 패배…스페인 원정 1승1패 마...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T23:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001284866"
+     "title": "'오마하의 현인' 워렌 버핏 별세…향년 96세",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-02T00:02:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90623"
     }
    ]
   },
   {
-   "keyword": "dfb-포칼",
+   "keyword": "크리스 에반스와 헴스워스 유퀴즈 출연",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T23:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유재석, '어벤져스' 만난다…크리스 에반스·헴스워스 '유퀴즈' 출격",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T00:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009321729"
+    },
+    {
+     "title": "에반스X헴스워스, '유퀴즈' 출연…'둠스데이' 개봉날, 16일 방송",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-02T00:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132801"
+    },
+    {
+     "title": "[공식] 크리스 에반스·헴스워스, 유재석 만난다…‘유퀴즈’ 출연확정",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-01T23:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001307975"
+    }
+   ]
+  },
+  {
+   "keyword": "공공매입임대 추진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T23:27:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-01T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민재 빠진 뮌헨, 헤르타 베를린 6-1 완파…포칼 8강 진출",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:12:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014357722"
+     "title": "LH, 내년 64조8000억원 투자 추진…역대 최대 규모",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T00:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202093723311"
     },
     {
-     "title": "'김민재 결장' 뮌헨, 헤르타 베를린 6-1 완파…포칼 8강 진출",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T00:09:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088796"
+     "title": "\"팔기 어려운 주택 매입해 임대...양도세 감면 추진\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-01T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441017?sid=101"
     },
     {
-     "title": "'김민재 결장' 뮌헨, 베를린에 6-1 대승…포칼 8강행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
+     "title": "공공매입임대 꺼낸 국토부… 시세 이하 매입·저렴한 임대·양도세 감면",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-01T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208727?sid=101"
     }
    ]
   },
@@ -398,10 +430,52 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1920,
-  "matched": 883,
-  "avgLeadMin": 728,
+  "flagged": 1925,
+  "matched": 890,
+  "avgLeadMin": 727,
   "recent": [
+   {
+    "keyword": "소비자",
+    "hitKeyword": "11월 소비자물가 상승",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 4081
+   },
+   {
+    "keyword": "ai",
+    "hitKeyword": "뉴욕증시 AI주 상승",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 230
+   },
+   {
+    "keyword": "트럼프 관세 정책",
+    "hitKeyword": "트럼프 관세 부과 압박",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "한국 U-17 일본에 0-3 패배",
+    "hitKeyword": "한국 U17 일본전 패배",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "11월 소비자물가 2.7%",
+    "hitKeyword": "11월 소비자물가 상승",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 58
+   },
+   {
+    "keyword": "11월 물가 2.7% 상승",
+    "hitKeyword": "11월 소비자물가 상승",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "워런 버핏 별세, 96세.",
+    "hitKeyword": "워런 버핏 96세 사망",
+    "hitAt": "2026-12-02T09:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "김민석 대표, 반도체 기업 방문",
     "hitKeyword": "뉴욕증시 반도체 반등",
@@ -419,48 +493,6 @@
     "hitKeyword": "석유 손실보전 갈등",
     "hitAt": "2026-12-02T09:00:00+09:00",
     "leadMin": 1046
-   },
-   {
-    "keyword": "2026년 12월 2일 운세",
-    "hitKeyword": "12월 이상 고온",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 139
-   },
-   {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 38
-   },
-   {
-    "keyword": "젠슨 황, 의회 청문회 출석",
-    "hitKeyword": "젠슨 황 의회 출석",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "전도연, 亞배우 최초 여우주연상",
-    "hitKeyword": "전도연 여우주연상",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "뉴욕증시 상승 나스닥",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "젠슨 황 의회 출석",
-    "hitKeyword": "젠슨 황 의회 출석",
-    "hitAt": "2026-12-02T09:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "공매도",
-    "hitKeyword": "SK하이닉스 공매도 감소",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 4202
    }
   ]
  }
