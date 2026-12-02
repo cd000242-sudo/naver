@@ -49,6 +49,7 @@ declare const appendLog: (msg: string, target?: string) => void;
 // [v2.11.140] 이미지관리탭 Flow 구독 사전 가드 (openaiImageGuard.ts — 인라인 번들 동일 스코프)
 declare function checkFlowSubscription(imageSource: string): Promise<{ block: boolean; reason?: string }>;
 // [이슈 끝판왕 수집] issueCollectMode.ts — 인라인 번들 동일 스코프
+declare function imageSlotPutGenerated(manager: any, heading: string, image: any): void;
 declare function runIssueEndgameCollect(searchKeyword: string, appendLogFn: (msg: string) => void, opts?: { onlyEmptyHeadings?: boolean }): Promise<number>;
 // [공식문서 캡처] docCaptureMode.ts — 인라인 번들 동일 스코프
 declare function injectDocCaptureModeUI(): void;
@@ -1224,7 +1225,8 @@ export function initHeadingImageGeneration(): void {
                 if (img && heading) {
                   const imageUrl = img.previewDataUrl || img.filePath;
                   if (imageUrl) {
-                    ImageManager.setImage(heading.title, { url: imageUrl, filePath: imageUrl, previewDataUrl: imageUrl, prompt: heading.prompt, heading: heading.title });
+                    // [v2.11.422] Generating again replaces what the slot held: the slot becomes this one picture.
+                    imageSlotPutGenerated(ImageManager, heading.title, { url: imageUrl, filePath: imageUrl, previewDataUrl: imageUrl, prompt: heading.prompt, heading: heading.title });
 
                     // ✅ [2026-02-28 FIX] 배치 내 썸네일 항목이면 '🖼️ 썸네일' 키로도 등록
                     const headingTitleStr = String(heading.title || '').trim();
@@ -2507,7 +2509,8 @@ export function initHeadingImageGeneration(): void {
 
           // ImageManager 추가 (헤딩이 실제 헤딩이면 매칭, 아니면 가상 슬롯)
           try {
-            ImageManager.addImage(heading, {
+            // [v2.11.422] Collecting again replaces what the heading held (it used to pile up behind the old picture).
+            imageSlotPutGenerated(ImageManager, heading, {
               url: imgUrl,
               filePath,
               previewDataUrl,

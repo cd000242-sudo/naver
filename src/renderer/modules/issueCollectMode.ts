@@ -7,7 +7,7 @@
 import { ensureIssueCopyrightConsent, ensureIssueVisionChoice } from './issueCollectConsent.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
 import { ISSUE_COLLECT_TITLE_ONLY_HINT, issueCollectReadArticleBody, issueCollectReadIntro } from './issueCollectArticle.js';
-import { issueCollectKeptLine, issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
+import { issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
 
 // Globals provided by other inlined modules (single-scope bundle).
 declare function getCurrentImageHeadings(): any[];
@@ -209,7 +209,7 @@ export async function runIssueEndgameCollect(
     ).trim();
     const postId = `issue-${Date.now()}`;
 
-    let placedCount = 0; let replacedCount = 0; let keptCount = 0; let emptyCount = 0;
+    let placedCount = 0; let replacedCount = 0; let emptyCount = 0; // counted per slot
     let savedToDisk = 0;
     const placedForUI: any[] = [];
     try { progressModal?.update?.(96, '💾 수집 이미지를 디스크에 저장하고 배치하는 중...'); } catch { /* ignore */ }
@@ -235,22 +235,16 @@ export async function runIssueEndgameCollect(
 
         if (placedUrls.length === 0) {
             emptyCount++;
-            appendLogFn(`ℹ️ "${heading}" → 깨끗한 이미지 없음, 빈 슬롯 유지 (AI 생성 안 함)`);
+            appendLogFn(`ℹ️ "${heading}" → 맞는 사진을 못 찾아 그대로 둡니다 (AI 생성 안 함)`);
             continue;
         }
 
-        // [v2.11.421] A slot that already holds a picture: an engine-drawn one gives way to the real photo, a real one stays.
+        // [v2.11.422] Collecting again replaces what the slot held (owner 2026-12-02); an empty slot is simply filled.
         const slotAction = issueCollectSlotAction(ImageManager?.getImages?.(heading));
-        if (slotAction === 'keep-existing') {
-            keptCount++;
-            appendLogFn(issueCollectKeptLine(heading));
-            continue;
-        }
-
-        // [2026-08-17] 소제목당 다중 배치 — 클린 상위 N장을 전부 ImageManager에 넣는다(바꿀 때는 대표 한 장만).
-        (slotAction === 'replace-ai' ? placedUrls.slice(0, 1) : placedUrls).forEach((placedUrl, idx) => {
+        // [2026-08-17] 소제목당 다중 배치 — 클린 상위 N장을 전부 ImageManager에 넣는다.
+        const entries = placedUrls.map((placedUrl, idx) => {
             const saved = savedByUrl[placedUrl] || {};
-            const entry = {
+            return {
                 url: placedUrl,
                 filePath: saved.filePath,
                 previewDataUrl: saved.previewDataUrl || placedUrl,
@@ -263,11 +257,11 @@ export async function runIssueEndgameCollect(
                 // Publisher + article page from main (og:site_name, else host) — same source line as 관련 사진 찾기.
                 ...(result.sources?.[placedUrl] ? { sourceUrl: result.sources[placedUrl].sourceUrl, caption: result.sources[placedUrl].caption } : {}),
             };
-            if (slotAction === 'replace-ai') ImageManager?.setImage?.(heading, entry);
-            else { ImageManager?.addImage?.(heading, entry); placedCount++; }
-            if (idx === 0) placedForUI.push({ ...entry });
         });
-        if (slotAction === 'replace-ai') { replacedCount++; appendLogFn(issueCollectReplacedLine(heading)); }
+        if (slotAction === 'replace' && typeof ImageManager?.replaceImages === 'function') ImageManager.replaceImages(heading, entries);
+        else entries.forEach((entry) => ImageManager?.addImage?.(heading, entry));
+        placedForUI.push({ ...entries[0] });
+        if (slotAction === 'replace') { replacedCount++; appendLogFn(issueCollectReplacedLine(heading)); } else placedCount++;
     }
 
     if (placedForUI.length > 0) {
@@ -283,7 +277,7 @@ export async function runIssueEndgameCollect(
         }
     }
 
-    appendLogFn(issueCollectSummaryLine({ placed: placedCount, replaced: replacedCount, kept: keptCount, empty: emptyCount, savedToDisk }));
+    appendLogFn(issueCollectSummaryLine({ placed: placedCount, replaced: replacedCount, empty: emptyCount, savedToDisk }));
     if (savedToDisk > 0) appendLogFn(`📁 저장 위치: Downloads/naver-blog-images/${postTitle}/`);
     try {
         progressModal?.complete?.(true, {

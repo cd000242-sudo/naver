@@ -427,6 +427,57 @@ const ImageManager = {
   },
 
   /**
+   * [v2.11.422 owner 2026-12-02] The slot's pictures become exactly `images`: collecting or generating again replaces
+   * what was there instead of skipping or piling up. An empty list empties the slot without marking it "skipped".
+   */
+  replaceImages(headingTitle: string, images: any[]): void {
+    try {
+      pushImageHistorySnapshot('ImageManager.replaceImages');
+    } catch (e) {
+      console.warn('[renderer] catch ignored:', e);
+    }
+    const titleKey = this.resolveHeadingKey(headingTitle);
+    this.unsetHeadings.delete(titleKey);
+    const next = (Array.isArray(images) ? images : []).filter(Boolean).map((image: any, index: number) => ({
+      ...image,
+      heading: titleKey,
+      aiMarkOverride: this._inheritAiMarkOverride(titleKey, image),
+      normKey: image?.normKey || normalizeHeadingKeyForVideoCache(titleKey),
+      headingIndex: typeof image?.headingIndex === 'number' ? image.headingIndex : this._inferHeadingIndex(titleKey),
+      timestamp: Date.now() + index,
+    }));
+    if (next.length > 0) this.imageMap.set(titleKey, next);
+    else this.imageMap.delete(titleKey);
+    this.syncGeneratedImagesArray();
+    this.syncAllPreviews();
+  },
+
+  /**
+   * [v2.11.422 owner 2026-12-02 "이미지만 초기화"] Empties every slot's pictures. The article, the headings and the
+   * per-heading AI-mark choices stay (clear / clearAll also drop the article). Returns how many pictures were removed.
+   */
+  clearImagesOnly(): number {
+    try {
+      pushImageHistorySnapshot('ImageManager.clearImagesOnly');
+    } catch (e) {
+      console.warn('[renderer] catch ignored:', e);
+    }
+    let removed = 0;
+    this.imageMap.forEach((images) => { removed += Array.isArray(images) ? images.length : 0; });
+    this.imageMap.clear();
+    this.unsetHeadings.clear();
+    try {
+      (window as any).generatedImages = [];
+      (window as any).imageManagementGeneratedImages = [];
+    } catch (e) {
+      console.warn('[renderer] catch ignored:', e);
+    }
+    this.syncGeneratedImagesArray();
+    this.syncAllPreviews();
+    return removed;
+  },
+
+  /**
    * ✅ 특정 인덱스의 이미지 제거
    */
   removeImageAtIndex(headingTitle: string, index: number): void {
