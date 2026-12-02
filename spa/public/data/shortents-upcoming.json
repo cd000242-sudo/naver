@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T12:21:57.578Z",
+ "builtAt": "2026-12-02T12:32:01.871Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 87,
-   "recent20": 8,
-   "press": 81,
-   "firstArticleAt": "2026-12-02T10:52:00.000Z",
+   "articles90": 60,
+   "recent20": 4,
+   "press": 57,
+   "firstArticleAt": "2026-12-02T11:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하나금융, 은행장에 강성묵·카드 CEO에 오정택…外 7개사 대표 연임",
+     "press": "newspost.kr",
+     "publishedAt": "2026-12-02T12:22:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228045"
+    },
     {
      "title": "차기 하나은행장에 강성묵…하나카드 대표엔 오정택",
      "press": "jasm.co.kr",
@@ -33,12 +39,6 @@
      "press": "srtimes.kr",
      "publishedAt": "2026-12-02T12:16:00.000Z",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219319"
-    },
-    {
-     "title": "하나은행장 후보에 강성묵…하나금융, 9개 관계사 CEO 인사",
-     "press": "dongponews.net",
-     "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62051"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T10:54:00.000Z",
+   "articles90": 26,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,67 +75,67 @@
    ]
   },
   {
-   "keyword": "부산 아이파크 선제골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 8,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T11:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선제골 맞고도 1대1 무승부… 서울 이랜드·대구, 벼랑 끝 승격 PO 격돌",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T12:19:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/023/0004013075"
-    },
-    {
-     "title": "내년에도 부산 이끄는 조성환 감독 \"물러나는게 책임은 아니다, 반드시...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T12:18:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004471742"
-    },
-    {
-     "title": "'내년에도 K리그2 잔류' 부산 조성환 감독 \"올 상반기 같은 시즌, 내년 ...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-02T12:18:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023109"
-    }
-   ]
-  },
-  {
    "keyword": "서울 박재용 동점골",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 6,
-   "press": 14,
+   "articles90": 20,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[SD 리뷰 in 목동] ‘창단 첫 승격까지 한 걸음 더!’ 서울 이랜드, 부산...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-02T12:07:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/382/0001308156"
+     "title": "부산 꺾고 PO 진출, 세징야 만나는 서울E 김도균 감독 \"비겨도 되는 경기...",
+     "press": "news.monsterzym.com",
+     "publishedAt": "2026-12-02T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/409/0000023110"
     },
     {
-     "title": "'나란히 1-1 무승부' 서울E-대구FC, 천신만고 끝에 PO행...이제 승격까지...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T12:06:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004471739"
+     "title": "프로축구 서울 이랜드, 승격 플레이오프 진출...대구와 격돌",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T12:27:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003569672"
     },
     {
-     "title": "'창단 첫 승격 눈앞' 서울E, 이번에는 정말 웃나[준PO]",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-02T12:02:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944610"
+     "title": "서울 이랜드·대구FC, K리그1 승격 PO 진출…5일 목동 단판 격돌",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291687"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 아이파크 선제골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 8,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘승격 좌절’ 조성환 부산 감독 “죄송하다는 말조차도 죄송…물러나...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T12:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020248"
+    },
+    {
+     "title": "부산 꺾고 PO 진출, 세징야 만나는 서울E 김도균 감독 \"비겨도 되는 경기...",
+     "press": "news.monsterzym.com",
+     "publishedAt": "2026-12-02T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/409/0000023110"
+    },
+    {
+     "title": "[SPO 현장] '승격 실패' 부산 조성환 감독 거취에 입 열었다...\"물러나는...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-02T12:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000642060"
     }
    ]
   },
@@ -144,30 +144,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T10:59:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T11:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘갑질 의혹’ 이해욱 DL 회장 수사 착수",
-     "press": "segye.com",
-     "publishedAt": "2026-12-02T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179986?sid=102"
+     "title": "DL이앤씨 긴급이사회…회장 갑질 논란 등 현안 논의",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477439?sid=101"
     },
     {
-     "title": "경찰, ‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사 착수",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837201?sid=101"
+     "title": "‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사…강서경찰서 배당",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-02T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062508?sid=101"
     },
     {
-     "title": "10년 만에 다시 경찰수사 받는 이해욱 DL그룹 회장...이번에도 '갑질' 혐...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-02T11:38:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207186"
+     "title": "[아주경제 오늘의 뉴스 종합] 이해욱 DL그룹 회장…강서경찰서 수사 착...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202211839680"
+    }
+   ]
+  },
+  {
+   "keyword": "대구 대 화성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T12:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구FC, 승격 향한 '플레이오프' 진출",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T12:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009323654"
+    },
+    {
+     "title": "서울 이랜드·대구FC, K리그1 승격 PO 진출…5일 목동 단판 격돌",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291687"
+    },
+    {
+     "title": "3위 이랜드 vs 4위 대구, K리그2 PO서 격돌…승리하면 승격",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T12:23:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001407657"
     }
    ]
   },
@@ -177,93 +209,29 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 4,
    "press": 7,
-   "firstArticleAt": "2026-12-02T10:52:00.000Z",
+   "firstArticleAt": "2026-12-02T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울중앙지법, 부장판사 회의 소집…‘대법원장 탄핵 반대’ 공동입장...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486676?sid=102"
+    },
+    {
+     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
+    },
     {
      "title": "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-02T12:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000654890?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵' 논란 속 사법연수원 '사법부 독립 수호' 선언문 채택",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419242?sid=102"
-    },
-    {
-     "title": "서울중앙지법, ‘조희대 탄핵 반대’ 첫 판사회의 …전국 법원 확산되나",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766980?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "모레노 감독",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[축구] 모레노, 한국 대표팀 정식 감독 선임… 2027 아시안컵까지 지휘",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T12:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454215"
-    },
-    {
-     "title": "‘임시’ 꼬리표 뗀 모레노, 67년만의 아시안컵 우승 과업 달성하나",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T12:07:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/119/0003162191"
-    },
-    {
-     "title": "'정식 사령탑' 된 모레노…\"큰일 이루겠다\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T11:57:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/055/0001407649"
-    }
-   ]
-  },
-  {
-   "keyword": "이용철 법무부 장관 인사",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T11:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 법무부 장관 \"새 형사 사법 체계 안착시켜 국민 지키는 일 성실...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359967?sid=100"
-    },
-    {
-     "title": "이용철 법무장관 국회 첫인사서 \"새 형사사법체계 안착시킬 것\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361265?sid=100"
-    },
-    {
-     "title": "신임 국무위원 인사하는 이용철 법무부 장관",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323601?sid=100"
     }
    ]
   },
@@ -272,13 +240,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-02T11:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "테이블 주문업체 티오더 해킹 파문…고객 방문 기록까지 노출",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T12:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849462"
+    },
     {
      "title": "'테이블 주문 1위' 티오더 해킹…손님 번호에 식당·방문 시간까지 샜다",
      "press": "newspim.com",
@@ -290,12 +264,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-02T11:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001208982?sid=102"
-    },
-    {
-     "title": "“누가·어디서·언제 먹었는지 털렸다”…티오더 해킹 사고",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888910?sid=102"
     }
    ]
   },
@@ -304,13 +272,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-02T11:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 대전 '강도살인' 피의자 구속영장 신청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441459?sid=102"
+    },
     {
      "title": "선관위 특검, '선거물품 납품 비리' 업체 대표 3명 구속영장 청구",
      "press": "yonhapnewstv.co.kr",
@@ -322,84 +296,14 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-02T11:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000654879?sid=102"
-    },
-    {
-     "title": "보이스피싱 대만국적 40대 피의자 구속영장 불청구·뒤늦은 출국정지에...",
-     "press": "ujeil.com",
-     "publishedAt": "2026-12-02T11:14:00.000Z",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=396309"
-    }
-   ]
-  },
-  {
-   "keyword": "대구 대 화성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T12:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선제골 맞고도 1대1 무승부… 서울 이랜드·대구, 벼랑 끝 승격 PO 격돌",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T12:19:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/023/0004013075"
-    },
-    {
-     "title": "3위 이랜드 vs 4위 대구, K리그1 승격권 두고 PO 격돌",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T12:10:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016477435"
-    },
-    {
-     "title": "'나란히 1-1 무승부' 서울E-대구FC, 천신만고 끝에 PO행...이제 승격까지...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T12:06:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004471739"
-    }
-   ]
-  },
-  {
-   "keyword": "박광현 배",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T11:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박광현, \"나이 드니 갑자기 살 쪄\" 후덕 근황→트로트 가수 변신까지 \"딸...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-02T12:12:00.000Z",
-     "link": "http://www.joynews24.com/view/2033201"
-    },
-    {
-     "title": "박광현 금손이었네‥직접 만든 수납장 공개 “집 리모델링도 아내와 함...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T11:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193503"
-    },
-    {
-     "title": "'꽃미남 청춘스타'의 반전…박광현, 후덕해진 40대 시절 공개(퍼라)[TV캡...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-02T11:50:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110192987025"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1971,
-  "matched": 923,
+  "flagged": 1970,
+  "matched": 922,
   "avgLeadMin": 712,
   "recent": [
    {
