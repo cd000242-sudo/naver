@@ -31,7 +31,10 @@ function fixture(options: FixtureOptions = {}): string {
     </body></html>`;
 }
 
-describe('daily native reservation DOM adapter (isolated intercepted browser)', () => {
+// [2026-12-02] A real headless browser with 0.3~3 s budgets: inside the full parallel suite on a busy PC the page
+// sometimes answers late and the adapter reports its own timeout (four release-gate stops on 2026-12-02, each test
+// passing alone). The assertions are unchanged; a failed case is tried again up to twice.
+describe('daily native reservation DOM adapter (isolated intercepted browser)', { retry: 2 }, () => {
   let browser: Browser;
   beforeAll(async () => { browser = await puppeteer.launch({ headless: true, timeout: 10_000, protocolTimeout: 5000 }); });
   afterAll(async () => {

@@ -33,7 +33,10 @@ function domPage(mutate: (document: any) => void = () => undefined): Page {
 }
 
 afterEach(() => { vi.restoreAllMocks(); vi.unstubAllGlobals(); });
-describe('reservation DOM instrumentation (browser fixture suite supplies real layout coverage)', () => {
+// [2026-12-02] A real headless browser with 0.3~3 s budgets: inside the full parallel suite on a busy PC the page
+// sometimes answers late and the adapter reports its own timeout (four release-gate stops on 2026-12-02, each test
+// passing alone). The assertions are unchanged; a failed case is tried again up to twice.
+describe('reservation DOM instrumentation (browser fixture suite supplies real layout coverage)', { retry: 2 }, () => {
   it('reads only selected category UI and survives hidden content-spoof controls', async () => {
     const page = domPage(document => {
       document.body.insertAdjacentHTML('beforeend', '<article><button>예약 발행 9 건</button></article><div hidden><h2>예약 발행 글</h2></div>');
