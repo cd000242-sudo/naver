@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T10:01:03.818Z",
+ "builtAt": "2026-12-02T10:11:07.572Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,54 +11,55 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "포스코 노사 단체교섭 타결",
+   "keyword": "포스코 노사 단체교섭 조인식",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 50,
-   "recent20": 4,
-   "press": 49,
-   "firstArticleAt": "2026-12-02T08:32:00.000Z",
+   "articles90": 46,
+   "recent20": 2,
+   "press": 44,
+   "firstArticleAt": "2026-12-02T08:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "포스코 노사, 단체교섭 조인식 개최…5개월 만에 마무리",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557809?sid=101"
+     "title": "포스코 노사, 철강위기 극복에 ‘맞손’…단체교섭 조인식 개최",
+     "press": "segye.com",
+     "publishedAt": "2026-12-02T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004179946?sid=101"
+    },
+    {
+     "title": "포스코 노사, 2026년 단체교섭 타결…기본임금 2.6% 인상",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-02T10:02:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261202500571"
     },
     {
      "title": "포스코 노사, 임금 인상 등 단체교섭 마무리",
      "press": "econotelling.com",
      "publishedAt": "2026-12-02T09:50:00.000Z",
      "link": "http://www.econotelling.com/news/articleView.html?idxno=21789"
-    },
-    {
-     "title": "포스코 노사 2026년 단체교섭 마무리, 조인식 개최",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-02T09:44:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=20261202183954482570d99e4c8_23"
     }
    ]
   },
   {
    "keyword": "고경표 음주운전 송치",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 37,
-   "recent20": 5,
-   "press": 35,
-   "firstArticleAt": "2026-12-02T08:36:00.000Z",
+   "articles90": 35,
+   "recent20": 4,
+   "press": 33,
+   "firstArticleAt": "2026-12-02T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘면허취소 수준’으로 음주운전하다 청소차 들이받은 배우 고경표 공소...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-02T09:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235081?sid=102"
+     "title": "고경표, 눈물 사과 9일 만…'만취 사고' 불구속 송치, 치상 혐의는 제외",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T10:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086257"
     },
     {
      "title": "'음주운전' 고경표, 사고 18일 만에 송치⋯치상 혐의는 제외",
@@ -67,42 +68,42 @@
      "link": "https://www.etoday.co.kr/news/view/2656047"
     },
     {
-     "title": "‘음주운전 사고’ 고경표 불구속 송치…치상 혐의 제외",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-02T09:56:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261202185458906038169980b3_1"
+     "title": "‘면허취소 수준’으로 음주운전하다 청소차 들이받은 배우 고경표 공소...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T09:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235081?sid=102"
     }
    ]
   },
   {
-   "keyword": "한양대 논술 부정행위 20대 구속",
+   "keyword": "서울중앙지법 단독판사회의",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 33,
+   "articles90": 27,
    "recent20": 1,
-   "press": 30,
-   "firstArticleAt": "2026-12-02T08:32:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-02T08:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[단독] 한양대 논술 부정행위자 ‘가천대, 성대서도’ 진술했지만…“...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835097?sid=102"
+     "title": "서울중앙지법 단독·부장 판사도 모인다…'조희대 탄핵' 논의",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T09:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654872?sid=102"
     },
     {
-     "title": "[단독] 리트 부정행위 3년 새 4배↑…응시 제한은 ‘제각각’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305617?sid=102"
+     "title": "서울중앙지법 판사들도 움직인다… “재판 독립 흔드는 탄핵 시도 반대...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-02T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062494?sid=100"
     },
     {
-     "title": "한양대 논술 부정행위 수험생 구속…법원 \"범죄 중대\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T09:26:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545763"
+     "title": "서울중앙지법 단독판사회의 7일 열려‥'탄핵 반대' 안건 상정",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539560?sid=102"
     }
    ]
   },
@@ -111,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T08:37:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, '150억 선거물품 납품 의혹' 업체 대표 3명 구속영장",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449854?sid=102"
+    },
+    {
+     "title": "특검, ‘선거용품 입찰 특혜 의혹’ 전 정당과장 등 3명 구속영장 청구",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305621?sid=102"
+    },
     {
      "title": "선관위 특검, 선거물품 업체 대표 3명 구속영장 청구",
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-02T09:58:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230478"
-    },
-    {
-     "title": "선관위 특검, '입찰비리' 선거물품 공급업체 대표 3명 구속영장 청구",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969175?sid=102"
-    },
-    {
-     "title": "선관위 특검, '입찰비리 의혹' 선거용품업자 3명 구속영장",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216373?sid=102"
     }
    ]
   },
@@ -144,10 +145,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T08:32:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,14 +173,46 @@
    ]
   },
   {
+   "keyword": "김정은 중앙당교 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T08:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'트럼프급' 김정은, 중국 권력 심장부서 \"배우고 싶다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T10:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523626?sid=104"
+    },
+    {
+     "title": "시진핑, 김정은에 '트럼프급' 파격 예우... 이후 톈진 방문에 무게",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969179?sid=104"
+    },
+    {
+     "title": "김정은 방중 이틀째, 중난하이서 차담…트럼프·푸틴급 예우(종합2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359820?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "안덕수 국세청장 취임",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T08:32:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-02T08:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,10 +241,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T08:36:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,73 +269,42 @@
    ]
   },
   {
-   "keyword": "전주 유치원 버스 충돌",
+   "keyword": "오세훈 전작권 전환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 4,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T08:43:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T08:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]유치원 버스·SUV 충돌해 원생 19명 등 22명 병원 이송",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-02T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235079?sid=102"
+     "title": "吳 “북핵 고도화… 전작권 전환 신중해야”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888887?sid=102"
     },
     {
-     "title": "중앙선 침범 SUV, 유치원 버스 충돌...22명 중·경상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441417?sid=102"
+     "title": "주한미군 사령관 앞에선 오세훈 \"전작권 전환, 서두르는 것 능사 아냐\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449851?sid=102"
     },
     {
-     "title": "유치원 버스·SUV '충돌' … 어린이 19명 병원 이송",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-02T09:40:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248171"
+     "title": "오세훈 \"전작권 서두르는 것 능사 아냐…동맹 신뢰가 최우선\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980873?sid=100"
     }
    ]
   },
   {
-   "keyword": "김정은 전용열차 베이징 출발",
+   "keyword": "장동혁 대표 발언",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T08:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北김정은 전용열차, 베이징 출발해 톈진 방문 가능성…경계 대폭 강화",
-     "press": "busan.com",
-     "publishedAt": "2026-12-02T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410140?sid=100"
-    },
-    {
-     "title": "김정은 전용열차, 베이징 출발…소식통 \"톈진행 가능성\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-02T09:32:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122589"
-    },
-    {
-     "title": "김정은 오늘 톈진행 유력...지방도시 발전상 둘러볼 듯",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T09:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202182154474"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 장동혁 대표",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -334,10 +336,58 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1949,
-  "matched": 910,
-  "avgLeadMin": 715,
+  "flagged": 1948,
+  "matched": 917,
+  "avgLeadMin": 722,
   "recent": [
+   {
+    "keyword": "우체국 73만명 개인정보 유출",
+    "hitKeyword": "박보검 개인정보 거래 경고",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 2689
+   },
+   {
+    "keyword": "우체국 개인정보 유출",
+    "hitKeyword": "박보검 개인정보 거래 경고",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 2663
+   },
+   {
+    "keyword": "우체국 개인정보 73만 유출",
+    "hitKeyword": "박보검 개인정보 거래 경고",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 2592
+   },
+   {
+    "keyword": "우체국 해킹 개인정보 유출",
+    "hitKeyword": "박보검 개인정보 거래 경고",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 2512
+   },
+   {
+    "keyword": "한화생명 개인정보 유출",
+    "hitKeyword": "박보검 개인정보 거래 경고",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 1585
+   },
+   {
+    "keyword": "20대 논술 부정행위 구속",
+    "hitKeyword": "한양대 논술 부정행위",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 69
+   },
+   {
+    "keyword": "한양대 논술 부정행위 구속",
+    "hitKeyword": "한양대 논술 부정행위",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "한양대 부정행위 20대 구속",
+    "hitKeyword": "한양대 논술 부정행위",
+    "hitAt": "2026-12-02T19:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "mlb 직장폐쇄",
     "hitKeyword": "MLB 직장폐쇄",
@@ -349,54 +399,6 @@
     "hitKeyword": "남경주 선처 탄원 논란",
     "hitAt": "2026-12-02T18:30:00+09:00",
     "leadMin": 29
-   },
-   {
-    "keyword": "한서희, 마약 다큐 출연",
-    "hitKeyword": "한서희 마약 다큐 출연",
-    "hitAt": "2026-12-02T18:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "mlb",
-    "hitKeyword": "MLB 직장폐쇄",
-    "hitAt": "2026-12-02T18:30:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "이민정 딸에겐 가방 3개 선물",
-    "hitKeyword": "이민정 딸 쪽쪽이",
-    "hitAt": "2026-12-02T18:00:00+09:00",
-    "leadMin": 1293
-   },
-   {
-    "keyword": "세종 중학교 흉기 난동",
-    "hitKeyword": "세종 흉기 난동 구속",
-    "hitAt": "2026-12-02T18:00:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "세종 중학교 흉기 난동 구속",
-    "hitKeyword": "세종 흉기 난동 구속",
-    "hitAt": "2026-12-02T18:00:00+09:00",
-    "leadMin": 82
-   },
-   {
-    "keyword": "세종 중학교 구속 사건",
-    "hitKeyword": "세종 흉기 난동 구속",
-    "hitAt": "2026-12-02T18:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "코스피 5거래일 상승",
-    "hitKeyword": "코스피 5일 연속 상승",
-    "hitAt": "2026-12-02T17:30:00+09:00",
-    "leadMin": 10
-   },
-   {
-    "keyword": "크리스 에반스와 헴스워스 유퀴즈 출연",
-    "hitKeyword": "유퀴즈 박정수 출연",
-    "hitAt": "2026-12-02T17:00:00+09:00",
-    "leadMin": 438
    }
   ]
  }
