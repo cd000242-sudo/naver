@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T01:32:43.374Z",
+ "builtAt": "2026-12-02T01:42:47.859Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 9,
-   "press": 59,
-   "firstArticleAt": "2026-12-02T00:04:00.000Z",
+   "articles90": 75,
+   "recent20": 13,
+   "press": 61,
+   "firstArticleAt": "2026-12-02T00:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "11월 물가 2.7%...석 달 연속 2%대 후반",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T01:30:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090285"
+     "title": "한은 \"12월 근원물가 3% 안팎···물가 상승 상당기간 지속\"",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161256"
     },
     {
-     "title": "한국은행 \"12월에도 고물가 지속\"…근원물가 3% 내외 전망",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-02T01:30:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368312"
+     "title": "11월 소비자물가 2.7% 상승했지만…3개월 연속 '둔화세'",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95390"
     },
     {
-     "title": "환율 1500→1300원 떨어졌는데 물가는 여전히 ‘고공행진’, 왜?",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731397?sid=101"
+     "title": "한은 \"12월 근원물가 3% 내외로 오름세 이어갈 것\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005850769?sid=101"
     }
    ]
   },
@@ -49,110 +48,83 @@
     "nate",
     "daum"
    ],
-   "articles90": 79,
-   "recent20": 21,
-   "press": 55,
+   "articles90": 85,
+   "recent20": 16,
+   "press": 57,
    "firstArticleAt": "2026-12-02T00:56:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "여야, 내년도 예산안 825조 원 합의…오늘 오후 6시 본회의 처리",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122354"
+     "title": "여야, 내년도 예산안 합의…정부안보다 4.1조 순증한 825조",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980797?sid=100"
     },
     {
-     "title": "한병도 \"이번 예산안은 수출을 내수로 잇는 다리…국힘 협의에 감사\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447615"
+     "title": "여야, 내년 예산안 4.1조 순증 825조 편성 합의… 미래기금 자체변경 30...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612021038476076b3279dfb36_12"
     },
     {
-     "title": "靑 \"여야 합의로 예산안 처리 전망…마지막까지 최선\"",
+     "title": "한병도 \"여야 합의 예산안, 오늘 본회의서 처리\"",
      "press": "iminju.net",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173454"
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173447"
     }
    ]
   },
   {
-   "keyword": "5차 국가철도망",
+   "keyword": "코스피 5400선 회복",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 45,
-   "recent20": 5,
-   "press": 43,
-   "firstArticleAt": "2026-12-02T00:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "당정, 제5차 국가철도망에 103조6000억원 반영… GTX-D·E·F 추진",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-02T01:30:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=660609"
-    },
-    {
-     "title": "부울경 숙원 ‘동대구~창원~가덕도신공항 고속화철도’ 5차 국가철도망...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-02T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162856?sid=100"
-    },
-    {
-     "title": "당정, 5차 철도망 계획 '103.6조' 확정…\"4차 계획의 2.4배\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905252"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 AI 출시",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 30,
+   "articles90": 35,
    "recent20": 1,
-   "press": 28,
-   "firstArticleAt": "2026-12-02T00:03:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-02T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "과기정통부 \"전국민 AI 서비스 '모두의 AI'로 확정\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-02T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080321?sid=105"
+     "title": "코스피 5400선 회복",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-02T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216084?sid=101"
     },
     {
-     "title": "BMW코리아, \"돌아온 보스\" 5세대 완전변경 X5 출시",
-     "press": "autotimes.co.kr",
-     "publishedAt": "2026-12-02T01:12:00.000Z",
-     "link": "http://autotimes.co.kr/detail.php?number=690220&thread=27"
+     "title": "코스피, 3%대 강세로 5400선 회복...5거래일 연속 상승",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-02T01:06:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628905"
     },
     {
-     "title": "정부·SKT·카카오·KT, 국산 AI 대중화 나선다…'모두의 AI' 15일 동시 출...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T01:12:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568124"
+     "title": "코스피 5,420선 육박…반도체 대형주 질주에 5거래일째 상승",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T01:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849272"
     }
    ]
   },
   {
    "keyword": "당정 5차 철도망 103.6조 확정",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 28,
+   "articles90": 21,
    "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T00:03:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-02T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조…비수도권 60% 반영\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95392"
+    },
     {
      "title": "당정, 5차 철도망 계획 '103.6조' 확정…\"4차 계획의 2.4배\"",
      "press": "newsworks.co.kr",
@@ -164,12 +136,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-02T01:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002731382?sid=100"
-    },
-    {
-     "title": "당정 \"5차 철도망 계획 103.6조원 규모…비수도권에 60%\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932043?sid=100"
     }
    ]
   },
@@ -178,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 20,
    "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T00:05:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-02T00:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -192,7 +158,7 @@
      "link": "https://n.news.naver.com/mnews/article/658/0000162854?sid=102"
     },
     {
-     "title": "‘신도 5만 명 국힘 입당’ 이만희 신천지 총회장, 보석 석방…전자발찌...",
+     "title": "구속정지·외출 반복한 이만희 신천지 총회장, 결국 보석 석방",
      "press": "donga.com",
      "publishedAt": "2026-12-02T01:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003766810?sid=102"
@@ -206,14 +172,46 @@
    ]
   },
   {
-   "keyword": "크리스 헴스워스와 에반스 유퀴즈 출연",
+   "keyword": "출근하는 조희대 대법원장",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T00:06:00.000Z",
+   "articles90": 32,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T00:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대, 범여권 탄핵 추진에 \"당분간 특별히 드릴 말씀 없다\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-02T01:38:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250099.html"
+    },
+    {
+     "title": "조희대, 탄핵 질문에 \"당분간 드릴 말씀 없다\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-02T01:36:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122360"
+    },
+    {
+     "title": "조희대 대법원장, 탄핵 추진에 \"특별히 드릴 말씀 없다\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612959?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "크리스 헴스워스 에반스 유퀴즈 출연",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T00:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -238,111 +236,46 @@
    ]
   },
   {
-   "keyword": "출근하는 조희대 대법원장",
+   "keyword": "현혹",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 30,
-   "recent20": 5,
-   "press": 16,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-02T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미소 보이는 조희대 대법원장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475760?sid=102"
+     "title": "'현혹', 초상화 포스터 공개…\"수지X김선호, 매혹적이다\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-02T01:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132810"
     },
     {
-     "title": "조희대 대법원장 \"당분간 드릴 말씀 없어\" [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358140?sid=102"
+     "title": "'현혹' 김선호, 수지 초상 그리다 홀릴만하네",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-02T01:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021435"
     },
-    {
-     "title": "조희대, 탄핵 질문에 옅은 미소…\"드릴 말씀 없다\" [현장영상]",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-02T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980796?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "현혹",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T00:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "수지, 붉은 입술에 피까지…김선호와 선보일 '현혹' 베일 벗었다, 초상...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-02T01:12:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002085985"
-    },
-    {
-     "title": "디즈니+ ‘현혹’ 수지·김선호 위태로운 만남 예고",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-02T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308002"
-    },
-    {
-     "title": "수지, 붉은 입술·피 묻힌 얼굴…김선호 홀린 ‘현혹’",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-02T00:52:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1141706"
-    }
-   ]
-  },
-  {
-   "keyword": "유준상 사과",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T00:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남경주 선처 탄원 후폭풍…유준상·송승환, 잇따라 사과문 [이슈&톡]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T01:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054745"
-    },
-    {
-     "title": "“남편 의리 최고네” 유준상 ‘남경주 선처’ 탄원에 홍은희까지 ‘비...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T01:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152825"
-    },
-    {
-     "title": "\"다 한통속\" 남경주 감싸기 나섰다가 역풍..송승환·유준상 사과도 뭇매...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-02T01:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491514"
     }
    ]
   },
   {
    "keyword": "이형일 부총리 발언",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 16,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T00:07:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-02T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -371,30 +304,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
+   "articles90": 12,
+   "recent20": 4,
    "press": 9,
-   "firstArticleAt": "2026-12-02T00:03:00.000Z",
+   "firstArticleAt": "2026-12-02T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제5차 철도망계획 발표 관련 당정협의 기념촬영",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T01:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769705"
+    },
+    {
+     "title": "[포토] 당정 '5차 철도망 계획에 103.6조 투입...예산 2.4배 증액'",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-02T01:34:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000742"
+    },
     {
      "title": "철도망계획 발표 관련 당정협의에서 발언하는 김민석 대표",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-02T01:30:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769693"
-    },
-    {
-     "title": "김민석 대표, 철도망계획 발표 관련 당정협의 발언",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769677"
-    },
-    {
-     "title": "5차 국가철도망 계획 103.6조 규모…비수도권 사업 약 60%",
-     "press": "electimes.com",
-     "publishedAt": "2026-12-02T01:10:00.000Z",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=375569"
     }
    ]
   },
@@ -404,7 +337,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-02T00:22:00.000Z",
    "exclusive": false,
@@ -431,14 +364,80 @@
    ]
   },
   {
+   "keyword": "김유정",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오열 김유정 끌어안은 박진영…'과몰입 깬' 진선규, '100일' 비하인드도...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T01:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009321965"
+    },
+    {
+     "title": "김유정, '100일의 거짓말' 종영 후 뜻밖의 목격담 화제",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-02T00:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329809"
+    },
+    {
+     "title": "김유정·박진영 '100일의 거짓말', 티빙 6주 연속 1위…유종의 미",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T00:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786458"
+    }
+   ]
+  },
+  {
+   "keyword": "엔화",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T00:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 경제지표 호조에 금리인상 관측 확산…엔화 환율 160엔대 후반 하락",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-02T01:36:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305278"
+    },
+    {
+     "title": "日 다이와증권 계열사, XRP 담보 엔화 대출 출시…최대 5억엔",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-02T01:34:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719830"
+    },
+    {
+     "title": "엔화, 美 금리인상 전망에 1달러=160엔대 후반 하락 출발",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014358162?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "퇴직",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T00:10:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -463,14 +462,14 @@
    ]
   },
   {
-   "keyword": "지옥에서 온 판사2 김건우",
+   "keyword": "김재영 지옥판사2 하차",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T01:03:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T01:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -493,112 +492,26 @@
      "link": "https://m.entertain.naver.com/article/009/0005772029"
     }
    ]
-  },
-  {
-   "keyword": "김유정",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김유정, '100일의 거짓말' 종영 후 뜻밖의 목격담 화제",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-02T00:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329809"
-    },
-    {
-     "title": "김유정·박진영 '100일의 거짓말', 티빙 6주 연속 1위…유종의 미",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T00:34:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786458"
-    },
-    {
-     "title": "김유정 향한 부성애로 안방 울렸다…김도현 \"순국선열·애국지사께 깊은...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787134"
-    }
-   ]
-  },
-  {
-   "keyword": "조운파 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T00:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'옥경이'·'연안부두' 만든 작사·작곡가 조운파 별세…향년 83세",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009321825?sid=102"
-    },
-    {
-     "title": "40년간 800편 작사·작곡…'빈 잔'·'옥경이' 가사 쓴 조운파 별세, 향년...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787136"
-    },
-    {
-     "title": "'칠갑산'·'옥경이' 가사 쓴 조운파 별세..향년 83세",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T00:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003161841"
-    }
-   ]
-  },
-  {
-   "keyword": "엔화",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T00:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔화 가치 19년 만에 최저 수준…100엔당 820원대",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357937?sid=101"
-    },
-    {
-     "title": "원화 대비 엔화 가치 19년 만에 최저 수준",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357941?sid=101"
-    },
-    {
-     "title": "미·일 금리 격차 장기화 우려에 엔화 약세",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014357939?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1937,
-  "matched": 897,
-  "avgLeadMin": 737,
+  "flagged": 1934,
+  "matched": 896,
+  "avgLeadMin": 738,
   "recent": [
+   {
+    "keyword": "승리 아내 응급실행",
+    "hitKeyword": "승리 아내 응급실행",
+    "hitAt": "2026-12-02T10:30:00+09:00",
+    "leadMin": 118
+   },
+   {
+    "keyword": "승리 아내 공항 취재 응급실행",
+    "hitKeyword": "승리 아내 응급실행",
+    "hitAt": "2026-12-02T10:30:00+09:00",
+    "leadMin": 78
+   },
    {
     "keyword": "정영란 9급 시험 발언",
     "hitKeyword": "김선태 9급 발언 반발",
@@ -646,18 +559,6 @@
     "hitKeyword": "강균성 유하진 혼전순결",
     "hitAt": "2026-12-02T10:00:00+09:00",
     "leadMin": 551
-   },
-   {
-    "keyword": "강균성 유하진 혼전순결 로맨틱",
-    "hitKeyword": "강균성 유하진 혼전순결",
-    "hitAt": "2026-12-02T10:00:00+09:00",
-    "leadMin": 199
-   },
-   {
-    "keyword": "강균성 유하진 결혼식",
-    "hitKeyword": "강균성 유하진 혼전순결",
-    "hitAt": "2026-12-02T10:00:00+09:00",
-    "leadMin": 159
    }
   ]
  }
