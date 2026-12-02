@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:12:02.810Z",
+ "builtAt": "2026-12-02T00:22:14.979Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "11월 물가 2.7% 상승",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 77,
-   "recent20": 6,
-   "press": 53,
-   "firstArticleAt": "2026-12-01T22:54:00.000Z",
+   "articles90": 83,
+   "recent20": 16,
+   "press": 60,
+   "firstArticleAt": "2026-12-01T23:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "물가 상승률 둔화 속 근원물가는↑ 물가 안정 착시",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-02T00:10:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255096"
+     "title": "11월 소비자물가 2.7%로 석 달째 둔화…근원물가는 2.9%로 올라",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-02T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080287?sid=101"
     },
     {
-     "title": "[종합] 11월 소비자물가 2.7% 상승…석 달째 둔화에도 근원물가 2.9%↑",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T00:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202085735013"
+     "title": "11월 물가 2.7%, 석달째 둔화…농산물값 내렸지만 근원물가는 상승",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731324?sid=101"
     },
     {
-     "title": "11월 소비자물가 2.7% 상승… 3개월 연속 2%대",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453946"
+     "title": "한은 “12월 물가 2%대 중후반 수준 지속…근원물가는 3% 내외”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305220?sid=101"
     }
    ]
   },
@@ -48,62 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 18,
-   "press": 36,
-   "firstArticleAt": "2026-12-01T22:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국산 전기차 살리기 나선 정부... 국내 생산엔 세액공제, 소비자엔 배터...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-02T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538010?sid=101"
-    },
-    {
-     "title": "전기차·주거·바이오에 3각 지원…정부, 산업 체질 바꾼다",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395254?sid=101"
-    },
-    {
-     "title": "전기차 핵심부품도 세액공제…배터리 리스제로 가격 40% 낮춰",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062310?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "5차 철도망 계획 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 36,
+   "articles90": 50,
    "recent20": 17,
-   "press": 31,
-   "firstArticleAt": "2026-12-01T23:14:00.000Z",
+   "press": 39,
+   "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5차 국가철도망 103조6000억원 규모…비수도권에 60% 반영",
-     "press": "kado.net",
-     "publishedAt": "2026-12-02T00:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214636?sid=100"
+     "title": "국내 車 생산 절반 전기차로…車·배터리·철강 반색",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731325?sid=101"
     },
     {
-     "title": "당정, 5차 국가철도망에 103.6조원 반영…GTX-D·E·F 포함",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-02T00:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025920"
+     "title": "이형일 \"전기차 전환의 골든타임…자율주행 상용화 기반 구축\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005612870?sid=101"
     },
     {
-     "title": "당정 \"5차 철도망 계획 103.6조원 규모로…비수도권 60% 반영\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016475412?sid=100"
+     "title": "中 저가 전기차 공세에 맞불…정부, 국산차 생산공제·배터리 리스 추진",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705224?sid=101"
     }
    ]
   },
@@ -113,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 25,
-   "recent20": 10,
+   "recent20": 5,
    "press": 25,
    "firstArticleAt": "2026-12-01T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "반도체·이차전지부터 설탕·커피까지…내년 88개 품목 할당관세",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305221?sid=101"
+    },
     {
      "title": "전기차·주거·바이오에 3각 지원…정부, 산업 체질 바꾼다",
      "press": "joseilbo.com",
@@ -130,77 +104,134 @@
      "press": "taxtimes.co.kr",
      "publishedAt": "2026-12-02T00:08:00.000Z",
      "link": "https://www.taxtimes.co.kr/news/article.html?no=278055"
-    },
-    {
-     "title": "반도체·먹거리 등 88개 품목에 할당관세…내년 9278억 지원",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688441?sid=101"
     }
    ]
   },
   {
-   "keyword": "공고한 전략적 관계",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-01T22:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은·시진핑, 6개월 만에 회담… \"북중관계 발전, 제1전략사업\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453930"
-    },
-    {
-     "title": "김정은 \"북중, 가장 특수하고 공고한 전략적 관계\"…양국 밀착 과시",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-01T23:32:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102436"
-    },
-    {
-     "title": "北김정은 시진핑 만나 \"북중관계 발전, 대외정책 제1과업\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-01T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850587?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "철도망계획 발표 관련",
+   "keyword": "철도망계획 발표 당정협의",
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 6,
+   "articles90": 39,
+   "recent20": 8,
    "press": 11,
    "firstArticleAt": "2026-12-01T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "당정협의 발언하는 홍지선 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T00:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000222"
+    },
+    {
+     "title": "당정협의 참석하는 김민석 대표와 홍지선 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000211"
+    },
+    {
      "title": "제5차 철도망계획 발표 관련 당정협의",
      "press": "newspim.com",
      "publishedAt": "2026-12-02T00:04:00.000Z",
      "link": "https://www.newspim.com/news/view/20261202000212"
+    }
+   ]
+  },
+  {
+   "keyword": "공고한 전략적 관계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-01T22:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 \"북중관계 발전은 최우선 과업\"…시진핑 \"北에 대한 확고한 지지...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-02T00:18:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173441"
     },
     {
-     "title": "김민석 대표, 제5차 철도망계획 발표 관련 당정협의 발언",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000216"
+     "title": "北 \"북중정상, 전략적 소통 강화...주권·안보 공동 수호에 뜻 모아\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T00:14:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568057"
     },
     {
-     "title": "'제5차 철도망계획 발표 관련 당정협의'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T00:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202000217"
+     "title": "[뉴스초점] 최고 예우 속 김정은 방중…\"특수·공고한 관계“",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932013?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 환영 진행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T22:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도착 당일 환영식·회담·만찬까지 후다닥, 김정은 오늘은 어디로",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418717?sid=104"
+    },
+    {
+     "title": "김정은-시진핑 ‘밀월강화’…비핵화 언급없이 “서로의 체제 확고히 보...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731318?sid=100"
+    },
+    {
+     "title": "[뉴스초점] 최고 예우 속 김정은 방중…\"특수·공고한 관계“",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932013?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "퇴직",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T22:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 퇴직연금에 비트코인 담기나…401(k) 적립 구조 주목",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-02T00:10:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719844"
+    },
+    {
+     "title": "토스뱅크, 500조 퇴직연금 시장 공략…정기예금 최고 연 3.75% 제공",
+     "press": "public25.com",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59453"
+    },
+    {
+     "title": "美 가족 돌봄 직장인 15% 퇴직… “내 노후는 뒷전”",
+     "press": "bravo.etoday.co.kr",
+     "publishedAt": "2026-12-01T23:44:00.000Z",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20642"
     }
    ]
   },
@@ -212,10 +243,16 @@
    "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-01T22:49:00.000Z",
+   "firstArticleAt": "2026-12-01T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "가요계 안타까운 비보...'옥경이'·'칠갑산' 작사가 조운파, 향년 83세 '...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-02T00:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495114"
+    },
     {
      "title": "'칠갑산'·'빈 잔' 작사가 조운파 별세…향년 83세",
      "press": "news.tf.co.kr",
@@ -227,28 +264,27 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-01T23:26:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96351"
-    },
-    {
-     "title": "‘옥경이’ ‘칠갑산’ 작사가 조운파 별세..향년 83세",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-01T23:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471448"
     }
    ]
   },
   {
    "keyword": "dfb-포칼",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 7,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:52:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민재 빠진 뮌헨, 헤르타 베를린 6-1 완파…포칼 8강 진출",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T00:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014357722"
+    },
     {
      "title": "'김민재 결장' 뮌헨, 헤르타 베를린 6-1 완파…포칼 8강 진출",
      "press": "jnilbo.com",
@@ -260,44 +296,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T00:00:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
-    },
-    {
-     "title": "김민재 빠진 뮌헨, 베를린에 6-1 대승→포칼 8강 진출…파블로비치 해트...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T23:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003544573"
-    }
-   ]
-  },
-  {
-   "keyword": "승리 아내 공항 취재 응급실행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공항서 얼굴 가렸던 승리 '만삭 아내'…그날 밤 자궁수축에 응급실행",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-01T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654706?sid=102"
-    },
-    {
-     "title": "승리 만삭 아내, 신상노출에 응급실行 \"스트레스 '자궁수축'\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014357634"
-    },
-    {
-     "title": "승리 만삭 아내, '신상 노출' 공항 취재에 응급실行…\"스트레스로 자궁...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-01T23:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000641868"
     }
    ]
   },
@@ -306,10 +304,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-01T22:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-01T22:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,46 +332,14 @@
    ]
   },
   {
-   "keyword": "김민재 결장 뮌헨 8강행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'김민재 결장' 뮌헨, 베를린에 6-1 대승…포칼 8강행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
-    },
-    {
-     "title": "이영준, 시즌 2호 도움…뮌헨 김민재는 꿀맛 휴식",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T23:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/422/0000932007"
-    },
-    {
-     "title": "김민재 결장 뮌헨, 헤르타 꺾고 포칼컵 8강행",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:31:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014357590"
-    }
-   ]
-  },
-  {
    "keyword": "이광수♥이선빈 배드민턴 데이트",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T22:51:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-01T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -398,39 +364,7 @@
    ]
   },
   {
-   "keyword": "운세",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2026년 12월 2일 띠별 운세",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-01T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492123?sid=103"
-    },
-    {
-     "title": "2026년 12월 2일 오늘의 운세 및 띠별 운세",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-01T23:30:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=730407"
-    },
-    {
-     "title": "2026년 12월 02일, 오늘의 띠별 운세 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-01T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250232"
-    }
-   ]
-  },
-  {
-   "keyword": "김재영 배우",
+   "keyword": "지옥판사2 김재영 하차",
    "sources": [
     "daum"
    ],
@@ -496,9 +430,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1924,
-  "matched": 889,
-  "avgLeadMin": 725,
+  "flagged": 1925,
+  "matched": 888,
+  "avgLeadMin": 726,
   "recent": [
    {
     "keyword": "김민석 대표, 반도체 기업 방문",
