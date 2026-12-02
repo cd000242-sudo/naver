@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T08:50:38.765Z",
+ "builtAt": "2026-12-02T09:00:42.086Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,64 +8,32 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "20대 논술 부정행위 구속",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 50,
-   "recent20": 14,
-   "press": 42,
-   "firstArticleAt": "2026-12-02T07:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한양대 논술 부정행위자 구속…성균관대·가천대서도 시도",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-02T08:48:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327235/?sc=Naver"
-    },
-    {
-     "title": "한양대 카메라 커닝 처음이 아니었다…약대 시험서도 부정행위 20대 구...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731724?sid=102"
-    },
-    {
-     "title": "'한양대 등 부정행위' 20대 수험생 구속영장 발부",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441382?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "안덕수 국세청장 취임",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 6,
-   "press": 42,
-   "firstArticleAt": "2026-12-02T07:21:00.000Z",
+   "articles90": 53,
+   "recent20": 5,
+   "press": 34,
+   "firstArticleAt": "2026-12-02T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "안덕수 28대 국세청장 취임…조세정의·공정한 국세청·납세 편의 강조",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T08:48:00.000Z",
-     "link": "https://www.viva100.com/article/20261202501489"
-    },
     {
      "title": "안덕수 신임 국세청장 \"자본시장·부동산 탈세에 엄정하게 대응\"",
      "press": "news1.kr",
      "publishedAt": "2026-12-02T08:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323372?sid=101"
+    },
+    {
+     "title": "안덕수 28대 국세청장 취임…조세정의·공정한 국세청·납세 편의 강조",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T08:48:00.000Z",
+     "link": "https://www.viva100.com/article/20261202501489"
     },
     {
      "title": "안덕수 국세청장 취임…\"자본시장·부동산 탈세 엄정 대응\"",
@@ -76,34 +44,35 @@
    ]
   },
   {
-   "keyword": "5차 국가철도망",
+   "keyword": "유준상 남경주 탄원 철회",
    "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 42,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-02T07:22:00.000Z",
-   "exclusive": false,
+   "articles90": 37,
+   "recent20": 13,
+   "press": 32,
+   "firstArticleAt": "2026-12-02T08:11:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "103조 원으로 커진 국가철도망…경기도 건의 40개 사업 추진 청신호",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922241"
+     "title": "유준상, ‘제자 성폭행 혐의’ 남경주 탄원 철회하고 재차 사과",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208964?sid=102"
     },
     {
-     "title": "103조 규모 5차 국가철도망 계획, 충청권 철도지도 바뀌나",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=817972"
+     "title": "유준상, 남경주 탄원서 철회…\"친분에 치우쳐 경솔했다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014359774"
     },
     {
-     "title": "CTX 서대전역 연장·충청내륙철도, 5차 국가철도망 계획 포함",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-02T08:44:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454597"
+     "title": "유준상 \"남경주 사건 실체 몰랐다, 죄송\"…탄원서 철회 선언 [종합]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-02T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054847"
     }
    ]
   },
@@ -112,13 +81,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 29,
-   "firstArticleAt": "2026-12-02T07:21:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-02T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전주서 승용차·유치원 버스 충돌⋯유치원생 등 22명 중경상",
+     "press": "domin.co.kr",
+     "publishedAt": "2026-12-02T08:50:00.000Z",
+     "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577704"
+    },
     {
      "title": "유치원생 19명 전원 부상, 1명은 중상…전주서 유치원 버스·SUV 충돌, 중...",
      "press": "imaeil.com",
@@ -130,44 +105,6 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-02T08:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000523610?sid=102"
-    },
-    {
-     "title": "전주서 유치원 통학차량 충돌 사고…원생 19명 병원 이송",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T08:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849443"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성화재 고객 전화번호 유출",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T07:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성화재, 상담 위탁업체 해킹으로 고객 휴대전화번호 18건 유출",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-02T08:31:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103012"
-    },
-    {
-     "title": "삼성화재, 고객 휴대전화번호 18건 유출…위탁업체 해킹 여파",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-12-02T08:26:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51782"
-    },
-    {
-     "title": "삼성화재 위탁업체서 고객정보 유출…보험업계 해킹 피해 잇따라",
-     "press": "lcnews.co.kr",
-     "publishedAt": "2026-12-02T08:22:00.000Z",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212452"
     }
    ]
   },
@@ -176,30 +113,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 18,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T07:24:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-02T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323377?sid=100"
+    },
+    {
+     "title": "한동훈, 제명 불복 소송 제기",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-02T08:52:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93972"
+    },
     {
      "title": "한동훈 의원, 국민의힘 제명 징계 효력정지 가처분·징계 무효 소송 제...",
      "press": "ngonews.kr",
      "publishedAt": "2026-12-02T08:40:00.000Z",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=244951"
-    },
-    {
-     "title": "한동훈, 국힘 제명 10개월 만에 법적대응…가처분·무효확인소송 제기",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772424?sid=100"
-    },
-    {
-     "title": "한동훈 ‘국힘, 제명 징계’…무효 소송·가처분 신청",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-02T08:22:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922235"
     }
    ]
   },
@@ -208,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T07:23:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,23 +173,17 @@
    ]
   },
   {
-   "keyword": "박상용 검사 10일 징계위 출석",
+   "keyword": "박상용 징계위 10일 개최",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T07:22:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "법무부, 박상용 검사에 10일 검사징계위 출석 통보",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441376?sid=102"
-    },
     {
      "title": "8개월간 직무 막더니 \"출석 여부 OX로 답하라\" … 법무부, 박상용 징계위...",
      "press": "newdaily.co.kr",
@@ -264,6 +195,77 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-02T08:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003569626?sid=102"
+    },
+    {
+     "title": "법무부, 10일 박상용 검사 징계위 열어…\"촉박하고 부적절…출석할 것\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980863?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "스토킹",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "숭실대 강의실에서 스토킹하던 여학생 폭행...경찰, 잠정조치 신청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441384?sid=102"
+    },
+    {
+     "title": "조국혁신당 \"스토킹 범죄 사전 예방 촉구\"",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-02T08:46:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514701"
+    },
+    {
+     "title": "세종여성연대 \"스토킹 피해자 보호체계 전면 점검해야\"",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-02T08:36:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261202010000947"
+    }
+   ]
+  },
+  {
+   "keyword": "김건희 매관매직 생중계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김건희 '매관매직' 상고심 3일 생중계...불출석 전망",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-02T08:08:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230660"
+    },
+    {
+     "title": "목걸이·금거북이…김건희 ‘매관매직’ 내일 대법원 최종 판단",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305571?sid=102"
+    },
+    {
+     "title": "대법, 김건희 ‘매관매직’ 상고심 3일 선고…생중계 결정",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208953?sid=102"
     }
    ]
   },
@@ -273,10 +275,10 @@
     "google",
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T07:22:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,13 +305,12 @@
   {
    "keyword": "조작기소 특검 규탄",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T07:24:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-02T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,80 +335,15 @@
    ]
   },
   {
-   "keyword": "김건희 매관매직 생중계",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T07:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김건희 '매관매직' 상고심 3일 생중계...불출석 전망",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-02T08:08:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230660"
-    },
-    {
-     "title": "목걸이·금거북이…김건희 ‘매관매직’ 내일 대법원 최종 판단",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305571?sid=102"
-    },
-    {
-     "title": "대법, 김건희 ‘매관매직’ 상고심 3일 선고…생중계 결정",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T08:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208953?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "스토킹",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T07:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국혁신당 \"스토킹 범죄 사전 예방 촉구\"",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-02T08:46:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514701"
-    },
-    {
-     "title": "세종여성연대 \"스토킹 피해자 보호체계 전면 점검해야\"",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-02T08:36:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261202010000947"
-    },
-    {
-     "title": "전교조 제주 \"스토킹 피해자 보호·학교 안전망 강화해야\"",
-     "press": "jejusori.net",
-     "publishedAt": "2026-12-02T08:24:00.000Z",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=508900"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 16,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T07:25:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-02T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -432,34 +368,34 @@
    ]
   },
   {
-   "keyword": "있지, 日 5주년 베스트 앨범 발매",
+   "keyword": "한서희, 마약 다큐 출연",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-02T07:28:00.000Z",
+   "firstArticleAt": "2026-12-02T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "ITZY, 22일 日 데뷔 5주년 기념 디지털 베스트 앨범 ‘ALL IN’ 발매",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T08:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152916"
+     "title": "한서희, 넷플릭스 마약 다큐 출연 “필로폰 투약 가장 후회”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-02T08:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020285"
     },
     {
-     "title": "있지, 22일 日 데뷔 5주년 기념 베스트 앨범 발매…발자취 담는다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T08:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323316"
+     "title": "'탑과 대마초' 한서희, 넷플 마약 다큐 출연 \"필로폰 제일 후회\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T08:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005449783"
     },
     {
-     "title": "있지, 日 베스트 앨범 발매⋯5년 음악 여정 담았다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T07:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655989"
+     "title": "한서희, 넷플릭스 마약 다큐 등장…\"필로폰 투약 제일 후회해\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T07:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086133"
     }
    ]
   },
@@ -498,7 +434,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1952,
+  "flagged": 1955,
   "matched": 907,
   "avgLeadMin": 720,
   "recent": [
