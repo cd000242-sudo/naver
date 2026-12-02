@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T03:56:00.743Z",
+ "builtAt": "2026-12-02T04:06:06.181Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,244 +8,145 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "축구 감독",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 52,
-   "recent20": 11,
-   "press": 44,
-   "firstArticleAt": "2026-12-02T02:28:00.000Z",
+   "recent20": 8,
+   "press": 45,
+   "firstArticleAt": "2026-12-02T02:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "모레노, 한국 축구대표팀 정식 사령탑…2027 아시안컵까지 지휘",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T03:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/277/0005850874"
+     "title": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지 지휘",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-02T04:03:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088996"
     },
     {
-     "title": "임시 감독 모레노, 내년 아시안컵까지 축구대표팀 감독으로 선임",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T03:52:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/023/0004012995"
+     "title": "모레노, 2027 아시안컵까지 맡는다…축구대표팀 정식 사령탑 선임",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T04:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/422/0000932095"
     },
     {
-     "title": "한일전은 0-3 끝났지만...\"韓 축구 정말 감사하다\" 日 감독 인사→\"아시...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T03:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005647905"
+     "title": "'임시' 딱지 뗐다…'정식' 모레노 감독, 아시안컵까지 한국 축구 지휘(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T04:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014358651"
     }
    ]
   },
   {
-   "keyword": "워런 버핏 별세",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 61,
-   "recent20": 6,
-   "press": 44,
-   "firstArticleAt": "2026-12-02T02:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"절대 돈 잃지 말라\"던 버핏…지금 주식시장에 남긴 말은",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043558?sid=104"
-    },
-    {
-     "title": "'오마하의 현인' 워런 버핏 별세···향년 96",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93945"
-    },
-    {
-     "title": "'검소한 억만장자' 버핏…\"집 여섯채 있다고 더 행복하진 않아\" [워런 버...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005360933?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "여야 예산안 합의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T02:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "靑, 내년도 예산안 합의에 \"작년에 이어 법정기일 준수… 마지막까지 최...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261202500164"
-    },
-    {
-     "title": "미래기금 신설하되 '통제권 강화'…여야 절충점 찾은 예산안",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476226?sid=100"
-    },
-    {
-     "title": "예산안 전격 합의…2년 연속 법정 시한 준수",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-02T03:28:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514712"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 추진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 32,
-   "recent20": 0,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T02:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울중앙지법 부장판사회의 소집…‘대법원장 탄핵 반대’ 논의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305404?sid=102"
-    },
-    {
-     "title": "중앙지법 판사들 ‘삼권분립 붕괴’ 위기감… 與에 ‘탄핵 멈춰라’ 경...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837112?sid=102"
-    },
-    {
-     "title": "曺탄핵 반대성명 확산… “與 사법부 무력화 목적 의구심”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837111?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 이재명 대통령",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 25,
-   "recent20": 0,
-   "press": 23,
-   "firstArticleAt": "2026-12-02T02:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"재외공관, 문턱 낮춰 '주민센터'같은 역할 해야\" 당부",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395291?sid=100"
-    },
-    {
-     "title": "李대통령 “재외공관, 한국 문화·기업 활동의 전초기지 돼야”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-02T03:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73877"
-    },
-    {
-     "title": "李대통령 \"재외공관을 문화·기업활동의 전초기지로 만들어야\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476198?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "재외공관 업무보고",
+   "keyword": "이재명 대통령",
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T02:27:00.000Z",
+   "articles90": 42,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-02T02:41:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "李 \"재외공관 경제·문화 전초기지\"…해외 공관 통합·ODA 구조조정 주문",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850872?sid=100"
+     "title": "이 대통령 “재외공관, 문화·기업 활동 전초기지”",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/610889?ref=naver"
     },
     {
-     "title": "李대통령 “재외공관을 문화·기업활동 전초기지로 만들어야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569521?sid=100"
+     "title": "이 대통령 “TK신공항, 실현 가능한 대안 찾겠다”",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-02T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/610894?ref=naver"
     },
     {
-     "title": "이 대통령 \"재외공관, 문턱 낮춰 '주민센터'같은 역할 해야\" 당부",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395291?sid=100"
+     "title": "버핏의 재정개혁…李대통령은 불가능한 이유",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004012998?sid=101"
     }
    ]
   },
   {
-   "keyword": "정년연장특위 노사 합의 불발",
+   "keyword": "한지 유네스코 등재",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T02:30:00.000Z",
+   "articles90": 38,
+   "recent20": 22,
+   "press": 24,
+   "firstArticleAt": "2026-12-02T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "만 65세 정년연장 노사 합의 끝내 불발..與, 자체 중재안 3일 발의키로",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613043?sid=100"
+     "title": "'백 번의 손길' 한지, 세계가 인정했다… 한국 24번째 인류무형문화유산",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454052"
     },
     {
-     "title": "'65세 정년연장' 노사합의 불발...\"노인빈곤\" vs \"경영부담\" 입장차 팽팽",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395292?sid=100"
+     "title": "[한지, 유네스코 등재] 민간 추진단 5년 집념으로 일군 쾌거",
+     "press": "dongponews.net",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62032"
     },
     {
-     "title": "與정년연장특위 노사합의 불발…3일 특위 중재안 발의",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447664"
+     "title": "[한지 세계유산 되다] ⑦ '천년을 잇는 손길' 이도희 한지장 이수자",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476243?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "광주 군공항 이전 합의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T02:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무안군-전남광주통합특별시, 군 공항 이전부지 조속 선정 전격 합의",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T04:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769897"
+    },
+    {
+     "title": "20년 묵은 광주 군공항 이전 갈등 '돌파구'…전남광주, 무안과 3대 조건...",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-02T04:02:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889209"
+    },
+    {
+     "title": "전남광주통합특별시, 무안군과 3대 선결조건 합의…군공항 이전 돌파구...",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-02T04:00:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219268"
     }
    ]
   },
   {
    "keyword": "정년연장 특위 소병훈",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T02:30:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -274,10 +175,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 16,
-   "recent20": 7,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T02:34:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T03:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -302,7 +203,71 @@
    ]
   },
   {
-   "keyword": "하츠투하츠 유튜브 1위!",
+   "keyword": "수능 AI 부정행위 응시제한 10년",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T02:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수능 'AI 부정행위' 10년 응시제한 법안 교육위 통과",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T03:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539462?sid=100"
+    },
+    {
+     "title": "AI 활용 수능 부정행위 철퇴…최장 10년간 시험 못 본다.",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T03:34:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849288"
+    },
+    {
+     "title": "수능 중대 부정행위 응시 제한 1년→10년...국회 교육위 통과",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-02T03:34:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73878"
+    }
+   ]
+  },
+  {
+   "keyword": "이태현 KBS 사장 고발",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T02:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'위장전입·조세포탈·업무방해' 이태현 KBS사장 후보자 고발 밝히는 국...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322384?sid=100"
+    },
+    {
+     "title": "과방위 국민의힘 위원 일동 '이태현 KBS사장 후보자 경찰 고발'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322381?sid=100"
+    },
+    {
+     "title": "국힘 과방위원 일동, 이태현 KBS사장 후보자 경찰 고발",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322383?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "하츠투하츠 유튜브 1위",
    "sources": [
     "nate"
    ],
@@ -336,7 +301,6 @@
   {
    "keyword": "김혜윤",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -369,13 +333,12 @@
   {
    "keyword": "윤석열",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T02:28:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -396,70 +359,6 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-02T02:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980811?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "MLB 5년 만에 직장폐쇄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T02:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "MLB 직장 폐쇄 현실로…구자욱·원태인 협상 속도 붙을까",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T03:44:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/144/0001152852"
-    },
-    {
-     "title": "MLB 직장폐쇄 초읽기…샐러리캡 갈등에 내년 시즌도 불투명",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T03:13:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/018/0006418898"
-    },
-    {
-     "title": "MLB, 5년 만에 직장폐쇄…노사 합의 불발(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T02:44:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/003/0014358521"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 청문회 11일 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T02:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호·강유정 장관 후보자 인사청문회 10·11일 각각 개최",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407487?sid=100"
-    },
-    {
-     "title": "문체위, 강유정 문체부 장관 후보자 인사청문회 11일 개최",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705289?sid=100"
-    },
-    {
-     "title": "행안 한준호·문체 강유정 인사청문회 10·11일 각각 개최",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932069?sid=100"
     }
    ]
   },
@@ -498,10 +397,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1950,
-  "matched": 898,
-  "avgLeadMin": 739,
+  "flagged": 1952,
+  "matched": 901,
+  "avgLeadMin": 738,
   "recent": [
+   {
+    "keyword": "탬파베이 라스무센과 연장 계약",
+    "hitKeyword": "밀러 샌디에이고 연장 계약",
+    "hitAt": "2026-12-02T13:00:00+09:00",
+    "leadMin": 1659
+   },
+   {
+    "keyword": "미공개 M&A 정보 부당이득",
+    "hitKeyword": "상장사 임원 부당이득",
+    "hitAt": "2026-12-02T13:00:00+09:00",
+    "leadMin": 85
+   },
+   {
+    "keyword": "워런 버핏 별세",
+    "hitKeyword": "워런 버핏 별세 추모",
+    "hitAt": "2026-12-02T13:00:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "MLB 5년 만에 직장폐쇄",
+    "hitKeyword": "MLB 직장폐쇄 선언",
+    "hitAt": "2026-12-02T13:00:00+09:00",
+    "leadMin": 14
+   },
    {
     "keyword": "클라라 허리 부상",
     "hitKeyword": "클라라 상하이 집 공개",
@@ -537,30 +460,6 @@
     "hitKeyword": "세종 교직원 살해 구속심사",
     "hitAt": "2026-12-02T12:00:00+09:00",
     "leadMin": 5629
-   },
-   {
-    "keyword": "전광훈 구속심사",
-    "hitKeyword": "세종 교직원 살해 구속심사",
-    "hitAt": "2026-12-02T12:00:00+09:00",
-    "leadMin": 1114
-   },
-   {
-    "keyword": "젠슨 황 복귀와 불륜 의혹",
-    "hitKeyword": "젠슨 황 의혹",
-    "hitAt": "2026-12-02T11:30:00+09:00",
-    "leadMin": 5940
-   },
-   {
-    "keyword": "젠슨 황 스파이 의혹 해명",
-    "hitKeyword": "젠슨 황 의혹",
-    "hitAt": "2026-12-02T11:30:00+09:00",
-    "leadMin": 269
-   },
-   {
-    "keyword": "공공매입임대 추진",
-    "hitKeyword": "공공 매입임대 추진",
-    "hitAt": "2026-12-02T11:30:00+09:00",
-    "leadMin": 108
    }
   ]
  }
