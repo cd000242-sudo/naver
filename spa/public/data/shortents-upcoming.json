@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T14:02:34.560Z",
+ "builtAt": "2026-12-02T14:12:38.945Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,62 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 68,
-   "recent20": 12,
-   "press": 36,
-   "firstArticleAt": "2026-12-02T12:47:00.000Z",
+   "articles90": 67,
+   "recent20": 7,
+   "press": 38,
+   "firstArticleAt": "2026-12-02T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "가사소송법 개정안 국회 통과…미성년자 권리·양육비 규정 강화",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T14:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477480?sid=100"
+    },
+    {
+     "title": "‘미래대응기금 설치법’ 등 예산부수법안 23건 국회 본회의 통과",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T14:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001208991?sid=100"
+    },
     {
      "title": "'반도체 초과 세수 활용' 미래대응기금 설치법, 국회 본회의 통과",
      "press": "hansbiz.co.kr",
      "publishedAt": "2026-12-02T13:58:00.000Z",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889774"
-    },
-    {
-     "title": "‘첨단산업 생산세액공제법’ 국회 통과…임대형 AI데이터센터도 세제...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419262?sid=105"
-    },
-    {
-     "title": "가상자산 과세 2년 유예 소득세법 본회의 통과…2029년으로 시행 연기",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-02T13:54:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632755"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 이랜드 승격",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T12:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'승격 눈앞·MVP 후보' 에울레르 야망…\"올해는 받아도 되지 않을까\"[K리...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-02T13:58:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944614"
-    },
-    {
-     "title": "[K리그2 준PO 기자회견] 창단 첫 승격까지 한 경기! 서울 이랜드 김도균...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-02T13:51:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227546"
-    },
-    {
-     "title": "[SD 목동 인터뷰] ‘승격까지 한 걸음’ 김도균 서울 이랜드 감독, “팬...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-02T13:32:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/382/0001308158"
     }
    ]
   },
@@ -80,30 +48,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 17,
+   "articles90": 27,
+   "recent20": 4,
+   "press": 19,
    "firstArticleAt": "2026-12-02T12:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "베스티, 5년 활동 정산금 0원·빚만 1억…해령 \"이력서에 '고졸' 밖에 못...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-02T14:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054898"
+    },
+    {
+     "title": "\"1억 빚·고졸 이력서\"…베스티, 5년 활동 끝에 남은 것 [유퀴즈]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-02T14:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004129995"
+    },
+    {
      "title": "베스티, 해체 당시 마이너스 1억 빚",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-02T14:00:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291738"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 이랜드 승격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T12:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'창단 첫 승격 보인다' 서울 E, 대구전서 꿈 이룰까...김도균 감독 \"토요...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T14:05:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005648285"
     },
     {
-     "title": "'인당 1억 빚' 베스티, 13년만 역주행했는데…\"카레집 알바 계속\" ('유퀴...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-02T13:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787263"
+     "title": "MVP 후보의 품격! 에울레르 '택배 크로스'로 어시스트 적립...서울 이랜...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-02T14:03:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004129994"
     },
     {
-     "title": "'유퀴즈' 최산 닮은 베스티 다혜 남친 깜짝 등장...\"'환승연애'서 커플....",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-02T13:32:00.000Z",
-     "link": "http://www.joynews24.com/view/2033211"
+     "title": "'승격 눈앞·MVP 후보' 에울레르 야망…\"올해는 받아도 되지 않을까\"[K리...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-02T13:58:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944614"
     }
    ]
   },
@@ -112,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T12:42:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T12:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나금융, 하나은행장에 강성묵∙하나카드 사장에 오정택 내정",
-     "press": "it-b.co.kr",
-     "publishedAt": "2026-12-02T13:44:00.000Z",
-     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90965"
+     "title": "하나은행장 강성묵 발탁…함영주 이후 경영승계 구도 주목",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-02T14:06:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065621741223224"
     },
     {
-     "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T13:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772538?sid=101"
+     "title": "차기 하나은행장에 강성묵 하나증권 사장, 하나카드 사장에 오정택 추천",
+     "press": "bravo.etoday.co.kr",
+     "publishedAt": "2026-12-02T14:06:00.000Z",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20656"
     },
     {
-     "title": "하나금융, 차기 하나은행장에 강성묵 부회장 내정",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-02T13:42:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282755"
+     "title": "차기 하나은행장에 강성묵 부회장 내정… 하나카드 사장엔 오정택 부사...",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-02T14:02:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028339"
     }
    ]
   },
@@ -144,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T12:34:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T12:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,49 +172,23 @@
    ]
   },
   {
-   "keyword": "서울 박재용 동점골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T12:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'서울E PO 진출 주역' 박재용…\"무조건 박살 낸다는 마음으로\"[K리그2 준...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-02T13:18:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944613"
-    },
-    {
-     "title": "‘박재용 동점골’ 이랜드, 부산 꺾고 PO 진출… 창단 첫 승격까지 1승 ...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-02T13:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000762659"
-    },
-    {
-     "title": "'박재용 동점포' 서울 이랜드, 사상 첫 승격 '딱 한 경기 '남았다…부산...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T12:56:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/311/0002086280"
-    }
-   ]
-  },
-  {
    "keyword": "도로공사 단독 선두",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T12:38:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T12:46:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한국도로공사, 단독 선두 도약",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T14:06:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/052/0002441492"
+    },
     {
      "title": "도로공사, SOOP전 패배 털었다... 단독선두 올라",
      "press": "stnsports.co.kr",
@@ -226,12 +200,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-02T13:25:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/119/0003162196"
-    },
-    {
-     "title": "여자배구 한국도로공사, 정관장 3-1 제압하고 단독 선두 도약… 남자부...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-02T13:00:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436239"
     }
    ]
   },
@@ -268,14 +236,46 @@
    ]
   },
   {
+   "keyword": "서울 박재용 동점골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T12:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'서울E PO 진출 주역' 박재용…\"무조건 박살 낸다는 마음으로\"[K리그2 준...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944613"
+    },
+    {
+     "title": "‘박재용 동점골’ 이랜드, 부산 꺾고 PO 진출… 창단 첫 승격까지 1승 ...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762659"
+    },
+    {
+     "title": "'박재용 동점포' 서울 이랜드, 사상 첫 승격 '딱 한 경기 '남았다…부산...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T12:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002086280"
+    }
+   ]
+  },
+  {
    "keyword": "가결",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T12:38:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T13:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,9 +303,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 1994,
-  "matched": 931,
-  "avgLeadMin": 712,
+  "matched": 933,
+  "avgLeadMin": 711,
   "recent": [
+   {
+    "keyword": "남경주 탄원서 철회",
+    "hitKeyword": "유준상 남경주 탄원 철회",
+    "hitAt": "2026-12-02T23:00:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "남경주 탄원서 논란",
+    "hitKeyword": "유준상 남경주 탄원 철회",
+    "hitAt": "2026-12-02T23:00:00+09:00",
+    "leadMin": 38
+   },
    {
     "keyword": "엔비디아 수출통제 강화",
     "hitKeyword": "엔비디아 칩 밀수출",
@@ -353,18 +365,6 @@
     "hitKeyword": "김정은 시진핑 정상회담",
     "hitAt": "2026-12-02T22:00:00+09:00",
     "leadMin": 38
-   },
-   {
-    "keyword": "김정은 톈진 도착한 듯",
-    "hitKeyword": "김정은 시진핑 정상회담",
-    "hitAt": "2026-12-02T22:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "KIA, 영아보호소에 기금 전달",
-    "hitKeyword": "KIA FA 영입 전망",
-    "hitAt": "2026-12-02T21:30:00+09:00",
-    "leadMin": 3183
    }
   ]
  }
