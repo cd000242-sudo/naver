@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T19:34:33.709Z",
+ "builtAt": "2026-12-02T19:44:37.470Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,50 +11,23 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "keyword": "내년 예산안 본회의 통과",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-02T18:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청문회 중인 젠슨 황, GTC 깜짝 등장…\"모두에게 감사\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T19:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547311?sid=101"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…美의회 청문회 직후 공식행사 복귀",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-02T18:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094185?sid=101"
-    },
-    {
-     "title": "젠슨 황, 미 의회 출석 다음 날 \"국가 안보 항상 염두에 둬야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T18:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441535?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "내년 예산안 통과",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
    "firstArticleAt": "2026-12-02T19:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주 \"2년 연속 예산안 법정시한 준수…민생·성장 모두 잡아\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-02T19:42:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466941"
+    },
     {
      "title": "내년 예산 825조로 증액… 미래기금 201조",
      "press": "donga.com",
@@ -66,19 +39,45 @@
      "press": "tfmedia.co.kr",
      "publishedAt": "2026-12-02T19:32:00.000Z",
      "link": "https://www.tfmedia.co.kr/news/article.html?no=209430"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T18:33:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T19:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477547?sid=104"
     },
     {
-     "title": "법정시한 20분전…국회, '4조 순증' 역대최대 예산안 처리",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-02T19:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468706?sid=100"
+     "title": "청문회 중인 젠슨 황, GTC 깜짝 등장…\"모두에게 감사\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T19:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547311?sid=101"
+    },
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…美의회 청문회 직후 공식행사 복귀",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-02T18:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094185?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
+  "flagged": 2006,
   "matched": 931,
   "avgLeadMin": 702,
   "recent": [
