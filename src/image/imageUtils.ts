@@ -4,7 +4,7 @@ import path from 'path';
 import { randomUUID } from 'crypto';
 import type { BlobMeta } from '../main/blobStore/index.js';
 import { downloadImageBuffer } from './imageUrlDownload.js';
-import { currentSquareImageTarget } from './squareImageTarget.js';
+import { currentImageFrameTarget, type ImageFrameTarget } from './squareImageTarget.js';
 
 export async function ensureDirectory(): Promise<string> {
   // 테스트 환경에서는 환경변수를 사용
@@ -91,7 +91,7 @@ function resolveGeneratedImageTarget(
   width: number,
   height: number,
   keepAspect: boolean,
-  forcedSquare: number | null = null,
+  forcedFrame: ImageFrameTarget | null = null,
 ): { width: number; height: number; fit: 'cover' | 'inside'; position: 'centre' | 'attention' } {
   if (keepAspect) {
     const targetWidth = 1200;
@@ -101,8 +101,13 @@ function resolveGeneratedImageTarget(
   // [NAVER FULL AUTO] The homefeed strategy asked for N x N on every image of this call — including
   //   engines that ignore the requested ratio (Flow, Dropshot). A wide/tall frame keeps its subject by
   //   cropping on the most salient region instead of the centre.
-  if (forcedSquare) {
-    return { width: forcedSquare, height: forcedSquare, fit: 'cover', position: ratio <= NEAR_SQUARE_MAX_RATIO ? 'centre' : 'attention' };
+  // [2026-12-02 v2.11.420] The forced size is a frame: 800x800 for the thumbnail call, 800x1067 for homefeed body calls.
+  //   Centre crop when the source is already close to the frame's shape, salient crop otherwise.
+  if (forcedFrame) {
+    const sourceAspect = width / Math.max(1, height);
+    const frameAspect = forcedFrame.width / forcedFrame.height;
+    const mismatch = Math.max(sourceAspect, frameAspect) / Math.min(sourceAspect, frameAspect);
+    return { width: forcedFrame.width, height: forcedFrame.height, fit: 'cover', position: mismatch <= NEAR_SQUARE_MAX_RATIO ? 'centre' : 'attention' };
   }
   const keptPortrait = height > width && ratio > PORTRAIT_KEEP_MIN_RATIO;
   if (ratio <= NEAR_SQUARE_MAX_RATIO && !keptPortrait) {
@@ -185,7 +190,7 @@ export async function writeImageFile(
       metadata.width || GENERATED_IMAGE_SQUARE_SIZE,
       metadata.height || GENERATED_IMAGE_SQUARE_SIZE,
       options.keepAspect === true,
-      options.keepAspect === true ? null : currentSquareImageTarget(),
+      options.keepAspect === true ? null : currentImageFrameTarget(),
     );
     const targetWidth = options.keepSize === true ? (metadata.width || 0) : target.width;
     const targetHeight = options.keepSize === true ? (metadata.height || 0) : target.height;

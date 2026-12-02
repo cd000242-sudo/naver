@@ -39,14 +39,16 @@ function pipeline(image: Partial<PipelineConfig['image']> = {}): PipelineConfig 
 }
 
 describe('FULL AUTO image strategy', () => {
-  it('defaults to the Naver homefeed strategy: 800x800, thumbnail + every H2, AUTO text, real assets first', () => {
+  it('defaults to the Naver homefeed strategy: 800x800 thumbnail, portrait 3:4 body, thumbnail + every H2, AUTO text, real assets first', () => {
     const policy = resolveFullAutoImagePolicy();
     expect(FULL_AUTO_DEFAULT_IMAGE_STRATEGY).toBe('naver-homefeed');
     expect(policy.strategy).toBe('naver-homefeed');
     expect(policy.imagesEnabled).toBe(true);
     expect(policy.thumbnail).toEqual({ enabled: true, ratio: '1:1', textMode: 'auto' });
-    expect(policy.sections).toEqual({ scope: 'all', headingImageMode: 'all', ratio: '1:1' });
+    // [2026-12-02 v2.11.420] Body pictures are portrait 3:4 (owner decision 2026-11-17); the thumbnail stays square.
+    expect(policy.sections).toEqual({ scope: 'all', headingImageMode: 'all', ratio: '3:4' });
     expect(policy.squareSize).toBe(800);
+    expect(policy.sectionFrame).toEqual({ width: 800, height: 1067 });
     expect(policy.realAssetFirst).toBe(true);
     expect(policy.realPair).toBe(true);
   });
@@ -59,13 +61,14 @@ describe('FULL AUTO image strategy', () => {
     expect(seoRun.strategy).toBe('naver-homefeed');
     // Old 16:9 ratios in the settings do not leak into the homefeed strategy.
     expect(seoRun.thumbnail.ratio).toBe('1:1');
-    expect(seoRun.sections.ratio).toBe('1:1');
+    expect(seoRun.sections.ratio).toBe('3:4');
   });
 
   it('only an explicit strategy change uses the user image settings (ratios, legacy checkbox)', () => {
     const custom = resolveFullAutoImagePolicyFromPipeline(pipeline({ fullAutoImageStrategy: 'user-settings', thumbnailTextInclude: true }));
     expect(custom.strategy).toBe('user-settings');
     expect(custom.squareSize).toBeNull();
+    expect(custom.sectionFrame).toBeNull();
     expect(custom.thumbnail.ratio).toBe('16:9');
     expect(custom.sections.ratio).toBe('16:9');
     expect(custom.thumbnail.textMode).toBe('include');
@@ -139,7 +142,7 @@ describe('FULL AUTO image strategy', () => {
   });
 
   it('describes the policy in one Korean line for the publish panel and the queue', () => {
-    expect(describeFullAutoImagePolicy(resolveFullAutoImagePolicy())).toBe('홈판/피드 최적화 · 썸네일 1 + 소제목 전체 · 800x800 · 썸네일 문구 AUTO');
+    expect(describeFullAutoImagePolicy(resolveFullAutoImagePolicy())).toBe('홈판/피드 최적화 · 썸네일 1 + 소제목 전체 · 썸네일 800x800 · 본문 800x1067 · 썸네일 문구 AUTO');
     expect(describeFullAutoImagePolicy(resolveFullAutoImagePolicy({ headingScope: 'none' }))).toContain('소제목 이미지 없음');
   });
 });

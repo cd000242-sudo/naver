@@ -49,9 +49,10 @@ describe('T23: one image core for one-click full auto, the reservation queue and
     expect(multiAccount).toContain('headingImageMode: queueItem.__maHeadingImageMode || itemPipelineCfg.image.headingImageMode');
   });
 
-  it('main crops every image of a homefeed call to the requested square', () => {
-    // [2026-12-01] The real-photo-first step sits inside the square target too: both its paths are cropped.
-    expect(main).toMatch(/runWithSquareImageTarget\(\(options as any\)\.targetSquareSize, \(\) =>\s*generateImagesRealPhotoFirst\(imageOptions, \{[\s\S]{0,500}?passthrough: \(\) => generateImagesWithThumbnailDirector\(imageOptions/);
+  it('main crops every image of a homefeed call to the forced size of that call (square thumbnail, portrait body)', () => {
+    // [2026-12-01] The real-photo-first step sits inside the forced size too: both its paths are cropped.
+    // [2026-12-02 v2.11.420] The forced size is chosen per call: 800x800 for a thumbnail call, 800x1067 for a body call.
+    expect(main).toMatch(/runWithImageFrameTarget\(resolveCallImageFrameTarget\(options as any\), \(\) =>\s*generateImagesRealPhotoFirst\(imageOptions, \{[\s\S]{0,500}?passthrough: \(\) => generateImagesWithThumbnailDirector\(imageOptions/);
   });
 
   it('the renderer guard does not let a stale global "thumbnail-only" override a per-job scope', () => {

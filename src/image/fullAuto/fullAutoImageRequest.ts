@@ -92,20 +92,28 @@ export interface FullAutoImageCallOptions {
   readonly thumbnailImageRatio: string;
   readonly subheadingImageRatio: string;
   readonly imageRatio: string;
-  /** main normalizes every generated image of the call to this square size (homefeed only). */
+  /** main normalizes every generated image of a thumbnail call to this square size (homefeed only). */
   readonly targetSquareSize?: number;
+  /** main normalizes every generated image of a body call to this frame (homefeed only, 800x1067). */
+  readonly targetImageFrame?: Readonly<{ width: number; height: number }>;
   /** The heading scope was applied by the caller; the renderer guard must not re-read the global mode. */
   readonly headingScopeFromPolicy: true;
 }
 
 export function buildFullAutoImageCallOptions(
-  policy: Pick<FullAutoImagePolicy, 'thumbnail' | 'sections' | 'squareSize'>,
+  policy: Pick<FullAutoImagePolicy, 'thumbnail' | 'sections' | 'squareSize' | 'sectionFrame'>,
+  call: { readonly thumbnail?: boolean } = {},
 ): FullAutoImageCallOptions {
+  // A thumbnail call is forced square; a body call takes the body frame (800x1067 under the homefeed strategy).
+  const thumbnailCall = call.thumbnail === true;
+  const forced = !thumbnailCall && policy.sectionFrame
+    ? { targetImageFrame: policy.sectionFrame }
+    : policy.squareSize ? { targetSquareSize: policy.squareSize } : {};
   return Object.freeze({
     thumbnailImageRatio: policy.thumbnail.ratio,
     subheadingImageRatio: policy.sections.ratio,
-    imageRatio: policy.sections.ratio,
-    ...(policy.squareSize ? { targetSquareSize: policy.squareSize } : {}),
+    imageRatio: thumbnailCall && policy.squareSize ? policy.thumbnail.ratio : policy.sections.ratio,
+    ...forced,
     headingScopeFromPolicy: true,
   });
 }

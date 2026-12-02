@@ -901,7 +901,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
                         : Math.min(45 * 60 * 1000, 180000 + perItemBudgetMs),
                     // [NAVER FULL AUTO] Policy ratios + 800x800 target, and the homefeed thumbnail director
                     //   request (AUTO text, CARD_PROMISE, real photos first) for the thumbnail item only.
-                    ...(imagePolicy ? buildFullAutoImageCallOptions(imagePolicy) : {}),
+                    ...(imagePolicy ? buildFullAutoImageCallOptions(imagePolicy, { thumbnail: item.isThumbnail === true }) : {}),
                     ...(imagePolicy && item.isThumbnail === true
                         ? { thumbnailDirector: buildFullAutoDirectorRequest(imagePolicy, options.directorContext || {}) }
                         : {}),

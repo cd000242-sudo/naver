@@ -166,6 +166,11 @@ export interface GenerateImagesOptions {
    * (800). main runs the call inside image/squareImageTarget so every engine's saved file matches.
    */
   targetSquareSize?: number;
+  /**
+   * [2026-12-02 v2.11.420] Homefeed body calls want every generated image this frame (800x1067, portrait 3:4).
+   * main ignores it for a call that carries a thumbnail item (image/squareImageTarget resolveCallImageFrameTarget).
+   */
+  targetImageFrame?: { width: number; height: number };
 }
 
 export interface GeneratedImage {

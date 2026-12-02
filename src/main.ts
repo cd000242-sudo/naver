@@ -74,7 +74,7 @@ import { generateImages, resetAllImageState, abortImageGeneration, applyKoreanTe
 import { generateImagesWithThumbnailDirector } from './image/director/thumbnailDirectorGate.js';
 import { isVisionEngineUnavailableError, buildVisionUnavailableFields } from './crawler/issueHarness/visionEngineError.js';
 import { normalizePhotoCheckMode } from './crawler/issueHarness/photoCheckMode.js';
-import { runWithSquareImageTarget } from './image/squareImageTarget.js';
+import { resolveCallImageFrameTarget, runWithImageFrameTarget } from './image/squareImageTarget.js';
 import { deduplicateSourceImagesByContent } from './image/sourceImageDeduplicator.js';
 import { getImageErrorMessage, isMappableImageTransportError } from './image/imageErrorMessages.js';
 import {
@@ -4153,7 +4153,7 @@ ipcMain.handle(
       // [2026-12-01] Issue · entertainment · sports posts take real photos first and the user's engine for the rest.
       //   Only requests from the renderer image funnel carry imageEnginePicked (true = engine picked by hand).
       const realPhotoEnginePicked = (options as { imageEnginePicked?: unknown }).imageEnginePicked;
-      const images = await runWithSquareImageTarget((options as any).targetSquareSize, () =>
+      const images = await runWithImageFrameTarget(resolveCallImageFrameTarget(options as any), () =>
         generateImagesRealPhotoFirst(imageOptions, {
           config,
           eligible: typeof realPhotoEnginePicked === 'boolean' && !isShoppingConnectMode && (options as any).regenerate !== true,

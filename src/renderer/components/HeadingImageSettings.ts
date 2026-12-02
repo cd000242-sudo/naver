@@ -825,7 +825,7 @@ export function createHeadingImageModal(): void {
           <div id="fullauto-image-strategy-section" style="margin-bottom: 16px; padding: 14px 16px; border-radius: 12px; background: rgba(139,92,246,0.08); border: 1px solid rgba(139,92,246,0.35);">
             <div style="font-weight: 700; font-size: 13px; color: #c4b5fd; margin-bottom: 10px;">🖼️ 완전자동·예약 이미지 전략 <span style="font-weight: 400; color: #a1a1aa;">(글쓰기 모드와 별개)</span></div>
             <select id="fullauto-image-strategy-select" title="이미지 전략" style="width: 100%; margin-bottom: 8px; padding: 8px 10px; border-radius: 8px; background: #1e1e2e; color: #e2e8f0; border: 1px solid rgba(139,92,246,0.35); font-size: 12px;">
-              <option value="naver-homefeed">홈판/피드 최적화 (기본 · 800x800 · 썸네일 1 + 소제목당 1)</option>
+              <option value="naver-homefeed">홈판/피드 최적화 (기본 · 썸네일 800x800 · 본문 세로 3:4 · 썸네일 1 + 소제목당 1)</option>
               <option value="user-settings">내 이미지 설정 그대로 (아래 비율·썸네일 텍스트 체크박스)</option>
             </select>
             <label style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #e2e8f0; margin-bottom: 6px; cursor: pointer;">

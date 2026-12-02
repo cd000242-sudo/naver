@@ -17,6 +17,12 @@ export type FullAutoThumbnailTextMode = 'auto' | 'include' | 'none';
 export const FULL_AUTO_DEFAULT_IMAGE_STRATEGY: FullAutoImageStrategy = 'naver-homefeed';
 /** Naver homefeed card size used for the thumbnail and every H2 image. */
 export const FULL_AUTO_HOMEFEED_IMAGE_SIZE = 800;
+/**
+ * [2026-11-17 owner · v2.11.420] Homefeed body pictures are portrait 3:4 so the short built from the post fills the
+ * screen; the thumbnail stays 800x800 for Naver's list crop.
+ */
+export const FULL_AUTO_HOMEFEED_SECTION_RATIO = '3:4';
+export const FULL_AUTO_HOMEFEED_SECTION_FRAME: Readonly<{ width: number; height: number }> = Object.freeze({ width: 800, height: 1067 });
 
 export const FULL_AUTO_IMAGE_STRATEGY_LABELS: Readonly<Record<FullAutoImageStrategy, string>> = Object.freeze({
   'naver-homefeed': '홈판/피드 최적화',
@@ -107,8 +113,10 @@ export interface FullAutoImagePolicy {
     readonly headingImageMode: string;
     readonly ratio: string;
   };
-  /** 800 under the homefeed strategy (every image is normalized to 800x800); null keeps the user ratio. */
+  /** 800 under the homefeed strategy (the thumbnail is normalized to 800x800); null keeps the user ratio. */
   readonly squareSize: number | null;
+  /** 800x1067 under the homefeed strategy (every body picture is normalized to it); null keeps the user ratio. */
+  readonly sectionFrame: Readonly<{ width: number; height: number }> | null;
   readonly realAssetFirst: boolean;
   readonly realPair: boolean;
 }
@@ -151,9 +159,10 @@ export function resolveFullAutoImagePolicy(input: FullAutoImageSettingsInput = {
     sections: Object.freeze({
       scope,
       headingImageMode: fullAutoScopeToHeadingImageMode(scope),
-      ratio: homefeed ? '1:1' : fullAutoRatioOrDefault(input.subheadingImageRatio),
+      ratio: homefeed ? FULL_AUTO_HOMEFEED_SECTION_RATIO : fullAutoRatioOrDefault(input.subheadingImageRatio),
     }),
     squareSize: homefeed ? FULL_AUTO_HOMEFEED_IMAGE_SIZE : null,
+    sectionFrame: homefeed ? FULL_AUTO_HOMEFEED_SECTION_FRAME : null,
     realAssetFirst: fullAutoFlagOn(input.realAssetFirst, true),
     realPair: fullAutoFlagOn(input.realPair, true),
   });
@@ -172,6 +181,7 @@ export function describeFullAutoImagePolicy(policy: FullAutoImagePolicy): string
   const sections = policy.sections.scope === 'none'
     ? '소제목 이미지 없음'
     : `소제목 ${FULL_AUTO_HEADING_SCOPE_LABELS[policy.sections.scope]}`;
-  const size = policy.squareSize ? ` · ${policy.squareSize}x${policy.squareSize}` : '';
+  const body = policy.sectionFrame ? ` · 본문 ${policy.sectionFrame.width}x${policy.sectionFrame.height}` : '';
+  const size = policy.squareSize ? ` · 썸네일 ${policy.squareSize}x${policy.squareSize}${body}` : '';
   return `${strategy} · 썸네일 1 + ${sections}${size} · 썸네일 문구 ${FULL_AUTO_THUMBNAIL_TEXT_LABELS[policy.thumbnail.textMode]}`;
 }
