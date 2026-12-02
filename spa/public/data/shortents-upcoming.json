@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T05:16:36.065Z",
+ "builtAt": "2026-12-02T05:26:40.123Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,39 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "한지 유네스코 등재",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate",
+    "daum"
    ],
-   "articles90": 92,
-   "recent20": 24,
+   "articles90": 95,
+   "recent20": 17,
    "press": 62,
-   "firstArticleAt": "2026-12-02T03:48:00.000Z",
+   "firstArticleAt": "2026-12-02T03:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'백 번의 손길' 한지, 韓 24번째 유네스코 인류무형유산 등재",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216190?sid=103"
+     "title": "우리 집에도 있는 건데?!…오늘(2일) 유네스코 무형유산 된 한국의 ‘이...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T05:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179728"
     },
     {
-     "title": "백 번 손길 거친 '한지'…유네스코 인류무형유산 등재",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230648"
+     "title": "백번의 손길이 필요한 ‘한지’, 韓 24번째 유네스코 인류무형유산으로",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-02T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002250688?sid=103"
     },
     {
-     "title": "한지, 유네스코 인류무형문화유산 등재…한국 24번째 쾌거",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102477"
+     "title": "인류무형문화유산 한지의 우수성, 전시·다큐로 만난다",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476422?sid=103"
     }
    ]
   },
@@ -47,30 +49,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 4,
-   "press": 36,
-   "firstArticleAt": "2026-12-02T03:52:00.000Z",
+   "articles90": 39,
+   "recent20": 6,
+   "press": 35,
+   "firstArticleAt": "2026-12-02T03:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'정식' 감독 된 모레노, 내년 아시안컵까지 축구 대표팀 지휘",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889499"
+     "title": "'정식 사령탑' 모레노 감독 \"대한민국 위해 함께 큰일 이루겠습니다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T05:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014358906"
     },
     {
-     "title": "'임시' 꼬리표 뗀 모레노, 아시안컵까지 한국 축구 이끈다",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-02T05:12:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/047/0002538061"
+     "title": "‘정식 사령탑’ 모레노 “대한민국 위해 함께 큰일 이루겠다”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T05:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655857"
     },
     {
-     "title": "임시감독 모레노, 한국 축구대표팀 정식 사령탑 선임",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/088/0001043581"
+     "title": "'임시 꼬리표 뗐다' 모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아...",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-02T05:16:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922136"
     }
    ]
   },
@@ -80,13 +82,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 26,
+   "articles90": 32,
+   "recent20": 1,
+   "press": 27,
    "firstArticleAt": "2026-12-02T03:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주 군공항 무안 이전 '급물살'…호남 반도체 클러스터 조성 탄력",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449615?sid=102"
+    },
     {
      "title": "반도체 단지 들어설 광주 군공항…무안 이전 속도 낸다",
      "press": "hani.co.kr",
@@ -98,76 +106,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-02T05:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014358847?sid=102"
-    },
-    {
-     "title": "광주 군공항 무안 이전 대승적 합의…주민투표 등 절차도 탄력",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016476372?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김도영 프로야구대상 수상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 39,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T03:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KIA 김도영, 2026 프로야구대상 수상…45홈런·118타점 맹활약",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786539"
-    },
-    {
-     "title": "대상 안은 KIA 김도영의 다음 도전…\"유격수로 풀타임 뛰고 싶다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:11:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014358864"
-    },
-    {
-     "title": "'16억 슈퍼 루키' 당찬 도전장 \"김도영 선배에게 초구는 무조건 직구\" [...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-02T05:11:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003491550"
-    }
-   ]
-  },
-  {
-   "keyword": "민주당 정년연장 중재안 발의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T03:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與 정년연장 특위, 1년 8개월 사회적 대화 종료... 3일 '2037년 65세 정년...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149706"
-    },
-    {
-     "title": "與, 노사 합의 끝내 불발…'2037년 정년 65세' 3일 법안 발의",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005850921?sid=100"
-    },
-    {
-     "title": "與 '2037년 65세 정년' 법안 내일 발의…특위, 합의없이 종료",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547211?sid=101"
     }
    ]
   },
@@ -176,41 +114,104 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T03:52:00.000Z",
+   "articles90": 23,
+   "recent20": 10,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아, 스페이스X 손잡고 우주에 AI데이터센터 띄운다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613099?sid=105"
+     "title": "젠슨 황 엔비디아 CEO, 의회 비공개 질의 출석",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-02T05:24:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261201212359567"
     },
     {
-     "title": "델 테크놀로지스, 엔비디아 GPU 가속으로 AI 데이터 처리 성능 개선",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-02T05:12:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612021409193621204ead0791_12"
+     "title": "AI 데이터센터도 조립식 시대…지멘스·엔비디아, 100MW 표준모델 공동...",
+     "press": "impacton.net",
+     "publishedAt": "2026-12-02T05:22:00.000Z",
+     "link": "https://www.impacton.net/news/articleView.html?idxno=30943"
     },
     {
-     "title": "“앨리스 황 연계 중국 기업 3곳서 엔비디아 서버 400대 확인”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569539?sid=104"
+     "title": "서학개미, 11월 순매수 올해 최대…속슬·엔비디아 집중",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T05:22:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568210"
+    }
+   ]
+  },
+  {
+   "keyword": "靑 북중 정상회담",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 18,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T04:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "靑 \"북중 교류, 한반도 평화·안정 기여하는 방향 기대\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557648?sid=100"
+    },
+    {
+     "title": "靑 \"김정은 방중 동향 주목…북중 교류, 한반도 평화 기여하길\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547213?sid=101"
+    },
+    {
+     "title": "靑, 김정은 방중에 “북중 교류, 한반도 평화·안정에 기여하길”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T05:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655851"
+    }
+   ]
+  },
+  {
+   "keyword": "마르디 어워드 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T04:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'트로피 수집' 김도영, 또 한 번 대상‥하현승도 수상",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T05:07:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/214/0001539475"
+    },
+    {
+     "title": "트로피 수집 중인 KIA 김도영, 2026 마르디 메크르디 프로야구대상 대상...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T05:01:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001148905"
+    },
+    {
+     "title": "'45홈런' 김도영, KBO MVP 이어 프로야구대상⋯구자욱ㆍ곽빈도 수상",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T05:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655836"
     }
    ]
   },
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 3,
+   "recent20": 1,
    "press": 13,
    "firstArticleAt": "2026-12-02T04:06:00.000Z",
    "exclusive": true,
@@ -241,62 +242,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 5,
-   "press": 11,
+   "press": 12,
    "firstArticleAt": "2026-12-02T04:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 부장판사도 모인다…'조희대 탄핵규탄' 확산 기로",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216181?sid=102"
+     "title": "전국 최대 서울중앙지법도 움직였다…與 '조희대 탄핵'에 부장판사회의...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-02T05:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143460?sid=102"
+    },
+    {
+     "title": "서울중앙지법 부장판사회의 소집...'부당한 탄핵 반대' 안건 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441214?sid=102"
     },
     {
      "title": "[속보]서울중앙지법 부장판사회의 소집 '曺 탄핵 반대' 논의…법원 집단...",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-02T05:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122710?sid=100"
-    },
-    {
-     "title": "서울중앙지법 부장판사회의 소집···“대법원장 탄핵 반대” 논의",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-02T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486477?sid=102"
     }
    ]
   },
   {
-   "keyword": "유시민 발언",
+   "keyword": "숭실대 강의실서 폭행",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T03:54:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유시민 ‘동물농장’ 비판 다음날…소설 ‘완장’ 꺼낸 李대통령",
-     "press": "mk.co.kr",
+     "title": "숭실대 강의실서 20대 남성, 여학생 폭행…경찰 \"조사 중\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-02T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166465?sid=102"
+    },
+    {
+     "title": "숭실대 강의실서 수업 중 여학생 폭행…20대 男 현행범 체포",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134765?sid=102"
+    },
+    {
+     "title": "숭실대 강의실서 여학생 폭행 20대 체포…스토킹 혐의도",
+     "press": "news.tf.co.kr",
      "publishedAt": "2026-12-02T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772163?sid=100"
-    },
-    {
-     "title": "민주, 유시민發 폭발음에 '부글부글' … 친명 \"배신자, 저주의 망언\" [여...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-02T04:58:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250207.html"
-    },
-    {
-     "title": "유시민의 직격 \"이재명은 윤석열 닮아가고 민주당은 망해가는 중\" : 송영...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-02T04:56:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262591"
+     "link": "https://n.news.naver.com/mnews/article/629/0000557647?sid=102"
     }
    ]
   },
@@ -305,30 +306,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 5,
+   "press": 9,
    "firstArticleAt": "2026-12-02T05:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "선수 육성부터 e스포츠 마케팅까지⋯KBO 윈터미팅 3일 개최",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T05:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655850"
+     "title": "이스포츠 명예의 전당 '스타즈' 후보 19명 공개, 7일까지 팬 투표",
+     "press": "khgames.co.kr",
+     "publishedAt": "2026-12-02T05:24:00.000Z",
+     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=310961"
     },
     {
-     "title": "우송정보대 e스포츠과 '2026 이스포츠 대학리그' 전국 결선 준우승",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T05:08:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196996"
+     "title": "서동원 바른세상병원장, 한국 사회공헌 스포츠 대상 수상",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-02T05:22:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612020137"
     },
     {
-     "title": "한국e스포츠협회, '2026 이스포츠 명예의 전당' 스타즈 팬 투표 진행…후...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T05:06:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/076/0004471572"
+     "title": "[현장] 스포츠카 DNA를 SUV에…로터스 '2027년식 엘레트라' 공개",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-02T05:16:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889368"
     }
    ]
   },
@@ -337,30 +338,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T04:54:00.000Z",
+   "articles90": 8,
+   "recent20": 8,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T05:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아프리카 첫 평화의 소녀상 제막 무산‥정의연 \"일본 정부 압박\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539476?sid=102"
+     "title": "[ANDA 칼럼] \"일본은 왜 무기를 파는 나라가 되려 하는가\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T05:24:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000924"
     },
     {
-     "title": "상명대, 한일 연구자 200여명 AI 시대 일본어 교육 논의…5일 개최",
+     "title": "일본 여행 필수 간식 '자가리코'…한국서 한 달 만에 52만봉 완판",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-02T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492404?sid=103"
+    },
+    {
+     "title": "수출 1조달러 돌파…일본 넘어 4대 무역강국",
+     "press": "yonhapmidas.com",
+     "publishedAt": "2026-12-02T05:20:00.000Z",
+     "link": "https://www.yonhapmidas.com/news/articleView.html?idxno=10754"
+    }
+   ]
+  },
+  {
+   "keyword": "정년연장 중단해야",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T04:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경제6단체 \"일률적 법정 정년연장 입법 추진 중단해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016476428?sid=101"
+    },
+    {
+     "title": "경제계 \"법정 정년연장 입법 추진 중단해야…청년 일자리 위축 우려\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557650?sid=101"
+    },
+    {
+     "title": "정년연장 합의 불발…한국노총 \"중재안 미흡하지만 연내 입법해야\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-02T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358854?sid=102"
-    },
-    {
-     "title": "안동시, 일본여행업협회와 관광교류 확대",
-     "press": "news.bbsi.co.kr",
      "publishedAt": "2026-12-02T05:02:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122428"
+     "link": "https://n.news.naver.com/mnews/article/003/0014358829?sid=102"
     }
    ]
   },
@@ -399,8 +432,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1952,
-  "matched": 901,
+  "flagged": 1955,
+  "matched": 900,
   "avgLeadMin": 724,
   "recent": [
    {
