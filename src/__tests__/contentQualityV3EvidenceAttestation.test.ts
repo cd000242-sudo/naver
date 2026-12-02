@@ -287,7 +287,7 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-12-01 2차] 홈판 본문을 강의와 맞춤 — homefeed/base.prompt(도입 · 문단 2문장 · 숫자 대상 · 끝 질문 하나) ·
         //   promptLoader(구조 힌트 · 톤의 명사형 금지 · 마무리 문구) · contentJsonPromptFormat(끝 질문)으로 재계산
         // [2026-12-01 3차] 홈판 도입 금지 줄에 "피드에서 ○○를 보면 헷갈리죠" 정해진 공감 문구 · "~해 볼게요 전부" 추가(homefeed/base.prompt)로 재계산
-        'c28c3c08f8b8f92a69da0140bbb9412aaaad55001501a678c03d6ec68c73ec39',
+        'e24fbdb8a6663cd926f245b1b00efa1253e7838ae41e1363da0e6e915b284394',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 
