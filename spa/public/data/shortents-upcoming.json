@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T00:01:58.913Z",
+ "builtAt": "2026-12-02T00:12:02.810Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,145 +8,147 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "워런 버핏 별세, 96세.",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 85,
-   "recent20": 39,
-   "press": 73,
-   "firstArticleAt": "2026-12-01T23:23:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[워런 버핏 별세] 11세에 주식 산 소년에서 ‘오마하의 현인’까지",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655591"
-    },
-    {
-     "title": "“가치투자로 1조달러 기업 일궜다”…워런 버핏, 96세로 별세",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-01T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250608?sid=101"
-    },
-    {
-     "title": "60년간 610만% 수익률…워런 버핏, 투자 역사에 남다",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-01T23:58:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612020001"
-    }
-   ]
-  },
   {
    "keyword": "11월 물가 2.7% 상승",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 72,
-   "recent20": 16,
-   "press": 50,
+   "articles90": 77,
+   "recent20": 6,
+   "press": 53,
    "firstArticleAt": "2026-12-01T22:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "11월 물가 2.7% 올라…석유류 11.1%↑, 가공식품도 상승세",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-01T23:54:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=244883"
+     "title": "물가 상승률 둔화 속 근원물가는↑ 물가 안정 착시",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-02T00:10:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255096"
     },
     {
-     "title": "11월 물가 2.7% 석 달째 둔화…가공식품·외식은 오히려 뛰었다",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-01T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/117/0004129754?sid=103"
-    },
-    {
-     "title": "11월 소비자물가 2.7% 상승…3개월 연속 2%대 중후반",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-01T23:52:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020016"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕증시 상승 나스닥",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-01T22:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기술주 상승도 못 따라간 비트코인…‘극도의 공포’ 지속[코인 모닝콜...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418689?sid=101"
-    },
-    {
-     "title": "[마켓 프리뷰] 기술주 오른 美증시에...코스피, 5거래일 연속 상승 기대",
+     "title": "[종합] 11월 소비자물가 2.7% 상승…석 달째 둔화에도 근원물가 2.9%↑",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202084730946"
+     "publishedAt": "2026-12-02T00:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202085735013"
     },
     {
-     "title": "뉴욕증시, AI 기술주 강세에 3거래일 연속 상승…나스닥 1.3%↑",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612020011"
+     "title": "11월 소비자물가 2.7% 상승… 3개월 연속 2%대",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453946"
     }
    ]
   },
   {
-   "keyword": "트럼프 관세 정책",
+   "keyword": "전기차 생산세액공제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-01T22:34:00.000Z",
+   "articles90": 44,
+   "recent20": 18,
+   "press": 36,
+   "firstArticleAt": "2026-12-01T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“트럼프만 관리하면 돼” 손쉽게 대미외교 해결해 온 中, 젠슨 황이 가...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-01T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731305?sid=104"
+     "title": "국산 전기차 살리기 나선 정부... 국내 생산엔 세액공제, 소비자엔 배터...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-02T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538010?sid=101"
     },
     {
-     "title": "트럼프 \"한국·일본·중국서 생산하면 고율 관세···미국 공장 건설 유...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-01T23:56:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161223"
+     "title": "전기차·주거·바이오에 3각 지원…정부, 산업 체질 바꾼다",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395254?sid=101"
     },
     {
-     "title": "中 전기차, 아르헨티나 자동차 관세 인하에 최대 수혜",
+     "title": "전기차 핵심부품도 세액공제…배터리 리스제로 가격 40% 낮춰",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-02T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062310?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "5차 철도망 계획 확정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 36,
+   "recent20": 17,
+   "press": 31,
+   "firstArticleAt": "2026-12-01T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "5차 국가철도망 103조6000억원 규모…비수도권에 60% 반영",
+     "press": "kado.net",
+     "publishedAt": "2026-12-02T00:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214636?sid=100"
+    },
+    {
+     "title": "당정, 5차 국가철도망에 103.6조원 반영…GTX-D·E·F 포함",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T00:10:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2025920"
+    },
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조원 규모로…비수도권 60% 반영\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016475412?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 할당관세 지원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 10,
+   "press": 25,
+   "firstArticleAt": "2026-12-01T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전기차·주거·바이오에 3각 지원…정부, 산업 체질 바꾼다",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-02T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395254?sid=101"
+    },
+    {
+     "title": "내년 할당관세 88개 품목에 9천278억원 지원",
+     "press": "taxtimes.co.kr",
+     "publishedAt": "2026-12-02T00:08:00.000Z",
+     "link": "https://www.taxtimes.co.kr/news/article.html?no=278055"
+    },
+    {
+     "title": "반도체·먹거리 등 88개 품목에 할당관세…내년 9278억 지원",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-01T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688434?sid=104"
+     "publishedAt": "2026-12-02T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688441?sid=101"
     }
    ]
   },
   {
    "keyword": "공고한 전략적 관계",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 13,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-01T22:32:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-01T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,104 +177,105 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 9,
+   "articles90": 31,
+   "recent20": 6,
+   "press": 11,
    "firstArticleAt": "2026-12-01T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정 \"5차 국가철도망 계획, 103.6조 규모 확정...기존의 2.4배\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-01T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449361?sid=100"
+     "title": "제5차 철도망계획 발표 관련 당정협의",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000212"
     },
     {
-     "title": "[속보] 당정, 5차 철도망 계획 103.6조 규모 확정.. 비수도권 60% 반영",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418684?sid=100"
+     "title": "김민석 대표, 제5차 철도망계획 발표 관련 당정협의 발언",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000216"
     },
     {
-     "title": "당정 “5차 철도망 계획 103.6조 규모 확정”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-01T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705212?sid=100"
+     "title": "'제5차 철도망계획 발표 관련 당정협의'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000217"
     }
    ]
   },
   {
-   "keyword": "여자축구 벨기에에 1-3 패배",
+   "keyword": "조운파",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-01T22:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'칠갑산'·'빈 잔' 작사가 조운파 별세…향년 83세",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-01T23:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557472"
+    },
+    {
+     "title": "조운파 별세, '옥경이'-'칠갑산'-'빈 잔'까지 800곡 주인공",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-01T23:26:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96351"
+    },
+    {
+     "title": "‘옥경이’ ‘칠갑산’ 작사가 조운파 별세..향년 83세",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T23:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471448"
+    }
+   ]
+  },
+  {
+   "keyword": "dfb-포칼",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김민재 결장' 뮌헨, 헤르타 베를린 6-1 완파…포칼 8강 진출",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-02T00:09:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088796"
+    },
+    {
+     "title": "'김민재 결장' 뮌헨, 베를린에 6-1 대승…포칼 8강행",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
+    },
+    {
+     "title": "김민재 빠진 뮌헨, 베를린에 6-1 대승→포칼 8강 진출…파블로비치 해트...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-01T23:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/241/0003544573"
+    }
+   ]
+  },
+  {
+   "keyword": "승리 아내 공항 취재 응급실행",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-01T22:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'강채림 골' 여자 축구, 벨기에와 평가전에서 1-3 패배",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-01T23:25:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/079/0004215981"
-    },
-    {
-     "title": "‘강채림 만회골’ 신상우호, 벨기에에 1-3 패배…스페인 원정 1승1패 마...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-01T23:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001284866"
-    },
-    {
-     "title": "'강채림 만회골' 한국 여자축구, 벨기에와 평가전 1-3 패배…스페인 전...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-01T23:16:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065567858155704"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중 환영 진행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-01T22:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은·시진핑, 6개월 만에 회담… \"북중관계 발전, 제1전략사업\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3453930"
-    },
-    {
-     "title": "김정은 국빈 방중 \"의전은 화려, 실속은 빈약\"…'한국 패싱' 지적도",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-01T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418694?sid=104"
-    },
-    {
-     "title": "北 \"김정은·시진핑, 회담서 주권·안보 공동 수호 뜻 모아\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T23:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202082804840"
-    }
-   ]
-  },
-  {
-   "keyword": "승리 아내 응급실행",
-   "sources": [
-    "signal.bz"
-   ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-01T22:57:00.000Z",
    "exclusive": false,
@@ -299,14 +302,78 @@
    ]
   },
   {
+   "keyword": "여자축구 벨기에 1-3 패배",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-01T22:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'강채림 골' 여자 축구, 벨기에와 평가전에서 1-3 패배",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-01T23:25:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004215981"
+    },
+    {
+     "title": "‘강채림 만회골’ 신상우호, 벨기에에 1-3 패배…스페인 원정 1승1패 마...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-01T23:21:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001284866"
+    },
+    {
+     "title": "'강채림 만회골' 한국 여자축구, 벨기에와 평가전 1-3 패배…스페인 전...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-01T23:16:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065567858155704"
+    }
+   ]
+  },
+  {
+   "keyword": "김민재 결장 뮌헨 8강행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김민재 결장' 뮌헨, 베를린에 6-1 대승…포칼 8강행",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009321570"
+    },
+    {
+     "title": "이영준, 시즌 2호 도움…뮌헨 김민재는 꿀맛 휴식",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-01T23:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/422/0000932007"
+    },
+    {
+     "title": "김민재 결장 뮌헨, 헤르타 꺾고 포칼컵 8강행",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-01T23:31:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014357590"
+    }
+   ]
+  },
+  {
    "keyword": "이광수♥이선빈 배드민턴 데이트",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-01T22:35:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-01T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -327,38 +394,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-01T22:58:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1179569"
-    }
-   ]
-  },
-  {
-   "keyword": "dfb-포칼",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-01T22:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민재 빠진 뮌헨, 베를린에 6-1 대승→포칼 8강 진출…파블로비치 해트...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-01T23:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003544573"
-    },
-    {
-     "title": "김민재 결장 뮌헨, 헤르타 꺾고 포칼컵 8강행",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:31:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014357590"
-    },
-    {
-     "title": "파블로비치 해트트릭 뮌헨, 포칼컵 8강 진출",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:27:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014357577"
     }
    ]
   },
@@ -395,135 +430,135 @@
    ]
   },
   {
-   "keyword": "김민재 결장 뮌헨 8강행",
+   "keyword": "김재영 배우",
    "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-01T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이영준, 시즌 2호 도움…뮌헨 김민재는 꿀맛 휴식",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-01T23:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/422/0000932007"
-    },
-    {
-     "title": "김민재 결장 뮌헨, 헤르타 꺾고 포칼컵 8강행",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-01T23:31:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014357590"
-    },
-    {
-     "title": "'김민재 결장' 뮌헨, 베를린 6대 1 대파하고 포칼 8강행",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-01T22:58:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/055/0001407408"
-    }
-   ]
-  },
-  {
-   "keyword": "상어",
-   "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-01T23:10:00.000Z",
+   "firstArticleAt": "2026-12-01T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 삼성 TV 플러스서 숏폼 드라마 13편 공개…핑크퐁·아기상어...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-01T23:39:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114351"
+     "title": "'지옥에서 온 판사2', 김재영 떠나고 김건우가 남자 주인공",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-01T23:50:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96355"
     },
     {
-     "title": "[날씨] 아기상어의 깜짝 변신!…\"낮엔 포근, 오후부터 비\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-01T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523467?sid=103"
+     "title": "박신혜 출산 후 복귀작, 남주 교체된다…'지옥판사2' 김재영 대신 김건...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-01T23:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787122"
     },
     {
-     "title": "\"숏폼 드라마부터 아기상어까지\"…삼성 TV 플러스, 콘텐츠 라인업 강화",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-01T23:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202080526742"
+     "title": "박신혜, 출산 후 복귀작에 변화 생겼다…'지옥판사2' 김재영 하차→김건...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-01T23:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471449"
+    }
+   ]
+  },
+  {
+   "keyword": "warren buffett",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-01T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "(FILE) USA WARREN BUFFETT OBIT",
+     "press": null,
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010383917?sid=104"
+    },
+    {
+     "title": "(FILE) CHINA WARREN BUFFETT OBIT",
+     "press": null,
+     "publishedAt": "2026-12-02T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010383919?sid=104"
+    },
+    {
+     "title": "Berkshire Hathaway Confirms Warren Buffett’s Death at 96",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-01T23:22:00.000Z",
+     "link": "https://econotimes.com/Berkshire-Hathaway-Confirms-Warren-Buffett-s-Death-at-96-1782369"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1923,
-  "matched": 884,
-  "avgLeadMin": 733,
+  "flagged": 1924,
+  "matched": 889,
+  "avgLeadMin": 725,
   "recent": [
+   {
+    "keyword": "김민석 대표, 반도체 기업 방문",
+    "hitKeyword": "뉴욕증시 반도체 반등",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 2454
+   },
+   {
+    "keyword": "김민석, 반도체 기업 방문",
+    "hitKeyword": "뉴욕증시 반도체 반등",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 2433
+   },
+   {
+    "keyword": "정유사 손실보전",
+    "hitKeyword": "석유 손실보전 갈등",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 1046
+   },
+   {
+    "keyword": "2026년 12월 2일 운세",
+    "hitKeyword": "12월 이상 고온",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 139
+   },
+   {
+    "keyword": "필라델피아 반도체 지수",
+    "hitKeyword": "뉴욕증시 반도체 반등",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 38
+   },
+   {
+    "keyword": "젠슨 황, 의회 청문회 출석",
+    "hitKeyword": "젠슨 황 의회 출석",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "전도연, 亞배우 최초 여우주연상",
+    "hitKeyword": "전도연 여우주연상",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "뉴욕증시 상승 나스닥",
+    "hitKeyword": "뉴욕증시 반도체 반등",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 18
+   },
+   {
+    "keyword": "젠슨 황 의회 출석",
+    "hitKeyword": "젠슨 황 의회 출석",
+    "hitAt": "2026-12-02T09:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "공매도",
     "hitKeyword": "SK하이닉스 공매도 감소",
     "hitAt": "2026-12-02T08:30:00+09:00",
     "leadMin": 4202
-   },
-   {
-    "keyword": "고속도로",
-    "hitKeyword": "영동고속도로 역주행",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 2484
-   },
-   {
-    "keyword": "MC캉캉 별세",
-    "hitKeyword": "MC캉캉 김보규 사망",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 1137
-   },
-   {
-    "keyword": "mc 캉캉",
-    "hitKeyword": "MC캉캉 김보규 사망",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 814
-   },
-   {
-    "keyword": "영동고속도로 역주행 사고",
-    "hitKeyword": "영동고속도로 역주행",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "전도연 여우주연상",
-    "hitKeyword": "전도연 여우주연상 수상",
-    "hitAt": "2026-12-02T08:30:00+09:00",
-    "leadMin": 8
-   },
-   {
-    "keyword": "뉴욕증시 상승",
-    "hitKeyword": "뉴욕증시 일제 상승",
-    "hitAt": "2026-12-02T08:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "뉴욕증시 AI주 상승",
-    "hitKeyword": "뉴욕증시 일제 상승",
-    "hitAt": "2026-12-02T08:00:00+09:00",
-    "leadMin": 69
-   },
-   {
-    "keyword": "북중 정상회담",
-    "hitKeyword": "김정은 방중 정상회담",
-    "hitAt": "2026-12-02T08:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "조운파 별세",
-    "hitKeyword": "작사가 조운파 별세",
-    "hitAt": "2026-12-02T07:30:00+09:00",
-    "leadMin": 492
    }
   ]
  }
