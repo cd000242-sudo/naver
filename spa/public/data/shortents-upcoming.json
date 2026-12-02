@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T21:25:12.202Z",
+ "builtAt": "2026-12-02T21:35:15.720Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 28,
  "candidates": [
   {
+   "keyword": "외환보유액 증가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-02T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 외환보유액 4492.6억 달러…4년 7개월 만에 최대",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547342?sid=101"
+    },
+    {
+     "title": "11월 외환보유액 …4년 7개월 만에 최대",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-02T21:24:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304665"
+    },
+    {
+     "title": "11월 외환보유액 4,492억 달러…두 달 연속↑",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932419?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "워런 버핏 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 23,
+   "articles90": 22,
    "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T20:00:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-02T20:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 증시, AI주 차익 실현 속 혼조…버핏 타계 속 기술주 규제 리스크 주...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-02T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274794?sid=101"
+    },
+    {
+     "title": "[외신 헤드라인] 美 정계부터 재계까지…워런 버핏 애도 물결",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547340?sid=101"
+    },
     {
      "title": "워런버핏, 자녀 상속은 0.5% 이하…나머지는 기부",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-02T21:24:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612030017"
-    },
-    {
-     "title": "워런 버핏, 유언장 공개 예고한 이유",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-02T21:22:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612030016"
-    },
-    {
-     "title": "버핏 \"나 죽으면 회사 주가는\"...생전 전망 적중했을까",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-02T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274793?sid=101"
     }
    ]
   },
   {
-   "keyword": "825조 예산안 통과",
+   "keyword": "러트닉 상원 증언",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 10,
    "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T20:02:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-02T20:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "825조 사상 최대 내년도 예산안 처리…“국채 발행 줄이고 지방 지원 확...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305963?sid=100"
+     "title": "‘젠슨황 스캔들’ 여파 당황했나…러트닉 美 상무장관 급기야",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731814?sid=104"
     },
     {
-     "title": "역대 최대 '825조' 예산 통과‥4.1조 증액",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539634?sid=100"
+     "title": "'엔비디아 의혹' 러트닉 美상무, 17일 상원 비공개 증언 합의",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449949?sid=101"
     },
     {
-     "title": "내년 나라살림 825조 '역대 최대'…지역상품권·일자리 예산 늘렸다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361320?sid=100"
+     "title": "美 상무장관, 17일 상원서 '엔비디아 대중 우회 수출' 비공개 증언",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-02T21:20:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447752"
     }
    ]
   },
@@ -82,10 +114,16 @@
    "articles90": 9,
    "recent20": 3,
    "press": 9,
-   "firstArticleAt": "2026-12-02T20:01:00.000Z",
+   "firstArticleAt": "2026-12-02T20:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건희 ‘매관매직’ 대법 선고 오늘 생중계…2심 징역 5년",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-02T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837234?sid=102"
+    },
     {
      "title": "대법, 김건희 ‘매관매직’ 오늘 선고…TV 생중계",
      "press": "kukinews.com",
@@ -97,82 +135,13 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-02T21:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005361321?sid=102"
-    },
-    {
-     "title": "김건희 ‘매관매직’ 오늘 대법 선고…‘징역 5년’ 확정될까",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T21:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419316?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한지 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T20:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천년 숨결 '한지' 세계가 품었다…유네스코 인류무형유산 등재",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-02T21:12:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63246"
-    },
-    {
-     "title": "백 번의 손길로 빚은 '한지'의 가치…유네스코 인류무형문화유산 등재",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T20:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932379?sid=103"
-    },
-    {
-     "title": "천 년을 견디는 '한지'...유네스코 인류무형유산 됐다",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441554?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "윤다훈 미혼부 고백",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤다훈, 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T21:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193545"
-    },
-    {
-     "title": "윤다훈, 최정상에서 미혼부 고백...\"오히려 광고 더 찍어\"(라스)[전일야...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T20:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086328"
-    },
-    {
-     "title": "윤다훈 \"'세 친구' 때 미혼부 고백…하차 결심\" [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T20:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323811"
     }
    ]
   },
   {
    "keyword": "베스티 5년 1억 빚",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -201,73 +170,105 @@
      "link": "https://m.entertain.naver.com/article/421/0009323806"
     }
    ]
+  },
+  {
+   "keyword": "윤다훈 미혼부 고백",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤다훈, 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T21:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193545"
+    },
+    {
+     "title": "윤다훈, 최정상에서 미혼부 고백...\"오히려 광고 더 찍어\"(라스)[전일야...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T20:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086328"
+    },
+    {
+     "title": "윤다훈 \"'세 친구' 때 미혼부 고백…하차 결심\" [RE:TV]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T20:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009323811"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2006,
-  "matched": 937,
-  "avgLeadMin": 702,
+  "matched": 956,
+  "avgLeadMin": 727,
   "recent": [
    {
-    "keyword": "삼성SDI 소듐 배터리 기술",
-    "hitKeyword": "전기차 배터리 구독",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 2720
+    "keyword": "김희영",
+    "hitKeyword": "김희영 겨울 패션 공개",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 9594
    },
    {
-    "keyword": "육군 헬기 부품 낙하",
-    "hitKeyword": "수리온 헬기 부품 낙하",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 699
+    "keyword": "예산안 미래대응기금",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 6860
    },
    {
-    "keyword": "수리온 헬기 부품 낙하",
-    "hitKeyword": "수리온 헬기 부품 낙하",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 458
+    "keyword": "예산",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 5582
    },
    {
-    "keyword": "젠슨 황, 중국 AI 반출 인정",
-    "hitKeyword": "젠슨 황 우회반출 인정",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 317
+    "keyword": "겨울",
+    "hitKeyword": "김희영 겨울 패션 공개",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 2900
    },
    {
-    "keyword": "gtc",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 246
+    "keyword": "변호사",
+    "hitKeyword": "반도체 기술유출 변호사 구속",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 2709
    },
    {
-    "keyword": "젠슨 황, 의회와 GTC에서 깜짝 등장",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 196
+    "keyword": "예산안 처리 협상",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 2184
    },
    {
-    "keyword": "젠슨 황, GTC 깜짝 등장",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 146
+    "keyword": "여야 예산안 합의",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 1238
    },
    {
-    "keyword": "젠슨 황 GTC 깜짝 등장",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 116
+    "keyword": "내년도 예산안 합의",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 1227
    },
    {
-    "keyword": "젠슨 황, GTC 깜짝 등장!",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T06:00:00+09:00",
-    "leadMin": 55
+    "keyword": "여야 내년도 예산안 합의",
+    "hitKeyword": "825조 예산안 통과",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 1217
    },
    {
-    "keyword": "중국",
-    "hitKeyword": "김정은 중국 국빈 방문",
-    "hitAt": "2026-12-03T00:00:00+09:00",
-    "leadMin": 644
+    "keyword": "서울 박재용 동점골",
+    "hitKeyword": "박재용 대구전 각오",
+    "hitAt": "2026-12-03T06:30:00+09:00",
+    "leadMin": 629
    }
   ]
  }
