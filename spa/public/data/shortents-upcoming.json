@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T19:24:30.065Z",
+ "builtAt": "2026-12-02T19:34:33.709Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "keyword": "젠슨 황, GTC 깜짝 등장",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-02T17:58:00.000Z",
+   "firstArticleAt": "2026-12-02T18:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "청문회 중인 젠슨 황, GTC 깜짝 등장…\"모두에게 감사\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T19:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547311?sid=101"
+    },
     {
      "title": "젠슨 황, GTC 깜짝 등장…美의회 청문회 직후 공식행사 복귀",
      "press": "bloter.net",
@@ -33,12 +40,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-02T18:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002441535?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 예산안 통과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T19:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년 예산 825조로 증액… 미래기금 201조",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767083?sid=100"
     },
     {
-     "title": "황 CEO, 앱 알림 한 통으로 등장 암시…600명 앞에서 11일 공백을 농담으...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T18:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179887"
+     "title": "총지출 825조원 사상 최대 규모 내년도 예산안, 국회 본회의 통과",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-02T19:32:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209430"
+    },
+    {
+     "title": "법정시한 20분전…국회, '4조 순증' 역대최대 예산안 처리",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-02T19:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468706?sid=100"
     }
    ]
   }
