@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T21:45:18.934Z",
+ "builtAt": "2026-12-02T21:55:22.297Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 28,
+   "articles90": 29,
    "recent20": 1,
-   "press": 27,
+   "press": 28,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "외환보유액 4492억6000만달러…두 달 연속 증가, 세계 9위 유지",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-02T21:48:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632819"
+    },
     {
      "title": "11월 외환보유액 4492.6억 달러…4년 7개월 만에 최대",
      "press": "biz.sbs.co.kr",
@@ -33,12 +39,6 @@
      "press": "financialpost.co.kr",
      "publishedAt": "2026-12-02T21:24:00.000Z",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304665"
-    },
-    {
-     "title": "11월 외환보유액 4,492억 달러…두 달 연속↑",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932419?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T20:18:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "애플 홈페이지서 사라진 '아이폰'…첫 화면에 '워런 버핏' 흑백 추모 사...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523677?sid=104"
+    },
+    {
+     "title": "\"한국 주식 너무 싸다\"던 버핏…포스코에서 대구텍까지 20년 인연",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-02T21:46:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102514"
+    },
     {
      "title": "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-02T21:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209022?sid=104"
-    },
-    {
-     "title": "콜라 하루 5캔 마신 워런버핏…96세 장수 비결은",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-02T21:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612030019"
-    },
-    {
-     "title": "‘투자의 귀재’ 워런 버핏 별세…소탈한 생활·기부 ‘존경’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305974?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T20:17:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T20:19:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T20:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,18 +144,12 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
-    },
     {
      "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
      "press": "newsroad.co.kr",
@@ -163,10 +157,48 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
     },
     {
+     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T21:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
+    },
+    {
      "title": "[오늘의 운세] 2026년 12월 3일 (목) 띠별운세 '작은 약속을 먼저 지키자...",
      "press": "dailypop.kr",
      "publishedAt": "2026-12-02T21:16:00.000Z",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105044"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티 5년 1억 빚",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T20:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'역주행' 베스티 다혜 \"8년 공백...사고친 멤버 없어서 다행\" (유퀴즈)[전...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T21:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086332"
+    },
+    {
+     "title": "'역주행' 베스티 \"5년간 정산 수익 0원·인당 빚 1억 원대\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T21:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014360274"
+    },
+    {
+     "title": "베스티, 13년 전 못 뜬 이유 “BTS 아이유와 활동”→그룹 첫수입 기부 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T20:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193527"
     }
    ]
   },
@@ -237,8 +269,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
-  "matched": 955,
+  "flagged": 2005,
+  "matched": 954,
   "avgLeadMin": 726,
   "recent": [
    {
