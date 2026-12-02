@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T11:41:42.288Z",
+ "builtAt": "2026-12-02T11:51:45.782Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 66,
-   "recent20": 10,
-   "press": 55,
-   "firstArticleAt": "2026-12-02T10:34:00.000Z",
+   "articles90": 65,
+   "recent20": 8,
+   "press": 57,
+   "firstArticleAt": "2026-12-02T10:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나카드 새 수장에 오정택...청라 시대 앞두고 ‘세대교체’",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-02T11:38:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261202027547956"
+     "title": "하나은행장 강성묵·하나카드 대표 오정택 내정⋯7개 관계사 CEO 연임 [종...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-02T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080653?sid=101"
     },
     {
-     "title": "하나은행장 후보에 강성묵…하나카드 대표 후보에 오정택",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-02T11:38:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55465"
+     "title": "신임 하나은행장에 강성묵·하나카드 대표에 오정택...하나금융 7개 계...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-02T11:50:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769636"
     },
     {
-     "title": "하나은행장에 강성묵 하나금융 부회장 내정…하나카드는 오정택 부사장",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-02T11:32:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026440"
-    }
-   ]
-  },
-  {
-   "keyword": "dl 이앤씨",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T10:12:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "10년 만에 다시 경찰수사 받는 이해욱 DL그룹 회장...이번에도 '갑질' 혐...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-02T11:38:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207186"
-    },
-    {
-     "title": "'갑질' DL 이해욱 회장, 서울 강서경찰서에서 수사",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T11:30:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889723"
-    },
-    {
-     "title": "경찰, '금요일 밤 직원 400명 소집' 이해욱 DL그룹 회장 고발 사건 수사...",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-02T11:26:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219317"
+     "title": "차기 하나카드 대표에 오정택",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688769?sid=101"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 2,
+   "recent20": 1,
    "press": 14,
    "firstArticleAt": "2026-12-02T10:24:00.000Z",
    "exclusive": false,
@@ -107,14 +75,46 @@
    ]
   },
   {
+   "keyword": "강성묵 차기 하나은행장 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T10:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 하나은행장에 강성묵 지주 부회장…“미래 신사업 추진 안목”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835117?sid=101"
+    },
+    {
+     "title": "하나은행장, 파격보다는 안정...64년생 비은행 계열 대표",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-02T11:46:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114270"
+    },
+    {
+     "title": "하나은행장에 강성묵 낙점…카드 대표에 오정택",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-02T11:26:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975690"
+    }
+   ]
+  },
+  {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T10:13:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,50 +139,24 @@
    ]
   },
   {
-   "keyword": "강성묵 차기 하나은행장 확정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T10:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하나은행장에 강성묵 낙점…카드 대표에 오정택",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-02T11:26:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975690"
-    },
-    {
-     "title": "차기 하나은행장에 강성묵 하나금융 부회장…“신사업 추진 안목 갖춰”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766974?sid=101"
-    },
-    {
-     "title": "차기 하나은행장에 강성묵 하나증권 대표…\"미래 신사업 추진할 안목\"",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-02T11:16:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065611181866123"
-    }
-   ]
-  },
-  {
    "keyword": "구속영장",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T10:12:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, '150억대 선거용품 입찰 비리' 업체 대표 3명 구속영장 청...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T11:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654879?sid=102"
+    },
     {
      "title": "보이스피싱 대만국적 40대 피의자 구속영장 불청구·뒤늦은 출국정지에...",
      "press": "ujeil.com",
@@ -194,12 +168,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-02T11:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004688763?sid=102"
-    },
-    {
-     "title": "선관위특검, 선거물품 업체 3명 구속영장 청구…신병 확보 2번째",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062504?sid=100"
     }
    ]
   },
@@ -208,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T10:20:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,10 +240,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T10:17:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T10:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,38 +268,6 @@
    ]
   },
   {
-   "keyword": "고경표 음주사고 송치",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T10:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고경표, 음주운전 혐의 불구속 송치",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-02T11:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129971"
-    },
-    {
-     "title": "눈물 사과 9일 만에 송치…고경표, ‘음주운전’ 혐의만 남았다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T10:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001148988"
-    },
-    {
-     "title": "고경표, 음주운전 불구속 송치",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291624"
-    }
-   ]
-  },
-  {
    "keyword": "서울 박재용 동점골",
    "sources": [
     "signal.bz",
@@ -345,16 +281,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 박재용의 슬라이딩 세리머니",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-02T10:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115452"
-    },
-    {
      "title": "[포토] 박재용 동점골에 환호하는 서울 이랜드",
      "press": "footballist.co.kr",
      "publishedAt": "2026-12-02T10:49:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/436/0000115453"
+    },
+    {
+     "title": "[포토] 박재용의 슬라이딩 세리머니",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-02T10:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115452"
     },
     {
      "title": "서울 박재용 동점골 환호",
@@ -367,8 +303,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1967,
-  "matched": 924,
+  "flagged": 1965,
+  "matched": 923,
   "avgLeadMin": 712,
   "recent": [
    {
