@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T13:12:15.563Z",
+ "builtAt": "2026-12-02T13:22:18.674Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,22 +11,87 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "차기 하나은행장에 강성묵",
+   "keyword": "서울 이랜드 대구 승격 PO",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T11:46:00.000Z",
+   "articles90": 48,
+   "recent20": 4,
+   "press": 34,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신임 하나은행장에 강성묵…하나카드 새 수장은 오정택",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-02T13:00:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=486229"
+     "title": "‘창단 첫 승격 도전’ 이랜드, 대구와 PO서 끝낸다…김도균 감독 “토...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/410/0001148999"
+    },
+    {
+     "title": "'서울E PO 진출 주역' 박재용…\"무조건 박살 낸다는 마음으로\"[K리그2 준...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944613"
+    },
+    {
+     "title": "‘박재용 동점골’ 이랜드, 부산 꺾고 PO 진출… 창단 첫 승격까지 1승 ...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762659"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 박재용 동점골",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'서울E PO 진출 주역' 박재용…\"무조건 박살 낸다는 마음으로\"[K리그2 준...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944613"
+    },
+    {
+     "title": "‘박재용 동점골’ 이랜드, 부산 꺾고 PO 진출… 창단 첫 승격까지 1승 ...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762659"
+    },
+    {
+     "title": "'박재용 동점포' 서울 이랜드, 사상 첫 승격 '딱 한 경기 '남았다…부산...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T12:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002086280"
+    }
+   ]
+  },
+  {
+   "keyword": "차기 하나은행장에 강성묵",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T11:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 하나은행장에 강성묵·하나카드 사장에 오정택…7개 관계회사 대표...",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2026-12-02T13:14:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2401336"
     },
     {
      "title": "하나금융, 신임 하나은행장에 강성묵 추천..관계사 협업 극대화에 방점",
@@ -35,53 +100,149 @@
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173714"
     },
     {
-     "title": "새 하나은행장에 강성묵 부회장 · 하나카드 사장에 오정택 부행장",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-02T12:56:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82921"
+     "title": "신임 하나은행장에 강성묵…하나카드 새 수장은 오정택",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-02T13:00:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=486229"
     }
    ]
   },
   {
-   "keyword": "서울 박재용 동점골",
+   "keyword": "법안 본회의 통과",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "articles90": 24,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'박재용 동점포' 서울 이랜드, 사상 첫 승격 '딱 한 경기 '남았다…부산...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T12:56:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/311/0002086280"
+     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T13:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477471?sid=100"
     },
     {
-     "title": "‘천금 헤더 동점골’ 박재용 “이랜드 승격과 함께 나도 스텝업하고파...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T12:50:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020251"
+     "title": "[속보] 실거주 1주택자 기본공제 14억 상향 등 예산안 부수법안 본회의...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T13:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969188?sid=100"
     },
     {
-     "title": "‘공격 앞으로’ 외친 김도균 서울 이랜드 감독 “대구전, 수세에 몰리...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T12:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001152961"
+     "title": "통과되는 미래대응기금 설치 및 운용 법안",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360030?sid=100"
     }
    ]
   },
   {
-   "keyword": "남경주 탄원서 철회",
+   "keyword": "베스티 역주행",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 9,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T12:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"킬힐 신고 스�R 100개씩\" 베스티, 치열했던 과거 회상(유퀴즈)[TV캡처...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110193529904"
+    },
+    {
+     "title": "[TVis] “송혜교·강동원도 활동 중” 베스티, 재결합 비결은 ‘無사고...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-02T13:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544841"
+    },
+    {
+     "title": "베스티, 다혜 남친 서동진이 매니저로…\"5년 활동 인당 1억 빚만 남아\" ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410423"
+    }
+   ]
+  },
+  {
+   "keyword": "한지 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T11:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한지문화 등재 기념 만찬 참석한 허민 청장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323683?sid=103"
+    },
+    {
+     "title": "한지문화, 유네스코 인류무형유산 등재",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323684?sid=103"
+    },
+    {
+     "title": "원주시, 유네스코 문화유산 등재 ‘한지’ 육성",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T13:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305904?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "이해욱 DL 회장 수사",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T12:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이해욱 DL그룹 회장 '심야 호출' 고발에 경찰 수사…DL이앤씨 긴급 이사...",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55473"
+    },
+    {
+     "title": "DL이앤씨, '심야 호출' 갑질 논란에 긴급 이사회…3일 결과 공개",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001366"
+    },
+    {
+     "title": "'심야 직원 호출' 논란에…DL이앤씨 이사회 대응 논의",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T12:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980918?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "남경주 탄원서 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-02T11:58:00.000Z",
    "exclusive": true,
    "capped": false,
@@ -93,187 +254,91 @@
      "link": "https://m.entertain.naver.com/article/437/0000523667"
     },
     {
-     "title": "유준상, 남경주 탄원서 철회...\"피해자께 진심으로 사죄\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T13:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441475?sid=103"
+     "title": "유준상 이어 송승환도 남경주 탄원서 철회",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T12:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291690"
     },
     {
-     "title": "송승환, '제자 성폭행 실형' 남경주 탄원서 철회 입장 밝혔다…피해자에...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T13:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086283"
+     "title": "송승환, 성난 여론에 발등 불 떨어지자 '제자 성폭행 혐의' 남경주 탄원...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-02T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495343"
     }
    ]
   },
   {
-   "keyword": "소득세법 본회의 통과",
+   "keyword": "가결",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[`26 본회의 통과] 미래대응기금 설치법, 찬성 158명으로 가결",
+     "press": "sejungilbo.com",
+     "publishedAt": "2026-12-02T13:18:00.000Z",
+     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61422"
+    },
+    {
+     "title": "국회 본회의, 미래대응기금 설치법 가결",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T13:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477467?sid=100"
+    },
+    {
+     "title": "미래대응기금 설치 및 운용 법률안 본회의 가결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T13:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323673?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈, 제명 무효 소송 제기",
    "sources": [
     "nate"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T12:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "가상자산 과세 2029년으로…소득세법 개정안 본회의 통과",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-02T13:02:00.000Z",
-     "link": "https://dealsite.co.kr/articles/173991"
-    },
-    {
-     "title": "'가상자산 과세 2년 유예' 소득세법, 본회의 통과",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T13:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441473?sid=100"
-    },
-    {
-     "title": "가상자산 과세 2029년으로 2년 유예…소득세법 개정안 통과",
-     "press": "insightkorea.co.kr",
-     "publishedAt": "2026-12-02T12:58:00.000Z",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260369"
-    }
-   ]
-  },
-  {
-   "keyword": "한지 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T11:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"한지 유네스코 등재 자랑스러워…보존·전승·세계화 지원\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T13:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851107?sid=100"
-    },
-    {
-     "title": "함양 전통한지 제작기술 유네스코 인류무형유산 등재",
-     "press": "gnmaeil.com",
-     "publishedAt": "2026-12-02T13:04:00.000Z",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=599969"
-    },
-    {
-     "title": "'한지' 인류의 무형유산 됐다…한국 24번째 유네스코 등재",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654905?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티 해령",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 8,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T11:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "베스티 “5년 활동했는데…인당 빚 1억·통장잔고는 0원” (유퀴즈)",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T13:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005772536"
-    },
-    {
-     "title": "베스티, 5년 활동에 빚만 인당 1억 \"쓸만한 이력이 '고졸' 뿐\" ('유퀴즈'...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T13:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471752"
-    },
-    {
-     "title": "베스티 해령, 5년 활동에 남은 건 1억 빚-고졸 학력 뿐‥현재까지 5년째...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T13:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193508"
-    }
-   ]
-  },
-  {
-   "keyword": "대구 대 화성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T12:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대팍의 왕' 세징야, 극적인 동점골...대구FC, 화성과 비기며 PO 진출",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-02T12:54:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732136"
-    },
-    {
-     "title": "세징야 동점골로 살아난 대구FC, K리그2 플레이오프행",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-02T12:54:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092981"
-    },
-    {
-     "title": "대구FC, 승격 한걸음 가까이",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T12:45:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009323660"
-    }
-   ]
-  },
-  {
-   "keyword": "티오더",
-   "sources": [
-    "google"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-02T11:52:00.000Z",
+   "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“어느 식당, 몇 번 테이블까지”…‘태블릿 35만대 보급’ 티오더 해킹",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T13:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419252?sid=102"
+     "title": "한동훈 반격의 서막…국민의힘 '제명 무효' 첫 법적 소송",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356218"
     },
     {
-     "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-02T12:54:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028335"
+     "title": "[김종석의 왜]“험난한 전쟁”…한동훈, ‘제명 무효’ 소송",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-02T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369457?sid=100"
     },
     {
-     "title": "테이블 주문업체 티오더 해킹 파문…고객 방문 기록까지 노출",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T12:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849462"
+     "title": "\"조작 제명 무효\" 한동훈, 소송·효력정지 가처분 신청",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567185"
     }
    ]
   },
   {
-   "keyword": "법원 판사회의 탄핵 반대 확산",
+   "keyword": "법원 탄핵 반대 확산",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -304,12 +369,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-02T11:43:00.000Z",
+   "firstArticleAt": "2026-12-02T12:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검 '150억대 입찰 비리' 선거물품업체 3명 구속영장 청구",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T13:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523668?sid=102"
+    },
     {
      "title": "\"SNS로 대상 물색·현금 61만 원 강탈\"...구속영장 신청",
      "press": "ytn.co.kr",
@@ -321,19 +392,45 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-02T12:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002441459?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "수리온 헬기 부품 낙하",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T12:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비행 중 수리온, 날개 부품 떨어져 고속도로에 낙하",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305775?sid=100"
     },
     {
-     "title": "선관위 특검, '선거물품 납품 비리' 업체 대표 3명 구속영장 청구",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T12:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932312?sid=102"
+     "title": "경부고속도로 하늘에서 ‘쿵’ 떨어진 물체…날아가던 육군 헬기 부품",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-02T12:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837202?sid=100"
+    },
+    {
+     "title": "4성 장군 내리자마자…경부고속도로에 헬기 부품 뚝",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361270?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1974,
+  "flagged": 1983,
   "matched": 927,
   "avgLeadMin": 712,
   "recent": [
