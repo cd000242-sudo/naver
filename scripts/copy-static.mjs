@@ -675,6 +675,7 @@ try {
     'issueCollectConsent.js',
     'photoCheckChoice.js',      // [2026-11-15] photo-check choice window + retry loop (issueCollectMode / headingImageGen use it)
     'issueCollectArticle.js',   // [2026-11-03] intro + whole article body for the plan model (before issueCollectMode)
+    'issueCollectPlacement.js', // [2026-12-02 v2.11.421] slot decision (AI picture gives way to a real photo) + summary line (before issueCollectMode)
     'issueCollectMode.js',
     // ✅ [공식문서 캡처] 경제·지원금 글 공식 페이지 캡처 모드
     'docCaptureMode.js',

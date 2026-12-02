@@ -891,6 +891,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/renderer/modules/issueCollectArticle.ts',
   'src/renderer/modules/issueCollectConsent.ts',
   'src/renderer/modules/issueCollectMode.ts',
+  'src/renderer/modules/issueCollectPlacement.ts',
   'src/renderer/modules/ldbAutoDraftSave.ts',
   'src/renderer/modules/ldbDestinationSelection.ts',
   'src/renderer/modules/ldbDraftImport.ts',

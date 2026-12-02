@@ -7,6 +7,7 @@
 import { ensureIssueCopyrightConsent, ensureIssueVisionChoice } from './issueCollectConsent.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
 import { ISSUE_COLLECT_TITLE_ONLY_HINT, issueCollectReadArticleBody, issueCollectReadIntro } from './issueCollectArticle.js';
+import { issueCollectKeptLine, issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
 
 // Globals provided by other inlined modules (single-scope bundle).
 declare function getCurrentImageHeadings(): any[];
@@ -208,7 +209,7 @@ export async function runIssueEndgameCollect(
     ).trim();
     const postId = `issue-${Date.now()}`;
 
-    let placedCount = 0;
+    let placedCount = 0; let replacedCount = 0; let keptCount = 0; let emptyCount = 0;
     let savedToDisk = 0;
     const placedForUI: any[] = [];
     try { progressModal?.update?.(96, '💾 수집 이미지를 디스크에 저장하고 배치하는 중...'); } catch { /* ignore */ }
@@ -233,18 +234,21 @@ export async function runIssueEndgameCollect(
         }
 
         if (placedUrls.length === 0) {
+            emptyCount++;
             appendLogFn(`ℹ️ "${heading}" → 깨끗한 이미지 없음, 빈 슬롯 유지 (AI 생성 안 함)`);
             continue;
         }
 
-        const existing = ImageManager?.getImages?.(heading);
-        if (existing && existing.length > 0) {
-            appendLogFn(`ℹ️ "${heading}" 이미 이미지 있음 — UI 배치 생략 (디스크 저장은 완료)`);
+        // [v2.11.421] A slot that already holds a picture: an engine-drawn one gives way to the real photo, a real one stays.
+        const slotAction = issueCollectSlotAction(ImageManager?.getImages?.(heading));
+        if (slotAction === 'keep-existing') {
+            keptCount++;
+            appendLogFn(issueCollectKeptLine(heading));
             continue;
         }
 
-        // [2026-08-17] 소제목당 다중 배치 — 클린 상위 N장을 전부 ImageManager에 넣는다.
-        placedUrls.forEach((placedUrl, idx) => {
+        // [2026-08-17] 소제목당 다중 배치 — 클린 상위 N장을 전부 ImageManager에 넣는다(바꿀 때는 대표 한 장만).
+        (slotAction === 'replace-ai' ? placedUrls.slice(0, 1) : placedUrls).forEach((placedUrl, idx) => {
             const saved = savedByUrl[placedUrl] || {};
             const entry = {
                 url: placedUrl,
@@ -259,35 +263,37 @@ export async function runIssueEndgameCollect(
                 // Publisher + article page from main (og:site_name, else host) — same source line as 관련 사진 찾기.
                 ...(result.sources?.[placedUrl] ? { sourceUrl: result.sources[placedUrl].sourceUrl, caption: result.sources[placedUrl].caption } : {}),
             };
-            ImageManager?.addImage?.(heading, entry);
+            if (slotAction === 'replace-ai') ImageManager?.setImage?.(heading, entry);
+            else { ImageManager?.addImage?.(heading, entry); placedCount++; }
             if (idx === 0) placedForUI.push({ ...entry });
-            placedCount++;
         });
+        if (slotAction === 'replace-ai') { replacedCount++; appendLogFn(issueCollectReplacedLine(heading)); }
     }
 
     if (placedForUI.length > 0) {
         try {
-            (window as any).generatedImages = placedForUI;
-            (window as any).imageManagementGeneratedImages = placedForUI;
-            try { displayGeneratedImages(placedForUI); } catch { /* grid not mounted */ }
-            try { updatePromptItemsWithImages(placedForUI); } catch { /* cards not mounted */ }
+            // A replacement leaves other slots' pictures in place: redraw from the whole list, not only the new photos.
+            const uiImages = replacedCount > 0 && typeof ImageManager?.getAllImages === 'function' ? ImageManager.getAllImages() : placedForUI;
+            (window as any).generatedImages = (window as any).imageManagementGeneratedImages = uiImages;
+            try { displayGeneratedImages(uiImages); } catch { /* grid not mounted */ }
+            try { updatePromptItemsWithImages(uiImages); } catch { /* cards not mounted */ }
             try { updateReserveImagesThumbnails(); } catch { /* reserve UI not mounted */ }
         } catch (e: any) {
             console.warn(`${ISSUE_COLLECT_LOG} UI 갱신 실패 (저장은 정상): ${e?.message}`);
         }
     }
 
-    appendLogFn(`✅ 이슈 끝판왕 수집 완료: ${placedCount}개 배치 / ${savedToDisk}개 디스크 저장`);
+    appendLogFn(issueCollectSummaryLine({ placed: placedCount, replaced: replacedCount, kept: keptCount, empty: emptyCount, savedToDisk }));
     if (savedToDisk > 0) appendLogFn(`📁 저장 위치: Downloads/naver-blog-images/${postTitle}/`);
     try {
         progressModal?.complete?.(true, {
             successTitle: '이슈 수집 완료',
             successIcon: '🏆',
-            successLog: `${placedCount}개 배치 · ${savedToDisk}개 디스크 저장${savedToDisk > 0 ? ` (Downloads/naver-blog-images/${postTitle}/)` : ''}`,
+            successLog: `${placedCount + replacedCount}칸 배치 · ${savedToDisk}장 저장${savedToDisk > 0 ? ` (Downloads/naver-blog-images/${postTitle}/)` : ''}`,
         });
     } catch { /* ignore */ }
     try {
         window.dispatchEvent(new CustomEvent('image-collection-completed', { detail: { savedToDisk, postTitle } }));
     } catch { /* ignore */ }
-    return placedCount;
+    return placedCount + replacedCount;
 }
