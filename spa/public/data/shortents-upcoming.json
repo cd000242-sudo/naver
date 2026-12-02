@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T23:46:08.896Z",
+ "builtAt": "2026-12-02T23:56:12.382Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 57,
+   "articles90": 59,
    "recent20": 17,
-   "press": 39,
-   "firstArticleAt": "2026-12-02T22:18:00.000Z",
+   "press": 42,
+   "firstArticleAt": "2026-12-02T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내년 농식품부 예산 22조 8536억 원 확정…증가율·증가액 모두 '역대 최...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216429?sid=103"
+     "title": "여야, 2027년도 예산 825조 원 합의…정부안보다 4조1000억 원 순증",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T23:54:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770760"
     },
     {
-     "title": "사상 최대 825조원 내년도 예산안 국회 통과…민생·일자리·안전 분야 ...",
-     "press": "public25.com",
+     "title": "중기부 내년 예산 18.3조 '역대 최대'…모태펀드 1.1조·소상공인 융자 ...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T23:52:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026479"
+    },
+    {
+     "title": "국토부 내년 예산 69.4조 '역대 최대'…주거·교통에 방점",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613557?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 방문",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 47,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T22:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北 \"김정은, 톈진 도시계획·문화거리 등 방문\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T23:52:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568396"
+    },
+    {
+     "title": "김정은, 극진한 대접 받고 귀국길…44년 만의 국빈 방중 총정리",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T23:46:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179936"
+    },
+    {
+     "title": "김정은, 톈진까지 찾아 중국 발전상 시찰…북중 밀착 경제협력으로 이어...",
+     "press": "newsian.co.kr",
      "publishedAt": "2026-12-02T23:44:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59601"
-    },
-    {
-     "title": "성평등부 예산 '역대 최대' 2조 1648억…스토킹 피해자 보호 강화",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324023?sid=102"
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102533"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T22:17:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T22:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,140 +107,12 @@
    ]
   },
   {
-   "keyword": "김정은 톈진 시찰",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T22:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 톈진까지 찾아 중국 발전상 시찰…북중 밀착 경제협력으로 이어...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-02T23:44:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102533"
-    },
-    {
-     "title": "北 “김정은·시진핑, 새로운 중요 문제에 일치한 공동 인식 이룩”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767136?sid=100"
-    },
-    {
-     "title": "北 김정은, 中 텐진서 도시계획관·고문화거리 등 방문…귀국길 오른 듯",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T23:36:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030013"
-    }
-   ]
-  },
-  {
-   "keyword": "전력",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T23:02:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "급등하는 전력株...美 데이터센터 리스크 완화에 인허가 법안 통과로 투...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013198?sid=101"
-    },
-    {
-     "title": "[모닝 리포트] \"한온시스템, 美 전력 인허가 간소화 호재…5거래일간 18...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T23:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000092"
-    },
-    {
-     "title": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-02T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492652?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "필라델피아 반도체 지수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T22:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국증시 주도권 바뀌었나…반도체주 줄하락 속 웃음 지은 '이곳'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T23:36:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179922"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 혼조 마감…엔비디아 등 반도체주 일제히 하락",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T23:20:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770717"
-    },
-    {
-     "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000061"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 GTC 깜짝 등장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T22:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 엔비디아 행사 깜짝 등장... 패널 세션서 20분 발언",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-02T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002447994?sid=105"
-    },
-    {
-     "title": "“2주 정도 자리 비워 미안”…GTC에 ‘깜짝 등장’ 젠슨 황이 소개한 물...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772587?sid=104"
-    },
-    {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 젠슨 황 AI반도체 중국 우회 반출 인정 소식...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-02T23:14:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306407"
-    }
-   ]
-  },
-  {
    "keyword": "중국 엔비디아 GPU 훈련",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 0,
    "press": 12,
    "firstArticleAt": "2026-12-02T22:31:00.000Z",
    "exclusive": false,
@@ -221,16 +125,80 @@
      "link": "https://www.etoday.co.kr/news/view/2656135"
     },
     {
-     "title": "중국 AI 기업들, 규제 우회로 찾았나…\"엔비디아 PC용 칩으로 훈련\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980958?sid=104"
-    },
-    {
      "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
      "press": "fnnews.com",
      "publishedAt": "2026-12-02T23:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
+    },
+    {
+     "title": "중국 AI 기업들, 규제 우회로 찾았나…\"엔비디아 PC용 칩으로 훈련\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980958?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황 CEO, 12시간 의회 조사 다음날 엔비디아 행사 깜짝 등장",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-02T23:46:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403011"
+    },
+    {
+     "title": "젠슨 황, 엔비디아 행사 깜짝 등장... 패널 세션서 20분 발언",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-02T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002447994?sid=105"
+    },
+    {
+     "title": "“2주 정도 자리 비워 미안”…GTC에 ‘깜짝 등장’ 젠슨 황이 소개한 물...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772587?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민수 데뷔골",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T22:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "골 취소됐다고 포기하지 않았다…'韓 축구 샛별' 김민수, 16경기 만에 감...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-02T23:50:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090842"
+    },
+    {
+     "title": "유럽서 빛난 샛별들…김민수 레인저스 데뷔골, 18세 김예건도 첫 득점",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T23:48:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009324034"
+    },
+    {
+     "title": "\"믿기지 않는다… 팀에 도움이 돼 행복해\" 김민수의 감격 인터뷰, 첫 도...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-02T23:44:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149499"
     }
    ]
   },
@@ -239,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T22:17:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,14 +235,79 @@
    ]
   },
   {
+   "keyword": "양홍원 몸싸움 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-02T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대낮에 상의 벗고 길거리 난투극…양홍원·류하이프, 반나절 만에 화해...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005772604"
+    },
+    {
+     "title": "'양홍원과 길거리 난투극' 류하이프, 직접 \"화해\" 알렸다..SNS에 투샷·좋...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T23:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648367"
+    },
+    {
+     "title": "\"이혼한 지 얼마 됐다고...\"...래퍼 양홍원, 웃통 벗고 길거리 난투극 [...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441587?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "워렌 버핏",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T23:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "금융위기 때 BYD에 베팅한 버핏…전기차 성장사에 남긴 발자취",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-02T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448000?sid=103"
+    },
+    {
+     "title": "“내가 죽으면 주가 오를 것”…96세 버핏의 예측, 실제로 벌어진 일",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T23:48:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179926"
+    },
+    {
+     "title": "애플 홈의 흑백 첫 화면…워런 버핏 향한 추모 물결 [소셜픽]",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T23:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523695?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "김현이 추모",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T22:26:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -297,77 +330,12 @@
      "link": "https://m.entertain.naver.com/article/108/0003491724"
     }
    ]
-  },
-  {
-   "keyword": "양홍원 몸싸움 논란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'양홍원과 길거리 난투극' 류하이프, 직접 \"화해\" 알렸다..SNS에 투샷·좋...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T23:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648367"
-    },
-    {
-     "title": "\"이혼한 지 얼마 됐다고...\"...래퍼 양홍원, 웃통 벗고 길거리 난투극 [...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441587?sid=102"
-    },
-    {
-     "title": "'양홍원 몸싸움' 류하이프, 반나절 만에 화해 \"이 새X 드디어 자네\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-02T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004471805"
-    }
-   ]
-  },
-  {
-   "keyword": "워렌 버핏",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "애플 홈의 흑백 첫 화면…워런 버핏 향한 추모 물결 [소셜픽]",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523695?sid=104"
-    },
-    {
-     "title": "'6살 입맛' 워렌버핏, 생전에 콜라 아이스크림 등 단 것 투자까지 즐겨",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-02T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162962?sid=104"
-    },
-    {
-     "title": "\"절대 돈을 잃지 마라\"...명언 속에 담긴 버핏의 철학 [앵커리포트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441585?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2010,
-  "matched": 962,
+  "flagged": 2008,
+  "matched": 961,
   "avgLeadMin": 733,
   "recent": [
    {
