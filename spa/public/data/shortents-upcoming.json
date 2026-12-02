@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T22:55:46.926Z",
+ "builtAt": "2026-12-02T23:05:52.705Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "뉴욕증시 혼조 마감",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 39,
+   "recent20": 7,
+   "press": 37,
+   "firstArticleAt": "2026-12-02T21:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, 젠슨황 변수에 AI주 약세…다우 7거래일째 상승",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106847"
+    },
+    {
+     "title": "뉴욕증시, AI주 약세 속 혼조…국제유가, 이틀째 상승",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-02T22:58:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889795"
+    },
+    {
+     "title": "뉴욕증시, AI주 약세 속 혼조‥다우 7거래일째 상승",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539674?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "예산",
    "sources": [
     "google"
    ],
-   "articles90": 36,
-   "recent20": 15,
-   "press": 28,
-   "firstArticleAt": "2026-12-02T22:02:00.000Z",
+   "articles90": 43,
+   "recent20": 35,
+   "press": 29,
+   "firstArticleAt": "2026-12-02T22:35:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "[한컷세상] 여야가 손잡으니 예산은 뻥튀기, 국민 지갑은 홀쭉",
-     "press": "bigtanews.co.kr",
-     "publishedAt": "2026-12-02T22:54:00.000Z",
-     "link": "https://www.bigtanews.co.kr/article/view/big202612030002"
+     "title": "교육부 내년 예산 119조 확정…지방국립대 신입생 등록금 전액 지원",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656123"
     },
     {
-     "title": "새해 산업부 예산 역대 최대 규모 13조 4281억원 확정",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-02T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002447989?sid=105"
+     "title": "남인순 \"825조 예산안 여야 합의 통과…민생 우선\"",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722554"
     },
     {
-     "title": "산업부 내년 예산 13.4조 '역대 최대'…제조 AI·반도체·지역성장에 집...",
-     "press": "electimes.com",
-     "publishedAt": "2026-12-02T22:52:00.000Z",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=375618"
+     "title": "기후부, 내년도 예산 25조1986억원 확정…메가프로젝트·탄소중립 집중",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419368?sid=102"
     }
    ]
   },
   {
-   "keyword": "김정은 톈진 방문",
+   "keyword": "워런 버핏 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T21:26:00.000Z",
-   "exclusive": false,
+   "articles90": 24,
+   "recent20": 6,
+   "press": 23,
+   "firstArticleAt": "2026-12-02T21:36:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 귀국길...첫 국빈 방중서 시진핑과 이틀 연속 회동",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-02T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080678?sid=104"
+     "title": "\"현금 90%는 S&P 500에, 나머지 10%는…\" 버핏이 '아내 몫' 신탁에 남긴 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613520?sid=101"
     },
     {
-     "title": "\"김정은, 방중 마지막 날 톈진 찾아 유람선 타고 야경 즐겨\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980943?sid=100"
+     "title": "“좋아하는 음식에 돈도 걸었다”…워런 버핏의 남다른 식습관과 투자 ...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688858?sid=101"
     },
     {
-     "title": "김정은, 첫 국빈방중 마무리… 베이징서 관계 다지고 톈진서 개발 구상",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T22:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454264"
+     "title": "'수익률 610만%' 워런 버핏 96세로 별세…재산 99% 기부",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-02T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980948?sid=104"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "keyword": "김정은 시진핑 공동인식",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T21:26:00.000Z",
+   "articles90": 23,
+   "recent20": 8,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T21:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 상원 청문회 앞두고 GTC 깜짝 등장...“국가안보·보안 중요”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-02T22:52:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73898"
+     "title": "김정은, 방중 마지막 날 톈진行…\"도시 건설 경험 교류\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557854?sid=100"
     },
     {
-     "title": "‘젠슨 황 리스크’에 엔비디아 3%↓…나스닥 반등세 꺾여[투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731835?sid=101"
+     "title": "북한 “김정은, 톈진서 도시계획전람관·고문화거리 등 방문”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306014?sid=100"
     },
     {
-     "title": "젠슨 황, GTC 깜짝 등장…\"미국 AI 개발 더 빨라져야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449966?sid=101"
+     "title": "北 \"김정은, 톈진서 도시계획전람관·고문화거리 등 방문\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T22:58:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026478"
     }
    ]
   },
@@ -111,158 +143,158 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T21:30:00.000Z",
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T21:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "호르무즈서 美·이란 교전 격화…국제유가 95달러 돌파",
+     "title": "국제유가, 美·이란 교전 격화에 이틀째 상승…WTI 0.7%↑",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82268"
+    },
+    {
+     "title": "뉴욕증시, AI주 약세 속 혼조…국제유가, 이틀째 상승",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-02T22:58:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889795"
+    },
+    {
+     "title": "국제유가, 호르무즈 긴장 고조에 상승⋯브렌트유 95달러대",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T22:56:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500070"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T21:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“2주 자리 비워 미안”…GTC 깜짝 등장한 젠슨 황, 국가안보 강조",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013196?sid=105"
+    },
+    {
+     "title": "뉴욕증시, 젠슨황 변수에 AI주 약세…다우 7거래일째 상승",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106847"
+    },
+    {
+     "title": "젠슨 황, GTC 행사에 깜짝 등장…AI칩 중국 유출 의혹 언급 안 해",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-02T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166536?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T21:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 사흘간 의회 출입…엔비디아 하락에 반도체 약세",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55475"
+    },
+    {
+     "title": "[속보] 삼전닉스 프리장 1%↓ … 젠슨황 리스크에 美 반도체 2% 하락",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-02T23:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350014.html"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 반도체 약세 속 혼조 마감",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932439?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "전력",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 7,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신재생 덕 본 광주, 10년간 전력자립률 두 배 '껑충'",
+     "press": "mdilbo.com",
+     "publishedAt": "2026-12-02T23:04:00.000Z",
+     "link": "http://www.mdilbo.com/detail/c3QycN/761093"
+    },
+    {
+     "title": "美 송전망 건설 빨라진다…“전력기기주 수혜 기대”",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419353?sid=101"
+     "publishedAt": "2026-12-02T23:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419367?sid=101"
     },
     {
-     "title": "유가·달러·美국채금리 '상승'에도...국제금값 1.75% '상승', 무슨 일?",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-02T22:34:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173719"
-    },
-    {
-     "title": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 ...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-02T22:34:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975752"
+     "title": "KB증권 \"LS, 美 전력 인허가 간소화 법안 수혜…목표가 유지\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-02T23:02:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327243/?sc=Naver"
     }
    ]
   },
   {
-   "keyword": "젠슨 황, AI와 국가안보",
+   "keyword": "모레노 감독",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T21:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 상원 청문회 앞두고 GTC 깜짝 등장...“국가안보·보안 중요”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-02T22:52:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73898"
-    },
-    {
-     "title": "‘젠슨 황 리스크’에 엔비디아 3%↓…나스닥 반등세 꺾여[투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731835?sid=101"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…\"미국 AI 개발 더 빨라져야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449966?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이강인 바르셀로나전 선발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'60분도 아닌 50분 조기 교체' 이강인 대굴욕! 73일 만의 득점 상승세 이...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-02T22:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000495372"
-    },
-    {
-     "title": "'야말 마법'에 막힌 이강인의 설욕...'골대 불운' ATM, 바르사에 1-2 敗",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T22:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/629/0000557853"
-    },
-    {
-     "title": "이강인, 바르셀로나전 선발 출전…후반 8분 조기 교체",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786678"
-    }
-   ]
-  },
-  {
-   "keyword": "러트닉 상원 증언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T21:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대중 수출통제 부실 의혹' 美 상무 17일 상원 출석해 증언키로",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-02T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539672?sid=104"
-    },
-    {
-     "title": "美 상무, 엔비디아 대중 칩 수출 논란에 17일 상원 증언",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-02T22:06:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350003.html"
-    },
-    {
-     "title": "美 상무, 엔비디아 스캔들 청문회 비공개 증언...외압 의혹",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613496?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 12월 3일 운세",
-   "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-02T21:30:00.000Z",
+   "firstArticleAt": "2026-12-02T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 띠별 운세] 2026년 12월 3일 목요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-02T22:54:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771466"
+     "title": "'정식 사령탑' 된 모레노…\"한국 위해 큰일 이루겠다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T22:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001407713"
     },
     {
-     "title": "[AI] 오늘의 띠별 운세...2026.12.3(목요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68842"
+     "title": "‘정식 감독’된 모레노, “대한민국을 위해 큰일!”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T22:37:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/056/0012306001"
     },
     {
-     "title": "[오늘의 운세] 3일 목요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T21:30:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196255"
+     "title": "[이슈종합] 825조원 내년 예산안 통과·모레노 축구대표팀 감독 선임·조...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454256"
     }
    ]
   },
@@ -301,10 +333,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
-  "matched": 952,
-  "avgLeadMin": 731,
+  "flagged": 2009,
+  "matched": 955,
+  "avgLeadMin": 726,
   "recent": [
+   {
+    "keyword": "이해욱 회장 갑질 수사",
+    "hitKeyword": "DL 이해욱 갑질 논란",
+    "hitAt": "2026-12-03T08:00:00+09:00",
+    "leadMin": 648
+   },
+   {
+    "keyword": "이해욱 DL 회장 수사",
+    "hitKeyword": "DL 이해욱 갑질 논란",
+    "hitAt": "2026-12-03T08:00:00+09:00",
+    "leadMin": 578
+   },
+   {
+    "keyword": "여의도 화재",
+    "hitKeyword": "여의도 파크원 화재",
+    "hitAt": "2026-12-03T08:00:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "이강인 바르셀로나전 선발",
+    "hitKeyword": "이강인 바르셀로나전 교체",
+    "hitAt": "2026-12-03T08:00:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "성호전자",
     "hitKeyword": "성호전자 주가 급락",
@@ -340,30 +396,6 @@
     "hitKeyword": "김희영 겨울 패션 공개",
     "hitAt": "2026-12-03T06:30:00+09:00",
     "leadMin": 9594
-   },
-   {
-    "keyword": "예산안 미래대응기금",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 6860
-   },
-   {
-    "keyword": "예산",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 5582
-   },
-   {
-    "keyword": "겨울",
-    "hitKeyword": "김희영 겨울 패션 공개",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 2900
-   },
-   {
-    "keyword": "변호사",
-    "hitKeyword": "반도체 기술유출 변호사 구속",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 2709
    }
   ]
  }
