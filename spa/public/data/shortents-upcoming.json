@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T15:02:57.525Z",
+ "builtAt": "2026-12-02T15:13:01.033Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "내년도 예산 국회 통과",
    "sources": [
     "nate"
    ],
-   "articles90": 78,
-   "recent20": 58,
-   "press": 42,
-   "firstArticleAt": "2026-12-02T13:38:00.000Z",
+   "articles90": 86,
+   "recent20": 25,
+   "press": 48,
+   "firstArticleAt": "2026-12-02T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑, 내년 예산안 국회 통과에 \"2년 연속 법정 기한 준수 높이 평가\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T15:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090717"
+     "title": "825조원 규모 내년도 예산안 국회 통과…정부안 대비 4.1조 순증",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162211?sid=100"
     },
     {
-     "title": "[사설] '사상 최대' 예산 더 늘린 여야… 견제 기능 포기",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-02T15:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000975"
+     "title": "'825조원' 내년 예산안 국회 통과…사상 최대 규모",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-02T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043718?sid=100"
     },
     {
-     "title": "청와대, 내년 예산안 통과에 \"민생 개선 체감 위해 집행에 총력\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932351?sid=100"
+     "title": "[825조 슈퍼예산] 부수법안 23건 국회 본회의 통과… 2년 연속 법정 시한...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-02T15:10:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261203000326b704"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-02T13:33:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T13:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,12 +75,76 @@
    ]
   },
   {
+   "keyword": "한지 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 7,
+   "press": 9,
+   "firstArticleAt": "2026-12-02T13:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한지, 유네스코 인류무형문화유산 등재⋯\"한지문화도시 원주가 중심\"",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235126?sid=102"
+    },
+    {
+     "title": "천년 전통 깃든 '한지' 유네스코 무형유산 등재",
+     "press": "kado.net",
+     "publishedAt": "2026-12-02T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214857?sid=103"
+    },
+    {
+     "title": "원주한지, 세계유산 등재 넘어 산업화 과제 산적",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-02T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235149?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "가결",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 7,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T14:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년도 예산안 가결 모습 담는 민주당 의원들",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477511?sid=100"
+    },
+    {
+     "title": "양양군의회 조례심사특위, 13건 전체 원안 가결",
+     "press": "kado.net",
+     "publishedAt": "2026-12-02T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214799?sid=102"
+    },
+    {
+     "title": "국회 본회의 가결되는 '2027년도 기금운용계획안'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T15:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000004"
+    }
+   ]
+  },
+  {
    "keyword": "베스티",
    "sources": [
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-02T13:59:00.000Z",
    "exclusive": false,
@@ -107,66 +171,34 @@
    ]
   },
   {
-   "keyword": "한지 유네스코 등재",
+   "keyword": "박홍근 장관의 예산안 설명",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-02T13:39:00.000Z",
+   "firstArticleAt": "2026-12-02T14:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "백 번의 손길 깃든 ‘한지’ 인류무형유산 됐다",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T14:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688787?sid=103"
+     "title": "내년 예산안, 본회의 법정시한 내 처리…올해보다 13.3% 늘어난 825조원...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851126?sid=100"
     },
     {
-     "title": "유네스코 등재된 한지 제작 전통···함양의 4대 기술, 다음 세대에 어...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-02T14:30:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133356"
+     "title": "'825조' 내년 예산안 국회 본회의 통과…2년 연속 법정시한 준수",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557847?sid=100"
     },
     {
-     "title": "안동한지, 세계가 인정한 '천년의 전통'…유네스코 인류무형문화유산 등...",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-02T13:56:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826247"
-    }
-   ]
-  },
-  {
-   "keyword": "가결",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 8,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T14:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]‘역대 최대 규모’ 825조 예산안 가결…원안보다 4조 증가",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T14:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837221?sid=100"
-    },
-    {
-     "title": "예산안 가결 뒤 인사말 하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477508?sid=100"
-    },
-    {
-     "title": "지방교육재정교부금법 일부개정법률안 수정안, 국회 본회의 가결",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162205?sid=100"
+     "title": "'825조' 역대 최대 내년 예산안, 국회 본회의 통과",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-02T14:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447733"
     }
    ]
   },
@@ -175,13 +207,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-02T14:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "4월 부친상 문희경 “거절했던 ‘보이스트롯’ 출연, 부모님께 한 가장...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-02T15:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001193520"
+    },
     {
      "title": "문희경, 딸 디스곡 발표 “나 무시하길래 화나서” 딸 반응은?(라스)",
      "press": "newsen.com",
@@ -193,44 +231,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-02T14:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005648291"
-    },
-    {
-     "title": "이재율, 탈모 예고하는 김구라에 \"A급 아니라고 악담하세요?\" (라스)",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T14:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086298"
-    }
-   ]
-  },
-  {
-   "keyword": "박홍근 장관의 예산안 설명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T14:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'825조' 역대 최대 내년 예산안, 국회 본회의 통과",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-02T14:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447733"
-    },
-    {
-     "title": "국회, '사상 최대' 825조 규모 내년도 예산안 처리…정부안 대비 4.1조 순...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T14:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001378"
-    },
-    {
-     "title": "2027년도 예산안 등 제안설명하는 박홍근 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T14:34:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001381"
     }
    ]
   },
@@ -270,9 +270,27 @@
  "hitRate": {
   "days": 7,
   "flagged": 1999,
-  "matched": 934,
-  "avgLeadMin": 715,
+  "matched": 937,
+  "avgLeadMin": 714,
   "recent": [
+   {
+    "keyword": "중국",
+    "hitKeyword": "김정은 중국 국빈 방문",
+    "hitAt": "2026-12-03T00:00:00+09:00",
+    "leadMin": 644
+   },
+   {
+    "keyword": "박정수 웨딩화보",
+    "hitKeyword": "박정수 유퀴즈 출연",
+    "hitAt": "2026-12-03T00:00:00+09:00",
+    "leadMin": 37
+   },
+   {
+    "keyword": "박정수, 정을영과 애정 표현",
+    "hitKeyword": "박정수 유퀴즈 출연",
+    "hitAt": "2026-12-03T00:00:00+09:00",
+    "leadMin": 17
+   },
    {
     "keyword": "한국거래소 정보 유출",
     "hitKeyword": "박보검 정보 유출 경고",
@@ -314,24 +332,6 @@
     "hitKeyword": "유준상 남경주 탄원 철회",
     "hitAt": "2026-12-02T23:00:00+09:00",
     "leadMin": 48
-   },
-   {
-    "keyword": "남경주 탄원서 논란",
-    "hitKeyword": "유준상 남경주 탄원 철회",
-    "hitAt": "2026-12-02T23:00:00+09:00",
-    "leadMin": 38
-   },
-   {
-    "keyword": "엔비디아 수출통제 강화",
-    "hitKeyword": "엔비디아 칩 밀수출",
-    "hitAt": "2026-12-02T22:30:00+09:00",
-    "leadMin": 2300
-   },
-   {
-    "keyword": "엔비디아",
-    "hitKeyword": "엔비디아 칩 밀수출",
-    "hitAt": "2026-12-02T22:30:00+09:00",
-    "leadMin": 534
    }
   ]
  }
