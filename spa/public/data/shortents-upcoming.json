@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T07:37:39.811Z",
+ "builtAt": "2026-12-02T07:47:47.926Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "한동훈 제명 무효 소송",
+   "keyword": "한지 유네스코 인류무형문화유산",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 57,
-   "recent20": 9,
-   "press": 53,
-   "firstArticleAt": "2026-12-02T06:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"절차, 내용 모두 잘못\"…한동훈, 마침내 제명무효소송·효력정지 가처...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162131?sid=100"
-    },
-    {
-     "title": "'법적 조치' 실행한 한동훈, 복당·당권 도전 셈법 복잡",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T07:34:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090401"
-    },
-    {
-     "title": "안상훈 \"한동훈, 복당 후 전당대회 출마 구상....가처분인용 200% 확신\"",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-02T07:32:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250945"
-    }
-   ]
-  },
-  {
-   "keyword": "한지 인류무형유산 등재",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 70,
+   "articles90": 77,
    "recent20": 14,
-   "press": 43,
+   "press": 45,
    "firstArticleAt": "2026-12-02T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안동한지 세계무형유산 등재 확정",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085208"
+     "title": "우리나라 전통한지 제작기술 유네스코 인류무형유산 등재",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-02T07:46:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021177"
     },
     {
-     "title": "李대통령 \"한지 유네스코 등재, 참 자랑스러워…우리 문화의 정수\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202162659979"
+     "title": "李대통령 \"천년 전통 한지 세계유산 됐다…태권도 등재도 힘쓸 것\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323226?sid=100"
     },
     {
-     "title": "李 “씨름처럼 태권도 공동 등재 못 해 안타까워”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766937?sid=100"
+     "title": "\"한지 장인 9명, 평균 연령 72세\"...한지 계승은 사라지는 추세?",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523598?sid=103"
     }
    ]
   },
   {
-   "keyword": "김건희 매관매직 선고 생중계",
+   "keyword": "김건희 매관매직 생중계",
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 3,
+   "articles90": 41,
+   "recent20": 2,
    "press": 38,
-   "firstArticleAt": "2026-12-02T06:16:00.000Z",
+   "firstArticleAt": "2026-12-02T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내일 김건희 '매관매직' 대법 선고...생중계 예정",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441324?sid=102"
+    },
     {
      "title": "김건희 '매관매직' 상고심 생중계…3일 오전 11시",
      "press": "shinailbo.co.kr",
@@ -97,109 +71,70 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-02T07:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000194283?sid=102"
-    },
-    {
-     "title": "김건희 '매관매직' 대법 선고 내일 생중계",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T07:20:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545737"
-    }
-   ]
-  },
-  {
-   "keyword": "유네스코 인류무형문화유산 등재",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 55,
-   "recent20": 9,
-   "press": 37,
-   "firstArticleAt": "2026-12-02T06:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 “씨름처럼 태권도 공동 등재 못 해 안타까워”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766937?sid=100"
-    },
-    {
-     "title": "李대통령 \"한지 유네스코 등재, 참 자랑스러워…우리 문화의 정수\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202162659979"
-    },
-    {
-     "title": "안동한지 세계무형유산 등재 확정",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-02T07:36:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085208"
-    }
-   ]
-  },
-  {
-   "keyword": "박보검 정보 거래 경고",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 29,
-   "firstArticleAt": "2026-12-02T06:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박보검, 자신의 항공편·호텔 정보 판매에 직접 나서 “형사처벌 대상”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T07:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001208938?sid=102"
-    },
-    {
-     "title": "박보검, 항공권·호텔 정보 거래에 경고…“형사처벌 가능”",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T07:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523594"
-    },
-    {
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 경고…\"즉시 중단하라\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T07:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202161541918"
     }
    ]
   },
   {
    "keyword": "세종 중학교 흉기 난동 구속",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-12-02T06:11:00.000Z",
+   "articles90": 33,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종시 중학교 흉기 난동 30대 피의자 구속…범행 동기 질문엔 '침묵'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-02T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000557740?sid=102"
+     "title": "'세종 흉기난동' 30대 남성, 두 손 모으더니 \"진심으로 죄송합니다\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-02T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143488?sid=102"
     },
     {
-     "title": "세종 중학교 흉기난동 피의자 구속…법원 “도주할 염려 있다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569599?sid=102"
+     "title": "세종 중학교 흉기 난동 전 공무원 구속… \"도주 우려 있다\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969130?sid=102"
     },
     {
-     "title": "[속보] '세종시 중학교 흉기난동' 전 교육청 직원 구속",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-02T07:16:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=817961"
+     "title": "학교 안에서 벌어진 끔찍한 참극...교직원 살해한 30대 '구속' [자막뉴스...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441326?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "박상용 검사 징계위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박상용, 오는 10일 검사징계위 출석 통보...\"성실히 소명하고 오겠다\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613286?sid=102"
+    },
+    {
+     "title": "'직무정지' 박상용 검사 징계위, 오는 10일 열린다",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-02T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001980857?sid=102"
+    },
+    {
+     "title": "’쌍방울 대북송금 수사’ 박상용 검사, 10일 징계위 앞 “부당함 소명...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835043?sid=102"
     }
    ]
   },
@@ -208,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-02T06:10:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,79 +171,46 @@
    ]
   },
   {
-   "keyword": "박상용 검사 출석 통보",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "’쌍방울 대북송금’ 박상용 검사, 10일 검사징계위 출석…“부당함 소...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835043?sid=102"
-    },
-    {
-     "title": "'쌍방울 대북송금' 수사 박상용 검사, 10일 징계위 출석",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-02T07:32:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250942"
-    },
-    {
-     "title": "법무부, '대북송금 수사' 박상용 검사 징계위 10일 개최",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T07:22:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261202001153"
-    }
-   ]
-  },
-  {
    "keyword": "미래에셋",
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T06:16:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T06:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[증권가 소식] 미래에셋증권ㆍ신한투자증권(12.2)",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-02T07:28:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804284"
+     "title": "미래에셋자산운용, '미국3개지수액티브 ETF' 현장 행사…투자자 '접점'확...",
+     "press": "100ssd.co.kr",
+     "publishedAt": "2026-12-02T07:46:00.000Z",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215021"
     },
     {
-     "title": "미래에셋증권 런던법인 자회사, 영국 개인투자자 ETF 시장에 유동성 공...",
-     "press": "todayeconomic.com",
-     "publishedAt": "2026-12-02T07:24:00.000Z",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33087"
+     "title": "[더밸류 브리핑] 오늘의 증권사 소식...미래에셋증권·키움증권·우리투...",
+     "press": "thevaluenews.co.kr",
+     "publishedAt": "2026-12-02T07:44:00.000Z",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203944"
     },
     {
-     "title": "미래에셋증권, 영국 개인투자자 ETF 거래...유동성 공급 확대",
-     "press": "discoverynews.kr",
-     "publishedAt": "2026-12-02T07:22:00.000Z",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1108593"
+     "title": "미래에셋증권 런던법인 자회사, 영국 ETF 시장조성자 합류",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-02T07:42:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431480"
     }
    ]
   },
   {
    "keyword": "김우빈의 기프트 기대해!",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 12,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T06:10:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-02T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -333,15 +235,47 @@
    ]
   },
   {
+   "keyword": "성호전자",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T06:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "성호전자 대주주 일가, 미공개 정보 이용 혐의자 명단서 제외…전·현직...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851033?sid=101"
+    },
+    {
+     "title": "성호전자 주가, 12월 2일 애프터마켓 23,250원 9.88% 하락",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-02T07:42:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568321"
+    },
+    {
+     "title": "코스닥 '강보합'...원익홀딩스·HLB·성호전자·안랩은 '뚝'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-02T07:26:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173713"
+    }
+   ]
+  },
+  {
    "keyword": "법원 규탄 촉구",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T06:17:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -366,47 +300,14 @@
    ]
   },
   {
-   "keyword": "성호전자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T06:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스닥 '강보합'...원익홀딩스·HLB·성호전자·안랩은 '뚝'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-02T07:26:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173713"
-    },
-    {
-     "title": "성호전자 \"미공개정보 부당이득, 대주주 일가는 무관\"",
-     "press": "news.dealsitetv.com",
-     "publishedAt": "2026-12-02T07:22:00.000Z",
-     "link": "https://news.dealsitetv.com/articles/179536"
-    },
-    {
-     "title": "성호전자 전·현직 직원 2명 조사 대상…대주주 일가는 혐의자 명단에 ...",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-02T06:54:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028320"
-    }
-   ]
-  },
-  {
    "keyword": "안보포럼 참석 브런슨 사령관",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-02T06:14:00.000Z",
+   "firstArticleAt": "2026-12-02T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -433,11 +334,10 @@
   {
    "keyword": "재외공관장-경제 6단체 오찬",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-02T06:26:00.000Z",
    "exclusive": false,
@@ -468,39 +368,104 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T06:26:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 규탄 발언하는 장동혁 국민의힘 대표",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851026?sid=100"
+     "title": "규탄발언하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477117?sid=100"
     },
     {
-     "title": "국민의힘, 조작기소 특검법 도입 규탄",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323149?sid=100"
+     "title": "국힘, '조작기소 특검' 규탄 대회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477093?sid=100"
     },
     {
-     "title": "국힘, 조작기소 특검법 규탄 장외집회",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T07:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323103?sid=100"
+     "title": "[OBS 뉴스 오늘1] 북중동맹 '새 판' 짜나…'조작기소 특검' 출범 임박",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-02T07:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545719"
+    }
+   ]
+  },
+  {
+   "keyword": "거점 국립 대학교",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T06:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에너지공단-국립군산대, 해상풍력 O&M 기술 역량 강화 협약",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-02T07:40:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026333"
+    },
+    {
+     "title": "첫 민립대학 조선대, ‘지방대 존립’ 위해 국립대 전환 추진",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835031?sid=102"
+    },
+    {
+     "title": "에너지공단·국립군산대, 해상풍력 O&M 기술·인력 양성 맞손",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T06:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655924"
+    }
+   ]
+  },
+  {
+   "keyword": "유시민 민주당 독설",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T06:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T07:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441312?sid=100"
+    },
+    {
+     "title": "[여담야담] 이번에는 '동물농장'…유시민 또 '독설' 왜?",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407551?sid=100"
+    },
+    {
+     "title": "\"유시민 또 독설, 여론 권력에 취했나…민주진영 분열 키워\"[박영환의 ...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-02T06:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122722?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1956,
-  "matched": 910,
-  "avgLeadMin": 719,
+  "flagged": 1955,
+  "matched": 908,
+  "avgLeadMin": 721,
   "recent": [
    {
     "keyword": "항소",
