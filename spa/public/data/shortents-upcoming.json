@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T17:23:47.951Z",
+ "builtAt": "2026-12-02T17:33:51.895Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "내년 예산안 통과",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T15:56:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T16:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,12 +48,18 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-02T15:54:00.000Z",
+   "firstArticleAt": "2026-12-02T16:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…600여명 환호 속 건재 과시",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T17:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
+    },
     {
      "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
      "press": "newspim.com",
@@ -65,27 +71,28 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-02T16:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006419288?sid=101"
-    },
-    {
-     "title": "GTC 깜짝 등장 젠슨 황 \"실리콘밸리에 고립됐었다\"…앨리스 황엔 침묵",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323763?sid=104"
     }
    ]
   },
   {
    "keyword": "젠슨 황 의회 출석 영향",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-02T16:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…600여명 환호 속 건재 과시",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T17:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
+    },
     {
      "title": "젠슨 황, 불참 예고 뒤 엔비디아 연례 기술행사 깜짝 등장",
      "press": "newsis.com",
@@ -97,20 +104,14 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T16:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323763?sid=104"
-    },
-    {
-     "title": "“돈 아무리 많이 벌어도 평판 잃으면 끝”…버핏이 젠슨 황과 달랐던 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T16:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688796?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 933,
+  "flagged": 2003,
+  "matched": 932,
   "avgLeadMin": 706,
   "recent": [
    {
