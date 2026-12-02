@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T12:42:05.366Z",
+ "builtAt": "2026-12-02T12:52:08.699Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 0,
-   "press": 46,
-   "firstArticleAt": "2026-12-02T11:15:00.000Z",
+   "articles90": 35,
+   "recent20": 4,
+   "press": 35,
+   "firstArticleAt": "2026-12-02T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나금융, 은행장에 강성묵·카드 CEO에 오정택…外 7개사 대표 연임",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-02T12:22:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228045"
+     "title": "하나은행장에 하나증권 강성묵 사장 추천…하나카드 수장도 교체",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-02T12:46:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131326"
     },
     {
-     "title": "하나은행장에 강성묵 하나증권 대표…하나카드 대표엔 오정택 부행장",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219319"
+     "title": "하나은행장에 강성묵 부회장 낙점…하나카드엔 '홍보통' 오정택",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-02T12:46:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95414"
     },
     {
-     "title": "하나은행장 후보에 강성묵…하나금융, 9개 관계사 CEO 인사",
-     "press": "dongponews.net",
-     "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62051"
+     "title": "강성묵 하나금융 부회장, 차기 하나은행장 낙점…비은행 7곳은 연임",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-02T12:42:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730420"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 25,
    "recent20": 5,
-   "press": 19,
+   "press": 21,
    "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박재용·세징야가 살렸다…서울 이랜드·대구, PO서 ‘승격 티켓’ 놓고...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-02T12:36:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/011/0004688774"
+     "title": "‘천금 헤더 동점골’ 박재용 “이랜드 승격과 함께 나도 스텝업하고파...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T12:50:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612020251"
     },
     {
-     "title": "부산 꺾고 PO 진출, 세징야 만나는 서울E 김도균 감독 \"비겨도 되는 경기...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-02T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023110"
+     "title": "‘공격 앞으로’ 외친 김도균 서울 이랜드 감독 “대구전, 수세에 몰리...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T12:48:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001152961"
     },
     {
-     "title": "프로축구 서울 이랜드, 승격 플레이오프 진출...대구와 격돌",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T12:27:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003569672"
+     "title": "'창단 첫 1부' 서울 이랜드 vs '1년 만의 복귀' 대구FC, 외나무다리 격돌",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T12:43:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/119/0003162194"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "nate"
    ],
    "articles90": 21,
-   "recent20": 3,
+   "recent20": 2,
    "press": 19,
    "firstArticleAt": "2026-12-02T11:27:00.000Z",
    "exclusive": false,
@@ -108,66 +108,66 @@
    ]
   },
   {
+   "keyword": "조희대 탄핵안 보고 예정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T11:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비상계엄 D-1, '조희대 탄핵안' 완성...국힘 장외로",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441466?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 추진…신현영 \"진보 연합과 함께 개혁 과제\" vs 조...",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-02T12:44:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514721"
+    },
+    {
+     "title": "與, 조희대 탄핵안 9일 의총 보고…발의 시점은 결정 안돼",
+     "press": "donga.com",
+     "publishedAt": "2026-12-02T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003766983?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 13,
    "recent20": 3,
-   "press": 11,
+   "press": 13,
    "firstArticleAt": "2026-12-02T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'한지' 인류의 무형유산 됐다…한국 24번째 유네스코 등재",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T12:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654905?sid=103"
+    },
+    {
+     "title": "‘한지’ 유네스코 무형유산 등재…전승·활용 과제",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T12:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305781?sid=103"
+    },
+    {
      "title": "한지, 유네스코 인류무형유산됐다",
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-02T12:34:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567222"
-    },
-    {
-     "title": "세계가 인정한 '한지'···인류무형유산 등재",
-     "press": "jtv.co.kr",
-     "publishedAt": "2026-12-02T12:30:00.000Z",
-     "link": "https://jtv.co.kr/news/article.php?id=72434"
-    },
-    {
-     "title": "한지, 유네스코 인류무형유산 등재..경북 한지 세계화 탄력",
-     "press": "andongmbc.co.kr",
-     "publishedAt": "2026-12-02T12:24:00.000Z",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86058"
-    }
-   ]
-  },
-  {
-   "keyword": "BNK 시즌 첫 연승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T12:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[승리뷰] 시즌 첫 연승에도 아쉬움 삼킨 박정은 BNK 감독, “혼낼 것 투...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-02T12:39:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089699"
-    },
-    {
-     "title": "BNK, 하나은행 73-67 제압하고 시즌 첫 연승…이소희 23점 폭발",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T12:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291685"
-    },
-    {
-     "title": "여자농구 BNK, 하나은행 꺾고 시즌 첫 연승",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T12:20:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001407656"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-02T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구FC, 승격 향한 '플레이오프' 진출",
+     "title": "대구FC, 승격 한걸음 가까이",
      "press": "news1.kr",
-     "publishedAt": "2026-12-02T12:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009323651"
+     "publishedAt": "2026-12-02T12:45:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009323656"
     },
     {
-     "title": "서울 이랜드·대구FC, K리그1 승격 PO 진출…5일 목동 단판 격돌",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T12:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291687"
+     "title": "울음 터뜨린 화성FC 어린이팬",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T12:45:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009323659"
     },
     {
-     "title": "'대구의 왕' 세징야의 힘으로 대구FC PO 진출",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-02T12:23:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/088/0001043712"
+     "title": "3위 이랜드 vs 4위 대구, K리그1 승격 직행 티켓 두고 PO 격돌",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T12:43:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/056/0012305778"
     }
    ]
   },
@@ -209,12 +209,18 @@
     "nate"
    ],
    "articles90": 28,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T11:22:00.000Z",
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국회 첫 인사 나선 이용철 법무장관 \"새 형사사법체계 안착시킬 것\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419247?sid=102"
+    },
     {
      "title": "이용철 장관 취임하자 '박상용 징계위' 속도…10일 개최",
      "press": "news.tf.co.kr",
@@ -226,12 +232,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-02T12:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014359967?sid=100"
-    },
-    {
-     "title": "이용철 법무장관 국회 첫인사서 \"새 형사사법체계 안착시킬 것\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361265?sid=100"
     }
    ]
   },
@@ -240,10 +240,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T11:14:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,13 +272,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T11:13:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T11:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"SNS로 대상 물색·현금 61만 원 강탈\"...구속영장 신청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T12:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441464?sid=102"
+    },
     {
      "title": "경찰, 대전 '강도살인' 피의자 구속영장 신청",
      "press": "ytn.co.kr",
@@ -290,12 +296,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-02T12:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932312?sid=102"
-    },
-    {
-     "title": "선관위 특검, '150억대 선거용품 입찰 비리' 업체 대표 3명 구속영장 청...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T11:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654879?sid=102"
     }
    ]
   },
@@ -324,10 +324,10 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014359980?sid=100"
     },
     {
-     "title": "대화 나누는 김민석 대표와 기다리는 최민희",
+     "title": "김민석 민주당 대표 바라보는 최민희 의원",
      "press": "newsis.com",
      "publishedAt": "2026-12-02T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014359977?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014359976?sid=100"
     }
    ]
   },
@@ -336,30 +336,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 3,
    "press": 2,
    "firstArticleAt": "2026-12-02T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[`26 본회의 통과-조특법] 월세 세액공제 한도 1400만원으로 확대…'국내...",
+     "press": "sejungilbo.com",
+     "publishedAt": "2026-12-02T12:50:00.000Z",
+     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61411"
+    },
+    {
+     "title": "[`26 본회의 통과-부가세법] 음식점 의제매입·신용카드 세액공제 특례...",
+     "press": "sejungilbo.com",
+     "publishedAt": "2026-12-02T12:48:00.000Z",
+     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61417"
+    },
+    {
      "title": "[`26 본회의 통과-국기법] '삼쩜삼' '토스인컴'…세무플랫폼, 국세청이 ...",
      "press": "sejungilbo.com",
      "publishedAt": "2026-12-02T12:38:00.000Z",
      "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61416"
-    },
-    {
-     "title": "국회 본회의 열어 2025년 결산안 의결…올해도 지각 처리(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851103?sid=100"
-    },
-    {
-     "title": "[속보]국회 본회의 2025년 결산안 의결…1360건의 시정요구사항 담아",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851099?sid=100"
     }
    ]
   }
@@ -367,7 +367,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1973,
-  "matched": 926,
+  "matched": 925,
   "avgLeadMin": 717,
   "recent": [
    {
