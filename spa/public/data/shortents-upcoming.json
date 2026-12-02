@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T17:53:58.295Z",
+ "builtAt": "2026-12-02T18:04:02.044Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,47 +13,21 @@
   {
    "keyword": "젠슨 황, 의회와 GTC에서 깜짝 등장",
    "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T16:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…600여명 환호 속 건재 과시",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T17:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
-    },
-    {
-     "title": "젠슨 황, 불참 예고 뒤 엔비디아 연례 기술행사 깜짝 등장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T16:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360155?sid=104"
-    },
-    {
-     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-02T16:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000020"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 의회 출석 영향",
-   "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T16:30:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T16:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 복귀 후 첫 공개 발언 '몇 주 자리 비워 미안'…AI 개발 가속 촉...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-02T17:58:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001156"
+    },
     {
      "title": "젠슨 황, GTC 깜짝 등장…600여명 환호 속 건재 과시",
      "press": "fnnews.com",
@@ -65,44 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-02T16:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014360155?sid=104"
-    },
-    {
-     "title": "GTC 깜짝 등장 젠슨 황 \"실리콘밸리에 고립됐었다\"…앨리스 황엔 침묵",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323763?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "국회 예산안 통과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T16:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "825조원 내년도 예산안 국회 통과…정부안보다 4.1조원 늘어",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-02T17:06:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316827"
-    },
-    {
-     "title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-02T17:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486701?sid=100"
-    },
-    {
-     "title": "김민석, 예산안 통과에 \"성장·민생·재정 건정성 잡기 위한 의지 반영...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T16:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360154?sid=100"
     }
    ]
   }
