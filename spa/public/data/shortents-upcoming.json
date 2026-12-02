@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T17:03:41.369Z",
+ "builtAt": "2026-12-02T17:13:44.786Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T15:34:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T15:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "825조원 내년도 예산안 국회 통과…정부안보다 4.1조원 늘어",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-02T17:06:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316827"
+    },
     {
      "title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래...",
      "press": "khan.co.kr",
@@ -33,12 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-02T16:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014360154?sid=100"
-    },
-    {
-     "title": "역대 최대 규모 825조원 내년 예산안 국회 통과",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-02T16:24:00.000Z",
-     "link": "https://www.viva100.com/article/20261203500023"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-02T15:54:00.000Z",
    "exclusive": false,
@@ -109,9 +109,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 934,
-  "avgLeadMin": 713,
+  "flagged": 2003,
+  "matched": 933,
+  "avgLeadMin": 706,
   "recent": [
    {
     "keyword": "중국",
