@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T20:34:54.724Z",
+ "builtAt": "2026-12-02T20:44:58.275Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "젠슨 황, GTC 깜짝 등장!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T19:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'트레이드마크' 가죽재킷 벗은 젠슨 황, '엔비디아 GTC' 깜짝 등장",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T20:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851138?sid=101"
+    },
+    {
+     "title": "청문회 ‘모르쇠’ 질타받은 젠슨 황, 자사 개발자회의 깜짝 등장",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888979?sid=104"
+    },
+    {
+     "title": "젠슨 황, 워싱턴 기술행사 깜짝 방문…엔비디아 AI 사업 정상화 행보",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T20:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849499"
+    }
+   ]
+  },
+  {
+   "keyword": "한지 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T19:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백 번의 손길로 빚은 '한지'의 가치…유네스코 인류무형문화유산 등재",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T20:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932379?sid=103"
+    },
+    {
+     "title": "천 년을 견디는 '한지'...유네스코 인류무형유산 됐다",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441554?sid=103"
+    },
+    {
+     "title": "‘100번 손길’ 한지, 세계유산 오르다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-02T20:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705553?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "내년 예산안 통과",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T19:11:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T19:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,18 +112,12 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-02T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "김건희 '매관매직' 오늘 대법선고 생중계…'바쉐론시계'가 쟁점",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477554?sid=102"
-    },
     {
      "title": "'12·3계엄 2년' 대법, 김건희 '매관매직' 선고…TV 생중계",
      "press": "news1.kr",
@@ -67,75 +125,16 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009323813?sid=102"
     },
     {
+     "title": "김건희 '매관매직' 오늘 대법선고 생중계…'바쉐론시계'가 쟁점",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477554?sid=102"
+    },
+    {
      "title": "김건희 '매관매직' 대법 선고 생중계…2심 징역 5년",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-02T20:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932365?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한지 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T19:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천 년을 견디는 '한지'...유네스코 인류무형유산 됐다",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441554?sid=103"
-    },
-    {
-     "title": "‘100번 손길’ 한지, 세계유산 오르다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-02T20:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705553?sid=102"
-    },
-    {
-     "title": "경북 한지, 유네스코 인류무형문화유산 등재…전통기술 세계 인정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T20:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203025247931"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, GTC 깜짝 등장!",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T19:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 워싱턴 기술행사 깜짝 방문…엔비디아 AI 사업 정상화 행보",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-02T20:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849499"
-    },
-    {
-     "title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T19:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477547?sid=104"
-    },
-    {
-     "title": "청문회 중인 젠슨 황, GTC 깜짝 등장…\"모두에게 감사\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T19:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547311?sid=101"
     }
    ]
   }
