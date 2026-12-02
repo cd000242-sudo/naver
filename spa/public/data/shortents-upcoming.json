@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T13:32:22.632Z",
+ "builtAt": "2026-12-02T13:42:26.624Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "법안 본회의 통과",
+   "keyword": "국회 본회의 통과",
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 7,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T12:06:00.000Z",
+   "articles90": 71,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-02T12:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'국회 동의 없이 20%' 미래대응기금 국회 본회의 의결(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T13:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851118?sid=100"
+     "title": "'미래대응기금 설치' 법안 국회 본회의 통과…與 \"재정 댐 건설\" 野 \"태...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360044?sid=100"
     },
     {
-     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-02T13:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547304?sid=101"
+     "title": "1주택 종부세 공제 '거주 14억·비거주 12억' 법안 통과",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-02T13:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545815"
     },
     {
-     "title": "미래대응기금 설치법, 본회의 통과…1주택 실거주자 공제액 14억",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T13:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837213?sid=100"
+     "title": "[속보]미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 예산 ...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-02T13:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000162958?sid=100"
     }
    ]
   },
   {
-   "keyword": "차기 하나은행장에 강성묵",
+   "keyword": "종부세 공제 법안 통과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-02T12:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1주택자 종부세 공제액 차등 적용…실거주 14억·비거주 12억",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-02T13:40:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889760"
+    },
+    {
+     "title": "미래대응기금 신설 의결…실거주 1주택 종부세 공제 14억원",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-02T13:38:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55474"
+    },
+    {
+     "title": "1주택 종부세 공제 '거주 14억·비거주 12억' 법안 통과",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-02T13:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545815"
+    }
+   ]
+  },
+  {
+   "keyword": "하나은행장 강성묵 부회장",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T12:04:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,47 +107,15 @@
    ]
   },
   {
-   "keyword": "이해욱 DL 회장 수사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T12:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이해욱 DL그룹 회장, 퇴진해야… 경영복귀도 안 돼\"",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-02T13:28:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315629"
-    },
-    {
-     "title": "DL이앤씨, 이해욱 '갑질' 논란에 긴급 이사회",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-02T13:28:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248178"
-    },
-    {
-     "title": "이해욱 DL그룹 회장 '심야 호출' 고발에 경찰 수사…DL이앤씨 긴급 이사...",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-02T13:20:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55473"
-    }
-   ]
-  },
-  {
    "keyword": "서울 박재용 동점골",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-02T12:06:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-02T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,18 +144,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T12:06:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한지문화, 유네스코 인류무형유산 등재",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T13:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323684?sid=103"
+     "title": "‘한지, 유네스코 인류무형문화유산 등재’ 구자열 원주시장 “세계적...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-02T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001285088?sid=102"
     },
     {
      "title": "한지문화 등재 기념 만찬 참석한 허민 청장",
@@ -164,42 +164,42 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009323683?sid=103"
     },
     {
-     "title": "원주시, 유네스코 문화유산 등재 ‘한지’ 육성",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T13:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305904?sid=103"
+     "title": "한지문화, 유네스코 인류무형유산 등재",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323684?sid=103"
     }
    ]
   },
   {
-   "keyword": "남경주 탄원서 논란",
+   "keyword": "북한 러시아 군사지원 중단",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T12:09:00.000Z",
-   "exclusive": true,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T12:54:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유준상 이어 송승환도…'남경주 선처' 탄원서 철회 의사",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T13:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449888?sid=102"
+     "title": "러, 北과의 외교 갈등·군사지원 중단설 일축…\"우크라의 날조\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T13:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323697?sid=104"
     },
     {
-     "title": "송승환, '제자 성폭행' 남경주 탄원서 철회 “피해자께 사과”",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T13:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523667"
+     "title": "러 \"'북한의 군사지원 중단' 우크라 주장은 거짓\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T13:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441481?sid=104"
     },
     {
-     "title": "유준상 이어 송승환도 남경주 탄원서 철회",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T12:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291690"
+     "title": "우크라 “북한, 러시아 군사지원 일시 중단” 러 “꾸며낸 이야기” 반...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731775?sid=104"
     }
    ]
   },
@@ -208,13 +208,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-02T12:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[TVis] 베스티, 5년 활동 끝엔 ‘수입 0원·1억씩 빚’…“이력서에 고졸...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-02T13:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544842"
+    },
     {
      "title": "베스티, 다혜 남친 서동진이 매니저로…\"5년 활동 인당 1억 빚만 남아\" ...",
      "press": "tvreport.co.kr",
@@ -226,22 +232,17 @@
      "press": "mhnse.com",
      "publishedAt": "2026-12-02T13:14:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000495346"
-    },
-    {
-     "title": "베스티 “5년 활동했는데…인당 빚 1억·통장잔고는 0원” (유퀴즈)",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T13:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005772536"
     }
    ]
   },
   {
    "keyword": "가결",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-02T12:13:00.000Z",
    "exclusive": false,
@@ -254,16 +255,16 @@
      "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61422"
     },
     {
-     "title": "국회 본회의, 미래대응기금 설치법 가결",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T13:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477467?sid=100"
-    },
-    {
      "title": "미래대응기금 설치 및 운용 법률안 본회의 가결",
      "press": "news1.kr",
      "publishedAt": "2026-12-02T13:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323673?sid=100"
+    },
+    {
+     "title": "국회 본회의, 미래대응기금 설치법 가결",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T13:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477467?sid=100"
     }
    ]
   },
@@ -272,30 +273,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 6,
+   "press": 5,
    "firstArticleAt": "2026-12-02T13:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "박정수 \"♥정을영과 25주년...3년 살고 헤어질 줄\" (유퀴즈)[종합]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-02T13:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086287"
+    },
+    {
+     "title": "박정수, ♥정을영과 혐관 로맨스 \"보톡스 때문에 눈물 연기 거절\"('유퀴...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-02T13:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648267"
+    },
+    {
      "title": "박정수, 정경호 부친 정을영 감독과 웨딩화보 설득 비결 “영정사진 하...",
      "press": "newsen.com",
      "publishedAt": "2026-12-02T13:28:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001193510"
+    }
+   ]
+  },
+  {
+   "keyword": "판사회의 탄핵 반대 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T12:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙지법 직급별 판사회의 소집...'조희대 탄핵 반대' 안건 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T12:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441467?sid=102"
     },
     {
-     "title": "'사실혼 25년' 박정수, ♥정을영과 웨딩 화보 찍은 이유 \"영정 사진으로...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T13:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648266"
+     "title": "서울중앙지법, 부장판사 회의 소집…‘대법원장 탄핵 반대’ 공동입장...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486676?sid=102"
     },
     {
-     "title": "박정수 \"♥정을영, 만만치 않은 분\"…25년 만의 웨딩 화보 비화",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T13:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323690"
+     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
     }
    ]
   },
@@ -304,10 +337,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T12:07:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,72 +365,9 @@
    ]
   },
   {
-   "keyword": "한동훈, 제명 무효 소송 제기",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T12:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈 반격의 서막…국민의힘 '제명 무효' 첫 법적 소송",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-02T13:15:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356218"
-    },
-    {
-     "title": "[김종석의 왜]“험난한 전쟁”…한동훈, ‘제명 무효’ 소송",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-02T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369457?sid=100"
-    },
-    {
-     "title": "\"조작 제명 무효\" 한동훈, 소송·효력정지 가처분 신청",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-02T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567185"
-    }
-   ]
-  },
-  {
-   "keyword": "법원 탄핵 반대 확산",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T12:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 직급별 판사회의 소집...'조희대 탄핵 반대' 안건 논의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441467?sid=102"
-    },
-    {
-     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-02T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
-    },
-    {
-     "title": "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654890?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "수리온 헬기 부품 낙하",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -426,14 +396,70 @@
      "link": "https://n.news.naver.com/mnews/article/015/0005361270?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "한동훈, 제명 무효 소송 제기",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T12:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈 반격의 서막…국민의힘 '제명 무효' 첫 법적 소송",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-02T13:15:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356218"
+    },
+    {
+     "title": "[김종석의 왜]“험난한 전쟁”…한동훈, ‘제명 무효’ 소송",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-02T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369457?sid=100"
+    },
+    {
+     "title": "\"조작 제명 무효\" 한동훈, 소송·효력정지 가처분 신청",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567185"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1985,
-  "matched": 927,
+  "flagged": 1990,
+  "matched": 931,
   "avgLeadMin": 712,
   "recent": [
+   {
+    "keyword": "엔비디아 수출통제 강화",
+    "hitKeyword": "엔비디아 칩 밀수출",
+    "hitAt": "2026-12-02T22:30:00+09:00",
+    "leadMin": 2300
+   },
+   {
+    "keyword": "엔비디아",
+    "hitKeyword": "엔비디아 칩 밀수출",
+    "hitAt": "2026-12-02T22:30:00+09:00",
+    "leadMin": 534
+   },
+   {
+    "keyword": "전주 유치원 버스 사고",
+    "hitKeyword": "전주 유치원 버스 충돌",
+    "hitAt": "2026-12-02T22:30:00+09:00",
+    "leadMin": 310
+   },
+   {
+    "keyword": "전주 유치원 버스 충돌",
+    "hitKeyword": "전주 유치원 버스 충돌",
+    "hitAt": "2026-12-02T22:30:00+09:00",
+    "leadMin": 229
+   },
    {
     "keyword": "김정은 전용열차 베이징 출발",
     "hitKeyword": "김정은 시진핑 정상회담",
@@ -469,30 +495,6 @@
     "hitKeyword": "KIA FA 영입 전망",
     "hitAt": "2026-12-02T21:30:00+09:00",
     "leadMin": 3183
-   },
-   {
-    "keyword": "KIA 기금 전달",
-    "hitKeyword": "KIA FA 영입 전망",
-    "hitAt": "2026-12-02T21:30:00+09:00",
-    "leadMin": 3163
-   },
-   {
-    "keyword": "U-17 월드컵 0-3",
-    "hitKeyword": "U17 월드컵 한일전 패배",
-    "hitAt": "2026-12-02T21:30:00+09:00",
-    "leadMin": 809
-   },
-   {
-    "keyword": "모레노 감독",
-    "hitKeyword": "모레노 감독 정식 선임",
-    "hitAt": "2026-12-02T21:30:00+09:00",
-    "leadMin": 8
-   },
-   {
-    "keyword": "10대 피의자 송치",
-    "hitKeyword": "세종 흉기난동 피의자 구속",
-    "hitAt": "2026-12-02T21:00:00+09:00",
-    "leadMin": 7897
    }
   ]
  }
