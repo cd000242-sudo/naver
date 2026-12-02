@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T02:45:27.069Z",
+ "builtAt": "2026-12-02T02:55:33.529Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -14,32 +14,66 @@
    "keyword": "여야 예산안 합의",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 74,
+   "articles90": 69,
    "recent20": 9,
-   "press": 56,
-   "firstArticleAt": "2026-12-02T01:16:00.000Z",
+   "press": 52,
+   "firstArticleAt": "2026-12-02T01:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "여야, 시한 당일 예산 합의…825조 오늘 처리",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932075?sid=100"
+     "title": "여야 내년 예산 825조 원 합의…지역재정 지원 확대",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-02T02:52:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021127"
     },
     {
-     "title": "한병도 \"여야 내년도 예산 합의…수출의 온기를 내수로 잇는 다리 역할...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449545?sid=100"
+     "title": "여야, 내년도 예산안 합의… '825조원' 규모",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-02T02:48:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239306"
     },
     {
-     "title": "여야, 825조 예산안 전격 합의",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731541?sid=100"
+     "title": "靑, 여야 예산안 합의 환영…2년 연속 법정시한 내 처리 눈앞",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-02T02:46:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431286"
+    }
+   ]
+  },
+  {
+   "keyword": "철도망",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 58,
+   "recent20": 5,
+   "press": 48,
+   "firstArticleAt": "2026-12-02T01:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘 여의도] “철도망 103조 투입”",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-02T02:52:00.000Z",
+     "link": "https://www.kyeongin.com/article/1775820"
+    },
+    {
+     "title": "당정 \"5차 철도망 계획 103.6조원 규모…비수도권 60% 반영\"",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-02T02:52:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=544199"
+    },
+    {
+     "title": "‘GTX-D·E 노선’ 5차 철도망 반영...인천공항 연결 등 세부 노선 주목",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-02T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134739?sid=101"
     }
    ]
   },
@@ -49,13 +83,19 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 5,
+   "articles90": 48,
+   "recent20": 3,
    "press": 46,
    "firstArticleAt": "2026-12-02T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[현장] 코스닥 유명 상장사 M&A 정보 유출…1인 최대 100억원대 부당이득",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-02T02:52:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733690"
+    },
     {
      "title": "상장사·PEF 임원, 미공개 인수정보 공유…200억원대 부당이득 혐의",
      "press": "raonnews.com",
@@ -67,45 +107,38 @@
      "press": "slist.kr",
      "publishedAt": "2026-12-02T02:36:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=786507"
-    },
-    {
-     "title": "미공개 M&A 정보로 200억원 부당이득…상장사·PEF 임원 등 적발",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T02:34:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889439"
     }
    ]
   },
   {
-   "keyword": "철도망",
+   "keyword": "조희대 탄핵 추진",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 55,
-   "recent20": 5,
-   "press": 45,
-   "firstArticleAt": "2026-12-02T01:18:00.000Z",
+   "articles90": 60,
+   "recent20": 15,
+   "press": 43,
+   "firstArticleAt": "2026-12-02T01:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "황운하 의원 , “CTX 서대전역 연장 , 제5차 국가철도망 구축계획 정부...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-02T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033784?sid=102"
+     "title": "[속보] 서울중앙지법 부장판사회의 소집…탄핵 규탄 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932083?sid=102"
     },
     {
-     "title": "전북권 광역철도·서해안선.. 제5차 철도망 계획 '포함'",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-02T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049206?sid=102"
+     "title": "[속보] 서울중앙지법 부장판사회의 소집 결정…'대법원장 탄핵 규탄' 논...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932081?sid=102"
     },
     {
-     "title": "제5차 국가철도망 103.6조 확정…수서~평택 등 '병목 3곳' 선로 확충",
-     "press": "mygoyang.com",
-     "publishedAt": "2026-12-02T02:30:00.000Z",
-     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91509"
+     "title": "野, '조희대 탄핵 저지' 총력전…장외집회·단식까지 '단일대오'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009322312?sid=100"
     }
    ]
   },
@@ -114,30 +147,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 14,
+   "articles90": 49,
+   "recent20": 11,
    "press": 43,
-   "firstArticleAt": "2026-12-02T01:16:00.000Z",
+   "firstArticleAt": "2026-12-02T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려아연 최윤범 회장, 암참 ‘대미 투자 리더십 어워드’ 수상",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-02T02:44:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000102989"
+     "title": "현대차그룹, 한미 경제협력 공로로 암참 비즈니스 얼라이언스 어워드 수...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-02T02:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96366"
     },
     {
-     "title": "최윤범 고려아연 회장, 암참 '대미 투자 리더십' 수상…한미 광물 공급...",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-02T02:44:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90633"
+     "title": "고려아연 최윤범 회장, 암참 '대미 투자 리더십 어워드' 수상…한미 협...",
+     "press": "snmnews.com",
+     "publishedAt": "2026-12-02T02:50:00.000Z",
+     "link": "http://www.snmnews.com/news/articleView.html?idxno=578228"
     },
     {
-     "title": "최윤범 고려아연 회장, 암참 대미 투자 리더십 수상…\"韓美 경제 안보 ...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014358515?sid=101"
+     "title": "최윤범 고려아연 회장, '대미 투자 리더십 어워드' 수상",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-02T02:50:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250171.html"
     }
    ]
   },
@@ -146,62 +179,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 10,
-   "press": 38,
-   "firstArticleAt": "2026-12-02T01:34:00.000Z",
+   "articles90": 51,
+   "recent20": 6,
+   "press": 37,
+   "firstArticleAt": "2026-12-02T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"대외무역이 경제 근간…외교 조직·인력·예산 늘려야\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-02T02:52:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447653"
+    },
+    {
+     "title": "이재명 겨눈 유시민, 권력 경고한 이 대통령···여권의 미묘한 신경전",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-02T02:51:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499653"
+    },
     {
      "title": "\"이 대통령, 윤석열 닮아간다\" 유시민 발언에 민주 발끈…\"저주의 망언...",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-02T02:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980811?sid=100"
-    },
-    {
-     "title": "李대통령, 재외공관에 “문화와 기업 활동의 전초기지로 만들어야”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062367?sid=100"
-    },
-    {
-     "title": "[무등의 아침] 조국 “민주당 계파 갈등, 이재명 정부 염증으로 이어질...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305370?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 조희대 대법원장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T01:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "침묵 지킨 조희대, 들끓는 법조계…변협 원로부터 민변까지 \"탄핵 중단...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-02T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143445?sid=102"
-    },
-    {
-     "title": "조희대 \"탄핵 추진에 특별히 드릴 말씀 없다\"…4일 법원장회의 주목",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-02T02:14:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=329455"
-    },
-    {
-     "title": "조희대, 탄핵 관련 “제가 특별히 드릴 말씀은 없다”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-02T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766829?sid=102"
     }
    ]
   },
@@ -210,13 +211,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T01:20:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-02T01:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "남주혁·한소희 누아르 로코 온다...'선업튀' 작가X감독 '하트비트'",
+     "press": "nc.press",
+     "publishedAt": "2026-12-02T02:44:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632424"
+    },
     {
      "title": "남주혁X한소희, 로코 호흡…'하트비트', 주연 캐스팅",
      "press": "dispatch.co.kr",
@@ -228,12 +235,6 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-02T02:13:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000641902"
-    },
-    {
-     "title": "남주혁·한소희, 누아르 로코 '하트비트' 주연…비주얼 조합 완성",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-02T02:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002441100"
     }
    ]
   },
@@ -242,10 +243,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T01:17:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-02T01:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -270,44 +271,12 @@
    ]
   },
   {
-   "keyword": "청약",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T01:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'더샵 일산센트로' 전용 84㎡ 청약 2일 마감… 3일 당첨자 공개",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613018?sid=101"
-    },
-    {
-     "title": "‘고양 한신더휴 퍼스트원’, 최고 44.86대 1로 1순위 청약 마감",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006418861?sid=101"
-    },
-    {
-     "title": "'더샵 일산센트로' 2일 청약 마감...장기민간임대 229가구 공급",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-02T02:12:00.000Z",
-     "link": "https://magazine.hankyung.com/money/article/202612024214c"
-    }
-   ]
-  },
-  {
    "keyword": "엔화 환율",
    "sources": [
     "google"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-02T01:26:00.000Z",
    "exclusive": false,
@@ -334,34 +303,34 @@
    ]
   },
   {
-   "keyword": "김건우 지옥에서 온 판사2",
+   "keyword": "청약",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T01:21:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T01:36:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'지옥에서 온 판사2' 김재영→김건우 남주 바뀐다…\"출연 긍정 검토\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T02:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009322200"
+     "title": "'더샵 일산센트로' 전용 84㎡ 청약 2일 마감… 3일 당첨자 공개",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613018?sid=101"
     },
     {
-     "title": "김건우, '지옥판사2' 김재영 빈자리 채울까…\"긍정 검토 중\"[공식]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-02T02:06:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796176211531885006"
+     "title": "‘고양 한신더휴 퍼스트원’, 최고 44.86대 1로 1순위 청약 마감",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006418861?sid=101"
     },
     {
-     "title": "'지옥판사2' 김건우, 박신혜 만나나…“긍정 검토 중”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-02T02:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020180"
+     "title": "'더샵 일산센트로' 2일 청약 마감...장기민간임대 229가구 공급",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-02T02:12:00.000Z",
+     "link": "https://magazine.hankyung.com/money/article/202612024214c"
     }
    ]
   },
@@ -399,14 +368,78 @@
    ]
   },
   {
+   "keyword": "오유진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T01:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "바둑 오유진, 5년 만에 여자기성전 정상…통산 7번째 우승",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T02:37:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014358496"
+    },
+    {
+     "title": "오유진, 1패 뒤 2연승 역전극…5년 만에 여자기성 탈환",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-02T01:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2655756"
+    },
+    {
+     "title": "[바둑] 오유진, 5년만에 여자기성전 우승…통산 7번째 타이틀",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T01:33:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202000505"
+    }
+   ]
+  },
+  {
+   "keyword": "지옥판사2 김재영 하차",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T01:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'지판사2' 김재영 하차→김건우가 빈자리 채울까…\"긍정 검토 중\"[공식]",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-02T02:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000641911"
+    },
+    {
+     "title": "'지옥판사2' 김재영 하차…김건우, 박신혜와 호흡할까 \"긍정 검토\" [공식...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-02T01:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054749"
+    },
+    {
+     "title": "'지옥판사2' 김재영 하차… 김건우, 새로운 남자 주인공 물망",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T01:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000969003"
+    }
+   ]
+  },
+  {
    "keyword": "이스라엘",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T01:25:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -436,7 +469,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-02T01:32:00.000Z",
    "exclusive": false,
@@ -461,43 +494,11 @@
      "link": "http://www.breaknews.com/1255941"
     }
    ]
-  },
-  {
-   "keyword": "지옥판사2 김재영 하차",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T01:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'지옥판사2' 김재영 하차…김건우, 박신혜와 호흡할까 \"긍정 검토\" [공식...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T01:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054749"
-    },
-    {
-     "title": "'지옥판사2' 김재영 하차… 김건우, 새로운 남자 주인공 물망",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T01:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969003"
-    },
-    {
-     "title": "'하차NO' 김재영, 제안도 안 받았다..'지판사2' 김건우 \"긍정 검토\" [공식...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T01:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005647851"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1941,
+  "flagged": 1942,
   "matched": 901,
   "avgLeadMin": 729,
   "recent": [
