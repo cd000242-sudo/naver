@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T10:21:11.193Z",
+ "builtAt": "2026-12-02T10:31:15.446Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "DL회장 심야 소집 수사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T09:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, '심야 소집' DL 이해욱 사건 강서서 배당",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557812?sid=102"
+    },
+    {
+     "title": "'직원 400명 심야 소집' 이해욱 DL그룹 회장…강서경찰서 수사 착수",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-02T10:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261202191359538"
+    },
+    {
+     "title": "경찰, '직원 심야 소집' DL 이해욱 회장 수사 착수…강서서 배당",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T10:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449857?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "포스코 노사 단체교섭 마무리",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-02T08:52:00.000Z",
-   "exclusive": true,
+   "articles90": 25,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T09:04:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "포스코 노사, 2026년 단체교섭 조인식…5개월 교섭 마무리",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-02T10:24:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026432"
+    },
     {
      "title": "포스코 노사, 5개월여 만에 단체교섭 타결…기본임금 2.6% 인상",
      "press": "kyongbuk.co.kr",
@@ -33,12 +71,6 @@
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-02T10:12:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431528"
-    },
-    {
-     "title": "포스코 노사, 철강위기 극복에 ‘맞손’…단체교섭 조인식 개최",
-     "press": "segye.com",
-     "publishedAt": "2026-12-02T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179946?sid=101"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T08:52:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,46 +107,14 @@
    ]
   },
   {
-   "keyword": "DL회장 심야 소집 수사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 26,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-02T09:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'직원 400명 심야 소집' 이해욱 DL그룹 회장…강서경찰서 수사 착수",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T10:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202191359538"
-    },
-    {
-     "title": "경찰, 이해욱 DL그룹 회장 '심야 소집 갑질' 수사 착수… 재점화된 '오너...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-02T10:12:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68832"
-    },
-    {
-     "title": "'심야 소집 갑질' 이해욱 DL 회장 수사, 강서경찰서 배당",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T10:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786614"
-    }
-   ]
-  },
-  {
    "keyword": "선거물품 대표 3명 구속영장",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-02T08:56:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,79 +139,14 @@
    ]
   },
   {
-   "keyword": "이태현 KBS 사장 임명안",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T09:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 'PD 출신' 이태현 KBS 사장 임명안 재가",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T10:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786618"
-    },
-    {
-     "title": "李대통령, 이태현 KBS 사장 임명안 재가",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851084?sid=100"
-    },
-    {
-     "title": "李대통령, 이태현 KBS 사장 임명…'국민추천위' 거쳐",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-02T10:06:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327237/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "정년연장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T08:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441419?sid=100"
-    },
-    {
-     "title": "민주당 정년연장특위 정년연장·재고용 결합한 법안 3일 발의",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-02T09:42:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197079"
-    },
-    {
-     "title": "정년연장 노사 합의 불발…정부, 추진단 꾸려 입법 지원",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-02T09:38:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322807&inflow=N"
-    }
-   ]
-  },
-  {
    "keyword": "부산 조성환 감독 준PO",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-02T08:55:00.000Z",
+   "firstArticleAt": "2026-12-02T09:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -228,42 +163,42 @@
      "link": "https://m.sports.naver.com/kfootball/article/413/0000227535"
     },
     {
-     "title": "\"유리하다고 생각 안해\"…김도균 서울E 감독, 부산전 긴장 유지[준PO]",
-     "press": "sports.hankooki.com",
+     "title": "[kpo.live] '비겨도 탈락하는 부산' 조성환 감독 \"불리한 평가를 받는 건...",
+     "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-02T09:54:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944590"
+     "link": "https://m.sports.naver.com/kfootball/article/411/0000090809"
     }
    ]
   },
   {
-   "keyword": "스토킹",
+   "keyword": "정년연장",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 9,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-02T09:10:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-02T09:02:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[단독] 경찰, 스토킹 체포 하루만에 전자발찌 신청",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888892?sid=102"
+     "title": "민주, ‘65살 정년연장+퇴직자 재고용 병행’ 법안 내일 발의",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-02T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835107?sid=102"
     },
     {
-     "title": "‘최장 9개월’뿐인 스토킹피해자 보호, 제도 개선 목소리…세종 흉기 ...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-02T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134866?sid=102"
+     "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441419?sid=100"
     },
     {
-     "title": "스토킹 파면 7일 만에 흉기 참극…세종 교직원 살해 피의자 구속",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-02T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194320?sid=102"
+     "title": "민주당 정년연장특위 정년연장·재고용 결합한 법안 3일 발의",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-02T09:42:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197079"
     }
    ]
   },
@@ -273,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-02T09:12:00.000Z",
    "exclusive": false,
@@ -304,13 +239,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T08:52:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T09:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“험난한 전쟁”…한동훈, 제명 10개월 만에 법적 대응",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-02T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369425?sid=100"
+    },
     {
      "title": "한동훈, 국힘 제명 무효 소송·효력정지 가처분 신청…징계 10개월 만",
      "press": "viva100.com",
@@ -322,12 +263,6 @@
      "press": "ggilbo.com",
      "publishedAt": "2026-12-02T09:42:00.000Z",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197073"
-    },
-    {
-     "title": "한동훈, 제명 무효 소송·가처분 신청",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613399?sid=100"
     }
    ]
   },
@@ -336,10 +271,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T09:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T09:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,7 +304,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-02T09:03:00.000Z",
    "exclusive": false,
@@ -394,45 +329,13 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001980873?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "장동혁 대표 발언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T09:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 발언하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454143"
-    },
-    {
-     "title": "[포토] '이재명 탈옥법' 규탄하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454147"
-    },
-    {
-     "title": "[포토] 규탄 발언하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T09:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454158"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1954,
-  "matched": 917,
-  "avgLeadMin": 722,
+  "flagged": 1953,
+  "matched": 916,
+  "avgLeadMin": 720,
   "recent": [
    {
     "keyword": "우체국 73만명 개인정보 유출",
