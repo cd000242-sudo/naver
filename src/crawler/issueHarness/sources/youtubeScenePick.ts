@@ -25,6 +25,14 @@ const MIN_USABLE_SPAN_SEC = 10;
 /** Moments per clip. Visited middle first, then far apart, so 2~3 shots of one heading cover the whole clip. */
 export const SCENE_GRID_SIZE = 9;
 const GRID_ORDER: readonly number[] = [4, 1, 7, 2, 6, 0, 8, 3, 5];
+/**
+ * [2026-12-02 v2.11.424] A long clip gets a second pass: the eight borders between the nine cells. Measured on the
+ * owner's post: one 1107 s clip was the whole episode, three headings used its nine moments and the other three got
+ * nothing. Fifteen minutes and up keeps the seventeen moments 50 s or more apart.
+ */
+const LONG_CLIP_SPAN_SEC = 900;
+const BORDER_ORDER: readonly number[] = [4, 1, 7, 2, 6, 3, 5, 8];
+export const SCENE_LONG_CLIP_MOMENTS = GRID_ORDER.length + BORDER_ORDER.length;
 
 const normalize = (text: string): string =>
   String(text || '').toLowerCase().replace(/[\s'"“”‘’·|｜\-_,.!?()[\]【】「」『』#@~]+/g, '');
@@ -83,6 +91,10 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
 export function sceneMomentsAt(durationSec: number, start: number, count: number): number[] {
   const span = durationSec - HEAD_SKIP_SEC - TAIL_SKIP_SEC;
   if (!Number.isFinite(span) || span < MIN_USABLE_SPAN_SEC) return [];
-  return GRID_ORDER.slice(Math.max(0, start), Math.max(0, start) + Math.max(0, count))
-    .map((slot) => Math.round(HEAD_SKIP_SEC + (span * (slot + 0.5)) / SCENE_GRID_SIZE));
+  const at = (cells: number): number => Math.round(HEAD_SKIP_SEC + (span * cells) / SCENE_GRID_SIZE);
+  const moments = [
+    ...GRID_ORDER.map((slot) => at(slot + 0.5)),
+    ...(span >= LONG_CLIP_SPAN_SEC ? BORDER_ORDER.map((border) => at(border)) : []),
+  ];
+  return moments.slice(Math.max(0, start), Math.max(0, start) + Math.max(0, count));
 }

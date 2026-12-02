@@ -157,7 +157,9 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
     }
     const plan = planShots(videos, maxImages);
     if (plan.length === 0) {
-      deps.log(`${LOG} "${trimmed}" — 방송사 공식 영상 없음, 캡처 안 함`);
+      deps.log(videos.length === 0
+        ? `${LOG} "${trimmed}" — 방송사 공식 영상 없음, 캡처 안 함`
+        : `${LOG} "${trimmed}" — 영상 ${videos.length}개의 뜰 순간을 다 썼음, 캡처 안 함`);
       return [];
     }
     if (!pruned && !options.deps?.save) {

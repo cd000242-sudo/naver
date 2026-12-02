@@ -9,6 +9,7 @@ import type { HeadingQuerySet, IssueHeadingInput, IssueQueryPlan,
 } from './types.js';
 import type { IssuePlanCaller } from './textRoute.js';
 import { buildAnalysisBlocks } from './analysisInput.js';
+import { shortenIssueQuery } from './queryLength.js';
 
 const LOG = '[IssueQueryFanout]';
 
@@ -114,6 +115,8 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
 반드시 mainSubject + (programName 또는 사건 핵심어)로 조합하세요.
 ⚠️ "🖼️ 썸네일", "📝 마무리" 같은 소제목은 글의 내용이 아니라 이미지 자리 이름입니다.
 그 단어는 검색어에 절대 넣지 말고, 글 대표 사진(주체+사건)을 찾는 검색어를 만드세요.
+⚠️ 검색어는 사람이 검색창에 치는 길이로: mainSubject 를 포함해 다섯 낱말 이내. 낱말이 늘수록 결과가 줄어듭니다.
+mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한두 개만 붙이세요(주체의 낱말을 되풀이하지 않음).
 
 - koreanQuery: mainSubject + 사건/프로그램 핵심어 (예: "한다감 미운 우리 새끼 임신")
 - englishQuery: 로마자 인물명 + 영문 이슈어 (해외 소스용, 없으면 빈 문자열)
@@ -183,11 +186,12 @@ export async function buildIssueQueryPlan(
       // [2026-08-17] 주체 앵커 강제 — 라이브 실측: "44세부터 46세 겨울까지" 같은
       // 후킹형 소제목에서 주체(인물명) 없는 쿼리가 나가 고양이·패션화보가 수집됐다.
       // 한글/직찍/행사 쿼리는 반드시 주체를 포함시킨다 (영문은 로마자 주체가 따로 있음).
+      // [2026-12-02] ...and cut to five words (queryLength.ts): the anchor used to put the whole subject in front of
+      // seven model keywords, and a ten-word query finds almost nothing.
       const anchor = (q: string): string => {
         const query = stripMetaWords(q);
         if (!query) return '';
-        if (!subject) return query;
-        return query.includes(subject) ? query : `${subject} ${query}`;
+        return shortenIssueQuery(query, subject);
       };
       // 메타 소제목(썸네일/마무리)은 글 대표 이미지 자리 — 소제목 문구 대신
       // "주체 + 프로그램/사건"으로만 검색한다.
