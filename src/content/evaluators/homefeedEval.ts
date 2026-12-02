@@ -9,6 +9,8 @@ import { evaluateOfficialExposure } from '../officialExposureRubric';
 import { auditEvidenceIntegrity } from '../evidenceIntegrity';
 import { QUOTE_COVERAGE_ISSUE, QUOTE_COVERAGE_SUGGESTION, assessQuoteCoverage } from '../quoteCoverage.js';
 import { isWithinTitleLength } from '../titleLengthPolicy.js';
+import { countHomefeedTitleHookSignals } from '../homefeedTitleHookFloor.js';
+import { findIntroOpeningIssues } from '../homefeedIntroOpening.js';
 
 // [2026-12-01] '알고보니' 는 뺐다 — 사장님이 강의에서 스무 번 넘게 이어 쓴 제목 틀이다.
 const CLICKBAIT = /충격|경악|소름|대박|레전드|폭로|진실\s*공개|난리|실화|100%|무조건/gi;
@@ -22,6 +24,11 @@ function titleLengthFits(title: string): boolean {
   if (/[가-힣]/.test(title)) return isWithinTitleLength(title, 'homefeed');
   const wordCount = title.trim().split(/\s+/).filter(Boolean).length;
   return title.length >= 20 && title.length <= 90 && wordCount >= 4 && wordCount <= 16;
+}
+
+/** The opening the reader sees first: the first three sentences (the same window the intro rewrite checks). */
+function openingSentences(text: string): string {
+  return text.split(/(?<=[.!?。？！…])\s+/u).map((part) => part.trim()).filter((part) => part.length > 1).slice(0, 3).join(' ');
 }
 
 function splitSentences(text: string): string[] {
@@ -52,7 +59,10 @@ export function evaluateHomefeed(input: EvaluationInput): SubScore {
     ? title.toLowerCase().includes(input.primaryKeyword.toLowerCase())
     : title.length >= 12;
   // [2026-12-01] A question mark is not a value signal — the lecture says not to write 왜·누구의·정체는 question titles.
-  const titleHasValue = VALUE_CUES.test(title);
+  // [2026-12-02 v2.11.417] A reason to read is two or more of the lecture's hook devices (the title gate's own rule) or a
+  //   value word. Measured on 360 recent homefeed posts: a value word alone was in 21% of the titles without a homefeed
+  //   top record, 13% with one, and none of the 22 regulars' titles.
+  const titleHasValue = VALUE_CUES.test(title) || countHomefeedTitleHookSignals(title) >= 2;
   const titleLengthFit = titleLengthFits(title);
   let titleScore = (titleHasTopic ? 7 : 2) + (titleHasValue ? 6 : 2) + (titleLengthFit ? 5 : 2);
   if (titleClickbaitCount > 0) {
@@ -63,18 +73,24 @@ export function evaluateHomefeed(input: EvaluationInput): SubScore {
   details.titleHook = titleScore;
   total += titleScore;
 
-  // 2. 첫 화면: 독자 상황과 얻을 정보가 함께 보이는가 (18)
+  // 2. 첫 화면 (18): 주제가 보이고, 도입부에 정해진 결함이 없는가.
+  // [2026-12-02 v2.11.417] The cue-word test (상황 · 가치 낱말) is gone: posts with a homefeed top record carried those
+  //   words less often (가치 37% → 25%), and "피드에서 ○○ 소식을 보면 헷갈리죠" scored full marks. The opening is now
+  //   judged by the wording defects the app already rewrites (news lead, progress notice, stock opening).
   const introHasTopic = input.primaryKeyword
     ? intro.toLowerCase().includes(input.primaryKeyword.toLowerCase())
     : intro.length >= 45;
-  const introHasSituation = SITUATION_CUES.test(intro);
-  const introHasValue = VALUE_CUES.test(intro);
-  const introScore = (introHasTopic ? 6 : 2) + (introHasSituation ? 6 : 2) + (introHasValue ? 6 : 2);
+  const openingIssues = findIntroOpeningIssues(openingSentences(body));
+  const introScore = (introHasTopic ? 6 : 2) + (openingIssues.length === 0 ? 12 : 4);
   details.introStrength = introScore;
   total += introScore;
   if (introScore < 14) {
-    issues.push('첫 화면에서 독자 상황과 읽을 이유가 함께 드러나지 않음');
-    suggestions.push('인사말 없이 독자가 겪는 구체 상황과 이 글에서 얻을 판단 기준을 첫 2~3문장에 배치');
+    issues.push(openingIssues.length > 0
+      ? `첫 화면 도입부 결함 — ${openingIssues.map((issue) => issue.split(' — ')[0]).join(' / ')}`
+      : '첫 화면에 글의 주제가 보이지 않음');
+    suggestions.push(openingIssues.length > 0
+      ? '도입부 첫 문장을 사건·장면·숫자·자료 속 말로 열고, 진행 안내와 정해진 공감 문구를 뺀다'
+      : '첫 2~3문장 안에 이 글이 다루는 대상을 이름으로 밝힌다');
   }
 
   // 3. 문장 길이 변화 (12)
@@ -131,7 +147,8 @@ export function evaluateHomefeed(input: EvaluationInput): SubScore {
   const shortRatio = sentences.length > 0
     ? sentences.filter((sentence) => sentence.length <= 38).length / sentences.length
     : 0;
-  const shortScore = shortRatio >= 0.3 && shortRatio <= 0.85 ? 10 : shortRatio >= 0.2 ? 7 : 3;
+  // [2026-12-02 v2.11.417] No upper bound: 48% of recent homefeed posts (77% of the regulars) are over 85% short lines.
+  const shortScore = shortRatio >= 0.3 ? 10 : shortRatio >= 0.2 ? 7 : 3;
   details.shortSentenceRatio = shortScore;
   total += shortScore;
 
