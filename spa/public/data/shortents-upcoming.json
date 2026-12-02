@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T12:32:01.871Z",
+ "builtAt": "2026-12-02T12:42:05.366Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "차기 하나은행장에 강성묵",
    "sources": [
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 4,
-   "press": 57,
-   "firstArticleAt": "2026-12-02T11:04:00.000Z",
+   "articles90": 48,
+   "recent20": 0,
+   "press": 46,
+   "firstArticleAt": "2026-12-02T11:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,48 +29,16 @@
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228045"
     },
     {
-     "title": "차기 하나은행장에 강성묵…하나카드 대표엔 오정택",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327240/?sc=Naver"
-    },
-    {
      "title": "하나은행장에 강성묵 하나증권 대표…하나카드 대표엔 오정택 부행장",
      "press": "srtimes.kr",
      "publishedAt": "2026-12-02T12:16:00.000Z",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219319"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 톈진 시찰",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T11:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“김정은, 톈진 도착한 듯…도시계획 전시시설 시찰”",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162193?sid=104"
     },
     {
-     "title": "\"김정은 톈진 계획전람관 방문\"...中과 신도시 건설 채비",
-     "press": "ajunews.com",
+     "title": "하나은행장 후보에 강성묵…하나금융, 9개 관계사 CEO 인사",
+     "press": "dongponews.net",
      "publishedAt": "2026-12-02T12:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202210820658"
-    },
-    {
-     "title": "[그래픽] 북한 김정은 7차 방중 주요 일정",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477437?sid=100"
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62051"
     }
    ]
   },
@@ -80,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 18,
+   "articles90": 21,
+   "recent20": 5,
+   "press": 19,
    "firstArticleAt": "2026-12-02T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박재용·세징야가 살렸다…서울 이랜드·대구, PO서 ‘승격 티켓’ 놓고...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T12:36:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/011/0004688774"
+    },
     {
      "title": "부산 꺾고 PO 진출, 세징야 만나는 서울E 김도균 감독 \"비겨도 되는 경기...",
      "press": "news.monsterzym.com",
@@ -98,76 +72,102 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-02T12:27:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/025/0003569672"
-    },
-    {
-     "title": "서울 이랜드·대구FC, K리그1 승격 PO 진출…5일 목동 단판 격돌",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-02T12:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291687"
     }
    ]
   },
   {
-   "keyword": "부산 아이파크 선제골",
+   "keyword": "김정은 톈진 도착한 듯",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T11:54:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T11:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘승격 좌절’ 조성환 부산 감독 “죄송하다는 말조차도 죄송…물러나...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T12:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612020248"
+     "title": "김정은, 베이징 떠나 톈진 도착... 중국 경제발전 현장 시찰 관측",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-02T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538130?sid=104"
     },
     {
-     "title": "부산 꺾고 PO 진출, 세징야 만나는 서울E 김도균 감독 \"비겨도 되는 경기...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-02T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023110"
+     "title": "日 NNN “김정은 특별열차 톈진 도착…귀국길 시찰하는 듯”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419246?sid=104"
     },
     {
-     "title": "[SPO 현장] '승격 실패' 부산 조성환 감독 거취에 입 열었다...\"물러나는...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-02T12:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000642060"
+     "title": "김정은, 부부 동반 오찬·당교 방문…오후 2시 넘어 베이징 떠나",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486682?sid=104"
     }
    ]
   },
   {
-   "keyword": "이해욱 회장 갑질 수사",
+   "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T11:03:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T11:28:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "DL이앤씨 긴급이사회…회장 갑질 논란 등 현안 논의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477439?sid=101"
+     "title": "한지, 유네스코 인류무형유산됐다",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:34:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567222"
     },
     {
-     "title": "‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사…강서경찰서 배당",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-02T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062508?sid=101"
+     "title": "세계가 인정한 '한지'···인류무형유산 등재",
+     "press": "jtv.co.kr",
+     "publishedAt": "2026-12-02T12:30:00.000Z",
+     "link": "https://jtv.co.kr/news/article.php?id=72434"
     },
     {
-     "title": "[아주경제 오늘의 뉴스 종합] 이해욱 DL그룹 회장…강서경찰서 수사 착...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-02T12:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261202211839680"
+     "title": "한지, 유네스코 인류무형유산 등재..경북 한지 세계화 탄력",
+     "press": "andongmbc.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "http://andongmbc.co.kr/adboard/NewsView86058"
+    }
+   ]
+  },
+  {
+   "keyword": "BNK 시즌 첫 연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T12:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[승리뷰] 시즌 첫 연승에도 아쉬움 삼킨 박정은 BNK 감독, “혼낼 것 투...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-02T12:39:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089699"
+    },
+    {
+     "title": "BNK, 하나은행 73-67 제압하고 시즌 첫 연승…이소희 23점 폭발",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-02T12:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291685"
+    },
+    {
+     "title": "여자농구 BNK, 하나은행 꺾고 시즌 첫 연승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-02T12:20:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001407656"
     }
    ]
   },
@@ -177,7 +177,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 5,
+   "recent20": 4,
    "press": 7,
    "firstArticleAt": "2026-12-02T12:06:00.000Z",
    "exclusive": false,
@@ -187,7 +187,7 @@
      "title": "대구FC, 승격 향한 '플레이오프' 진출",
      "press": "news1.kr",
      "publishedAt": "2026-12-02T12:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009323654"
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009323651"
     },
     {
      "title": "서울 이랜드·대구FC, K리그1 승격 PO 진출…5일 목동 단판 격돌",
@@ -196,42 +196,42 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291687"
     },
     {
-     "title": "3위 이랜드 vs 4위 대구, K리그2 PO서 격돌…승리하면 승격",
-     "press": "news.sbs.co.kr",
+     "title": "'대구의 왕' 세징야의 힘으로 대구FC PO 진출",
+     "press": "imaeil.com",
      "publishedAt": "2026-12-02T12:23:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/055/0001407657"
+     "link": "https://m.sports.naver.com/kfootball/article/088/0001043712"
     }
    ]
   },
   {
-   "keyword": "법원 판사 탄핵 반대",
+   "keyword": "이용철 법무부 장관",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 4,
+   "articles90": 28,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-02T11:06:00.000Z",
+   "firstArticleAt": "2026-12-02T11:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법, 부장판사 회의 소집…‘대법원장 탄핵 반대’ 공동입장...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-02T12:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486676?sid=102"
+     "title": "이용철 장관 취임하자 '박상용 징계위' 속도…10일 개최",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000557826?sid=102"
     },
     {
-     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-02T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
+     "title": "이용철 법무부 장관 \"새 형사 사법 체계 안착시켜 국민 지키는 일 성실...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359967?sid=100"
     },
     {
-     "title": "조희대, 미소 띤 채 출근…중앙지법 판사들 '탄핵 반대' 회의 소집",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654890?sid=102"
+     "title": "이용철 법무장관 국회 첫인사서 \"새 형사사법체계 안착시킬 것\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361265?sid=100"
     }
    ]
   },
@@ -241,7 +241,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-02T11:14:00.000Z",
    "exclusive": false,
@@ -298,14 +298,102 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000654879?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "김민석 민주당 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T11:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "본회의 자리한 김민석 대표와 최민희 최고위원",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477436?sid=100"
+    },
+    {
+     "title": "이야기 나누는 김민석 민주당 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359980?sid=100"
+    },
+    {
+     "title": "대화 나누는 김민석 대표와 기다리는 최민희",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014359977?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "국회 본회의 의결사항",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-02T11:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[`26 본회의 통과-국기법] '삼쩜삼' '토스인컴'…세무플랫폼, 국세청이 ...",
+     "press": "sejungilbo.com",
+     "publishedAt": "2026-12-02T12:38:00.000Z",
+     "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61416"
+    },
+    {
+     "title": "국회 본회의 열어 2025년 결산안 의결…올해도 지각 처리(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851103?sid=100"
+    },
+    {
+     "title": "[속보]국회 본회의 2025년 결산안 의결…1360건의 시정요구사항 담아",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851099?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1970,
-  "matched": 922,
-  "avgLeadMin": 712,
+  "flagged": 1973,
+  "matched": 926,
+  "avgLeadMin": 717,
   "recent": [
+   {
+    "keyword": "KIA, 영아보호소에 기금 전달",
+    "hitKeyword": "KIA FA 영입 전망",
+    "hitAt": "2026-12-02T21:30:00+09:00",
+    "leadMin": 3183
+   },
+   {
+    "keyword": "KIA 기금 전달",
+    "hitKeyword": "KIA FA 영입 전망",
+    "hitAt": "2026-12-02T21:30:00+09:00",
+    "leadMin": 3163
+   },
+   {
+    "keyword": "U-17 월드컵 0-3",
+    "hitKeyword": "U17 월드컵 한일전 패배",
+    "hitAt": "2026-12-02T21:30:00+09:00",
+    "leadMin": 809
+   },
+   {
+    "keyword": "모레노 감독",
+    "hitKeyword": "모레노 감독 정식 선임",
+    "hitAt": "2026-12-02T21:30:00+09:00",
+    "leadMin": 8
+   },
    {
     "keyword": "10대 피의자 송치",
     "hitKeyword": "세종 흉기난동 피의자 구속",
@@ -341,30 +429,6 @@
     "hitKeyword": "북중 정상회담 협력",
     "hitAt": "2026-12-02T20:30:00+09:00",
     "leadMin": 363
-   },
-   {
-    "keyword": "靑 북중 정상회담 기대",
-    "hitKeyword": "북중 정상회담 협력",
-    "hitAt": "2026-12-02T20:30:00+09:00",
-    "leadMin": 333
-   },
-   {
-    "keyword": "집값 띄우기 전수조사",
-    "hitKeyword": "미등기 아파트 전수조사",
-    "hitAt": "2026-12-02T20:30:00+09:00",
-    "leadMin": 303
-   },
-   {
-    "keyword": "김정은 시진핑 정상회담",
-    "hitKeyword": "북중 정상회담 협력",
-    "hitAt": "2026-12-02T20:30:00+09:00",
-    "leadMin": 179
-   },
-   {
-    "keyword": "이해욱 회장 수사",
-    "hitKeyword": "이해욱 갑질 의혹",
-    "hitAt": "2026-12-02T20:30:00+09:00",
-    "leadMin": 29
    }
   ]
  }
