@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T16:23:26.750Z",
+ "builtAt": "2026-12-02T16:33:30.618Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,165 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "내년 예산안 통과",
    "sources": [
     "daum"
    ],
-   "articles90": 68,
+   "articles90": 53,
    "recent20": 4,
-   "press": 48,
-   "firstArticleAt": "2026-12-02T14:54:00.000Z",
+   "press": 40,
+   "firstArticleAt": "2026-12-02T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석, 예산안 통과에 \"성장·민생·재정 건정성 잡기 위한 의지 반영...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-02T16:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360154?sid=100"
+    },
+    {
+     "title": "역대 최대 규모 825조원 내년 예산안 국회 통과",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T16:24:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500023"
+    },
     {
      "title": "[사설] 예산안 법정시한만 지키고 ‘졸속·밀실’ 반복한 국회",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-02T16:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001888948?sid=110"
-    },
-    {
-     "title": "김민석, 예산안 통과에 “당정 원팀 돼 민생 입법에 박차”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T16:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569751?sid=100"
-    },
-    {
-     "title": "국회 본회의, 825조 내년도 예산안 통과...정부안보다 4.1조 증액",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-02T16:12:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922259"
     }
    ]
   },
   {
-   "keyword": "젠슨 황, 중국 AI 반출 인정",
+   "keyword": "한지 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 7,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-02T15:06:00.000Z",
+   "firstArticleAt": "2026-12-02T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕 증시, AI 관련 주 매도세에 혼조 출발...엔비디아 3% 이상↓",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441527?sid=104"
-    },
-    {
-     "title": "뉴욕증시, AI주 매도세에 혼조…엔비디아 4%↓",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-02T15:50:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102517"
-    },
-    {
-     "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361305?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "차기 하나은행장에 강성묵",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
+     "title": "‘백번의 손길’ 한지 인류무형유산 됐다",
      "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
+     "publishedAt": "2026-12-02T16:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888949?sid=103"
     },
     {
-     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
-    },
-    {
-     "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
-    }
-   ]
-  },
-  {
-   "keyword": "5차 국가철도망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T14:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GTX-D·E·F 노선 만든다… 국가철도망에 103조 투입",
+     "title": "루브르도 감탄한 ‘천 년의 종이’… 한지, 韓 24번째 인류무형유산 등...",
      "press": "chosun.com",
-     "publishedAt": "2026-12-02T15:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013153?sid=102"
+     "publishedAt": "2026-12-02T15:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013124?sid=103"
     },
     {
-     "title": "당정 “5차 국가철도망 계획, 103조6000억원 규모 확정”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888926?sid=100"
-    },
-    {
-     "title": "'춘원선' 국가철도망 반영…단절된 남북축 잇는다",
+     "title": "세계유산 품은 원주, 한지문화도시 승부수 건다",
      "press": "kado.net",
-     "publishedAt": "2026-12-02T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214869?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "루비오 우크라전 나토 경고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T15:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 국무, 우크라전 나토 확전 경고…\"상상하기 어려운 위험\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T15:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851130?sid=104"
-    },
-    {
-     "title": "루비오 美국무 \"우크라전, 나토 영토 확산 위험 커져…미사일 격추는 당...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613471?sid=104"
-    },
-    {
-     "title": "美국무 \"우크라전, 나토 영토로 번질 위험 커져\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-02T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216395?sid=104"
+     "publishedAt": "2026-12-02T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214845?sid=103"
     }
    ]
   },
@@ -203,42 +107,74 @@
    ]
   },
   {
-   "keyword": "김건희 매관매직 상고심",
+   "keyword": "5차 국가철도망",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T15:01:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김건희 ‘인사·이권 청탁 금품수수’ 오늘 대법원 최종 판단",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305940?sid=102"
+     "title": "GTX-D·E·F 노선 만든다… 국가철도망에 103조 투입",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-02T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013153?sid=102"
     },
     {
-     "title": "김건희 '매관매직' 오늘 대법 선고...징역 5년 유지될까",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T15:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441515?sid=102"
+     "title": "당정 “5차 국가철도망 계획, 103조6000억원 규모 확정”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888926?sid=100"
     },
     {
-     "title": "대법원, 김건희 '매관매직 의혹' 오늘 상고심 선고...2심 징역 5년",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441510?sid=102"
+     "title": "'춘원선' 국가철도망 반영…단절된 남북축 잇는다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-02T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214869?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "차기 하나은행장에 강성묵",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T15:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-02T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
+    },
+    {
+     "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
+    },
+    {
+     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 936,
+  "flagged": 2003,
+  "matched": 935,
   "avgLeadMin": 713,
   "recent": [
    {
