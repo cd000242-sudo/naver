@@ -9489,6 +9489,10 @@ const PRESERVE_FIELDS = [
   'rememberLicenseCredentials', 'savedLicenseUserId', 'savedLicensePassword',
   // ===== 사용자가 동의했던 항목 (재동의 요구 X) =====
   'externalApiCostConsent', 'externalApiCostConsentAt',
+  // [2026-12-02 measured] Missing here, the photo-collection consent was wiped by every update (12 in two weeks):
+  // collection asked again each time and unattended collection stopped. The two "do not capture" switches were
+  // lost the same way, which turned capturing back on against the user's choice.
+  'imageCollectConsent', 'youtubeSceneCapture', 'instagramPhotoCapture',
   // ===== 플랜/예산 정보 =====
   'geminiPlanType', 'geminiCreditBudget',
   // ===== 사용자가 고른 작성 엔진 =====
