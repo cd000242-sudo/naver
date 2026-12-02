@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T16:53:37.552Z",
+ "builtAt": "2026-12-02T17:03:41.369Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "내년 예산안 통과",
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 0,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T15:24:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T15:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T17:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486701?sid=100"
+    },
     {
      "title": "김민석, 예산안 통과에 \"성장·민생·재정 건정성 잡기 위한 의지 반영...",
      "press": "newsis.com",
@@ -33,12 +39,6 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-02T16:24:00.000Z",
      "link": "https://www.viva100.com/article/20261203500023"
-    },
-    {
-     "title": "[사설] 예산안 법정시한만 지키고 ‘졸속·밀실’ 반복한 국회",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-02T16:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001888948?sid=110"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-02T15:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T16:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000020"
+    },
     {
      "title": "젠슨 황, GTC 깜짝 등장…스캔들엔 침묵, '미국' 12번 넘게 외쳐",
      "press": "edaily.co.kr",
@@ -65,12 +71,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-02T16:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323763?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "러시아 키이우 외교관 철수 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T15:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-02T17:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209003?sid=104"
     },
     {
-     "title": "Fox Business Reports Nvidia CEO Jensen Huang Appeared at GTC",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-02T16:12:00.000Z",
-     "link": "https://econotimes.com/Fox-Business-Reports-Nvidia-CEO-Jensen-Huang-Appeared-at-GTC-1782641"
+     "title": "러 “키이우 떠나라”…우크라이나 주재 외교관에 철수 재촉",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-02T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569753?sid=104"
+    },
+    {
+     "title": "러시아, 우크라이나 주재 외교관 철수 거듭 촉구",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441526?sid=104"
     }
    ]
   }
@@ -78,7 +110,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2004,
-  "matched": 935,
+  "matched": 934,
   "avgLeadMin": 713,
   "recent": [
    {
