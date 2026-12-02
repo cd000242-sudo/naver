@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T13:42:26.624Z",
+ "builtAt": "2026-12-02T13:52:30.221Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "국회 본회의 통과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 71,
-   "recent20": 9,
-   "press": 31,
-   "firstArticleAt": "2026-12-02T12:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'미래대응기금 설치' 법안 국회 본회의 통과…與 \"재정 댐 건설\" 野 \"태...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360044?sid=100"
-    },
-    {
-     "title": "1주택 종부세 공제 '거주 14억·비거주 12억' 법안 통과",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T13:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545815"
-    },
-    {
-     "title": "[속보]미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 예산 ...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-02T13:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000162958?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "종부세 공제 법안 통과",
+   "keyword": "1주택 종부세 공제",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 22,
+   "articles90": 40,
+   "recent20": 12,
+   "press": 37,
    "firstArticleAt": "2026-12-02T12:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1주택자 종부세 공제액 차등 적용…실거주 14억·비거주 12억",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-02T13:40:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889760"
+     "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설...국회 통과",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-02T13:50:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327245/?sc=Naver"
     },
     {
-     "title": "미래대응기금 신설 의결…실거주 1주택 종부세 공제 14억원",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-02T13:38:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55474"
+     "title": "실거주 1주택자 종부세 공제 14억원…가상자산 과세는 2029년으로 연기",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T13:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849471"
     },
     {
-     "title": "1주택 종부세 공제 '거주 14억·비거주 12억' 법안 통과",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T13:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545815"
+     "title": "실거주 1주택 종부세 공제 14억…전기차 세액공제·주가누르기 방지법 ...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T13:48:00.000Z",
+     "link": "https://www.viva100.com/article/20261202501563"
+    }
+   ]
+  },
+  {
+   "keyword": "국회 본회의 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 69,
+   "recent20": 11,
+   "press": 35,
+   "firstArticleAt": "2026-12-02T12:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설...국회 통과",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-02T13:50:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327245/?sc=Naver"
+    },
+    {
+     "title": "초과세수 10.8조 지방재정 추가 투입…교부세법 국회 통과",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T13:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613455?sid=100"
+    },
+    {
+     "title": "주가 누르기 방지법 국회 통과…곳곳에 허점, 실효성 의문",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-02T13:48:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123272"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티",
+   "sources": [
+    "google"
+   ],
+   "articles90": 23,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T12:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'유퀴즈' 최산 닮은 베스티 다혜 남친 깜짝 등장...\"'환승연애'서 커플....",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-02T13:32:00.000Z",
+     "link": "http://www.joynews24.com/view/2033211"
+    },
+    {
+     "title": "[TVis] 베스티, 5년 활동 끝엔 ‘수입 0원·1억씩 빚’…“이력서에 고졸...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-02T13:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003544842"
+    },
+    {
+     "title": "\"킬힐 신고 스�R 100개씩\" 베스티, 치열했던 과거 회상(유퀴즈)[TV캡처...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-02T13:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110193529904"
     }
    ]
   },
@@ -80,29 +112,29 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 0,
+   "recent20": 4,
    "press": 13,
-   "firstArticleAt": "2026-12-02T12:16:00.000Z",
+   "firstArticleAt": "2026-12-02T12:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차기 하나은행장에 강성묵·하나카드 사장에 오정택…7개 관계회사 대표...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-02T13:14:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2401336"
+     "title": "하나금융, 하나은행장에 강성묵∙하나카드 사장에 오정택 내정",
+     "press": "it-b.co.kr",
+     "publishedAt": "2026-12-02T13:44:00.000Z",
+     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=90965"
     },
     {
-     "title": "신임 하나은행장에 강성묵…하나카드 새 수장은 오정택",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-02T13:00:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=486229"
+     "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-02T13:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772538?sid=101"
     },
     {
-     "title": "하나금융, 신임 하나은행장에 강성묵 추천..관계사 협업 극대화에 방점",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-02T13:00:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173714"
+     "title": "하나금융, 차기 하나은행장에 강성묵 부회장 내정",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-02T13:42:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282755"
     }
    ]
   },
@@ -144,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T12:20:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-02T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,47 +236,15 @@
    ]
   },
   {
-   "keyword": "베스티 인당 빚 1억",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T12:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[TVis] 베스티, 5년 활동 끝엔 ‘수입 0원·1억씩 빚’…“이력서에 고졸...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-02T13:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003544842"
-    },
-    {
-     "title": "베스티, 다혜 남친 서동진이 매니저로…\"5년 활동 인당 1억 빚만 남아\" ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-02T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410423"
-    },
-    {
-     "title": "베스티, 5년 활동 후 받은 정산서 \"인당 마이너스 1억 빚\"('유퀴즈')",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-02T13:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495346"
-    }
-   ]
-  },
-  {
    "keyword": "가결",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T12:13:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-02T12:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -265,135 +265,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-02T13:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016477467?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "정을영",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T13:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박정수 \"♥정을영과 25주년...3년 살고 헤어질 줄\" (유퀴즈)[종합]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T13:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086287"
-    },
-    {
-     "title": "박정수, ♥정을영과 혐관 로맨스 \"보톡스 때문에 눈물 연기 거절\"('유퀴...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T13:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648267"
-    },
-    {
-     "title": "박정수, 정경호 부친 정을영 감독과 웨딩화보 설득 비결 “영정사진 하...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T13:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193510"
-    }
-   ]
-  },
-  {
-   "keyword": "판사회의 탄핵 반대 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T12:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 직급별 판사회의 소집...'조희대 탄핵 반대' 안건 논의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441467?sid=102"
-    },
-    {
-     "title": "서울중앙지법, 부장판사 회의 소집…‘대법원장 탄핵 반대’ 공동입장...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-02T12:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486676?sid=102"
-    },
-    {
-     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-02T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
-    }
-   ]
-  },
-  {
-   "keyword": "구속영장",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]'삼성 기술유출 가담' 로펌 대표변호사 구속영장 발부",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-02T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419257?sid=102"
-    },
-    {
-     "title": "선관위 특검 '150억대 입찰 비리' 선거물품업체 3명 구속영장 청구",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T13:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523668?sid=102"
-    },
-    {
-     "title": "\"SNS로 대상 물색·현금 61만 원 강탈\"...구속영장 신청",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441464?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "수리온 헬기 부품 낙하",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T12:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비행 중 수리온, 날개 부품 떨어져 고속도로에 낙하",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305775?sid=100"
-    },
-    {
-     "title": "경부고속도로 하늘에서 ‘쿵’ 떨어진 물체…날아가던 육군 헬기 부품",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-02T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837202?sid=100"
-    },
-    {
-     "title": "4성 장군 내리자마자…경부고속도로에 헬기 부품 뚝",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361270?sid=102"
     }
    ]
   },
@@ -428,11 +299,43 @@
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567185"
     }
    ]
+  },
+  {
+   "keyword": "판사회의 탄핵 반대 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T12:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙지법 직급별 판사회의 소집...'조희대 탄핵 반대' 안건 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T12:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441467?sid=102"
+    },
+    {
+     "title": "서울중앙지법, 부장판사 회의 소집…‘대법원장 탄핵 반대’ 공동입장...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-02T12:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486676?sid=102"
+    },
+    {
+     "title": "與, 6개 사유 담은 '조희대 탄핵안 260쪽' 완성",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-02T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567182"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1990,
+  "flagged": 1992,
   "matched": 931,
   "avgLeadMin": 712,
   "recent": [
