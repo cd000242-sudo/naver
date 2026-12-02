@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T21:55:22.297Z",
+ "builtAt": "2026-12-02T22:05:26.150Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "외환보유액 증가",
@@ -47,30 +47,95 @@
    "sources": [
     "daum"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-02T20:30:00.000Z",
+   "articles90": 27,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-02T20:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "애플 홈페이지서 사라진 '아이폰'…첫 화면에 '워런 버핏' 흑백 추모 사...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T21:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523677?sid=104"
+     "title": "버핏 \"내가 죽으면 주가 오를 것\"...버크셔 보합권 마감",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441566?sid=104"
     },
     {
-     "title": "\"한국 주식 너무 싸다\"던 버핏…포스코에서 대구텍까지 20년 인연",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-02T21:46:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102514"
+     "title": "비트코인을 '쥐약'이라던 워런 버핏…저스틴 선이 선물한 암호화폐는 얼...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-02T22:00:00.000Z",
+     "link": "http://coinreaders.com/275276"
     },
     {
-     "title": "버핏 별세에도 버크셔 주가 잠잠… 생전엔 “내가 죽으면 오를 것”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209022?sid=104"
+     "title": "제품 사진 대신 버핏을 전면에…애플, '오마하 현인' 추모",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323881?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "825조 예산안 통과",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T20:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사상 첫 800조 돌파…825조 '슈퍼예산' 어디에 쓰이나",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547346?sid=101"
+    },
+    {
+     "title": "[이슈종합] 825조원 내년 예산안 통과·모레노 축구대표팀 감독 선임·조...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454256"
+    },
+    {
+     "title": "반도체 세수로 825조원 풀고 국채 줄였다…슈퍼예산, 7대 전략산업 '훈풍...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304670"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-02T20:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786661"
+    },
+    {
+     "title": "\"젠슨황, 엔비디아 칩 中 우회 반출 인정\"…GTC 깜짝 등장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932423?sid=104"
+    },
+    {
+     "title": "젠슨 황, GTC 깜짝 등장…“국가 안보 항상 염두에 둬야”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-02T21:56:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030003"
     }
    ]
   },
@@ -79,30 +144,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T20:30:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "명품 목걸이·금거북이·디올백…김건희 ‘매관매직 의혹’ 오늘 결론",
-     "press": "kyeonggi.com",
+     "title": "[오늘의 주요일정·3일] 김건희 '매관매직' 상고심 선고",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-02T22:04:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248138"
+    },
+    {
+     "title": "김건희 '매관매직' 대법 선고 오늘 생중계… 징역 5년 확정될까",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969226?sid=102"
+    },
+    {
+     "title": "[AM-PM] 김건희 '매관매직' 대법 선고 생중계 外",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-02T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932421?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가 호르무즈 상승",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T20:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국제 유가, 호르무즈 유조선 추가 피격에 이틀째 상승",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441565?sid=104"
+    },
+    {
+     "title": "WTI '또 급등'...美국채금리 & 달러가치 '또 상승', 엔화환율 '보합'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-02T22:00:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173718"
+    },
+    {
+     "title": "[뉴욕마감]다우 7거래일째 상승…엔비디아 3% 하락에 나스닥 약세",
+     "press": "news1.kr",
      "publishedAt": "2026-12-02T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134891?sid=102"
-    },
-    {
-     "title": "'바쉐론 시계·디올 가방'은 청탁 대가였나…김건희 '매관매직' 오늘 대...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-02T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000654915?sid=102"
-    },
-    {
-     "title": "김건희 ‘매관매직’ 상고심 오늘 생중계…1·2심 엇갈린 판결 어디로",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772553?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009323880?sid=101"
     }
    ]
   },
@@ -111,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T20:28:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-02T20:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,73 +268,74 @@
    ]
   },
   {
-   "keyword": "베스티 5년 1억 빚",
+   "keyword": "100일의 거짓말",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 3,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-02T20:54:00.000Z",
+   "firstArticleAt": "2026-12-02T21:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'역주행' 베스티 다혜 \"8년 공백...사고친 멤버 없어서 다행\" (유퀴즈)[전...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T21:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086332"
+     "title": "'100일의 거짓말' 명품과 이별하는 김유정의 자세 \"그날의 우리\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-02T22:04:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96393"
     },
     {
-     "title": "'역주행' 베스티 \"5년간 정산 수익 0원·인당 빚 1억 원대\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T21:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014360274"
+     "title": "드라마 <100일의 거짓말> 못지 않게 슬픈 제암리 학살사건",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-02T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538133?sid=103"
     },
     {
-     "title": "베스티, 13년 전 못 뜬 이유 “BTS 아이유와 활동”→그룹 첫수입 기부 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T20:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193527"
+     "title": "“마지막까지 가경이답다” 김유정, 그 끝에 더 큰 감동이… ‘100일의 ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-02T21:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130024"
     }
    ]
   },
   {
-   "keyword": "윤다훈 미혼부 고백",
+   "keyword": "rsv 바이러스",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-02T20:30:00.000Z",
+   "firstArticleAt": "2026-12-02T20:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤다훈, 미혼부 고백 후 딸과 오열→전화위복‥한해만 68억 벌었다더니...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T21:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193545"
+     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
     },
     {
-     "title": "윤다훈, 최정상에서 미혼부 고백...\"오히려 광고 더 찍어\"(라스)[전일야...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-02T20:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086328"
+     "title": "\"영아 RSV 예방, 단순 감염보다 중증 질환 감소에 초점\"",
+     "press": "monews.co.kr",
+     "publishedAt": "2026-12-02T21:00:00.000Z",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416048"
     },
     {
-     "title": "윤다훈 \"'세 친구' 때 미혼부 고백…하차 결심\" [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T20:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323811"
+     "title": "RSV 예방시장 경쟁 확대…글로벌 제약사 국내 공략 본격화",
+     "press": "kpanews.co.kr",
+     "publishedAt": "2026-12-02T20:56:00.000Z",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550545"
     }
    ]
   },
   {
    "keyword": "박정수 정을영 압구정 건물 선물",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -269,10 +367,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
+  "flagged": 2006,
   "matched": 954,
-  "avgLeadMin": 726,
+  "avgLeadMin": 735,
   "recent": [
+   {
+    "keyword": "정년",
+    "hitKeyword": "65세 정년 추진",
+    "hitAt": "2026-12-03T07:00:00+09:00",
+    "leadMin": 8628
+   },
+   {
+    "keyword": "정년 65세 법안 발의",
+    "hitKeyword": "65세 정년 추진",
+    "hitAt": "2026-12-03T07:00:00+09:00",
+    "leadMin": 1013
+   },
    {
     "keyword": "김희영",
     "hitKeyword": "김희영 겨울 패션 공개",
@@ -320,18 +430,6 @@
     "hitKeyword": "825조 예산안 통과",
     "hitAt": "2026-12-03T06:30:00+09:00",
     "leadMin": 1227
-   },
-   {
-    "keyword": "여야 내년도 예산안 합의",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 1217
-   },
-   {
-    "keyword": "서울 박재용 동점골",
-    "hitKeyword": "박재용 대구전 각오",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 629
    }
   ]
  }
