@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T15:43:12.054Z",
+ "builtAt": "2026-12-02T15:53:15.555Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "국회 예산안 통과",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 75,
-   "recent20": 16,
-   "press": 47,
-   "firstArticleAt": "2026-12-02T14:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與, 예산안 통과에 \"하루라도 빨리 민생 어려움 덜겠다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T15:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477522?sid=100"
-    },
-    {
-     "title": "'사상 최대' 825조원 내년 예산 국회 본회의 통과…정부안 대비 4.1조 순...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T15:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360148?sid=100"
-    },
-    {
-     "title": "민주당, 예산안 통과에 \"국민 삶 변화로 이어지도록 살필 것\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932360?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "미래대응기금 신설",
+   "keyword": "내년 예산안 통과",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-02T14:44:00.000Z",
+   "articles90": 81,
+   "recent20": 7,
+   "press": 50,
+   "firstArticleAt": "2026-12-02T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미래대응기금 신설, 반도체 초과 세수 활용한다",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-02T15:34:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632782"
+     "title": "성평등부 내년 예산 2.3조 역대 최대…스토킹 피해자 보호 강화",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419287?sid=102"
     },
     {
-     "title": "'역대 최대' 825조 내년도 예산안 국회 통과…미래대응기금도 신설",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-02T15:30:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905389"
+     "title": "르코르뉘 佛 총리, 의회 표결 없이 예산안 통과시키려 헌법 제49조 3항 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T15:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000015"
     },
     {
-     "title": "[그래픽] 미래대응기금 개요 및 사업규모",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477520?sid=101"
+     "title": "김민석, 예산안 통과에 \"당정 원팀 돼 민생 입법 박차 가할 것\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323758?sid=100"
     }
    ]
   },
@@ -81,7 +48,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-02T14:44:00.000Z",
    "exclusive": false,
@@ -94,16 +61,48 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001888927?sid=101"
     },
     {
-     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
-    },
-    {
      "title": "강성묵 하나은행장·오정택 하나카드 대표 내정",
      "press": "delighti.co.kr",
      "publishedAt": "2026-12-02T15:06:00.000Z",
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126110"
+    },
+    {
+     "title": "하나은행 강성묵·하나카드 오정택…AI 시대 '금융 대전환' 대응력 높인...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-02T15:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053772"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, 중국 AI 반출 인정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T15:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 증시, AI 관련 주 매도세에 혼조 출발...엔비디아 3% 이상↓",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441527?sid=104"
+    },
+    {
+     "title": "뉴욕증시, AI주 매도세에 혼조…엔비디아 4%↓",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-02T15:50:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102517"
+    },
+    {
+     "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361305?sid=104"
     }
    ]
   },
@@ -145,7 +144,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T14:44:00.000Z",
    "exclusive": false,
@@ -172,46 +171,14 @@
    ]
   },
   {
-   "keyword": "문희경 이재율",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T14:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4월 부친상 문희경 “거절했던 ‘보이스트롯’ 출연, 부모님께 한 가장...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193520"
-    },
-    {
-     "title": "문희경, 딸 디스곡 발표 “나 무시하길래 화나서” 딸 반응은?(라스)",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T14:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193518"
-    },
-    {
-     "title": "문희경, '故 이창호 손자' 이재율에 팩트폭력…\"전혀 안 닮아, 섭섭하게...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-02T14:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648291"
-    }
-   ]
-  },
-  {
    "keyword": "베스티",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T14:16:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-02T14:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -232,38 +199,6 @@
      "press": "enews.imbc.com",
      "publishedAt": "2026-12-02T14:56:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000329906"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, 중국 AI 반출 인정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361305?sid=104"
-    },
-    {
-     "title": "젠슨 황, AI칩 중국 우회 반출 사실 인정…기존 입장 뒤집어",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-12-02T15:12:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026120300115695693"
-    },
-    {
-     "title": "젠슨 황, 엔비디아 칩 중국 우회 반출 인정…美 의회 12시간 추궁에 경...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T15:06:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568373"
     }
    ]
   },
@@ -302,7 +237,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
+  "flagged": 2004,
   "matched": 936,
   "avgLeadMin": 713,
   "recent": [
