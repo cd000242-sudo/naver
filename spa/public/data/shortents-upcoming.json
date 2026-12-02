@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T20:14:47.537Z",
+ "builtAt": "2026-12-02T20:24:50.793Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-02T19:11:00.000Z",
    "exclusive": false,
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T19:00:00.000Z",
    "exclusive": true,
@@ -77,15 +77,22 @@
   {
    "keyword": "젠슨 황, GTC 깜짝 등장!",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-02T18:50:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-02T19:27:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 워싱턴 기술행사 깜짝 방문…엔비디아 AI 사업 정상화 행보",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-02T20:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849499"
+    },
     {
      "title": "청문회 질타 의식했나…젠슨황, GTC 깜짝등장해 국가안보 강조",
      "press": "yna.co.kr",
@@ -97,12 +104,6 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-02T19:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000547311?sid=101"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…美의회 청문회 직후 공식행사 복귀",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-02T18:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094185?sid=101"
     }
    ]
   }
