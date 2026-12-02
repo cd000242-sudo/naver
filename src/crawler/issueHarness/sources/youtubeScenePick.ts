@@ -5,7 +5,10 @@ import { isOfficialBroadcastVideo } from './youtubeSceneOfficial.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
 
 export interface ScenePickOptions {
-  /** The post's main subject (person / team). When set, the clip title must name it. */
+  /**
+   * The post's main subject. When set, the clip title must be about it: a one-word subject (a person, a team) must
+   * be in the title; a subject of several words (an event: "대학로 백골 28구") needs most of its words there.
+   */
   readonly subject?: string;
   /** The heading's search query; its other words rank the clips. */
   readonly query: string;
@@ -32,22 +35,43 @@ function queryWords(query: string, subject: string): string[] {
   return [...new Set(words)];
 }
 
-/** Official, long enough, not live, about the subject; best query match first, search order kept on ties. */
+/** Subject words of two or more characters, e.g. "대학로 백골 28구" → [대학로, 백골, 28구]. */
+function subjectWords(subject: string): string[] {
+  return [...new Set(String(subject || '').split(/\s+/).map(normalize).filter((word) => word.length >= 2))];
+}
+
+/**
+ * How many of the subject's words a title must hold: both of two, two of three, three of four.
+ * [2026-12-02 v2.11.423] A title used to need the whole subject string. Measured on the owner's post: of 15 official
+ * clips found for "대학로 백골 28구", none held that string, while SBS's own clip of the episode ("서울에서 발견된 28구의
+ * 백골 사체…") holds two of its three words. One shared word is not enough — another episode of the same program
+ * ("관광지에서 발견된 백골…") shares exactly one.
+ */
+function subjectWordsNeeded(count: number): number {
+  return count <= 2 ? count : Math.ceil((count * 2) / 3);
+}
+
+/** Official, long enough, not live, about the subject; most subject words first, then best query match, then search order. */
 export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: ScenePickOptions): YoutubeSearchVideo[] {
   const minDuration = options.minDurationSec ?? DEFAULT_MIN_DURATION_SEC;
   const subjectKey = normalize(options.subject || '');
+  const subjectParts = subjectWords(options.subject || '');
+  const needed = subjectWordsNeeded(subjectParts.length);
   const words = queryWords(options.query, options.subject || '');
   const scored = videos
     .map((video, index) => {
       const title = normalize(video.title);
       const wordHits = words.filter((word) => title.includes(word)).length;
-      return { video, index, wordHits, aboutSubject: subjectKey ? title.includes(subjectKey) : wordHits > 0 };
+      const subjectHits = subjectParts.filter((word) => title.includes(word)).length;
+      const aboutSubject = !subjectKey ? wordHits > 0
+        : title.includes(subjectKey) || (subjectParts.length > 1 && subjectHits >= needed);
+      return { video, index, wordHits, subjectHits: title.includes(subjectKey) ? subjectParts.length : subjectHits, aboutSubject };
     })
     .filter(({ video, aboutSubject }) => aboutSubject
       && video.durationSec !== null && video.durationSec >= minDuration
       && isOfficialBroadcastVideo(video));
   return scored
-    .sort((a, b) => b.wordHits - a.wordHits || a.index - b.index)
+    .sort((a, b) => b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || a.index - b.index)
     .slice(0, Math.max(0, options.limit))
     .map(({ video }) => video);
 }

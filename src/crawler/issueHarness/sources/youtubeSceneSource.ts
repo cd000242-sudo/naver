@@ -71,9 +71,29 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
   let shotsTaken = 0;
   let startedAt: number | null = null;
   let pruned = false;
+  let programClips: YoutubeSearchVideo[] | null = null;
 
   const aborted = (): boolean => options.signal?.aborted === true;
   const budgetLeft = (): boolean => shotsTaken < maxShots && (startedAt === null || deps.now() - startedAt < maxMs);
+
+  /**
+   * [2026-12-02 v2.11.423] One extra search per post: "subject + program name". A heading's own long query rarely
+   * brings up the episode (measured on the owner's 당신이 혹하는 사이 post: 0 of 6 headings), this one does.
+   * A failed search means "no extra clips", never a failed heading.
+   */
+  async function searchProgramClips(): Promise<YoutubeSearchVideo[]> {
+    if (programClips) return programClips;
+    const subject = String(options.mainSubject || '').trim();
+    const program = String(options.programName || '').trim();
+    if (!subject || !program) return (programClips = []);
+    try {
+      programClips = await deps.search(`${subject} ${program}`, options.signal);
+    } catch (error) {
+      deps.log(`${LOG} 프로그램 검색 실패 "${subject} ${program}": ${(error as Error).message}`);
+      programClips = [];
+    }
+    return programClips;
+  }
 
   /** Round-robin over the picked clips, each continuing its own moment grid (no moment is used twice). */
   function planShots(videos: YoutubeSearchVideo[], want: number): PlannedShot[] {
@@ -125,7 +145,10 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
     if (!trimmed || maxImages <= 0 || aborted() || !budgetLeft()) return [];
     let videos: YoutubeSearchVideo[];
     try {
-      videos = pickSceneVideos(await deps.search(trimmed, options.signal), {
+      const own = await deps.search(trimmed, options.signal);
+      const seen = new Set(own.map((video) => video.videoId));
+      const extra = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
+      videos = pickSceneVideos([...own, ...extra], {
         subject: options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING,
       });
     } catch (error) {
