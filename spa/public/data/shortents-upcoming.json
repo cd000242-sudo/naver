@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T14:42:50.199Z",
+ "builtAt": "2026-12-02T14:52:53.681Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,56 +16,56 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 59,
-   "recent20": 18,
-   "press": 40,
-   "firstArticleAt": "2026-12-02T13:14:00.000Z",
+   "articles90": 66,
+   "recent20": 66,
+   "press": 34,
+   "firstArticleAt": "2026-12-02T14:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] '사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-02T14:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361295?sid=100"
+     "title": "청와대, 825조 내년도 예산안 통과에 \"민생 개선에 총력 기울일 것\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T14:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001393"
     },
     {
-     "title": "825조원 내년 예산안 본회의 통과…순증폭 4.1조, 역대 최대",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T14:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569681?sid=100"
+     "title": "내년 예산안 825조원 국회 본회의 통과…정부안比 4.1조원 순증",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-02T14:50:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090714"
     },
     {
-     "title": "825조 예산 국회 통과…미래대응기금 사업비 39조로 조정",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-02T14:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731793?sid=101"
+     "title": "내년 예산 825조 원 국회 본회의 통과…2년 연속 법정 시한 준수",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-02T14:50:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021206"
     }
    ]
   },
   {
-   "keyword": "실거주 1주택 종부세 공제",
+   "keyword": "1주택자 종부세 공제 14억",
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-02T13:14:00.000Z",
+   "articles90": 26,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T13:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'미래대응기금 신설' '실거주 1주택 종부세 공제 14억' 국회 통과",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T14:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162201?sid=100"
+    },
     {
      "title": ";미래대응기금; 설치법, 국회 통과…실거주 1주택 종부세 공제 14억원",
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-02T14:38:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321409"
-    },
-    {
-     "title": "실거주 1주택 종부세 공제 14억…가상자산 과세 2029년으로 유예",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-02T14:26:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102513"
     },
     {
      "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
@@ -76,49 +76,23 @@
    ]
   },
   {
-   "keyword": "베스티",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T13:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "베스티, 수익 0원·빚만 1억이었다...역주행에도 \"어제도 알바\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T14:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005449893"
-    },
-    {
-     "title": "베스티, 5년 활동 정산금 0원·빚만 1억…해령 \"이력서에 '고졸' 밖에 못...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-02T14:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054898"
-    },
-    {
-     "title": "\"1억 빚·고졸 이력서\"…베스티, 5년 활동 끝에 남은 것 [유퀴즈]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-02T14:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004129995"
-    }
-   ]
-  },
-  {
    "keyword": "차기 하나은행장에 강성묵",
    "sources": [
     "nate"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-02T13:14:00.000Z",
+   "firstArticleAt": "2026-12-02T13:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "차기 하나은행장에 강성묵…하나카드는 '홍보맨' 오정택 발탁",
+     "press": "peoplewatch.co.kr",
+     "publishedAt": "2026-12-02T14:44:00.000Z",
+     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612020015"
+    },
     {
      "title": "하나금융, 차기 하나은행장 강성묵·하나카드 오정택…7개 관계사 CEO는...",
      "press": "beyondpost.co.kr",
@@ -130,12 +104,38 @@
      "press": "bravo.etoday.co.kr",
      "publishedAt": "2026-12-02T14:06:00.000Z",
      "link": "https://bravo.etoday.co.kr/view/atc_view/20656"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T13:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“이력서에 쓸 수 있는 게 ‘고졸’ 두 글자뿐” 베스티 해령, 공백기 고...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T14:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152984"
     },
     {
-     "title": "하나은행장 강성묵 발탁…함영주 이후 경영승계 구도 주목",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-02T14:06:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065621741223224"
+     "title": "베스티, 수익 0원·빚만 1억이었다...역주행에도 \"어제도 알바\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T14:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005449893"
+    },
+    {
+     "title": "베스티, 5년 활동 정산금 0원·빚만 1억…해령 \"이력서에 '고졸' 밖에 못...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-02T14:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054898"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-02T13:20:00.000Z",
+   "firstArticleAt": "2026-12-02T13:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백 번의 손길 깃든 ‘한지’ 인류무형유산 됐다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-02T14:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688787?sid=103"
+    },
     {
      "title": "유네스코 등재된 한지 제작 전통···함양의 4대 기술, 다음 세대에 어...",
      "press": "pennmike.com",
@@ -162,23 +168,49 @@
      "press": "bzeronews.com",
      "publishedAt": "2026-12-02T13:56:00.000Z",
      "link": "https://www.bzeronews.com/news/articleView.html?idxno=826247"
-    },
-    {
-     "title": "\"루브르도 인정한 전통 한지\"…유네스코 인류무형문화유산 등재",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-02T13:52:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770182"
     }
    ]
   },
   {
-   "keyword": "윤다훈 시술 고백",
+   "keyword": "가결",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 5,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T14:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미래대응기금 법률안, 국회 본회의 가결",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T14:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162204?sid=100"
+    },
+    {
+     "title": "2027년도 예산안 가결 후 인사말하는 한성숙 총리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323739?sid=100"
+    },
+    {
+     "title": "2027년도 예산안에 대한 수정안 본회의 가결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323725?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "윤다훈 안면 거상 수술",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
    "firstArticleAt": "2026-12-02T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -190,10 +222,10 @@
      "link": "https://m.entertain.naver.com/article/241/0003544845"
     },
     {
-     "title": "윤다훈, 후배에 \"절대 시술 안 받아\" 훈수 두더니..결국 수술방 누웠다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-02T14:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491684"
+     "title": "'61세' 윤다훈, 안면거상술 인정 \"정신 차려보니 수술방 누워있더라\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-02T14:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004471763"
     },
     {
      "title": "'61세' 윤다훈, 안면 거상 솔직 고백에 김구라도 감탄…\"시술 아주 잘됐...",
@@ -209,7 +241,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-02T13:43:00.000Z",
    "exclusive": false,
@@ -238,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2001,
+  "flagged": 2002,
   "matched": 939,
   "avgLeadMin": 717,
   "recent": [
