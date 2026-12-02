@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T07:47:47.926Z",
+ "builtAt": "2026-12-02T07:57:52.430Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "한지 유네스코 인류무형문화유산",
    "sources": [
     "nate"
    ],
-   "articles90": 77,
-   "recent20": 14,
-   "press": 45,
-   "firstArticleAt": "2026-12-02T06:24:00.000Z",
+   "articles90": 70,
+   "recent20": 9,
+   "press": 40,
+   "firstArticleAt": "2026-12-02T06:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우리나라 전통한지 제작기술 유네스코 인류무형유산 등재",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-02T07:46:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2021177"
+     "title": "'백지의 지혜', 세계가 인정… '한지' 유네스코 인류무형유산 등재",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-02T07:56:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250275.html"
     },
     {
-     "title": "李대통령 \"천년 전통 한지 세계유산 됐다…태권도 등재도 힘쓸 것\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323226?sid=100"
+     "title": "'천년 한지의 본고장 전주, 세계를 품다' 유네스코 인류무형문화유산 등...",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-02T07:54:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818593"
     },
     {
-     "title": "\"한지 장인 9명, 평균 연령 72세\"...한지 계승은 사라지는 추세?",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523598?sid=103"
+     "title": "李대통령 \"한지, 유네스코 등재 자랑스러워…세계화 지원할 것\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477148?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 2,
-   "press": 38,
-   "firstArticleAt": "2026-12-02T06:18:00.000Z",
+   "articles90": 32,
+   "recent20": 1,
+   "press": 29,
+   "firstArticleAt": "2026-12-02T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건희 '매관매직' 대법 선고 3일 생중계…2심 징역 5년",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-02T07:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089192"
+    },
     {
      "title": "내일 김건희 '매관매직' 대법 선고...생중계 예정",
      "press": "ytn.co.kr",
@@ -65,12 +71,70 @@
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-02T07:34:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090663"
+    }
+   ]
+  },
+  {
+   "keyword": "박상용 검사 징계위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 28,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-02T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법무부, 박상용 검사에 10일 징계위 출석 통보…직무정지 8개월째",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T07:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162137?sid=102"
     },
     {
-     "title": "대법, 내일 김건희 '매관매직' 상고심 선고… 생중계 결정",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-02T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194283?sid=102"
+     "title": "법무부, 10일 박상용 징계위 연다…직무정지 8개월만",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-02T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000654836?sid=102"
+    },
+    {
+     "title": "박상용, 오는 10일 검사징계위 출석 통보...\"성실히 소명하고 오겠다\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613286?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미래에셋",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 10,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미래에셋증권, 영국 개인투자자 ETF 시장 진출··· 글로벌 시장조성 사...",
+     "press": "greenpostkorea.co.kr",
+     "publishedAt": "2026-12-02T07:56:00.000Z",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308235"
+    },
+    {
+     "title": "미래에셋 런던법인 MAPS UK, Iress ETF 시장조성자 합류…영국 개인투자...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-02T07:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770235"
+    },
+    {
+     "title": "미래에셋부터 삼성화재까지 털렸다…외부 수탁업체가 '보안 취약고리'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009323256?sid=101"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-02T06:18:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,49 +171,23 @@
    ]
   },
   {
-   "keyword": "박상용 검사 징계위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-02T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박상용, 오는 10일 검사징계위 출석 통보...\"성실히 소명하고 오겠다\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613286?sid=102"
-    },
-    {
-     "title": "'직무정지' 박상용 검사 징계위, 오는 10일 열린다",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980857?sid=102"
-    },
-    {
-     "title": "’쌍방울 대북송금 수사’ 박상용 검사, 10일 징계위 앞 “부당함 소명...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835043?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "집값 띄우기 제재 강화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T06:24:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T06:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“다 적발해 3천만원 과태료 부과 예정...그런데 제재가 너무 약하지요...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T07:48:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179789"
+    },
     {
      "title": "李 대통령 \"집값 띄우기 허위거래, 제재 대폭 강화해야\"",
      "press": "getnews.co.kr",
@@ -161,76 +199,38 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-02T07:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062456?sid=100"
-    },
-    {
-     "title": "27억 아파트 사고서 등기 안 해? ‘집값 띄우기’ 의심 미등기 거래 151...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-02T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486544?sid=100"
     }
    ]
   },
   {
-   "keyword": "미래에셋",
+   "keyword": "코스피 5300선 회복",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 4,
+   "articles90": 14,
+   "recent20": 1,
    "press": 14,
-   "firstArticleAt": "2026-12-02T06:19:00.000Z",
+   "firstArticleAt": "2026-12-02T06:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미래에셋자산운용, '미국3개지수액티브 ETF' 현장 행사…투자자 '접점'확...",
-     "press": "100ssd.co.kr",
-     "publishedAt": "2026-12-02T07:46:00.000Z",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215021"
+     "title": "코스피, 닷새간 13.87% 올라 5300선 회복…외국인 6조원 순매수",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-02T07:48:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51128"
     },
     {
-     "title": "[더밸류 브리핑] 오늘의 증권사 소식...미래에셋증권·키움증권·우리투...",
-     "press": "thevaluenews.co.kr",
-     "publishedAt": "2026-12-02T07:44:00.000Z",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203944"
+     "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-02T07:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731686?sid=101"
     },
     {
-     "title": "미래에셋증권 런던법인 자회사, 영국 ETF 시장조성자 합류",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-02T07:42:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431480"
-    }
-   ]
-  },
-  {
-   "keyword": "김우빈의 기프트 기대해!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T06:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'기프트' 차빈·한시현, 노력파와 천재의 만남",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T07:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523589"
-    },
-    {
-     "title": "“실기 테스트 거쳐” ‘기프트’ 김우빈, 야구 콘텐츠 흥행 합류할까[...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-02T07:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001152891"
-    },
-    {
-     "title": "\"'야알못'도 입덕\" 김우빈 '기프트', ♥신민아 흥행 기운 이어받을까(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T06:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009323071"
+     "title": "[마감시황] 외인 '사자'에 코스피 닷새째 상승…5300선 안착",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-02T07:22:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090648"
     }
    ]
   },
@@ -239,10 +239,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T06:19:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-02T06:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,35 +267,67 @@
    ]
   },
   {
+   "keyword": "김우빈의 기프트 기대해!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T06:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'기프트' 차빈·한시현, 노력파와 천재의 만남",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-02T07:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523589"
+    },
+    {
+     "title": "“실기 테스트 거쳐” ‘기프트’ 김우빈, 야구 콘텐츠 흥행 합류할까[...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-02T07:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001152891"
+    },
+    {
+     "title": "\"'야알못'도 입덕\" 김우빈 '기프트', ♥신민아 흥행 기운 이어받을까(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-02T06:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009323071"
+    }
+   ]
+  },
+  {
    "keyword": "법원 규탄 촉구",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
+   "articles90": 11,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-02T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[포토]내란청산 촉구 및 법원규탄 시국기자회견",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419114?sid=102"
+    },
+    {
+     "title": "[포토]12·3 내란청산 촉구 및 법원규탄 시국기자회견",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T07:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419112?sid=102"
+    },
+    {
      "title": "계엄 2주년 D-1…시민단체들 \"내란세력에 면죄부\" 조희대 사퇴 촉구",
      "press": "news1.kr",
      "publishedAt": "2026-12-02T07:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009323156?sid=102"
-    },
-    {
-     "title": "각계 시민사회단체 300개 \"12·3 내란 완전 청산하라\"…법원 규탄",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-02T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395315?sid=100"
-    },
-    {
-     "title": "‘대법원장 탄핵’ 중앙지법 부장판사들 모인다…법원 움직임 본격화",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-02T07:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569592?sid=102"
     }
    ]
   },
@@ -332,14 +364,46 @@
    ]
   },
   {
+   "keyword": "조작기소 특검 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T06:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "재판재개 규탄 집회 나선 국민의힘",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-02T07:49:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261202001203"
+    },
+    {
+     "title": "[포토] 조작기소 특검 규탄하는 정점식 원내대표",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851042?sid=100"
+    },
+    {
+     "title": "규탄발언하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477118?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "재외공관장-경제 6단체 오찬",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T06:26:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T06:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -362,110 +426,13 @@
      "link": "https://www.viva100.com/article/20261202501214"
     }
    ]
-  },
-  {
-   "keyword": "조작기소 특검 규탄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T06:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "규탄발언하는 장동혁 대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477117?sid=100"
-    },
-    {
-     "title": "국힘, '조작기소 특검' 규탄 대회",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-02T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016477093?sid=100"
-    },
-    {
-     "title": "[OBS 뉴스 오늘1] 북중동맹 '새 판' 짜나…'조작기소 특검' 출범 임박",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-02T07:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545719"
-    }
-   ]
-  },
-  {
-   "keyword": "거점 국립 대학교",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T06:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "에너지공단-국립군산대, 해상풍력 O&M 기술 역량 강화 협약",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-02T07:40:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026333"
-    },
-    {
-     "title": "첫 민립대학 조선대, ‘지방대 존립’ 위해 국립대 전환 추진",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-02T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835031?sid=102"
-    },
-    {
-     "title": "에너지공단·국립군산대, 해상풍력 O&M 기술·인력 양성 맞손",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T06:24:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2655924"
-    }
-   ]
-  },
-  {
-   "keyword": "유시민 민주당 독설",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T06:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441312?sid=100"
-    },
-    {
-     "title": "[여담야담] 이번에는 '동물농장'…유시민 또 '독설' 왜?",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-02T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407551?sid=100"
-    },
-    {
-     "title": "\"유시민 또 독설, 여론 권력에 취했나…민주진영 분열 키워\"[박영환의 ...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-02T06:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122722?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1955,
-  "matched": 908,
-  "avgLeadMin": 721,
+  "flagged": 1951,
+  "matched": 905,
+  "avgLeadMin": 723,
   "recent": [
    {
     "keyword": "항소",
