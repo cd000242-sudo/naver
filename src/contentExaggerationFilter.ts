@@ -1,5 +1,36 @@
 import { sanitizeUnverifiedOfficialGuideClaims } from './contentClaimSanitizer.js';
 
+/**
+ * [v2.11.418] The softening rules never run inside a direct quote, and an absolute word is deleted only where the
+ * sentence promises it. Measured 2026-12-02 on saved drafts and their material:
+ *   "류현진 이후 최고의 국대1선발" became "… 만족스러운 국대1선발" inside a quote, and
+ *   "무조건 좋은 경우는 거의 없다" became "좋은 경우는 거의 없다" (the opposite claim).
+ * A quote is one line between matching marks; a line with no closing mark is not a quote.
+ */
+const DIRECT_QUOTE_SPLIT = /("[^"\n]*"|“[^”\n]*”|'[^'\n]*'|‘[^’\n]*’|「[^」\n]*」)/u;
+const ABSOLUTE_WORD = /(?:확실히|반드시|무조건)\s+/gu;
+/** The rest of the sentence denies the word or asks about it ("… 것은 아니다", "… 단정할 수 없다", "… 걸까요?"). */
+const DENIED_OR_ASKED = /지\s*않|아니|아닙|수(?:는|도)?\s*없|거의\s*없|어렵|말보다|단정|냐[고는며]|\?/u;
+/** "반드시 후회 없습니다 / 후회하지 않습니다" is a promise, not a denial of the word. */
+const PROMISE_IDIOM = /후회/u;
+const REST_OF_SENTENCE = /^[\s\S]*?(?:[.!?…](?=\s|$)|\n|$)/u;
+
+function softenOutsideQuotes(text: string, replacements: ReadonlyArray<[RegExp, string]>): string {
+  let offset = 0;
+  return text.split(DIRECT_QUOTE_SPLIT).map((part, index) => {
+    const start = offset;
+    offset += part.length;
+    if (index % 2 === 1) return part;
+    // Absolute words first, while offsets still point into the original text.
+    let out = part.replace(ABSOLUTE_WORD, (word: string, at: number) => {
+      const rest = REST_OF_SENTENCE.exec(text.slice(start + at + word.length))?.[0] ?? '';
+      return DENIED_OR_ASKED.test(rest) && !PROMISE_IDIOM.test(rest) ? word : '';
+    });
+    for (const [pattern, replacement] of replacements) out = out.replace(pattern, replacement);
+    return out;
+  }).join('');
+}
+
 export function filterExaggeratedContent(text: string): string {
   if (!text) return text;
 
@@ -86,9 +117,7 @@ export function filterExaggeratedContent(text: string): string {
     [/완벽한\s+/g, '좋은 '],
     [/필수\s+(제품|아이템)/g, '추천할 만한 $1'],
     [/최강의?\s+/g, '추천할 만한 '],
-    [/확실히\s+/g, ''],
-    [/반드시\s+/g, ''],
-    [/무조건\s+/g, ''],
+    // 확실히 · 반드시 · 무조건 are handled in softenOutsideQuotes (kept when the sentence denies or asks about the word).
     /*
      * [2026-08-31] "100% → 대부분" 치환을 뺐다.
      *
@@ -107,9 +136,7 @@ export function filterExaggeratedContent(text: string): string {
     [/최저가/g, '합리적인 가격'],
   ];
 
-  for (const [pattern, replacement] of replacements) {
-    filtered = filtered.replace(pattern, replacement);
-  }
+  filtered = softenOutsideQuotes(filtered, replacements);
 
   filtered = sanitizeUnverifiedOfficialGuideClaims(filtered);
   filtered = filtered.replace(/\n{3,}/g, '\n\n');

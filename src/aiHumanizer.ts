@@ -252,7 +252,8 @@ export function getLastHumanizeReport(): HumanizeReport {
 // placeholder marker* and re-shielded it, corrupting the token so restore() left a literal
 // "⟦PROT0⟧" in the output. Fixed by building ONE alternation and replacing in a single pass
 // over the original text, so no pattern ever sees a placeholder that isn't real content.
-const QUOTE_SRC = '"[^"\\n]*"|\'[^\'\\n]*\'|「[^」\\n]*」';
+// [v2.11.418] Curly quotes too: half of the quotes in the app's own drafts use them (55 of 111, measured 2026-12-02).
+const QUOTE_SRC = '"[^"\\n]*"|“[^”\\n]*”|\'[^\'\\n]*\'|‘[^’\\n]*’|「[^」\\n]*」';
 const DATE_SRC = '\\d{4}\\s*년\\s*\\d{1,2}\\s*월\\s*\\d{1,2}\\s*일|\\d{1,2}\\s*월\\s*\\d{1,2}\\s*일';
 const NUMBER_UNIT_SRC =
   '[0-9][0-9,]*(?:\\.[0-9]+)?\\s*(?:%|원|만원|억원|억|개월|주년|주|일|월|년|시간|분|초|회|배|kg|g|mg|cm|mm|km|m|평|가지|건|명|개|층|호|인치|리터|L|ml)';
