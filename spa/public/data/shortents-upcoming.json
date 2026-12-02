@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T22:25:33.743Z",
+ "builtAt": "2026-12-02T22:35:37.295Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "워런 버핏 별세",
+   "keyword": "예산",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T21:00:00.000Z",
+   "articles90": 33,
+   "recent20": 13,
+   "press": 26,
+   "firstArticleAt": "2026-12-02T21:24:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "워런 버핏 별세 96년 인생…투자자를 넘어 시대의 스승으로",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-02T22:22:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632825"
+     "title": "[경제 직썰] 825조원 내년 예산안 국회 통과…사상 최대·5년 만의 순증",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-02T22:32:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155577"
     },
     {
-     "title": "“내가 오늘 밤 죽으면 내일 주가 오를 것”… 버핏 예언대로, 그가 떠...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-02T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013191?sid=101"
+     "title": "트럼프 \"1.5조달러 국방 예산 승인해야…중국은 4조달러\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547355?sid=101"
     },
     {
-     "title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851155?sid=101"
+     "title": "[오늘의 신문] 12·3 비상계엄 2년·825조원 새해 예산안 국회 통과·소비...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-02T22:28:00.000Z",
+     "link": "http://kor.theasian.asia/archives/424047"
     }
    ]
   },
   {
-   "keyword": "825조 예산안 통과",
+   "keyword": "김정은 톈진 방문",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T20:59:00.000Z",
+   "articles90": 39,
+   "recent20": 17,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'역대 최대' 825조 내년도 예산안 통과…미래대응기금 절충",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-02T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980930?sid=100"
+     "title": "김정은, 시진핑과 밀착 과시하고 톈진 시찰…귀국길 오른 듯",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-02T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162250?sid=104"
     },
     {
-     "title": "내년 예산 825조 국회 통과…빚 안 내고 역대 최대",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T22:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656103"
+     "title": "김정은, 톈진 방문 위해 베이징 출발",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477668?sid=100"
     },
     {
-     "title": "靑, 내년도 예산안 통과에 \"2년 연속 법정기한 준수, 높이 평가\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449958?sid=100"
+     "title": "톈진시 방문한 김정은",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-02T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477664?sid=100"
     }
    ]
   },
@@ -80,77 +79,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T20:58:00.000Z",
+   "articles90": 20,
+   "recent20": 10,
+   "press": 18,
+   "firstArticleAt": "2026-12-02T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, AI주 약세에 혼조 마…다우 7거래일째 상승",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-02T22:22:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889320"
+     "title": "[굿모닝 오늘의 증시] 젠슨 황 상원청문회 경계감↑ 'VIX 반토막' 상승 ...",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005975752"
     },
     {
-     "title": "[국제유가] 호르무즈 공급 불안에 상승 지속…WTI 87달러",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-02T22:18:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304673"
+     "title": "유가·달러·美국채금리 '상승'에도...국제금값 1.75% '상승', 무슨 일?",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173719"
     },
     {
-     "title": "뉴욕증시, 엔비디아 3% 하락에 기술주 약세… 다우는 7일째 상승",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-02T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209024?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김건희 매관매직 상고심",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김건희 '매관매직' 오늘 대법원 최종 선고…TV·유튜브로 생중계",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T22:20:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179895"
-    },
-    {
-     "title": "김건희 '매관매직' 대법원 오늘 선고…고가 시계 수수 쟁점",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-02T22:13:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089261"
-    },
-    {
-     "title": "1심 유죄, 2심 무죄 엇갈린 3990만원 명품 시계...김건희 오늘 대법 선고...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-02T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087429?sid=102"
+     "title": "[마켓 브리핑] AI 관련주들 상승 제동…엔비디아 사태 불확실성 여전",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-02T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547356?sid=101"
     }
    ]
   },
   {
    "keyword": "젠슨 황, AI와 국가안보",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 16,
-   "recent20": 3,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-02T21:02:00.000Z",
+   "firstArticleAt": "2026-12-02T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, GTC 깜짝 등장⋯“국가안보 항상 염두에 둬야”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-02T22:28:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500044"
+    },
     {
      "title": "젠슨 황, 상원 청문회 하루 앞두고 엔비디아 GTC 깜짝 등장",
      "press": "joseilbo.com",
@@ -162,12 +136,38 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-02T22:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000134892?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "여의도 화재",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "어젯밤 여의도 발칵…초고층 빌딩 화재에 소방차 등 25대 출동",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-02T22:32:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179911"
     },
     {
-     "title": "\"젠슨 황 CEO, 마침내 AI 반도체 우회 유출 인정\"...美 여야, 비판 이어가...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-02T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274800?sid=101"
+     "title": "여의도 초고층 건물 파크원서 화재…1시간 만에 진화",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786662"
+    },
+    {
+     "title": "여의도 고층빌딩서 불‥대형 로펌 대표 구속",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-02T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539645?sid=102"
     }
    ]
   },
@@ -176,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-02T20:58:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-02T21:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,14 +204,47 @@
    ]
   },
   {
+   "keyword": "이강인 바르셀로나전 선발",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'60분도 아닌 50분 조기 교체' 이강인 대굴욕! 73일 만의 득점 상승세 이...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-02T22:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/445/0000495372"
+    },
+    {
+     "title": "'야말 마법'에 막힌 이강인의 설욕...'골대 불운' 아틀레티코, 바르사에...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-02T22:29:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/629/0000557853"
+    },
+    {
+     "title": "이강인, 바르셀로나전 선발 출전…후반 8분 조기 교체",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:24:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786678"
+    }
+   ]
+  },
+  {
    "keyword": "2026년 12월 3일 운세",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T21:00:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-02T21:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,45 +269,12 @@
    ]
   },
   {
-   "keyword": "rsv 바이러스",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T20:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "RSV 감염증 유행, 2주 만에 감염자 2배 늘어…영유아 취약",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-02T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166532?sid=102"
-    },
-    {
-     "title": "RSV 감염증 입원환자 3주 만에 2.3배 증가…87%가 영유아",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:10:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786668"
-    },
-    {
-     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "100일의 거짓말",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-02T21:09:00.000Z",
    "exclusive": false,
@@ -301,44 +301,94 @@
    ]
   },
   {
-   "keyword": "박정수 정을영 압구정 건물 선물",
+   "keyword": "rsv 바이러스",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-02T21:08:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-02T21:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박정수, ♥정을영 장미꽃 이벤트에 “난 T라서” 말 대신 230억 건물에 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T21:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193556"
+     "title": "RSV 감염증 유행, 2주 만에 감염자 2배 늘어…영유아 취약",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-02T22:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166532?sid=102"
     },
     {
-     "title": "박정수, 230억 압구정 건물 해명 “정을영 감독에 선물? 내 명의, 증여세...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T21:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193541"
+     "title": "RSV 감염증 입원환자 3주 만에 2.3배 증가…87%가 영유아",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:10:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786668"
     },
     {
-     "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-02T21:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014360251"
+     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "윤다훈 안면 거상 고백",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-02T21:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤다훈, 안면 거상 고백 \"분위기도 얼굴도 가끔 끌어올려\" 너스레 (라스...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-02T22:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054904"
+    },
+    {
+     "title": "61세 윤다훈, 안면 거상 고백 \"정신 차리니 수술실\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-02T21:52:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96391"
+    },
+    {
+     "title": "윤다훈, '안면 거상' 솔직 고백 \"정신 차려보니 수술방\"(라스)[텔리뷰]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-02T21:32:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110194041713"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
+  "flagged": 2007,
   "matched": 953,
-  "avgLeadMin": 735,
+  "avgLeadMin": 731,
   "recent": [
+   {
+    "keyword": "성호전자",
+    "hitKeyword": "성호전자 주가 급락",
+    "hitAt": "2026-12-03T07:30:00+09:00",
+    "leadMin": 892
+   },
+   {
+    "keyword": "dl 이앤씨",
+    "hitKeyword": "DL이앤씨 갑질 이사회",
+    "hitAt": "2026-12-03T07:30:00+09:00",
+    "leadMin": 648
+   },
+   {
+    "keyword": "워런 버핏 별세",
+    "hitKeyword": "버핏 별세 추모",
+    "hitAt": "2026-12-03T07:30:00+09:00",
+    "leadMin": 65
+   },
    {
     "keyword": "정년",
     "hitKeyword": "65세 정년 추진",
@@ -380,24 +430,6 @@
     "hitKeyword": "반도체 기술유출 변호사 구속",
     "hitAt": "2026-12-03T06:30:00+09:00",
     "leadMin": 2709
-   },
-   {
-    "keyword": "예산안 처리 협상",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 2184
-   },
-   {
-    "keyword": "여야 예산안 합의",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 1238
-   },
-   {
-    "keyword": "내년도 예산안 합의",
-    "hitKeyword": "825조 예산안 통과",
-    "hitAt": "2026-12-03T06:30:00+09:00",
-    "leadMin": 1227
    }
   ]
  }
