@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T22:05:26.150Z",
+ "builtAt": "2026-12-02T22:15:29.964Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 29,
-   "recent20": 1,
+   "recent20": 0,
    "press": 28,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 21,
+   "articles90": 33,
+   "recent20": 8,
+   "press": 25,
    "firstArticleAt": "2026-12-02T20:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "버핏 \"내가 죽으면 주가 오를 것\"...버크셔 보합권 마감",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441566?sid=104"
+     "title": "\"내가 죽으면 주가 오를 것\"…워런 버핏 생전 예측 적중",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-02T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851155?sid=101"
     },
     {
-     "title": "비트코인을 '쥐약'이라던 워런 버핏…저스틴 선이 선물한 암호화폐는 얼...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-02T22:00:00.000Z",
-     "link": "http://coinreaders.com/275276"
+     "title": "흑백사진 걸었다…애플, '오마하의 현인' 워런 버핏 추모 헌정",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-02T22:11:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089260"
     },
     {
-     "title": "제품 사진 대신 버핏을 전면에…애플, '오마하 현인' 추모",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323881?sid=104"
+     "title": "버핏이 아내에게 남긴 유언…\"현금 90% 여기에 '몰빵'하라\"",
+     "press": "busan.com",
+     "publishedAt": "2026-12-02T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410158?sid=101"
     }
    ]
   },
@@ -80,24 +80,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 20,
    "recent20": 6,
-   "press": 18,
+   "press": 19,
    "firstArticleAt": "2026-12-02T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "靑, 내년도 예산안 통과에 \"2년 연속 법정기한 준수, 높이 평가\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-02T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005449958?sid=100"
+    },
+    {
      "title": "사상 첫 800조 돌파…825조 '슈퍼예산' 어디에 쓰이나",
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-02T22:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000547346?sid=101"
-    },
-    {
-     "title": "[이슈종합] 825조원 내년 예산안 통과·모레노 축구대표팀 감독 선임·조...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-02T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454256"
     },
     {
      "title": "반도체 세수로 825조원 풀고 국채 줄였다…슈퍼예산, 7대 전략산업 '훈풍...",
@@ -108,66 +108,66 @@
    ]
   },
   {
-   "keyword": "젠슨 황, GTC 깜짝 등장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-02T20:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-02T22:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786661"
-    },
-    {
-     "title": "\"젠슨황, 엔비디아 칩 中 우회 반출 인정\"…GTC 깜짝 등장",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932423?sid=104"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…“국가 안보 항상 염두에 둬야”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-02T21:56:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030003"
-    }
-   ]
-  },
-  {
    "keyword": "김건희 매관매직 상고심",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
+   "articles90": 16,
+   "recent20": 6,
+   "press": 16,
    "firstArticleAt": "2026-12-02T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김건희 '매관매직' 대법원 오늘 선고…고가 시계 수수 쟁점",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-02T22:13:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089261"
+    },
+    {
+     "title": "1심 유죄, 2심 무죄 엇갈린 3990만원 명품 시계...김건희 오늘 대법 선고...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-02T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087429?sid=102"
+    },
+    {
      "title": "[오늘의 주요일정·3일] 김건희 '매관매직' 상고심 선고",
      "press": "safetimes.co.kr",
      "publishedAt": "2026-12-02T22:04:00.000Z",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248138"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, GTC 깜짝 등장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T20:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"젠슨 황 CEO, 마침내 AI 반도체 우회 유출 인정\"...美 여야, 비판 이어가...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-02T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274800?sid=101"
     },
     {
-     "title": "김건희 '매관매직' 대법 선고 오늘 생중계… 징역 5년 확정될까",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969226?sid=102"
+     "title": "[MUST KNOW5]젠슨 황, GTC서 여유로운 모습…“엔비디아, 2주간 그리웠다...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-02T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419338?sid=101"
     },
     {
-     "title": "[AM-PM] 김건희 '매관매직' 대법 선고 생중계 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-02T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932421?sid=102"
+     "title": "젠슨 황, 의회 조사 하루 만에 GTC 깜짝 등장…\"2주간 자리 비워 미안\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786661"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 13,
+   "recent20": 5,
+   "press": 13,
    "firstArticleAt": "2026-12-02T20:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국제 유가, 호르무즈 유조선 추가 피격에 이틀째 상승",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-02T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441565?sid=104"
+     "title": "뉴욕증시, 혼조세 다우 0.63%↑·나스닥 0.45%↓...국제유가 WTI 0.7%↑",
+     "press": "public25.com",
+     "publishedAt": "2026-12-02T22:10:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59590"
     },
     {
-     "title": "WTI '또 급등'...美국채금리 & 달러가치 '또 상승', 엔화환율 '보합'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-02T22:00:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173718"
+     "title": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-02T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361331?sid=101"
     },
     {
-     "title": "[뉴욕마감]다우 7거래일째 상승…엔비디아 3% 하락에 나스닥 약세",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-02T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009323880?sid=101"
+     "title": "국제유가, 호르무즈해협 선박 피격 등 영향 상승세 지속-WTI 배럴당 86달...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-02T22:08:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448079"
     }
    ]
   },
@@ -209,12 +209,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-02T20:44:00.000Z",
+   "firstArticleAt": "2026-12-02T20:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 상무, 엔비디아 대중 칩 수출 논란에 17일 상원 증언",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-02T22:06:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350003.html"
+    },
     {
      "title": "美 상무, 엔비디아 스캔들 청문회 비공개 증언...외압 의혹",
      "press": "fnnews.com",
@@ -226,12 +232,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-02T21:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002731814?sid=104"
-    },
-    {
-     "title": "'엔비디아 의혹' 러트닉 美상무, 17일 상원 비공개 증언 합의",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-02T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005449949?sid=101"
     }
    ]
   },
@@ -268,6 +268,38 @@
    ]
   },
   {
+   "keyword": "rsv 바이러스",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T20:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "RSV 감염증 유행, 2주 만에 감염자 2배 늘어…영유아 취약",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-02T22:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166532?sid=102"
+    },
+    {
+     "title": "RSV 감염증 입원환자 3주 만에 2.3배 증가…87%가 영유아",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-02T22:10:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786668"
+    },
+    {
+     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-02T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "100일의 거짓말",
    "sources": [
     "signal.bz",
@@ -297,38 +329,6 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-02T21:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004130024"
-    }
-   ]
-  },
-  {
-   "keyword": "rsv 바이러스",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T20:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-02T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012305979?sid=102"
-    },
-    {
-     "title": "\"영아 RSV 예방, 단순 감염보다 중증 질환 감소에 초점\"",
-     "press": "monews.co.kr",
-     "publishedAt": "2026-12-02T21:00:00.000Z",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416048"
-    },
-    {
-     "title": "RSV 예방시장 경쟁 확대…글로벌 제약사 국내 공략 본격화",
-     "press": "kpanews.co.kr",
-     "publishedAt": "2026-12-02T20:56:00.000Z",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550545"
     }
    ]
   },
