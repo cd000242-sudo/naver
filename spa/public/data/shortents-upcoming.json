@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-02T18:34:12.659Z",
+ "builtAt": "2026-12-02T18:44:16.013Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "젠슨 황, GTC 깜짝 등장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-02T17:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, 미 의회 출석 다음 날 \"국가 안보 항상 염두에 둬야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-02T18:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441535?sid=104"
+    },
     {
      "title": "황 CEO, 앱 알림 한 통으로 등장 암시…600명 앞에서 11일 공백을 농담으...",
      "press": "wikitree.co.kr",
@@ -34,12 +39,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-02T17:58:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001156"
-    },
-    {
-     "title": "젠슨 황, GTC 깜짝 등장…600여명 환호 속 건재 과시",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T17:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613474?sid=101"
     }
    ]
   }
