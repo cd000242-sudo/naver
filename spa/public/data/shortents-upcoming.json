@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T20:23:42.074Z",
+ "builtAt": "2026-12-03T20:33:45.531Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,69 +15,133 @@
    "sources": [
     "google"
    ],
-   "articles90": 36,
-   "recent20": 11,
-   "press": 24,
-   "firstArticleAt": "2026-12-03T18:55:00.000Z",
+   "articles90": 34,
+   "recent20": 7,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 “앨리스 황과 성관계 올해 초까지…사랑하지 않았다”",
+     "title": "젠슨 황, 엔비디아칩 중국 밀반입 인정…트럼프는 청문회 중 공개 엄호",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-03T20:27:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9196"
+    },
+    {
+     "title": "내연녀 억류 땐 상무부 문의, 결별 뒤엔 취업 주선…젠슨 황 “中 연계...",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570101?sid=104"
+     "publishedAt": "2026-12-03T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570102?sid=104"
     },
     {
-     "title": "젠슨 황 \"앨리스 황과 올해 초까지 성관계...사랑한 사이 아니었다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442007?sid=104"
-    },
-    {
-     "title": "젠슨 황, 엔비디아칩 中밀반입 첫 공개 인정…기밀 유출 의혹은 부인",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T20:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040002"
+     "title": "젠슨황, 기밀취급 인가 첫 확인…\"앨리스와 관계 보고 안 해\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T20:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547582?sid=101"
     }
    ]
   },
   {
-   "keyword": "탄핵",
+   "keyword": "러트닉 엔비디아 공개 청문회",
    "sources": [
-    "google"
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T19:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 엔비디아칩 중국 밀반입 인정…트럼프는 청문회 중 공개 엄호",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-03T20:27:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9196"
+    },
+    {
+     "title": "청문회로 변죽 울린 엔비디아 주가…무슨 말에 투자자 반응했나",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-03T19:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447988"
+    },
+    {
+     "title": "젠슨 황, 美 상원 공개 청문회서 \"엔비디아 칩 탑재 컴퓨터 中 밀반입\" ...",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-03T19:48:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467001"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대하라",
+   "sources": [
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
-   "press": 3,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-03T19:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울중앙지법, 7일 '대법원장 탄핵 규탄' 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T20:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932813?sid=102"
+    },
+    {
+     "title": "조희대, 오늘 '탄핵' 입장 말하나…법원장회의 인사말 주목",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362950?sid=102"
+    },
+    {
      "title": "내란 2년, 불똥은 사법부로…與 '조희대 탄핵' 속 민생 고민",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-03T20:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004216865?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌 기본소득",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T20:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고흥군, 기본소득 1,058억 원 투입…‘2030 인구 10만’ 향한 또 하나의...",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-03T20:16:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326510"
     },
     {
-     "title": "예산안 처리한 與, 조희대 탄핵 추진 본격화…탄핵안 발의 시점 주목",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362928?sid=100"
+     "title": "‘농어촌 기본소득’ 19개 군 추가 선정",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705909?sid=102"
     },
     {
-     "title": "국힘, '조희대 탄핵·조작기소 특검' 대여투쟁 고삐…주말에도 장외집회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362933?sid=100"
+     "title": "봉화군, 농어촌 기본소득 시범사업 선정…내년 2월 첫 지급",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T20:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204032256475"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
+  "flagged": 2006,
   "matched": 957,
   "avgLeadMin": 748,
   "recent": [
