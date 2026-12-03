@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:34:07.575Z",
+ "builtAt": "2026-12-03T21:44:12.343Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "젠슨 황 상원 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 15,
-   "press": 34,
-   "firstArticleAt": "2026-12-03T20:10:00.000Z",
+   "articles90": 53,
+   "recent20": 14,
+   "press": 36,
+   "firstArticleAt": "2026-12-03T20:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 뉴욕증시, '젠슨 황 청문회·AI發 보안 우려' 혼조 마감…나스닥...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162744?sid=104"
+     "title": "젠슨 황 \"기밀취급 인가 있었지만 앨리스 황 관계 보고안해\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614202?sid=104"
     },
     {
-     "title": "[속보]뉴욕증시, '젠슨 황 청문회·AI발 보안 우려' 혼조…나스닥 0.3%↑",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166705?sid=101"
+     "title": "트럼프 \"젠슨 황 만한 사람 없어…의회, 큰 문제 없으면 조사 끝내야\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420021?sid=104"
     },
     {
-     "title": "젠슨 황, 美 상원 청문회에서 '中 간첩 의혹' 엘리스 황과 성관계 공식...",
-     "press": "monthly.chosun.com",
-     "publishedAt": "2026-12-03T21:28:00.000Z",
-     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72199"
+     "title": "젠슨황 \"앨리스황과 성적 관계, 올해초까지…사랑하는 사이 아냐\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420020?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "브런슨 한반도 개입 차단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "브런슨 “한반도 유사시 중러 개입 차단할 조직 신설”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306707?sid=100"
+    },
+    {
+     "title": "브런슨 \"중·러 한반도 개입시 차단 방안 논의 중\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539921?sid=100"
+    },
+    {
+     "title": "브런슨 “한반도 무력 충돌 시 中·러 개입 차단 셀 운용”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180419?sid=100"
     }
    ]
   },
@@ -75,34 +107,66 @@
    ]
   },
   {
-   "keyword": "윤석열 2심 선고",
+   "keyword": "김정은 방중 귀국",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T20:30:00.000Z",
+   "articles90": 13,
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤 ‘평양 무인기 투입’ 오늘 2심 선고…1심 징역 30년",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306700?sid=100"
+     "title": "북, 김정은 국빈 방중 종료 보도…\"오늘 새벽 전용열차로 귀국\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363016?sid=100"
     },
     {
-     "title": "윤석열 ‘평양무인기 투입 작전’ 2심 오늘 선고…1심 징역 30년",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T21:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040003"
+     "title": "[속보] 김정은, 국빈 방중 마치고 4일 새벽 귀국",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-03T21:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043973?sid=100"
     },
     {
-     "title": "윤석열 내란 2년, 조선일보 \"국힘은 내란 인정해야\" 한겨레 \"조희대 의구...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-03T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139104?sid=102"
+     "title": "[속보]김정은, 방중 마치고 귀국…북 \"4일 새벽 전용열차로 국경 통과\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166706?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "2026년 12월 4일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 4일 금요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-03T21:36:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196256"
+    },
+    {
+     "title": "[오늘의 띠별 운세] 2026년 12월 4일 금요일",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-03T21:32:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771597"
+    },
+    {
+     "title": "[AI] 오늘의 띠별 운세...2026.12.4(금요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-03T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68919"
     }
    ]
   },
@@ -113,7 +177,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 4,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
@@ -126,49 +190,16 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=259706"
     },
     {
-     "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-03T21:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
-    },
-    {
      "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
      "press": "newsen.com",
      "publishedAt": "2026-12-03T21:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001194110"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 논의 중",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
     },
     {
-     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
-    },
-    {
-     "title": "오늘 전국법원장회의… 사법부 수뇌부도 '탄핵'에 목소리 낼까",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420007?sid=102"
+     "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-03T21:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
     }
    ]
   },
@@ -177,13 +208,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-03T20:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[전문의 칼럼] “어깨가 아파 팔을 들기 힘들다면?”... 단순 근육통 아...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420019?sid=102"
+    },
     {
      "title": "이시영, 애둘맘 맞아? 쩍 갈라진 등 근육 ‘깜짝’",
      "press": "mydaily.co.kr",
@@ -195,19 +232,45 @@
      "press": "kpanews.co.kr",
      "publishedAt": "2026-12-03T20:52:00.000Z",
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550602"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 논의 중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
     },
     {
-     "title": "[오피셜] ‘충격’ 공식발표 “햄스트링 근육 부상 확인” 이강인과 맞...",
-     "press": "goal.com",
-     "publishedAt": "2026-12-03T20:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/216/0000144171"
+     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
+    },
+    {
+     "title": "오늘 전국법원장회의… 사법부 수뇌부도 '탄핵'에 목소리 낼까",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420007?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
+  "flagged": 2007,
   "matched": 959,
   "avgLeadMin": 746,
   "recent": [
