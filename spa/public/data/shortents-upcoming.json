@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T17:32:41.520Z",
+ "builtAt": "2026-12-03T17:42:45.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-03T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨황, 엔비디아 칩 中밀반입 첫 공개 인정…스파이 연루설은 부인",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T17:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450607?sid=104"
+    },
     {
      "title": "트럼프, '청문회 출석' 젠슨황 엄호…\"엔비디아 성장에 집중케 해야\"",
      "press": "yonhapnewstv.co.kr",
@@ -34,44 +40,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-03T17:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012306681?sid=104"
-    },
-    {
-     "title": "젠슨황, ‘엔비디아칩 중국 밀반입’ 공개석상 첫 인정…기밀유출 부인",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-03T17:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062759?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌 기본소득",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T16:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼수 끝에 뚫었다…완도군, 농어촌 기본소득 시범사업 쾌거",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T17:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089712"
-    },
-    {
-     "title": "문금주 의원, 고흥·장흥·강진 농어촌기본소득 시범사업... '싹쓸이'",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-03T17:16:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517858"
-    },
-    {
-     "title": "군비 5만원 더 얹었다…진도군, 농어촌 기본소득 월 20만원",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T17:10:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089695"
     }
    ]
   },
@@ -104,6 +72,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T16:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014362905?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌 기본소득",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-03T17:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼수 끝에 뚫었다…완도군, 농어촌 기본소득 시범사업 쾌거",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-03T17:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089712"
+    },
+    {
+     "title": "문금주 의원, 고흥·장흥·강진 농어촌기본소득 시범사업... '싹쓸이'",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T17:16:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517858"
+    },
+    {
+     "title": "군비 5만원 더 얹었다…진도군, 농어촌 기본소득 월 20만원",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-03T17:10:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089695"
     }
    ]
   }
