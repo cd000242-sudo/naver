@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T18:33:02.684Z",
+ "builtAt": "2026-12-03T18:43:06.655Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,22 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "젠슨황 청문회",
+   "keyword": "젠슨 황 청문회 시작",
    "sources": [
-    "signal.bz",
-    "nate",
-    "google"
+    "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T17:04:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T17:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 하반기부터 올해 초까지\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T18:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655168?sid=100"
+    },
     {
      "title": "젠슨황 \"앨리스 황과 성관계 올초까지\"…제재 중에도 '불륜' 시인",
      "press": "mt.co.kr",
@@ -31,48 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005450608?sid=104"
     },
     {
-     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 말부터 올해 초까지\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T17:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932801?sid=104"
-    },
-    {
-     "title": "젠슨황, 엔비디아 칩 中밀반입 첫 공개 인정…스파이 연루설은 부인",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T17:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450607?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌 기본소득",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T17:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼수 끝에 뚫었다…완도군, 농어촌 기본소득 시범사업 쾌거",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T17:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089712"
-    },
-    {
-     "title": "문금주 의원, 고흥·장흥·강진 농어촌기본소득 시범사업... '싹쓸이'",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-03T17:16:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517858"
-    },
-    {
-     "title": "군비 5만원 더 얹었다…진도군, 농어촌 기본소득 월 20만원",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T17:10:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089695"
+     "title": "젠슨 황 \"앨리스 황과의 성관계, 2024년 시작돼 올해 초까지\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T18:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539906?sid=104"
     }
    ]
   }
@@ -80,8 +46,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2006,
-  "matched": 959,
-  "avgLeadMin": 751,
+  "matched": 958,
+  "avgLeadMin": 747,
   "recent": [
    {
     "keyword": "세종 중학교 흉기 사건",
