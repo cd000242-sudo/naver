@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:54:15.723Z",
+ "builtAt": "2026-12-03T22:04:19.597Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,94 +15,126 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 15,
-   "press": 37,
-   "firstArticleAt": "2026-12-03T20:27:00.000Z",
+   "articles90": 64,
+   "recent20": 20,
+   "press": 41,
+   "firstArticleAt": "2026-12-03T20:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 엔비디아 칩 中 밀반입 공개 인정…스파이 연루설 부인",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162748?sid=104"
+     "title": "美 여야 젠슨황 질타…\"조국 팔아넘겨\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547604?sid=101"
     },
     {
-     "title": "나스닥, 0.3% 상승… '젠슨 황 청문회·AI 보안 우려' 혼조",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-03T21:52:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002594"
+     "title": "젠슨 황, 엔비디아 칩 中 밀반입 가능성 인정…美 여야 '십자포화'",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454584"
     },
     {
-     "title": "엔비디아 칩 중국 밀반입 공개 인정한 젠슨 황…의혹 대부분 부인",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614207?sid=104"
+     "title": "거침없던 젠슨황, 송곳추궁에 '진땀'…질문 이해못해 되묻기도",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547602?sid=101"
     }
    ]
   },
   {
-   "keyword": "브런슨 한반도 개입 차단",
+   "keyword": "뉴욕증시 혼조 마감",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 37,
+   "recent20": 17,
+   "press": 31,
+   "firstArticleAt": "2026-12-03T21:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국증시 혼조…엔비디아 하락에도 SK하이닉스·마이크론 급등",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T22:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292843"
+    },
+    {
+     "title": "뉴욕증시 혼조…다우 8거래일 만에 하락",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-03T22:00:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261204500008"
+    },
+    {
+     "title": "[속보] 엔비디아 하락, 마이크론·샌디스크 급등...뉴욕증시 혼조 마감...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T22:00:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633281"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 국빈 방중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 9,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T20:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "리설주, 김정은에 빨간색 쇼핑백 받아들고 '활짝'…뭐길래?",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361825?sid=104"
+    },
+    {
+     "title": "김정은, 중국 국빈 방문 마치고 새벽 귀국…톈진서 경제시설 시찰",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450670?sid=100"
+    },
+    {
+     "title": "北김정은, 국빈 방중 마치고 4일 새벽 귀국",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T22:00:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040004"
+    }
+   ]
+  },
+  {
+   "keyword": "브런슨 한반도 개입 차단 훈련",
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 20,
+   "articles90": 21,
+   "recent20": 2,
+   "press": 19,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "브런슨 “한반도 유사시 중러 개입 차단할 조직 신설”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306707?sid=100"
+     "title": "美핵·韓재래식 전력 통합 나선 브런슨 사령관… “동맹의 가치 잊을까...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-03T21:58:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001166"
     },
     {
-     "title": "브런슨 \"중·러 한반도 개입시 차단 방안 논의 중\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539921?sid=100"
+     "title": "브런슨 \"중·러 한반도 개입 차단 훈련…2년 전엔 없던 일\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851829?sid=100"
     },
     {
-     "title": "[사설] “유사시 중·러 개입 차단” 한·미, 전작권 전환도 신중해야",
-     "press": "segye.com",
+     "title": "北 넘어 中·러 개입까지…달라지는 한미연합연습",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-03T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180418?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중 귀국",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T21:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 중국 국빈 방문 마치고 새벽에 北으로 귀국",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837526?sid=100"
-    },
-    {
-     "title": "김정은, 방중 마치고 오늘 새벽 귀국…\"中인민 발전성과 체감\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480061?sid=100"
-    },
-    {
-     "title": "[속보] 北 \"김정은, 국빈 방중 마치고 4일 새벽 귀국\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162746?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/018/0006420010?sid=100"
     }
    ]
   },
@@ -111,40 +143,41 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-03T20:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "홍준표 \"어설픈 계엄 왜 했는지 아직도 이해 어렵다.. 애초부터 대통령...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-03T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087491?sid=100"
+    },
+    {
+     "title": "김태규, 계엄 묻자 “12·3 내란 인정 안 해…민주당 사과가 먼저”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369600?sid=100"
+    },
+    {
      "title": "“좌파 아버지, 우파 친구들 정치 싸움에 입 닫았다”…계엄 2년, 쪼개진...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-03T21:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002732372?sid=102"
-    },
-    {
-     "title": "계엄 2년 ‘댓글 민심’…“계엄에 분노” 대신 자리잡은 것",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T21:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306714?sid=102"
-    },
-    {
-     "title": "계엄 2년에도 엇갈린 국힘…비당권파 “사과” 장동혁 “與 진짜 내란”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689296?sid=100"
     }
    ]
   },
   {
    "keyword": "2026년 12월 4일 운세",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
@@ -171,93 +204,29 @@
    ]
   },
   {
-   "keyword": "기온",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산, 대체로 맑은 날씨…낮 최고기온 19도",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363014?sid=102"
-    },
-    {
-     "title": "올 겨울, 기온 큰 폭으로 떨어질 수 있어 가스난방기 수요 기대",
-     "press": "gasnews.com",
-     "publishedAt": "2026-12-03T21:38:00.000Z",
-     "link": "https://www.gasnews.com/news/articleView.html?idxno=128023"
-    },
-    {
-     "title": "[날씨] 전국 맑고 일교차 커‥낮 최고기온 19도",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539926?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 논의 중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법원장들, 오늘 대법원 집결…‘조희대 탄핵’ 규탄 공동입장 주목",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T21:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656723"
-    },
-    {
-     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
-    },
-    {
-     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "검사",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "시카고 연방검사장 “고의로 법원 오도 안 해”",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-03T21:54:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261203135231655"
+    },
+    {
      "title": "HK이노엔 의료기기 사업 보폭 확대, 진단검사에서 혈당관리까지",
      "press": "newsmp.com",
      "publishedAt": "2026-12-03T21:32:00.000Z",
      "link": "http://www.newsmp.com/news/articleView.html?idxno=259706"
-    },
-    {
-     "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-03T21:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
     },
     {
      "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
@@ -272,11 +241,11 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T20:34:00.000Z",
-   "exclusive": true,
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T20:52:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -302,10 +271,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2008,
-  "matched": 959,
-  "avgLeadMin": 746,
+  "flagged": 2009,
+  "matched": 960,
+  "avgLeadMin": 747,
   "recent": [
+   {
+    "keyword": "삼성",
+    "hitKeyword": "구자욱 삼성 작별",
+    "hitAt": "2026-12-04T07:00:00+09:00",
+    "leadMin": 1163
+   },
+   {
+    "keyword": "젠슨황 청문회",
+    "hitKeyword": "젠슨황 불륜 인정",
+    "hitAt": "2026-12-04T07:00:00+09:00",
+    "leadMin": 348
+   },
    {
     "keyword": "게임",
     "hitKeyword": "아시안게임 병역특례 폐지 검토",
@@ -353,18 +334,6 @@
     "hitKeyword": "세무냥이 영장 기각",
     "hitAt": "2026-12-04T06:00:00+09:00",
     "leadMin": 469
-   },
-   {
-    "keyword": "세종 중학교 흉기 사건",
-    "hitKeyword": "세종 흉기 피습 유족 증언",
-    "hitAt": "2026-12-04T00:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "LG, 정관장 7연승 저지",
-    "hitKeyword": "LG 정관장 연승 저지",
-    "hitAt": "2026-12-03T23:30:00+09:00",
-    "leadMin": 79
    }
   ]
  }
