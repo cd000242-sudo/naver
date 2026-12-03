@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T18:02:52.536Z",
+ "builtAt": "2026-12-03T18:12:56.233Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T16:36:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T16:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 하반기부터 올해 초까지\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T18:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655168?sid=100"
+    },
     {
      "title": "젠슨 황, 엔비디아칩 중국 밀반입 공개석상 첫 인정",
      "press": "nocutnews.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004216853?sid=104"
     },
     {
-     "title": "트럼프, 젠슨 황 청문회 중 엄호‥\"엔비디아 성장에 집중케 해야\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T17:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539905?sid=104"
-    },
-    {
-     "title": "젠슨 황, 엔비디아칩 중국 밀반입 공개 인정‥의혹 대부분은 부인",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T17:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539904?sid=104"
+     "title": "젠슨 황, 칩 中 밀반입 첫 공개 인정…\"의도적 전용은 없었다\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T18:01:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000015"
     }
    ]
   }
