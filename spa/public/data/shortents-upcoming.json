@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T13:00:58.095Z",
+ "builtAt": "2026-12-03T13:11:01.764Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "이 대통령 내란 가담자 단죄",
    "sources": [
     "daum"
    ],
-   "articles90": 26,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-03T11:32:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"다시는 내란 꿈꿀 수 없게 가담자 철저 단죄\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T13:02:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240133"
+    },
     {
      "title": "李 \"내란 완전 종식할 것…다시는 내란 꿈꿀 수 없는 나라 만들겠다\"",
      "press": "newsprime.co.kr",
@@ -33,24 +39,82 @@
      "press": "vop.co.kr",
      "publishedAt": "2026-12-03T12:58:00.000Z",
      "link": "https://vop.co.kr/A00001697893.html"
-    },
-    {
-     "title": "이 대통령 \"내란 완전 종식…개헌 등 제도적 장치 마련\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932756?sid=100"
     }
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "세무사 수석 영장 기각",
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T11:31:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T11:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘AI 부정행위’ 세무사 수석 합격자 구속 면해…불구속 수사",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T12:46:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030296"
+    },
+    {
+     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
+    },
+    {
+     "title": "'AI 부정행위' 세무냥이 구속영장 기각…자수 영향 미쳤나",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216845?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "해병대 사격장 총기 사고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-03T12:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포항 해병대 사격장서 총기 안전 점검 중 총상···장교 병원 후송",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486972?sid=102"
+    },
+    {
+     "title": "사격장서 총기 안전점검하던 해병대 장교 총상",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081093?sid=102"
+    },
+    {
+     "title": "포항 해병대 사격장서 총기 사고...장교 다리 총상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T12:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441928?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의날",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,80 +125,16 @@
      "link": "https://vop.co.kr/A00001697893.html"
     },
     {
+     "title": "첫 ‘국민주권의 날’…각계 반응은?",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306563?sid=102"
+    },
+    {
      "title": "[김종석의 리포트]계엄 2년 ‘국민주권의 날’…尹 부부, 반성 대신 옥중...",
      "press": "ichannela.com",
      "publishedAt": "2026-12-03T12:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369589?sid=102"
-    },
-    {
-     "title": "국민의힘, ‘국민주권의 날’ 기념식 불참…의원회관 창문엔 “이재명...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689244?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이기인 단식 대법원장 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T11:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 안돼\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T12:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479970?sid=100"
-    },
-    {
-     "title": "\"대법원장 탄핵 반대\" 이기인에…李대통령 \"그런 얘기 하는 거 아냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361777?sid=100"
-    },
-    {
-     "title": "'단식 3일째' 이기인 \"曺 탄핵 반대해달라\" … 李 \"이런데서 그런 얘기 ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T12:36:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
-    }
-   ]
-  },
-  {
-   "keyword": "비트코인 11% 급락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T11:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비트코인 11%대 폭락한 5만2천달러대로 '뚝'...빅테크 \"암호화 기술 안전...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-03T12:58:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207237"
-    },
-    {
-     "title": "AI 암호 해독 우려에⋯비트코인 11% 급락, 5만2000달러대로",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T12:54:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656705"
-    },
-    {
-     "title": "한때 12만달러였는데 지금은 5만달러…하루만에 11% 급락한 비트코인, 왜",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773169?sid=101"
     }
    ]
   },
@@ -144,30 +144,126 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
    "firstArticleAt": "2026-12-03T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "실바 통산 4번째 트리플크라운…GS칼텍스, IBK에 패배 설욕(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T12:48:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016479967"
+     "title": "[V리그] '실바 37점 트리플크라운' GS칼텍스, 기업은행 꺾고 69개월 만에...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-03T13:04:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065617218329014"
     },
     {
-     "title": "'실바 트리플크라운' GS칼텍스, 풀세트 접전 끝에 IBK기업은행 꺾고 6연...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-03T12:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110210183314"
+     "title": "'실바 트리플 크라운'... GS칼텍스 풀세트 접전 끝 6연승",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T13:03:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/469/0000969442"
     },
     {
-     "title": "[현장리포트] '실바 앞세운' GS칼텍스, IBK기업은행에 1R 패배 설욕…6연...",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-03T12:41:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/472/0000042726"
+     "title": "[SD 장충 라이브] 승부처마다 빛난 ‘쿠바 특급’ 실바, 시즌 첫 트리플...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-03T13:00:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/382/0001308373"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T12:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 후보자 사과 인사청문 앞두고 학력누락 논란 … 원광보건대학교...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T13:10:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633134"
+    },
+    {
+     "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486973?sid=100"
+    },
+    {
+     "title": "[김종석의 리포트]한준호, 연대 편입 전 원광보건대 졸업 누락했다",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369591?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박주호 안나 넷째 출산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"넷째는 딸\" 박주호♥안나, 여섯 식구 됐다..\"많이 낳기로\" [핫피플]",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-03T13:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648915"
+    },
+    {
+     "title": "박주호 와이프 안나, 넷째 근황",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T13:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292743"
+    },
+    {
+     "title": "유방암 딛고 기적의 넷째 출산…박주호♥안나, 넷째 딸 품에 안으며 2남...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-03T13:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495657"
+    }
+   ]
+  },
+  {
+   "keyword": "LG, 정관장 7연승 저지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T12:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[BK 플레이어] ‘이행 능력 UP’ 대표팀→소속팀 이식, LG 양홍석",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-03T13:09:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089720"
+    },
+    {
+     "title": "[현장분석] 유기상 없었던 LG. 양-양 듀오 37득점 합작. 어떻게 정관장 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004472150"
+    },
+    {
+     "title": "LG 양준석 3점슛 4방에 19점 깜짝 활약, 양홍석·굿윈도 좋았다, 정관장...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T12:35:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/117/0004130362"
     }
    ]
   },
@@ -176,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T11:32:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T11:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,14 +300,46 @@
    ]
   },
   {
+   "keyword": "조상웅 6일 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T11:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'6일 결혼' 조상웅, 미모의 예비 신부와 웨딩사진 공개…\"평생 지켜주고...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-03T13:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086662"
+    },
+    {
+     "title": "뮤지컬 배우 조상웅, 6일 결혼 \"더 큰 책임감 가지고 살 것\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T12:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523894"
+    },
+    {
+     "title": "조상웅, 결혼 앞두고 \"배우로서도, 남편으로서도 책임감 갖겠다\" 소감[셀...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-03T12:22:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796299687532018005"
+    }
+   ]
+  },
+  {
    "keyword": "빅테크 암호체계 개편 촉구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T11:38:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,41 +364,9 @@
    ]
   },
   {
-   "keyword": "금융위 사무처장에 전요섭",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T11:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금융위 신임 사무처장에 전요섭 금융정책국장",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216847?sid=101"
-    },
-    {
-     "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T12:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361774?sid=101"
-    },
-    {
-     "title": "금융위 사무처장에 전요섭 … 가계부채·지배구조 개혁 이끈 정책통",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-03T12:00:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350436.html"
-    }
-   ]
-  },
-  {
    "keyword": "이지혜 초2 딸 사교육 7개",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -298,46 +394,62 @@
      "link": "https://m.entertain.naver.com/article/440/0000055140"
     }
    ]
-  },
-  {
-   "keyword": "헬기 이송 영아 수사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T11:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헬기 이송된 생후 6개월 신생아..아동학대 의심 수사",
-     "press": "mpmbc.co.kr",
-     "publishedAt": "2026-12-03T12:22:00.000Z",
-     "link": "https://mpmbc.co.kr/NewsArticle/1548633"
-    },
-    {
-     "title": "분유 먹이다 떨어뜨려 심정지? 목포서 서울 헬기 이송된 6개월 영아···...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486940?sid=102"
-    },
-    {
-     "title": "심정지로 헬기 이송된 6개월 영아…경찰, 아동학대 의심 수사",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689238?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2002,
-  "matched": 957,
-  "avgLeadMin": 734,
+  "flagged": 2004,
+  "matched": 962,
+  "avgLeadMin": 748,
   "recent": [
+   {
+    "keyword": "대한항공 KB손해보험 승리",
+    "hitKeyword": "대한항공 셧아웃패",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 8623
+   },
+   {
+    "keyword": "대한항공 3연승",
+    "hitKeyword": "대한항공 셧아웃패",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 8613
+   },
+   {
+    "keyword": "세무사 AI 커닝 구속심사",
+    "hitKeyword": "한양대 논술 AI 커닝 적발",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 673
+   },
+   {
+    "keyword": "대한항공 송보영 사장",
+    "hitKeyword": "대한항공 셧아웃패",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 281
+   },
+   {
+    "keyword": "대한항공 송보영 승진",
+    "hitKeyword": "대한항공 셧아웃패",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 210
+   },
+   {
+    "keyword": "세종 중학교 흉기 피습 사건",
+    "hitKeyword": "세종 흉기 피습 유족 증언",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "비트코인",
+    "hitKeyword": "비트코인 급락",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "코인",
+    "hitKeyword": "비트코인 급락",
+    "hitAt": "2026-12-03T22:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "전광훈 구속영장 기각",
     "hitKeyword": "세무냥이 구속영장 기각",
@@ -349,54 +461,6 @@
     "hitKeyword": "세무냥이 구속영장 기각",
     "hitAt": "2026-12-03T21:30:00+09:00",
     "leadMin": 1589
-   },
-   {
-    "keyword": "포스코 노사 단체교섭 마무리",
-    "hitKeyword": "김정은 방중 마무리",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1569
-   },
-   {
-    "keyword": "선거물품 대표 3명 구속영장",
-    "hitKeyword": "세무냥이 구속영장 기각",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1569
-   },
-   {
-    "keyword": "포스코 노사, 단체교섭 마무리",
-    "hitKeyword": "김정은 방중 마무리",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1549
-   },
-   {
-    "keyword": "특검, 업체 대표 3명 구속영장",
-    "hitKeyword": "세무냥이 구속영장 기각",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1549
-   },
-   {
-    "keyword": "구속영장",
-    "hitKeyword": "세무냥이 구속영장 기각",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1529
-   },
-   {
-    "keyword": "손흥민",
-    "hitKeyword": "손흥민 MLS컵 탈락",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 462
-   },
-   {
-    "keyword": "김정은 톈진 방문 시찰",
-    "hitKeyword": "김정은 방중 마무리",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "김정은 국빈 방중",
-    "hitKeyword": "김정은 방중 마무리",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 50
    }
   ]
  }
