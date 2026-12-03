@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T09:59:50.320Z",
+ "builtAt": "2026-12-03T10:09:54.773Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,39 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "하나증권 정영균 박재현 각자대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 61,
-   "recent20": 0,
-   "press": 60,
-   "firstArticleAt": "2026-12-03T08:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하나금융, 은행장 교체 이어 증권 각자대표 체제…CEO 세대 재편",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-03T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000106686?sid=101"
-    },
-    {
-     "title": "하나증권도 새 CEO 후보 추천...두 전문가가 하나증권 함께 이끈다",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-03T09:38:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173758"
-    },
-    {
-     "title": "하나금융그룹, 하나증권-하나캐피탈 CEO 후보 추천 단행",
-     "press": "100ssd.co.kr",
-     "publishedAt": "2026-12-03T09:36:00.000Z",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215051"
-    }
-   ]
-  },
   {
    "keyword": "농어촌 기본소득 선정",
    "sources": [
     "signal.bz",
-    "nate"
-   ],
-   "articles90": 86,
-   "recent20": 7,
-   "press": 55,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "담양군민들 농어촌 기본소득 월 15만원 받는다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166674?sid=102"
-    },
-    {
-     "title": "영동·괴산·단양 농어촌 기본소득 선정 쾌거",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-03T09:56:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=877002"
-    },
-    {
-     "title": "농어촌 기본소득, 우리 지역도 받나…19개 군 추가·내년 1월 신청",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-03T09:55:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114407"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌기본소득 시범사업 선정",
-   "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 79,
-   "recent20": 7,
+   "articles90": 78,
+   "recent20": 10,
    "press": 51,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "firstArticleAt": "2026-12-03T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "담양군민들 농어촌 기본소득 월 15만원 받는다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166674?sid=102"
+     "title": "임실-고창도 전 주민 '기본소득' 지급",
+     "press": "sjbnews.com",
+     "publishedAt": "2026-12-03T10:07:00.000Z",
+     "link": "https://sjbnews.com/news/news.php?number=894473"
     },
     {
-     "title": "영동·괴산·단양 농어촌 기본소득 선정 쾌거",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-03T09:56:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=877002"
+     "title": "고창군, 농어촌 기본소득 시범사업 최종 선정 978억원 확보",
+     "press": "sjbnews.com",
+     "publishedAt": "2026-12-03T10:07:00.000Z",
+     "link": "https://sjbnews.com/news/news.php?number=894470"
     },
     {
-     "title": "농어촌 기본소득, 우리 지역도 받나…19개 군 추가·내년 1월 신청",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-03T09:55:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114407"
+     "title": "봉화군도 '농어촌 기본소득' 선정…내년 2월부터 20만원",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362705?sid=102"
     }
    ]
   },
@@ -112,42 +49,74 @@
    "sources": [
     "nate"
    ],
-   "articles90": 46,
-   "recent20": 4,
-   "press": 44,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "articles90": 37,
+   "recent20": 6,
+   "press": 36,
+   "firstArticleAt": "2026-12-03T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 사장 내정",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-03T09:56:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876998"
+     "title": "‘부행장 패스’ 김정남, ‘증권행’ 정상혁…신한의 승부수",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T10:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030241"
     },
     {
-     "title": "신한은행장에 김정남…정상혁은 증권사행 '파격 실험'",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-03T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053249?sid=101"
+     "title": "진옥동이 키운 김정남…신한은행장 파격 발탁",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-03T10:06:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120318313563401"
     },
     {
-     "title": "한금융, 차기 신한은행장 후보에 김정남...정상혁 행장은 신한투자증권...",
-     "press": "womentimes.co.kr",
-     "publishedAt": "2026-12-03T09:44:00.000Z",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108512"
+     "title": "차기 신한은행장에 김정남 대표···정상혁 행장은 증권으로",
+     "press": "koreastocknews.com",
+     "publishedAt": "2026-12-03T10:04:00.000Z",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122662"
     }
    ]
   },
   {
-   "keyword": "대한항공 송보영 승진",
+   "keyword": "한준호 학력자료 누락 사과",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "articles90": 22,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 “원광보건대 졸업증명서 누락 사과”…‘IQ는 154’ 밝혀",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773147?sid=100"
+    },
+    {
+     "title": "한준호, 연세대 편입 전 원광보건대 졸업 누락…\"국민께 사과\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T10:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558289?sid=102"
+    },
+    {
+     "title": "연대 편입 한준호, 원광보건대 졸업 이력 누락에…\"국민께 사과\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407902?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "통합항공 송보영 사장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,46 +141,110 @@
    ]
   },
   {
-   "keyword": "HD한국조선해양 3척 수주",
+   "keyword": "김정은 톈진 방문 시찰",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T08:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "HD한국조선해양, LNG운반선 3척 추가 수주…가스운반선 수주 확대",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-03T09:58:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944718"
+     "title": "北 김정은, 첫 국빈 방중 마쳐",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T10:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292563"
     },
     {
-     "title": "HD한국조선해양, 1조 규모 LNGC 3척 수주",
-     "press": "thelec.kr",
-     "publishedAt": "2026-12-03T09:50:00.000Z",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66350"
-    },
-    {
-     "title": "HD현대, '가스운반선 수주 랠리'…한 달 새 11척·2.2조 잭팟",
-     "press": "megaeconomy.co.kr",
+     "title": "김정은, 톈진 시찰로 중국 국빈 방문 마쳐…시진핑과 이틀 연속 대면",
+     "press": "jemin.com",
      "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605854741586"
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849642"
+    },
+    {
+     "title": "우유·요거트 맛본 김정은 부부…중국 톈진 유제품 기업 시찰",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407898?sid=104"
     }
    ]
   },
   {
-   "keyword": "김형년 두나무 부회장 사임",
+   "keyword": "정년연장법안 발의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T09:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민주당 정년연장특위, '2037년 정년 65세' 법안 발의",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969432?sid=100"
+    },
+    {
+     "title": "與소병훈, '2037년 65세 정년' 법안 대표발의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T10:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203172039945"
+    },
+    {
+     "title": "'2037년 65세 정년연장' 與 법안 발의…청년 고용 등 과제 여전",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326070?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 집값 하락인가?",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T08:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "95주만에 꺾인 서울 아파트값…강남3구 약세, 한강벨트 확산",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614131?sid=101"
+    },
+    {
+     "title": "1년 뒤 집값 '보합' 38.5% 최다... 직전보다 '상승' 전망 꺾이고 '하락' ...",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-03T09:14:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204488"
+    },
+    {
+     "title": "서울 집값 하락에…홍지선 \"한 주 하락보다 한 채 착공\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106882"
+    }
+   ]
+  },
+  {
+   "keyword": "두나무 부회장 사의 이유 규제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T08:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -222,48 +255,16 @@
      "link": "https://n.news.naver.com/mnews/article/025/0003569995?sid=105"
     },
     {
-     "title": "직함 벗는 두나무 창업자…김형년, 규제와의 싸움 예고",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-03T09:38:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261203180617823038169980b3_1"
+     "title": "“공정위의 끝없는 심사지연” 김형년 두나무 부회장, 사의 표명",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705842?sid=101"
     },
     {
-     "title": "김형년 두나무 부회장 사임…“과도한 규제로 네이버와 결합 어렵다”",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-03T09:30:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49509"
-    }
-   ]
-  },
-  {
-   "keyword": "태권도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T08:31:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441895?sid=103"
-    },
-    {
-     "title": "태권도 끝내 北무술로 유네스코 등재… 정부 ‘남북 공동등재’ 늑장 대...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180279?sid=103"
-    },
-    {
-     "title": "\"회사 앞까지 데리러 오시나요?\"…SNS 달군 '태권도장' 왜?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655132?sid=102"
+     "title": "두나무 공동창업자 김형년 부회장 사의 표명, \"규제가 혁신 가로막아\"",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453669"
     }
    ]
   },
@@ -272,10 +273,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T08:38:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,71 +301,39 @@
    ]
   },
   {
-   "keyword": "방탄, 투어 매출 1조.",
+   "keyword": "한우",
    "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T08:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방탄소년단, 투어 7개월 만에 누적 매출 1조 원 육박",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T09:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969428"
-    },
-    {
-     "title": "BTS 월드투어 '아리랑' 티켓 누적 매출 1조 원 눈앞",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441879?sid=103"
-    },
-    {
-     "title": "방탄소년단, 누적 티켓 매출 1조 원 달성 코앞..반년 만에 380만 장 팔았...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-03T08:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815190"
-    }
-   ]
-  },
-  {
-   "keyword": "청주 환경미화원 사망 대책위",
-   "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-03T08:36:00.000Z",
+   "firstArticleAt": "2026-12-03T09:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청주 환경미화원 사망사고 대책위 출범…\"책임자 처벌·진상 규명 촉구...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216818?sid=102"
+     "title": "전북한우, 전국평가대회 6점 수상",
+     "press": "sjbnews.com",
+     "publishedAt": "2026-12-03T10:07:00.000Z",
+     "link": "https://sjbnews.com/news/news.php?number=894477"
     },
     {
-     "title": "청주 환경미화원 사망사고 공동대책위 출범…청사 분향소 설치 충돌",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-03T09:02:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115510"
+     "title": "이마트, 한우·딸기 등 겨울철 신선식품 중심 연말 행사",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-03T09:24:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612031823156411204ead0791_12"
     },
     {
-     "title": "민주노총 충북본부, 청주 환경미화원 사망사고 대책위 출범…분향소 설...",
-     "press": "ccreview.co.kr",
-     "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364403"
+     "title": "김해 이병희 농가, 전국한우능력평가 대통령상·역대 최고가 낙찰",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-03T09:19:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724415"
     }
    ]
   },
   {
-   "keyword": "김민석 대표 연석회의 참석",
+   "keyword": "김민석 연석회의 참석",
    "sources": [
     "nate"
    ],
@@ -398,6 +367,7 @@
   {
    "keyword": "홈플러스",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -426,46 +396,44 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=153449"
     }
    ]
-  },
-  {
-   "keyword": "김상욱",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T08:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 자질 비판한 김상욱 울산시장, 민주당에 '정계 은퇴' 각오 주문",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-03T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468864?sid=102"
-    },
-    {
-     "title": "김상욱 시장, 정의선 회장에 '4대 미래산업 공동협력' 제안",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-03T09:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538276?sid=102"
-    },
-    {
-     "title": "\"김상욱 선거법 무혐의 결론‥정쟁 멈춰야\"",
-     "press": "usmbc.co.kr",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://www.usmbc.co.kr/NewsArticle/876870"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1994,
-  "matched": 951,
-  "avgLeadMin": 735,
+  "flagged": 1999,
+  "matched": 954,
+  "avgLeadMin": 737,
   "recent": [
+   {
+    "keyword": "베스티 해령",
+    "hitKeyword": "베스티 유퀴즈 출연",
+    "hitAt": "2026-12-03T19:00:00+09:00",
+    "leadMin": 1248
+   },
+   {
+    "keyword": "베스티 역주행",
+    "hitKeyword": "베스티 유퀴즈 출연",
+    "hitAt": "2026-12-03T19:00:00+09:00",
+    "leadMin": 1238
+   },
+   {
+    "keyword": "베스티 인당 빚 1억",
+    "hitKeyword": "베스티 유퀴즈 출연",
+    "hitAt": "2026-12-03T19:00:00+09:00",
+    "leadMin": 1228
+   },
+   {
+    "keyword": "베스티",
+    "hitKeyword": "베스티 유퀴즈 출연",
+    "hitAt": "2026-12-03T19:00:00+09:00",
+    "leadMin": 1207
+   },
+   {
+    "keyword": "베스티 5년 1억 빚",
+    "hitKeyword": "베스티 유퀴즈 출연",
+    "hitAt": "2026-12-03T19:00:00+09:00",
+    "leadMin": 755
+   },
    {
     "keyword": "100일의 거짓말",
     "hitKeyword": "100일의 거짓말 종방연",
@@ -495,36 +463,6 @@
     "hitKeyword": "코스피 5500선 회복",
     "hitAt": "2026-12-03T18:00:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "천천히 강렬하게",
-    "hitKeyword": "천천히 강렬하게 제작 발표",
-    "hitAt": "2026-12-03T17:30:00+09:00",
-    "leadMin": 51
-   },
-   {
-    "keyword": "30대 여성 살해 피의자 구속",
-    "hitKeyword": "대전 여성 강도살인 구속",
-    "hitAt": "2026-12-03T17:30:00+09:00",
-    "leadMin": 41
-   },
-   {
-    "keyword": "김정남 신한은행장 내정",
-    "hitKeyword": "김정남 은행장 내정",
-    "hitAt": "2026-12-03T17:30:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "김정은 톈진 방문 시찰",
-    "hitKeyword": "김정은 톈진 방문",
-    "hitAt": "2026-12-03T17:00:00+09:00",
-    "leadMin": 172
-   },
-   {
-    "keyword": "코스피 5500선 회복",
-    "hitKeyword": "코스피 5500선 돌파",
-    "hitAt": "2026-12-03T17:00:00+09:00",
-    "leadMin": 41
    }
   ]
  }
