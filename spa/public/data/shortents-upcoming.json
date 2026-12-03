@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T22:44:34.903Z",
+ "builtAt": "2026-12-03T22:54:37.887Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "뉴욕증시 혼조 마감",
+   "keyword": "뉴욕증시 혼조",
    "sources": [
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 7,
-   "press": 43,
-   "firstArticleAt": "2026-12-03T21:22:00.000Z",
+   "articles90": 50,
+   "recent20": 8,
+   "press": 45,
+   "firstArticleAt": "2026-12-03T21:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 보안 위협에 뉴욕증시 혼조…다우 0.2%↓",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367049"
+     "title": "뉴욕증시, 젠슨 황 청문회 여파 속 혼조 마감",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539964?sid=101"
     },
     {
-     "title": "뉴욕증시, AI發 보안 위협·엔비디아 약세 속 혼조",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614218?sid=104"
+     "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932844?sid=101"
     },
     {
-     "title": "뉴욕증시, AI 보안 위협에 혼조...반도체·사이버 보안주 급등",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-03T22:36:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73965"
+     "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395444?sid=101"
     }
    ]
   },
@@ -47,42 +47,43 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 24,
-   "press": 42,
-   "firstArticleAt": "2026-12-03T21:56:00.000Z",
+   "articles90": 55,
+   "recent20": 20,
+   "press": 40,
+   "firstArticleAt": "2026-12-03T22:04:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "젠슨황, 엔비디아칩 中 밀반입 첫 인정…\"불륜이나 사랑은 아냐\"[오늘아...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216871?sid=104"
+     "title": "트럼프, 젠슨 황 지지 입장에서 한 발 빼는 모습",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363054?sid=104"
     },
     {
-     "title": "젠슨황, 트럼프 옹호 주력…\"엔비디아 주식투자 논의한적 없어\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547615?sid=104"
+     "title": "“성관계는 올해 초까지”…젠슨 황, 청문회서 밝힌 불륜의 전말",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-03T22:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180280"
     },
     {
-     "title": "젠슨 황, 美 상원 청문회서 여야 ‘십자포화’...AI 칩 중국 밀반입 의혹...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73966"
+     "title": "젠슨 황 \"트럼프와 엔비디아 주식투자 논의한 적 없어\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T22:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656743"
     }
    ]
   },
   {
    "keyword": "김정은 방중 귀국",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T21:16:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-03T21:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +108,35 @@
    ]
   },
   {
-   "keyword": "검사",
+   "keyword": "나솔",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T21:15:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "옆구리 통증·혈뇨 반복되면 요로결석 검사 필요",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420034?sid=102"
-    },
-    {
-     "title": "[이충재 칼럼] '검사 한동훈' 대 '판사 장동혁'의 출구 없는 싸움",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-03T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538296?sid=100"
-    },
-    {
-     "title": "[신협의 민낯]③ 검사만 4100여 차례…시정 안 된 '깜깜이' 수두룩",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-03T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094272?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조세호, DC 요구 진심 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T21:18:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조세호, 결국 고개 숙였다…\"연예인 DC 해달라고 졸라\" 과거 소환에 진...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-03T22:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787444"
+     "title": "'나솔사계' 14기 광수, 백합→작약→다시 백합…갈팡질팡 선택에 혼란[...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-03T22:52:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796338224532031010"
     },
     {
-     "title": "조세호, 21년 전 안경점 직원 폭로에…“연예인 할인 요구했다면 사과”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T22:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004180426"
+     "title": "‘나솔사계’ 14기 광수, 백합에 “서로 찍자” 해놓고 작약 선택... 또...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-03T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545125"
     },
     {
-     "title": "“연예인 DC 요구”…조세호, 과거 안경 구매 폭로에 “진심으로 사과”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-03T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762761"
+     "title": "14기 광수, 백합에 약속하고 작약 선택…또 마음 바꿨다 (나솔사계)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-03T22:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308390"
     }
    ]
   },
@@ -175,10 +145,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T21:16:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,12 +173,44 @@
    ]
   },
   {
+   "keyword": "조세호, DC 요구 진심 사과",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조세호, 결국 고개 숙였다…\"연예인 DC 해달라고 졸라\" 과거 소환에 진...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-03T22:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787444"
+    },
+    {
+     "title": "조세호, 21년 전 안경점 직원 폭로에…“연예인 할인 요구했다면 사과”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T22:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004180426"
+    },
+    {
+     "title": "“연예인 DC 요구”…조세호, 과거 안경 구매 폭로에 “진심으로 사과”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-03T22:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762761"
+    }
+   ]
+  },
+  {
    "keyword": "강원 2-0 프놈펜 16강 진출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T21:29:00.000Z",
    "exclusive": false,
@@ -233,78 +235,13 @@
      "link": "https://www.wikitree.co.kr/articles/1180273"
     }
    ]
-  },
-  {
-   "keyword": "나솔",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T22:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘나솔사계’ 14기 광수, 백합에 “서로 찍자” 해놓고 작약 선택... 또...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-03T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545125"
-    },
-    {
-     "title": "14기 광수, 백합에 약속하고 작약 선택…또 마음 바꿨다 (나솔사계)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T22:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308390"
-    },
-    {
-     "title": "나솔사계 14기 광수, 또 변심",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-03T22:26:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040034"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 앨리스 황, 사랑 아냐",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T21:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨황, 엔비디아칩 中 밀반입 첫 인정…\"불륜이나 사랑은 아냐\"[오늘아...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216871?sid=104"
-    },
-    {
-     "title": "젠슨 황 \"앨리스 황과 올해 초까지 내연 관계…사랑한 사이 아냐\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T21:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395440?sid=104"
-    },
-    {
-     "title": "중국 밀반입 공개 인정…\"사랑하는 사이 아냐\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407966?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
-  "matched": 957,
-  "avgLeadMin": 740,
+  "flagged": 2004,
+  "matched": 955,
+  "avgLeadMin": 741,
   "recent": [
    {
     "keyword": "SK그룹 임원 인사",
