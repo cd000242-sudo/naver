@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T13:31:10.953Z",
+ "builtAt": "2026-12-03T13:41:14.935Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,12 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "해병대 사격장 총기 사고",
+   "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
     "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-03T12:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 “曺탄핵 반대해달라”…李대통령 “이런데서 그런 얘기 안돼”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-03T13:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062757?sid=100"
+    },
+    {
+     "title": "‘대법원장 탄핵 반대’ 요청받은 李 “여기서 그런 이야기 하는 거 아...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T13:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889176?sid=100"
+    },
+    {
+     "title": "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-03T13:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194496?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "해병대 장교 총상",
+   "sources": [
+    "daum"
    ],
    "articles90": 14,
    "recent20": 0,
@@ -43,46 +75,13 @@
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "실바 트리플크라운",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T12:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T13:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441933?sid=100"
-    },
-    {
-     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-03T13:23:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
-    },
-    {
-     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-03T12:58:00.000Z",
-     "link": "https://vop.co.kr/A00001697893.html"
-    }
-   ]
-  },
-  {
-   "keyword": "공격하는 실바",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
+   "articles90": 12,
    "recent20": 1,
-   "press": 13,
+   "press": 12,
    "firstArticleAt": "2026-12-03T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -108,66 +107,35 @@
    ]
   },
   {
-   "keyword": "한준호",
+   "keyword": "국민주권의 날 기념식",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T12:02:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 한준호 \"원광보건대 졸업→연세대 원주 편입·신촌서 복수전공…...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T13:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203212123413"
+     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T13:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441933?sid=100"
     },
     {
-     "title": "한준호 후보자 사과 인사청문 앞두고 학력누락 논란 … 원광보건대학교...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-03T13:10:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633134"
+     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T13:23:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
     },
     {
-     "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T13:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486973?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "LG 정관장 7연승 저지",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T12:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[BK 플레이어] ‘이행 능력 UP’ 대표팀→소속팀 이식, LG 양홍석",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-03T13:09:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089720"
-    },
-    {
-     "title": "[현장분석] 유기상 없었던 LG. 양-양 듀오 37득점 합작. 어떻게 정관장 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T12:52:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004472150"
-    },
-    {
-     "title": "LG 양준석 3점슛 4방에 19점 깜짝 활약, 양홍석·굿윈도 좋았다, 정관장...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T12:35:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/117/0004130362"
+     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-03T12:58:00.000Z",
+     "link": "https://vop.co.kr/A00001697893.html"
     }
    ]
   },
@@ -177,7 +145,7 @@
     "daum"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-03T12:34:00.000Z",
    "exclusive": false,
@@ -204,14 +172,78 @@
    ]
   },
   {
-   "keyword": "러트닉 엔비디아 공개 청문회",
+   "keyword": "한준호",
    "sources": [
-    "signal.bz"
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T12:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] 한준호 \"원광보건대 졸업→연세대 원주 편입·신촌서 복수전공…...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T13:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203212123413"
+    },
+    {
+     "title": "한준호 후보자 사과 인사청문 앞두고 학력누락 논란 … 원광보건대학교...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T13:10:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633134"
+    },
+    {
+     "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486973?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "병역",
+   "sources": [
+    "google"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T12:04:00.000Z",
+   "firstArticleAt": "2026-12-03T12:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "병역특례서 아시안게임 제외되나…병무청 연구용역서 제안",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-03T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194497?sid=102"
+    },
+    {
+     "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932755?sid=100"
+    },
+    {
+     "title": "“아시안게임 병역특례 ‘제외’” 권고안 나왔다",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306525?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 엔비디아 공개 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,76 +268,56 @@
    ]
   },
   {
-   "keyword": "병역",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T12:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932755?sid=100"
-    },
-    {
-     "title": "“아시안게임 병역특례 ‘제외’” 권고안 나왔다",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306525?sid=100"
-    },
-    {
-     "title": "아시안게임 '병역특례' 진짜 빠지나?⋯병무청 용역 결과 나와",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-03T12:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081092?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "빅테크 암호체계 개편 촉구",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-03T12:12:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-03T12:32:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“AI가 암호체계 뚫는 시대…더 복잡한 양자내성암호로 바꿔야”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767281?sid=101"
+     "title": "[김종석의 리포트]북한, ‘태권도’ 유네스코 단독 등재",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369590?sid=100"
     },
     {
-     "title": "“기존 암호 더 이상 안전하지 않다”…빅테크 8곳, 보안체계 개편 촉구",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773166?sid=101"
+     "title": "[미디어 포커스] 北 태권도, 유네스코 인류무형문화유산 등재…남북 공...",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-03T12:44:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567366"
     },
     {
-     "title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689242?sid=104"
+     "title": "북한 태권도 유네스코 단독 등재…한국 별도 등재는 2030년 이후",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-03T12:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771931"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 961,
-  "avgLeadMin": 749,
+  "flagged": 2004,
+  "matched": 960,
+  "avgLeadMin": 746,
   "recent": [
+   {
+    "keyword": "비트코인 11% 급락",
+    "hitKeyword": "비트코인 급락",
+    "hitAt": "2026-12-03T22:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "박주호 안나 넷째 출산",
+    "hitKeyword": "박주호 안나 넷째 출산",
+    "hitAt": "2026-12-03T22:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "대한항공 KB손해보험 승리",
     "hitKeyword": "대한항공 셧아웃패",
@@ -353,18 +365,6 @@
     "hitKeyword": "비트코인 급락",
     "hitAt": "2026-12-03T22:00:00+09:00",
     "leadMin": 9
-   },
-   {
-    "keyword": "전광훈 구속영장 기각",
-    "hitKeyword": "세무냥이 구속영장 기각",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 2943
-   },
-   {
-    "keyword": "선거물품 업체 3명 구속영장",
-    "hitKeyword": "세무냥이 구속영장 기각",
-    "hitAt": "2026-12-03T21:30:00+09:00",
-    "leadMin": 1589
    }
   ]
  }
