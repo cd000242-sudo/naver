@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T15:11:48.892Z",
+ "builtAt": "2026-12-03T15:21:52.345Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,123 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "청문회 출석하는 젠슨 황",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 10,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T14:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "증인 선서하는 젠슨 황",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T15:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326233?sid=104"
+    },
+    {
+     "title": "청문회 증인 선서하는 젠슨 황",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326232?sid=104"
+    },
+    {
+     "title": "[뉴욕증시]엔비디아 청문회 경계에 일제히 하락",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T15:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851812?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌 기본소득 확대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T13:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양구·고성군민도 '월 15만원' 기본소득",
+     "press": "kado.net",
+     "publishedAt": "2026-12-03T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215109?sid=100"
+    },
+    {
+     "title": "월 15만원 상품권 준다…‘농어촌 기본소득’ 36개 군으로 확대",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570046?sid=101"
+    },
+    {
+     "title": "충북 괴산·영동·단양, 농어촌 기본소득 '전원 선정'…내년부터 매달 ...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-03T14:41:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324768"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 예산 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T14:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보훈예산 7조 원 시대 개막…참전명예수당 역대 최대 10만원 인상",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-03T15:20:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457090"
+    },
+    {
+     "title": "국방예산 사상 첫 70조 원 돌파…2027년 '강한 군대' 구축에 72.7조 투입",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-03T15:18:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457087"
+    },
+    {
+     "title": "해수부 내년 예산 8조3482억",
+     "press": "gnmaeil.com",
+     "publishedAt": "2026-12-03T15:12:00.000Z",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600239"
+    }
+   ]
+  },
   {
    "keyword": "국민주권의 날 기념식",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-03T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국회를 밝힌 1만여 개의 빛…첫 '국민주권의 날'",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-03T15:12:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321504"
+    },
     {
      "title": "李 국민주권의날 첫 기념식...민주주의 수호 강조",
      "press": "00news.co.kr",
@@ -34,76 +136,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-03T14:32:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292774"
-    },
-    {
-     "title": "첫 '12·3 국민주권의 날' 국회서 열려…이재명 대통령 참석",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T14:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849704"
     }
    ]
   },
   {
-   "keyword": "한준호",
+   "keyword": "금융 포용",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T13:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “원광보건대 졸업 이력 누락 사과”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-03T14:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889184?sid=100"
-    },
-    {
-     "title": "한준호 \"계엄 잘못 바로잡겠다\"...위장전입 의혹은 부인",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-03T14:32:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108601"
-    },
-    {
-     "title": "한준호 \"원광보건대 졸업 누락, 사과\"...인사청문요청안에 '연세대 졸업...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-03T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122840?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "실바 트리플크라운 GS칼텍스 6연승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T13:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'와! 6연승 폭주' 디펜딩 챔프 조직력 미쳤다...'에이스' 실바 트리플크...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-03T15:10:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005648935"
+     "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다 … 다국어 상담·금융교...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-03T15:20:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93165"
     },
     {
-     "title": "‘실바 트리플 크라운’ GS칼텍스, IBK기업은행 꺾고 ‘6연승’ 질주…...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/468/0001285416"
+     "title": "신한금융, 차기 신한은행장에 김정남…정상혁 행장은 신한투자증권 이...",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-03T15:16:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261203235535440be44c0aacd_30"
     },
     {
-     "title": "실바 통산 4번째 트리플크라운…GS칼텍스, IBK에 패배 설욕",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T14:25:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001407946"
+     "title": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞...",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-03T14:06:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108527"
     }
    ]
   },
@@ -113,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T13:59:00.000Z",
    "exclusive": false,
@@ -140,14 +204,46 @@
    ]
   },
   {
+   "keyword": "병역",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"병역특례서 아시안게임 제외해야…올림픽은 유지\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T15:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932781?sid=100"
+    },
+    {
+     "title": "야구·축구 금메달 따도 군대 간다?…병역특례 개편안 나왔다 [IS 이슈]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-03T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003545097"
+    },
+    {
+     "title": "탈많은 AG 금메달 병역특례…결국 제외 권고",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570029?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "세무사 수석 영장 기각",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T13:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T13:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,41 +268,9 @@
    ]
   },
   {
-   "keyword": "공격하는 실바",
+   "keyword": "하나증권 정영균 박재현 각자대표",
    "sources": [
     "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T13:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'와! 6연승 폭주' 디펜딩 챔프 조직력 미쳤다...'에이스' 실바 트리플크...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-03T15:10:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005648935"
-    },
-    {
-     "title": "실바 통산 4번째 트리플크라운…GS칼텍스, IBK에 패배 설욕",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T14:25:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001407946"
-    },
-    {
-     "title": "GS칼텍스, 실바 '트리플 크라운' 활약 속 IBK 침몰",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-03T13:55:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/450/0000155801"
-    }
-   ]
-  },
-  {
-   "keyword": "금융 포용",
-   "sources": [
-    "google"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -216,22 +280,22 @@
    "capped": false,
    "samples": [
     {
-     "title": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞...",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-03T14:06:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108527"
+     "title": "하나증권, 각자대표 체제 전환 … 정영균·박재현 대표 후보 추천",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-03T14:38:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93159"
     },
     {
-     "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다",
+     "title": "하나증권, 각자대표 체제로 전환…관리대표 정영균·WM대표 박재현",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-03T14:32:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612032326351282be44c0aacd_30"
+    },
+    {
+     "title": "하나증권, 정영균·박재현 CEO 후보 추천",
      "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-03T13:54:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026120322514519679817d053b9_12"
-    },
-    {
-     "title": "BNK부산은행, 외국인 근로자 '금융 장벽' 허문다",
-     "press": "industrynews.co.kr",
      "publishedAt": "2026-12-03T13:52:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90801"
+     "link": "https://www.lawissue.co.kr/view.php?ud=2026120322491894989817d053b9_12"
     }
    ]
   }
