@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T07:28:56.762Z",
+ "builtAt": "2026-12-03T07:39:00.182Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "코스피 5500선 회복",
    "sources": [
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 13,
-   "press": 44,
+   "articles90": 52,
+   "recent20": 12,
+   "press": 51,
    "firstArticleAt": "2026-12-03T06:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 3.17% 급등하며 5500선 회복…외국인·기관 동반 순매수",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-03T07:26:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242900"
+     "title": "[오늘 in Go]코스피, 외인·기관 '사자'에 3%대↑···5500선 회복",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268850"
     },
     {
-     "title": "[마감] 코스피 3% 상승… 외인·연기금 매수에 5500선 회복",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-03T07:26:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002551"
+     "title": "코스피, 외국인·기관 쌍끌이 매수에 3.17% 급등···5500선 회복",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161460"
     },
     {
-     "title": "외국인이 매수 나서자 코스피 거뜬히 5500선 회복",
-     "press": "econotelling.com",
-     "publishedAt": "2026-12-03T07:22:00.000Z",
-     "link": "http://www.econotelling.com/news/articleView.html?idxno=21806"
+     "title": "코스피, 한달 만에 5500선 회복…구원투수 된 기타법인 [투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732270?sid=101"
     }
    ]
   },
@@ -48,105 +48,203 @@
     "nate"
    ],
    "articles90": 48,
-   "recent20": 2,
-   "press": 40,
-   "firstArticleAt": "2026-12-03T06:00:00.000Z",
+   "recent20": 6,
+   "press": 42,
+   "firstArticleAt": "2026-12-03T06:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈 \"윤석열, 이제는 사과해줬으면…국민 고통·상실감 가슴 아프다...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523815?sid=100"
+     "title": "복당 선언한 한동훈 \"윤석열·장동혁, 계엄에 사과해야\" 촉구",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-03T07:36:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133456"
     },
     {
-     "title": "[속보] 한동훈 \"尹 조기퇴진 약속 지키도록 설득 못해 죄송…국민께 사...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-03T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033805?sid=102"
+     "title": "한동훈 \"조희대 탄핵 추진이야말로 내란\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T07:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538244?sid=100"
     },
     {
-     "title": "한동훈 \"국민이 '그만 됐다'고 할 때까지…尹, 계엄 사과하길\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-03T07:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981040?sid=100"
+     "title": "한동훈 \"尹 조기 퇴진 설득 못해 죄송…탄핵 불가피하다고 판단\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T07:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655100?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울 아파트값 하락",
+   "keyword": "농어촌 기본소득 확대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 8,
-   "press": 38,
-   "firstArticleAt": "2026-12-03T06:00:00.000Z",
+   "articles90": 34,
+   "recent20": 14,
+   "press": 29,
+   "firstArticleAt": "2026-12-03T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 아파트값 2년 8개월 만에 하락…강남 3구 이어 ‘마용성’도 내려...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180231?sid=100"
+     "title": "[기획특집] 담양군, 농어촌 기본소득으로 '새로운 미래를 열다'",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568662"
     },
     {
-     "title": "홍지선, 서울 집값 하락에 “달아올랐던 시장 제 속도 찾아”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689110?sid=101"
+     "title": "'월 15만원' 농어촌 기본소득, 19개 군 추가…내년 36개 군으로 확대",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558230?sid=101"
     },
     {
-     "title": "서울 아파트값 하락 전환···95주 만에 0.01% 내려",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-03T07:18:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269441"
+     "title": "이양수 의원, \"고성군 27년 농어촌 기본소득 시범사업 공모 선정\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-03T07:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000214976?sid=100"
     }
    ]
   },
   {
    "keyword": "이재명 대통령",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 10,
-   "press": 24,
-   "firstArticleAt": "2026-12-03T06:48:00.000Z",
+   "articles90": 23,
+   "recent20": 8,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T06:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "이 대통령 \"수출 역사적 성과...동반 성장 생태계 조성 노력 배가해야\"",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-03T07:25:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500421"
+     "title": "이 대통령 “범정부 ‘사이버 보안 차르’ 구성에 속도\" 주문",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-03T07:38:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142257"
     },
     {
-     "title": "李대통령, 7일 김민석·정청래 등 與4선들과 만찬⋯내홍 수습될까",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-03T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235338?sid=100"
+     "title": "장동혁, 사법부에 \"이재명 향한 실탄 발사하라\"에 \"끔찍한 망언\" 반발",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-03T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139089?sid=100"
     },
     {
-     "title": "비상계엄 2년 맞아 이재명도 법원 겨냥? \"국민주권 원리 동떨어진 일련...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-03T07:18:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133452"
+     "title": "이 대통령 “철통같은 사이버 안보 구축…성장 온기 중소기업·소상공인...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://www.viva100.com/article/20261203501277"
+    }
+   ]
+  },
+  {
+   "keyword": "김건희 매관매직",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김건희 '매관매직' 징역 5년 확정…총 형량 9년으로",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932647?sid=102"
+    },
+    {
+     "title": "김건희 '매관매직' 징역 5년 확정···대법, 상고기각",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-03T07:30:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409673"
+    },
+    {
+     "title": "김건희, 3대 의혹·매관매직 재판 종결…통일교·관저이전 남았다",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558222?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 방문 시찰",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T06:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘도시 공간 업그레이드’ 관심 보인 김정은 …북·중 긴밀한 인프라 개...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486841?sid=100"
+    },
+    {
+     "title": "김정은, 첫 中 국빈방문 종료…톈진 떠나 북한 복귀중",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479579?sid=104"
+    },
+    {
+     "title": "中외교부 \"김정은 국빈 방중 마무리\"…톈진에서 출발한 듯",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325797?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "태권도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T06:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'태권도' 등재 인증서 받은 북한",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479601?sid=103"
+    },
+    {
+     "title": "북한, 태권도 유네스코 인류무형유산 단독 등재…‘남북 공동’ 무산",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T07:33:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/005/0001889102"
+    },
+    {
+     "title": "각 잡힌 품새·격파 시범…유네스코 회의서 시선 끈 '北 태권도'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479569?sid=103"
     }
    ]
   },
   {
    "keyword": "안보현 첫 사극 도전",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 25,
+   "articles90": 18,
    "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T06:01:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-03T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,130 +269,98 @@
    ]
   },
   {
-   "keyword": "김정은 톈진 방문 시찰",
+   "keyword": "엔화 환율",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-03T05:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中외교부 \"김정은 국빈 방중 마무리\"…톈진에서 출발한 듯",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325797?sid=104"
-    },
-    {
-     "title": "김정은, 中 톈진서 3일까지 체류…톈진항·유제품공장 등 방문",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772958?sid=100"
-    },
-    {
-     "title": "마지막까지 '특급 의전' 받은 김정은… 2018년 싱가포르처럼 야간 유람...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569927?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "암",
-   "sources": [
-    "google"
-   ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T06:06:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-03T06:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[제주소식] '사랑에 사랑을 더하다' 소아암 가족의 날 행사",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T07:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479527?sid=102"
+     "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450479?sid=101"
     },
     {
-     "title": "무주군, 국가암검진 수검률 전북 1위…2년 연속 최우수기관 선정",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-03T07:12:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149806"
+     "title": "[속보]환율 1318원...2년 2개월 만에 최저",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-03T07:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114121?sid=101"
     },
     {
-     "title": "“폐암 신호”… 물 마셔도 목마르고 소변 잦으면, 혈액 검사 받아라",
-     "press": "health.chosun.com",
-     "publishedAt": "2026-12-03T07:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/346/0000119856?sid=103"
+     "title": "美·日 공조 개입 경계에 원·달러 환율도 하락 [김혜란의 FX]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689111?sid=101"
     }
    ]
   },
   {
-   "keyword": "노시환 계약",
+   "keyword": "천천히 강렬하게",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T06:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넷플릭스 '천천히 강렬하게'",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94014"
+    },
+    {
+     "title": "'천천히 강렬하게' 노희경 작가 \"1960~80년대, 야만 아닌 무한한 가능성...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613991?sid=103"
+    },
+    {
+     "title": "[셀럽포토]'천천히 강렬하게' 주역들",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-03T07:08:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796281644531991009"
+    }
+   ]
+  },
+  {
+   "keyword": "육아",
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T06:08:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'노시환, 정말 고맙다!'…307억 나비효과, 구자욱은 308억 품었다…단 1...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-03T07:16:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/425/0000215605"
+     "title": "부가부, 생명의집에 육아용품 기부",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-03T07:32:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889985"
     },
     {
-     "title": "계약금만 무려 '150억원'…SSG는 그만큼 구자욱에 진심이었다",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-03T07:14:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944691"
+     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-03T06:28:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
     },
     {
-     "title": "구자욱 계약에 FA 시장 '교통 체증' 해소…홍창기·원태인 몸값 폭등? 진...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-03T07:13:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079451"
-    }
-   ]
-  },
-  {
-   "keyword": "정유미 검사장 강등 취소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T06:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2심도 '대장동 항소 포기 비판' 정유미 강등 \"취소하라\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-03T07:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240129"
-    },
-    {
-     "title": "‘대장동 항소 포기 반발’ 정유미 검사장, 인사 취소소송 2심도 승소",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306390?sid=102"
-    },
-    {
-     "title": "정유미 검사장, '사실상 강등' 법무부 인사 취소 소송 항소심도 승소",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T07:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203160055468"
+     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
     }
    ]
   },
@@ -304,12 +370,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T06:01:00.000Z",
+   "firstArticleAt": "2026-12-03T06:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'계엄 2년' 장동혁 \"정책은 책상 아닌 현장에\"…충남 민생 행보",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325807?sid=100"
+    },
     {
      "title": "12·3 계엄 2년, 장동혁 \"내란몰이\"...한동훈 \"큰 잘못 사과\"",
      "press": "joseilbo.com",
@@ -321,12 +393,39 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-03T06:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016479423?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 이혁 주일대사",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T06:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발언하는 이혁 주일대사",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T06:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001110"
     },
     {
-     "title": "계엄 2주년, 사과 대신 '내란몰이' 꺼낸 장동혁…당내선 \"사죄\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419771?sid=100"
+     "title": "기자간담회, 발언하는 이혁 주일대사",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T06:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001111"
+    },
+    {
+     "title": "기자간담회 갖는 이혁 주일대사",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T06:39:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001106"
     }
    ]
   },
@@ -335,10 +434,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T06:06:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -363,73 +462,8 @@
    ]
   },
   {
-   "keyword": "발언하는 이혁 주일대사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T06:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 이혁 주일대사",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001110"
-    },
-    {
-     "title": "기자간담회, 발언하는 이혁 주일대사",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001111"
-    },
-    {
-     "title": "이혁 주일대사 기자간담회",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T06:39:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001108"
-    }
-   ]
-  },
-  {
-   "keyword": "육아",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T06:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-03T06:28:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
-    },
-    {
-     "title": "제주특별자치도육아종합지원센터, 5개년 발자취 보고서 발간",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157572"
-    },
-    {
-     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "로펌",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -463,68 +497,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 2006,
-  "matched": 951,
-  "avgLeadMin": 698,
+  "matched": 964,
+  "avgLeadMin": 735,
   "recent": [
    {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "외국인 반도체 순매수",
-    "hitAt": "2026-12-03T16:00:00+09:00",
-    "leadMin": 474
+    "keyword": "LG전자 이재명 대통령",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 7218
    },
    {
-    "keyword": "유재석 올해의 방송인상",
-    "hitKeyword": "구자욱 올해의 선수상",
-    "hitAt": "2026-12-03T15:30:00+09:00",
-    "leadMin": 364
+    "keyword": "LG전자, 멕시코 대학 캠퍼스 개관",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6102
    },
    {
-    "keyword": "서울 도심 마라톤 8개 제한",
-    "hitKeyword": "서울 도심 마라톤 제한",
-    "hitAt": "2026-12-03T15:30:00+09:00",
-    "leadMin": 203
+    "keyword": "LG전자, 멕시코 대학 체험공간 마련",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6062
    },
    {
-    "keyword": "스포츠서울 올해의 상 수상자들",
-    "hitKeyword": "구자욱 올해의 선수상",
-    "hitAt": "2026-12-03T15:30:00+09:00",
-    "leadMin": 162
+    "keyword": "안정환 성시경 마음의 빚",
+    "hitKeyword": "성시경 라면 매출",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6062
    },
    {
-    "keyword": "최윤정 SK바이오팜 승진",
-    "hitKeyword": "최윤정 SK 수펙스 합류",
-    "hitAt": "2026-12-03T15:30:00+09:00",
-    "leadMin": 22
+    "keyword": "LG전자, 멕시코 대학 체험공간",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6042
    },
    {
-    "keyword": "최윤정, SK바이오팜 승진",
-    "hitKeyword": "최윤정 SK 수펙스 합류",
-    "hitAt": "2026-12-03T15:30:00+09:00",
-    "leadMin": 1
+    "keyword": "LG전자, 멕시코 대학에 체험공간",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6022
    },
    {
-    "keyword": "김종국 웨딩사진 유재석 의심",
-    "hitKeyword": "최고기 이주은 웨딩사진 공개",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 5439
+    "keyword": "LG전자, 멕시코 대학에 체험공간 마련",
+    "hitKeyword": "LG전자 IPMX 공개",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 6001
    },
    {
-    "keyword": "김종국 웨딩사진 안 찍었다",
-    "hitKeyword": "최고기 이주은 웨딩사진 공개",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 5419
+    "keyword": "젠슨 황, GTC 깜짝 등장",
+    "hitKeyword": "젠슨 황 GTC 등장",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 565
    },
    {
-    "keyword": "이태현 KBS 사장 고발",
-    "hitKeyword": "KBS 사내 부부 탄생",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 1554
+    "keyword": "젠슨 황 GTC 깜짝 등장",
+    "hitKeyword": "젠슨 황 GTC 등장",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 524
    },
    {
-    "keyword": "이태현 KBS 후보 고발",
-    "hitKeyword": "KBS 사내 부부 탄생",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 1534
+    "keyword": "서울 아파트값 하락 전환",
+    "hitKeyword": "서울 아파트값 하락",
+    "hitAt": "2026-12-03T16:30:00+09:00",
+    "leadMin": 112
    }
   ]
  }
