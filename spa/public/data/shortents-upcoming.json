@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T14:21:28.324Z",
+ "builtAt": "2026-12-03T14:31:31.401Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T12:55:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-03T13:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T12:52:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T13:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T12:52:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T13:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,45 +108,13 @@
    ]
   },
   {
-   "keyword": "공격하는 실바",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T13:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GS칼텍스, 실바 '트리플 크라운' 활약 속 IBK 침몰",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-03T13:55:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/450/0000155801"
-    },
-    {
-     "title": "GS칼텍스, 실바 통산 4호 트리플크라운 폭발 속 IBK기업은행에 3-2 설욕승...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-03T13:40:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436294"
-    },
-    {
-     "title": "‘에이스’ 실바와 ‘슈퍼 조커’ 유서연…GS칼텍스, IBK 꺾고 전 구단 ...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T13:29:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/020/0003767287"
-    }
-   ]
-  },
-  {
    "keyword": "금융 포용",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T13:52:00.000Z",
    "exclusive": false,
@@ -171,45 +139,13 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90801"
     }
    ]
-  },
-  {
-   "keyword": "진해성 허찬미 플러팅",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T13:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'미스트롯 포유' 진해성, 허찬미 향한 달콤한 위로…윤태화 \"느끼해\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-03T13:54:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786982"
-    },
-    {
-     "title": "진해성, 대결은 뒷전…허찬미에 폭풍 플러팅 \"애인 있어요?\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-03T13:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786980"
-    },
-    {
-     "title": "‘미스트롯 포유’ 진해성, 허찬미에 기습 플러팅…“입술은 왜 내밀어...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-03T13:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330051"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
-  "matched": 960,
-  "avgLeadMin": 754,
+  "flagged": 1999,
+  "matched": 959,
+  "avgLeadMin": 755,
   "recent": [
    {
     "keyword": "GS칼텍스 선두 탈환",
