@@ -42,6 +42,7 @@ const GENERIC_WORDS: ReadonlySet<string> = new Set([
   '번째', '개월',
   // image-slot names (meta headings describe a slot, not a scene)
   '썸네일', '마무리', '서론', '도입부', '대표', '대표이미지',
+  '소개', '프로필', '알아보기', '누구', '그날', '못한', '예상하지', '누구도', '받고', '있고', '있는', '있던',
 ]);
 
 /** Digits followed by a unit: 2026년, 36세, 20년, 9월, 3일, 100만, 30대, 10%, 36세의 ... */
@@ -83,6 +84,9 @@ export interface SceneSource {
   readonly subject?: string;
   readonly mainKeyword?: string;
   readonly heading?: string;
+  readonly headingBody?: string;
+  /** Shared across the article; never substitutes for a section's concrete scene. */
+  readonly programName?: string;
   /** Event / fandom query text and program name from the query plan. */
   readonly sceneTerms?: readonly string[];
 }
@@ -99,24 +103,35 @@ function isSubjectDerived(token: string, subjectTokens: ReadonlySet<string>): bo
 }
 
 /**
- * Non-generic, non-subject words from the heading and the query-plan scene terms.
- * Two-letter Korean words are kept (Korean nouns are short). An empty result means the
- * heading is vague and the caller must fall back to the subject-only rule.
+ * Prefer concrete heading words, then the paragraph behind a hook heading, then query
+ * scene terms. Shared program words never replace a concrete section's evidence.
+ * Two-letter Korean words are kept. No concrete context means subject-only fallback.
  */
 export function sceneEvidenceTokens(src: SceneSource): string[] {
   const subjectTokens = new Set<string>([
     ...relevanceTokens(src.subject || ''),
     ...relevanceTokens(src.mainKeyword || ''),
   ]);
-  const out = new Set<string>();
-  for (const text of [src.heading || '', ...(src.sceneTerms || [])]) {
-    for (const raw of relevanceTokens(text)) {
-      const token = raw.replace(EDGE_JUNK, '');
-      if (token.length < 2) continue;
-      if (isGenericSceneToken(token)) continue;
-      if (isSubjectDerived(token, subjectTokens) || isSubjectDerived(stemKorean(token), subjectTokens)) continue;
-      out.add(token);
+  const programTokens = new Set(relevanceTokens(src.programName || '').map(stemKorean));
+  const extract = (texts: readonly string[]): string[] => {
+    const out = new Set<string>();
+    for (const text of texts) {
+      for (const raw of relevanceTokens(text)) {
+        const token = raw.replace(EDGE_JUNK, '');
+        if (token.length < 2) continue;
+        if (isGenericSceneToken(token)) continue;
+        if (isSubjectDerived(token, subjectTokens) || isSubjectDerived(stemKorean(token), subjectTokens)) continue;
+        if (programTokens.has(stemKorean(token))) continue;
+        out.add(token);
+      }
     }
-  }
-  return [...out];
+    return [...out];
+  };
+  // A concrete section cannot be satisfied by an unrelated fandom/event query or by the
+  // program shared by every section. For hook headings, read the paragraph before queries.
+  const heading = extract([src.heading || '']);
+  if (heading.length > 0) return heading;
+  const body = extract([String(src.headingBody || '').slice(0, 800)]);
+  if (body.length > 0) return body;
+  return extract(src.sceneTerms || []);
 }

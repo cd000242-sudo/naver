@@ -46,7 +46,7 @@ function makeNaverAdapter(name: string, sort: 'sim' | 'date'): IssueSourceAdapte
         .map((it) => ({
           url: it.link as string,
           thumbnailUrl: it.thumbnail,
-          sourceName: 'naver',
+          sourceName: name,
           query: trimmed,
           caption: String(it.title || '').replace(/<[^>]+>/g, '').trim() || undefined,
           width: parseInt(it.sizewidth || '0', 10) || undefined,

@@ -20,7 +20,8 @@ export function sanitizeRendererRuntimeDependency(source) {
     .replace(/exports\.(\w+)/g, '$1')
     .replace(/const\s+\{[^}]+\}\s*=\s*require\([^)]+\);\s*/g, '')
     .replace(/(?:const|var|let)\s+\w+\s*=\s*require\([^)]+\);\s*/g, '')
-    .replace(/\(0,\s*(\w+)_js_\d+\.(\w+)\)/g, '$2')
+    // Preserve ordinary argument lists such as slice(0, importedConstant).
+    .replace(/\(0,\s*(\w+)_js_\d+\.(\w+)\)(?=\s*\()/g, '$2')
     .replace(/(\w+)_js_\d+\.(\w+)/g, '$2')
     .replace(/(\w+)_js_\d+\[["'](\w+)["']\]/g, '$2');
 }

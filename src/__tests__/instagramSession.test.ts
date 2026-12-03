@@ -93,6 +93,19 @@ describe('checkInstagramSession', () => {
 });
 
 describe('openInstagramLoginWindow', () => {
+  it('does not launch after cancellation and releases the profile when cancelled while waiting', async () => {
+    const controller = new AbortController(); controller.abort();
+    const initial = deps(fakeContext([LOGIN]).context);
+    expect((await openInstagramLoginWindow({ ...initial.d, signal: controller.signal })).code).toBe('LOGIN_CANCELLED');
+    expect(initial.d.launch).not.toHaveBeenCalled();
+    const waiting = new AbortController();
+    const f = fakeContext([LOGIN]);
+    const d = deps(f.context, { sleep: async () => { waiting.abort(); } });
+    expect((await openInstagramLoginWindow({ ...d.d, signal: waiting.signal })).code).toBe('LOGIN_CANCELLED');
+    expect(f.context.close).toHaveBeenCalled();
+    expect(d.written).toEqual([]);
+    expect(tryClaimInstagramProfile('collect')).toBe(true);
+  });
   it('opens a visible window, waits for the login and closes it', async () => {
     const { context } = fakeContext([LOGIN, LOGIN, HOME]);
     const { d, written } = deps(context);

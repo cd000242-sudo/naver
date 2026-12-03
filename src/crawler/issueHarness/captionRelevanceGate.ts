@@ -42,6 +42,8 @@ export interface CaptionRelevanceContext {
   readonly subject?: string;
   /** 이 이미지가 들어갈 소제목. */
   readonly heading?: string;
+  readonly headingBody?: string;
+  readonly programName?: string;
   /** 글의 메인 키워드. */
   readonly mainKeyword?: string;
   /** 쿼리 플랜이 이 소제목에 준 행사·팬덤 검색어, 프로그램명. 장면 근거 후보다. */
@@ -173,12 +175,14 @@ export function judgeCaptionRelevance(
  */
 export function filterByCaptionEvidence<T extends CaptionRelevanceInput>(
   pool: readonly T[],
-  subjectContext: { readonly mainSubject?: string; readonly heading?: string } | undefined,
+  subjectContext: { readonly mainSubject?: string; readonly heading?: string; readonly headingBody?: string; readonly programName?: string } | undefined,
   sceneTerms?: readonly string[],
 ): T[] {
   const context: CaptionRelevanceContext = {
     subject: subjectContext?.mainSubject,
     heading: subjectContext?.heading,
+    headingBody: subjectContext?.headingBody,
+    programName: subjectContext?.programName,
     mainKeyword: subjectContext?.mainSubject,
     sceneTerms: (sceneTerms || []).filter(Boolean),
   };

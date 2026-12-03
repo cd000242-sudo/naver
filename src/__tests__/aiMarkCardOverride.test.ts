@@ -72,6 +72,7 @@ describe('ledger carries the override', () => {
 describe('ImageManager card toggle (renderer half)', () => {
   beforeEach(() => {
     vi.useFakeTimers();
+    vi.stubGlobal('window', {});
   });
 
   afterEach(async () => {
@@ -81,6 +82,7 @@ describe('ImageManager card toggle (renderer half)', () => {
       expect(vi.getTimerCount()).toBe(0);
     } finally {
       vi.useRealTimers();
+      vi.unstubAllGlobals();
     }
   });
   // Renderer module relies on copy-static globals; stub the ones the toggle path touches.

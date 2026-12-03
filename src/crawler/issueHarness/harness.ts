@@ -9,10 +9,13 @@
 
 import { runPlanStage } from './planStage.js';
 import { filterIssueCandidates } from './urlPolicy.js';
-import { createPhashRegistry, passesScope, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
+import { admitSourceDiverseCandidates } from './candidateAdmission.js';
+import { createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
 import { filterByCaptionEvidence } from './captionRelevanceGate.js';
 import { createVisionBudget } from './visionGate.js';
+import { prefersRecentSources } from './sourceRecency.js';
+import { missingRequiredRoles } from './editorialRoles.js';
 import { naverApiSource, naverApiDateSource } from './sources/naverApiSource.js';
 import { duckduckgoSource } from './sources/duckduckgoSource.js';
 import { youtubeThumbSource } from './sources/youtubeThumbSource.js';
@@ -56,6 +59,7 @@ interface SourceStep {
  */
 const TIER1: SourceStep[] = [
   { adapter: naverApiSource, pickQuery: (q) => q.koreanQuery, maxImages: 30 },
+  { adapter: naverApiDateSource, pickQuery: (q) => q.koreanQuery, maxImages: 20 },
   // Fandom/event queries use date sort — issue photos age out fast.
   { adapter: naverApiDateSource, pickQuery: (q) => q.fandomQuery, maxImages: 20 },
   { adapter: naverApiDateSource, pickQuery: (q) => q.eventQuery, maxImages: 15 },
@@ -90,7 +94,7 @@ async function runTier(
     if (seenQueries.has(key)) continue;
     seenQueries.add(key);
     try {
-      pool.push(...(await step.adapter.search(query, step.maxImages)));
+      pool.push(...(await step.adapter.search(query, step.maxImages, { heading: qs.heading })));
     } catch (error) {
       // Adapters guarantee [] on failure, but a belt-and-braces catch keeps
       // one misbehaving source from killing the whole heading.
@@ -116,11 +120,14 @@ async function collectCleanForHeading(
   funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, leadSteps: SourceStep[] = [],
 ): Promise<{ clean: FetchedCandidate[]; poolSize: number; duplicates: number; visionUsed: boolean; watermarkRejected: number }> {
   const seenQueries = new Set<string>();
-  const attempted = new Set<string>();
+  const attempted = funnelOptions.attemptedUrls ?? new Set<string>();
+  const preferRecent = prefersRecentSources(funnelOptions.subjectContext.headingBody);
+  const requiredRoles = funnelOptions.subjectContext.requiredRoles;
+  const inspectionCeiling = Math.min(funnelOptions.visionBudget.maxImages, funnelOptions.visionInspectionCeiling ?? Infinity);
   // Photos downloaded for THIS heading (all tier rounds + the broad fallback). Post-wide duplicates are only the placed ones.
   const headingPhashRegistry = createPhashRegistry();
   const pool: IssueCandidateImage[] = [];
-  const clean: FetchedCandidate[] = [];
+  let clean: FetchedCandidate[] = [];
   let duplicates = 0;
   let watermarkRejected = 0;
   let visionUsed = false;
@@ -132,34 +139,40 @@ async function collectCleanForHeading(
   ];
 
   for (const tier of tiers) {
+    if (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling) break;
     pool.push(...(await runTier(tier.steps, qs, seenQueries)));
-    const fresh = filterIssueCandidates(pool, cap).filter((c) => !attempted.has(c.url) && passesScope(c, scope));
+    const fresh = admitSourceDiverseCandidates(pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
     if (fresh.length > 0) {
       const refined = await refineHeadingCandidates(fresh, {
         ...funnelOptions,
+        subjectContext: { ...funnelOptions.subjectContext, requiredRoles: missingRequiredRoles(clean, requiredRoles) },
+        attemptedUrls: attempted,
         headingPhashRegistry,
-        cleanTarget: Math.max(1, target - clean.length),
+        cleanTarget: Math.max(1, target - clean.length, missingRequiredRoles(clean, requiredRoles).length),
       });
       refined.attemptedUrls.forEach((u) => attempted.add(u));
       duplicates += refined.duplicates;
       watermarkRejected += refined.watermarkRejected;
       visionUsed = visionUsed || refined.visionUsed;
-      clean.push(...refined.clean);
+      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles);
       console.log(`${LOG} "${qs.heading}" ${tier.label} 결과: 클린 누적 ${clean.length}/${target}`);
     }
-    if (clean.length >= target) break;
+    if (clean.length >= target && missingRequiredRoles(clean, requiredRoles).length === 0) break;
   }
 
   // 전 티어를 돌고도 비면 광역 폴백(주체만 검색) 한 번 더. 일반 주체 사진이 구체적 소제목에
   // 들어가지 않도록 엄격 캡션 게이트(주제어+장면 근거)를 통과한 것만 올린다(Vision 모드 포함).
-  if (clean.length === 0 && qs.broaderQuery) {
-    const found = filterIssueCandidates(await naverApiSource.search(qs.broaderQuery, 30), cap)
-      .filter((c) => !attempted.has(c.url) && passesScope(c, scope));
+  if ((clean.length === 0 || missingRequiredRoles(clean, requiredRoles).length > 0) && qs.broaderQuery && (!funnelOptions.visionRoute || funnelOptions.visionBudget.inspected < inspectionCeiling)) {
+    const found = filterIssueCandidates((await naverApiSource.search(qs.broaderQuery, 30))
+      .filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap);
     const wide = filterByCaptionEvidence(found, funnelOptions.subjectContext, funnelOptions.sceneTerms);
     if (wide.length > 0) {
-      const refined = await refineHeadingCandidates(wide, { ...funnelOptions, headingPhashRegistry, cleanTarget: target });
-      clean.push(...refined.clean);
+      const refined = await refineHeadingCandidates(wide, { ...funnelOptions, attemptedUrls: attempted, headingPhashRegistry,
+        subjectContext: { ...funnelOptions.subjectContext, requiredRoles: missingRequiredRoles(clean, requiredRoles) },
+        cleanTarget: Math.max(target, missingRequiredRoles(clean, requiredRoles).length) });
+      refined.attemptedUrls.forEach((url) => attempted.add(url));
+      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles);
       duplicates += refined.duplicates;
       watermarkRejected += refined.watermarkRejected;
       visionUsed = visionUsed || refined.visionUsed;
@@ -167,7 +180,7 @@ async function collectCleanForHeading(
     }
   }
 
-  return { clean, poolSize: pool.length, duplicates, visionUsed, watermarkRejected };
+  return { clean: rankDistinctCandidates(clean, preferRecent, requiredRoles), poolSize: pool.length, duplicates, visionUsed, watermarkRejected };
 }
 
 /**
@@ -187,11 +200,13 @@ export async function collectIssueImages(
   };
 
   const plan = options.plan ?? await runPlanStage(payload, options, emit);
-  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: createYoutubeSceneSource({ ...sceneSourcePlan(plan, payload.headings),
-    visionRoute: options.visionRoute, signal: options.signal, notify: options.log }), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
+  const sceneOptions = { ...sceneSourcePlan(plan, payload.headings), visionRoute: options.visionRoute, signal: options.signal, notify: options.log };
+  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
-  const instaStep: SourceStep | undefined = options.instagramPhotoCapture ? { adapter: createInstagramSource({ persons: instagramPersonNames(plan.mainSubject,
-    payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log }), pickQuery: (q) => q.heading, maxImages: 1 } : undefined;
+  const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log,
+    onInstagramLoginRequired: options.onInstagramLoginRequired };
+  const instaStep: SourceStep | undefined = options.instagramPhotoCapture ? { adapter: options.instagramSourceSession?.get(instagramOptions) ?? createInstagramSource(instagramOptions),
+    pickQuery: (q) => q.focusedQuery || q.koreanQuery || q.heading, maxImages: 1 } : undefined;
   const leadSteps = [sceneStep, instaStep].filter((step): step is SourceStep => !!step);
 
   const images: Record<string, string[]> = {};
@@ -204,7 +219,12 @@ export async function collectIssueImages(
   let watermarkRejectedTotal = 0;
   let visionUsedAny = false;
   const globallyUsed = new Set<string>();
-  const visionBudget = createVisionBudget(120);
+  const visionBudget = options.visionBudget ?? createVisionBudget(120);
+  const inspectedAtStart = visionBudget.inspected;
+  const phaseLimit = options.visionInspectionLimit;
+  const visionInspectionCeiling = typeof phaseLimit === 'number' && Number.isFinite(phaseLimit)
+    ? inspectedAtStart + Math.max(0, Math.floor(phaseLimit)) : undefined;
+  const attemptedUrlsByHeading = options.attemptedUrlsByHeading ?? new Map<string, Set<string>>();
   const phashRegistry = options.phashRegistry ?? createPhashRegistry();
 
   // Headings run sequentially — human-paced against public endpoints, and
@@ -221,11 +241,19 @@ export async function collectIssueImages(
 
       // 티어 승격형 라운드: [수집 → 다운로드·중복제거·워터마크·관련성 검증]을 돌려
       // 클린이 목표에 못 미치면 다음 티어 소스로 확장한다.
-      const targetForHeading = Math.min(Math.max(qs.recommendedImages ?? 1, 1), perHeadingTarget);
+      const targetForHeading = Math.min(Math.max(qs.recommendedImages ?? 1, qs.requiredRoles?.length ?? 0, 1), perHeadingTarget);
+      const headingKey = qs.heading.trim();
+      const attemptedUrls = attemptedUrlsByHeading.get(headingKey) ?? new Set<string>();
+      attemptedUrlsByHeading.set(headingKey, attemptedUrls);
+      // Reserve an equal share for each remaining heading; unused inspections roll forward.
+      const remainingInspections = Math.max(0, Math.min(visionBudget.maxImages, visionInspectionCeiling ?? Infinity) - visionBudget.inspected);
+      const headingInspectionCeiling = visionBudget.inspected + Math.ceil(remainingInspections / (plan.querySets.length - hi));
       const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
         visionRoute: options.visionRoute,
         visionBudget,
+        visionInspectionCeiling: headingInspectionCeiling,
         phashRegistry,
+        attemptedUrls,
         sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
         // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
         // 판정한다. 주체가 비면 게이트가 전량 미배치(빈 슬롯)로 막는다.
@@ -235,7 +263,9 @@ export async function collectIssueImages(
           contextSummary: plan.contextSummary,
           programName: plan.programName,
           subjectType: plan.subjectType,
-          headingBody: payload.headings[hi]?.body,
+          headingBody: payload.headings.find((heading) => heading.title.trim() === qs.heading.trim())?.body,
+          preferredRoles: qs.preferredRoles,
+          requiredRoles: qs.requiredRoles,
         },
       }, options.scope, leadSteps);
       emit(
@@ -254,11 +284,20 @@ export async function collectIssueImages(
       visionUsedAny = visionUsedAny || refined.visionUsed;
 
       const unused = refined.clean.filter((item) => !globallyUsed.has(item.candidate.url));
-      const toCandidate = (item: FetchedCandidate) => ({ ...item.candidate, width: item.width, height: item.height });
+      const toCandidate = (item: FetchedCandidate) => ({
+        ...item.candidate, width: item.width, height: item.height,
+        ...(item.relevanceScore !== undefined ? { relevanceScore: item.relevanceScore } : {}),
+        ...(item.qualityScore !== undefined ? { qualityScore: item.qualityScore } : {}),
+        // Source-adapter metadata is not evidence: only the vision-returned fields may certify a role.
+        verifiedRoles: item.verifiedRoles,
+        evidenceLevel: item.evidenceLevel,
+      });
       const cleanCandidates = unused.map(toCandidate);
       // AI 권장 수(기본 1)만큼 배치 — 상한은 perHeadingTarget (위에서 계산된 targetForHeading).
       const placedItems = unused.slice(0, targetForHeading);
       const placed = placedItems.map(toCandidate);
+      const judged = placed.filter((candidate) => candidate.relevanceScore !== undefined);
+      if (judged.length > 0) options.log?.(`📷 "${qs.heading}" — 문단 적합도 ${judged.map((candidate) => `${candidate.relevanceScore}점`).join(', ')} 후보 선택`);
       placedItems.forEach((item) => globallyUsed.add(item.candidate.url));
       // [2026-11-15] Only photos really placed block later headings; downloaded-but-unused ones stay available.
       registerPlacedPhotos(phashRegistry, placedItems);
@@ -275,7 +314,7 @@ export async function collectIssueImages(
         `${LOG} 📸 "${qs.heading}": 후보 ${refined.poolSize} → 클린 ${cleanCandidates.length} → 배치 ${placed.length}`,
       );
     }
-  } finally { await sceneStep?.adapter.dispose?.(); } // one scene source per run: one capture budget (12 shots, 3 min) and one browser
+  } finally { if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.(); } // external session owner disposes after all repair runs
 
   emit(95, '🧹 결과 정리 및 저장 준비 중...');
   return {
@@ -291,7 +330,7 @@ export async function collectIssueImages(
       visionUsed: visionUsedAny,
       visionVendor: options.visionRoute?.label,
       visionFree: options.visionRoute?.free === true,
-      visionInspected: visionBudget.inspected,
+      visionInspected: visionBudget.inspected - inspectedAtStart,
       cleanTotal,
       perceptualDuplicates,
       watermarkRejected: watermarkRejectedTotal,

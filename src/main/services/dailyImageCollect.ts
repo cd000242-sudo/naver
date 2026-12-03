@@ -1,13 +1,13 @@
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessScope } from '../../crawler/issueHarness/types.js';
 import { hammingDistance } from '../../crawler/issueHarness/candidateFetcher.js';
-import { dailyCandidateRank } from './dailyImageSourcePolicy.js';
+import { fullAutoHeadingTitle } from '../../image/fullAuto/fullAutoImageRequest.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import type { PhotoCheckMode } from '../../crawler/issueHarness/photoCheckMode.js';
 
 /**
  * Real-photo slots for a daily post (2026-10-29 사장님 "수집이 실패하지 않게 — 면책 동의했으면 그 사람 책임").
- * One run of the issue collector, then every empty slot takes the best photo left: its own heading's candidates
- * first, then any unused photo of the post, official sources before news before search before personal pages.
+ * One run of the issue collector, preserving its reviewed order for each section. A section cannot borrow
+ * another section's photo: a clean image may still show the wrong event or scene for this paragraph.
  */
 export interface DailyCollectedImage {
   filePath: string; heading: string; isThumbnail: boolean; provider: 'collected';
@@ -24,8 +24,8 @@ export interface DailyCollectDeps {
   signal?: AbortSignal;
 }
 /**
- * Narrowing used by the "관련 사진 찾기" engine only; the daily post passes none. `ownHeadingOnly` leaves a slot empty
- * when its own heading found nothing (no borrowing from other headings).
+ * Compatibility with existing callers. Every collection now requires the slot's own reviewed candidates,
+ * including the default daily route; false or an omitted option does not permit unreviewed cross-borrowing.
  */
 export interface DailyCollectScope { ownHeadingOnly?: boolean }
 export interface DailyCollectInput {
@@ -39,10 +39,20 @@ const SAME_PHOTO_BITS = 8;
 /** Bounded downloads per slot so one bad heading cannot eat the preparation hour. */
 const TRIES_PER_SLOT = 10;
 
-function ordered(list: readonly IssueCandidateImage[]): IssueCandidateImage[] {
-  // Most photos carry no page address; the image server then says what kind of site it came from.
-  return list.map((candidate, index) => ({ candidate, index, tier: dailyCandidateRank(candidate) }))
-    .sort((a, b) => a.tier - b.tier || a.index - b.index).map(entry => entry.candidate);
+function reviewedOrder(list: readonly IssueCandidateImage[]): IssueCandidateImage[] {
+  return list.filter((candidate, index) => candidate.url && list.findIndex(item => item.url === candidate.url) === index);
+}
+
+/** Match final heading titles by identity, so an empty title cannot shift the remaining paragraphs. */
+export function dailyCollectHeadingBodies(headings: unknown): Readonly<Record<string, string>> {
+  if (!Array.isArray(headings)) return {};
+  return Object.fromEntries(headings.flatMap(heading => {
+    if (!heading || typeof heading !== 'object') return [];
+    const title = fullAutoHeadingTitle(heading);
+    const content = typeof heading.content === 'string' ? heading.content.trim() : '';
+    const body = content || (typeof heading.body === 'string' ? heading.body.trim() : '');
+    return title && body ? [[title, body]] : [];
+  }));
 }
 function hostOf(url: string | undefined): string {
   try { return new URL(String(url)).hostname.replace(/^www\./, ''); } catch { return ''; }
@@ -91,7 +101,6 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
   //   with N photos for N+1 slots and the thumbnail stayed empty. The title gets its own search.
   const wantsThumbnail = input.slots.some(slot => slot.isThumbnail) && !input.headings.includes(input.title);
   const searched = wantsThumbnail ? [input.title, ...input.headings] : [...input.headings];
-  const ownOnly = input.scope?.ownHeadingOnly === true;
   const result = await deps.collect({
     title: input.title, headings: searched.map(title => ({ title, ...(input.headingBodies?.[title] ? { body: input.headingBodies[title] } : {}) })),
     ...(input.intro ? { intro: input.intro } : {}), ...(input.mainKeyword ? { mainKeyword: input.mainKeyword } : {}),
@@ -100,20 +109,17 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
     const pool = result.candidates?.[heading] || [];
     // The collector's own placed picks lead, then the rest of that heading's pool.
     const placed = (result.images?.[heading] || []).map(url => pool.find(c => c.url === url) || { url, sourceName: 'collected', query: heading });
-    return [heading, ordered([...placed, ...pool])];
+    return [heading, reviewedOrder([...placed, ...pool])];
   }));
-  const everything = ownOnly ? [] : ordered(searched.flatMap(heading => byHeading.get(heading) || []));
   const triedUrls = new Set<string>();
   const usedHashes: bigint[] = [];
   const filled: DailyCollectedImage[] = [];
   for (const slot of input.slots) {
     if (deps.signal?.aborted) throw new Error('PUBLISH_CANCELLED');
-    const cover = byHeading.get(searched[0]) || [];
-    // A scoped run has no catch-all pool, so its cover may also take the first heading's photo.
-    const own = !slot.isThumbnail ? byHeading.get(slot.heading) || []
-      : ownOnly ? [...cover, ...(byHeading.get(input.headings[0]) || [])] : cover;
+    const filledBefore = filled.length;
+    const own = byHeading.get(slot.isThumbnail ? input.title : slot.heading) || [];
     let tries = 0;
-    for (const candidate of [...own, ...everything]) {
+    for (const candidate of own) {
       if (tries >= TRIES_PER_SLOT) break;
       if (!candidate.url || triedUrls.has(candidate.url)) continue;
       triedUrls.add(candidate.url);
@@ -129,6 +135,7 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
         sourceUrl: source, caption: candidate.credit || `출처: ${siteName || hostOf(source) || candidate.sourceName}` });
       break;
     }
+    if (filled.length === filledBefore) deps.log?.(`   ⚠️ "${slot.heading}" — 해당 ${slot.isThumbnail ? '제목' : '소제목'}의 검수 사진이 부족해 빈 슬롯 유지`);
   }
   deps.log?.(`   📷 실제 사진 수집: ${filled.length}/${input.slots.length}자리 채움`);
   return filled;

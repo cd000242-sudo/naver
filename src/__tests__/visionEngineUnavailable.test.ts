@@ -30,7 +30,7 @@ const items = (count: number) => Array.from({ length: count }, (_, i) => ({
   candidate: { url: `https://img.example.com/${i}.jpg`, sourceName: 'naver', query: 'q' },
   buffer: Buffer.alloc(0), width: 800, height: 600, dhash: BigInt(i),
 }));
-const allClean = (n: number) => JSON.stringify(Array.from({ length: n }, (_, i) => ({ index: i + 1, relevant: true, isPhoto: true, clean: true })));
+const allClean = (n: number) => JSON.stringify(Array.from({ length: n }, (_, i) => ({ index: i + 1, relevant: true, isPhoto: true, clean: true, sectionRelevant: true, relevanceScore: 90, qualityScore: 85 })));
 const agentError = (code: ConstructorParameters<typeof AgentCliError>[0]) =>
   new AgentCliError(code, 'claude', `Claude 생성 실패 (원인 코드: ${code})`, "You've hit your limit · resets 12am (Asia/Seoul)");
 

@@ -4,7 +4,7 @@
  * the time budget and cancel. The browser and disk are fakes.
  */
 import { describe, expect, it, vi } from 'vitest';
-import { createInstagramSource, INSTAGRAM_SKIP_LINE, type InstagramSourceDeps } from '../crawler/issueHarness/sources/instagramSource';
+import { createInstagramSource, createInstagramSourceSession, INSTAGRAM_SKIP_LINE, type InstagramSourceDeps } from '../crawler/issueHarness/sources/instagramSource';
 import type { InstagramPhotoBrowser } from '../social/instagram/instagramPageReader';
 import type { InstagramConnectionState } from '../social/instagram/instagramSignals';
 
@@ -49,6 +49,98 @@ function fake(state: InstagramConnectionState = 'connected', over: Partial<Insta
 }
 
 describe('createInstagramSource', () => {
+  it('shares the same post allowance and used posts across repair rounds without retaining a browser', async () => {
+    const f = fake();
+    const session = createInstagramSourceSession();
+    const options = { persons: ['곽시양'], deps: f.deps };
+    const first = session.get(options);
+    await first.search('결혼식', 1);
+    const repaired = session.get(options);
+    expect(repaired).toBe(first);
+    await repaired.search('운동', 1);
+    await repaired.search('티켓', 1);
+    await repaired.search('다른 사진', 1);
+    expect(f.fetched).toHaveLength(3);
+    expect(new Set(f.fetched).size).toBe(3);
+    expect(f.opened()).toBe(f.closed());
+  });
+  it('keeps remaining post attempts for later sections when the first hero download fails', async () => {
+    const f = fake();
+    vi.mocked(f.browser.fetchPostPhoto).mockResolvedValueOnce(null);
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps });
+    expect(await source.search('결혼식', 1)).toEqual([]);
+    expect(f.browser.fetchPostPhoto).toHaveBeenCalledTimes(1);
+    expect(await source.search('운동', 1)).toHaveLength(1);
+    expect(f.browser.fetchPostPhoto).toHaveBeenCalledTimes(2);
+  });
+  it('does not charge other source work or login waits between headings to its collection budget', async () => {
+    const f = fake();
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps, maxMs: 15_000 });
+    expect(await source.search('결혼식', 1)).toHaveLength(1);
+    f.clock.t += 600_000;
+    expect(await source.search('운동', 1)).toHaveLength(1);
+    expect(await source.search('티켓', 1)).toEqual([]);
+    expect(f.browser.fetchPostPhoto).toHaveBeenCalledTimes(2);
+  });
+  it('checks an existing profile before prompting for a stale stored login-required verdict', async () => {
+    const f = fake('connected', { readRecord: async () => ({ state: 'login-required', checkedAt: 1 }) });
+    const login = vi.fn(async () => true);
+    expect(await createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login }).search('운동', 1)).toHaveLength(1);
+    expect(login).not.toHaveBeenCalled();
+  });
+  it('preserves a known original post date without inventing a date for undated photos', async () => {
+    const f = fake();
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps });
+    const [undated] = await source.search('결혼식', 1);
+    expect(undated).not.toHaveProperty('sourcePublishedAt');
+    const [dated] = await source.search('운동', 1);
+    expect(dated).toMatchObject({ sourcePublishedAt: '2026-11-23T00:00:00.000Z', publicationDateSource: 'instagram-post' });
+  });
+  it('asks once for a missing profile and resumes this search after login', async () => {
+    const f = fake('connected', { profileExists: () => false });
+    const login = vi.fn(async () => true);
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login });
+    expect(await source.search('결혼식', 1)).toHaveLength(1);
+    await source.search('운동', 1);
+    expect(login).toHaveBeenCalledTimes(1);
+  });
+  it('closes the expired collection session before login and excludes login waiting from its budget', async () => {
+    const f = fake('login-required');
+    const login = vi.fn(async () => {
+      expect(f.closed()).toBe(1);
+      f.clock.t += 600_000;
+      vi.mocked(f.browser.checkSession).mockResolvedValue('connected');
+      return true;
+    });
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login });
+    expect(await source.search('결혼식', 1)).toHaveLength(1);
+    expect(f.opened()).toBe(2);
+    expect(f.closed()).toBe(2);
+  });
+  it.each([false, 'throw', 'still-expired'])('never repeats a login prompt after %s', async (outcome) => {
+    const f = fake('challenge');
+    const login = vi.fn(async () => {
+      if (outcome === 'throw') throw new Error('private-session-details');
+      return outcome === 'still-expired';
+    });
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login });
+    expect(await source.search('결혼식', 1)).toEqual([]);
+    expect(await source.search('운동', 1)).toEqual([]);
+    expect(login).toHaveBeenCalledTimes(1);
+    expect(JSON.stringify(vi.mocked(f.deps.log!).mock.calls)).not.toContain('private-session-details');
+  });
+  it('does not open login if collection browser cleanup fails or collection is cancelled', async () => {
+    const f = fake('login-required');
+    vi.mocked(f.browser.close).mockRejectedValue(new Error('close failed'));
+    const login = vi.fn(async () => true);
+    expect(await createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login }).search('x', 1)).toEqual([]);
+    expect(login).not.toHaveBeenCalled();
+    const controller = new AbortController();
+    const cancelled = fake('login-required');
+    vi.mocked(cancelled.browser.close).mockImplementation(async () => { controller.abort(); });
+    expect(await createInstagramSource({ persons: ['곽시양'], deps: cancelled.deps, signal: controller.signal, onInstagramLoginRequired: login }).search('x', 1)).toEqual([]);
+    expect(login).not.toHaveBeenCalled();
+  });
   it('returns the matching own post with its address and the source line, and records the session', async () => {
     const f = fake();
     const notify = vi.fn();

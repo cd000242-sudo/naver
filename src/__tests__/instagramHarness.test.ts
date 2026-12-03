@@ -52,13 +52,27 @@ beforeEach(() => {
 });
 
 describe('instagram in the collector', () => {
-  it('runs after the broadcast scenes with the heading text, one photo, from one source object', async () => {
+  it('runs after the broadcast scenes with the subject-anchored query, one photo, from one source object', async () => {
     const abort = new AbortController();
     const notify = vi.fn();
     await collectIssueImages(payload, { youtubeSceneCapture: true, instagramPhotoCapture: true, scope, signal: abort.signal, log: notify });
     expect(mocks.created).toHaveLength(1);
     expect(mocks.created[0]).toMatchObject({ persons: ['곽시양'], signal: abort.signal, notify });
-    expect(mocks.calls.slice(0, 3)).toEqual(['youtube-scene:곽시양 결혼식:3', 'instagram:결혼식:1', 'naver:곽시양 결혼식:30']);
+    expect(mocks.calls.slice(0, 3)).toEqual(['youtube-scene:곽시양 결혼식:3', 'instagram:곽시양 결혼식:1', 'naver:곽시양 결혼식:30']);
+  });
+  it('uses a focused material query and passes the shared interactive login callback', async () => {
+    const onInstagramLoginRequired = vi.fn(async () => true);
+    await collectIssueImages(payload, { instagramPhotoCapture: true, scope: { allowedSources: ['instagram'] }, onInstagramLoginRequired,
+      plan: { mainSubject: '가인', romanizedSubject: '', programName: '', contextSummary: '', aiGenerated: true, querySets: [{ heading: '편지에 담은 마음', koreanQuery: '가인 근황', focusedQuery: '가인 자필편지 원문', englishQuery: '', fandomQuery: '', eventQuery: '', broaderQuery: '' }] } });
+    expect(mocks.calls).toEqual(['instagram:가인 자필편지 원문:1']);
+    expect(mocks.created[0].onInstagramLoginRequired).toBe(onInstagramLoginRequired);
+  });
+  it('does not dispose a scene adapter owned by the shared repair session', async () => {
+    const dispose = vi.fn();
+    const youtubeSceneSession = { get: vi.fn(() => ({ ...fakeSource('youtube-scene'), dispose })), dispose: vi.fn(async () => {}) };
+    await collectIssueImages(payload, { youtubeSceneCapture: true, youtubeSceneSession, scope: { allowedSources: ['youtube-scene'] } });
+    expect(youtubeSceneSession.get).toHaveBeenCalledOnce(); expect(dispose).not.toHaveBeenCalled();
+    expect(youtubeSceneSession.dispose).not.toHaveBeenCalled();
   });
 
   it('stays off when the switch is off or not passed, and is left out by a scope that does not name it', async () => {

@@ -17,6 +17,8 @@ function sanitizePayload(payload: Record<string, any>): Record<string, any> {
         filePath: image?.filePath,
         provider: image?.provider,
         isThumbnail: image?.isThumbnail === true,
+        caption: image?.caption,
+        captionTouched: image?.captionTouched,
       }))
       : [],
   };

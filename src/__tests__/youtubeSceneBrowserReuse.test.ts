@@ -104,13 +104,16 @@ describe('moments picked from the storyboard', () => {
     expect(first[0].pageUrl).toBe('https://www.youtube.com/watch?v=episode0001&t=250s');
   });
 
-  it('falls back to the even grid for a heading with no pick, a failed pick or an unknown query', async () => {
+  it('skips a heading explicitly rejected by storyboard inspection', async () => {
     const none = fake([episode], [[], [640]]);
     const source = createYoutubeSceneSource({ mainSubject: '백골', deps: none.deps, headings, visionRoute: subscription });
     await source.search('백골 발견', 2);
-    expect(none.captured.map(([, s]) => s)).not.toContain(640);
-    expect(none.captured).toHaveLength(2);
+    expect(none.captured).toEqual([]);
+    expect(none.opened()).toBe(0);
+    expect(none.deps.log).toHaveBeenCalledWith(expect.stringContaining('맞는 미리보기 장면 없음'));
+  });
 
+  it('retains the grid fallback when inspection failed or the query was unknown', async () => {
     const broken = fake([episode], new Error('engine down'));
     await createYoutubeSceneSource({ mainSubject: '백골', deps: broken.deps, headings, visionRoute: subscription }).search('백골 발견', 2);
     expect(broken.captured).toHaveLength(2);

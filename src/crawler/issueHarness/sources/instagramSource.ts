@@ -2,8 +2,8 @@
 // "instagram" photo source (2026-11-29 사장님: 인스타 사진은 부계정 로그인 세션으로). For the article's people (up to two):
 // find the person's own verified account → read the newest posts once → per heading, the post whose text matches →
 // original-size picture saved as a local file → candidate with the post address and "사진 : 이름 인스타그램".
-// Without a usable session (never logged in, expired, identity check) it stays quiet: one progress line, the state is
-// recorded for the "로그인 연결" section, and publishing goes on. It never opens a visible window.
+// Background callers skip unavailable sessions. A direct collection may opt in to one login recovery; the collection
+// browser releases the profile before that callback opens a login window, then the same search resumes.
 // One source object lives for one collection run: the budget (90 s, profile once and at most 3 posts per person) covers the post.
 
 import * as fs from 'node:fs';
@@ -12,6 +12,7 @@ import { INSTAGRAM_SOURCE, instagramPostUrl, pruneOldInstagramPhotos, saveInstag
 import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
 import type { InstagramPhotoBrowser } from '../../../social/instagram/instagramPageReader.js';
 import type { InstagramSessionRecord } from '../../../social/instagram/instagramSessionStore.js';
+import { normalizeSourcePublishedAt } from '../sourceRecency.js';
 import {
   instagramCredit, parseInstagramPostLinks, pickInstagramAccount, pickInstagramPost, type InstagramAccount, type InstagramPostLink,
 } from '../../../social/instagram/instagramPick.js';
@@ -39,11 +40,20 @@ export interface InstagramSourceOptions {
   signal?: AbortSignal;
   /** One short line for the owner's progress log. */
   notify?: (message: string) => void;
+  onInstagramLoginRequired?: () => Promise<boolean>;
   maxMs?: number;
   deps?: Partial<InstagramSourceDeps>;
 }
 
 interface PersonFeed { name: string; account: InstagramAccount; posts: InstagramPostLink[]; fetched: number }
+
+export interface InstagramSourceSession { get(options: InstagramSourceOptions): IssueSourceAdapter }
+
+/** One direct collection, including repairs, shares its post and active-time limits. Searches close their own browser. */
+export function createInstagramSourceSession(): InstagramSourceSession {
+  let source: IssueSourceAdapter | undefined;
+  return { get: options => source ??= createInstagramSource(options) };
+}
 
 function defaultDeps(): InstagramSourceDeps {
   return {
@@ -70,10 +80,13 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
   const used = new Set<string>();
   let feeds: PersonFeed[] | null = null;
   let stopped = persons.length === 0;
-  let startedAt: number | null = null;
+  let spentMs = 0;
+  let activeSince: number | null = null;
+  let loginAttempted = false;
+  let recoveredLogin = false;
 
   const say = (line: string): void => { deps.log(`${LOG} ${line}`); try { options.notify?.(line); } catch { /* display only */ } };
-  const timeLeft = (): boolean => startedAt === null || deps.now() - startedAt < maxMs;
+  const timeLeft = (): boolean => spentMs + (activeSince === null ? 0 : Math.max(0, deps.now() - activeSince)) < maxMs;
   const usable = (): boolean => !stopped && options.signal?.aborted !== true && timeLeft();
 
   async function skipForLogin(state: InstagramSessionRecord['state'], record = true): Promise<void> {
@@ -82,10 +95,25 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     say(INSTAGRAM_SKIP_LINE);
   }
 
+  async function recoverLogin(state: 'login-required' | 'challenge'): Promise<boolean> {
+    await deps.writeRecord({ state, checkedAt: deps.now() }).catch(() => undefined);
+    if (!options.onInstagramLoginRequired || loginAttempted || options.signal?.aborted) {
+      await skipForLogin(state, false);
+      return false;
+    }
+    loginAttempted = true;
+    say('📷 인스타그램 로그인이 필요합니다 — 열린 로그인 창에서 연결하면 사진 수집을 이어갑니다.');
+    const connected = await options.onInstagramLoginRequired().catch(() => false);
+    if (!connected || options.signal?.aborted) { await skipForLogin(state, false); return false; }
+    recoveredLogin = true;
+    say('📷 인스타그램 로그인 완료 — 원본 사진 수집을 이어갑니다.');
+    return true;
+  }
+
   /** First call: is the saved session usable, and which accounts and posts belong to the article's people. */
-  async function prepare(browser: InstagramPhotoBrowser): Promise<void> {
+  async function prepare(browser: InstagramPhotoBrowser): Promise<'login-required' | 'challenge' | undefined> {
     const state = await browser.checkSession();
-    if (state === 'login-required' || state === 'challenge') return skipForLogin(state);
+    if (state === 'login-required' || state === 'challenge') return state;
     if (state !== 'connected') { stopped = true; deps.log(`${LOG} 로그인 상태를 판단하지 못해 이번 글은 건너뜀`); return; }
     const life = await browser.cookieLife();
     await deps.writeRecord({ state, checkedAt: deps.now(), ...(life.expiresAt ? { expiresAt: life.expiresAt } : {}) }).catch(() => undefined);
@@ -100,21 +128,25 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     if (feeds.length === 0) { stopped = true; say('📷 인스타그램: 본인 인증 계정을 찾지 못해 건너뜁니다'); }
   }
 
-  async function takeOne(browser: InstagramPhotoBrowser, query: string): Promise<IssueCandidateImage | null> {
+  async function takeOne(browser: InstagramPhotoBrowser, query: string, attemptedPeople: Set<string>): Promise<IssueCandidateImage | null> {
     for (const feed of feeds || []) {
-      while (feed.fetched < POSTS_PER_PERSON && usable()) {
+      // A broken hero candidate cannot consume this person's entire allowance before later required sections.
+      if (!attemptedPeople.has(feed.account.handle) && feed.fetched < POSTS_PER_PERSON && usable()) {
+        attemptedPeople.add(feed.account.handle);
         const post = pickInstagramPost(feed.posts, query, used, deps.now());
-        if (!post) break;
+        if (!post) continue;
         used.add(post.code);
         feed.fetched += 1;
         const photo = await browser.fetchPostPhoto(feed.account.handle, post.code).catch(() => null);
         if (!photo) continue;
         const url = await deps.save(photo.buffer, post.code);
+        const sourcePublishedAt = normalizeSourcePublishedAt(post.postedAt, deps.now());
         return {
           url, sourceName: INSTAGRAM_SOURCE, query, width: photo.width, height: photo.height,
           caption: `${feed.name} 인스타그램 · ${post.alt}`.slice(0, 300),
           pageUrl: instagramPostUrl(feed.account.handle, post.code),
           credit: instagramCredit(feed.account, feed.name),
+          ...(sourcePublishedAt ? { sourcePublishedAt, publicationDateSource: 'instagram-post' as const } : {}),
         };
       }
     }
@@ -123,12 +155,12 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
 
   async function search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
     if (maxImages <= 0 || !usable()) return [];
-    if (feeds === null) {
+    if (feeds === null && !recoveredLogin) {
       const record = await deps.readRecord().catch(() => null);
-      // Known not to work: no browser is started for it. The "로그인 연결" section changes the record after a login.
-      if (!deps.profileExists() || record?.state === 'login-required' || record?.state === 'challenge') {
-        await skipForLogin(record?.state === 'challenge' ? 'challenge' : 'login-required', !record || record.state !== 'login-required');
-        return [];
+      // Background work trusts the stored state. A direct request checks an existing profile before prompting again.
+      const storedLoginNeeded = record?.state === 'login-required' || record?.state === 'challenge';
+      if (!deps.profileExists() || (storedLoginNeeded && !options.onInstagramLoginRequired)) {
+        if (!(await recoverLogin(record?.state === 'challenge' ? 'challenge' : 'login-required'))) return [];
       }
     }
     let browser: InstagramPhotoBrowser;
@@ -139,24 +171,34 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
       deps.log(`${LOG} 인스타그램 창을 열지 못해 건너뜀: ${(error as Error).message}`);
       return [];
     }
-    startedAt ??= deps.now();
+    activeSince = deps.now();
     const found: IssueCandidateImage[] = [];
+    const attemptedPeople = new Set<string>();
+    let loginRequired: 'login-required' | 'challenge' | undefined;
+    let closed = false;
     try {
       if (feeds === null) {
         if (!options.deps?.save) await pruneOldInstagramPhotos().catch(() => 0);
-        await prepare(browser);
+        loginRequired = await prepare(browser);
       }
-      while (found.length < maxImages && usable()) {
-        const candidate = await takeOne(browser, String(query || '').trim());
+      while (!loginRequired && found.length < maxImages && usable()) {
+        const candidate = await takeOne(browser, String(query || '').trim(), attemptedPeople);
         if (!candidate) break;
         found.push(candidate);
       }
     } catch (error) {
       deps.log(`${LOG} 실패 "${query}": ${(error as Error).message}`);
     } finally {
-      await browser.close().catch(() => undefined);
+      closed = await browser.close().then(() => true, () => false);
+      spentMs += Math.max(0, deps.now() - activeSince);
+      activeSince = null;
     }
     if (options.signal?.aborted) return [];
+    if (loginRequired) {
+      if (closed && await recoverLogin(loginRequired)) return search(query, maxImages);
+      if (!closed) await skipForLogin(loginRequired);
+      return [];
+    }
     if (found.length > 0) say(`📷 인스타그램 사진 "${query}": ${found.length}장`);
     return found;
   }

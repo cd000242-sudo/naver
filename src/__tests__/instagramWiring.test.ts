@@ -66,10 +66,10 @@ describe('order and acceptance', () => {
 });
 
 describe('source line', () => {
-  it('puts the own-account photo before news in a daily slot and writes its line as the caption', async () => {
+  it('preserves the reviewed own-account photo and its caption even when the pool lists news first', async () => {
     const news = { url: 'https://imgnews.naver.net/a.jpg', pageUrl: 'https://www.yna.co.kr/view/1', sourceName: 'naver', query: 'q' };
     const deps = {
-      collect: vi.fn(async () => ({ images: { 결혼식: [news.url] }, candidates: { 결혼식: [news, insta(photoUrl)] } })),
+      collect: vi.fn(async () => ({ images: { 결혼식: [photoUrl] }, candidates: { 결혼식: [news, insta(photoUrl)] } })),
       fetch: vi.fn(async (c: { url: string }) => ({ buffer: Buffer.from(c.url), dhash: 0n })),
       save: vi.fn(async () => 'C:/collected/1.jpg'),
     };

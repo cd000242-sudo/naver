@@ -20,7 +20,7 @@ import {
 } from './security/secretValueUtils.js';
 import { dropRemovedConfigKeysOnce } from './security/removedConfigKeys.js';
 import { withFirstRunEngineDefaults } from './configFirstRunDefaults.js';
-import { BODY_STYLE_ENV_KEY, bodyStyleEnvValue } from './automation/articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, BODY_EMPHASIS_ENV_KEY, bodyStyleEnvValue, bodyEmphasisEnvValue } from './automation/articleBodyStyle.js';
 import {
   normalizeGeminiPrepaidTextModelId,
 } from './runtime/geminiTextModelNormalization.js';
@@ -221,6 +221,8 @@ export interface AppConfig {
    * applyConfigToEnv hands the value to the automation as BLN_BODY_STYLE.
    */
   bodyStyle?: 'recommended' | 'classic' | 'modern';
+  /** Important sentences (default) stay bold/highlighted independently of daily recommended formatting. */
+  bodyEmphasis?: 'important' | 'profile' | 'none';
 
   /**
    * [2026-09-22 Critique Loop] 초안 → 비평 → 부분 수정 → 검증 → 최종 판정 루프. **기본 OFF**.
@@ -534,7 +536,7 @@ export async function loadConfig(): Promise<AppConfig> {
           'userDisplayName', 'userEmail',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle', 'bodyEmphasis',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
           'customImageSavePath',
           'openaiImageModel', 'openaiImageQuality', 'usdToKrwRate',
@@ -1130,7 +1132,7 @@ async function _saveConfigImpl(update: AppConfig): Promise<AppConfig> {
           'naverAdApiKey', 'naverAdSecretKey', 'naverAdCustomerId',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle', 'bodyEmphasis',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
         ];
         let changed = false;
@@ -1219,6 +1221,7 @@ export function applyConfigToEnv(config: AppConfig): void {
 
   // [2026-11-29] Article body format — always written so switching back to the default takes effect.
   process.env[BODY_STYLE_ENV_KEY] = bodyStyleEnvValue(config);
+  process.env[BODY_EMPHASIS_ENV_KEY] = bodyEmphasisEnvValue(config);
 
   // ✅ [2026-03-23 FIX] delete 패턴 제거 — GEMINI_API_KEY와 동일한 안전 패턴
   // 빈 값이어도 기존 process.env 값을 보존 (다른 경로에서 설정된 값 유지)

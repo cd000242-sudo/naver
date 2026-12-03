@@ -67,13 +67,128 @@ function install(manager: ReturnType<typeof fakeImageManager>) {
   };
 }
 
-async function run() {
+async function run(opts?: { onlyEmptyHeadings?: boolean }) {
   const { runIssueEndgameCollect } = await import('../renderer/modules/issueCollectMode.js');
-  return runIssueEndgameCollect('대학로 백골 28구', (message) => { logs.push(message); });
+  return runIssueEndgameCollect('대학로 백골 28구', (message) => { logs.push(message); }, opts);
 }
 const summaryOf = () => logs.find((line) => line.includes('수집 완료')) ?? '';
 
 describe('이슈 수집 — 칸에 이미 이미지가 있을 때의 배치', () => {
+  it('빈 소제목만 수집할 때 제목이 일치하지 않는 본문을 앞 순서에서 빌리지 않는다', async () => {
+    const manager = fakeImageManager({ '첫 번째': [{ filePath: 'existing.png' }] }); install(manager);
+    g.getCurrentImageHeadings = () => ['첫 번째', '수정된 제목', '📝 세 번째', '겹친 제목'].map(title => ({ title }));
+    g.window.currentStructuredContent.headings = [
+      { title: '첫 번째', content: '절대 가져오면 안 되는 첫 본문' },
+      { title: '원래 두 번째', content: '다른 두 번째 본문' },
+      { title: '세 번째', content: '올바른 세 번째 본문' },
+      { title: '겹친 제목!', content: '중복 1' }, { title: '겹친 제목', content: '중복 2' },
+    ];
+    const collect = vi.fn(async (_payload: any) => ({ success: true, images: {}, candidates: {} }));
+    g.window.api.collectIssueImages = collect;
+    await run({ onlyEmptyHeadings: true });
+    expect(collect.mock.calls[0][0].headings).toEqual([
+      { title: '수정된 제목', body: undefined }, { title: '📝 세 번째', body: '올바른 세 번째 본문' },
+      { title: '겹친 제목', body: undefined },
+    ]);
+  });
+
+  it('선택 사진이 후보 목록에 없어도 직접 저장하고 출처를 보존한다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: '선택 칸' }];
+    g.window.api.collectIssueImages = async () => ({ success: true, images: { '선택 칸': [photo('picked-only')] }, candidates: {},
+      sources: { [photo('picked-only')]: { caption: '사진 제공: 작가', sourceUrl: 'https://publisher.test/story' } } });
+    const download = vi.fn(g.window.api.downloadAndSaveImage); g.window.api.downloadAndSaveImage = download;
+    expect(await run()).toBe(1);
+    expect(download).toHaveBeenCalledWith(photo('picked-only'), '선택 칸', expect.any(String), expect.any(String));
+    expect(manager.getImages('선택 칸')[0]).toMatchObject({ filePath: 'C:/saved/picked-only.jpg', caption: '사진 제공: 작가' });
+  });
+
+  it('다운로드가 전부 실패하면 기존 사진과 출처를 유지하고 성공 완료로 표시하지 않는다', async () => {
+    const old = { heading: HEADINGS[0], filePath: 'old.jpg', caption: '기존 출처', captionTouched: true };
+    const manager = fakeImageManager({ [HEADINGS[0]]: [old] }); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: HEADINGS[0] }];
+    g.window.api.downloadAndSaveImage = async () => ({ success: true, filePath: '   ' });
+    const complete = vi.fn(); g.window.aiProgressModal = { complete };
+    expect(await run()).toBe(0);
+    expect(manager.getImages(HEADINGS[0])).toEqual([old]);
+    expect(manager.replaceImages).not.toHaveBeenCalled();
+    expect(logs.join('\n')).toContain('저장 실패');
+    expect(complete).toHaveBeenCalledWith(false, expect.objectContaining({ failureTitle: expect.any(String) }));
+    expect(logs.join('\n')).not.toContain('✅ 이슈 끝판왕 수집 완료');
+  });
+
+  it('실패분만 같은 소제목 검수 후보로 대체하고 다른 소제목의 선택 사진을 빌리지 않는다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: 'A' }, { title: 'B' }];
+    g.window.api.collectIssueImages = async () => ({ success: true,
+      images: { A: [photo('good'), photo('broken')], B: [photo('other')] },
+      candidates: { A: [{ url: photo('good') }, { url: photo('broken') }, { url: photo('other') },
+        { url: photo('replacement'), pageUrl: 'https://publisher.test/story', credit: '사진: 방송국' }], B: [{ url: photo('other') }] },
+    });
+    const download = g.window.api.downloadAndSaveImage;
+    g.window.api.downloadAndSaveImage = async (url: string) => url === photo('broken') ? Promise.reject(new Error('offline')) : download(url);
+    expect(await run()).toBe(2);
+    expect(manager.getImages('A').map(image => image.url)).toEqual([photo('good'), photo('replacement')]);
+    expect(manager.getImages('A')[1]).toMatchObject({ caption: '사진: 방송국', sourceUrl: 'https://publisher.test/story' });
+    expect(manager.getImages('B').map(image => image.url)).toEqual([photo('other')]);
+    expect(logs.join('\n')).toContain('대체');
+  });
+
+  it('대체가 없으면 저장 성공한 사진만 배치하고 실패 장수를 알린다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: HEADINGS[4] }];
+    const download = g.window.api.downloadAndSaveImage;
+    g.window.api.downloadAndSaveImage = async (url: string) => url === photo('rumor2') ? { success: false } : download(url);
+    expect(await run()).toBe(1);
+    expect(manager.getImages(HEADINGS[4]).map(image => image.url)).toEqual([photo('rumor')]);
+    expect(logs.join('\n')).toContain('저장 실패');
+  });
+
+  it('파일 저장이 성공해도 필수 자료 미확보 칸은 완료 요약과 모달에 따로 표시한다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    const collect = g.window.api.collectIssueImages;
+    g.window.api.collectIssueImages = async () => ({ ...(await collect()),
+      coverage: { requiredCount: 2, satisfiedCount: 1, missing: [{ heading: HEADINGS[0], roles: ['official-document'] }] },
+    });
+    const complete = vi.fn(); g.window.aiProgressModal = { complete };
+    expect(await run()).toBe(4);
+    expect(summaryOf()).toContain('필수 자료 1칸 미확보');
+    expect(complete).toHaveBeenCalledWith(true, expect.objectContaining({
+      successTitle: '수집 완료 · 자료 일부 미확보', successLog: expect.stringContaining('필수 자료 1칸 미확보'),
+    }));
+    expect(logs.join('\n')).not.toContain('저장 실패');
+  });
+
+  it('원문 자료 저장 실패 후 인물사진으로 대체되면 실제 검수 역할로 필수 자료 미확보를 다시 계산한다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: '원문 자료' }];
+    g.window.api.collectIssueImages = async () => ({ success: true, images: { '원문 자료': [photo('document')] },
+      candidates: { '원문 자료': [
+        { url: photo('document'), verifiedRoles: ['primary-material'], evidenceLevel: 'direct' },
+        { url: photo('portrait'), verifiedRoles: ['portrait'], evidenceLevel: 'portrait', requiredRoles: ['primary-material'] },
+      ] }, coverage: { requiredCount: 1, satisfiedCount: 1, requirements: [{ heading: '원문 자료', roles: ['primary-material'] }], missing: [] },
+    });
+    const download = g.window.api.downloadAndSaveImage;
+    g.window.api.downloadAndSaveImage = async (url: string) => url === photo('document') ? { success: false } : download(url);
+    await run();
+    expect(manager.getImages('원문 자료')[0]).toMatchObject({ verifiedRoles: ['portrait'], evidenceLevel: 'portrait' });
+    expect(manager.getImages('원문 자료')[0]).not.toHaveProperty('requiredRoles');
+    expect(summaryOf()).toContain('필수 자료 1칸 미확보');
+  });
+
+  it('저장 실패로 기존 직접 검수 자료를 유지했다면 실제 남은 사진으로 요구 충족을 판단한다', async () => {
+    const old = { heading: '원문 자료', filePath: 'old.jpg', verifiedRoles: ['primary-material'], evidenceLevel: 'direct' };
+    const manager = fakeImageManager({ '원문 자료': [old] }); install(manager);
+    g.getCurrentImageHeadings = () => [{ title: '원문 자료' }];
+    g.window.api.collectIssueImages = async () => ({ success: true, images: { '원문 자료': [photo('broken')] }, candidates: {},
+      coverage: { requiredCount: 1, satisfiedCount: 0, requirements: [{ heading: '원문 자료', roles: ['primary-material'] }], missing: [{ heading: '원문 자료', roles: ['primary-material'] }] },
+    });
+    g.window.api.downloadAndSaveImage = async () => ({ success: false });
+    await run();
+    expect(manager.getImages('원문 자료')).toEqual([old]);
+    expect(summaryOf()).not.toContain('필수 자료');
+    expect(logs.join('\n')).toContain('저장 실패');
+  });
   it('사장님 사례: 여섯 칸 모두 그림이 있었다 → 사진을 찾은 네 칸은 새 사진으로 바뀌고, 못 찾은 두 칸은 그대로', async () => {
     // "프롬프트대로 이미지 생성하기" stores no engine name on the picture, so the origin cannot be read from it.
     const drawn = (heading: string) => ({ filePath: `C:/ai/${heading}.png`, heading });
@@ -123,9 +238,39 @@ describe('이슈 수집 — 칸에 이미 이미지가 있을 때의 배치', ()
     expect(manager.addImage).toHaveBeenCalledTimes(5);
     expect(manager.replaceImages).not.toHaveBeenCalled();
     expect(manager.getImages(HEADINGS[4])).toHaveLength(2);
-    expect(shown).toHaveLength(4); // one tile per filled slot, as before
+    expect(shown).toHaveLength(5);
+    expect(shown).toEqual(manager.getAllImages());
+    expect(shown.filter((image) => image.heading === HEADINGS[4]).map((image) => image.url))
+      .toEqual([photo('rumor'), photo('rumor2')]);
+    expect(g.window.generatedImages).toEqual(shown);
+    expect(g.window.imageManagementGeneratedImages).toEqual(shown);
     expect(summaryOf()).toContain('4칸 배치');
     expect(summaryOf()).not.toContain('바꿈');
+  });
+
+  it('새 칸만 채워도 미수집 칸의 기존 사진을 표시하고 저장만 한 후보는 표시하지 않는다', async () => {
+    const retained = { heading: HEADINGS[2], filePath: 'C:/mine/existing.jpg', caption: '기존 출처' };
+    const manager = fakeImageManager({ [HEADINGS[2]]: [retained] });
+    install(manager);
+    const collect = g.window.api.collectIssueImages;
+    g.window.api.collectIssueImages = async () => {
+      const result = await collect();
+      return {
+        ...result,
+        candidates: {
+          ...result.candidates,
+          [HEADINGS[4]]: [...result.candidates[HEADINGS[4]], { url: photo('reserve-only') }],
+        },
+      };
+    };
+
+    await run();
+
+    expect(manager.replaceImages).not.toHaveBeenCalled();
+    expect(shown).toEqual(manager.getAllImages());
+    expect(shown).toContainEqual(retained);
+    expect(shown.some((image) => image.url === photo('reserve-only'))).toBe(false);
+    expect(shown).toHaveLength(6);
   });
 
   it('섞인 경우: 이미지가 있던 칸은 바꾸고, 빈 칸은 채운다', async () => {

@@ -43,7 +43,7 @@ export interface InstagramSessionReply {
   message: string;
   checkedAt?: number;
   expiresAt?: number;
-  code?: 'BUSY' | 'LOGIN_WINDOW_CLOSED' | 'LOGIN_TIMEOUT';
+  code?: 'BUSY' | 'LOGIN_WINDOW_CLOSED' | 'LOGIN_TIMEOUT' | 'LOGIN_CANCELLED';
 }
 
 export const INSTAGRAM_LOGIN_POLL_MS = 3_000;
@@ -145,21 +145,28 @@ export function checkInstagramSession(overrides: Partial<InstagramSessionDeps> =
 }
 
 /** Visible login window; the person logs in. Closed as soon as the login shows, or after 10 minutes. */
-export function openInstagramLoginWindow(overrides: Partial<InstagramSessionDeps> & { maxWaitMs?: number } = {}): Promise<InstagramSessionReply> {
+export function openInstagramLoginWindow(overrides: Partial<InstagramSessionDeps> & { maxWaitMs?: number; signal?: AbortSignal } = {}): Promise<InstagramSessionReply> {
   const deps = withDeps(overrides);
+  const cancelled: InstagramSessionReply = { state: 'login-required', code: 'LOGIN_CANCELLED', message: '인스타그램 로그인 요청을 취소했습니다.' };
+  if (overrides.signal?.aborted) return Promise.resolve(cancelled);
   const maxRounds = Math.max(1, Math.ceil((overrides.maxWaitMs ?? INSTAGRAM_LOGIN_MAX_WAIT_MS) / INSTAGRAM_LOGIN_POLL_MS));
   return withProfile('login', BUSY_REPLY, async () => {
     const context = await deps.launch(true);
+    const cancel = (): void => { void closeInstagramContext(context).catch(() => undefined); };
+    overrides.signal?.addEventListener('abort', cancel, { once: true });
     let closedByPerson = false;
     try {
+      if (overrides.signal?.aborted) return cancelled;
       context.on('close', () => { closedByPerson = true; });
       await (await firstPage(context)).goto(INSTAGRAM_LOGIN_URL, { waitUntil: 'domcontentloaded', timeout: 30_000 }).catch(() => undefined);
       for (let round = 0; round < maxRounds; round += 1) {
         if (round > 0) await deps.sleep(INSTAGRAM_LOGIN_POLL_MS);
+        if (overrides.signal?.aborted) return cancelled;
         if (closedByPerson || context.pages().length === 0) { closedByPerson = true; break; }
         const page = context.pages()[context.pages().length - 1];
         const cookie = await readCookieLife(context);
         if (decideInstagramLoginWindow(await readInstagramState(page), cookie) !== 'connected') continue;
+        if (overrides.signal?.aborted) return cancelled;
         const record: InstagramSessionRecord = { state: 'connected', checkedAt: deps.now(), ...(cookie.expiresAt ? { expiresAt: cookie.expiresAt } : {}) };
         await deps.writeRecord(record);
         return { ...record, message: '인스타그램 로그인을 확인했습니다. 창을 닫았습니다.' };
@@ -168,6 +175,7 @@ export function openInstagramLoginWindow(overrides: Partial<InstagramSessionDeps
         ? { state: 'login-required', code: 'LOGIN_WINDOW_CLOSED', message: '로그인 창이 닫혔지만 로그인이 확인되지 않았습니다. 다시 눌러 주세요.' }
         : { state: 'login-required', code: 'LOGIN_TIMEOUT', message: '로그인 시간(10분)이 지났습니다. 다시 눌러 주세요.' };
     } finally {
+      overrides.signal?.removeEventListener('abort', cancel);
       await closeInstagramContext(context);
     }
   });

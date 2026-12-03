@@ -128,13 +128,13 @@ describe('funnel: free watermark check and caption pre-filter', () => {
     expect(strict.clean).toHaveLength(0);
   });
 
-  it('runs the watermark check before the Vision gate, so marked images are never sent', async () => {
+  it('defers suspected pixel marks to the Vision gate when a route is available', async () => {
     const marked = await applyVariant(bases[2].buffer, WATERMARK_VARIANTS[3]);
     mocks.fetchCandidate.mockImplementation(async (c: ReturnType<typeof cand>) => item(c, marked, 0n));
     const pool = [cand('https://img.example.com/m.jpg', '김연아 은퇴')];
     await funnel.refineHeadingCandidates(pool as never, options({ visionRoute: { label: 'test', free: true } }) as never);
     expect(mocks.runVisionGate).toHaveBeenCalledTimes(1);
-    expect(mocks.runVisionGate.mock.calls[0][0]).toEqual([]);
+    expect(mocks.runVisionGate.mock.calls[0][0]).toEqual([item(pool[0], marked, 0n)]);
   });
 });
 

@@ -71,6 +71,23 @@ describe('sceneEvidenceTokens', () => {
 });
 
 describe('strict gate: subject AND scene evidence', () => {
+  it('program and fandom query overlap cannot replace a concrete heading scene', () => {
+    const context = { subject: '가인', heading: '병원 치료와 회복', programName: '아는 형님', sceneTerms: ['가인 아는 형님', '가인 콘서트 직찍'] };
+    expect(judgeCaptionRelevance({ caption: '가인 아는 형님 콘서트 출연', url: img }, context).relevant).toBe(false);
+    expect(judgeCaptionRelevance({ caption: '가인 병원 치료 후 회복', url: img }, context).relevant).toBe(true);
+  });
+
+  it('uses paragraph evidence for a vague hook, not the common program title', () => {
+    const context = { subject: '가인', heading: '놀라운 근황', headingBody: '가인은 병원에서 치료를 받고 회복했습니다.', programName: '아는 형님', sceneTerms: ['가인 아는 형님'] };
+    expect(judgeCaptionRelevance({ caption: '가인 아는 형님 무대', url: img }, context).relevant).toBe(false);
+    expect(judgeCaptionRelevance({ caption: '가인 병원 치료', url: img }, context).relevant).toBe(true);
+  });
+
+  it('does not turn general profile context into an arbitrary scene requirement', () => {
+    const context = { subject: '가인', heading: '인물 소개', headingBody: '가인은 가수입니다. 최근 근황을 소개합니다.', programName: '아는 형님' };
+    expect(judgeCaptionRelevance({ caption: '가인 프로필 사진', url: img }, context).relevant).toBe(true);
+  });
+
   it('subject-only caption no longer passes when the heading has usable tokens', () => {
     const v = judgeCaptionRelevance({ caption: '김연아 근황 사진 공개', url: img }, ctx('피겨 소녀가 어느덧 20년이 흘렀다'));
     expect(v.relevant).toBe(false);

@@ -7,6 +7,16 @@ describe('copy-static runtime inline contract', () => {
   const copyStaticSource = readFileSync(join(process.cwd(), 'scripts', 'copy-static.mjs'), 'utf8');
   const rendererSource = readFileSync(join(process.cwd(), 'src', 'renderer', 'renderer.ts'), 'utf8');
 
+  it('preserves zero-valued call arguments beside imported constants', () => {
+    const source = 'const caption = text.slice(0, imageHelpers_js_1.IMAGE_CAPTION_MAX_LENGTH);';
+    expect(sanitizeRendererRuntimeDependency(source)).toBe('const caption = text.slice(0, IMAGE_CAPTION_MAX_LENGTH);');
+    // Exercise the exact generic rewrite used by the assembled renderer too.
+    const rewriteLine = copyStaticSource.split('\n').find(line => line.includes("sanitized = sanitized.replace(/\\(0,\\s*(\\w+)_js_"))!;
+    const rewrite = new Function('sanitized', `${rewriteLine}; return sanitized;`);
+    expect(rewrite(source)).toContain('slice(0, imageHelpers_js_1.IMAGE_CAPTION_MAX_LENGTH)');
+    expect(rewrite('(0, imageHelpers_js_1.getStableImageKey)(image)')).toBe('getStableImageKey(image)');
+  });
+
   it('inlines runtime modules imported by the browser renderer entrypoint', () => {
     expect(rendererSource).toContain("from '../runtime/imageProviderMigration.js'");
     expect(copyStaticSource).toContain('runtimeModules');

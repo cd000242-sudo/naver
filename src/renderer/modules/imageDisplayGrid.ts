@@ -758,13 +758,24 @@ function showHeadingSelectionModal(image: any, imageIndex: number, headings: any
 }
 
 // ✅ 선택한 소제목에 이미지 적용
-async function applyImageToHeading(image: any, headingTitle: string, headingIndex: number): Promise<void> {
+function copyImageSourceMetadata(image: any): Record<string, string | boolean> {
+  // Carry credit/provenance, not old placement flags or arbitrary image properties.
+  const strings = ['caption', 'sourceUrl', 'originalUrl', 'source', 'requestedProvider', 'actualProvider', 'fallbackReason', 'imageFallbackPolicy'];
+  const booleans = ['captionTouched', 'isCollected', 'isCollectedImage', 'aiGenerated', 'fallbackUsed'];
+  return Object.fromEntries([
+    ...strings.filter(key => typeof image?.[key] === 'string').map(key => [key, image[key]]),
+    ...booleans.filter(key => typeof image?.[key] === 'boolean').map(key => [key, image[key]]),
+  ]);
+}
+
+export async function applyImageToHeading(image: any, headingTitle: string, headingIndex: number): Promise<void> {
   try {
     const imageUrl = image.url || image.filePath || '';
 
     appendLog(`✅ "${headingTitle}" 소제목에 이미지가 적용되었습니다.`);
 
     const candidate = {
+      ...copyImageSourceMetadata(image),
       heading: headingTitle,
       filePath: image.filePath || imageUrl,
       previewDataUrl: image.previewDataUrl || imageUrl,

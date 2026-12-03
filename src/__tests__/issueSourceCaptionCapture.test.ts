@@ -37,8 +37,8 @@ describe('소스 어댑터가 캡션을 버리지 않는다', () => {
   it('뉴스 og — 기사 제목과 기사 주소를 담는다', () => {
     const s = src('newsOgImageSource.ts');
     expect(s).toMatch(/function extractOgTitle/);
-    expect(s).toMatch(/caption: found\.title/);
-    expect(s).toMatch(/pageUrl: articleUrl/);
+    // Runtime title/caption/credit/page retention is covered by the recency and article-diversity tests.
+    expect(s).toMatch(/pageUrl: article\.url/);
   });
 
   it('후보 타입이 캡션·출처 페이지를 갖는다', () => {

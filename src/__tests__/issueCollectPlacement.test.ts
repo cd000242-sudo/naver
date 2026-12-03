@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLine } from '../renderer/modules/issueCollectPlacement.js';
+import { issueCollectMissingRequired, issueCollectReplacedLine, issueCollectSaveSlotImages, issueCollectSlotAction, issueCollectSummaryLine } from '../renderer/modules/issueCollectPlacement.js';
 
 /**
  * v2.11.421 — owner 2026-12-02 "왜 하나도 배치가 안 됐지": the collector found clean photos for four slots, every one
@@ -10,6 +10,18 @@ import { issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLi
  * a slot for which photos were found takes them whatever it held; a slot with no clean photo keeps what it has.
  */
 describe('칸에 이미 이미지가 있을 때', () => {
+  it('잘못된 검수 역할과 출처 객체에 섞인 역할은 증거로 승격하지 않는다', async () => {
+    const url = 'https://photo.test/a.jpg';
+    const result = await issueCollectSaveSlotImages({ selectedUrls: [url],
+      candidates: [{ url, verifiedRoles: ['unknown-role'], evidenceLevel: 'direct', requiredRoles: ['primary-material'] }],
+      sources: { [url]: { caption: '사진 출처', verifiedRoles: ['primary-material'] } } as any,
+      download: async () => ({ success: true, filePath: 'C:/photo.jpg', previewDataUrl: {} }), reserveCap: 15,
+    });
+    expect(result.images[0]).not.toHaveProperty('verifiedRoles');
+    expect(result.images[0]).not.toHaveProperty('requiredRoles');
+    expect(result.images[0]).not.toHaveProperty('previewDataUrl');
+    expect(issueCollectMissingRequired({ requirements: [{ heading: '원문', roles: ['primary-material'] }] }, () => result.images)).toBe(1);
+  });
   it('비어 있으면 넣는다', () => {
     expect(issueCollectSlotAction([])).toBe('place');
     expect(issueCollectSlotAction(undefined)).toBe('place');
@@ -57,9 +69,8 @@ describe('배선(소스)', () => {
     expect(mode).not.toContain('keep-existing');
   });
 
-  it('바꾼 칸이 있으면 화면은 전체 이미지 목록으로 다시 그린다(다른 칸의 이미지를 지우지 않게)', () => {
-    expect(mode).toMatch(/replacedCount > 0[\s\S]{0,160}getAllImages/u);
-  });
+  // Preview/publish consistency is covered by the execution tests in issueCollectPlacementFlow.test.ts,
+  // including initial collection, replacements, retained slots, and disk-only candidates.
 
   it('새 모듈은 수집 모드보다 먼저 묶음에 들어간다', () => {
     const at = copy.indexOf("'issueCollectPlacement.js'");

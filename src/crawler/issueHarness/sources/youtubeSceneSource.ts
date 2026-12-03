@@ -82,23 +82,75 @@ function defaultDeps(options: SceneSourceOptions): SceneSourceDeps {
 
 interface Tally { tried: number; kept: number; ad: number; blank: number; duplicate: number; failed: number; picked: number }
 
-export function createYoutubeSceneSource(options: SceneSourceOptions = {}): IssueSourceAdapter {
+interface YoutubeSceneSource extends IssueSourceAdapter { updateContext(options: SceneSourceOptions): void }
+export interface YoutubeSceneSourceSession {
+  get(options: SceneSourceOptions): IssueSourceAdapter;
+  dispose(): Promise<void>;
+}
+
+/** Owned by the whole collection, including every repair pass. Harness calls only borrow it. */
+export function createYoutubeSceneSourceSession(): YoutubeSceneSourceSession {
+  let source: YoutubeSceneSource | undefined;
+  let disposed = false;
+  return {
+    get(options) {
+      if (disposed) throw new Error('YouTube scene collection session is closed.');
+      if (source) source.updateContext(options); else source = createYoutubeSceneSource(options);
+      return source;
+    },
+    async dispose() { if (!disposed) { disposed = true; await source?.dispose?.(); } },
+  };
+}
+
+export function createYoutubeSceneSource(options: SceneSourceOptions = {}): YoutubeSceneSource {
   const deps: SceneSourceDeps = { ...defaultDeps(options), ...(options.deps || {}) };
-  const maxShots = options.maxShots ?? DEFAULT_MAX_SHOTS;
-  const maxMs = options.maxMs ?? DEFAULT_MAX_MS;
-  const headings = options.headings ?? [];
-  const canPick = headings.length > 0 && options.visionRoute?.free === true;
+  const maxShots = Math.max(0, Math.min(options.maxShots ?? DEFAULT_MAX_SHOTS, DEFAULT_MAX_SHOTS));
+  const maxMs = Math.max(0, Math.min(options.maxMs ?? DEFAULT_MAX_MS, DEFAULT_MAX_MS));
+  let headings: SceneHeading[] = [];
+  const headingsByQuery = new Map<string, Set<number>>();
+  const queryResults = new Map<string, Promise<YoutubeSearchVideo[]>>();
+  const queryKey = (query: string) => String(query || '').trim().replace(/\s+/g, ' ');
+  const searchedQueries = new Set<string>();
+  const controller = new AbortController();
+  const signalCleanup = new Map<AbortSignal, () => void>();
+  let disposed = false;
+  let searchQueue = Promise.resolve();
   const planner = createShotPlanner();
   const picks = new Map<string, Promise<number[][] | null>>();
   const keptHashes: bigint[] = [];
   let shotsTaken = 0;
-  let startedAt: number | null = null;
+  let activeMs = 0;
+  let activeStartedAt: number | null = null;
   let pruned = false;
   let programClips: YoutubeSearchVideo[] | null = null;
   let browser: SceneBrowser | null = null;
 
-  const aborted = (): boolean => options.signal?.aborted === true;
-  const budgetLeft = (): boolean => shotsTaken < maxShots && (startedAt === null || deps.now() - startedAt < maxMs);
+  const aborted = (): boolean => disposed || controller.signal.aborted;
+  const budgetLeft = (): boolean => shotsTaken < maxShots
+    && activeMs + (activeStartedAt === null ? 0 : Math.max(0, deps.now() - activeStartedAt)) < maxMs;
+
+  function updateContext(next: SceneSourceOptions): void {
+    if (next.signal && !signalCleanup.has(next.signal)) {
+      const signal = next.signal; const cancel = () => controller.abort();
+      signal.addEventListener('abort', cancel, { once: true });
+      signalCleanup.set(signal, () => signal.removeEventListener('abort', cancel));
+      if (signal.aborted) cancel();
+    }
+    for (const heading of next.headings || []) {
+      let index = headings.findIndex(item => item.heading.trim() === heading.heading.trim());
+      if (index < 0) { index = headings.length; headings = [...headings, { ...heading }]; }
+      const key = queryKey(heading.query);
+      headingsByQuery.set(key, new Set([...(headingsByQuery.get(key) || []), index]));
+    }
+  }
+  updateContext(options);
+
+  function searchVideos(query: string): Promise<YoutubeSearchVideo[]> {
+    const key = queryKey(query);
+    let result = queryResults.get(key);
+    if (!result) { result = deps.search(key, controller.signal); queryResults.set(key, result); }
+    return result;
+  }
 
   async function closeBrowser(): Promise<void> {
     const open = browser;
@@ -117,7 +169,8 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
     const program = String(options.programName || '').trim();
     if (!subject || !program) return (programClips = []);
     try {
-      programClips = await deps.search(`${subject} ${program}`, options.signal);
+      if (aborted() || !budgetLeft()) return [];
+      programClips = await searchVideos(`${subject} ${program}`);
     } catch (error) {
       deps.log(`${LOG} 프로그램 검색 실패 "${subject} ${program}": ${(error as Error).message}`);
       programClips = [];
@@ -128,11 +181,12 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
   /** One storyboard check per clip (at most MAX_PICK_CALLS per post); a failure is "no picks", never an error. */
   async function picksFor(videos: readonly YoutubeSearchVideo[], headingIndex: number): Promise<Map<string, number[]>> {
     const found = new Map<string, number[]>();
-    if (!canPick || headingIndex < 0) return found;
+    if (!headings.length || options.visionRoute?.free !== true || headingIndex < 0) return found;
     for (const video of videos) {
+      if (aborted() || !budgetLeft()) break;
       if (!picks.has(video.videoId) && picks.size < MAX_PICK_CALLS) {
         const started = deps.now();
-        picks.set(video.videoId, deps.pickMoments(video, headings, options.signal).then((result) => {
+        picks.set(video.videoId, deps.pickMoments(video, headings, controller.signal).then((result) => {
           const named = result ? result.filter((list) => list.length > 0).length : 0;
           deps.log(`${LOG} 미리보기 장면 고르기 ${video.videoId}: ${result ? `소제목 ${named}/${headings.length}개에 장면 지정` : '실패 → 일정 간격'}`
             + ` (${Math.round((deps.now() - started) / 1000)}초)`);
@@ -146,13 +200,14 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
   }
 
   async function shoot(open: SceneBrowser, shot: PlannedShot, query: string, tally: Tally): Promise<IssueCandidateImage | null> {
-    startedAt ??= deps.now();
     shotsTaken += 1;
     tally.tried += 1;
-    const result = await open.capture(shot.video.videoId, shot.second, shot.video.durationSec, options.signal);
+    const result = await open.capture(shot.video.videoId, shot.second, shot.video.durationSec, controller.signal);
+    if (aborted()) return null;
     if (result.status === 'ad') { tally.ad += 1; return null; }
     if (result.status !== 'ok' || !result.buffer) { tally.failed += 1; return null; }
     const measured = await deps.measure(result.buffer);
+    if (aborted()) return null;
     if (isBlankFrame(measured)) { tally.blank += 1; return null; }
     if (keptHashes.some((hash) => hammingDistance(hash, measured.dhash) <= SAME_SCENE_BITS)) { tally.duplicate += 1; return null; }
     const url = await deps.save(result.buffer, shot.video.videoId, shot.second);
@@ -168,6 +223,8 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
       caption: `${shot.video.title} · ${shot.video.channelName}`,
       pageUrl: sceneWatchUrl(shot.video.videoId, shot.second),
       credit: buildSceneCredit(shot.video, options.programName),
+      sceneOrigin: { videoId: shot.video.videoId, videoUrl: sceneWatchUrl(shot.video.videoId, shot.second),
+        second: shot.second, channelName: shot.video.channelName, videoTitle: shot.video.title },
     };
   }
 
@@ -177,6 +234,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
       if (aborted() || !budgetLeft()) break;
       try {
         browser ??= await deps.openBrowser();
+        if (aborted() || !budgetLeft()) break;
         const candidate = await shoot(browser, shot, query, tally);
         if (candidate) found.push(candidate);
       } catch (error) {
@@ -191,12 +249,20 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
     return found;
   }
 
-  async function search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
-    const trimmed = String(query || '').trim();
+  async function search(query: string, maxImages: number, context?: { heading?: string }): Promise<IssueCandidateImage[]> {
+    const trimmed = queryKey(query);
     if (!trimmed || maxImages <= 0 || aborted() || !budgetLeft()) return [];
+    const explicitHeading = queryKey(context?.heading || '');
+    const queryMatches = [...(headingsByQuery.get(trimmed) || [])];
+    if (!explicitHeading && queryMatches.length > 1) return [];
+    const headingIndex = explicitHeading ? headings.findIndex(item => queryKey(item.heading) === explicitHeading) : queryMatches[0] ?? -1;
+    if (explicitHeading && headingIndex < 0) return [];
+    const attemptKey = JSON.stringify([explicitHeading || (headingIndex >= 0 ? queryKey(headings[headingIndex].heading) : ''), trimmed]);
+    if (searchedQueries.has(attemptKey)) return [];
+    searchedQueries.add(attemptKey);
     let videos: YoutubeSearchVideo[];
     try {
-      const own = await deps.search(trimmed, options.signal);
+      const own = await searchVideos(trimmed);
       const seen = new Set(own.map((video) => video.videoId));
       const extra = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
       videos = pickSceneVideos([...own, ...extra], { subject: options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING });
@@ -204,11 +270,13 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
       deps.log(`${LOG} 검색 실패 "${trimmed}": ${(error as Error).message}`);
       return [];
     }
-    const picked = await picksFor(videos, headings.findIndex((h) => h.query.trim() === trimmed));
+    const picked = await picksFor(videos, headingIndex);
     const plan = planner.plan(videos, maxImages, (video) => picked.get(video.videoId));
     if (plan.length === 0) {
+      const explicitlyRejected = videos.length > 0 && videos.every(video => picked.get(video.videoId)?.length === 0);
       deps.log(videos.length === 0
         ? `${LOG} "${trimmed}" — 방송사 공식 영상 없음, 캡처 안 함`
+        : explicitlyRejected ? `${LOG} "${trimmed}" — 소제목에 맞는 미리보기 장면 없음, 캡처 안 함`
         : `${LOG} "${trimmed}" — 영상 ${videos.length}개의 뜰 순간을 다 썼음, 캡처 안 함`);
       return [];
     }
@@ -227,5 +295,23 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Issu
     return found;
   }
 
-  return { name: YOUTUBE_SCENE_SOURCE, search, dispose: closeBrowser };
+  return {
+    name: YOUTUBE_SCENE_SOURCE, updateContext,
+    search(query, maxImages, context) {
+      const pending = searchQueue.then(async () => {
+        // Login/model/other-source waits between repair calls do not spend this source's allowance.
+        activeStartedAt = deps.now();
+        try { return await search(query, maxImages, context); }
+        finally { activeMs += Math.max(0, deps.now() - activeStartedAt); activeStartedAt = null; }
+      });
+      searchQueue = pending.then(() => undefined, () => undefined);
+      return pending;
+    },
+    async dispose() {
+      disposed = true; controller.abort();
+      await searchQueue;
+      await closeBrowser();
+      signalCleanup.forEach(cleanup => cleanup()); signalCleanup.clear();
+    },
+  };
 }

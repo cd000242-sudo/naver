@@ -25,7 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
-import { BODY_STYLE_ENV_KEY, bodyFontSizeFor, bodyTextColorFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
+import { BODY_STYLE_ENV_KEY, BODY_EMPHASIS_ENV_KEY, normalizeBodyEmphasis, bodyFontSizeFor, bodyTextColorFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
 import { insertDividerForFormat } from './modernEditorSteps.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
@@ -456,14 +456,15 @@ export async function typeBodyWithRetry(self: any,
       headingTheme: richThemes.headingTheme,
       modern: richOptions.modern,
     });
-    if (richOptions.modern && self.__articleFormat) {
-      self.__articleFormat = consumeRichUsage(self.__articleFormat, rich);
-    }
-
     if (rich.html) {
       self.log(`   ✨ [리치입력] 모바일 단락 ${rich.paragraphCount}개, 하이라이트 ${rich.highlightCount}개, 표 ${rich.tableCount}개`);
       const pasteResult = await pasteRichHtmlAtCursor(page, frame, rich.html, rich.plainText, rich.tableCount, (message: string) => self.log(message));
       if (pasteResult.ok) {
+        if (self.__articleFormat && (richOptions.modern || self.__articleFormat.emphasisSetting === 'important')) {
+          self.__articleFormat = consumeRichUsage(self.__articleFormat, {
+            ...rich, emphasisCount: richOptions.modern ? rich.emphasisCount : rich.highlightCount,
+          });
+        }
         self.log(`   ✅ [리치입력] HTML 붙여넣기 완료 (표 ${pasteResult.beforeTables}→${pasteResult.afterTables})`);
 
         const textToVerify = rich.plainText.substring(0, Math.min(30, rich.plainText.length)).trim();
@@ -736,6 +737,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
     contentMode: resolved.contentMode,
     affiliateLink: resolved.affiliateLink,
     setting: process.env[BODY_STYLE_ENV_KEY],
+    emphasisSetting: normalizeBodyEmphasis(process.env[BODY_EMPHASIS_ENV_KEY]),
     structured: resolved.structuredContent,
     title: resolved.title,
   });

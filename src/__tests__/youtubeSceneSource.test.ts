@@ -85,7 +85,7 @@ describe('createYoutubeSceneSource', () => {
     const f = fake([clip('good0000001', '김병만 골절'), clip('good0000002', '김병만 스카이다이빙')]);
     const source = createYoutubeSceneSource({ mainSubject: '김병만', deps: f.deps });
     await source.search(H1, 2);
-    await source.search(H1, 2);
+    await source.search(`${H1} 관련 증거`, 2);
     expect(f.captured.map(([id]) => id)).toEqual(['good0000001', 'good0000002', 'good0000001', 'good0000002']);
     expect(new Set(f.captured.map(([id, s]) => `${id}@${s}`)).size).toBe(4);
   });
@@ -94,8 +94,8 @@ describe('createYoutubeSceneSource', () => {
     const f = fake([clip('good0000001', '김병만 골절')]);
     const source = createYoutubeSceneSource({ mainSubject: '김병만', deps: f.deps, maxShots: 4 });
     await source.search(H1, 3);
-    await source.search(H1, 3);
-    await source.search(H1, 3);
+    await source.search(`${H1} 원문`, 3);
+    await source.search(`${H1} 후속`, 3);
     expect(f.captured).toHaveLength(4);
   });
 
