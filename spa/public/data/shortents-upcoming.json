@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T08:19:13.395Z",
+ "builtAt": "2026-12-03T08:29:16.565Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,197 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "대한항공 송보영 사장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 60,
-   "recent20": 20,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T07:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[인사] 대한항공",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=268867"
-    },
-    {
-     "title": "통합 대한항공 초대 사장에 송보영 아시아나항공 대표",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180194"
-    },
-    {
-     "title": "대한항공, 통합항공사 출범 앞두고 임원 25명 승진…송보영 사장 선임",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395421?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "김정남 신한은행장 내정",
    "sources": [
     "daum"
    ],
-   "articles90": 60,
-   "recent20": 24,
-   "press": 54,
-   "firstArticleAt": "2026-12-03T07:23:00.000Z",
+   "articles90": 67,
+   "recent20": 22,
+   "press": 62,
+   "firstArticleAt": "2026-12-03T07:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[메가이슈분석] 신한은행장에 김정남 발탁…정상혁 증권 이동, 진옥동 ...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600201429705"
+     "title": "신한은행장에 김정남 신한펀드파트너스 대표…정상혁 현 행장은 신한증...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419881?sid=101"
     },
     {
-     "title": "신한금융, 은행·증권 수장 재편…김정남 은행장 내정·정상혁 증권 이...",
-     "press": "financialreview.co.kr",
-     "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46846"
+     "title": "신한은행장에 김정남...정상혁 행장은 증권대표로 이동",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-03T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274919?sid=101"
     },
     {
-     "title": "차기 신한은행장에 신한펀드파트너스 김정남 사장 내정",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-03T08:16:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131358"
+     "title": "차기 신한은행장 김정남... 정상혁, 증권 대표로",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-03T08:26:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61570"
     }
    ]
   },
   {
-   "keyword": "농어촌 기본소득 확대",
+   "keyword": "농어촌 기본소득 선정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 75,
-   "recent20": 21,
-   "press": 52,
-   "firstArticleAt": "2026-12-03T07:00:00.000Z",
+   "articles90": 93,
+   "recent20": 33,
+   "press": 56,
+   "firstArticleAt": "2026-12-03T07:34:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "영동·괴산·단양까지...충북 5개 군 '기본소득' 받는다",
-     "press": "ccn.hcn.co.kr",
-     "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "https://ccn.hcn.co.kr/user/news/BD_newsView.do?news_category=01&story_id=NS2026120300052&story_seq=0&soCode=114&socttSn=NS2026120300052&socttSeq=0"
+     "title": "담양군, 821억 원 규모 기본소득 추진…4인 가구 연 720만 원",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-03T08:28:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889471"
     },
     {
-     "title": "전남광주 '농어촌기본소득' 8개 군 선정…총 12개 군으로 확대",
+     "title": "담양군 '농어촌기본소득' 선정…面 지역 등에 812억 '수혈'",
      "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T08:16:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890182"
+     "publishedAt": "2026-12-03T08:26:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890190"
     },
     {
-     "title": "농어촌기본소득 사업지 19개군 추가…내년 총 36개군 서 시행",
-     "press": "nongmin.com",
-     "publishedAt": "2026-12-03T08:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/662/0000109901?sid=100"
+     "title": "전남광주 농어촌 기본소득 8개 군 추가 선정...전국 최다",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-12-03T08:26:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564800"
     }
    ]
   },
   {
-   "keyword": "내년 국비 최대 확보",
+   "keyword": "계엄 2년 책임과 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 12,
-   "press": 39,
-   "firstArticleAt": "2026-12-03T06:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원주시, 내년도 국비 7,283억 확보 '역대 최대'",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-03T08:16:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318963"
-    },
-    {
-     "title": "어기구 의원 \"내년 당진 국비 5907억원 확보···역대 최대\"",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-03T08:14:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876981"
-    },
-    {
-     "title": "부산시, '역대 최대' 국비 11조 383억원 확보",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-03T08:12:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219410"
-    }
-   ]
-  },
-  {
-   "keyword": "한동훈 의원 기자간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 36,
-   "recent20": 6,
-   "press": 35,
-   "firstArticleAt": "2026-12-03T06:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 계엄 2년 민생행보 속…한동훈 “탄핵 대신 조기퇴진 갔어야”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-03T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062704?sid=100"
-    },
-    {
-     "title": "한동훈 “장동혁 ‘재징계’는 조작징계 자인”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T08:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030217"
-    },
-    {
-     "title": "'계엄의 강' 못 건넌 장동혁의 국힘…한동훈 복당하면 바뀔까",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-03T08:06:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065571101386346"
-    }
-   ]
-  },
-  {
-   "keyword": "김건희 매관매직 징역 5년 확정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
+   "articles90": 28,
    "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T06:56:00.000Z",
-   "exclusive": false,
+   "press": 27,
+   "firstArticleAt": "2026-12-03T07:01:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[칼럼] 계엄 2주년, 국민의힘이 서야 할 곳은 거리가 아닌 반성이 먼저...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-03T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468849?sid=102"
+    },
+    {
+     "title": "[12·3 계엄 2년] 인권위, '尹방어권 보장 권고' 대국민 사과…시민사회...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-03T08:19:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749924"
+    },
     {
      "title": "[12·3 비상계엄 2주기] 인권위 반쪽사과·김건희 징역 5년·반성 없는 尹",
      "press": "newspost.kr",
      "publishedAt": "2026-12-03T08:18:00.000Z",
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228090"
-    },
-    {
-     "title": "[OBS 뉴스 오늘1] '계엄 2년' 여야 반응은…'매관매직' 김건희 징역 5년...",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T08:06:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545859"
-    },
-    {
-     "title": "김건희 ‘매관매직’ 징역 5년 확정…총 징역 9년",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306416?sid=102"
     }
    ]
   },
@@ -207,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
+   "articles90": 14,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T06:52:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-03T07:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -239,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T06:53:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -253,16 +157,145 @@
      "link": "https://m.entertain.naver.com/article/465/0000021487"
     },
     {
-     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014362518"
-    },
-    {
      "title": "연예계 음주운전으로 난리인데…'20년차' 수현, 첫 사극에 \"술 먹는 캐릭...",
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-03T08:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000787395"
+    },
+    {
+     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014362518"
+    }
+   ]
+  },
+  {
+   "keyword": "김상욱",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T07:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김상욱 울산시장, 현대차 정의선 회장에 미래산업 4대 공동협력 제안",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614014?sid=102"
+    },
+    {
+     "title": "울산시민행동 \"김상욱 시장에 대한 정치적 공세 이제 그만\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538248?sid=100"
+    },
+    {
+     "title": "민주당 '대법원장 조희대 탄핵' 발의 임박한데, 정성호·김상욱 공개 반...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-03T07:40:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262639"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 국비 확보 10조 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T07:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충북도 내년 정부예산 10조3천112억 확보…중부고속도로 확장 등 현안 대...",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-03T07:52:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=946501"
+    },
+    {
+     "title": "전북도, 2027년 국가예산 11조988억원 확보…사상 첫 11조원 돌파",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-03T07:44:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120316291065293dfcd109a8_7"
+    },
+    {
+     "title": "충북도 정부예산 10조원 시대…중부 확장 등 숙원 해결 물꼬",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216744?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 이혁 주일대사",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T07:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T08:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203155443409"
+    },
+    {
+     "title": "이혁 주일대사 \"튼튼한 한일 관계, 다른 강국과의 관계에 '레버리지'\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407878?sid=100"
+    },
+    {
+     "title": "이혁 주일대사 \"한일 관계 수교 이래 최고…과거사 직시·해결 노력\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325817?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "방탄소년단 티켓 매출 1조원 목전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T07:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방탄소년단, 역대 투어 매출 '톱 10'…누적 1조 원 목전",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T07:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014362459"
+    },
+    {
+     "title": "방탄소년단, 역대 투어 매출 TOP10 진입…누적 매출 1조원 목전",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-03T07:36:00.000Z",
+     "link": "http://www.joynews24.com/view/2033645"
+    },
+    {
+     "title": "방탄소년단, 월드투어 누적 매출 1조 원 목전… 역대 투어 매출 '톱 10' ...",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-03T07:14:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603857"
     }
    ]
   }
@@ -270,8 +303,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1996,
-  "matched": 957,
-  "avgLeadMin": 737,
+  "matched": 955,
+  "avgLeadMin": 738,
   "recent": [
    {
     "keyword": "김정은 톈진 방문 시찰",
