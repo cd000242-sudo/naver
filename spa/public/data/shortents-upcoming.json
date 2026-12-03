@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:50:51.751Z",
+ "builtAt": "2026-12-03T13:00:58.095Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "이 대통령 내란 가담자 단죄",
    "sources": [
     "daum"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T11:23:00.000Z",
+   "articles90": 26,
+   "recent20": 7,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 \"내란 완전 종식할 것…다시는 내란 꿈꿀 수 없는 나라 만들겠다\"",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-03T13:00:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757759"
+    },
+    {
+     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-03T12:58:00.000Z",
+     "link": "https://vop.co.kr/A00001697893.html"
+    },
     {
      "title": "이 대통령 \"내란 완전 종식…개헌 등 제도적 장치 마련\"",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-03T12:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932756?sid=100"
-    },
-    {
-     "title": "\"대법원장 탄핵 반대\" 이기인에…李대통령 \"그런 얘기 하는 거 아냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361777?sid=100"
-    },
-    {
-     "title": "李대통령 \"사회 대개혁 속도…불공정·불평등 해소하고 격차 완화 \"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547560?sid=101"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 4,
+   "articles90": 32,
+   "recent20": 5,
    "press": 18,
-   "firstArticleAt": "2026-12-03T11:24:00.000Z",
+   "firstArticleAt": "2026-12-03T11:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-03T12:58:00.000Z",
+     "link": "https://vop.co.kr/A00001697893.html"
+    },
+    {
+     "title": "[김종석의 리포트]계엄 2년 ‘국민주권의 날’…尹 부부, 반성 대신 옥중...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369589?sid=102"
+    },
     {
      "title": "국민의힘, ‘국민주권의 날’ 기념식 불참…의원회관 창문엔 “이재명...",
      "press": "sedaily.com",
      "publishedAt": "2026-12-03T12:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689244?sid=100"
-    },
-    {
-     "title": "'계엄 2년' 첫 국민주권의 날 기념식…국힘 지도부 불참",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-03T12:46:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323011&inflow=N"
-    },
-    {
-     "title": "여야, 12·3계엄 2년 '국민주권의 날' 엇갈린 행보",
-     "press": "ulsanpress.net",
-     "publishedAt": "2026-12-03T12:43:00.000Z",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588279"
-    }
-   ]
-  },
-  {
-   "keyword": "코인",
-   "sources": [
-    "google"
-   ],
-   "articles90": 25,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T11:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"AI, 코인 암호체계 보안 위협\"우려에…비트코인 '11% 급락'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450599?sid=101"
-    },
-    {
-     "title": "비트코인까지 흔들 수 있다…빅테크 8곳, '암호 교체' 촉구 나선 이유",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395435?sid=101"
-    },
-    {
-     "title": "비트코인 ETF 유입, 블랙록이 독식…빼면 ‘순유출’",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-03T12:40:00.000Z",
-     "link": "http://coinreaders.com/275546"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T11:27:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-03T11:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 안돼\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T12:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479970?sid=100"
+    },
     {
      "title": "\"대법원장 탄핵 반대\" 이기인에…李대통령 \"그런 얘기 하는 거 아냐\"",
      "press": "hankyung.com",
@@ -129,12 +103,38 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-03T12:36:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인 11% 급락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T11:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비트코인 11%대 폭락한 5만2천달러대로 '뚝'...빅테크 \"암호화 기술 안전...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-03T12:58:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207237"
     },
     {
-     "title": "\"단식해요? 너무 싫어\" 김혜경 여사 발언 전한 이기인…李 반응은?",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-03T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043949?sid=100"
+     "title": "AI 암호 해독 우려에⋯비트코인 11% 급락, 5만2000달러대로",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T12:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656705"
+    },
+    {
+     "title": "한때 12만달러였는데 지금은 5만달러…하루만에 11% 급락한 비트코인, 왜",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773169?sid=101"
     }
    ]
   },
@@ -145,7 +145,7 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 10,
+   "recent20": 4,
    "press": 9,
    "firstArticleAt": "2026-12-03T12:32:00.000Z",
    "exclusive": false,
@@ -176,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-03T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“숨길 것 없다”… 러트닉 美 상무장관, 젠슨 황 공개 청문회 출석 수...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209306?sid=104"
+    },
     {
      "title": "美러트닉 장관, 젠슨 황 공개 청문회 수용…\"숨길 것 1도 없다\"",
      "press": "nocutnews.co.kr",
@@ -194,12 +200,6 @@
      "press": "goodnews1.com",
      "publishedAt": "2026-12-03T12:04:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=466994"
-    },
-    {
-     "title": "젠슨 황, 청문회서 탈탈 털린 다음날…“국가안보 항상 염두”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773164?sid=101"
     }
    ]
   },
@@ -208,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T11:23:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T11:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -241,7 +241,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T11:32:00.000Z",
    "exclusive": false,
@@ -272,10 +272,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T11:21:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,9 +334,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
-  "matched": 960,
-  "avgLeadMin": 735,
+  "flagged": 2002,
+  "matched": 957,
+  "avgLeadMin": 734,
   "recent": [
    {
     "keyword": "전광훈 구속영장 기각",
