@@ -1,9 +1,10 @@
 // src/crawler/issueHarness/harness.ts
 // Issue endgame collection orchestrator.
-// R2: 9-source tiered cascade per heading —
-//   Tier 1 (cheap fetch): naver API, duckduckgo, news og:image, youtube, reddit
-//   Tier 2 (browser scrape): google, daum — only when the pool is thin
-//   Tier 3 (fragile): yandex, dcinside — last resort
+// R2: tiered cascade per heading —
+//   Tier 1 (cheap fetch): naver API, duckduckgo, news og:image, youtube
+//   Tier 2 (browser scrape): daum — only when the pool is thin
+//   Tier 3 (fragile): dcinside — last resort
+// google, yandex and reddit are out of the lists (captcha / network block, measured 2026-12-02).
 // R3 adds pHash/resolution/Vision funnel stages, R4 adds ranking.
 
 import { runPlanStage } from './planStage.js';
@@ -13,15 +14,13 @@ import type { FetchedCandidate } from './candidateFetcher.js';
 import { filterByCaptionEvidence } from './captionRelevanceGate.js';
 import { createVisionBudget } from './visionGate.js';
 import { naverApiSource, naverApiDateSource } from './sources/naverApiSource.js';
-import { googleSource } from './sources/googleSource.js';
 import { duckduckgoSource } from './sources/duckduckgoSource.js';
-import { redditSource } from './sources/redditSource.js';
 import { youtubeThumbSource } from './sources/youtubeThumbSource.js';
 import { newsOgImageSource } from './sources/newsOgImageSource.js';
 import { dcinsideSource } from './sources/dcinsideSource.js';
 import { daumImageSource } from './sources/daumImageSource.js';
-import { yandexImageSource } from './sources/yandexImageSource.js';
 import { createYoutubeSceneSource } from './sources/youtubeSceneSource.js';
+import { sceneSourcePlan } from './sources/youtubeScenePlan.js';
 import { createInstagramSource } from './sources/instagramSource.js';
 import { instagramPersonNames } from '../../social/instagram/instagramPick.js';
 import type {
@@ -46,28 +45,30 @@ interface SourceStep {
   maxImages: number;
 }
 
-/** English variant preferred for overseas sources; Korean as fallback. */
-const preferEnglish = (qs: HeadingQuerySet): string => qs.englishQuery || qs.koreanQuery;
-
+/*
+ * [2026-12-02 live measurement] Sources taken out of the lists below (their adapter files stay):
+ *   google  - every search ends on google.com/sorry (HTTP 429, reCAPTCHA "unusual traffic"): 0 pictures, 4-11s lost per call.
+ *   yandex  - the page redirects to /showcaptcha ("requests sent from your device are automated"): 0 pictures every time.
+ *   reddit  - search.json answers HTTP 403 "blocked by network security" to the app's own request: 0 pictures every time.
+ * All three refuse automated access; getting past that is not something this app does, so they are not asked at all.
+ * DuckDuckGo gets the Korean query: for "대학로 백골 28구" it returned 25 pictures (22 claimed 600px+) from Korean press
+ * and broadcasters, while the English plan query returned stock photos of forensic anthropology.
+ */
 const TIER1: SourceStep[] = [
   { adapter: naverApiSource, pickQuery: (q) => q.koreanQuery, maxImages: 30 },
   // Fandom/event queries use date sort — issue photos age out fast.
   { adapter: naverApiDateSource, pickQuery: (q) => q.fandomQuery, maxImages: 20 },
   { adapter: naverApiDateSource, pickQuery: (q) => q.eventQuery, maxImages: 15 },
   { adapter: newsOgImageSource, pickQuery: (q) => q.koreanQuery, maxImages: 8 },
-  { adapter: duckduckgoSource, pickQuery: preferEnglish, maxImages: 25 },
+  { adapter: duckduckgoSource, pickQuery: (q) => q.koreanQuery, maxImages: 25 },
   { adapter: youtubeThumbSource, pickQuery: (q) => q.koreanQuery, maxImages: 8 },
-  { adapter: redditSource, pickQuery: preferEnglish, maxImages: 15 },
 ];
 
 const TIER2: SourceStep[] = [
-  { adapter: googleSource, pickQuery: (q) => q.koreanQuery, maxImages: 15 },
   { adapter: daumImageSource, pickQuery: (q) => q.koreanQuery, maxImages: 15 },
-  { adapter: googleSource, pickQuery: (q) => q.englishQuery, maxImages: 15 },
 ];
 
 const TIER3: SourceStep[] = [
-  { adapter: yandexImageSource, pickQuery: preferEnglish, maxImages: 15 },
   { adapter: dcinsideSource, pickQuery: (q) => q.fandomQuery || q.koreanQuery, maxImages: 10 },
 ];
 
@@ -125,9 +126,9 @@ async function collectCleanForHeading(
   let visionUsed = false;
 
   const tiers: Array<{ label: string; steps: SourceStep[] }> = [
-    { label: '티어1(방송 장면·인스타·네이버·뉴스·DDG·유튜브·레딧)', steps: scopeSteps([...leadSteps, ...TIER1], scope) },
-    { label: '티어2(구글·다음)', steps: scopeSteps(TIER2, scope) },
-    { label: '티어3(얀덱스·DC)', steps: scopeSteps(TIER3, scope) },
+    { label: '티어1(방송 장면·인스타·네이버·뉴스·DDG·유튜브)', steps: scopeSteps([...leadSteps, ...TIER1], scope) },
+    { label: '티어2(다음)', steps: scopeSteps(TIER2, scope) },
+    { label: '티어3(DC)', steps: scopeSteps(TIER3, scope) },
   ];
 
   for (const tier of tiers) {
@@ -186,9 +187,8 @@ export async function collectIssueImages(
   };
 
   const plan = options.plan ?? await runPlanStage(payload, options, emit);
-  // One scene source per run: its capture budget (12 shots, 3 minutes) covers the whole post.
-  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: createYoutubeSceneSource({ mainSubject: plan.mainSubject,
-    programName: plan.programName, signal: options.signal, notify: options.log }), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
+  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: createYoutubeSceneSource({ ...sceneSourcePlan(plan, payload.headings),
+    visionRoute: options.visionRoute, signal: options.signal, notify: options.log }), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
   const instaStep: SourceStep | undefined = options.instagramPhotoCapture ? { adapter: createInstagramSource({ persons: instagramPersonNames(plan.mainSubject,
     payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log }), pickQuery: (q) => q.heading, maxImages: 1 } : undefined;
@@ -210,70 +210,72 @@ export async function collectIssueImages(
   // Headings run sequentially — human-paced against public endpoints, and
   // browser tiers launch real Chromium instances (parallel would stack them).
   const totalHeadings = plan.querySets.length || 1;
-  for (let hi = 0; hi < plan.querySets.length; hi++) {
-    const qs = plan.querySets[hi];
-    // Each heading owns an equal slice of the 10~92% band: first half for
-    // source collection, second half for the download/vision funnel.
-    const base = 10 + (hi / totalHeadings) * 82;
-    const slice = 82 / totalHeadings;
-    emit(base, `🔍 [${hi + 1}/${totalHeadings}] "${qs.heading}" — 티어별 추적 수집 + 검증 중 (네이버→구글·다음→해외·커뮤니티)...`);
+  try {
+    for (let hi = 0; hi < plan.querySets.length; hi++) {
+      const qs = plan.querySets[hi];
+      // Each heading owns an equal slice of the 10~92% band: first half for
+      // source collection, second half for the download/vision funnel.
+      const base = 10 + (hi / totalHeadings) * 82;
+      const slice = 82 / totalHeadings;
+      emit(base, `🔍 [${hi + 1}/${totalHeadings}] "${qs.heading}" — 티어별 추적 수집 + 검증 중 (방송 장면·네이버·뉴스→다음→커뮤니티)...`);
 
-    // 티어 승격형 라운드: [수집 → 다운로드·중복제거·워터마크·관련성 검증]을 돌려
-    // 클린이 목표에 못 미치면 다음 티어 소스로 확장한다.
-    const targetForHeading = Math.min(Math.max(qs.recommendedImages ?? 1, 1), perHeadingTarget);
-    const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
-      visionRoute: options.visionRoute,
-      visionBudget,
-      phashRegistry,
-      sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
-      // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
-      // 판정한다. 주체가 비면 게이트가 전량 미배치(빈 슬롯)로 막는다.
-      subjectContext: {
-        mainSubject: plan.mainSubject,
-        heading: qs.heading,
-        contextSummary: plan.contextSummary,
-        programName: plan.programName,
-        subjectType: plan.subjectType,
-        headingBody: payload.headings[hi]?.body,
-      },
-    }, options.scope, leadSteps);
-    emit(
-      base + slice * 0.6,
-      `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`,
-    );
-    totalCandidates += refined.poolSize;
-    afterFilter += refined.poolSize;
-    for (const item of refined.clean) {
-      const src = item.candidate.sourceName;
-      perSource[src] = (perSource[src] || 0) + 1;
+      // 티어 승격형 라운드: [수집 → 다운로드·중복제거·워터마크·관련성 검증]을 돌려
+      // 클린이 목표에 못 미치면 다음 티어 소스로 확장한다.
+      const targetForHeading = Math.min(Math.max(qs.recommendedImages ?? 1, 1), perHeadingTarget);
+      const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
+        visionRoute: options.visionRoute,
+        visionBudget,
+        phashRegistry,
+        sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
+        // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
+        // 판정한다. 주체가 비면 게이트가 전량 미배치(빈 슬롯)로 막는다.
+        subjectContext: {
+          mainSubject: plan.mainSubject,
+          heading: qs.heading,
+          contextSummary: plan.contextSummary,
+          programName: plan.programName,
+          subjectType: plan.subjectType,
+          headingBody: payload.headings[hi]?.body,
+        },
+      }, options.scope, leadSteps);
+      emit(
+        base + slice * 0.6,
+        `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`,
+      );
+      totalCandidates += refined.poolSize;
+      afterFilter += refined.poolSize;
+      for (const item of refined.clean) {
+        const src = item.candidate.sourceName;
+        perSource[src] = (perSource[src] || 0) + 1;
+      }
+      cleanTotal += refined.clean.length;
+      perceptualDuplicates += refined.duplicates;
+      watermarkRejectedTotal += refined.watermarkRejected;
+      visionUsedAny = visionUsedAny || refined.visionUsed;
+
+      const unused = refined.clean.filter((item) => !globallyUsed.has(item.candidate.url));
+      const toCandidate = (item: FetchedCandidate) => ({ ...item.candidate, width: item.width, height: item.height });
+      const cleanCandidates = unused.map(toCandidate);
+      // AI 권장 수(기본 1)만큼 배치 — 상한은 perHeadingTarget (위에서 계산된 targetForHeading).
+      const placedItems = unused.slice(0, targetForHeading);
+      const placed = placedItems.map(toCandidate);
+      placedItems.forEach((item) => globallyUsed.add(item.candidate.url));
+      // [2026-11-15] Only photos really placed block later headings; downloaded-but-unused ones stay available.
+      registerPlacedPhotos(phashRegistry, placedItems);
+
+      images[qs.heading] = placed.map((c) => c.url);
+      candidates[qs.heading] = cleanCandidates;
+      emit(
+        base + slice,
+        placed.length > 0
+          ? `✅ [${hi + 1}/${totalHeadings}] "${qs.heading}" — 클린 ${cleanCandidates.length}장 중 ${placed.length}장 배치`
+          : `⚠️ [${hi + 1}/${totalHeadings}] "${qs.heading}" — 깨끗한 이미지 없음, 빈 슬롯 유지`,
+      );
+      console.log(
+        `${LOG} 📸 "${qs.heading}": 후보 ${refined.poolSize} → 클린 ${cleanCandidates.length} → 배치 ${placed.length}`,
+      );
     }
-    cleanTotal += refined.clean.length;
-    perceptualDuplicates += refined.duplicates;
-    watermarkRejectedTotal += refined.watermarkRejected;
-    visionUsedAny = visionUsedAny || refined.visionUsed;
-
-    const unused = refined.clean.filter((item) => !globallyUsed.has(item.candidate.url));
-    const toCandidate = (item: FetchedCandidate) => ({ ...item.candidate, width: item.width, height: item.height });
-    const cleanCandidates = unused.map(toCandidate);
-    // AI 권장 수(기본 1)만큼 배치 — 상한은 perHeadingTarget (위에서 계산된 targetForHeading).
-    const placedItems = unused.slice(0, targetForHeading);
-    const placed = placedItems.map(toCandidate);
-    placedItems.forEach((item) => globallyUsed.add(item.candidate.url));
-    // [2026-11-15] Only photos really placed block later headings; downloaded-but-unused ones stay available.
-    registerPlacedPhotos(phashRegistry, placedItems);
-
-    images[qs.heading] = placed.map((c) => c.url);
-    candidates[qs.heading] = cleanCandidates;
-    emit(
-      base + slice,
-      placed.length > 0
-        ? `✅ [${hi + 1}/${totalHeadings}] "${qs.heading}" — 클린 ${cleanCandidates.length}장 중 ${placed.length}장 배치`
-        : `⚠️ [${hi + 1}/${totalHeadings}] "${qs.heading}" — 깨끗한 이미지 없음, 빈 슬롯 유지`,
-    );
-    console.log(
-      `${LOG} 📸 "${qs.heading}": 후보 ${refined.poolSize} → 클린 ${cleanCandidates.length} → 배치 ${placed.length}`,
-    );
-  }
+  } finally { await sceneStep?.adapter.dispose?.(); } // one scene source per run: one capture budget (12 shots, 3 min) and one browser
 
   emit(95, '🧹 결과 정리 및 저장 준비 중...');
   return {

@@ -5,15 +5,18 @@
  * stress copies — NOT flagged.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
 import { detectWatermark, WATERMARK_SCORE_THRESHOLD } from '../crawler/issueHarness/watermarkCheck';
 import {
   WATERMARK_VARIANTS,
+  FIXTURE_DIR,
   applyVariant,
   grainy,
   loadCleanBases,
+  loadWatermarkOverlay,
   recompressed,
 } from './helpers/watermarkVariants';
 
@@ -21,6 +24,32 @@ const bases = loadCleanBases();
 
 /** The owner's original clean images — used for extra calibration when present locally. */
 const LDB_DIR = 'C:/Users/박성현/Downloads/LDB Image Ultra';
+
+describe('pinned watermark overlays', () => {
+  it.each([[800, 600], [800, 800]])('contains every transparent overlay at %ix%i', async (width, height) => {
+    const manifest = JSON.parse(readFileSync(join(FIXTURE_DIR, 'overlay-manifest.json'), 'utf8')) as {
+      overlays: Array<{ name: string; width: number; height: number; sha256: string; svgSha256: string }>;
+    };
+    const hash = (bytes: Buffer): string => createHash('sha256').update(bytes).digest('hex');
+    for (const variant of WATERMARK_VARIANTS) {
+      const overlay = loadWatermarkOverlay(variant, width, height);
+      const meta = await sharp(overlay).metadata();
+      expect([meta.width, meta.height, meta.hasAlpha]).toEqual([width, height, true]);
+      const recorded = manifest.overlays.find(item => item.name === variant.name && item.width === width && item.height === height);
+      expect(recorded?.sha256).toBe(hash(overlay));
+      const svg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${variant.body(width, height)}</svg>`);
+      expect(recorded?.svgSha256).toBe(hash(svg));
+    }
+  });
+
+  it('does not silently render host fonts for an unrecorded size', () => {
+    expect(() => loadWatermarkOverlay(WATERMARK_VARIANTS[0], 123, 456)).toThrow('Unrecorded watermark fixture');
+  });
+
+  it('requires explicitly recorded variants', () => {
+    expect(() => loadWatermarkOverlay({ name: 'unrecorded', body: () => '' }, 800, 600)).toThrow('Unrecorded watermark fixture');
+  });
+});
 
 describe('clean images are not flagged', () => {
   it.each(bases.map((b) => [b.name, b.buffer] as const))('%s', async (_name, buffer) => {

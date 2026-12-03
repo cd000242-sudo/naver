@@ -139,7 +139,8 @@ function extractOgTitle(html: string): string {
   return '';
 }
 
-async function fetchArticleOgImage(articleUrl: string): Promise<{ image: string; title: string } | null> {
+/** Reads one article page for its og:image + title (shared with the Daum adapter, which follows result links). */
+export async function fetchArticleOgImage(articleUrl: string): Promise<{ image: string; title: string } | null> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), ARTICLE_TIMEOUT_MS);
   try {

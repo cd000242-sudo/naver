@@ -21,10 +21,13 @@ describe('소스 어댑터가 캡션을 버리지 않는다', () => {
     expect(s).toMatch(/replace\(\/<\[\^>\]\+>\/g, ''\)/);
   });
 
-  it('다음 — 브라우저 DOM 의 alt 를 담는다', () => {
+  it('다음 — 결과 링크의 title(없으면 alt)을 읽어 후보 caption 과 pageUrl 에 담는다', () => {
     const s = src('daumImageSource.ts');
+    expect(s).toMatch(/getAttribute\('title'\)/);
     expect(s).toMatch(/getAttribute\('alt'\)/);
-    expect(s).toMatch(/caption: item\.caption/);
+    const map = src('daumResultMap.ts');
+    expect(map).toMatch(/decodeDaumTitle\(item\.caption\)/);
+    expect(map).toMatch(/pageUrl/);
   });
 
   it('덕덕고 — 이미 받던 title 을 담는다', () => {
