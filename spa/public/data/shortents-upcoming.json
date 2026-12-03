@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T08:59:27.378Z",
+ "builtAt": "2026-12-03T09:09:31.028Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,165 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "농어촌 기본소득 선정 확대",
+   "keyword": "하나증권 각자대표 정영균 박재현",
    "sources": [
     "nate"
    ],
    "articles90": 93,
-   "recent20": 23,
-   "press": 52,
-   "firstArticleAt": "2026-12-03T07:31:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "담양·고흥·영광 등 19개 군, 농어촌 기본소득 시범사업 추가 선정",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851762?sid=101"
-    },
-    {
-     "title": "전남광주, 농어촌 기본소득 3차 공모 8개 군 선정…전국 최다",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=732213"
-    },
-    {
-     "title": "서천군, 농어촌 기본소득 시범사업 선정…내년 1인당 월 16만원",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261203518713?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "한동훈 계엄 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-03T07:31:00.000Z",
+   "recent20": 17,
+   "press": 89,
+   "firstArticleAt": "2026-12-03T08:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "12·3 계엄 2년…국민의힘 추가 사과에 이견, 한동훈은 재차 사과",
+     "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 투톱",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689207?sid=101"
+    },
+    {
+     "title": "하나증권 각자대표 전환…IB 정영균, WM 박재현 '투톱'",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053247?sid=101"
+    },
+    {
+     "title": "하나증권 각자대표 후보에 정영균·박재현...하나캐피탈 김용석은 연임...",
+     "press": "womentimes.co.kr",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108508"
+    }
+   ]
+  },
+  {
+   "keyword": "차기 신한은행장에 김정남",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 74,
+   "recent20": 12,
+   "press": 71,
+   "firstArticleAt": "2026-12-03T08:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 신한은행장에 김정남...신한투자증권은 정상혁·이선훈 각자대표 ...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769715"
+    },
+    {
+     "title": "차기 신한은행장에 김정남…정상혁은 신한투자증권으로",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55508"
+    },
+    {
+     "title": "KB·하나 이어 신한도 은행장 교체…정상혁 증권行·김정남 차기 행장 내...",
+     "press": "betanews.net",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://www.betanews.net/article/view/beta202612030176"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌 기본소득 선정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 92,
+   "recent20": 21,
+   "press": 56,
+   "firstArticleAt": "2026-12-03T08:08:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "문금주 의원, 농어촌기본소득 지역구 4개 군 '싹쓸이'…전국 유일",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931307"
+    },
+    {
+     "title": "임실·고창도 농어촌 기본소득 시범사업 선정…전북 6개 군으로 확대",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180260?sid=102"
+    },
+    {
+     "title": "단양군, 농어촌 기본소득 선정…내년부터 월 17만 원 지급",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-03T09:04:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457094"
+    }
+   ]
+  },
+  {
+   "keyword": "두나무 김형년 부회장 사의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 50,
+   "recent20": 11,
+   "press": 48,
+   "firstArticleAt": "2026-12-03T07:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[테크M 이슈] '백의종군' 택한 김형년 두나무 부회장...합병 지연·규제...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158051"
+    },
+    {
+     "title": "김형년 두나무 부회장, 사의 표명…공정위 심사 지연·거래소 지분 규제...",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142731"
+    },
+    {
+     "title": "“공정위의 끝없는 심사지연” 김형년 두나무 부회장, 사의 표명",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705842?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 국비 최대 확보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 61,
+   "recent20": 13,
+   "press": 44,
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전시, 국비 5조5300억원 확보···반도체 연구소·기술창업 지원",
+     "press": "hellodd.com",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114110"
+    },
+    {
+     "title": "대구 10조2104억 원·경북 13조6603억 원…내년 국비 역대 최대",
      "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-03T08:58:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093051"
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093055"
     },
     {
-     "title": "윤석열 \"대적 세력 다스려 달라\"···한동훈 \"계엄 사과, 국민이 그만 ...",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94022"
-    },
-    {
-     "title": "\"국힘, 불법계엄 사죄해야\"...\"민주, 내란몰이에 온힘\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441863?sid=100"
+     "title": "전재수는 국비 11조 확보, 부산시의회 3125억 삭감에 '반발 확산'",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468866?sid=102"
     }
    ]
   },
@@ -79,19 +175,13 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 10,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T07:30:00.000Z",
+   "articles90": 39,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "국빈방문 김정은, 왜 中텐진 우유회사 찾아 갔나?",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T08:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547544?sid=104"
-    },
     {
      "title": "북중·북러 밀착 과시한 김정은… 北美대화 협상력 키웠다",
      "press": "asiatoday.co.kr",
@@ -99,74 +189,49 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001655"
     },
     {
-     "title": "미, 김정은 놓고 냉·온탕…이면에 '트럼프' 주도권 싸움",
-     "press": "newstomato.com",
+     "title": "국빈방문 김정은, 왜 中텐진 '우유회사' 찾아 갔나?",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547544?sid=104"
+    },
+    {
+     "title": "北 김정은, 첫 국빈방중 마무리…사흘간 '최고예우' 받고 귀국",
+     "press": "slist.kr",
      "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322926&inflow=N"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 5500선 회복",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-03T07:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 외국인·기관 동반 매수에 6거래일째 상승…5500선 회복",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-03T08:48:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102585"
-    },
-    {
-     "title": "코스피 3.17% 급등, 한 달 만에 5500선 회복…6거래일간 17.47% 상승",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-03T08:45:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749927"
-    },
-    {
-     "title": "코스피, 온기 돌아오나···한 달 만에 5500선 탈환",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-03T08:36:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500486"
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786938"
     }
    ]
   },
   {
    "keyword": "항소",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 19,
    "recent20": 2,
    "press": 16,
-   "firstArticleAt": "2026-12-03T07:32:00.000Z",
+   "firstArticleAt": "2026-12-03T07:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 항소법원 “총기 난사범 사형 정당”…집행 정지 이틀만에 다시 ‘허...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689206?sid=104"
+    },
+    {
+     "title": "'횡령 유죄·배임 무죄' 김상철 한컴 회장·공소청 쌍방 항소",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-03T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094262?sid=105"
+    },
     {
      "title": "‘대장동 항소 포기 비판’ 정유미 검사장, ‘강등’ 인사 취소소송 2심...",
      "press": "segye.com",
      "publishedAt": "2026-12-03T08:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180251?sid=102"
-    },
-    {
-     "title": "한덕수 전 총리, ‘헌법재판관 미임명’ 1심 징역 3년에 항소",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209283?sid=102"
-    },
-    {
-     "title": "청주 실종 여성 살해범 김영우, 항소심도 징역 23년",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454810"
     }
    ]
   },
@@ -175,10 +240,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T07:33:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T07:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -203,17 +268,87 @@
    ]
   },
   {
-   "keyword": "안보현 사극 신의 구슬 도전",
+   "keyword": "청주 환경미화원 사망 대책위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T08:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청주 환경미화원 사망사고 공동대책위 출범…청사 분향소 설치 충돌",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-03T09:02:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115510"
+    },
+    {
+     "title": "민주노총 충북본부, 청주 환경미화원 사망사고 대책위 출범…분향소 설...",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364403"
+    },
+    {
+     "title": "'청주 환경미화원 사망' 분향소 설치 충돌…'대책위' 출범(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362602?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "방탄소년단 1조 매출",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방탄소년단, 누적 티켓 매출 1조 원 달성 코앞..반년 만에 380만 장 팔았...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-03T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815190"
+    },
+    {
+     "title": "방탄소년단, 역대 투어 매출 톱10 진입…누적 1조",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T08:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000558271"
+    },
+    {
+     "title": "BTS, 월드투어 7개월만에 매출 1조원 눈앞…전 세계 역대 '톱 10' 진입",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T08:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009325941"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현 사극 신의 구슬 도전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-03T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"피·땀·눈물에 뼈까지 갈아 넣었다\"…안보현♥수현 로맨스→이성민 브...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-03T09:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787411"
+    },
     {
      "title": "'첫 사극 주연' 안보현 \"피·땀·눈물에 뼈까지 갈아 넣어\"",
      "press": "yna.co.kr",
@@ -225,57 +360,83 @@
      "press": "queen.co.kr",
      "publishedAt": "2026-12-03T08:30:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467362"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 복서 출신 장군의 묵직한 안방 출정 [IZE 포커스]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-03T08:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021487"
     }
    ]
   },
   {
-   "keyword": "신임 해병대사령관 취임",
+   "keyword": "김상욱",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-03T07:34:00.000Z",
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "육·공군총장·해병대사령관 같은날 취임…강신철 \"헌법적 가치·국민주...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851730?sid=100"
+     "title": "조희대 자질 비판한 김상욱 울산시장, 민주당에 '정계 은퇴' 각오 주문",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-03T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468864?sid=102"
     },
     {
-     "title": "신임 육·공군참모총장·해병대사령관 취임 “신뢰받는 군 되겠다”",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-03T08:04:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001624"
+     "title": "김상욱 시장, 정의선 회장에 '4대 미래산업 공동협력' 제안",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538276?sid=102"
     },
     {
-     "title": "육군총장·공군총장·해병대사령관 취임…\"국민 신뢰받는 군으로\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932672?sid=100"
+     "title": "\"김상욱 선거법 무혐의 결론‥정쟁 멈춰야\"",
+     "press": "usmbc.co.kr",
+     "publishedAt": "2026-12-03T08:38:00.000Z",
+     "link": "https://www.usmbc.co.kr/NewsArticle/876870"
+    }
+   ]
+  },
+  {
+   "keyword": "앨리스 황, 젠슨 황 청문회 증언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T07:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"누가 돈 벌었는지 까보자!\" 백악관 조여오는 '젠슨 황 청문회'…\"러트...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407882?sid=104"
+    },
+    {
+     "title": "젠슨 황, 美 상원 청문회 앞두고 GTC 깜짝 등장…\"국가안보 명심해야\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-03T08:16:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568673"
+    },
+    {
+     "title": "GTC 깜짝 등장한 젠슨 황 …\"국가안보 항상 염두에 둬야\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773021?sid=105"
     }
    ]
   },
   {
    "keyword": "발언하는 이혁 주일대사",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T07:39:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T08:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -298,111 +459,26 @@
      "link": "https://www.ajunews.com/view/20261203155443409"
     }
    ]
-  },
-  {
-   "keyword": "김상욱",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T07:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"김상욱 선거법 무혐의 결론‥정쟁 멈춰야\"",
-     "press": "usmbc.co.kr",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://www.usmbc.co.kr/NewsArticle/876870"
-    },
-    {
-     "title": "김상욱 “민주당, 조희대 탄핵 실패하면 정계 은퇴할 각오로 추진해야”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369537?sid=100"
-    },
-    {
-     "title": "김상욱 울산시장, 현대차 정의선 회장에 미래산업 4대 공동협력 제안",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614014?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "계엄 2년 국정 혼란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T07:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[칼럼] 계엄 2주년, 국민의힘이 서야 할 곳은 거리가 아닌 반성이 먼저...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-03T08:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468849?sid=102"
-    },
-    {
-     "title": "[12·3 계엄 2년] 인권위, '尹방어권 보장 권고' 대국민 사과…시민사회...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-03T08:19:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749924"
-    },
-    {
-     "title": "계엄 2년, 아직도 먼 내란 청산의 길",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-03T08:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026946"
-    }
-   ]
-  },
-  {
-   "keyword": "내년 국비 확보 시도",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T07:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "허태정 \"반도체 거점 연구소 첫 국비, 정부·국회 직접 설득\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-03T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538266?sid=102"
-    },
-    {
-     "title": "슈퍼 예산에도 … 지자체 국비 잔치 희비",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773103?sid=102"
-    },
-    {
-     "title": "충청권 사상 첫 국비 30조 시대… ‘연 5조’ 대전·충남 통합 논의 다시...",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-03T07:48:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261203010001306"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1997,
   "matched": 953,
-  "avgLeadMin": 738,
+  "avgLeadMin": 740,
   "recent": [
+   {
+    "keyword": "이만희 보석 허가",
+    "hitKeyword": "김세의 보석 허가",
+    "hitAt": "2026-12-03T18:00:00+09:00",
+    "leadMin": 1887
+   },
+   {
+    "keyword": "코스피 5500선 회복",
+    "hitKeyword": "코스피 5500선 회복",
+    "hitAt": "2026-12-03T18:00:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "천천히 강렬하게",
     "hitKeyword": "천천히 강렬하게 제작 발표",
@@ -450,18 +526,6 @@
     "hitKeyword": "LG전자 IPMX 공개",
     "hitAt": "2026-12-03T16:30:00+09:00",
     "leadMin": 6102
-   },
-   {
-    "keyword": "LG전자, 멕시코 대학 체험공간 마련",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6062
-   },
-   {
-    "keyword": "안정환 성시경 마음의 빚",
-    "hitKeyword": "성시경 라면 매출",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6062
    }
   ]
  }
