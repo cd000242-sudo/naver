@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T15:31:55.470Z",
+ "builtAt": "2026-12-03T15:41:59.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,235 +8,138 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "청문회 출석하는 젠슨 황",
+   "keyword": "젠슨 황 상원 청문회",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 15,
-   "press": 14,
+   "articles90": 42,
+   "recent20": 12,
+   "press": 20,
    "firstArticleAt": "2026-12-03T14:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "워런 \"젠슨 황, 거듭 거짓말\"…스콧 \"수습할지 은폐할지 선택하라\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T15:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419976?sid=104"
+     "title": "뉴욕증시, 엔비디아 청문회·보안 우려에 하락…다우 0.56%↓",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-03T15:40:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102593"
     },
     {
-     "title": "청문회 출석해 발언하는 젠슨 황",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T15:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326238?sid=104"
+     "title": "'젠슨황 청문회 핵심인물' 앨리스황은 어디에…中정부가 숨겼나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479986?sid=104"
     },
     {
-     "title": "젠슨 황 '청문회 증인 선서'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326237?sid=104"
+     "title": "젠슨 황 \"메가스피드의 中 우회 공급 없었다고 믿어…기밀 제공 안 해\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-03T15:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447975"
     }
    ]
   },
   {
-   "keyword": "내년 예산 확정",
+   "keyword": "국민 주권의 날",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 8,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T14:22:00.000Z",
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T14:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 10개 만들기 후보 결정 전…“경북대 유력” 예산 700억 늘었다",
+     "title": "이재명 대통령 2·3 비상계엄 사태 2년\"국민주권 원리와 동떨어진 일련...",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-03T15:32:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074377"
+    },
+    {
+     "title": "국민주권의 날 첫 기념식…이재명 대통령, 내란 가담 철저 단죄·개헌 추...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T15:32:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633194"
+    },
+    {
+     "title": "[사진] 계엄 2년, 첫 국민주권의 날…대통령 “반드시 내란 종식”",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570079?sid=102"
-    },
-    {
-     "title": "보훈예산 7조 원 시대 개막…참전명예수당 역대 최대 10만원 인상",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-03T15:20:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457090"
-    },
-    {
-     "title": "국방예산 사상 첫 70조 원 돌파…2027년 '강한 군대' 구축에 72.7조 투입",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-03T15:18:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457087"
+     "publishedAt": "2026-12-03T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570083?sid=100"
     }
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "농어촌 기본소득 선정",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T14:02:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회를 밝힌 1만여 개의 빛…첫 '국민주권의 날'",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-03T15:12:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321504"
+     "title": "담양·양구·영동… ‘농어촌 기본소득’ 19곳 추가",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-03T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013355?sid=101"
     },
     {
-     "title": "李 국민주권의날 첫 기념식...민주주의 수호 강조",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-03T14:56:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108604"
+     "title": "담양-영동 등 19개 군, 내년부터 농어촌기본소득",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767326?sid=101"
     },
-    {
-     "title": "12·3 국민주권의 날 첫 기념식…공휴일 가능성도",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T14:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292774"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌 기본소득 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T14:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "양구·고성군민도 '월 15만원' 기본소득",
      "press": "kado.net",
      "publishedAt": "2026-12-03T15:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000215109?sid=100"
-    },
-    {
-     "title": "월 15만원 상품권 준다…‘농어촌 기본소득’ 36개 군으로 확대",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570046?sid=101"
-    },
-    {
-     "title": "충북 괴산·영동·단양, 농어촌 기본소득 '전원 선정'…내년부터 매달 ...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-03T14:41:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324768"
     }
    ]
   },
   {
-   "keyword": "김정은 톈진 방문 시찰",
+   "keyword": "차기 신한은행장에 김정남",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T14:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유람선 타고 톈진 야경 즐겼다…’경제’ 코스로 방중 끝낸 김정은",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570076?sid=104"
-    },
-    {
-     "title": "북중 정상외교 '동맹·경협' 에 방점, 김정은 경제로 방중 마무리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T14:59:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001435"
-    },
-    {
-     "title": "김정은 국빈 방중 마치고 귀국길, 톈진서 '경제 해법' 구상",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T14:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001434"
-    }
-   ]
-  },
-  {
-   "keyword": "양자내성암호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T15:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "앤트로픽·오픈AI 등 8개 사, 양자내성암호 전환 촉구…정부는 즉각적 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T15:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180251"
-    },
-    {
-     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570065?sid=104"
-    },
-    {
-     "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 가속 권고",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T15:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849712"
-    }
-   ]
-  },
-  {
-   "keyword": "금융 포용",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T14:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T15:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다 … 다국어 상담·금융교...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-03T15:20:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93165"
+     "title": "신한은행장에 김정남",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-03T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013354?sid=101"
+    },
+    {
+     "title": "차기 신한은행장에 김정남 내정",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767327?sid=101"
     },
     {
      "title": "신한금융, 차기 신한은행장에 김정남…정상혁 행장은 신한투자증권 이...",
      "press": "beyondpost.co.kr",
      "publishedAt": "2026-12-03T15:16:00.000Z",
      "link": "http://www.beyondpost.co.kr/view.php?ud=20261203235535440be44c0aacd_30"
-    },
-    {
-     "title": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞...",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-03T14:06:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108527"
     }
    ]
   },
   {
-   "keyword": "세무사 수석 영장 기각",
+   "keyword": "세무사 구속영장 기각",
    "sources": [
     "signal.bz"
    ],
@@ -268,12 +171,108 @@
    ]
   },
   {
-   "keyword": "병역",
+   "keyword": "사우디 시리아 장교 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T14:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
+    },
+    {
+     "title": "사우디서 시리아군 4명 사망...후티 공격설",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441985?sid=104"
+    },
+    {
+     "title": "사우디 주둔 시리아군 장교 4명 사망…\"후티 공격이 원인\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479982?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "하나증권, 정영균과 박재현 각자대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T14:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하나증권 각자대표 정영균-박재현",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767309?sid=101"
+    },
+    {
+     "title": "하나증권, 각자대표 체제 전환 … 정영균·박재현 대표 후보 추천",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-03T14:38:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93159"
+    },
+    {
+     "title": "하나증권, 각자대표 체제로 전환…관리대표 정영균·WM대표 박재현",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-03T14:32:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612032326351282be44c0aacd_30"
+    }
+   ]
+  },
+  {
+   "keyword": "양자내성암호",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T15:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "앤트로픽·오픈AI 등 8개 사, 양자내성암호 전환 촉구…정부는 즉각적 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-03T15:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180251"
+    },
+    {
+     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570065?sid=104"
+    },
+    {
+     "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 가속 권고",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T15:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849712"
+    }
+   ]
+  },
+  {
+   "keyword": "병역",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T15:01:00.000Z",
    "exclusive": false,
@@ -302,7 +301,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2000,
+  "flagged": 2004,
   "matched": 960,
   "avgLeadMin": 750,
   "recent": [
