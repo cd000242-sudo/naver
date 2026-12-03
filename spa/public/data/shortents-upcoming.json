@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:00:33.910Z",
+ "builtAt": "2026-12-03T12:10:37.448Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,64 +8,95 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "세무사 수석 구속영장 기각",
+   "keyword": "세무사 구속영장 기각",
    "sources": [
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 46,
-   "recent20": 14,
-   "press": 40,
+   "articles90": 49,
+   "recent20": 8,
+   "press": 43,
    "firstArticleAt": "2026-12-03T11:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'AI 커닝' 세무사시험 수석, 구속 피했다…법원 \"증거인멸·도망 우려 적...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-03T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981104?sid=102"
+    },
+    {
+     "title": "법원, 'AI 이용 세무사시험 부정행위 자수' 수석합격자 구속영장 기각",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-03T12:04:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245087"
+    },
+    {
      "title": "AI로 세무사 시험 부정행위…수석 합격자 구속영장 기각",
      "press": "g-enews.com",
      "publishedAt": "2026-12-03T11:58:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612032052264634ea13369bfa_1"
-    },
-    {
-     "title": "'AI 커닝' 세무사 수석 영장 기각…자수 참작 영향",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932736?sid=161"
-    },
-    {
-     "title": "‘AI 부정행위’ 세무사 수석 합격자 구속영장 기각",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162718?sid=102"
     }
    ]
   },
   {
-   "keyword": "국민주권의날",
+   "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 14,
+   "articles90": 18,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T10:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 \"대법원장 탄핵 반대해달라\" 李 대통령 \"그런 얘기 하는 거 아냐...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969439?sid=100"
+    },
+    {
+     "title": "국민주권의날 무대 찢은 이기인...\"내란몰이 멈추자\", \"조희대 탄핵 반...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133479"
+    },
+    {
+     "title": "개혁신당 이기인, 李 대통령 만나 \"대법원장 탄핵 반대해달라\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450595?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의 날 기념식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-03T11:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'국민주권의날' 기념식 참석한 이 대통령, \"내란 가담자 철저한 단죄\" [...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362816?sid=100"
+     "title": "계엄 2년, 국회서 첫 ‘국민주권의 날’ 기념식…국민의힘 지도부 불참",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030275"
     },
     {
-     "title": "[12·3계엄 2년] 응원봉으로 국회 다시 밝힌 첫 '국민주권의 날'…李 \"빛...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-03T11:41:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749959"
+     "title": "국민주권의날 무대 찢은 이기인...\"내란몰이 멈추자\", \"조희대 탄핵 반...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133479"
     },
     {
      "title": "'국민주권의 날 기념식' 참석한 李 대통령 \"내란의 완전한 종식 이뤄낼...",
@@ -80,136 +111,137 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T10:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금융위 신임 사무처장에 전요섭 금융정책국장 임명",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-03T11:44:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769729"
-    },
-    {
-     "title": "금융위 신임 사무처장에 전요섭 정책국장",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T11:32:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656700"
-    },
-    {
-     "title": "금융위, 신임 사무처장에 전요섭 금융정책국장 임명",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705852?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 학력 누락 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T10:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, 원광보건대 졸업 이력 누락 사과",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T11:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292678"
-    },
-    {
-     "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013325?sid=100"
-    },
-    {
-     "title": "‘연세대’ 한준호, 원광보건대 졸업 누락 사과하며 “IQ는 154”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-03T11:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889170?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-03T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 톈진서 일정 하루 연장…도시 건설 등 시찰",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T11:54:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545925"
+     "title": "신임 금융위 사무처장에 전요섭 금융정책국장",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T12:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361774?sid=101"
     },
     {
-     "title": "[뉴스초점] 김정은, 첫 국빈방중 마무리…북중 밀착 과시",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932730?sid=104"
+     "title": "금융위 사무처장에 전요섭 … 가계부채·지배구조 개혁 이끈 정책통",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T12:00:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350436.html"
     },
     {
-     "title": "김정은, 톈진항·기업 시찰...밀착 노골화, 비핵화 뒷전",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T11:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441918?sid=104"
+     "title": "금융위 신임 사무처장에 전요섭 금융정책국장 임명",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-03T11:44:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769729"
     }
    ]
   },
   {
-   "keyword": "급성심장정지 생존율",
+   "keyword": "NSC 상임위 한미 현안",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-03T10:34:00.000Z",
+   "firstArticleAt": "2026-12-03T11:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "일반인 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T11:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486946?sid=102"
+     "title": "美 ‘쿠팡 과징금’ 압박에…靑 NSC서 ‘미국 기업 차별’ 주장 점검(종...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T11:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419960?sid=100"
     },
     {
-     "title": "전남 급성심정지 생존율 4.8%…전국 최하위",
-     "press": "kwangju.co.kr",
-     "publishedAt": "2026-12-03T11:56:00.000Z",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1796298600806021277"
+     "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209300?sid=101"
     },
     {
-     "title": "급성심정지 환자 생존율·뇌기능 회복률 사상 '최대'",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-03T10:34:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248221"
+     "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T11:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450586?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "초2 딸 사교육 7개 비교",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T10:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이지혜, 초2 딸 사교육만 7개인데…\"주변 엄마들에 비하면 안 시키는 것...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T11:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130356"
+    },
+    {
+     "title": "이지혜, 초2 딸 학습법 공개 \"사교육 7개 소화 중\" (관종언니)",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-03T11:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055140"
+    },
+    {
+     "title": "이지혜, 초2 딸 사교육만 7개..워킹맘 고충 \"라이딩 못 해 홈 레슨 多\"[관...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-03T10:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491860"
+    }
+   ]
+  },
+  {
+   "keyword": "agf",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T11:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
+    },
+    {
+     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
+    },
+    {
+     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
     }
    ]
   },
   {
    "keyword": "공격하는 실바",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-12-03T10:53:00.000Z",
    "exclusive": false,
@@ -218,30 +250,66 @@
     {
      "title": "공격하는 실바",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T11:40:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016479939"
-    },
-    {
-     "title": "[포토] 실바, 멀리 보고 때린다",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
+     "publishedAt": "2026-12-03T12:02:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016479952"
     },
     {
      "title": "[포토] 실바, 강력한 직선 공격",
      "press": "sportschosun.com",
      "publishedAt": "2026-12-03T11:16:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
+    },
+    {
+     "title": "[포토] 실바, 멀리 보고 때린다",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
-  "matched": 946,
-  "avgLeadMin": 728,
+  "flagged": 2001,
+  "matched": 952,
+  "avgLeadMin": 729,
   "recent": [
+   {
+    "keyword": "젠슨 황 앨리스 황 스파이",
+    "hitKeyword": "앨리스 황 직책 요청",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 2682
+   },
+   {
+    "keyword": "젠슨 황, 앨리스 황 의심 안 해",
+    "hitKeyword": "앨리스 황 직책 요청",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 2641
+   },
+   {
+    "keyword": "앨리스 황, 젠슨 황 청문회 증언",
+    "hitKeyword": "앨리스 황 직책 요청",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 170
+   },
+   {
+    "keyword": "세종 흉기난동 유족",
+    "hitKeyword": "세종 유족 입장문 발표",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "목포 심정지 영아 학대 수사",
+    "hitKeyword": "목포 영아 학대 수사",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "목포 심정지 영아 학대 의심 수사",
+    "hitKeyword": "목포 영아 학대 수사",
+    "hitAt": "2026-12-03T21:00:00+09:00",
+    "leadMin": 30
+   },
    {
     "keyword": "비트코인",
     "hitKeyword": "비트코인 급락",
@@ -265,42 +333,6 @@
     "hitKeyword": "김정은 톈진 방문",
     "hitAt": "2026-12-03T19:30:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "베스티 해령",
-    "hitKeyword": "베스티 유퀴즈 출연",
-    "hitAt": "2026-12-03T19:00:00+09:00",
-    "leadMin": 1248
-   },
-   {
-    "keyword": "베스티 역주행",
-    "hitKeyword": "베스티 유퀴즈 출연",
-    "hitAt": "2026-12-03T19:00:00+09:00",
-    "leadMin": 1238
-   },
-   {
-    "keyword": "베스티 인당 빚 1억",
-    "hitKeyword": "베스티 유퀴즈 출연",
-    "hitAt": "2026-12-03T19:00:00+09:00",
-    "leadMin": 1228
-   },
-   {
-    "keyword": "베스티",
-    "hitKeyword": "베스티 유퀴즈 출연",
-    "hitAt": "2026-12-03T19:00:00+09:00",
-    "leadMin": 1207
-   },
-   {
-    "keyword": "베스티 5년 1억 빚",
-    "hitKeyword": "베스티 유퀴즈 출연",
-    "hitAt": "2026-12-03T19:00:00+09:00",
-    "leadMin": 755
-   },
-   {
-    "keyword": "100일의 거짓말",
-    "hitKeyword": "100일의 거짓말 종방연",
-    "hitAt": "2026-12-03T18:30:00+09:00",
-    "leadMin": 685
    }
   ]
  }
