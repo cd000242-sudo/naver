@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T19:03:13.234Z",
+ "builtAt": "2026-12-03T19:13:17.170Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,29 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T17:35:00.000Z",
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T18:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T19:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480001?sid=104"
+    },
+    {
+     "title": "美 민주당, 젠슨 황 '中 연계 의혹' 추가 조사 예고…\"오늘은 시작일 뿐...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-03T19:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447986"
+    },
     {
      "title": "젠슨 황 \"앨리스 황과 성관계, 2024년 시작돼 올해 초까지\"",
      "press": "radiokorea.com",
      "publishedAt": "2026-12-03T19:00:00.000Z",
      "link": "https://www.radiokorea.com/news/article.php?uid=511553"
-    },
-    {
-     "title": "\"정말 잔인한 청문회였다\" ...3시간여만에 종료 [젠슨 황 청문회]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T18:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361809?sid=104"
-    },
-    {
-     "title": "中 여성과 1년 불륜 젠슨 황 “우린 사랑은 아니었다”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T18:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013422?sid=104"
     }
    ]
   }
