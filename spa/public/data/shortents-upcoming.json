@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T18:43:06.655Z",
+ "builtAt": "2026-12-03T18:53:09.883Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T17:15:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T17:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 “中 여성과 1년여 불륜… 우린 사랑은 아니었다”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-03T18:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013422?sid=104"
+    },
     {
      "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 하반기부터 올해 초까지\"",
      "press": "news.tvchosun.com",
@@ -33,12 +39,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-03T18:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005450608?sid=104"
-    },
-    {
-     "title": "젠슨 황 \"앨리스 황과의 성관계, 2024년 시작돼 올해 초까지\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T18:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539906?sid=104"
     }
    ]
   }
