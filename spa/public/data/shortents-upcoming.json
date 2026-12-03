@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T18:12:56.233Z",
+ "builtAt": "2026-12-03T18:22:59.526Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,36 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "젠슨 황 청문회 출석",
+   "keyword": "젠슨황 청문회",
    "sources": [
-    "nate"
+    "signal.bz",
+    "nate",
+    "google"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T16:43:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 하반기부터 올해 초까지\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T18:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655168?sid=100"
+     "title": "젠슨황 \"앨리스 황과 성관계 올초까지\"…제재 중에도 '불륜' 시인",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T18:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450608?sid=104"
     },
     {
-     "title": "젠슨 황, 엔비디아칩 중국 밀반입 공개석상 첫 인정",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T18:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216853?sid=104"
+     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 말부터 올해 초까지\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T17:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932801?sid=104"
     },
     {
-     "title": "젠슨 황, 칩 中 밀반입 첫 공개 인정…\"의도적 전용은 없었다\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T18:01:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000015"
+     "title": "젠슨황, 엔비디아 칩 中밀반입 첫 공개 인정…스파이 연루설은 부인",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T17:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450607?sid=104"
     }
    ]
   }
