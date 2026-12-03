@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T08:29:16.565Z",
+ "builtAt": "2026-12-03T08:39:20.185Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,198 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "김정남 신한은행장 내정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 67,
-   "recent20": 22,
-   "press": 62,
-   "firstArticleAt": "2026-12-03T07:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신한은행장에 김정남 신한펀드파트너스 대표…정상혁 현 행장은 신한증...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T08:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419881?sid=101"
-    },
-    {
-     "title": "신한은행장에 김정남...정상혁 행장은 증권대표로 이동",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-03T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274919?sid=101"
-    },
-    {
-     "title": "차기 신한은행장 김정남... 정상혁, 증권 대표로",
-     "press": "ilovepc.co.kr",
-     "publishedAt": "2026-12-03T08:26:00.000Z",
-     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61570"
-    }
-   ]
-  },
   {
    "keyword": "농어촌 기본소득 선정",
    "sources": [
     "nate"
    ],
-   "articles90": 93,
-   "recent20": 33,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T07:34:00.000Z",
+   "articles90": 92,
+   "recent20": 31,
+   "press": 51,
+   "firstArticleAt": "2026-12-03T07:44:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "담양군, 821억 원 규모 기본소득 추진…4인 가구 연 720만 원",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-03T08:28:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889471"
+     "title": "충북 영동·괴산·단양, 농어촌 기본소득 '모두' 선정",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-03T08:38:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454821"
     },
     {
-     "title": "담양군 '농어촌기본소득' 선정…面 지역 등에 812억 '수혈'",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T08:26:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890190"
+     "title": "천안 종축장이전추진위, 함평군 농어촌기본소득 시범지역 선정 환영",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-03T08:38:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454790"
     },
     {
-     "title": "전남광주 농어촌 기본소득 8개 군 추가 선정...전국 최다",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-03T08:26:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564800"
+     "title": "양구·고성 농어촌기본소득 시범사업 선정…강원 4곳으로 확대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479752?sid=102"
     }
    ]
   },
   {
-   "keyword": "계엄 2년 책임과 사과",
+   "keyword": "코스피 5500선 회복",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-03T07:01:00.000Z",
-   "exclusive": true,
+   "articles90": 32,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-03T07:10:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[칼럼] 계엄 2주년, 국민의힘이 서야 할 곳은 거리가 아닌 반성이 먼저...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-03T08:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468849?sid=102"
+     "title": "코스피, 온기 돌아오나···한 달 만에 5500선 탈환",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T08:36:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500486"
     },
     {
-     "title": "[12·3 계엄 2년] 인권위, '尹방어권 보장 권고' 대국민 사과…시민사회...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-03T08:19:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749924"
+     "title": "코스피 5500선 회복·닛케이 1.61%↑…중국·홍콩은 약세",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-03T08:26:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49503"
     },
     {
-     "title": "[12·3 비상계엄 2주기] 인권위 반쪽사과·김건희 징역 5년·반성 없는 尹",
-     "press": "newspost.kr",
+     "title": "[증시 오늘] 외국인·기관 쌍끌이…코스피 5500선 회복",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-03T08:24:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612030030"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 계엄 사과",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 34,
+   "recent20": 4,
+   "press": 30,
+   "firstArticleAt": "2026-12-03T07:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보수 진영서도 나온 '계엄 성찰론'…장동혁 대표, 외연 확장 과제",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450542?sid=100"
+    },
+    {
+     "title": "반성 외친 한동훈, 말 아낀 장동혁… 엇갈린 계엄 2주년",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-03T08:30:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239345"
+    },
+    {
+     "title": "한동훈 \"민주당 헌정파괴에 힘 합쳐 싸워야...윤, 계엄 사과하길\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441854?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 국빈 방중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 38,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-03T07:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "톈진 찾은 김정은, 中 지역경제 발전 관심",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T08:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361675?sid=101"
+    },
+    {
+     "title": "첫 국빈 방중 끝내고 귀국길 오른 김정은…시진핑과 밀착 과시",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407884?sid=104"
+    },
+    {
+     "title": "김정은, 톈진항 등 시찰…“도시 건설 경험 교류”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306428?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "항소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T07:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'골수암 의심' 아내 부탁에 살해…60대 남편 항소심도 '실형'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T08:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361660?sid=102"
+    },
+    {
+     "title": "한덕수, '헌법재판관 미임명' 1심 징역 3년에 불복 항소",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-03T08:20:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612031632092749b50722e900_12"
+    },
+    {
+     "title": "전 연인 살해 후 시신 유기한 김영우…항소심서도 23년",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-03T08:20:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=946546"
+    }
+   ]
+  },
+  {
+   "keyword": "엔화 환율",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T07:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원·엔 환율 820원, 19년여 만에 최저",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T08:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361678?sid=101"
+    },
+    {
+     "title": "엔화 가치, 원화 대비 19년 만의 최저...바닥은 어디?",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-03T08:30:00.000Z",
+     "link": "http://coinreaders.com/275481"
+    },
+    {
+     "title": "[포토] '엔화 820원대'",
+     "press": "newscj.com",
      "publishedAt": "2026-12-03T08:18:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228090"
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454516"
     }
    ]
   },
@@ -111,74 +208,108 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T07:03:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T07:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "북한 태권도, 유네스코 인류무형유산 대표목록에 올라",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-03T07:56:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093016"
+     "title": "북한 태권도, 유네스코 인류무형유산 단독 등재…'남북 공동' 무산",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-03T08:38:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888028"
     },
     {
-     "title": "北, 태권도 유네스코 등재 … 남북공동 무산",
+     "title": "북한 태권도, 유네스코 인류무형문화유산 단독 등재",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772997?sid=103"
+     "publishedAt": "2026-12-03T08:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110070?sid=102"
     },
     {
-     "title": "태권도, 결국 北의 인류무형유산으로…공동등재 무산",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689136?sid=103"
+     "title": "북 태권도, 유네스코 무형유산 단독 등재",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306435?sid=103"
     }
    ]
   },
   {
-   "keyword": "안보현 첫 사극 도전",
+   "keyword": "윤석열 옥중 기도문",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T07:02:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 안보현, 복서 출신 장군의 묵직한 안방 출정 [IZE 포커스]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-03T08:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021487"
+     "title": "범여권, 尹 부부 옥중 기도문에 \"방화범이 소방서 설비 점검 걱정하나\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-03T08:32:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321492"
     },
     {
-     "title": "연예계 음주운전으로 난리인데…'20년차' 수현, 첫 사극에 \"술 먹는 캐릭...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-03T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787395"
+     "title": "민주당 “윤석열 기도문, 반성·회개 빙자한 ‘윤 어게인’ 선동”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T08:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306427?sid=100"
     },
     {
-     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014362518"
+     "title": "민주·혁신·진보당, 윤석열 부부 옥중 기도문 비판...“반성과 사죄가...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T08:16:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73956"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 이혁 주일대사",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T07:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이혁 주일대사 \"한일관계, 수교 이래 최상…과거사 해결 노력\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-03T08:36:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177462?division=NAVER"
+    },
+    {
+     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T08:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203155443409"
+    },
+    {
+     "title": "이혁 주일대사 \"튼튼한 한일 관계, 다른 강국과의 관계에 '레버리지'\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407878?sid=100"
     }
    ]
   },
   {
    "keyword": "김상욱",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T07:04:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T07:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,6 +336,7 @@
   {
    "keyword": "내년 국비 확보 10조 돌파",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -235,35 +367,35 @@
    ]
   },
   {
-   "keyword": "발언하는 이혁 주일대사",
+   "keyword": "안보현의 도전 사극",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-03T07:39:00.000Z",
+   "firstArticleAt": "2026-12-03T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T08:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203155443409"
+     "title": "연예계 음주운전으로 난리인데…'20년차' 수현, 첫 사극에 \"술 먹는 캐릭...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787395"
     },
     {
-     "title": "이혁 주일대사 \"튼튼한 한일 관계, 다른 강국과의 관계에 '레버리지'\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407878?sid=100"
+     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014362518"
     },
     {
-     "title": "이혁 주일대사 \"한일 관계 수교 이래 최고…과거사 직시·해결 노력\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325817?sid=100"
+     "title": "'정도전'과 '재벌집' 만났을 때... ‘신의 구슬’, 안보현·이성민이 뛴...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-03T07:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648694"
     }
    ]
   },
@@ -302,10 +434,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1996,
-  "matched": 955,
-  "avgLeadMin": 738,
+  "flagged": 1998,
+  "matched": 957,
+  "avgLeadMin": 736,
   "recent": [
+   {
+    "keyword": "천천히 강렬하게",
+    "hitKeyword": "천천히 강렬하게 제작 발표",
+    "hitAt": "2026-12-03T17:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "30대 여성 살해 피의자 구속",
+    "hitKeyword": "대전 여성 강도살인 구속",
+    "hitAt": "2026-12-03T17:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "김정남 신한은행장 내정",
+    "hitKeyword": "김정남 은행장 내정",
+    "hitAt": "2026-12-03T17:30:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "김정은 톈진 방문 시찰",
     "hitKeyword": "김정은 톈진 방문",
@@ -347,24 +497,6 @@
     "hitKeyword": "성시경 라면 매출",
     "hitAt": "2026-12-03T16:30:00+09:00",
     "leadMin": 6062
-   },
-   {
-    "keyword": "LG전자, 멕시코 대학 체험공간",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6042
-   },
-   {
-    "keyword": "LG전자, 멕시코 대학에 체험공간",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6022
-   },
-   {
-    "keyword": "LG전자, 멕시코 대학에 체험공간 마련",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6001
    }
   ]
  }
