@@ -1,6 +1,8 @@
 // Test helper: builds synthetic press-style watermark variants on top of clean images.
 // The overlays mimic what news agencies and broadcasters burn into photos (credit text,
-// logo boxes, caption bars). Sizes are relative to the image so any fixture resolution works.
+// logo boxes, caption bars). Tests use pinned transparent PNGs: SVG text otherwise depends
+// on the host's installed fonts and Ubuntu substitutes the Korean glyphs differently.
+// The SVG definitions below are retained for reviewed, explicit fixture regeneration.
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -87,13 +89,26 @@ export const WATERMARK_VARIANTS: WatermarkVariant[] = [
   },
 ];
 
-/** Burns the variant onto the image and re-encodes as JPEG, as a publisher would. */
+export function watermarkOverlayFilename(variant: WatermarkVariant, width: number, height: number): string {
+  const index = WATERMARK_VARIANTS.indexOf(variant);
+  if (index < 0 || width !== 800 || ![600, 800].includes(height)) {
+    throw new Error(`Unrecorded watermark fixture: ${width}x${height}`);
+  }
+  return `overlay-${index + 1}-${width}x${height}.png`;
+}
+
+/** Reads the same glyph pixels on every OS; never falls back to host font rendering. */
+export function loadWatermarkOverlay(variant: WatermarkVariant, width: number, height: number): Buffer {
+  return readFileSync(join(FIXTURE_DIR, watermarkOverlayFilename(variant, width, height)));
+}
+
+/** Burns the recorded variant onto the image and re-encodes as JPEG, as a publisher would. */
 export async function applyVariant(base: Buffer, variant: WatermarkVariant): Promise<Buffer> {
   const meta = await sharp(base).metadata();
   const w = meta.width ?? 0;
   const h = meta.height ?? 0;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${variant.body(w, h)}</svg>`;
-  return sharp(base).composite([{ input: Buffer.from(svg) }]).jpeg({ quality: 82 }).toBuffer();
+  const overlay = loadWatermarkOverlay(variant, w, h);
+  return sharp(base).composite([{ input: overlay }]).jpeg({ quality: 82 }).toBuffer();
 }
 
 /** Clean-image stress variants that must NOT be flagged: sensor grain and heavy recompression. */

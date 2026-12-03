@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 15
 
     env:
-      # 네이티브 바이너리 다운로드 스킵 (CI에서는 필요 없음, 속도 + 비용 절감)
+      # Browser tests use the hosted runner's Chrome; Electron is installed explicitly below.
       PUPPETEER_SKIP_DOWNLOAD: '1'
       PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
       # Electron 바이너리 skip (tsc/test에는 불필요)
@@ -42,6 +42,17 @@ jobs:
 
       - name: Install dependencies
         run: npm ci --ignore-scripts
+
+      - name: Configure hosted Chrome for browser tests
+        run: |
+          chrome_path="$(command -v google-chrome)"
+          test -x "$chrome_path"
+          echo "PUPPETEER_EXECUTABLE_PATH=$chrome_path" >> "$GITHUB_ENV"
+          "$chrome_path" --version
+
+      - name: Verify sandboxed browser launch
+        run: |
+          node --input-type=module -e "import puppeteer from 'puppeteer'; const browser = await puppeteer.launch({headless: true, timeout: 10000}); await browser.close();"
 
       - name: Generate build constants
         run: node scripts/sync-build-define.mjs
