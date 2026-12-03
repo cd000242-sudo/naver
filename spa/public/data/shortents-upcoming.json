@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T00:26:23.183Z",
+ "builtAt": "2026-12-03T00:36:26.577Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "내년 예산 역대 최대",
+   "keyword": "내년 예산 확정",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 86,
-   "recent20": 27,
-   "press": 56,
-   "firstArticleAt": "2026-12-02T23:00:00.000Z",
+   "recent20": 51,
+   "press": 54,
+   "firstArticleAt": "2026-12-03T00:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "국토부 내년 예산 69.4조 역대 최대…공공주택 21.8만호 공급",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547381?sid=101"
+     "title": "부산시 내년 국비 11조…동남권투자공사 마중물 500억 원 반영",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216459?sid=102"
     },
     {
-     "title": "산업부 내년 예산 13.4조…제조 AI·반도체·자원안보에 투자 확대",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547380?sid=101"
+     "title": "내년 과기정통부 예산 29.7조원...AI･첨단과학기술 본격 투자",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613606?sid=105"
     },
     {
-     "title": "충남도, 내년 국비 13조5722억 확보…박수현 지사 \"미반영 사업 논리 보...",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-03T00:24:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457041"
+     "title": "'AI 커닝' 감독에 213억…노동부 예산, 국회서 1864억 증액",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216457?sid=102"
     }
    ]
   },
@@ -47,94 +48,127 @@
    "sources": [
     "daum"
    ],
-   "articles90": 35,
-   "recent20": 8,
-   "press": 35,
+   "articles90": 37,
+   "recent20": 6,
+   "press": 37,
    "firstArticleAt": "2026-12-02T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "삼성SDI, 美서 LFP ESS 첫 출하…북미 현지 생산 확대",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-03T00:34:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306421"
+    },
+    {
+     "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 출하",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-03T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492685?sid=105"
+    },
+    {
      "title": "삼성SDI, 美서 LFP ESS 설루션 'SBB 2.0' 첫 출하…LFP로 소재 다변화",
      "press": "news1.kr",
      "publishedAt": "2026-12-03T00:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009324153?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 비상계엄 2년",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2026-12-02T23:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령, '계엄 2년' 맞아 \"위대하신 국민 여러분 감사하고 사랑한다...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-03T00:34:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173513"
     },
     {
-     "title": "삼성SDI, 美서 만든 LFP 탑재 ESS 첫 출하…\"북미 시장 공략\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360452?sid=101"
+     "title": "李 대통령 \"친위쿠데타 막아준 국민께 감사…더 나은 미래 만들 것\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-03T00:34:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321426"
     },
     {
-     "title": "삼성SDI, 美서 LFP 탑재 ESS 솔루션 첫 출하…북미 사업 확대",
-     "press": "lcnews.co.kr",
-     "publishedAt": "2026-12-03T00:22:00.000Z",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212465"
+     "title": "李대통령 “성공확률 90% 친위쿠데타…국민이 목숨 걸고 싸워 좌절시켰...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772624?sid=100"
     }
    ]
   },
   {
    "keyword": "톈진 방문한 김정은",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 39,
+   "articles90": 37,
    "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-02T22:58:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-02T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[조용성의 현실중국] 김정은, 중국 발전모델 이식해 경제 현대화 추진한...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T00:24:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203091011410"
+     "title": "김정은, 어제 톈진도 방문...오후 평양도착 할 듯",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441605?sid=100"
     },
     {
-     "title": "김정은, 톈진 일정 끝 '귀국길'…北 '핵보유국 지위' 묵인 성과",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-03T00:20:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905397"
+     "title": "김정은 톈진 일정엔 中서열 4위 동행…마지막까지 국빈 예우",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T00:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009324169?sid=104"
     },
     {
-     "title": "김정은, 시진핑이 찾았던 中 톈진 인형 가게까지 방문… “중국 활용한...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T00:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013201?sid=104"
+     "title": "北 김정은, 중국 톈진 방문…\"도시건설 경험 교류\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-03T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143508?sid=100"
     }
    ]
   },
   {
-   "keyword": "국제유가 호르무즈 상승",
+   "keyword": "김민수 레인저스 데뷔골",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T22:58:00.000Z",
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-02T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[개장시황] 코스피, 외국인·기관 매수에 강보합…코스닥 1%대 상승",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-03T00:22:00.000Z",
-     "link": "https://www.viva100.com/article/20261203500224"
+     "title": "드디어 터졌다! 김민수, 16경기 만에 레인저스 데뷔골…감독도 “최고 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-03T00:25:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153037"
     },
     {
-     "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395349?sid=101"
+     "title": "레인저스 김민수, 스코틀랜드 데뷔골…16경기 만에 쐐기포",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T00:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292163"
     },
     {
-     "title": "뉴욕증시, AI주 약세 속 혼조세…다우 7거래일 연속 상승",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547374?sid=104"
+     "title": "韓 축구 유망주 김민수·김예건, 유럽 무대서 나란히 득점포",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T00:23:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/469/0000969234"
     }
    ]
   },
@@ -177,157 +211,125 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T23:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 엔비디아 칩 중국 반출 인정... 여야 의원들 질타",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-03T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538146?sid=104"
-    },
-    {
-     "title": "\"떠나 있었는데 모르셨죠?\" 젠슨 황 농담 뒤에 숨은 의혹",
-     "press": "fortunekorea.co.kr",
-     "publishedAt": "2026-12-03T00:20:00.000Z",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54972"
-    },
-    {
-     "title": "젠슨 황, 또 사고쳤다...반도체 ‘충격’",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-03T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114086?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "박민영 김현이 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
    "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박민영, ‘오토바이 대역’ 故 김현이 마지막 촬영 공개…“다시 만나자...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285152"
-    },
-    {
-     "title": "박민영, 마지막 '작별 인사' 전했다…하늘로 떠난 故 김현이에 \"다시 만...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-03T00:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410442"
-    },
-    {
-     "title": "박민영, 액션배우 김현이 추모 \"예쁜 현이, 다시 만나자\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-03T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762677"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 엔비디아 GPU 훈련",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-02T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中기업들, 엔비디아 PC용 칩 대량 결합해 AI 훈련모델 개발",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-02T23:32:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656135"
-    },
-    {
-     "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
-    },
-    {
-     "title": "중국 AI 기업들, 규제 우회로 찾았나…\"엔비디아 PC용 칩으로 훈련\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980958?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "워렌 버핏",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "press": 10,
    "firstArticleAt": "2026-12-02T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융위기 때 BYD에 베팅한 버핏…전기차 성장사에 남긴 발자취",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-02T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448000?sid=103"
+     "title": "젠슨 황은 복귀했는데…'불륜 의혹' 女부사장 휴직, GTC서도 빠져",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450032?sid=104"
     },
     {
-     "title": "“내가 죽으면 주가 오를 것”…96세 버핏의 예측, 실제로 벌어진 일",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-02T23:48:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179926"
+     "title": "美하원 정보위, 젠슨 황에 9일 청문회 출석 요구",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T00:28:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000159"
     },
     {
-     "title": "애플 홈의 흑백 첫 화면…워런 버핏 향한 추모 물결 [소셜픽]",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-02T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523695?sid=104"
+     "title": "젠슨 황, 엔비디아 칩 중국 반출 인정... 여야 의원들 질타",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538146?sid=104"
     }
    ]
   },
   {
-   "keyword": "보조금",
+   "keyword": "박민영 故김현이 추모",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-02T23:40:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T23:16:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[Biz&Law] 포스코, 전력 보조금 산정 놓고 美 상계관세 불복",
-     "press": "the-biz.co.kr",
-     "publishedAt": "2026-12-03T00:12:00.000Z",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732610"
+     "title": "박민영, 故 김현이 추모…\"나의 예쁜 현이, 다시 만나자\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T00:31:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000237"
     },
     {
-     "title": "R]\"보조금 예산 바닥\"‥보육교사 급여 미지급 사태",
-     "press": "andongmbc.co.kr",
-     "publishedAt": "2026-12-03T00:10:00.000Z",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86067"
+     "title": "박민영, 故 김현이 추모…\"다시 만나자\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T00:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000557878"
     },
     {
-     "title": "[오늘 일본은] 日 기름값 다시 오르나…일본 정부, 이달 휘발유 보조금...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88799"
+     "title": "\"다시 만나자\" 박민영, 액션배우 故 김현이 추모",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T00:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000969235"
+    }
+   ]
+  },
+  {
+   "keyword": "러시아 우크라이나 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-02T23:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러, 우크라 전역 공습…24명 숨지고 독일대사관도 피해",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-03T00:22:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889336"
+    },
+    {
+     "title": "“끔찍해” 젤렌스키 격분…러, 우크라 대규모 공습에 24명 숨졌다",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731906?sid=104"
+    },
+    {
+     "title": "러, 우크라 전역 대규모 공습…최소 24명 사망·90명 부상",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216445?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "경기도 전세사기 최소보장제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-02T23:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경기도, 전세사기 최소보장제 설명회",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-03T00:32:00.000Z",
+     "link": "http://www.breaknews.com/1256289"
+    },
+    {
+     "title": "[오늘 경기]전세사기 피해자 '최소보장제' 5일 설명회 등",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166546?sid=102"
+    },
+    {
+     "title": "경기도 전세사기 피해자 보증금 3분의 1 보장제 설명회",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-03T00:20:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085278"
     }
    ]
   },
@@ -336,13 +338,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-02T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘100일의 거짓말’ 종영 후 일본 열도 역주행…넷플릭스 8위, 이유 있었...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-03T00:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179967"
+    },
     {
      "title": "\"소란 필립 못 보내\"…김현주, '100일의 거짓말' 이무생과 아쉬운 작별 ...",
      "press": "celuvmedia.com",
@@ -354,12 +362,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-03T00:02:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292132"
-    },
-    {
-     "title": "춤추는 김태웅 왔다…‘100일의 거짓말’ 박진영, 데뷔 14년만 ‘유퀴즈...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-02T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001193612"
     }
    ]
   }
@@ -368,8 +370,32 @@
   "days": 7,
   "flagged": 2006,
   "matched": 968,
-  "avgLeadMin": 742,
+  "avgLeadMin": 738,
   "recent": [
+   {
+    "keyword": "성과급",
+    "hitKeyword": "국민연금 성과급 지급",
+    "hitAt": "2026-12-03T09:30:00+09:00",
+    "leadMin": 2364
+   },
+   {
+    "keyword": "모레노 감독",
+    "hitKeyword": "모레노 정식 감독 선임",
+    "hitAt": "2026-12-03T09:30:00+09:00",
+    "leadMin": 84
+   },
+   {
+    "keyword": "아틀레티코 패배",
+    "hitKeyword": "아틀레티코 바르사 패배",
+    "hitAt": "2026-12-03T09:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "중국 엔비디아 GPU 훈련",
+    "hitKeyword": "엔비디아 주가 하락",
+    "hitAt": "2026-12-03T09:30:00+09:00",
+    "leadMin": 54
+   },
    {
     "keyword": "KT, 소상공인 AI 마케팅 출시",
     "hitKeyword": "전국민 AI 서비스 출시",
@@ -405,30 +431,6 @@
     "hitKeyword": "전국민 AI 서비스 출시",
     "hitAt": "2026-12-03T09:00:00+09:00",
     "leadMin": 1347
-   },
-   {
-    "keyword": "강유정 청문회 11일 개최",
-    "hitKeyword": "젠슨 황 청문회 비난",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 1254
-   },
-   {
-    "keyword": "연말정산 일괄제공 서비스",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 1224
-   },
-   {
-    "keyword": "박정수 정을영 압구정 건물 선물",
-    "hitKeyword": "박정수 건물 증여 약속",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 135
-   },
-   {
-    "keyword": "젠슨 황, AI와 국가안보",
-    "hitKeyword": "젠슨 황 국가안보 강조",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 94
    }
   ]
  }
