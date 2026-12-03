@@ -77,6 +77,8 @@ export interface IssueCandidateImage {
 export interface IssueSourceAdapter {
   name: string;
   search(query: string, maxImages: number): Promise<IssueCandidateImage[]>;
+  /** Releases what the source keeps for the whole run (the scene source's browser); the collector calls it at the end. */
+  dispose?(): Promise<void>;
 }
 
 /** Input for one heading: title plus the body paragraph under it. */

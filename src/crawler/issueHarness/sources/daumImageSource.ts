@@ -1,71 +1,51 @@
 // src/crawler/issueHarness/sources/daumImageSource.ts
 // Daum image search adapter for the issue harness — browser-based scraper.
 // Follows the launch/page/try-finally lifecycle used by googleImageSearch.ts.
-// Daum's thumbnail CDN (kakaocdn) often keeps the original image URL
-// URL-encoded in a `fname=` query param; we decode it when present.
+// [2026-12-02] The search page only carries 320px previews (no `fname=` original any more), so candidates are built
+// from the result links instead: the viewer-size address of each picture plus the og:image of its article page
+// (see daumResultMap.ts for the measurements).
 
 import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
 import { launchAdaptedBrowser, createOptimizedAdaptedPage } from '../../../automation/browserAdapter.js';
+import { fetchArticleOgImage } from './newsOgImageSource.js';
+import { buildDaumCandidates, pagesForOg, readOgPages, type RawDaumResult } from './daumResultMap.js';
 
 const LOG = '[IssueSource:daum]';
-
-interface RawDaumImage {
-  url: string;
-  thumbnailUrl?: string;
-  /*
-   * [2026-09-12] alt 텍스트. 우리는 실제 브라우저로 DOM 을 읽고 있으면서 이 값을 버렸다.
-   * 그래놓고 "이 사진이 이 글과 맞는가" 를 Vision API 로 되샀다. 공짜로 읽히는 근거다.
-   */
-  caption?: string;
-}
+/** Article pages asked for an og:image per search, and the time they get in total. */
+const MAX_OG_PAGES = 8;
+const OG_CONCURRENCY = 4;
+const OG_DEADLINE_MS = 9000;
 
 /**
- * Extracts candidate image URLs from the currently loaded Daum image search
- * page. Runs inside page.evaluate — must stay self-contained (no closures
- * over outer scope beyond its own parameters).
+ * Reads every preview picture on the loaded Daum image search page together with the article link around it.
+ * Runs inside page.evaluate — must stay self-contained (no closures over outer scope).
  */
-function extractDaumImages(): RawDaumImage[] {
-  const results: RawDaumImage[] = [];
+function extractDaumResults(): RawDaumResult[] {
+  const results: RawDaumResult[] = [];
   const seen = new Set<string>();
 
-  const imgElements = document.querySelectorAll('img');
-  for (const img of Array.from(imgElements)) {
-    const src = img.getAttribute('src') || '';
-    const dataOriginal = img.getAttribute('data-original-src') || '';
-    const dataSrc = img.getAttribute('data-src') || '';
-    const rawSrc = dataOriginal || dataSrc || src;
+  for (const img of Array.from(document.querySelectorAll('img'))) {
+    const rawSrc = img.getAttribute('data-original-src') || img.getAttribute('data-src') || img.getAttribute('src') || '';
+    if (!/^https?:\/\/[^/]*kakaocdn\.net\/argon\//i.test(rawSrc)) continue;
+    if (seen.has(rawSrc)) continue;
+    seen.add(rawSrc);
 
-    if (!rawSrc || rawSrc.startsWith('data:')) continue;
-    if (!/^https?:\/\//i.test(rawSrc)) continue;
-    if (rawSrc.length < 20) continue;
-
-    let candidateUrl = rawSrc;
-    let thumbnailUrl: string | undefined;
-
-    // kakaocdn proxy thumbnails carry the original URL in `fname=`.
-    try {
-      const parsed = new URL(rawSrc);
-      const fname = parsed.searchParams.get('fname');
-      if (fname) {
-        const decoded = decodeURIComponent(fname);
-        if (/^https?:\/\//i.test(decoded)) {
-          candidateUrl = decoded;
-          thumbnailUrl = rawSrc;
-        }
-      }
-    } catch {
-      // Malformed URL — keep the raw src as-is.
-    }
-
-    const dedupeKey = candidateUrl.split('?')[0];
-    if (seen.has(dedupeKey)) continue;
-    seen.add(dedupeKey);
-
-    const caption = (img.getAttribute('alt') || img.getAttribute('title') || '').trim();
-    results.push({ url: candidateUrl, thumbnailUrl, caption: caption || undefined });
+    const link = img.closest('a');
+    const href = link?.getAttribute('href') || '';
+    // Link title first (the article title), then the picture's own alt text.
+    const caption = (link?.getAttribute('title') || img.getAttribute('alt') || '').trim();
+    results.push({ thumb: rawSrc, href: /^https?:\/\//i.test(href) ? href : '', caption });
   }
 
   return results;
+}
+
+async function readOgImages(raw: RawDaumResult[]): Promise<Map<string, string>> {
+  const answers = await readOgPages(pagesForOg(raw, MAX_OG_PAGES), fetchArticleOgImage, {
+    concurrency: OG_CONCURRENCY,
+    deadlineMs: OG_DEADLINE_MS,
+  });
+  return new Map([...answers].map(([page, answer]) => [page, answer.image]));
 }
 
 export const daumImageSource: IssueSourceAdapter = {
@@ -90,17 +70,15 @@ export const daumImageSource: IssueSourceAdapter = {
         await new Promise((r) => setTimeout(r, 500));
       });
 
-      const raw = await page.evaluate(extractDaumImages);
+      const raw = await page.evaluate(extractDaumResults);
+      // The browser is only needed for the search page itself; close it before the article fetches.
+      await browser.close().catch(() => undefined);
+      browser = undefined;
 
-      const results: IssueCandidateImage[] = raw.slice(0, maxImages).map((item) => ({
-        url: item.url,
-        thumbnailUrl: item.thumbnailUrl,
-        sourceName: 'daum',
-        query: trimmed,
-        caption: item.caption,
-      }));
+      const ogByPage = await readOgImages(raw);
+      const results = buildDaumCandidates(raw, ogByPage, trimmed, maxImages);
 
-      console.log(`${LOG} "${trimmed}" → ${results.length}개`);
+      console.log(`${LOG} "${trimmed}" → ${results.length}개 (결과 ${raw.length}개 · 원문 대표사진 ${ogByPage.size}개)`);
       return results;
     } catch (error) {
       console.warn(`${LOG} 실패: ${(error as Error).message}`);

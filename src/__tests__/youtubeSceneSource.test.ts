@@ -60,6 +60,9 @@ describe('createYoutubeSceneSource', () => {
     });
     expect(found[0].url).toMatch(/^file:\/\//);
     expect(found[0].caption).toContain('김병만 스카이다이빙 골절');
+    // The browser serves the whole post; the collector's dispose() closes it.
+    expect(f.closed()).toBe(0);
+    await source.dispose?.();
     expect(f.closed()).toBe(1);
   });
 

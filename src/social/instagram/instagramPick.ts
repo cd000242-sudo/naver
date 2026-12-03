@@ -64,13 +64,32 @@ function matchScore(alt: string, query: string): number {
   return words(query).filter((word) => altText.includes(word.slice(0, Math.max(2, word.length - 1)))).length;
 }
 
-/** Grid order is newest first, except pinned posts: a dated post older than half a year goes to the back. */
+const DESCRIBED = /이미지일 수 있음|May be an image of/i;
+const SHOWS_PEOPLE = /사람|\d\s*명|\bpeople\b|\bperson\b/i;
+
+/**
+ * What the picture text says about people: 1 = someone is in it ("사람 1명 이상", "키스하는 사람", "2 people"),
+ * -1 = it lists only things ("운동화, 여행용 가방…의 이미지일 수 있음"), 0 = no description (a bare date, or the caption).
+ * [2026-12-02 measured] The two newest posts of a player's account were cleats and a street shot with the face
+ * turned away; both carried a things-only description.
+ */
+export function instagramPeopleSignal(alt: string): -1 | 0 | 1 {
+  const text = String(alt || '');
+  if (!DESCRIBED.test(text)) return 0;
+  const described = text.slice(text.search(/\.\s|$/));
+  return SHOWS_PEOPLE.test(described) ? 1 : -1;
+}
+
+/**
+ * Best heading match first, then posts that show a person, then things-only posts last.
+ * Grid order is newest first, except pinned posts: a dated post older than half a year goes to the back.
+ */
 export function pickInstagramPost(posts: readonly InstagramPostLink[], query: string, used: ReadonlySet<string>, now: number = Date.now()): InstagramPostLink | null {
   const scored = posts.filter((post) => !used.has(post.code)).map((post, index) => ({
-    post, index, match: matchScore(post.alt, query),
+    post, index, match: matchScore(post.alt, query), people: instagramPeopleSignal(post.alt),
     stale: post.postedAt !== undefined && now - post.postedAt > STALE_AFTER_MS ? 1 : 0,
   }));
-  scored.sort((a, b) => b.match - a.match || a.stale - b.stale || a.index - b.index);
+  scored.sort((a, b) => b.match - a.match || b.people - a.people || a.stale - b.stale || a.index - b.index);
   return scored[0]?.post ?? null;
 }
 
