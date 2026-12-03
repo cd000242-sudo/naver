@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T22:34:30.413Z",
+ "builtAt": "2026-12-03T22:44:34.903Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,166 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "젠슨 황 상원 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 59,
-   "recent20": 25,
-   "press": 43,
-   "firstArticleAt": "2026-12-03T21:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 거짓 증언했다면 처벌받나?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292870"
-    },
-    {
-     "title": "상원 청문회 출석한 젠슨 황…기밀취급 인가 보유 인정 \"앨리스 황 관계...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730"
-    },
-    {
-     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656731"
-    }
-   ]
-  },
   {
    "keyword": "뉴욕증시 혼조 마감",
    "sources": [
     "daum"
    ],
-   "articles90": 50,
-   "recent20": 6,
+   "articles90": 47,
+   "recent20": 7,
    "press": 43,
-   "firstArticleAt": "2026-12-03T21:08:00.000Z",
+   "firstArticleAt": "2026-12-03T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209335?sid=104"
+     "title": "AI 보안 위협에 뉴욕증시 혼조…다우 0.2%↓",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367049"
     },
     {
-     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656731"
+     "title": "뉴욕증시, AI發 보안 위협·엔비디아 약세 속 혼조",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614218?sid=104"
     },
     {
-     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59682"
+     "title": "뉴욕증시, AI 보안 위협에 혼조...반도체·사이버 보안주 급등",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T22:36:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73965"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 상원 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 54,
+   "recent20": 24,
+   "press": 42,
+   "firstArticleAt": "2026-12-03T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨황, 엔비디아칩 中 밀반입 첫 인정…\"불륜이나 사랑은 아냐\"[오늘아...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216871?sid=104"
+    },
+    {
+     "title": "젠슨황, 트럼프 옹호 주력…\"엔비디아 주식투자 논의한적 없어\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547615?sid=104"
+    },
+    {
+     "title": "젠슨 황, 美 상원 청문회서 여야 ‘십자포화’...AI 칩 중국 밀반입 의혹...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73966"
     }
    ]
   },
   {
    "keyword": "김정은 방중 귀국",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 4,
+   "articles90": 34,
+   "recent20": 6,
    "press": 28,
-   "firstArticleAt": "2026-12-03T21:10:00.000Z",
+   "firstArticleAt": "2026-12-03T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北김정은, 방중 마무리하고 귀국…\"中인민 발전성과 체감\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420032?sid=100"
+     "title": "김정은, 방중 마치고 오늘 귀국…\"中 발전성과 체감\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932843?sid=100"
     },
     {
-     "title": "김정은, 톈진 시찰로 첫 국빈 방중 마무리…오늘 새벽 귀국",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-03T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981114?sid=100"
+     "title": "김정은, 방중 마치고 오늘 귀국…\"中 발전 체감\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932841?sid=100"
     },
     {
-     "title": "김정은, 방중 마치고 오늘 새벽 귀국…“발전성과 체감 기뻐”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486989?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "날씨 서울",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T21:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨]일교차 15도 안팎으로…건강 관리 유의해야",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851838?sid=103"
-    },
-    {
-     "title": "[날씨] 출근길 '아침 추위'·큰 일교차...주말 전국 많은 비",
+     "title": "김정은, 방중 마치고 오늘 새벽 귀국...\"중국 발전성과 체감\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442028?sid=103"
-    },
-    {
-     "title": "아침 기온 최고 10도 뚝…출근길 짙은 안개·도로 살얼음 비상 [오늘날씨...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180427?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 앨리스 관계 보고 안 해",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T21:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "상원 청문회 출석한 젠슨 황…기밀취급 인가 보유 인정 \"앨리스 황 관계...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730"
-    },
-    {
-     "title": "젠슨 황, 美 기밀취급 인가 받고도 中 국적 내연녀 관계 신고 안 해",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395443?sid=104"
-    },
-    {
-     "title": "젠슨황 '책임회피·의혹부인' 3시간 청문회…美의원들 \"안보위험 초래\"...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480096?sid=104"
+     "publishedAt": "2026-12-03T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442029?sid=100"
     }
    ]
   },
@@ -177,11 +112,11 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-03T21:15:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "옆구리 통증·혈뇨 반복되면 요로결석 검사 필요",
@@ -206,11 +141,10 @@
   {
    "keyword": "조세호, DC 요구 진심 사과",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-03T21:18:00.000Z",
    "exclusive": false,
@@ -241,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
+   "articles90": 5,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-03T21:07:00.000Z",
+   "firstArticleAt": "2026-12-03T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘의 운세] 2026년 12월 4일 금요일 띠별 운세… 소띠 '대길', 말띠 '...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085479"
+    },
     {
      "title": "[오늘의 운세] 4일 금요일 나의 운세는?",
      "press": "ggilbo.com",
@@ -259,23 +199,16 @@
      "press": "mhns.co.kr",
      "publishedAt": "2026-12-03T21:32:00.000Z",
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771597"
-    },
-    {
-     "title": "[AI] 오늘의 띠별 운세...2026.12.4(금요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-03T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68919"
     }
    ]
   },
   {
    "keyword": "강원 2-0 프놈펜 16강 진출",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-03T21:29:00.000Z",
    "exclusive": false,
@@ -300,12 +233,77 @@
      "link": "https://www.wikitree.co.kr/articles/1180273"
     }
    ]
+  },
+  {
+   "keyword": "나솔",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘나솔사계’ 14기 광수, 백합에 “서로 찍자” 해놓고 작약 선택... 또...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-03T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545125"
+    },
+    {
+     "title": "14기 광수, 백합에 약속하고 작약 선택…또 마음 바꿨다 (나솔사계)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-03T22:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308390"
+    },
+    {
+     "title": "나솔사계 14기 광수, 또 변심",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-03T22:26:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612040034"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 앨리스 황, 사랑 아냐",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T21:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨황, 엔비디아칩 中 밀반입 첫 인정…\"불륜이나 사랑은 아냐\"[오늘아...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216871?sid=104"
+    },
+    {
+     "title": "젠슨 황 \"앨리스 황과 올해 초까지 내연 관계…사랑한 사이 아냐\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395440?sid=104"
+    },
+    {
+     "title": "중국 밀반입 공개 인정…\"사랑하는 사이 아냐\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407966?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2008,
-  "matched": 961,
+  "flagged": 2005,
+  "matched": 957,
   "avgLeadMin": 740,
   "recent": [
    {
