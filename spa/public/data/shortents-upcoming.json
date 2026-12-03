@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:30:44.106Z",
+ "builtAt": "2026-12-03T12:40:47.827Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,39 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "세무사 수석 구속영장 기각",
+   "keyword": "이 대통령 내란 가담자 단죄",
    "sources": [
-    "signal.bz",
-    "nate",
     "daum"
    ],
-   "articles90": 51,
-   "recent20": 2,
-   "press": 45,
-   "firstArticleAt": "2026-12-03T11:05:00.000Z",
+   "articles90": 33,
+   "recent20": 3,
+   "press": 29,
+   "firstArticleAt": "2026-12-03T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AI 부정행위' 세무냥이 구속영장 기각…자수 영향 미쳤나",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216845?sid=102"
+     "title": "'단식 3일째' 이기인, 대통령에 \"曺 탄핵 반대해달라\" ‥ 李 \"이런데서 ...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-03T12:36:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
     },
     {
-     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
+     "title": "530일 넘게 특검·내란 수사중인데…李 \"내란 가담자 철저한 단죄\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T12:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655157?sid=100"
     },
     {
-     "title": "'AI 커닝' 세무사시험 수석, 구속 피했다…법원 \"증거인멸·도망 우려 적...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-03T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981104?sid=102"
+     "title": "李대통령 \"내란 가담자 철저 단죄… 완전 종식 이룰것\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614179?sid=100"
     }
    ]
   },
@@ -49,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 15,
+   "recent20": 2,
    "press": 15,
-   "firstArticleAt": "2026-12-03T11:03:00.000Z",
+   "firstArticleAt": "2026-12-03T11:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'단식 3일째' 이기인, 대통령에 \"曺 탄핵 반대해달라\" ‥ 李 \"이런데서 ...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-03T12:36:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
+    },
     {
      "title": "\"단식해요? 너무 싫어\" 김혜경 여사 발언 전한 이기인…李 반응은?",
      "press": "imaeil.com",
@@ -67,12 +71,38 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-03T12:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000655148?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T11:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비트코인 폭락…AI발 암호체계 붕괴 우려 '패닉'",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-03T12:32:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123388"
     },
     {
-     "title": "이기인 \"대법원장 탄핵 반대해 주십시오\"…李대통령 \"이런 데서 그런 얘...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614178?sid=100"
+     "title": "빅테크들 \"코인 안전하지 않다\", 비트코인 14% 폭락",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T12:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240132"
+    },
+    {
+     "title": "[토큰분석] 비트코인 6만 달러 붕괴, 데드크로스까지…이번 하락장은 무...",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-03T12:26:00.000Z",
+     "link": "https://www.tokenpost.kr/news/insights/448547"
     }
    ]
   },
@@ -82,23 +112,23 @@
     "google"
    ],
    "articles90": 33,
-   "recent20": 6,
+   "recent20": 1,
    "press": 14,
-   "firstArticleAt": "2026-12-03T11:24:00.000Z",
+   "firstArticleAt": "2026-12-03T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[12.3내란 사태 2주년 ③] '맨손으로 총부리 막은' 국민주권의 날... 여전...",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-03T12:32:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457099"
+    },
     {
      "title": "국민주권의 날 기념식 불참한 국힘…의원회관 창문엔 '李 재판 재개'",
      "press": "news1.kr",
      "publishedAt": "2026-12-03T12:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009326190?sid=100"
-    },
-    {
-     "title": "12·3 국민주권의 날' 기념행사",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-03T12:16:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513918"
     },
     {
      "title": "국민주권의 날 붙은 '이재명 재판 재개'",
@@ -109,34 +139,99 @@
    ]
   },
   {
-   "keyword": "세종 중학교 흉기 피습 사건",
+   "keyword": "빅테크 암호체계 개편 촉구",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
+   "articles90": 8,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-03T11:15:00.000Z",
+   "firstArticleAt": "2026-12-03T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'세종 중학교 피습' 유족의 절규⋯\"위험 느낀 직원들, 송곳 미리 치웠다...",
-     "press": "etoday.co.kr",
+     "title": "“AI가 암호체계 뚫는 시대…더 복잡한 양자내성암호로 바꿔야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767281?sid=101"
+    },
+    {
+     "title": "“기존 암호 더 이상 안전하지 않다”…빅테크 8곳, 보안체계 개편 촉구",
+     "press": "mk.co.kr",
      "publishedAt": "2026-12-03T12:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656703"
+     "link": "https://n.news.naver.com/mnews/article/009/0005773166?sid=101"
     },
     {
-     "title": "흉기 피습 충격...제주 학교 보안 문제 '도마'",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-03T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087479?sid=102"
+     "title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689242?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 엔비디아 공개 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T11:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美러트닉 장관, 젠슨 황 공개 청문회 수용…\"숨길 것 1도 없다\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216844?sid=104"
     },
     {
-     "title": "세종 피습 유족 \"위험 우려…안전대책 있었나\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T12:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932739?sid=102"
+     "title": "러트닉, '젠슨 황 스캔들' 17일 공개 청문회 출석 수용",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-03T12:04:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466994"
+    },
+    {
+     "title": "미 상무, ‘엔비디아 사태’ 공개 청문회 수용···“숨길 것 하나도 없...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486939?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "공격하는 실바",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T11:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GS칼텍스, 실바, 유서연 활약으로 전구단 상대 승리",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-03T12:36:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/139/0002256959"
+    },
+    {
+     "title": "공격하는 실바",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T12:35:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016479961"
+    },
+    {
+     "title": "5년 9개월 만에 6연승! GS의 '미친 기세'...'37점' 실바 3세트에 트리플...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T12:34:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004130360"
     }
    ]
   },
@@ -173,38 +268,6 @@
    ]
   },
   {
-   "keyword": "NSC 상임위 한미 현안",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T11:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“美 기업 공정대우 약속 어겼다”…백악관 쿠팡 압박에 靑 NSC서 대응 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T11:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419960?sid=100"
-    },
-    {
-     "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209300?sid=101"
-    },
-    {
-     "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T11:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450586?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "agf",
    "sources": [
     "google"
@@ -223,118 +286,85 @@
      "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
     },
     {
-     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
-    },
-    {
      "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
      "press": "gametoc.co.kr",
      "publishedAt": "2026-12-03T11:16:00.000Z",
      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
-    }
-   ]
-  },
-  {
-   "keyword": "공격하는 실바",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공격하는 실바",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T12:02:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016479952"
     },
     {
-     "title": "[포토] 실바, 강력한 직선 공격",
-     "press": "sportschosun.com",
+     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
+     "press": "sateconomy.co.kr",
      "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
-    },
-    {
-     "title": "[포토] 실바, 멀리 보고 때린다",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
+     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2000,
-  "matched": 949,
-  "avgLeadMin": 731,
+  "flagged": 2003,
+  "matched": 961,
+  "avgLeadMin": 735,
   "recent": [
    {
-    "keyword": "젠슨 황 앨리스 황 스파이",
-    "hitKeyword": "앨리스 황 직책 요청",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 2682
+    "keyword": "전광훈 구속영장 기각",
+    "hitKeyword": "세무냥이 구속영장 기각",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 2943
    },
    {
-    "keyword": "젠슨 황, 앨리스 황 의심 안 해",
-    "hitKeyword": "앨리스 황 직책 요청",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 2641
+    "keyword": "선거물품 업체 3명 구속영장",
+    "hitKeyword": "세무냥이 구속영장 기각",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1589
    },
    {
-    "keyword": "앨리스 황, 젠슨 황 청문회 증언",
-    "hitKeyword": "앨리스 황 직책 요청",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 170
+    "keyword": "포스코 노사 단체교섭 마무리",
+    "hitKeyword": "김정은 방중 마무리",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1569
    },
    {
-    "keyword": "세종 흉기난동 유족",
-    "hitKeyword": "세종 유족 입장문 발표",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 80
+    "keyword": "선거물품 대표 3명 구속영장",
+    "hitKeyword": "세무냥이 구속영장 기각",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1569
    },
    {
-    "keyword": "목포 심정지 영아 학대 수사",
-    "hitKeyword": "목포 영아 학대 수사",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 50
+    "keyword": "포스코 노사, 단체교섭 마무리",
+    "hitKeyword": "김정은 방중 마무리",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1549
    },
    {
-    "keyword": "목포 심정지 영아 학대 의심 수사",
-    "hitKeyword": "목포 영아 학대 수사",
-    "hitAt": "2026-12-03T21:00:00+09:00",
-    "leadMin": 30
+    "keyword": "특검, 업체 대표 3명 구속영장",
+    "hitKeyword": "세무냥이 구속영장 기각",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1549
    },
    {
-    "keyword": "비트코인",
-    "hitKeyword": "비트코인 급락",
-    "hitAt": "2026-12-03T20:30:00+09:00",
-    "leadMin": 30
+    "keyword": "구속영장",
+    "hitKeyword": "세무냥이 구속영장 기각",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 1529
    },
    {
-    "keyword": "젠슨 황 불륜 상대 연계",
-    "hitKeyword": "젠슨 황 불륜",
-    "hitAt": "2026-12-03T20:00:00+09:00",
-    "leadMin": 7829
-   },
-   {
-    "keyword": "엔비디아 법무총괄 증언",
-    "hitKeyword": "엔비디아 의혹 증언 비공개",
-    "hitAt": "2026-12-03T19:30:00+09:00",
-    "leadMin": 382
+    "keyword": "손흥민",
+    "hitKeyword": "손흥민 MLS컵 탈락",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 462
    },
    {
     "keyword": "김정은 톈진 방문 시찰",
-    "hitKeyword": "김정은 톈진 방문",
-    "hitAt": "2026-12-03T19:30:00+09:00",
-    "leadMin": 20
+    "hitKeyword": "김정은 방중 마무리",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "김정은 국빈 방중",
+    "hitKeyword": "김정은 방중 마무리",
+    "hitAt": "2026-12-03T21:30:00+09:00",
+    "leadMin": 50
    }
   ]
  }
