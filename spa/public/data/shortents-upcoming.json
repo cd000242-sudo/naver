@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T14:01:20.957Z",
+ "builtAt": "2026-12-03T14:11:24.782Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
+  {
+   "keyword": "이기인 단식 대법원장 탄핵 반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T12:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 아냐\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T14:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786985"
+    },
+    {
+     "title": "이기인 \"대법원장 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T13:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001427"
+    },
+    {
+     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의 날 기념식",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T12:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘국민주권의날’ 기념식 참석한 李 “내란 반드시 종식”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180343?sid=100"
+    },
+    {
+     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441959?sid=100"
+    },
+    {
+     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T13:23:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
+    }
+   ]
+  },
   {
    "keyword": "공격하는 실바",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 8,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T12:32:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T12:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,77 +108,12 @@
    ]
   },
   {
-   "keyword": "이기인 단식 대법원장 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T12:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이기인 \"대법원장 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T13:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001427"
-    },
-    {
-     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
-    },
-    {
-     "title": "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T13:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407941?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국민주권의 날 기념식",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T13:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441933?sid=100"
-    },
-    {
-     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-03T13:23:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
-    },
-    {
-     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-03T12:58:00.000Z",
-     "link": "https://vop.co.kr/A00001697893.html"
-    }
-   ]
-  },
-  {
    "keyword": "한준호",
    "sources": [
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-03T12:52:00.000Z",
    "exclusive": false,
@@ -140,98 +140,35 @@
    ]
   },
   {
-   "keyword": "야노 시호 유토 사위 후보",
+   "keyword": "금융 포용",
    "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T12:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[TVis] 유토, 언제 이렇게 컸어…추사랑 취향 꿰뚫고 “사랑이는 내가 잘...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-03T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545090"
-    },
-    {
-     "title": "'편스토랑' 야노시호, 사랑이 남사친 유토에 푹 빠졌다…\"미래 사위 후...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-03T12:48:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110210241003"
-    },
-    {
-     "title": "야노시호가 정한 '미래 사위' 정체..'15대째 의사 집안+잘생긴 외모' (편...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T12:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472149"
-    }
-   ]
-  },
-  {
-   "keyword": "LG 정관장 7연승 저지",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T12:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[BK 플레이어] ‘이행 능력 UP’ 대표팀→소속팀 이식, LG 양홍석",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-03T13:09:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089720"
-    },
-    {
-     "title": "[현장분석] 유기상 없었던 LG. 양-양 듀오 37득점 합작. 어떻게 정관장 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T12:52:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004472150"
-    },
-    {
-     "title": "LG 양준석 3점슛 4방에 19점 깜짝 활약, 양홍석·굿윈도 좋았다, 정관장...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T12:35:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/117/0004130362"
-    }
-   ]
-  },
-  {
-   "keyword": "병역",
-   "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T12:38:00.000Z",
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "병역특례서 아시안게임 제외되나…병무청 연구용역서 제안",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194497?sid=102"
+     "title": "[금융 상생을 말하다⑦] 신한카드, 데이터·AI로 소상공인 날개 달고 맞...",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-03T14:06:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108527"
     },
     {
-     "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932755?sid=100"
+     "title": "BNK부산은행, 외국인 근로자 금융 접근성 높인다",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-03T13:54:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=2026120322514519679817d053b9_12"
     },
     {
-     "title": "“아시안게임 병역특례 ‘제외’” 권고안 나왔다",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306525?sid=100"
+     "title": "BNK부산은행, 외국인 근로자 '금융 장벽' 허문다",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-03T13:52:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90801"
     }
    ]
   },
@@ -241,12 +178,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-03T12:32:00.000Z",
+   "firstArticleAt": "2026-12-03T12:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441966?sid=103"
+    },
     {
      "title": "[김종석의 리포트]북한, ‘태권도’ 유네스코 단독 등재",
      "press": "ichannela.com",
@@ -258,54 +201,98 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-03T12:44:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567366"
-    },
-    {
-     "title": "북한 태권도 유네스코 단독 등재…한국 별도 등재는 2030년 이후",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-03T12:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771931"
     }
    ]
   },
   {
-   "keyword": "최요삼 김유나 눈물의 운명",
+   "keyword": "김정은 톈진 방문 시찰",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-03T13:00:00.000Z",
+   "firstArticleAt": "2026-12-03T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "에반, 백혈병 투병 고백…최요삼-김유나 데칼코마니 운명에 눈물 (꼬꼬...",
+     "title": "김정은, 톈진항·기업 시찰...밀착 노골화, 비핵화 뒷전",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T13:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441954?sid=104"
+    },
+    {
+     "title": "‘중국의 발전’ 배우고 간 김정은",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486969?sid=100"
+    },
+    {
+     "title": "김정은 北 국무위원장 첫 국빈 방중 마치고 귀국길",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-03T12:50:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001680"
+    }
+   ]
+  },
+  {
+   "keyword": "진해성 허찬미 플러팅",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-03T13:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'미스트롯 포유' 진해성, 허찬미 향한 달콤한 위로…윤태화 \"느끼해\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T13:54:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786982"
+    },
+    {
+     "title": "진해성, 대결은 뒷전…허찬미에 폭풍 플러팅 \"애인 있어요?\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T13:46:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786980"
+    },
+    {
+     "title": "‘미스트롯 포유’ 진해성, 허찬미에 기습 플러팅…“입술은 왜 내밀어...",
      "press": "enews.imbc.com",
-     "publishedAt": "2026-12-03T13:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330053"
-    },
-    {
-     "title": "'꼬꼬무' 최요삼·김유나, 생명을 잇는 장기기증의 울림",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-03T13:20:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306136"
-    },
-    {
-     "title": "\"승리의 순간 쓰러진 챔피언 최요삼과 18세 유학생 김유나\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-03T13:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771782"
+     "publishedAt": "2026-12-03T13:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330051"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 959,
-  "avgLeadMin": 745,
+  "flagged": 2003,
+  "matched": 960,
+  "avgLeadMin": 754,
   "recent": [
+   {
+    "keyword": "GS칼텍스 선두 탈환",
+    "hitKeyword": "GS칼텍스 6연승",
+    "hitAt": "2026-12-03T23:00:00+09:00",
+    "leadMin": 8663
+   },
+   {
+    "keyword": "스토킹",
+    "hitKeyword": "세종 흉기난동 스토킹",
+    "hitAt": "2026-12-03T23:00:00+09:00",
+    "leadMin": 1780
+   },
+   {
+    "keyword": "빅테크 암호체계 개편 촉구",
+    "hitKeyword": "빅테크 암호체계 개편 촉구",
+    "hitAt": "2026-12-03T23:00:00+09:00",
+    "leadMin": 79
+   },
    {
     "keyword": "비트코인 11% 급락",
     "hitKeyword": "비트코인 급락",
@@ -347,24 +334,6 @@
     "hitKeyword": "대한항공 셧아웃패",
     "hitAt": "2026-12-03T22:00:00+09:00",
     "leadMin": 210
-   },
-   {
-    "keyword": "세종 중학교 흉기 피습 사건",
-    "hitKeyword": "세종 흉기 피습 유족 증언",
-    "hitAt": "2026-12-03T22:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "비트코인",
-    "hitKeyword": "비트코인 급락",
-    "hitAt": "2026-12-03T22:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "코인",
-    "hitKeyword": "비트코인 급락",
-    "hitAt": "2026-12-03T22:00:00+09:00",
-    "leadMin": 9
    }
   ]
  }
