@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:20:40.620Z",
+ "builtAt": "2026-12-03T12:30:44.106Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,33 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이 대통령 내란 가담자 단죄",
+   "keyword": "세무사 수석 구속영장 기각",
    "sources": [
+    "signal.bz",
+    "nate",
     "daum"
    ],
-   "articles90": 54,
-   "recent20": 7,
-   "press": 46,
-   "firstArticleAt": "2026-12-03T10:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이기인 \"대법원장 탄핵 반대해 주십시오\"…李대통령 \"이런 데서 그런 얘...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614178?sid=100"
-    },
-    {
-     "title": "이재명 대통령, \"내란의 완전한 종식을 반드시 이뤄내겠다\" [한강로 사진...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180326?sid=100"
-    },
-    {
-     "title": "李 \"내란 가담자 철저한 단죄…개헌 등 제도적 장치 확고히 마련\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-03T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081090?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "세무사 구속영장 기각",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 52,
-   "recent20": 4,
-   "press": 46,
+   "articles90": 51,
+   "recent20": 2,
+   "press": 45,
    "firstArticleAt": "2026-12-03T11:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
-    },
-    {
      "title": "'AI 부정행위' 세무냥이 구속영장 기각…자수 영향 미쳤나",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-03T12:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004216845?sid=102"
+    },
+    {
+     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
     },
     {
      "title": "'AI 커닝' 세무사시험 수석, 구속 피했다…법원 \"증거인멸·도망 우려 적...",
@@ -79,42 +49,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T10:52:00.000Z",
-   "exclusive": false,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-03T11:03:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"단식해요? 너무 싫어\" 김혜경 여사 발언 전한 이기인…李 반응은?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-03T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043949?sid=100"
+    },
+    {
+     "title": "[단독] '페루' 사례까지 담은 260쪽 '조희대 탄핵안'…\"백화점식 누더기...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655148?sid=100"
+    },
     {
      "title": "이기인 \"대법원장 탄핵 반대해 주십시오\"…李대통령 \"이런 데서 그런 얘...",
      "press": "fnnews.com",
      "publishedAt": "2026-12-03T12:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614178?sid=100"
-    },
-    {
-     "title": "이기인 \"대법원장 탄핵 반대해달라\" 李 대통령 \"그런 얘기 하는 거 아냐...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969439?sid=100"
-    },
-    {
-     "title": "국민주권의날 무대 찢은 이기인...\"내란몰이 멈추자\", \"조희대 탄핵 반...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133479"
     }
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "국민주권의날",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 36,
-   "recent20": 8,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T11:15:00.000Z",
+   "articles90": 33,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T11:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,16 +95,48 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009326190?sid=100"
     },
     {
+     "title": "12·3 국민주권의 날' 기념행사",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-03T12:16:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513918"
+    },
+    {
      "title": "국민주권의 날 붙은 '이재명 재판 재개'",
      "press": "ilyo.co.kr",
      "publishedAt": "2026-12-03T12:16:00.000Z",
      "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513919"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 흉기 피습 사건",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T11:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'세종 중학교 피습' 유족의 절규⋯\"위험 느낀 직원들, 송곳 미리 치웠다...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T12:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656703"
     },
     {
-     "title": "빛의 혁명 2주년 '12.3 국민주권의날' 기념식",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-03T12:16:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513917"
+     "title": "흉기 피습 충격...제주 학교 보안 문제 '도마'",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-03T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087479?sid=102"
+    },
+    {
+     "title": "세종 피습 유족 \"위험 우려…안전대책 있었나\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T12:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932739?sid=102"
     }
    ]
   },
@@ -143,10 +145,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T10:52:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,38 +169,6 @@
      "press": "consumernews.co.kr",
      "publishedAt": "2026-12-03T11:44:00.000Z",
      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769729"
-    }
-   ]
-  },
-  {
-   "keyword": "agf",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
-     "press": "gamechosun.co.kr",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
-    },
-    {
-     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
-    },
-    {
-     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
     }
    ]
   },
@@ -235,34 +205,34 @@
    ]
   },
   {
-   "keyword": "초2 딸 사교육 7개 비교",
+   "keyword": "agf",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-03T10:54:00.000Z",
+   "firstArticleAt": "2026-12-03T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이지혜, 초2 딸 사교육만 7개인데…\"주변 엄마들에 비하면 안 시키는 것...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T11:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130356"
+     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
     },
     {
-     "title": "이지혜, 초2 딸 학습법 공개 \"사교육 7개 소화 중\" (관종언니)",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T11:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055140"
+     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
     },
     {
-     "title": "이지혜, 초2 딸 사교육만 7개..워킹맘 고충 \"라이딩 못 해 홈 레슨 多\"[관...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-03T10:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491860"
+     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
     }
    ]
   },
@@ -272,10 +242,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-03T10:53:00.000Z",
+   "firstArticleAt": "2026-12-03T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -286,25 +256,25 @@
      "link": "https://m.sports.naver.com/volleyball/article/001/0016479952"
     },
     {
-     "title": "[포토] 실바, 멀리 보고 때린다",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
-    },
-    {
      "title": "[포토] 실바, 강력한 직선 공격",
      "press": "sportschosun.com",
      "publishedAt": "2026-12-03T11:16:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
+    },
+    {
+     "title": "[포토] 실바, 멀리 보고 때린다",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2002,
-  "matched": 952,
-  "avgLeadMin": 729,
+  "flagged": 2000,
+  "matched": 949,
+  "avgLeadMin": 731,
   "recent": [
    {
     "keyword": "젠슨 황 앨리스 황 스파이",
