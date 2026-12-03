@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T19:33:23.893Z",
+ "builtAt": "2026-12-03T19:43:28.316Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "젠슨 공개 청문회",
+   "keyword": "젠슨 황",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T18:06:00.000Z",
+   "articles90": 29,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T18:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 불륜 상대 '앨리스 황' 잠적…美 당국·언론 추적 난항",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-03T19:26:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466999"
+     "title": "여야 3시간여 맹공…젠슨 황 \"더 조심했어야\" 반성하면서도 위법은 부인...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419985?sid=104"
     },
     {
-     "title": "젠슨 황, 9일 또 美 의회 출석 요구 “워싱턴에 집 구해야 할 판”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T19:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013423?sid=104"
+     "title": "젠슨 황, 中 공산당에 ‘핵심 기술 美 이전 금지’ 약속…“비공개 합의...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570091?sid=104"
+    },
+    {
+     "title": "젠슨 황, 미 상원서 엔비디아 칩 중국 밀반입 첫 공개 인정",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-03T19:36:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026120404342247819"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 엔비디아 공개 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T18:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 中 공산당에 ‘핵심 기술 美 이전 금지’ 약속…“비공개 합의...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570091?sid=104"
+    },
+    {
+     "title": "젠슨 황, 상원 출석 하루 앞두고 엔비디아 개발자회의 깜짝 등장",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767331?sid=104"
     },
     {
      "title": "젠슨 황 청문회 5대 쟁점…밀반입 인정부터 '복귀 거래' 의혹까지",
