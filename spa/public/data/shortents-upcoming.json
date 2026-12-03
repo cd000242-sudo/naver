@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T03:27:27.065Z",
+ "builtAt": "2026-12-03T03:37:32.906Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,113 +8,244 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "김건희 징역 5년 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 80,
+   "recent20": 12,
+   "press": 55,
+   "firstArticleAt": "2026-12-03T02:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김건희 '매관매직 의혹' 징역 5년 확정…고가 시계 수수 무죄 유지",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-03T03:36:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568539"
+    },
+    {
+     "title": "대법, 김건희 '매관매직' 징역 5년 확정…고가 시계·세한도는 무죄 유...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-03T03:32:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88834"
+    },
+    {
+     "title": "김건희 '매관매직' 징역 5년 확정…대법, 상고 모두 기각",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162488?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "삼성·넥슨, 플레이커넥트 공개",
    "sources": [
     "nate"
    ],
-   "articles90": 92,
-   "recent20": 7,
-   "press": 83,
-   "firstArticleAt": "2026-12-03T02:00:00.000Z",
+   "articles90": 52,
+   "recent20": 4,
+   "press": 49,
+   "firstArticleAt": "2026-12-03T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[현장] 넥슨-삼성전자, 게임 밖으로 확장한 게이밍 경험 '플레이 커넥트...",
-     "press": "gamevu.co.kr",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62797"
+     "title": "삼성전자, 게임 접속 없이 길드원과 대화…넥슨과 ‘플레이커넥트’ 공...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/117/0004130160?sid=105"
     },
     {
-     "title": "[종합] 게임 출첵, 채팅도 갤럭시 기본 앱에서? 넥슨X삼성전자 '플레이...",
-     "press": "thisisgame.com",
-     "publishedAt": "2026-12-03T03:16:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/439/0000034921"
+     "title": "삼성전자, 넥슨과 '플레이커넥트' 공개…게임 접속 없이 길드와 소통",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-03T03:32:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=887944"
     },
     {
-     "title": "삼성·넥슨, OS로 게임과 일상 잇는다…'플레이커넥트' 공개",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-03T03:14:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73933"
+     "title": "삼성전자·넥슨 게임 연동 서비스 '플레이커넥트' 공개",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361316?sid=105"
     }
    ]
   },
   {
-   "keyword": "내년 예산 확정",
+   "keyword": "김성태 대북송금 뇌물",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 86,
-   "recent20": 11,
-   "press": 59,
-   "firstArticleAt": "2026-12-03T02:26:00.000Z",
+   "articles90": 50,
+   "recent20": 4,
+   "press": 35,
+   "firstArticleAt": "2026-12-03T02:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쌍방울 대북송금, '뇌물죄' 1심 다시 재판…대법 \"이중기소 아니다\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216568?sid=102"
+    },
+    {
+     "title": "대법 \"쌍방울 대북송금 뇌물죄 '이중기소' 아니다\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441703?sid=102"
+    },
+    {
+     "title": "“김성태 대북송금 추가기소 적법”… ‘이 대통령 재판’ 영향 촉각",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837425?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "노희경 작가 천천히 강렬하게",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 69,
+   "recent20": 23,
+   "press": 33,
+   "firstArticleAt": "2026-12-03T03:03:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "교육부 내년 예산 119조 확정…지방국립대 신입생 6만명 등록금 전액 지...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705683?sid=102"
+     "title": "인사말 전하는 노희경 작가",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T03:35:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000786"
     },
     {
-     "title": "문체부, 내년 예산 9조 6307억원 확정…올해보다 22.6% 늘어",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705682?sid=103"
+     "title": "“동정 말고 생각 없이 봐달라” 노희경 위에 춤출 송혜교·공유의 ‘그...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T03:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005772769"
     },
     {
-     "title": "우주청 2027년 예산 1조 6251억 원 확정…올해보다 45.1% 증가",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324898?sid=105"
+     "title": "'천천히 강렬하게' 노희경 작가",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-03T03:30:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944651"
     }
    ]
   },
   {
-   "keyword": "김건희 매관매직 상고심",
+   "keyword": "가계금융복지조사 자산 격차",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 3,
-   "press": 52,
-   "firstArticleAt": "2026-12-03T02:12:00.000Z",
+   "articles90": 30,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-03T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법, '매관매직' 혐의 김건희 상고 모두 기각…징역 5년 확정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203113152250"
+     "title": "[속보] 집값·주가 상승에 불어난 가계 자산…빈부격차는 '역대 최악'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-03T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274855?sid=101"
     },
     {
-     "title": "김건희, 대법서 총 징역 9년 확정…관저특혜·통일교 집단입당 재판 남...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324893?sid=102"
+     "title": "\"가계 양극화 심화\"…상·하위 20% 소득 5.8배, 자산 47.9배 '격차'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-03T03:18:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230707"
     },
     {
-     "title": "대법원, '매관매직' 혐의 김건희 징역 5년 확정…'3대 의혹' 포함 총 '9년...",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-03T03:14:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261203500255"
+     "title": "소비쿠폰도 못 막았다…자산 불평등 2년연속 '역대 최악', 시장소득 격차...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-03T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080815?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "송혜교 공유 첫 작품 호흡",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T02:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넷플릭스 12월 흥행 잇나, 공유·송혜교 만난 '천천히 강렬하게' [SQ현장...",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-03T03:30:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501168"
+    },
+    {
+     "title": "배우 송혜교 “민자 덕분에 속 시원하게 살았습니다”…'천천히 강렬하...",
+     "press": "withinnews.co.kr",
+     "publishedAt": "2026-12-03T03:30:00.000Z",
+     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41163"
+    },
+    {
+     "title": "\"울지말고 생각없이 보세요\"…'천천히 강렬하게' 송혜교X공유, 22부작 압...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-03T03:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642181"
+    }
+   ]
+  },
+  {
+   "keyword": "소상공인 내년 경기 전망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "소상공인 53.4% \"내년 경기 악화\"... 96.6% 투자계획 없어",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-03T03:30:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924687"
+    },
+    {
+     "title": "소상공인 절반 \"내년 경기 악화\"…5곳 중 1곳 폐업 고려",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-03T03:20:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042997"
+    },
+    {
+     "title": "중기중앙회 \"소상공인 18.9% 폐업 고려...96.6%는 내년 투자 계획 없어\"",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-03T03:10:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510779"
     }
    ]
   },
   {
    "keyword": "인권위, 윤석열 방어권 보장 사과",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T01:59:00.000Z",
+   "articles90": 28,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,110 +270,14 @@
    ]
   },
   {
-   "keyword": "한준호 장관 후보자 출근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T01:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 \"위장전입한 적 없어...추미애와 관계 좋아\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-03T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274853?sid=101"
-    },
-    {
-     "title": "한준호, 위장전입 의혹에 “불법 없었다”… 전문성 지적엔 “겸허히 수...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180149?sid=102"
-    },
-    {
-     "title": "[속보] 한준호 “위장전입 한 적 없어…추미애와 늘 관계 좋았다”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-03T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134939?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "송혜교 공유 첫 작품 호흡",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 10,
-   "press": 17,
-   "firstArticleAt": "2026-12-03T02:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'천천히 강렬하게' 주역들, 완벽한 호흡",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944648"
-    },
-    {
-     "title": "송혜교·공유, '천천히 강렬하게' 보여줄 뜨거운 호흡...\"많이 의지\" [종...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021478"
-    },
-    {
-     "title": "송혜교x공유 대리만족 '천천히 강렬하게', 12월 꽉 채울 넷플릭스 기대...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-03T03:24:00.000Z",
-     "link": "http://www.joynews24.com/view/2033430"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 중학교 흉기 난동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T02:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 흉기난동범, 택배기사 복장에 박스·가방에 흉기넣고 중학교 침입...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016478612?sid=101"
-    },
-    {
-     "title": "세종시 중학교 흉기 난동 피의자, 택배 기사로 위장해 침입",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306253?sid=102"
-    },
-    {
-     "title": "세종 중학교 침입 흉기 피습…‘택배기사’ 위장",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705679?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "서울중앙지법 7일 소집",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T01:58:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-03T02:11:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -259,54 +294,21 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012306233?sid=102"
     },
     {
-     "title": "서울중앙지법 단독·부장판사들, 7일 회의 개최…與 '조희대 탄핵 추진...",
-     "press": "sisajournal.com",
+     "title": "서울중앙지법 부장·단독판사회의 7일 소집…'조희대 탄핵반대' 분수령",
+     "press": "joseilbo.com",
      "publishedAt": "2026-12-03T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143524?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "현대 싼타페",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T01:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차, '더 뉴 싼타페' 디자인 첫 공개…전·후면 H자 조명 적용",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90740"
-    },
-    {
-     "title": "현대차, ‘더 뉴 싼타페’ 디자인 최초 공개",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-03T02:40:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315651"
-    },
-    {
-     "title": "현대차, '더 뉴 싼타페' 티저 공개…'H-엣지 라이팅' 디자인 적용",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-03T02:36:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368396"
+     "link": "https://n.news.naver.com/mnews/article/123/0002395379?sid=100"
     }
    ]
   },
   {
    "keyword": "보이스 피싱",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 12,
    "recent20": 0,
-   "press": 11,
+   "press": 10,
    "firstArticleAt": "2026-12-03T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -332,19 +334,85 @@
    ]
   },
   {
-   "keyword": "친위 쿠데타",
+   "keyword": "한준호 후보자 출근 중",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T02:00:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T02:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 12·3 2주년 맞아 “친위쿠데타 저지한 국민 뜻 따라 분골쇄신...",
+     "title": "한준호, 위장전입 의혹에 “불법 없었다”… 전문성 지적엔 “겸허히 수...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180149?sid=102"
+    },
+    {
+     "title": "[속보] 한준호 “위장전입 한 적 없어…추미애와 늘 관계 좋았다”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-03T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134939?sid=100"
+    },
+    {
+     "title": "한준호 \"지명 후 추미애가 가장 먼저 전화\"…추미애 견제용·불화설 일...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523754?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "주가",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T02:40:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "이수페타시스·심텍홀딩스 주가 급등… AI 가속기 기판 수요 기대 확산",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-03T03:34:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510791"
+    },
+    {
+     "title": "[속보] 집값·주가 상승에 불어난 가계 자산…빈부격차는 '역대 최악'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-03T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274855?sid=101"
+    },
+    {
+     "title": "[속보] 두산에너빌리티 주가 10% 껑충…KRX·NXT 잇따라 VI 발동",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T03:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632929"
+    }
+   ]
+  },
+  {
+   "keyword": "친위 쿠데타",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T02:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[12·3 계엄 2주년] 제1회 국민주권의 날…李대통령 “친위쿠데타 저지...",
      "press": "news-s.kr",
      "publishedAt": "2026-12-03T03:20:00.000Z",
      "link": "https://news-s.kr/view.html?id=L26120312125215a5"
@@ -364,141 +432,12 @@
    ]
   },
   {
-   "keyword": "엔화 환율",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T02:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원-엔화 환율, 4원 이상 하락하면서 820원 대까지 내려서…달러-엔화 환...",
-     "press": "kidd.co.kr",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://kidd.co.kr/news/248365"
-    },
-    {
-     "title": "엔화 160엔 돌파에…日재무상, 美베선트와 회담 추진",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419629?sid=101"
-    },
-    {
-     "title": "한일 실질환율 격차 역대 최대... 대일교역·글로벌경쟁 영향",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-03T02:42:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102555"
-    }
-   ]
-  },
-  {
-   "keyword": "대기업",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대기업 현장에서 직무 배우는 청년들…내년 K-뉴딜 아카데미 5배 확대",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162471?sid=102"
-    },
-    {
-     "title": "대기업이 청년 직무훈련·멘토링…'K-뉴딜 아카데미' 5배 확대",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014361240?sid=102"
-    },
-    {
-     "title": "대기업 장애인 고용 2년 연속↑… 삼성전자 2146명 최다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837374?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "아이폰 듀오",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T01:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "애플, 폴더블 아이폰 듀오 수리 부품 부족…교체용 디스플레이 공급 차...",
-     "press": "news.appstory.co.kr",
-     "publishedAt": "2026-12-03T03:00:00.000Z",
-     "link": "https://news.appstory.co.kr/daily19753"
-    },
-    {
-     "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-03T02:23:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
-    },
-    {
-     "title": "아이폰 듀오, 화면 결함에 수리 차질…애플 대응 지침 개편",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-03T02:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026644"
-    }
-   ]
-  },
-  {
-   "keyword": "세무사 수석 구속 심사 죄송",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T02:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'AI 부정행위' 세무사 구속심사‥\"수험생에 죄송\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539746?sid=102"
-    },
-    {
-     "title": "‘AI 부정행위’ 세무사 수석 구속 심사…“수험생께 죄송”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306252?sid=102"
-    },
-    {
-     "title": "'세무냥이' 구속 갈림길…\"수험생에 죄송\" 180도 폴더 인사",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523755?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "오세훈 시장, 경비노동자 간담회",
    "sources": [
     "nate"
    ],
    "articles90": 16,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T02:14:00.000Z",
    "exclusive": false,
@@ -525,41 +464,8 @@
    ]
   },
   {
-   "keyword": "박민영 김현이 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T02:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박민영, 김현이 추모-교통사고로 떠난 액션 배우 '예쁜 현이'",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96412"
-    },
-    {
-     "title": "박민영, 故김현이 추모 사진 공개 “나의 예쁜 현이와의 마지막 촬영…...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T03:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149046"
-    },
-    {
-     "title": "박민영, 세상 떠난 故 김현이와 추억 회상→먹먹한 애도…\"마지막 촬영...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-03T02:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495480"
-    }
-   ]
-  },
-  {
    "keyword": "일본 엔",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -590,44 +496,156 @@
    ]
   },
   {
-   "keyword": "베스티 역주행",
+   "keyword": "cgv",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T02:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'호프', CGV 재상영 확정…\"4DX·아이맥스, 골라서 본다\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-03T03:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132870"
+    },
+    {
+     "title": "나홍진 '호프', 4DX·아이맥스·CGV 40개 관서 다시 본다…재상영 확정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T02:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009324828"
+    },
+    {
+     "title": "나홍진 '호프' 극장서 다시 만난다…4DX·IMAX·CGV 40개관 재상영 확정",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-03T02:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000329960"
+    }
+   ]
+  },
+  {
+   "keyword": "둠스데이 예매",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T02:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스: 둠스데이', 오늘(3일) 예매 오픈…특별관 관심 집중",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T03:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000558048"
+    },
+    {
+     "title": "팀 ‘어벤져스’ 내한 앞두고 오늘(3일) 전격 예매 열린다..특별관에 쏠...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-03T02:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005648484"
+    },
+    {
+     "title": "'둠스데이', 3일 예매 오픈…\"티켓 전쟁이, 시작된다\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-03T02:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132861"
+    }
+   ]
+  },
+  {
+   "keyword": "홍신애 암 투병 근황",
    "sources": [
     "daum"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T02:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "베스티, 5년 활동하고도 정산서는 '마이너스 1억' … 통장 잔고는 0원",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T02:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350149.html"
+     "title": "홍신애 암투병 고백 재조명...아들 희소질환에 음식 공부까지, 남편과 ...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-03T02:50:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379044"
     },
     {
-     "title": "베스티 혜연 \"활동 5년 정산하니 1억 빚, 통장잔고 0원\"…역주행 비하인...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-03T02:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642110"
+     "title": "'수요미식회' 홍신애, 암 투병 근황 공개 \"자랑스러운 암 생존자\"",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-03T02:44:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796264814531956005"
     },
     {
-     "title": "베스티 역주행에 '다혜♥' 서동진 \"'자지 말고 일하라'고 댓글 달려\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-03T02:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642108"
+     "title": "홍신애, 항암치료 후 근황 공개…\"나는 자랑스러운 암 생존자\" [★한컷...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-03T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054935"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 954,
-  "avgLeadMin": 718,
+  "flagged": 2032,
+  "matched": 959,
+  "avgLeadMin": 714,
   "recent": [
+   {
+    "keyword": "엔화",
+    "hitKeyword": "엔화 환율 최저",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 1567
+   },
+   {
+    "keyword": "엔화 환율",
+    "hitKeyword": "엔화 환율 최저",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 1527
+   },
+   {
+    "keyword": "문희경 이재율",
+    "hitKeyword": "이재율 성대모사",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 747
+   },
+   {
+    "keyword": "김정은 톈진 방문",
+    "hitKeyword": "김정은 방중 밀담",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 294
+   },
+   {
+    "keyword": "김정은 시진핑 공동인식",
+    "hitKeyword": "김정은 방중 밀담",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 284
+   },
+   {
+    "keyword": "김정은 톈진 시찰",
+    "hitKeyword": "김정은 방중 밀담",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 224
+   },
+   {
+    "keyword": "톈진 방문한 김정은",
+    "hitKeyword": "김정은 방중 밀담",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 184
+   },
+   {
+    "keyword": "박민영 김현이 추모",
+    "hitKeyword": "박민영 김현이 추모",
+    "hitAt": "2026-12-03T12:30:00+09:00",
+    "leadMin": 113
+   },
    {
     "keyword": "어벤져스: 둠스데이",
     "hitKeyword": "둠스데이 예매 오픈",
@@ -639,54 +657,6 @@
     "hitKeyword": "둠스데이 예매 오픈",
     "hitAt": "2026-12-03T12:00:00+09:00",
     "leadMin": 5701
-   },
-   {
-    "keyword": "김혜윤",
-    "hitKeyword": "김혜윤 유료소통 종료",
-    "hitAt": "2026-12-03T12:00:00+09:00",
-    "leadMin": 1404
-   },
-   {
-    "keyword": "kt",
-    "hitKeyword": "KT 소프 영입",
-    "hitAt": "2026-12-03T11:30:00+09:00",
-    "leadMin": 1649
-   },
-   {
-    "keyword": "홍신애 암 생존자",
-    "hitKeyword": "홍신애 암 투병 고백",
-    "hitAt": "2026-12-03T11:30:00+09:00",
-    "leadMin": 53
-   },
-   {
-    "keyword": "홍신애 암 투병 고백",
-    "hitKeyword": "홍신애 암 투병 고백",
-    "hitAt": "2026-12-03T11:30:00+09:00",
-    "leadMin": 43
-   },
-   {
-    "keyword": "이해욱 회장 직접 지시 제한",
-    "hitKeyword": "이해욱 업무지시 제한",
-    "hitAt": "2026-12-03T11:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "삼성",
-    "hitKeyword": "삼성 FA 전망",
-    "hitAt": "2026-12-03T11:00:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "김민수 데뷔골",
-    "hitKeyword": "김민수 레인저스 데뷔골",
-    "hitAt": "2026-12-03T10:30:00+09:00",
-    "leadMin": 94
-   },
-   {
-    "keyword": "김민수 레인저스 데뷔골",
-    "hitKeyword": "김민수 레인저스 데뷔골",
-    "hitAt": "2026-12-03T10:30:00+09:00",
-    "leadMin": 54
    }
   ]
  }
