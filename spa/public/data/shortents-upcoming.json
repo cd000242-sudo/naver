@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T23:44:55.263Z",
+ "builtAt": "2026-12-03T23:54:58.608Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 66,
-   "recent20": 27,
-   "press": 44,
-   "firstArticleAt": "2026-12-03T22:51:00.000Z",
+   "articles90": 65,
+   "recent20": 28,
+   "press": 47,
+   "firstArticleAt": "2026-12-03T23:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 청문회서 앨리스 황 불륜 인정…\"올해 초 관계 끝나\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166712?sid=104"
+     "title": "젠슨 황 '스파이 불륜' 청문회…美 여야 '전방위 질타'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-03T23:54:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230763"
     },
     {
-     "title": "트럼프 \"젠슨 황 지지 철회할 수도…공화당, 원하는 대로 조사하라\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162774?sid=104"
+     "title": "트럼프 \"'젠슨 황 지지' 바꿀 수도…모든 진실 밝혀지길\"",
+     "press": "busan.com",
+     "publishedAt": "2026-12-03T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410367?sid=104"
     },
     {
-     "title": "젠슨 황에 美상원 초당적 질타…\"한마디도 못 믿어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T23:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932859?sid=104"
+     "title": "[속보] 젠슨 황 “앨리스 황과 2024년 말부터 올해 초까지 계속계, 사랑...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-03T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235521?sid=104"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T23:02:00.000Z",
+   "articles90": 58,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'정년 연장' 입법 본격화…당정, '청년 고용' 대책 논의",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-03T23:44:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230762"
+     "title": "「M포토」 ‘청년고용 확대 정책 당정협의회’서 발언하는 김민석 대표",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T23:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73973"
     },
     {
-     "title": "청년고용 확대 정책 당정협의회 참석하는 김민석-이형일",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T23:33:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000108"
+     "title": "'청년고용 확대 정책 당정 협의회' 참석하는 김민석-이형일 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558329?sid=100"
     },
     {
-     "title": "당정, 청년고용 확대 논의…\"중장년·청년 상생 가능한 해법 마련\"",
+     "title": "당정, 청년고용 확대 논의...김민석 \"중장년·청년 상생 해법 마련\" [TF사...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558328?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인 5만달러 추락",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴욕마켓워치] 비트코인 폭락 속 반도체株 질주…주식·채권 혼조·달러...",
      "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448012"
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448017"
+    },
+    {
+     "title": "비트코인, 이젠 5만달러도 위태…암호체계 무력화 공포 확산",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732432?sid=104"
+    },
+    {
+     "title": "비트코인 5만달러선 추락…美 양자·AI 보안경고에 투심 위축",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-03T23:42:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612040011"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-03T22:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "867일 만에 돌아온 '골프 황제' 우즈…330m 장타 날렸지만 최하위",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/018/0006420088"
+    },
     {
      "title": "타이거 우즈, 867일 만의 복귀전서 77타…장타 여전했지만 쇼트게임 난...",
      "press": "mdtoday.co.kr",
@@ -97,44 +135,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-03T23:23:00.000Z",
      "link": "https://m.sports.naver.com/golf/article/421/0009326475"
-    },
-    {
-     "title": "돌아온 우즈, 복귀 첫날 77타…무뎌진 쇼트 게임에 ‘발목’",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T23:21:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/011/0004689325"
-    }
-   ]
-  },
-  {
-   "keyword": "비트코인 5만달러 추락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비트코인 5만달러선 추락…美 양자·AI 보안경고에 시총 2조달러 붕괴",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-03T23:42:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888060"
-    },
-    {
-     "title": "비트코인 5만달러선 추락…美 양자·AI 보안경고에 투심 위축",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-03T23:42:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040011"
-    },
-    {
-     "title": "비트코인, AI 보안 우려에 2년여 만에 최저치",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-03T23:22:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147916"
     }
    ]
   },
@@ -143,30 +143,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-03T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "미국 간 더본 백종원, 'K피자' 경쟁력 확인한다",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759584"
+    },
+    {
+     "title": "미국 간 백종원, LA서 '빽보이피자' 굽는다…푸드트럭 직접 운영",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420091?sid=101"
+    },
+    {
      "title": "백종원 더본코리아 대표, 美 LA서 빽보이피자 푸드트럭 운영…한국식 피...",
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-03T23:44:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511070"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 아파트값 95주 만에 하락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 꺾였는데 경기 아파트값 또 올랐다…올해 상승률 작년의 7배",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851882?sid=101"
     },
     {
-     "title": "백종원, 피자로 미국 간다…\"빽보이 가능성 확인할 것\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T23:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130466"
+     "title": "‘세금·금리’에 서울 아파트값 하락… 노원·성북은 여전히 상승",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889262?sid=101"
     },
     {
-     "title": "백종원, LA서 직접 피자 굽는다…'빽보이피자' 푸드트럭 티저 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326477?sid=101"
+     "title": "서울 아파트값 95주 만에 하락? 이미 많이 오른 상태다: 슬로우레터 12월...",
+     "press": "slownews.kr",
+     "publishedAt": "2026-12-03T22:42:00.000Z",
+     "link": "https://slownews.kr/170669"
     }
    ]
   },
@@ -176,7 +208,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T22:57:00.000Z",
    "exclusive": false,
@@ -199,38 +231,6 @@
      "press": "koreadaily.com",
      "publishedAt": "2026-12-03T22:58:00.000Z",
      "link": "https://www.koreadaily.com/article/20261203145732674"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 아파트값 95주 만에 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T22:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘세금·금리’에 서울 아파트값 하락… 노원·성북은 여전히 상승",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-03T22:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889262?sid=101"
-    },
-    {
-     "title": "서울 아파트값 95주 만에 하락? 이미 많이 오른 상태다: 슬로우레터 12월...",
-     "press": "slownews.kr",
-     "publishedAt": "2026-12-03T22:42:00.000Z",
-     "link": "https://slownews.kr/170669"
-    },
-    {
-     "title": "서울 아파트값 95주 만에 하락 ... 강남 등 상급지로 갈아타기 '제동'",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-03T22:36:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467380"
     }
    ]
   },
