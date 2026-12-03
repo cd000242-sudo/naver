@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:14:01.008Z",
+ "builtAt": "2026-12-03T21:24:04.265Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,145 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "젠슨 황",
+   "keyword": "젠슨 황 상원 청문회",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 17,
-   "press": 27,
-   "firstArticleAt": "2026-12-03T19:45:00.000Z",
+   "articles90": 46,
+   "recent20": 20,
+   "press": 30,
+   "firstArticleAt": "2026-12-03T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 엔비디아 칩 탑재 컴퓨터 中 밀반입 첫 공개 인정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T21:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204060750505"
+     "title": "젠슨 황 “앨리스 황과 올해 초까지 불륜… 스파이 의혹 보도 보고 알아...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209329?sid=104"
     },
     {
-     "title": "젠슨 황, “엘리스 황과 성관계는”…2024년 말~올해 초까지 지속...불륜...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837521?sid=104"
+     "title": "[뉴욕마감]젠슨 황 공개 청문회·AI 암호 해독 공포에도 나스닥 0.34% 상...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326352?sid=101"
     },
     {
-     "title": "젠슨 황 \"엔비디아 칩 밀수되고 있다\"…중국 우회 반출 첫 인정",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-03T21:10:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759571"
+     "title": "매서웠던 '젠슨 황' 청문회…\"반도체 칩 컴퓨터 中 밀수\" 첫 인정",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216869?sid=104"
     }
    ]
   },
   {
-   "keyword": "탄핵",
+   "keyword": "계엄",
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 7,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T20:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'계엄 선포' 영상 틀고 환호‥내란 재연하는 극우?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539918?sid=102"
+    },
+    {
+     "title": "계엄 막은 “진정한 영웅”도 불명예 전역…‘무죄·불기소’에도 쫓기...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306697?sid=100"
+    },
+    {
+     "title": "계엄 2주년 '추가 사과' 없이 충남 찾은 장동혁…'국민 눈높이' 우려도",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162736?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "윤석열 2심 선고",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-03T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤석열 ‘평양무인기 투입 작전’ 2심 오늘 선고…1심 징역 30년",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T21:08:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040003"
+    },
+    {
+     "title": "윤석열 내란 2년, 조선일보 \"국힘은 내란 인정해야\" 한겨레 \"조희대 의구...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-03T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139104?sid=102"
+    },
+    {
+     "title": "‘평양 무인기 투입’ 윤석열 오늘 2심 선고…‘일반이적’ 등 혐의 1심...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837519?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "검사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T21:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194110"
+    },
+    {
+     "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-03T21:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
+    },
+    {
+     "title": "반도체 검사장비 실적 견인…테크윙, 본업 회복에 '매각차익' [실적why]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326347?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 논의 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,51 +163,51 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
     },
     {
-     "title": "비상계엄 2주기…李 “철저한 단죄” 與 “曺 탄핵” 野 “이재명 강점...",
-     "press": "segye.com",
+     "title": "오늘 전국법원장회의… 사법부 수뇌부도 '탄핵'에 목소리 낼까",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-03T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180407?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/018/0006420007?sid=102"
     }
    ]
   },
   {
-   "keyword": "계엄",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 6,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T20:42:00.000Z",
-   "exclusive": false,
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T20:00:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "계엄 2주년 '추가 사과' 없이 충남 찾은 장동혁…'국민 눈높이' 우려도",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162736?sid=100"
-    },
-    {
-     "title": "비상계엄 2주기…李 “철저한 단죄” 與 “曺 탄핵” 野 “이재명 강점...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180407?sid=100"
-    },
-    {
-     "title": "[이재윤 칼럼] 12·3 계엄, 빛의 혁명, 대법원장 탄핵",
-     "press": "yeongnam.com",
+     "title": "북한 태권도, 유네스코 인류무형문화유산 등재",
+     "press": "voakorea.com",
      "publishedAt": "2026-12-03T21:02:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261203024444549"
+     "link": "https://www.voakorea.com/a/unesco_tawkwondo/8230900.html"
+    },
+    {
+     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442008?sid=103"
+    },
+    {
+     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
-  "matched": 957,
-  "avgLeadMin": 747,
+  "flagged": 2006,
+  "matched": 956,
+  "avgLeadMin": 742,
   "recent": [
    {
     "keyword": "헬기 이송 영아 수사",
