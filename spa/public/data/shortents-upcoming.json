@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T10:50:09.842Z",
+ "builtAt": "2026-12-03T11:00:13.229Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 41,
-   "recent20": 23,
-   "press": 21,
-   "firstArticleAt": "2026-12-03T10:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"빛의 혁명, 위대한 국민 승리…내란 완전한 종식 반드시 이뤄...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T10:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203175621143"
-    },
-    {
-     "title": "'국민주권의 날' 기념사 하는 이 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479875?sid=100"
-    },
-    {
-     "title": "이재명 대통령, '국민주권의 날' 기념사",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479878?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 학력 누락 사과",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 3,
+   "articles90": 36,
+   "recent20": 36,
    "press": 17,
-   "firstArticleAt": "2026-12-03T09:30:00.000Z",
+   "firstArticleAt": "2026-12-03T10:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘연세대 졸업’만 기재한 한준호, 원광보건대 졸업증명서 누락 사과",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180293?sid=100"
+     "title": "[비상계엄 2년] 첫 국민주권의 날…\"국민이 주인인 나라\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-03T10:58:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545920"
     },
     {
-     "title": "한준호, 인사청문요청안에 '원광보건대 졸업' 학력 누락…뒤늦게 사과",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-03T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143581?sid=100"
+     "title": "이재명 대통령, 국민주권의 날 기념식",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362764?sid=100"
     },
     {
-     "title": "한준호 \"연세대 편입 전 원광보건대 졸업 누락…국민께 사과\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361760?sid=100"
+     "title": "이재명 대통령, 국민주권의 날 기념사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362762?sid=100"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-03T09:24:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전남 8개 군, 2027년 농어촌 기본소득 지급 본격화",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-03T10:56:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=732243"
+    },
     {
      "title": "전남광주시, '농어촌 기본소득' 12개 군 확대…8곳 추가 선정",
      "press": "kpinews.kr",
@@ -97,12 +71,38 @@
      "press": "knnews.co.kr",
      "publishedAt": "2026-12-03T10:28:00.000Z",
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556623"
+    }
+   ]
+  },
+  {
+   "keyword": "정년연장법안 발의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-03T09:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與특위, ‘2037년 65세 정년’ 법안 발의…2028년부터 재고용 의무화",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T10:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773155?sid=100"
     },
     {
-     "title": "임실-고창 '농어촌 기본소득' 최종 합류",
-     "press": "jjn.co.kr",
-     "publishedAt": "2026-12-03T10:24:00.000Z",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059168"
+     "title": "여당 특위, '2037년 65살 정년' 법안 발의‥입법 절차 본격화",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539846?sid=100"
+    },
+    {
+     "title": "與, ‘65세 정년연장’ 중재안 발의…노사 이견은 국회로",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T10:42:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030286"
     }
    ]
   },
@@ -139,60 +139,28 @@
    ]
   },
   {
-   "keyword": "정년연장법안 발의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T09:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여당 특위, '2037년 65살 정년' 법안 발의‥입법 절차 본격화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539846?sid=100"
-    },
-    {
-     "title": "與, ‘65세 정년연장’ 중재안 발의…노사 이견은 국회로",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T10:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030286"
-    },
-    {
-     "title": "與특위, 2037년까지 정년 65세로 연장…법안 발의",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194485?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "하나증권 정영균 박재현 각자대표",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T09:21:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[프로필] 정영균 하나증권 관리대표이사 사장 후보자…IB 베테랑",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-03T10:56:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612031907482079179ad43907_18"
+    },
     {
      "title": "하나증권, 각자대표 체제 전환…관리·WM 대표 후보 추천",
      "press": "onews.tv",
      "publishedAt": "2026-12-03T10:30:00.000Z",
      "link": "https://www.onews.tv/news/articleView.html?idxno=293187"
-    },
-    {
-     "title": "하나금융그룹, 각자대표이사 체제 전환에 따라 복수 최고경영자 후보 추...",
-     "press": "sisacast.kr",
-     "publishedAt": "2026-12-03T10:30:00.000Z",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102745"
     },
     {
      "title": "하나증권 각자대표 체제로 전환…정영균·박재현 대표 후보 추천",
@@ -207,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T09:22:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,10 +207,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T09:29:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,34 +235,34 @@
    ]
   },
   {
-   "keyword": "카리나의 매력",
+   "keyword": "비트코인",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T09:21:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T09:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우즈, 무대 밖에서도 빛나는 매력 [포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T09:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194027"
+     "title": "비트코인 7% 급락, 5만5천달러대로…보안 불안에 최고가 대비 '반토막'",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-03T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043942?sid=101"
     },
     {
-     "title": "우즈, 자연스러운 표정이 매력적 [포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T09:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194023"
+     "title": "비트코인 5만3000달러대 '폭락'…양자 공포에 시장 패닉",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-03T10:12:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720497"
     },
     {
-     "title": "엔하이픈 성훈, 담백한 매력이 빛나는 순간 [포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194018"
+     "title": "[코인 예측] 비트코인(BTC) 5만 달러 터치 확률 71%…하루 새 47%p 뛰었다",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-03T10:10:00.000Z",
+     "link": "http://coinreaders.com/275507"
     }
    ]
   }
