@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T07:08:50.234Z",
+ "builtAt": "2026-12-03T07:18:53.568Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 8,
-   "press": 43,
-   "firstArticleAt": "2026-12-03T05:42:00.000Z",
+   "articles90": 52,
+   "recent20": 10,
+   "press": 44,
+   "firstArticleAt": "2026-12-03T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍지선 장관, 서울 집값 하락에 \"제 속도 찾아가고 있어\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T07:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362357?sid=101"
+     "title": "서울 아파트값 하락 전환···95주 만에 0.01% 내려",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-03T07:18:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269441"
     },
     {
-     "title": "국토장관, 서울 아파트값 하락에 \"시장 제 속도 찾아가고 있어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441812?sid=101"
+     "title": "홍지선, 서울 집값 하락에 “달아올랐던 시장 제 속도 찾아”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689110?sid=101"
     },
     {
-     "title": "서울 아파트값 2년8개월 만에 하락…강남발 집값 조정, '한강벨트'로 확...",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-03T07:02:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063146"
+     "title": "서울 아파트값 95주만에 하락 전환…'마용성' 모두 떨어져",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-03T07:16:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95437"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 72,
-   "recent20": 16,
-   "press": 40,
-   "firstArticleAt": "2026-12-03T05:42:00.000Z",
+   "articles90": 56,
+   "recent20": 11,
+   "press": 38,
+   "firstArticleAt": "2026-12-03T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +75,46 @@
    ]
   },
   {
+   "keyword": "코스피 5500선 회복",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 37,
+   "recent20": 16,
+   "press": 37,
+   "firstArticleAt": "2026-12-03T06:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피, 外人·기관 '쌍끌이 매수'에 '5500선 회복'…코스닥 3.27%↑",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-03T07:18:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757721"
+    },
+    {
+     "title": "코스피 5500선 탈환...외국인·기관 쌍끌이에 6거래일 연속 상승",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-03T07:18:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274376"
+    },
+    {
+     "title": "\"6거래일째 달리는 코스피\"…5500선 탈환 마감 [시황]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T07:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162646?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "김세의 6개월 만에 보석 석방",
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-03T05:44:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 6,
+   "articles90": 27,
+   "recent20": 2,
    "press": 20,
-   "firstArticleAt": "2026-12-03T05:45:00.000Z",
+   "firstArticleAt": "2026-12-03T05:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -131,10 +163,10 @@
      "link": "https://m.entertain.naver.com/article/144/0001153144"
     },
     {
-     "title": "안보현X수현 '신의 구슬', 어벤져스급 액션 멜로 사극...\"지금껏 보지 못...",
-     "press": "starnewsk.com",
+     "title": "[TD영상] 안보현, '사극 첫 주연' 떨리지만 새로운 도전! '고려시대의 애...",
+     "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-03T06:56:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61752"
+     "link": "https://m.entertain.naver.com/article/440/0000055056"
     }
    ]
   },
@@ -144,12 +176,18 @@
     "signal.bz"
    ],
    "articles90": 24,
-   "recent20": 5,
+   "recent20": 3,
    "press": 19,
-   "firstArticleAt": "2026-12-03T05:47:00.000Z",
+   "firstArticleAt": "2026-12-03T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 中 톈진서 3일까지 체류…톈진항·유제품공장 등 방문",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772958?sid=100"
+    },
     {
      "title": "마지막까지 '특급 의전' 받은 김정은… 2018년 싱가포르처럼 야간 유람...",
      "press": "joongang.co.kr",
@@ -161,12 +199,38 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-03T06:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003162640?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "노시환 계약",
+   "sources": [
+    "google"
+   ],
+   "articles90": 24,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T05:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'노시환, 정말 고맙다!'…307억 나비효과, 구자욱은 308억 품었다…단 1...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-03T07:16:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/425/0000215605"
     },
     {
-     "title": "베이징서 시진핑과 밀착, 톈진 발전현장 시찰…김정은 방중 동선은",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450447?sid=104"
+     "title": "계약금만 무려 '150억원'…SSG는 그만큼 구자욱에 진심이었다",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-03T07:14:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944691"
+    },
+    {
+     "title": "구자욱 계약에 FA 시장 '교통 체증' 해소…홍창기·원태인 몸값 폭등? 진...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-03T07:13:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079451"
     }
    ]
   },
@@ -175,30 +239,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T05:42:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'대장동 항소 포기' 비판 후 강등…정유미 검사장 2심도 승소",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-03T07:06:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173572"
+     "title": "2심도 '대장동 항소 포기 비판' 정유미 강등 \"취소하라\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T07:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240129"
     },
     {
-     "title": "‘대장동 항소 포기’ 비판 정유미 전 검사장, 인사 취소 소송 2심도 승...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689099?sid=102"
+     "title": "‘대장동 항소 포기 반발’ 정유미 검사장, 인사 취소소송 2심도 승소",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T07:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306390?sid=102"
     },
     {
-     "title": "‘항소포기’ 반발로 ‘강등’ 정유미, 또 승소…“요즘 인사에 모욕감...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-03T06:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889085?sid=102"
+     "title": "정유미 검사장, '사실상 강등' 법무부 인사 취소 소송 항소심도 승소",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T07:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203160055468"
     }
    ]
   },
@@ -208,61 +272,29 @@
     "google"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-03T05:45:00.000Z",
+   "firstArticleAt": "2026-12-03T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "무주군, 국가암검진 수검률 전북 1위…2년 연속 최우수기관 선정",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-03T07:12:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149806"
+    },
+    {
+     "title": "“폐암 신호”… 물 마셔도 목마르고 소변 잦으면, 혈액 검사 받아라",
+     "press": "health.chosun.com",
+     "publishedAt": "2026-12-03T07:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/346/0000119856?sid=103"
+    },
     {
      "title": "'마른 당뇨'가 더 위험?… 저체중일수록 위장관암 사망 위험 높아",
      "press": "news.hidoc.co.kr",
      "publishedAt": "2026-12-03T07:00:00.000Z",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=70939"
-    },
-    {
-     "title": "\"목 뒤에 이상한 점이\"…이발사 한마디에 병원 갔다 피부암 발견",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851656?sid=104"
-    },
-    {
-     "title": "'영정사진' 속 미소→'혈액암 투병' 끝 떠난 故 김보규…친형 \"동생과의...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-03T06:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495575"
-    }
-   ]
-  },
-  {
-   "keyword": "노시환 계약",
-   "sources": [
-    "google"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T05:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'초대박!' 노시환이 열어젖힌 300억 시대→구자욱이 '1억 더' 받으며 정...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-03T07:08:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003491817"
-    },
-    {
-     "title": "구자욱 308억 계약! '이게 결정적' SSG가 직접 답하다→\"선수가 이적할 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-03T07:00:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002086567"
-    },
-    {
-     "title": "'308억' 구자욱, 삼성 떠나 SSG 랜더스 FA 역사상 최고액 8년 계약",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T06:54:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292525"
     }
    ]
   },
@@ -272,7 +304,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T06:04:00.000Z",
    "exclusive": false,
@@ -299,34 +331,35 @@
    ]
   },
   {
-   "keyword": "육아",
+   "keyword": "로펌",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T05:44:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-03T06:28:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
+     "title": "'세메스 기술 유출 가담' 로펌 대표 변호사 구속...\"첨단기술 보호 경종...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T07:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523810?sid=101"
     },
     {
-     "title": "제주특별자치도육아종합지원센터, 5개년 발자취 보고서 발간",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157572"
+     "title": "삼성 반도체 기술 유출 의혹, 대형 로펌 대표변호사 구속",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166646?sid=102"
     },
     {
-     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
+     "title": "삼성전자 기술 유출 의혹 대형 로펌 변호사 '구속'됐다",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-03T06:40:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248206"
     }
    ]
   },
@@ -336,7 +369,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-03T06:19:00.000Z",
    "exclusive": false,
@@ -363,39 +396,6 @@
    ]
   },
   {
-   "keyword": "로펌",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T05:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성 반도체 기술 유출 의혹, 대형 로펌 대표변호사 구속",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T07:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166646?sid=102"
-    },
-    {
-     "title": "삼성전자 기술 유출 의혹 대형 로펌 변호사 '구속'됐다",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248206"
-    },
-    {
-     "title": "'삼성 자회사 반도체기술 유출 가담' 로펌 대표변호사 구속",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-03T05:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454431"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 이혁 주일대사",
    "sources": [
     "nate"
@@ -408,63 +408,63 @@
    "capped": false,
    "samples": [
     {
-     "title": "기자간담회, 발언하는 이혁 주일대사",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001111"
-    },
-    {
      "title": "발언하는 이혁 주일대사",
      "press": "newspim.com",
      "publishedAt": "2026-12-03T06:40:00.000Z",
      "link": "https://www.newspim.com/news/view/20261203001110"
     },
     {
-     "title": "기자간담회 갖는 이혁 주일대사",
+     "title": "기자간담회, 발언하는 이혁 주일대사",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T06:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001111"
+    },
+    {
+     "title": "이혁 주일대사 기자간담회",
      "press": "newspim.com",
      "publishedAt": "2026-12-03T06:39:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001106"
+     "link": "https://www.newspim.com/news/view/20261203001108"
     }
    ]
   },
   {
-   "keyword": "피클",
+   "keyword": "육아",
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-03T05:48:00.000Z",
+   "firstArticleAt": "2026-12-03T05:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 비서 '피클' 두 달 만에 이용자 58만명 … 신규 설치 건수 클로드 턱...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-03T06:36:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350297.html"
+     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-03T06:28:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
     },
     {
-     "title": "의대 출신 20대 한국인이 만든 AI 비서 ‘피클’…경품 응모까지 대신해...",
+     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-03T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689047?sid=102"
+     "publishedAt": "2026-12-03T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
     },
     {
-     "title": "AI 비서 앱 '피클' 韓 월 이용자 급증…에이닷 이어 4위",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325398?sid=105"
+     "title": "제주특별자치도육아종합지원센터, 5개년 발자취 보고서 발간",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-03T06:12:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157572"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2017,
-  "matched": 959,
-  "avgLeadMin": 693,
+  "flagged": 2013,
+  "matched": 956,
+  "avgLeadMin": 695,
   "recent": [
    {
     "keyword": "필라델피아 반도체 지수",
