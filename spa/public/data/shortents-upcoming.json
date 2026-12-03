@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T22:24:27.044Z",
+ "builtAt": "2026-12-03T22:34:30.413Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황 상원 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 18,
-   "press": 42,
-   "firstArticleAt": "2026-12-03T21:24:00.000Z",
-   "exclusive": true,
+   "articles90": 59,
+   "recent20": 25,
+   "press": 43,
+   "firstArticleAt": "2026-12-03T21:42:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "밀수·기밀인가·상무부 접촉 줄줄이 시인…젠슨 황 '몰랐다' 해명 뚫렸...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-03T22:20:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304924"
+     "title": "젠슨 황, 거짓 증언했다면 처벌받나?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292870"
     },
     {
-     "title": "[굿모닝 오늘의 증시] 美 여야 젠슨 황 '집중 추궁'…보안 경고에 추락...",
+     "title": "상원 청문회 출석한 젠슨 황…기밀취급 인가 보유 인정 \"앨리스 황 관계...",
      "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-03T22:20:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976724"
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730"
     },
     {
-     "title": "젠슨 황, 미 상원 청문회서 여야 '십자포화'…중국 반도체 밀반입 의혹...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T22:19:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089789"
+     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656731"
     }
    ]
   },
@@ -47,94 +47,63 @@
    "sources": [
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 9,
-   "press": 41,
+   "articles90": 50,
+   "recent20": 6,
+   "press": 43,
    "firstArticleAt": "2026-12-03T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361826?sid=101"
-    },
-    {
-     "title": "[뉴욕증시 마감] AI發 보안 우려에 혼조세…나스닥 0.34%↑",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T22:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204071416536"
-    },
-    {
-     "title": "美증시, 젠슨 황 청문회에 혼조...AI發 암호 해독 공포에 코인 급락 [데...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689313?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 앨리스 황 불륜",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 52,
-   "recent20": 13,
-   "press": 35,
-   "firstArticleAt": "2026-12-03T20:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "밀수·기밀인가·상무부 접촉 줄줄이 시인…젠슨 황 '몰랐다' 해명 뚫렸...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-03T22:20:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304924"
-    },
-    {
-     "title": "젠슨 황, 미 상원 청문회서 여야 '십자포화'…중국 반도체 밀반입 의혹...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T22:19:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089789"
-    },
-    {
-     "title": "젠슨 황, 美 상원서 여야 난타…엔비디아 조사 전방위 확대",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-03T22:18:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123395"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-03T21:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 김정은 국빈 방중 종료 보도…“오늘 새벽 전용열차로 귀국”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767390?sid=100"
-    },
-    {
-     "title": "김정은, 중국 국빈 방문 마치고 오늘 새벽 귀국",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-03T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835355?sid=100"
-    },
-    {
-     "title": "김정은, 방중 마치고 귀국… “중국 발전 성과 직접 체감”",
+     "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
      "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209333?sid=104"
+     "publishedAt": "2026-12-03T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209335?sid=104"
+    },
+    {
+     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656731"
+    },
+    {
+     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59682"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 귀국",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 4,
+   "press": 28,
+   "firstArticleAt": "2026-12-03T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北김정은, 방중 마무리하고 귀국…\"中인민 발전성과 체감\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420032?sid=100"
+    },
+    {
+     "title": "김정은, 톈진 시찰로 첫 국빈 방중 마무리…오늘 새벽 귀국",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-03T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981114?sid=100"
+    },
+    {
+     "title": "김정은, 방중 마치고 오늘 새벽 귀국…“발전성과 체감 기뻐”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486989?sid=100"
     }
    ]
   },
@@ -143,78 +112,83 @@
    "sources": [
     "google"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T21:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨]일교차 15도 안팎으로…건강 관리 유의해야",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851838?sid=103"
+    },
+    {
+     "title": "[날씨] 출근길 '아침 추위'·큰 일교차...주말 전국 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442028?sid=103"
+    },
     {
      "title": "아침 기온 최고 10도 뚝…출근길 짙은 안개·도로 살얼음 비상 [오늘날씨...",
      "press": "segye.com",
      "publishedAt": "2026-12-03T22:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180427?sid=103"
-    },
-    {
-     "title": "[오늘날씨] 주말 전국 최대 120mm 넘는 비…서해안·제주엔 초속 20m 강풍",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-03T22:16:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888044"
-    },
-    {
-     "title": "[날씨] 출근길 반짝 추위, 낮에 기온 올라...주말 전국에 많은 비",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-03T22:06:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126201"
     }
    ]
   },
   {
-   "keyword": "계엄",
+   "keyword": "젠슨 황 앨리스 관계 보고 안 해",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "계엄 2년 사과 대신 황당한 주장…윤석열 \"대적 세력 다스려달라\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-03T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981112?sid=102"
+     "title": "상원 청문회 출석한 젠슨 황…기밀취급 인가 보유 인정 \"앨리스 황 관계...",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730"
     },
     {
-     "title": "장동혁, 사과 없이 \"내란 몰이에만 힘 쏟아\"…계엄 사과 의견도",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-03T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981111?sid=100"
+     "title": "젠슨 황, 美 기밀취급 인가 받고도 中 국적 내연녀 관계 신고 안 해",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395443?sid=104"
     },
     {
-     "title": "홍준표 \"어설픈 계엄 왜 했는지 아직도 이해 어렵다.. 애초부터 대통령...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-03T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087491?sid=100"
+     "title": "젠슨황 '책임회피·의혹부인' 3시간 청문회…美의원들 \"안보위험 초래\"...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480096?sid=104"
     }
    ]
   },
   {
    "keyword": "검사",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 8,
    "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "firstArticleAt": "2026-12-03T21:15:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "옆구리 통증·혈뇨 반복되면 요로결석 검사 필요",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420034?sid=102"
+    },
     {
      "title": "[이충재 칼럼] '검사 한동훈' 대 '판사 장동혁'의 출구 없는 싸움",
      "press": "ohmynews.com",
@@ -226,25 +200,51 @@
      "press": "bloter.net",
      "publishedAt": "2026-12-03T22:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/293/0000094272?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조세호, DC 요구 진심 사과",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T21:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조세호, 결국 고개 숙였다…\"연예인 DC 해달라고 졸라\" 과거 소환에 진...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-03T22:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787444"
     },
     {
-     "title": "시카고 연방검사장 “고의로 법원 오도 안 해”",
-     "press": "koreadaily.com",
-     "publishedAt": "2026-12-03T21:54:00.000Z",
-     "link": "https://www.koreadaily.com/article/20261203135231655"
+     "title": "조세호, 21년 전 안경점 직원 폭로에…“연예인 할인 요구했다면 사과”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T22:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004180426"
+    },
+    {
+     "title": "“연예인 DC 요구”…조세호, 과거 안경 구매 폭로에 “진심으로 사과”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-03T22:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762761"
     }
    ]
   },
   {
    "keyword": "2026년 12월 4일 운세",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,50 +269,24 @@
    ]
   },
   {
-   "keyword": "조세호, DC 요구 진심 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조세호, 21년 전 안경점 직원 폭로에…“연예인 할인 요구했다면 사과”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T22:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004180426"
-    },
-    {
-     "title": "“연예인 DC 요구”…조세호, 과거 안경 구매 폭로에 “진심으로 사과”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-03T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762761"
-    },
-    {
-     "title": "조세호, ‘연예인 DC 요구’ 과거 폭로에 “진심으로 사과” 90도 고개 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T21:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002732376"
-    }
-   ]
-  },
-  {
    "keyword": "강원 2-0 프놈펜 16강 진출",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-03T21:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강원, 캄보디아 꺾고 ACL2 '16강' 진출 … 조 1위",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450013.html"
+    },
     {
      "title": "로테이션 논란? 결과로 증명한 정경호 감독 뚝심…기어이 ACL2 16강 1위로...",
      "press": "sportsseoul.com",
@@ -324,44 +298,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-03T22:08:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1180273"
-    },
-    {
-     "title": "'신민하·최병찬 골' 강원FC, 프놈펜에 2-0 승리로 ACL2 16강 진출",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-03T21:29:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/472/0000042730"
-    }
-   ]
-  },
-  {
-   "keyword": "쌍둥이 개그맨 고깃집 운영 중",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T21:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쌍둥이 개그맨, '개콘' 폐지 후 생활고…\"보험 1500만 원씩 손해 보며 깨...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-03T21:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086705"
-    },
-    {
-     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T21:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194110"
-    },
-    {
-     "title": "'특종세상' 쌍둥이 개그맨 이상호·이상민, 고깃집 1호점 근황·가족사 ...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T21:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055147"
     }
    ]
   }
@@ -369,9 +305,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 2008,
-  "matched": 957,
+  "matched": 961,
   "avgLeadMin": 740,
   "recent": [
+   {
+    "keyword": "SK그룹 임원 인사",
+    "hitKeyword": "최윤정 SK그룹 경영 합류",
+    "hitAt": "2026-12-04T07:30:00+09:00",
+    "leadMin": 1042
+   },
+   {
+    "keyword": "SK그룹 조직 개편",
+    "hitKeyword": "최윤정 SK그룹 경영 합류",
+    "hitAt": "2026-12-04T07:30:00+09:00",
+    "leadMin": 1032
+   },
+   {
+    "keyword": "SK그룹 신규 임원 선임",
+    "hitKeyword": "최윤정 SK그룹 경영 합류",
+    "hitAt": "2026-12-04T07:30:00+09:00",
+    "leadMin": 1022
+   },
+   {
+    "keyword": "젠슨 황 앨리스 황 불륜",
+    "hitKeyword": "젠슨 황 불륜 진술",
+    "hitAt": "2026-12-04T07:30:00+09:00",
+    "leadMin": 6
+   },
    {
     "keyword": "삼성",
     "hitKeyword": "구자욱 삼성 작별",
@@ -407,30 +367,6 @@
     "hitKeyword": "아시안게임 병역특례 폐지 검토",
     "hitAt": "2026-12-04T06:30:00+09:00",
     "leadMin": 489
-   },
-   {
-    "keyword": "세무사 구속영장 기각",
-    "hitKeyword": "강서구 방사선사 구속영장",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 348
-   },
-   {
-    "keyword": "젠슨 황",
-    "hitKeyword": "젠슨 황 칩 밀반입 인정",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 107
-   },
-   {
-    "keyword": "헬기 이송 영아 수사",
-    "hitKeyword": "목포 영아 학대 수사",
-    "hitAt": "2026-12-04T06:00:00+09:00",
-    "leadMin": 489
-   },
-   {
-    "keyword": "세무사 수석 영장 기각",
-    "hitKeyword": "세무냥이 영장 기각",
-    "hitAt": "2026-12-04T06:00:00+09:00",
-    "leadMin": 469
    }
   ]
  }
