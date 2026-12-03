@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T09:49:46.548Z",
+ "builtAt": "2026-12-03T09:59:50.320Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,24 +15,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 76,
-   "recent20": 5,
-   "press": 73,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 61,
+   "recent20": 0,
+   "press": 60,
+   "firstArticleAt": "2026-12-03T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "하나증권도 새 CEO 후보 추천...두 전문가가 하나증권 함께 이끈다",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-03T09:38:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173758"
-    },
     {
      "title": "하나금융, 은행장 교체 이어 증권 각자대표 체제…CEO 세대 재편",
      "press": "economist.co.kr",
      "publishedAt": "2026-12-03T09:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/243/0000106686?sid=101"
+    },
+    {
+     "title": "하나증권도 새 CEO 후보 추천...두 전문가가 하나증권 함께 이끈다",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-03T09:38:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173758"
     },
     {
      "title": "하나금융그룹, 하나증권-하나캐피탈 CEO 후보 추천 단행",
@@ -48,30 +48,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 8,
-   "press": 57,
-   "firstArticleAt": "2026-12-03T08:24:00.000Z",
+   "articles90": 86,
+   "recent20": 7,
+   "press": 55,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "전북 '고창ㆍ임실, 농어촌 기본소득' 선정",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-03T09:44:00.000Z",
-     "link": "http://www.breaknews.com/1256583"
+     "title": "담양군민들 농어촌 기본소득 월 15만원 받는다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166674?sid=102"
     },
     {
-     "title": "단양군, '농어촌 기본소득 시범사업' 최종 낙점… 2027년 1인당 월 17만 ...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-03T09:44:00.000Z",
-     "link": "http://www.breaknews.com/1256614"
+     "title": "영동·괴산·단양 농어촌 기본소득 선정 쾌거",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-03T09:56:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=877002"
     },
     {
-     "title": "보은군, 농어촌 기본소득이 이끈 지역경제 선순환… 찾아가는 행복마트...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-03T09:44:00.000Z",
-     "link": "http://www.breaknews.com/1256586"
+     "title": "농어촌 기본소득, 우리 지역도 받나…19개 군 추가·내년 1월 신청",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-03T09:55:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114407"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌기본소득 시범사업 선정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 79,
+   "recent20": 7,
+   "press": 51,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "담양군민들 농어촌 기본소득 월 15만원 받는다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166674?sid=102"
+    },
+    {
+     "title": "영동·괴산·단양 농어촌 기본소득 선정 쾌거",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-03T09:56:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=877002"
+    },
+    {
+     "title": "농어촌 기본소득, 우리 지역도 받나…19개 군 추가·내년 1월 신청",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-03T09:55:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114407"
     }
    ]
   },
@@ -80,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 55,
-   "recent20": 3,
-   "press": 52,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 44,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "차기 신한은행장에 김정남 신한펀드파트너스 사장 내정",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-03T09:56:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=876998"
+    },
+    {
+     "title": "신한은행장에 김정남…정상혁은 증권사행 '파격 실험'",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-03T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053249?sid=101"
+    },
     {
      "title": "한금융, 차기 신한은행장 후보에 김정남...정상혁 행장은 신한투자증권...",
      "press": "womentimes.co.kr",
      "publishedAt": "2026-12-03T09:44:00.000Z",
      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108512"
-    },
-    {
-     "title": "차기 신한은행장에 김정남…4대 은행 중 3곳 수장 바뀐다",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547556?sid=101"
-    },
-    {
-     "title": "김정남 신한은행장 '패스트 트랙' 발탁 배경은 '기업금융'",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722767"
     }
    ]
   },
@@ -112,30 +144,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 2,
-   "press": 33,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 28,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대한항공, 통합 전 임원 25명 승진…아시아나항공 송보영 사장 발탁",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-03T09:58:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261203500450"
+    },
+    {
+     "title": "대한항공, 통합 앞두고 임원인사 단행…송보영 사장 등 25명",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-03T09:54:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197142"
+    },
     {
      "title": "통합 대한항공 첫 사장에 송보영 아시아나 대표",
      "press": "socialvalue.kr",
      "publishedAt": "2026-12-03T09:42:00.000Z",
      "link": "https://www.socialvalue.kr/news/view/1065605643082532"
-    },
-    {
-     "title": "대한항공, 통합 출범 맞춰 임원 25명 승진…조직 재정비",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001285408?sid=101"
-    },
-    {
-     "title": "송보영 아시아나 대표, 통합 대한항공 사장으로…임원 25명 승진",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-03T09:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094264?sid=101"
     }
    ]
   },
@@ -144,30 +176,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 23,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中 추격에도 수주 행진···HD한국조선해양, LNG선 3척 수주로 한 달 새...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288616"
+     "title": "HD한국조선해양, LNG운반선 3척 추가 수주…가스운반선 수주 확대",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-03T09:58:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944718"
+    },
+    {
+     "title": "HD한국조선해양, 1조 규모 LNGC 3척 수주",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-03T09:50:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66350"
     },
     {
      "title": "HD현대, '가스운반선 수주 랠리'…한 달 새 11척·2.2조 잭팟",
      "press": "megaeconomy.co.kr",
      "publishedAt": "2026-12-03T09:40:00.000Z",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605854741586"
-    },
-    {
-     "title": "HD한국조선해양, LNG운반선 9892억 수주…한 달 새 2.2조",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-03T09:26:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368446"
     }
    ]
   },
@@ -176,13 +208,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김형년 두나무 부회장 사의…“네이버와 딜 완주할 수 없어”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569995?sid=105"
+    },
     {
      "title": "직함 벗는 두나무 창업자…김형년, 규제와의 싸움 예고",
      "press": "g-enews.com",
@@ -194,12 +232,38 @@
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-03T09:30:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49509"
+    }
+   ]
+  },
+  {
+   "keyword": "태권도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T08:31:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T09:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441895?sid=103"
     },
     {
-     "title": "두나무 김형년 부회장 사임…\"더 완주 못 해\"",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-03T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053248?sid=101"
+     "title": "태권도 끝내 北무술로 유네스코 등재… 정부 ‘남북 공동등재’ 늑장 대...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180279?sid=103"
+    },
+    {
+     "title": "\"회사 앞까지 데리러 오시나요?\"…SNS 달군 '태권도장' 왜?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655132?sid=102"
     }
    ]
   },
@@ -208,30 +272,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "생활고에 골수암 의심 아내 촉탁 살해 60대…항소심도 징역 2년",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767270?sid=102"
+     "title": "전 연인 살해·유기 김영우 항소심서도 징역 23년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216824?sid=102"
+    },
+    {
+     "title": "생활고 시달리다 아내 살해한 60대…항소심도 징역 2년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216823?sid=102"
     },
     {
      "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-03T09:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016479823?sid=102"
-    },
-    {
-     "title": "美 항소법원 “총기 난사범 사형 정당”…집행 정지 이틀만에 다시 ‘허...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689206?sid=104"
     }
    ]
   },
@@ -240,10 +304,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T08:27:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-03T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,34 +332,34 @@
    ]
   },
   {
-   "keyword": "태권도",
+   "keyword": "청주 환경미화원 사망 대책위",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T08:24:00.000Z",
-   "exclusive": true,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T08:36:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"회사 앞까지 데리러 오시나요?\"…SNS 달군 '태권도장' 왜?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655132?sid=102"
+     "title": "청주 환경미화원 사망사고 대책위 출범…\"책임자 처벌·진상 규명 촉구...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216818?sid=102"
     },
     {
-     "title": "올림픽에선 한국이 키운 태권도, 유네스코엔 北이 먼저 올렸다",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-03T09:32:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/450/0000155797"
+     "title": "청주 환경미화원 사망사고 공동대책위 출범…청사 분향소 설치 충돌",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-03T09:02:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115510"
     },
     {
-     "title": "[전민우의 마음도장] 끝없는 태권도 대회, 학생 선수의 ‘교실’은 어디...",
-     "press": "mookas.com",
-     "publishedAt": "2026-12-03T08:52:00.000Z",
-     "link": "https://www.mookas.com/news/20249"
+     "title": "민주노총 충북본부, 청주 환경미화원 사망사고 대책위 출범…분향소 설...",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364403"
     }
    ]
   },
@@ -324,42 +388,42 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016479796?sid=100"
     },
     {
-     "title": "전국지역위원장-국회의원 연석회의 참석한 김민석 대표",
+     "title": "전국지역위원장-국회의원 연석회의에 참석한 김민석 대표",
      "press": "newsis.com",
      "publishedAt": "2026-12-03T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362668?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014362663?sid=100"
     }
    ]
   },
   {
-   "keyword": "청주 환경미화원 사망 대책위",
+   "keyword": "홈플러스",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T08:26:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T08:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청주 환경미화원 사망사고 공동대책위 출범…청사 분향소 설치 충돌",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-03T09:02:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115510"
+     "title": "홈플러스, 67개 전 점포 내일부터 점포당 5명만 남긴다",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-03T09:16:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629327"
     },
     {
-     "title": "민주노총 충북본부, 청주 환경미화원 사망사고 대책위 출범…분향소 설...",
-     "press": "ccreview.co.kr",
-     "publishedAt": "2026-12-03T08:56:00.000Z",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364403"
+     "title": "홈플러스 이달 현장 실사 전망… 인수가 관건",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-03T09:10:00.000Z",
+     "link": "https://www.viva100.com/article/20261203501412"
     },
     {
-     "title": "'청주 환경미화원 사망' 분향소 설치 충돌…'대책위' 출범(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362602?sid=102"
+     "title": "홈플러스 익스프레스, '신라명과 콜라보 케이크'로 연말 특별함 선사…...",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-03T08:54:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153449"
     }
    ]
   },
@@ -398,7 +462,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1992,
+  "flagged": 1994,
   "matched": 951,
   "avgLeadMin": 735,
   "recent": [
