@@ -52,6 +52,7 @@ import { initRevenueOperationsDashboard } from './modules/revenueOperationsDashb
 import { initDailyPublishingPanel } from './modules/dailyPublishingPanel.js';
 import { initLoginManageDialog } from './modules/loginManageDialog.js';
 import { initQuickAgentSelector } from './modules/quickAgentSelector.js';
+import { renderHeadingImageCaption } from './modules/headingImageCaption.js';
 import { undoLastImageChange } from './modules/undoImageChange.js';
 import { collectFormData } from './modules/formAndAutomation.js';
 import { resolveFirstHeadingTitleForThumbnail, initThumbnailGenerator, updateThumbnailPreview } from './modules/thumbnailPreview.js';
@@ -365,6 +366,7 @@ import { initPlacePicker, readPickedPlace, readPickedPlaces } from './modules/pl
 import { initLewordBoardPicker } from './modules/lewordBoardPicker.js';
 import { applyEditedHeadingsToPreview, initHeadingControlPanel, renderHeadingList } from './modules/headingControlPanel.js';
 import { initPublishFlowChooser } from './modules/publishFlowChooser.js';
+import { initBodyEmphasisControl } from './modules/bodyEmphasisControl.js';
 import { initImageTabTitleMirror } from './modules/contentGeneration.js';
 import { resetPhotoModeForNextPost } from './modules/photoModeReset.js';
 import { initStartupAgentAutoSetup } from './modules/startupAgentAutoSetup.js';
@@ -960,6 +962,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeadingControlPanel();
   // [2026-10-13] 글 발행하기 탭을 "원고 가져오기(기본) / 앱에서 생성" 두 흐름으로 — 기존 칸 재배치만.
   try { initPublishFlowChooser(); } catch (e) { console.warn('[renderer] 흐름 선택 초기화 실패(화면은 그대로):', e); }
+  initBodyEmphasisControl();
   // [2026-09-12] 편집 화면 제목 → 이미지 관리 탭 제목 미러링(붙여넣기 포함).
   try { initImageTabTitleMirror(); } catch { /* 미러링 실패는 화면을 막지 않는다 */ }
 
@@ -10683,6 +10686,7 @@ function updatePromptItemsWithImages(images: any[]): void {
     }
 
     if (!primaryImage) {
+      renderHeadingImageCaption(promptItem, headingTitle, null, ImageManager);
       const imagesGrid = promptItem.querySelector('.images-grid') as HTMLDivElement;
       const noImagePlaceholder = promptItem.querySelector('.no-image-placeholder') as HTMLDivElement;
       if (imagesGrid) imagesGrid.innerHTML = '';
@@ -10749,6 +10753,7 @@ function updatePromptItemsWithImages(images: any[]): void {
     })();
 
     const selectedRaw = selectedImage?.url || selectedImage?.filePath || selectedImage?.previewDataUrl || '';
+    renderHeadingImageCaption(promptItem, headingTitle, selectedImage, ImageManager);
     const selectedUrl = toFileUrlMaybe(String(selectedRaw || '').trim());
     const isVideo = (() => {
       const u = String(selectedUrl || '').toLowerCase();

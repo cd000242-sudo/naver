@@ -9,12 +9,15 @@ import {
   hammingDistance,
   type FetchedCandidate,
 } from './candidateFetcher.js';
-import { runVisionGate, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
+import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
+import { reserveArticleBodyCandidates } from './candidateAdmission.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
 import { isBroadcastSceneCandidate } from './sceneCaptureFiles.js';
 import type { IssueVisionRoute } from './visionRoute.js';
-import type { IssueCandidateImage, IssueHarnessScope } from './types.js';
+import type { EditorialImageRole, IssueCandidateImage, IssueHarnessScope } from './types.js';
+import { prefersRecentSources, sourcePublicationTime } from './sourceRecency.js';
+import { missingRequiredRoles } from './editorialRoles.js';
 
 const LOG = '[IssueFunnel]';
 const MAX_FETCHES_PER_HEADING = 30;
@@ -67,32 +70,37 @@ function pressRank(candidate: IssueCandidateImage): number {
   return isPressAgencyHost(candidate.url, candidate.pageUrl) ? 1 : 0;
 }
 
-/**
- * Pre-fetch ordering: press/broadcaster hosts last (burned-in credits are common), then
- * source priority, then claimed resolution. Press hosts are demoted, never dropped.
- */
+function compareLegacyCandidates(a: IssueCandidateImage, b: IssueCandidateImage): number {
+  const byPress = pressRank(a) - pressRank(b);
+  if (byPress !== 0) return byPress;
+  const byWeight = sourceWeight(b.sourceName) - sourceWeight(a.sourceName);
+  if (byWeight !== 0) return byWeight;
+  return (b.width || 0) * (b.height || 0) - (a.width || 0) * (a.height || 0);
+}
+
+/** Pre-fetch: press hosts last, then source weight and claimed size. Relevance is judged downstream. */
 export function orderCandidatesForFetch(pool: IssueCandidateImage[]): IssueCandidateImage[] {
-  return [...pool].sort((a, b) => {
-    const byPress = pressRank(a) - pressRank(b);
-    if (byPress !== 0) return byPress;
-    const byWeight = sourceWeight(b.sourceName) - sourceWeight(a.sourceName);
-    if (byWeight !== 0) return byWeight;
-    return (b.width || 0) * (b.height || 0) - (a.width || 0) * (a.height || 0);
-  });
+  return [...pool].sort(compareLegacyCandidates);
 }
 
 /**
- * Final ranking of clean survivors: 단독 인물 > (해상도 × 소스 신뢰도).
- * [2026-08-18] 인물 3명이 붙은 기사 콜라주가 단독 프로필보다 앞서던 문제 —
- * soloSubject를 1순위 정렬 키로 둔다 (Vision 판정, 없으면 false 취급).
+ * Final ranking: verified section fit and visual quality precede portrait/source/size preferences.
+ * Scores absent on the free path preserve the existing solo/source/resolution order.
  */
-export function rankCleanCandidates(items: FetchedCandidate[]): FetchedCandidate[] {
+export function rankCleanCandidates(items: FetchedCandidate[], preferRecent = true): FetchedCandidate[] {
   const score = (item: FetchedCandidate): number => {
     const pixels = item.width * item.height;
     const resolutionScore = Math.min(pixels / (1280 * 720), 3);
     return resolutionScore * sourceWeight(item.candidate.sourceName);
   };
   return [...items].sort((a, b) => {
+    const validScore = (value: number | undefined): number => typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 100 ? value : -1;
+    const relevanceDiff = validScore(b.relevanceScore) - validScore(a.relevanceScore);
+    if (relevanceDiff !== 0) return relevanceDiff;
+    const qualityDiff = validScore(b.qualityScore) - validScore(a.qualityScore);
+    if (qualityDiff !== 0) return qualityDiff;
+    const publicationDiff = preferRecent ? sourcePublicationTime(b.candidate) - sourcePublicationTime(a.candidate) : 0;
+    if (publicationDiff !== 0) return publicationDiff;
     const soloDiff = Number(b.soloSubject === true) - Number(a.soloSubject === true);
     if (soloDiff !== 0) return soloDiff;
     const pressDiff = pressRank(a.candidate) - pressRank(b.candidate);
@@ -101,12 +109,27 @@ export function rankCleanCandidates(items: FetchedCandidate[]): FetchedCandidate
   });
 }
 
+/** Rank reviewed survivors first, then keep the best copy of each perceptual image. */
+export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent = true, requiredRoles: readonly EditorialImageRole[] = []): FetchedCandidate[] {
+  const ranked = rankCleanCandidates(items, preferRecent);
+  // Cover each missing direct role first; relevance/quality still choose among candidates for that role.
+  const priority = requiredRoles.reduce<FetchedCandidate[]>((selected, role) => {
+    if (!missingRequiredRoles(selected, [role]).length) return selected;
+    const found = ranked.find(item => item.evidenceLevel === 'direct' && item.verifiedRoles?.includes(role));
+    return found && !selected.includes(found) ? [...selected, found] : selected;
+  }, []);
+  return [...priority, ...ranked.filter(item => !priority.includes(item))].reduce<FetchedCandidate[]>((kept, item) =>
+    kept.some(existing => hammingDistance(existing.dhash, item.dhash) <= PHASH_DUP_DISTANCE)
+      ? kept : [...kept, item], []);
+}
+
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
   /** 고른 글생성 엔진이 정한 비전 경로. 없으면 무료 캡션 게이트로 내려간다. */
   visionRoute?: IssueVisionRoute | null;
   visionBudget: VisionGateBudget;
+  visionInspectionCeiling?: number;
   /** Post-wide list of photos already PLACED in earlier headings. The funnel only reads it (registerPlacedPhotos writes). */
   phashRegistry: PhashRegistry;
   /**
@@ -120,6 +143,8 @@ export interface FunnelOptions {
   subjectContext: VisionSubjectContext;
   /** 쿼리 플랜의 행사·팬덤 검색어, 프로그램명 — 캡션 게이트의 장면 근거 후보. */
   sceneTerms?: readonly string[];
+  /** Shared download attempts for this heading, recorded before I/O even if a later vision call throws. */
+  attemptedUrls?: Set<string>;
 }
 
 export interface FunnelResult {
@@ -135,8 +160,8 @@ export interface FunnelResult {
 
 /**
  * Refine one heading's URL-filtered pool into ranked, verified-clean images.
- * Without a Gemini key the Vision stage is skipped and resolution+dedupe
- * survivors pass through (caller reports visionUsed=false to the UI).
+ * Without a usable vision route, subject and section caption evidence remains
+ * mandatory after resolution, dedupe and pixel checks (visionUsed=false).
  */
 export async function refineHeadingCandidates(
   pool: IssueCandidateImage[],
@@ -147,22 +172,33 @@ export async function refineHeadingCandidates(
   const fetchPool = options.visionRoute
     ? pool
     : filterByCaptionEvidence(pool, options.subjectContext, options.sceneTerms);
-  const ordered = orderCandidatesForFetch(fetchPool);
 
   const validated: FetchedCandidate[] = [];
   const attemptedUrls: string[] = [];
   const seenInHeading = options.headingPhashRegistry ?? createPhashRegistry();
+  // Do not mark a photo attempted when this phase cannot inspect it: a later repair
+  // must still be able to discover that URL with its reserved inspection allowance.
+  const remainingInspections = options.visionRoute
+    ? Math.max(0, Math.floor(Math.min(options.visionBudget.maxImages, options.visionInspectionCeiling ?? Infinity) - options.visionBudget.inspected))
+    : Infinity;
+  const maxValidated = Math.min(Math.max(cleanTarget * 4, 12), remainingInspections);
+  const legacyOrder = orderCandidatesForFetch(fetchPool);
+  const ordered = options.visionRoute
+    ? reserveArticleBodyCandidates(legacyOrder, Math.min(maxValidated, VISION_BATCH_SIZE))
+    : legacyOrder;
   let fetched = 0;
   let duplicates = 0;
   let watermarkRejected = 0;
 
   for (const candidate of ordered) {
     if (fetched >= MAX_FETCHES_PER_HEADING) break;
-    attemptedUrls.push(candidate.url);
+    if (options.attemptedUrls?.has(candidate.url)) continue;
     // Vision은 이슈 사진의 70~90%를 탈락시킨다(언론사 워터마크·자막·무관). 그래서
     // 목표의 몇 배를 미리 확보한다. [2026-08-17] 목표가 1일 때 3장만 받아 라운드가
     // 헛돌던 문제 → 최소 12장 바닥을 보장한다.
-    if (validated.length >= Math.max(cleanTarget * 4, 12)) break;
+    if (validated.length >= maxValidated) break;
+    attemptedUrls.push(candidate.url);
+    options.attemptedUrls?.add(candidate.url);
     fetched++;
     const item = await fetchAndValidateCandidate(candidate);
     if (!item) continue;
@@ -171,18 +207,20 @@ export async function refineHeadingCandidates(
       console.log(`${LOG} ♻️ 지각 중복 제외: ${item.candidate.url.slice(0, 70)}`);
       continue;
     }
-    // 무료 워터마크·로고 픽셀 검사 — 해시 등록 전에 걸러야 같은 사진의 깨끗한 사본이 통과한다.
+    // Pixel suspicion alone can mistake official artwork/text for an external watermark.
+    // With a vision route, let the actual image judgment decide; free mode retains the hard gate.
     // Broadcast scenes carry subtitles and the broadcaster logo by nature; that is what the owner asked for.
     const mark = isBroadcastSceneCandidate(item.candidate) ? { suspected: false, region: null, score: 0 } : await detectWatermark(item.buffer);
-    if (mark.suspected) {
+    if (mark.suspected && !options.visionRoute) {
       watermarkRejected++;
       console.log(
         `${LOG} 🚫 워터마크/로고 의심 제외 (${mark.region}, 점수 ${mark.score}): ${item.candidate.url.slice(0, 70)}`,
       );
       continue;
     }
-    // Heading-local only: whether this photo ends up in a slot is decided after the vision gate, by the caller.
-    seenInHeading.hashes.push(item.dhash);
+    // A suspected copy must not suppress a clean original before vision rejects its watermark.
+    // Post-wide registration still happens only after the caller actually places a photo.
+    if (!mark.suspected) seenInHeading.hashes.push(item.dhash);
     validated.push(item);
   }
 
@@ -200,6 +238,7 @@ export async function refineHeadingCandidates(
       options.visionBudget,
       options.subjectContext,
       cleanTarget,
+      options.visionInspectionCeiling,
     );
   } else {
     /*
@@ -227,19 +266,21 @@ export async function refineHeadingCandidates(
           subject: options.subjectContext?.mainSubject,
           heading: options.subjectContext?.heading,
           mainKeyword: options.subjectContext?.mainSubject,
+          headingBody: options.subjectContext?.headingBody,
+          programName: options.subjectContext?.programName,
           sceneTerms: options.sceneTerms,
         },
       );
       return verdict.relevant;
     });
-    clean = passed.slice(0, cleanTarget);
+    clean = passed;
     console.warn(
       `${LOG} Gemini 키 없음 — 캡션 근거로만 판정: ${validated.length}장 중 ${passed.length}장 통과`
       + ' (워터마크·로고는 픽셀 검사로 걸렀고, 옅은 워터마크와 구도는 못 본다)',
     );
   }
 
-  return { clean: rankCleanCandidates(clean), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
+  return { clean: rankDistinctCandidates(clean, prefersRecentSources(options.subjectContext.headingBody), options.subjectContext.requiredRoles).slice(0, cleanTarget), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
 }
 
 /** The tier steps whose adapter the scope allows (all steps when there is no allow-list). */

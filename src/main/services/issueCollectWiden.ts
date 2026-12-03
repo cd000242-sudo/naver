@@ -9,11 +9,16 @@ import type {
 } from '../../crawler/issueHarness/types.js';
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import { COLLECT_PHOTOS_SOURCES, isCollectablePhoto } from './collectPhotosEngine.js';
+import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visionEngineError.js';
+import { attemptedCount, buildRepairPlan, initialQueryHistory, REPAIR_PHASE_LIMITS, REPAIR_STRATEGIES } from './issueRepairQueries.js';
+import { createYoutubeSceneSourceSession } from '../../crawler/issueHarness/sources/youtubeSceneSource.js';
+import { createInstagramSourceSession } from '../../crawler/issueHarness/sources/instagramSource.js';
+import { coverageWarning, mergeRequiredRepairs, requiredCoverage, type IssueRequiredCoverage } from './issueRequiredCoverage.js';
 
 /**
  * The image tab's "AI 자동 수집" has one way of working (2026-12-01 사장님 "체크박스로 나눠서 넓게 좁게 하지 말고 통일"):
- * look in the trusted places first (the caller's narrow scope), then search ONLY the headings that are still empty with
- * every source. A filled heading is never searched again, and the second run does not re-judge what the first one saw.
+ * Look in trusted places first, then pursue empty headings or missing required material with at most three different searches.
+ * Every phase shares one inspection ceiling and attempt ledger; legacy plans repair empty headings only.
  */
 export interface IssueWidenInfo {
   /** Headings left empty by the first run. */
@@ -24,7 +29,7 @@ export interface IssueWidenInfo {
   readonly lines: readonly string[];
 }
 
-export type IssueCollectResult = IssueHarnessResult & { widen?: IssueWidenInfo };
+export type IssueCollectResult = IssueHarnessResult & { widen?: IssueWidenInfo; coverage?: IssueRequiredCoverage };
 
 export interface IssueWidenDeps {
   collect(payload: IssueCollectPayload, options: IssueHarnessOptions): Promise<IssueHarnessResult>;
@@ -32,9 +37,9 @@ export interface IssueWidenDeps {
   newRegistry(): PhashRegistry;
 }
 
-/** The widened run's share of the progress bar: it starts where the first run ended (95) and stays under 100. */
-const WIDEN_BAND_LOW = 95;
-const WIDEN_BAND_HIGH = 99;
+/** Reserve visible progress for all discovery phases; downloading/saving starts after 95. */
+const WIDEN_BAND_LOW = 65;
+const WIDEN_BAND_HIGH = 94;
 
 export const widenNoticeLine = (count: number): string => `🔎 빈 소제목 ${count}개 — 블로그 · 커뮤니티 · 해외까지 넓혀 찾습니다`;
 export const widenResultLine = (filled: number, empty: number): string => `🔎 넓혀 찾기 결과: 빈 소제목 ${empty}개 중 ${filled}개를 채웠습니다`;
@@ -57,7 +62,8 @@ function knownUrls(result: IssueHarnessResult): Set<string> {
 }
 
 /**
- * Every source runs, but only what the narrow run did not already judge gets through: a photo from a source outside the
+ * Legacy scope builder retained for callers without a heading-attempt ledger. Only what the narrow run did not judge
+ * gets through: a photo from a source outside the
  * narrow list, or from a blog / cafe / community / SNS / shop page the narrow run refused, and never an address already found.
  */
 export function buildWidenScope(known: ReadonlySet<string>): IssueHarnessScope {
@@ -100,49 +106,97 @@ export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarne
   };
 }
 
-function planForHeadings(plan: IssueQueryPlan, titles: ReadonlySet<string>): IssueQueryPlan {
-  return { ...plan, querySets: plan.querySets.filter((set) => titles.has(set.heading)) };
+export async function collectWithAutoWiden<P extends IssueCollectPayload>(payload: P, options: IssueHarnessOptions, deps: IssueWidenDeps): Promise<IssueCollectResult> {
+  const session = options.youtubeSceneSession ?? createYoutubeSceneSourceSession();
+  try {
+    return await collectWithSession(payload, { ...options, youtubeSceneSession: session }, deps);
+  } finally {
+    if (!options.youtubeSceneSession) await session.dispose().catch(error => console.warn('[IssueCollect] 장면 수집 브라우저 정리 실패:', error instanceof Error ? error.message : String(error)));
+  }
 }
 
-export async function collectWithAutoWiden<P extends IssueCollectPayload>(payload: P, options: IssueHarnessOptions, deps: IssueWidenDeps): Promise<IssueCollectResult> {
+async function collectWithSession<P extends IssueCollectPayload>(payload: P, options: IssueHarnessOptions, deps: IssueWidenDeps): Promise<IssueCollectResult> {
   const emit = (percent: number, message: string): void => {
     try { options.onProgress?.({ percent: Math.min(100, Math.round(percent)), message }); } catch { /* the progress window is display only */ }
   };
-  // One plan and one placed-photo list for both runs: the model is asked once and no photo is placed twice.
-  const plan = await deps.plan(payload, options, emit);
-  const registry = deps.newRegistry();
-  const first = await deps.collect(payload, { ...options, plan, phashRegistry: registry });
+  // One plan, placed-photo list, inspection ceiling and heading-attempt ledger for the complete user action.
+  const plan = await deps.plan(payload, options, (percent, message) => emit(mapProgressBand(percent, 0, 5), message));
+  const registry = options.phashRegistry ?? deps.newRegistry();
+  const shared = { phashRegistry: registry, visionBudget: options.visionBudget ?? { maxImages: 120, inspected: 0 },
+    instagramSourceSession: options.instagramSourceSession ?? createInstagramSourceSession(),
+    attemptedUrlsByHeading: options.attemptedUrlsByHeading ?? new Map<string, Set<string>>() };
+  const first = await deps.collect(payload, { ...options, ...shared, plan, visionInspectionLimit: 60,
+    onProgress: info => emit(mapProgressBand(info.percent, 5, WIDEN_BAND_LOW), info.message) });
 
   const empty = pickEmptyHeadings(payload.headings, first.images);
-  if (empty.length === 0) return first;
+  const coverage = requiredCoverage(plan, first);
+  const gaps = coverage?.missing || [];
+  const gapTitles = new Set(gaps.map(gap => gap.heading));
+  const titles = new Set([...empty.map(heading => heading.title), ...gapTitles]);
+  if (titles.size === 0) return { ...first, ...(coverage ? { coverage } : {}) };
 
-  const notice = widenNoticeLine(empty.length);
+  const notice = gaps.length ? `🔎 빈 소제목 ${empty.length}개 · 필수 자료 부족 ${gaps.length}칸 — 검색 전략을 바꿔 추적합니다` : widenNoticeLine(empty.length);
   emit(WIDEN_BAND_LOW, notice);
-  const titles = new Set(empty.map((heading) => heading.title));
-  let second: IssueHarnessResult;
-  try {
-    second = await deps.collect({ ...payload, headings: empty }, {
-      ...options,
-      scope: buildWidenScope(knownUrls(first)),
-      plan: planForHeadings(plan, titles),
-      phashRegistry: registry,
-      // Broadcast scenes and Instagram were already tried in the first run; capturing again would only repeat the wait.
-      youtubeSceneCapture: false,
-      instagramPhotoCapture: false,
-      onProgress: (info) => emit(mapProgressBand(info.percent, WIDEN_BAND_LOW, WIDEN_BAND_HIGH), info.message),
-    });
-  } catch (error) {
-    // The widened run is an extra step: failing it must not throw away what the first run found.
-    const reason = error instanceof Error && error.message ? error.message : String(error);
-    console.warn(`[IssueCollect] 넓혀 찾기 중단: ${reason}`);
-    const stopped = widenStoppedLine(reason);
-    emit(WIDEN_BAND_HIGH, stopped);
-    return { ...first, widen: { emptyCount: empty.length, filledCount: 0, lines: [notice, stopped] } };
+  const finish = (value: IssueHarnessResult, filledCount: number, lines: string[]): IssueCollectResult => {
+    const finalCoverage = requiredCoverage(plan, value);
+    const warning = coverageWarning(finalCoverage);
+    if (warning) emit(95, warning);
+    return { ...value, ...(finalCoverage ? { coverage: finalCoverage } : {}), widen: {
+      emptyCount: empty.length, filledCount, lines: [...lines, ...(warning ? [warning] : [])],
+    } };
+  };
+  const history = initialQueryHistory(plan);
+  const seenCandidates = knownUrls(first);
+  let current = first;
+  const lines = [notice];
+  let stagnant = 0;
+  let stoppedEarly = false;
+  for (let round = 0; round < REPAIR_PHASE_LIMITS.length; round++) {
+    const currentEmpty = pickEmptyHeadings(payload.headings, current.images);
+    const currentGaps = requiredCoverage(plan, current)?.missing || [];
+    const pending = new Set([...currentEmpty.map(heading => heading.title), ...currentGaps.map(gap => gap.heading)]);
+    if (!pending.size) break;
+    if (options.signal?.aborted || (options.visionRoute && shared.visionBudget.inspected >= shared.visionBudget.maxImages)) {
+      const stopped = widenStoppedLine(options.signal?.aborted ? '사용자가 취소했습니다' : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
+      emit(WIDEN_BAND_HIGH, stopped); lines.push(stopped); stoppedEarly = true; break;
+    }
+    const repairPlan = buildRepairPlan(plan, pending, round, history);
+    if (!repairPlan.querySets.length) continue;
+    const selected = new Set(repairPlan.querySets.map(set => set.heading));
+    const phaseLow = WIDEN_BAND_LOW + round * (WIDEN_BAND_HIGH - WIDEN_BAND_LOW) / REPAIR_PHASE_LIMITS.length;
+    const phaseHigh = WIDEN_BAND_LOW + (round + 1) * (WIDEN_BAND_HIGH - WIDEN_BAND_LOW) / REPAIR_PHASE_LIMITS.length;
+    const step = `🔎 자료 추적 ${round + 1}/${REPAIR_PHASE_LIMITS.length}: ${REPAIR_STRATEGIES[round]} · ${selected.size}칸`;
+    lines.push(step); emit(phaseLow, step);
+    const inspectedBeforeRepair = shared.visionBudget.inspected;
+    const attemptsBefore = attemptedCount(shared.attemptedUrlsByHeading);
+    try {
+      const known = knownUrls(current);
+      const second = await deps.collect({ ...payload, headings: payload.headings.filter(heading => selected.has(heading.title)) }, {
+        ...options, ...shared, visionInspectionLimit: REPAIR_PHASE_LIMITS[round],
+        scope: { candidateFilter: candidate => !known.has(candidate.url) }, plan: repairPlan,
+        // Same source session keeps the capture/timeout/storyboard/hash limits across new queries.
+        youtubeSceneCapture: options.youtubeSceneCapture, instagramPhotoCapture: options.instagramPhotoCapture,
+        onProgress: info => emit(mapProgressBand(info.percent, phaseLow, phaseHigh), info.message),
+      });
+      const returned = knownUrls(second);
+      const fresh = [...returned].some(url => !seenCandidates.has(url)) || attemptedCount(shared.attemptedUrlsByHeading) > attemptsBefore;
+      returned.forEach(url => seenCandidates.add(url));
+      current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title)), plan, currentGaps);
+      stagnant = fresh ? 0 : stagnant + 1;
+      if (stagnant >= 2) break;
+    } catch (error) {
+      const spent = Math.max(0, shared.visionBudget.inspected - inspectedBeforeRepair);
+      if (spent) current = { ...current, stats: { ...current.stats, visionInspected: (current.stats.visionInspected || 0) + spent } };
+      const terminal = isVisionEngineUnavailableError(error) || options.signal?.aborted;
+      const reason = error instanceof Error ? error.message : String(error);
+      const line = terminal ? widenStoppedLine(reason) : `🔎 ${REPAIR_STRATEGIES[round]} 검색 일시 실패 — 다음 전략으로 계속합니다 (${reason})`;
+      lines.push(line); emit(terminal ? WIDEN_BAND_HIGH : phaseHigh, line);
+      if (terminal) { stoppedEarly = true; break; }
+    }
   }
-
-  const merged = mergeWidenedResult(first, second, [...titles]);
-  const filled = empty.filter((heading) => (merged.images[heading.title]?.length ?? 0) > 0).length;
-  const resultLine = widenResultLine(filled, empty.length);
-  emit(WIDEN_BAND_HIGH, resultLine);
-  return { ...merged, widen: { emptyCount: empty.length, filledCount: filled, lines: [notice, resultLine] } };
+  const filled = empty.filter((heading) => (current.images[heading.title]?.length ?? 0) > 0).length;
+  const remaining = requiredCoverage(plan, current)?.missing.length || 0;
+  const resultLine = gaps.length ? `🔎 보강 결과: 빈 소제목 ${filled}/${empty.length}개 · 필수 자료 ${gaps.length - remaining}/${gaps.length}칸 확보` : widenResultLine(filled, empty.length);
+  if (!stoppedEarly) emit(95, resultLine);
+  return finish(current, filled, stoppedEarly ? lines : [...lines, resultLine]);
 }

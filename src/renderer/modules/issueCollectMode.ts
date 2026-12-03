@@ -7,7 +7,7 @@
 import { ensureIssueCopyrightConsent, ensureIssueVisionChoice } from './issueCollectConsent.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
 import { ISSUE_COLLECT_TITLE_ONLY_HINT, issueCollectReadArticleBody, issueCollectReadIntro } from './issueCollectArticle.js';
-import { issueCollectReplacedLine, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
+import { issueCollectMissingRequired, issueCollectReplacedLine, issueCollectSaveSlotImages, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
 
 // Globals provided by other inlined modules (single-scope bundle).
 declare function getCurrentImageHeadings(): any[];
@@ -30,34 +30,16 @@ function issueCollectNormalizeTitle(s: string): string {
         .trim();
 }
 
-/**
- * 소제목별 본문 매칭. [2026-08-17] 정확 일치만 쓰던 기존 방식은 카드 제목에 배지·이모지가
- * 섞이면 실패해 본문이 통째로 빠졌고(AI가 후킹 소제목만 보고 검색어를 만들어 무관 이미지
- * 수집), 그래서 정규화 비교 → 부분 포함 → 인덱스 순서 폴백까지 3단으로 확장한다.
- */
+/** Filtering empty slots changes indices: only an unambiguous normalized title owns a body. */
 function issueCollectBuildHeadingInputs(headingTitles: string[]): Array<{ title: string; body?: string }> {
     const sc = (window as any).currentStructuredContent;
     const scHeadings: any[] = Array.isArray(sc?.headings) ? sc.headings : [];
     const bodyOf = (h: any): string => String(h?.content || h?.body || h?.summary || '').trim();
 
-    // 썸네일 카드처럼 본문 소제목이 아닌 항목을 제외한 실제 소제목 순서 목록
-    const realHeadingTitles = headingTitles.filter((t) => !t.includes('썸네일') && !t.includes('마무리'));
-
     return headingTitles.map((title) => {
         const norm = issueCollectNormalizeTitle(title);
-        let match = scHeadings.find((h: any) => issueCollectNormalizeTitle(h?.title) === norm);
-        if (!match && norm.length >= 6) {
-            match = scHeadings.find((h: any) => {
-                const hn = issueCollectNormalizeTitle(h?.title);
-                return hn.length >= 6 && (hn.includes(norm) || norm.includes(hn));
-            });
-        }
-        if (!match) {
-            // 인덱스 폴백 — 카드 순서와 본문 소제목 순서는 같은 구조에서 생성된다.
-            const idx = realHeadingTitles.indexOf(title);
-            if (idx >= 0 && scHeadings[idx]) match = scHeadings[idx];
-        }
-        const body = bodyOf(match);
+        const matches = norm ? scHeadings.filter((h: any) => issueCollectNormalizeTitle(h?.title) === norm) : [];
+        const body = matches.length === 1 ? bodyOf(matches[0]) : '';
         return { title, body: body || undefined };
     });
 }
@@ -118,7 +100,7 @@ export async function runIssueEndgameCollect(
     if (bodiesFound === 0 && !introText && !articleBody) {
         appendLogFn(`⚠️ 본문·서론을 못 읽었습니다 — ${ISSUE_COLLECT_TITLE_ONLY_HINT}`);
     }
-    appendLogFn('🧠 고른 AI 엔진이 제목·서론·본문 전체와 소제목을 읽고 사건 맥락을 파악 → 맥락 기반 검색 → 관련성 검증 중... (1~3분)');
+    appendLogFn('🧠 제목·서론·본문과 소제목에 맞는 최신 자료를 찾고 사진을 검수합니다. 부족한 원자료는 검색을 바꿔 추적하므로 수분이 걸릴 수 있습니다.');
 
     // [2026-08-16] 중앙 진행 모달 + 메인 프로세스 실시간 진행 이벤트 (사용자 요청:
     // "수집할 때 작업하는 화면이라도 띄우면 좋겠다"). 모달 실패는 수집에 영향 없음.
@@ -127,7 +109,7 @@ export async function runIssueEndgameCollect(
     try {
         progressModal?.show?.('🏆 이슈 끝판왕 이미지 수집', {
             icon: '🏆',
-            initialLog: `${headingTitles.length}개 소제목 · 뉴스·공식 사진부터 찾고, 빈 칸만 넓혀 찾습니다. (1~3분)`,
+            initialLog: `${headingTitles.length}개 소제목 · 뉴스·공식 사진부터 검수하고, 빈 칸과 부족한 원자료를 자동으로 보강합니다.`,
         });
         progressModal?.update?.(2, '🚀 수집 파이프라인 시동 중...');
         unsubscribeProgress = (window as any).api?.onIssueCollectProgress?.((info: any) => {
@@ -210,27 +192,23 @@ export async function runIssueEndgameCollect(
     const postId = `issue-${Date.now()}`;
 
     let placedCount = 0; let replacedCount = 0; let emptyCount = 0; // counted per slot
-    let savedToDisk = 0;
+    let savedToDisk = 0; let saveFailures = 0; let missingImages = 0;
     const placedForUI: any[] = [];
     try { progressModal?.update?.(96, '💾 수집 이미지를 디스크에 저장하고 배치하는 중...'); } catch { /* ignore */ }
 
     for (const heading of headingTitles) {
-        const placedUrls = imageMap[heading] || [];
-        const candidates = candidateMap[heading] || [];
-
-        // Save the surviving candidate pool to disk (manual replacement pool).
-        const toSave = candidates.slice(0, ISSUE_DISK_SAVE_CAP_PER_HEADING);
-        const savedByUrl: Record<string, { filePath?: string; previewDataUrl?: string }> = {};
-        for (let idx = 0; idx < toSave.length; idx++) {
-            try {
-                const dl = await (window as any).api?.downloadAndSaveImage?.(toSave[idx].url, heading, postTitle, postId);
-                if (dl?.success && dl.filePath) {
-                    savedToDisk++;
-                    if (placedUrls.includes(toSave[idx].url)) {
-                        savedByUrl[toSave[idx].url] = { filePath: dl.filePath, previewDataUrl: dl.previewDataUrl };
-                    }
-                }
-            } catch { /* per-image save failure is non-fatal */ }
+        const placedUrls = Array.isArray(imageMap[heading]) ? imageMap[heading] : [];
+        const candidates = Array.isArray(candidateMap[heading]) ? candidateMap[heading] : [];
+        const saved = await issueCollectSaveSlotImages({ selectedUrls: placedUrls, candidates, sources: result.sources,
+            reserveCap: ISSUE_DISK_SAVE_CAP_PER_HEADING,
+            blockedFallbackUrls: [...Object.entries(imageMap).filter(([key]) => key !== heading).flatMap(([, urls]) => Array.isArray(urls) ? urls : []), ...placedForUI.map(image => image.url)],
+            download: async (url) => (window as any).api?.downloadAndSaveImage?.(url, heading, postTitle, postId),
+        });
+        savedToDisk += saved.savedToDisk; saveFailures += saved.failedDownloads; missingImages += saved.missing;
+        if (saved.failedDownloads) appendLogFn(`⚠️ "${heading}" 사진 저장 실패 ${saved.failedDownloads}장${saved.replacements ? ` · 같은 소제목 검수 사진 ${saved.replacements}장으로 대체` : ''}`);
+        if (saved.images.length === 0 && placedUrls.length > 0) {
+            appendLogFn(`⚠️ "${heading}" → 저장 가능한 사진이 없어 기존 이미지를 유지합니다.`);
+            continue;
         }
 
         if (placedUrls.length === 0) {
@@ -242,32 +220,29 @@ export async function runIssueEndgameCollect(
         // [v2.11.422] Collecting again replaces what the slot held (owner 2026-12-02); an empty slot is simply filled.
         const slotAction = issueCollectSlotAction(ImageManager?.getImages?.(heading));
         // [2026-08-17] 소제목당 다중 배치 — 클린 상위 N장을 전부 ImageManager에 넣는다.
-        const entries = placedUrls.map((placedUrl, idx) => {
-            const saved = savedByUrl[placedUrl] || {};
+        const entries = saved.images.map((photo, idx) => {
             return {
-                url: placedUrl,
-                filePath: saved.filePath,
-                previewDataUrl: saved.previewDataUrl || placedUrl,
+                ...photo,
+                previewDataUrl: photo.previewDataUrl || photo.url,
                 heading,
                 prompt: heading,
                 timestamp: Date.now() + idx,
                 isCollected: true,
-                savedToLocal: saved.filePath,
+                savedToLocal: photo.filePath,
                 source: 'issue-endgame',
-                // Publisher + article page from main (og:site_name, else host) — same source line as 관련 사진 찾기.
-                ...(result.sources?.[placedUrl] ? { sourceUrl: result.sources[placedUrl].sourceUrl, caption: result.sources[placedUrl].caption } : {}),
             };
         });
         if (slotAction === 'replace' && typeof ImageManager?.replaceImages === 'function') ImageManager.replaceImages(heading, entries);
         else entries.forEach((entry) => ImageManager?.addImage?.(heading, entry));
-        placedForUI.push({ ...entries[0] });
+        placedForUI.push(...entries.map((entry) => ({ ...entry })));
         if (slotAction === 'replace') { replacedCount++; appendLogFn(issueCollectReplacedLine(heading)); } else placedCount++;
     }
 
     if (placedForUI.length > 0) {
         try {
-            // A replacement leaves other slots' pictures in place: redraw from the whole list, not only the new photos.
-            const uiImages = replacedCount > 0 && typeof ImageManager?.getAllImages === 'function' ? ImageManager.getAllImages() : placedForUI;
+            // Semi-auto publishing reads this same manager. Show every selected photo even on the first
+            // collection, including second photos and unchanged slots; disk-only candidates stay out.
+            const uiImages = typeof ImageManager?.getAllImages === 'function' ? ImageManager.getAllImages() : placedForUI;
             (window as any).generatedImages = (window as any).imageManagementGeneratedImages = uiImages;
             try { displayGeneratedImages(uiImages); } catch { /* grid not mounted */ }
             try { updatePromptItemsWithImages(uiImages); } catch { /* cards not mounted */ }
@@ -277,13 +252,18 @@ export async function runIssueEndgameCollect(
         }
     }
 
-    appendLogFn(issueCollectSummaryLine({ placed: placedCount, replaced: replacedCount, empty: emptyCount, savedToDisk }));
+    const requiredMissing = issueCollectMissingRequired(result.coverage, heading => ImageManager?.getImages?.(heading) || []);
+    const coverageNote = requiredMissing > 0 ? ` · 필수 자료 ${requiredMissing}칸 미확보` : '';
+    const placementSummary = issueCollectSummaryLine({ placed: placedCount, replaced: replacedCount, empty: emptyCount, savedToDisk });
+    appendLogFn((missingImages > 0 ? placementSummary.replace('✅ 이슈 끝판왕 수집 완료:', placedCount + replacedCount > 0 ? '⚠️ 사진 일부만 배치됨:' : '⚠️ 사진 저장 실패:') : placementSummary) + coverageNote);
+    if (saveFailures) appendLogFn(`⚠️ 사진 저장 실패 ${saveFailures}장 · 미배치 ${missingImages}장. 저장된 사진만 반영했습니다. 연결 상태를 확인한 뒤 다시 수집해 주세요.`);
     if (savedToDisk > 0) appendLogFn(`📁 저장 위치: Downloads/naver-blog-images/${postTitle}/`);
     try {
-        progressModal?.complete?.(true, {
-            successTitle: '이슈 수집 완료',
+        progressModal?.complete?.(!(missingImages > 0 && placedCount + replacedCount === 0), {
+            successTitle: missingImages > 0 ? '사진 일부만 배치됨' : requiredMissing > 0 ? '수집 완료 · 자료 일부 미확보' : '이슈 수집 완료',
             successIcon: '🏆',
-            successLog: `${placedCount + replacedCount}칸 배치 · ${savedToDisk}장 저장${savedToDisk > 0 ? ` (Downloads/naver-blog-images/${postTitle}/)` : ''}`,
+            failureTitle: '사진을 저장하지 못했습니다', failureIcon: '⚠️', failureLog: `기존 이미지를 유지했습니다. 연결 상태를 확인한 뒤 다시 수집해 주세요.${coverageNote}`,
+            successLog: `${placedCount + replacedCount}칸 배치 · ${savedToDisk}장 저장${missingImages ? ` · 사진 ${missingImages}장 저장 실패` : ''}${coverageNote}${savedToDisk > 0 ? ` (Downloads/naver-blog-images/${postTitle}/)` : ''}`,
         });
     } catch { /* ignore */ }
     try {

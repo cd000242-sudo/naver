@@ -15,6 +15,7 @@ import {
 } from '../crawler/issueHarness/funnel.js';
 import { parseVerdicts } from '../crawler/issueHarness/visionGate.js';
 import { judgeCaptionRelevance } from '../crawler/issueHarness/captionRelevanceGate';
+import { buildIssueQueryPlan } from '../crawler/issueHarness/queryFanout';
 
 function rawFromPattern(fn: (row: number, col: number) => number): Uint8Array {
   const raw = new Uint8Array(9 * 8);
@@ -184,12 +185,16 @@ describe('[2026-08-17] 주체 앵커 + 키/주체 없을 때 미배치 (source �
     expect(verdict.relevant).toBe(false);
   });
 
-  it('쿼리 팬아웃이 한글/직찍/행사 쿼리에 주체를 앵커한다', () => {
-    const src = readFileSync(new URL('../crawler/issueHarness/queryFanout.ts', import.meta.url), 'utf8');
-    expect(src).toMatch(/const anchor = /);
-    // 메타 소제목은 주체+프로그램으로 대체되므로 삼항 분기 형태를 함께 허용한다.
-    expect(src).toMatch(/koreanQuery: meta \?[\s\S]{0,120}anchor\(/);
-    expect(src).toMatch(/fandomQuery: anchor\(/);
-    expect(src).toMatch(/eventQuery: meta \?[\s\S]{0,80}anchor\(/);
+  it('쿼리 팬아웃이 대표·본문의 한글/맥락/행사 쿼리에 주체를 앵커한다', async () => {
+    const plan = await buildIssueQueryPlan('가인의 음악 활동', [{ title: '🖼️ 썸네일' }, { title: '음악 활동' }], async () => JSON.stringify({
+      mainSubject: '가인', subjectType: 'celebrity', programName: '',
+      sets: [1, 2].map(index => ({ index, koreanQuery: '녹음실', fandomQuery: '과거 활동', eventQuery: '공연 영상' })),
+    }));
+    expect(plan.querySets).toHaveLength(2);
+    for (const set of plan.querySets) {
+      expect(set.koreanQuery).toBe('가인 녹음실');
+      expect(set.fandomQuery).toBe('가인 과거 활동');
+      expect(set.eventQuery).toBe('가인 공연 영상');
+    }
   });
 });

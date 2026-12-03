@@ -54,7 +54,7 @@ vi.mock('../main/userDataMigration.js', () => ({
 }));
 
 import { applyConfigToEnv, loadConfig, saveConfig } from '../configManager';
-import { BODY_STYLE_ENV_KEY, createArticleFormatState } from '../automation/articleBodyStyle';
+import { BODY_STYLE_ENV_KEY, BODY_EMPHASIS_ENV_KEY, createArticleFormatState } from '../automation/articleBodyStyle';
 
 const USER_DATA = '/mock/userData';
 const SETTINGS_PATH = nodePath.join(USER_DATA, 'settings.json');
@@ -64,6 +64,23 @@ describe('글 서식 설정이 저장에서 환경 변수까지 이어진다 (�
     clearDisk();
     vi.clearAllMocks();
     delete process.env[BODY_STYLE_ENV_KEY];
+  });
+
+  it.each(['important', 'profile', 'none'] as const)('bodyEmphasis %s survives partial saves and reaches the writer', async (value) => {
+    writeDisk(SETTINGS_PATH, {});
+    await saveConfig({ bodyEmphasis: value });
+    await saveConfig({ costSaverMode: true });
+    const loaded = await loadConfig();
+    expect(loaded.bodyEmphasis).toBe(value);
+    applyConfigToEnv(loaded);
+    expect(process.env[BODY_EMPHASIS_ENV_KEY]).toBe(value);
+    expect(createArticleFormatState({ emphasisSetting: process.env[BODY_EMPHASIS_ENV_KEY] }).emphasisSetting).toBe(value);
+  });
+
+  it('missing emphasis config always resets a previous none environment value to important', () => {
+    applyConfigToEnv({ bodyEmphasis: 'none' });
+    applyConfigToEnv({});
+    expect(process.env[BODY_EMPHASIS_ENV_KEY]).toBe('important');
   });
 
   it.each(['recommended', 'modern', 'classic'] as const)(
@@ -112,6 +129,18 @@ describe('글 서식 설정과 계정별 설정 파일', () => {
   beforeEach(() => {
     clearDisk();
     vi.clearAllMocks();
+  });
+
+  it('an account inherits body emphasis and mirrors a changed pick back to the master', async () => {
+    const accountPath = nodePath.join(USER_DATA, 'settings_acctEmphasis.json');
+    writeDisk(SETTINGS_PATH, { bodyEmphasis: 'profile' });
+    writeDisk(accountPath, {});
+    await saveConfig({ __userId: 'acctEmphasis' } as never);
+    expect((await loadConfig()).bodyEmphasis).toBe('profile');
+    await saveConfig({ bodyEmphasis: 'none' });
+    expect(readDisk(accountPath).bodyEmphasis).toBe('none');
+    expect(readDisk(SETTINGS_PATH).bodyEmphasis).toBe('none');
+    expect((await loadConfig()).bodyEmphasis).toBe('none');
   });
 
   it('an account file without the value inherits the master choice, and a pick made there is mirrored to the master file', async () => {

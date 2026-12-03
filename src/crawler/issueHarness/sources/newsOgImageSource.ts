@@ -7,12 +7,15 @@
 
 import { callNaverSearch, resolveAllNaverCredentials } from '../../../naver/index.js';
 import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
+import { normalizeSourcePublishedAt } from '../sourceRecency.js';
+import { normalizeIssueUrl } from '../urlPolicy.js';
+import { extractArticlePhotoEvidence, resolveArticlePhotoUrl, type ArticlePhotoEvidence } from './articlePhotoEvidence.js';
 
 const LOG = '[IssueSource:news-og]';
 const DESKTOP_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 const MAX_ARTICLES = 8;
-const MAX_BODY_BYTES = 200 * 1024;
+const MAX_BODY_BYTES = 1024 * 1024;
 const ARTICLE_TIMEOUT_MS = 8000;
 
 function sleep(ms: number): Promise<void> {
@@ -59,9 +62,19 @@ function isLikelyLogo(url: string): boolean {
   return lower.includes('logo') || lower.includes('default');
 }
 
-interface NewsApiItem { originallink?: string; link?: string }
+interface NewsApiItem { originallink?: string; link?: string; pubDate?: string }
+interface NewsArticle { url: string; sourcePublishedAt?: string }
+interface ArticlePhotoRecord extends ArticlePhotoEvidence {
+  articlePhotoKind: 'body' | 'og';
+  photoCaption?: string;
+}
+interface ArticleImageResult extends ArticlePhotoRecord {
+  title: string;
+  sourcePublishedAt?: string;
+  extraPhotos?: ArticlePhotoRecord[];
+}
 
-async function searchNewsArticles(query: string): Promise<string[]> {
+async function searchNewsArticles(query: string): Promise<NewsArticle[]> {
   const credentials = resolveAllNaverCredentials();
   const result = await callNaverSearch<{ items?: NewsApiItem[] }>(
     'news',
@@ -71,20 +84,21 @@ async function searchNewsArticles(query: string): Promise<string[]> {
   if (!result.ok) throw new Error(result.error ?? `HTTP ${result.status}`);
   const data = result.data ?? {};
   const seen = new Set<string>();
-  const links: string[] = [];
+  const links: NewsArticle[] = [];
   for (const item of data.items || []) {
     const raw = item.originallink || item.link;
     if (!raw || !/^https?:\/\//i.test(raw)) continue;
     let key: string;
     try {
       const parsed = new URL(raw);
-      key = `${parsed.hostname}${parsed.pathname}`;
+      parsed.hash = '';
+      key = parsed.href; // Article IDs often live in ?idxno= / ?id=; only fragment removal is safe here.
     } catch {
       continue;
     }
     if (seen.has(key)) continue;
     seen.add(key);
-    links.push(raw);
+    links.push({ url: raw, sourcePublishedAt: normalizeSourcePublishedAt(item.pubDate) });
   }
   return links;
 }
@@ -100,8 +114,9 @@ async function readLimitedText(res: Response, limitBytes: number): Promise<strin
       const { done, value } = await reader.read();
       if (done) break;
       if (value) {
-        chunks.push(value);
-        total += value.byteLength;
+        const bounded = value.subarray(0, limitBytes - total);
+        chunks.push(bounded);
+        total += bounded.byteLength;
       }
       if (total >= limitBytes) break;
     }
@@ -140,7 +155,19 @@ function extractOgTitle(html: string): string {
 }
 
 /** Reads one article page for its og:image + title (shared with the Daum adapter, which follows result links). */
-export async function fetchArticleOgImage(articleUrl: string): Promise<{ image: string; title: string } | null> {
+export function extractArticlePublishedAt(html: string): string | undefined {
+  const patterns = [
+    /<meta[^>]+(?:property|name)=["']article:published_time["'][^>]+content=["']([^"']+)["']/i,
+    /<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']article:published_time["']/i,
+  ];
+  for (const pattern of patterns) {
+    const date = normalizeSourcePublishedAt(html.match(pattern)?.[1]);
+    if (date) return date;
+  }
+  return undefined;
+}
+
+export async function fetchArticleOgImage(articleUrl: string): Promise<ArticleImageResult | null> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), ARTICLE_TIMEOUT_MS);
   try {
@@ -150,18 +177,43 @@ export async function fetchArticleOgImage(articleUrl: string): Promise<{ image: 
     });
     if (!res.ok) return null;
     const html = await readLimitedText(res, MAX_BODY_BYTES);
-    const image = extractOgImage(html);
-    if (!image || isLikelyLogo(image)) return null;
-    return { image, title: extractOgTitle(html) };
+    const bodyPhotos = extractArticlePhotoEvidence(html, res.url || articleUrl);
+    const rawOg = extractOgImage(html);
+    const ogImage = rawOg && !isLikelyLogo(rawOg) ? resolveArticlePhotoUrl(rawOg, res.url || articleUrl) : undefined;
+    const image = ogImage || bodyPhotos[0]?.image;
+    if (!image) return null;
+    const imageKey = normalizeIssueUrl(image);
+    const primaryEvidence = bodyPhotos.find(photo => normalizeIssueUrl(photo.image) === imageKey);
+    const extraPhotos: ArticlePhotoRecord[] = bodyPhotos.filter(photo => normalizeIssueUrl(photo.image) !== imageKey).slice(0, 7)
+      .map(photo => ({ ...photo, articlePhotoKind: 'body', ...(photo.caption ? { photoCaption: photo.caption } : {}) }));
+    const sourcePublishedAt = extractArticlePublishedAt(html);
+    return { ...primaryEvidence, image, title: extractOgTitle(html), extraPhotos,
+      articlePhotoKind: primaryEvidence ? 'body' : 'og',
+      ...(primaryEvidence?.caption ? { photoCaption: primaryEvidence.caption } : {}),
+      ...(sourcePublishedAt ? { sourcePublishedAt } : {}) };
   } finally {
     clearTimeout(timer);
   }
 }
 
+function articleCandidates(found: ArticleImageResult, article: NewsArticle, query: string): IssueCandidateImage[] {
+  return [found, ...(found.extraPhotos || [])].map(photo => ({
+    url: photo.image, thumbnailUrl: photo.image, sourceName: 'news-og', query,
+    caption: [found.title, photo.caption].filter(Boolean).join(' · ') || undefined,
+    articlePhotoKind: photo.articlePhotoKind,
+    ...(photo.photoCaption ? { photoCaption: photo.photoCaption } : {}),
+    ...(photo.credit ? { credit: photo.credit } : {}),
+    pageUrl: article.url,
+    ...(found.sourcePublishedAt ? { sourcePublishedAt: found.sourcePublishedAt, publicationDateSource: 'article-meta' as const }
+      : article.sourcePublishedAt ? { sourcePublishedAt: article.sourcePublishedAt, publicationDateSource: 'news-api' as const } : {}),
+  }));
+}
+
 export const newsOgImageSource: IssueSourceAdapter = {
   name: 'news-og',
   async search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
-    if (!query || !query.trim()) return [];
+    const limit = Number.isFinite(maxImages) ? Math.max(0, Math.floor(maxImages)) : 0;
+    if (!query || !query.trim() || limit === 0) return [];
     const trimmed = query.trim();
     try {
       const credentials = resolveAllNaverCredentials();
@@ -170,7 +222,7 @@ export const newsOgImageSource: IssueSourceAdapter = {
         return [];
       }
 
-      let articleUrls: string[] = [];
+      let articleUrls: NewsArticle[] = [];
       try {
         articleUrls = await searchNewsArticles(trimmed);
       } catch (error) {
@@ -180,24 +232,41 @@ export const newsOgImageSource: IssueSourceAdapter = {
 
       const targets = articleUrls.slice(0, MAX_ARTICLES);
       const results: IssueCandidateImage[] = [];
-      for (const articleUrl of targets) {
-        if (results.length >= maxImages) break;
+      const seenPhotos = new Set<string>();
+      const articlePools: IssueCandidateImage[][] = [];
+      // Give every fetched article up to two slots before taking its third photo.
+      // An OG plus its first actual body photo keeps both the overview and material context.
+      const takeRound = (pool: readonly IssueCandidateImage[]): void => {
+        let added = 0;
+        for (const candidate of pool) {
+          if (added >= 2 || results.length >= limit) break;
+          const key = normalizeIssueUrl(candidate.url);
+          if (seenPhotos.has(key)) continue;
+          seenPhotos.add(key);
+          results.push(candidate);
+          added++;
+        }
+      };
+      for (const article of targets) {
+        const articleUrl = article.url;
+        if (results.length >= limit) break;
         try {
           const found = await fetchArticleOgImage(articleUrl);
           if (found) {
-            results.push({
-              url: found.image,
-              thumbnailUrl: found.image,
-              sourceName: 'news-og',
-              query: trimmed,
-              caption: found.title || undefined,
-              pageUrl: articleUrl,
-            });
+            const pool = articleCandidates(found, article, trimmed);
+            articlePools.push(pool);
+            takeRound(pool);
           }
         } catch (error) {
           console.warn(`${LOG} 기사 파싱 실패 (${articleUrl}): ${(error as Error).message}`);
         }
         await randomPause(150, 400);
+      }
+      // Sparse or failed later pages must not discard usable photos already fetched.
+      while (results.length < limit) {
+        const before = results.length;
+        articlePools.forEach(takeRound);
+        if (results.length === before) break;
       }
 
       console.log(`${LOG} "${trimmed}" → ${results.length}개`);

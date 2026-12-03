@@ -4,6 +4,7 @@
 // ============================================
 
 import type { StructuredContent } from '../../contentGenerator.js';
+import { renderHeadingImageCaption } from './headingImageCaption.js';
 
 // 전역 스코프 의존성 (copy-static.mjs가 전역으로 연결)
 declare let generatedImages: any[];
@@ -616,9 +617,9 @@ const ImageManager = {
     const text = String(caption || '').trim().slice(0, IMAGE_CAPTION_MAX_LENGTH);
     if (String(images[idx]?.caption || '') === text && images[idx]?.captionTouched === true) return;
 
-    images[idx] = { ...images[idx], caption: text, captionTouched: true };
-    this.imageMap.set(titleKey, images);
+    this.imageMap.set(titleKey, images.map((image: any, index: number) => index === idx ? { ...image, caption: text, captionTouched: true } : image));
     this.syncGeneratedImagesArray();
+    (window as any).imageManagementGeneratedImages = this.getAllImages().map((image: any) => ({ ...image }));
   },
 
   /**
@@ -638,8 +639,9 @@ const ImageManager = {
 
     const text = String(caption || '').trim().slice(0, IMAGE_CAPTION_MAX_LENGTH);
     if (!text) return;
-    images[idx] = { ...images[idx], caption: text };
-    this.imageMap.set(titleKey, images);
+    this.imageMap.set(titleKey, images.map((image: any, index: number) => index === idx ? { ...image, caption: text } : image));
+    this.syncGeneratedImagesArray();
+    (window as any).imageManagementGeneratedImages = this.getAllImages().map((image: any) => ({ ...image }));
   },
 
   /**
@@ -827,6 +829,7 @@ const ImageManager = {
       const effectiveTitle = dataTitle || pureTitleText || headingTitle;
       console.log(`[updateHeadingAnalysisPreview] 🔍 #${index} textContent="${headingTitle.substring(0, 40)}" dataTitle="${dataTitle.substring(0, 40)}" pureTitle="${pureTitleText.substring(0, 40)}" → effectiveTitle="${effectiveTitle.substring(0, 40)}"`);
       const image = this.getImage(effectiveTitle);
+      renderHeadingImageCaption(promptItemEl, effectiveTitle, image, this);
       const generatedImageDiv = item.querySelector('.generated-image') as HTMLElement;
 
       if (!generatedImageDiv) return;

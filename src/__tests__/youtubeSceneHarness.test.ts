@@ -7,6 +7,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({
   calls: [] as string[],
+  headingContexts: [] as Array<string | undefined>,
   created: [] as Array<Record<string, unknown>>,
   disposed: 0,
   funnelThrows: false,
@@ -33,8 +34,9 @@ vi.mock('../crawler/issueHarness/funnel.js', async (importActual) => ({
 }));
 const fakeSource = (name: string) => ({
   name,
-  search: async (query: string, max: number) => {
+  search: async (query: string, max: number, context?: { heading?: string }) => {
     mocks.calls.push(`${name}:${query}:${max}`);
+    if (name === 'youtube-scene') mocks.headingContexts.push(context?.heading);
     return [{ url: `https://img.example.com/${name}-${encodeURIComponent(query)}.jpg`, sourceName: name, query }];
   },
 });
@@ -52,6 +54,7 @@ const scope = { allowedSources: ['youtube-scene', 'naver'] };
 
 beforeEach(() => {
   mocks.calls.length = 0;
+  mocks.headingContexts.length = 0;
   mocks.created.length = 0;
   mocks.disposed = 0;
   mocks.funnelThrows = false;
@@ -68,6 +71,7 @@ describe('youtube-scene in the collector', () => {
     expect(mocks.created[0]).toMatchObject({ mainSubject: '김병만', programName: '아는 형님', signal: abort.signal, notify });
     expect(mocks.calls).toEqual(['youtube-scene:김병만 골절:3', 'naver:김병만 골절:30', 'youtube-scene:김병만 근황:3', 'naver:김병만 근황:30']);
     expect(mocks.disposed).toBe(1);
+    expect(mocks.headingContexts).toEqual(['골절', '근황']);
   });
 
   it('hands the source the headings and the picture-check route, and closes it when the run fails', async () => {

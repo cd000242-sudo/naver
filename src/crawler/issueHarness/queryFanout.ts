@@ -10,6 +10,7 @@ import type { HeadingQuerySet, IssueHeadingInput, IssueQueryPlan,
 import type { IssuePlanCaller } from './textRoute.js';
 import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
+import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
 
 const LOG = '[IssueQueryFanout]';
 
@@ -110,19 +111,37 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
   알려지지 않음). 본문이 그 사람을 직업·소속으로 소개하지 않으면 private 로 본다.
 
 # 2단계: 소제목별 검색어 (사건 맥락 기준)
+검색어보다 먼저 각 문단에서 사진이 할 역할을 판단하세요.
+- preferredRoles: 선호 역할 배열. portrait(인물), group(단체), primary-material(원문), daily-life(일상), recording(녹음), performance(무대)만 사용.
+- requiredRoles: 본문이 직접 다루는 편지·공식 원문 또는 명시적인 완전체·단체 사진처럼 필수일 때만 primary-material/group을 지정.
+  일반 감정·근황·음악 활동은 필수 역할 없음([]). 선호 역할을 필수로 복사하지 마세요.
+- focusedQuery: 필수 자료가 없을 때 한 번 더 찾을 짧은 검색어. 주체를 포함해 다섯 낱말 이내, 필요한 원문/단체 역할에 집중.
+  최근 자료는 원문·공식 발표·본인 SNS 등 본문에 맞는 출처 단서를 사용한다. 날짜 정렬 뉴스 API로 최근 보도를 추적하되,
+  검색어에 현재 연도를 임의로 붙이거나 게시일 없는 사진을 최신으로 단정하지 않는다. 과거 회고에는 해당 활동 자료를 찾는다.
+- 대표 인물: 주인공 얼굴과 표정이 잘 보이는 사진. 본인 셀카·인물 사진도 가능.
+- 단체 프로모션: 완전체·팀 활동 문단에는 함께 나온 멤버와 관련 프로모션 사진.
+- 원문 자료: 편지·발표를 다루면 해당 원문 또는 본인 사진과 원문이 함께 있는 자료.
+- 일상·감정: 휴식·마음·근황 문단에는 직접 현장을 우선하고, 없으면 차분한 본인 일상 사진도 맥락 후보.
+- 활동·녹음: 음악 활동 문단에는 녹음실·연습·활동 사진을 우선.
+- 회고 사진: 일정 미확정·활동 회고에는 과거 무대 사진을 맥락 후보로 찾되 새 일정의 증거로 해석하지 않음.
+같은 인물 직찍 검색어를 모든 문단에 복제하지 마세요. 문단마다 역할이 달라지도록 검색어를 나누세요.
+직접 자료를 우선하고 관련 맥락 사진은 대안으로 찾되, 인물만 같고 문맥이 어긋나는 사진은 피하세요.
+본문이나 확인된 출처에 없는 촬영 날짜·최신 여부·새 일정·공식 출처를 추정하지 마세요.
+사진 검색은 사실 확인이 아닙니다. 셀카를 캠핑 현장 증거로, 과거 무대를 새 공연 확정 근거로 취급하지 마세요.
 ⚠️ 소제목 문구를 그대로 검색어로 쓰지 마세요. 소제목은 후킹용 표현이라 시각적 주체가
 없습니다 (예: "44세부터 46세 겨울까지" → 이대로 검색하면 엉뚱한 사진이 나옴).
-반드시 mainSubject + (programName 또는 사건 핵심어)로 조합하세요.
+반드시 mainSubject + (사진 역할에 맞는 자료·활동 핵심어 또는 관련 programName)로 조합하세요.
 ⚠️ "🖼️ 썸네일", "📝 마무리" 같은 소제목은 글의 내용이 아니라 이미지 자리 이름입니다.
 그 단어는 검색어에 절대 넣지 말고, 글 대표 사진(주체+사건)을 찾는 검색어를 만드세요.
 ⚠️ 검색어는 사람이 검색창에 치는 길이로: mainSubject 를 포함해 다섯 낱말 이내. 낱말이 늘수록 결과가 줄어듭니다.
 mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한두 개만 붙이세요(주체의 낱말을 되풀이하지 않음).
 
-- koreanQuery: mainSubject + 사건/프로그램 핵심어 (예: "한다감 미운 우리 새끼 임신")
+- koreanQuery: mainSubject + 문단을 직접 설명하는 자료·활동 핵심어. 대표 용도는 인물 사진 검색어.
 - englishQuery: 로마자 인물명 + 영문 이슈어 (해외 소스용, 없으면 빈 문자열)
-- fandomQuery: 그 인물의 실제 모습을 찾는 검색어 (예: "한다감 직찍", "한다감 방송 캡처").
+- fandomQuery: koreanQuery의 직접 자료가 부족할 때 쓸 관련 맥락 사진 검색어. 같은 검색어를 되풀이하지 말고
+  본문에 맞는 일상·그룹·과거 활동 등으로 변형하세요. 일반 직찍을 모든 문단에 복제하지 마세요.
   subjectType 이 private 면 빈 문자열 — 일반인 이름으로 직찍을 찾으면 동명이인 연예인이 나온다.
-- eventQuery: 프로그램/행사 현장 검색어 (예: "미운 우리 새끼 한다감", 없으면 빈 문자열)
+- eventQuery: 해당 문단에 관련된 실제 영상·행사 검색어. 본문에 근거가 없으면 빈 문자열.
 - imageCount: 이 소제목에 필요한 이미지 수 (기본 1). 본문이 여러 장면·단계·비교를
   다뤄 1장으로 부족할 때만 2~3. 확신 없으면 1.
 
@@ -134,7 +153,7 @@ mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한�
   "contextSummary": "...",
   "subjectType": "celebrity|public-figure|private",
   "sets": [
-    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1}
+    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
   ]
 }`;
 }
@@ -168,7 +187,7 @@ export async function buildIssueQueryPlan(
       programName?: string;
       contextSummary?: string;
       subjectType?: string;
-      sets?: Array<{ index: number; koreanQuery?: string; englishQuery?: string; fandomQuery?: string; eventQuery?: string; imageCount?: number }>;
+      sets?: Array<{ index: number; koreanQuery?: string; englishQuery?: string; fandomQuery?: string; eventQuery?: string; imageCount?: number; preferredRoles?: unknown; requiredRoles?: unknown; focusedQuery?: unknown }>;
     };
 
     const subject = String(parsed.mainSubject || '').trim() || fallback.mainSubject;
@@ -193,19 +212,25 @@ export async function buildIssueQueryPlan(
         if (!query) return '';
         return shortenIssueQuery(query, subject);
       };
-      // 메타 소제목(썸네일/마무리)은 글 대표 이미지 자리 — 소제목 문구 대신
-      // "주체 + 프로그램/사건"으로만 검색한다.
+      // Preserve a meaningful model cover query (for example "가인 셀카"); strip slot
+      // labels and keep the same subject/length guards as every other query.
       const meta = isMetaHeading(h.title);
       const metaKorean = [subject, programName].filter(Boolean).join(' ').trim() || subject;
+      const rawKorean = stripMetaWords(String(match?.koreanQuery || '').trim());
+      // Preserve the existing exact subject + program-name exception so a proper title is not cut in half.
+      const modelKorean = meta && rawKorean === metaKorean ? metaKorean : anchor(rawKorean);
       return {
         heading: h.title,
-        koreanQuery: meta ? metaKorean : anchor(String(match?.koreanQuery || '').trim() || fb.koreanQuery),
+        koreanQuery: modelKorean || (meta ? metaKorean : anchor(fb.koreanQuery)),
         englishQuery: String(match?.englishQuery || '').trim(),
         fandomQuery: anchor(allowFandom ? (String(match?.fandomQuery || '').trim() || fb.fandomQuery) : ''),
-        eventQuery: meta ? (programName || '') : anchor(String(match?.eventQuery || '').trim()),
+        eventQuery: anchor(String(match?.eventQuery || '').trim()),
         broaderQuery: subject,
         // 기본 1장 — AI가 명시적으로 2~3을 권한 경우만 반영 (범위 밖은 1로 클램프)
         recommendedImages: Number.isInteger(countRaw) && countRaw >= 1 && countRaw <= 3 ? countRaw : 1,
+        preferredRoles: parseEditorialRoles(match?.preferredRoles),
+        requiredRoles: requiredEditorialRoles(match?.requiredRoles, h.body),
+        focusedQuery: typeof match?.focusedQuery === 'string' ? anchor(match.focusedQuery) || undefined : undefined,
       };
     });
 

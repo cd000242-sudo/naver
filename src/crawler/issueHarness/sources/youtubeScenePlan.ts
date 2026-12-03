@@ -46,8 +46,10 @@ export function createShotPlanner(): ShotPlanner {
       const plan: PlannedShot[] = [];
       const gridVideos: YoutubeSearchVideo[] = [];
       for (const video of videos) {
-        const fresh = (pickedFor(video) ?? []).filter((second) => !used.has(key(video, second)));
-        if (fresh.length === 0) { gridVideos.push(video); continue; }
+        const approved = pickedFor(video);
+        // An empty decision means no suitable scene, not permission to capture random moments.
+        if (approved === undefined) { gridVideos.push(video); continue; }
+        const fresh = approved.filter((second) => !used.has(key(video, second)));
         for (const second of fresh) if (plan.length < want) take(plan, video, second, true);
       }
       // Round-robin over the clips without picks, each continuing its own grid.
@@ -75,6 +77,7 @@ export function sceneSourcePlan(plan: IssueQueryPlan, headings: readonly IssueHe
   return {
     mainSubject: plan.mainSubject,
     programName: plan.programName,
-    headings: plan.querySets.map((set, i) => ({ heading: set.heading, query: set.koreanQuery, body: headings[i]?.body })),
+    headings: plan.querySets.map((set) => ({ heading: set.heading, query: set.koreanQuery,
+      body: headings.find(heading => heading.title.trim() === set.heading.trim())?.body })),
   };
 }

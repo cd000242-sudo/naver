@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { validateIssueCollectPayload } from '../main/ipc/validators';
 import { buildIssueCollectSources } from '../main/services/issueCollectSources';
 import { COLLECT_PHOTOS_SCOPE, COLLECT_PHOTOS_SOURCES } from '../main/services/collectPhotosEngine';
+import { issueCollectSaveSlotImages } from '../renderer/modules/issueCollectPlacement';
 
 const read = (rel: string) => readFileSync(resolve(__dirname, '..', rel), 'utf8');
 const payload = { title: '제목', headings: [{ title: '소제목' }] };
@@ -31,7 +32,7 @@ describe('이미지 탭 AI 자동 수집 범위 — 하나로 통일', () => {
     const mode = read('renderer/modules/issueCollectMode.ts');
     expect(mode).not.toMatch(/issue-collect-wide-checkbox|issueCollectWide|breadth/);
     expect(mode).toContain('result.widen.lines');
-    expect(mode).toContain('result.sources?.[placedUrl]');
+    expect(mode).toContain('sources: result.sources');
     expect(read('renderer/modules/issueCollectConsent.ts')).toContain('imageCollectConsent: { version: ISSUE_CONSENT_CONFIG_MIN_VERSION');
   });
 
@@ -54,6 +55,14 @@ describe('이미지 탭 AI 자동 수집 범위 — 하나로 통일', () => {
 });
 
 describe('수집 사진 출처 캡션', () => {
+  it('저장·배치 helper는 main이 전달한 출처를 보존한다', async () => {
+    const url = 'https://img.example/source.jpg';
+    const source = { sourceUrl: 'https://publisher.example/article', caption: '사진 제공: 공식 채널' };
+    const result = await issueCollectSaveSlotImages({ selectedUrls: [url], candidates: [{ url }],
+      sources: { [url]: source }, reserveCap: 1,
+      download: async () => ({ success: true, filePath: 'C:/saved/source.jpg' }) });
+    expect(result.images).toEqual([expect.objectContaining(source)]);
+  });
   const images = { 소제목: ['https://img.example/a.jpg', 'https://img.example/b.jpg', 'https://img.example/c.jpg'] };
   const candidates = {
     소제목: [

@@ -4,7 +4,7 @@
 // dHash for duplicate detection. One download serves every funnel stage.
 
 import sharp from 'sharp';
-import type { IssueCandidateImage } from './types.js';
+import type { EditorialEvidenceLevel, EditorialImageRole, IssueCandidateImage } from './types.js';
 import { isSceneCaptureUrl, readSceneCapture } from './sceneCaptureFiles.js';
 import { isInstagramPhotoUrl, readInstagramPhoto } from './instagramPhotoFiles.js';
 
@@ -25,6 +25,11 @@ export interface FetchedCandidate {
   dhash: bigint;
   /** Vision 게이트가 채우는 랭킹 신호 — 주체 단독 사진이면 true (콜라주보다 우선). */
   soloSubject?: boolean;
+  /** Validated 0..100 signals from the same vision call; absent on the free caption route. */
+  relevanceScore?: number;
+  qualityScore?: number;
+  verifiedRoles?: EditorialImageRole[];
+  evidenceLevel?: EditorialEvidenceLevel;
 }
 
 async function fetchBuffer(url: string): Promise<Buffer | null> {

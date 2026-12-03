@@ -27,6 +27,7 @@ import {
 /** The format one post is actually typed in; also the values the setting can hold. */
 export type ArticleBodyStyle = 'recommended' | 'modern' | 'classic';
 export type ArticleBodyStyleSetting = ArticleBodyStyle;
+export type BodyEmphasisSetting = 'important' | 'profile' | 'none';
 export type ArticleFormatStage = 'body' | 'conclusion';
 /** 'accent' = the new format's one coloured bold phrase per paste (not a profile choice). */
 export type ArticleFormatEmphasis = RecommendedEmphasis | 'accent';
@@ -42,6 +43,7 @@ export const MODERN_PULL_QUOTES_PER_POST = 2;
 export const CLASSIC_HIGHLIGHTS_PER_PASTE = 6;
 /** configManager.applyConfigToEnv mirrors config.bodyStyle here; the automation reads it. */
 export const BODY_STYLE_ENV_KEY = 'BLN_BODY_STYLE';
+export const BODY_EMPHASIS_ENV_KEY = 'BLN_BODY_EMPHASIS';
 
 const MAX_KEYWORD_CHARS = 20;
 
@@ -59,6 +61,7 @@ export interface ArticleFormatPlan {
 
 export interface ArticleFormatState {
   readonly style: ArticleBodyStyle;
+  readonly emphasisSetting?: BodyEmphasisSetting;
   readonly plan: ArticleFormatPlan;
   readonly accentColor: string;
   readonly primaryKeyword: string;
@@ -116,6 +119,16 @@ export function normalizeBodyStyleSetting(value: unknown): ArticleBodyStyleSetti
 
 export function bodyStyleEnvValue(config: { bodyStyle?: unknown } | null | undefined): ArticleBodyStyleSetting {
   return normalizeBodyStyleSetting(config?.bodyStyle);
+}
+
+/** User emphasis is independent from the daily measured recommendation. */
+export function normalizeBodyEmphasis(value: unknown): BodyEmphasisSetting {
+  const text = typeof value === 'string' ? value.trim().toLowerCase() : '';
+  return text === 'profile' || text === 'none' ? text : 'important';
+}
+
+export function bodyEmphasisEnvValue(config: { bodyEmphasis?: unknown } | null | undefined): BodyEmphasisSetting {
+  return normalizeBodyEmphasis(config?.bodyEmphasis);
 }
 
 export function resolveArticleBodyStyle(input: {
@@ -190,15 +203,24 @@ export function createArticleFormatState(input: {
   contentMode?: string;
   affiliateLink?: string;
   setting?: unknown;
+  /** Omitted by legacy pure callers; the publishing entry passes the normalized user preference. */
+  emphasisSetting?: unknown;
   structured?: unknown;
   title?: string;
   /** Tests only; production reads the active profile (the daily measurement when received, else the built-in one). */
   profile?: RecommendedFormatProfile;
 }): ArticleFormatState {
   const style = resolveArticleBodyStyle(input);
+  const emphasisSetting = input.emphasisSetting === undefined ? 'profile' : normalizeBodyEmphasis(input.emphasisSetting);
+  const basePlan = planFor(style, input.profile ?? activeRecommendedFormatProfile());
+  const plan = emphasisSetting === 'profile' ? basePlan : Object.freeze({
+    ...basePlan, emphasis: emphasisSetting === 'important' ? 'highlight' as const : 'none' as const,
+    closingQuestionColor: false,
+  });
   return Object.freeze({
     style,
-    plan: planFor(style, input.profile ?? activeRecommendedFormatProfile()),
+    emphasisSetting,
+    plan,
     accentColor: MODERN_ACCENT_COLOR,
     primaryKeyword: resolvePrimaryKeyword(input.structured, input.title),
     emphasisLeft: MODERN_EMPHASIS_PER_POST,
@@ -222,6 +244,8 @@ const EMPHASIS_LABEL: Readonly<Record<ArticleFormatEmphasis, string>> = {
 
 /** The per-post log line; the recommended format spells out what its profile switches on and off. */
 export function describeArticleFormat(state: ArticleFormatState): string {
+  if (state.emphasisSetting === 'important') return '🎨 글 서식: 중요 문장 강조(굵게·형광펜, 글당 최대 4곳)';
+  if (state.emphasisSetting === 'none') return '🎨 글 서식: 자동 강조 없음(직접 지정한 굵게는 유지)';
   if (state.style === 'modern') return '🎨 글 서식: 새 서식(색 소제목 · 따옴표 인용구 · 색 강조)';
   if (state.style === 'classic') return '🎨 글 서식: 기존 서식(인용구 소제목 · 형광펜)';
   const { plan } = state;
@@ -271,6 +295,10 @@ export function modernRichFormatFor(state: ArticleFormatState | null | undefined
 
 /** Pastel highlights stay on only for the classic route (no state also means classic, as before). */
 export function richPasteOptionsFor(state: ArticleFormatState | null | undefined): RichPasteOptions {
+  if (state?.emphasisSetting === 'important') return {
+    highlight: state.emphasisLeft > 0,
+    maxHighlights: Math.min(1, Math.max(0, state.emphasisLeft)), modern: null,
+  };
   const modern = modernRichFormatFor(state);
   if (modern) return { highlight: true, maxHighlights: modern.emphasisLimit, modern };
   return {

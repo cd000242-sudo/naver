@@ -594,6 +594,7 @@ try {
     'collectedImagePreview.js',
     'headingControlPanel.js',
     'publishFlowChooser.js',       // [2026-10-13] 글 발행하기 탭 흐름 선택(가져오기/앱 생성) — 의존 없음
+    'bodyEmphasisControl.js',
 
     'photoModeReset.js',
     'imagePreviewBatch.js',
@@ -602,6 +603,7 @@ try {
     'rendererUtils.js',            // 5B-1: 이벤트리스너, DOM캐시, 디바운스, 버튼, 로깅
     'imageSettingsSyncUi.js',      // [2026-11-03] 이미지 설정 변경 알림 → 화면 다시 그리기 (imageSettingsSync 뒤, 쓰는 모듈 앞)
     'unifiedDOMCache.js',          // 5B-2: UnifiedDOMCache 객체
+    'headingImageCaption.js',      // Selected-photo source field; uses imageHelpers utilities above.
     'imageManagerCore.js',         // 5B-3: ImageManager + imageHistoryStack
     'imageSyncService.js',         // 5B-4: 이미지 동기화 서비스
     'costAndAutoGen.js',           // 5B-6: 비용 안전 + 자동 이미지 생성
@@ -1008,7 +1010,8 @@ try {
 
   // ✅ [2026-01-25] 모든 남은 _js_N 모듈 참조 제거 — [2026-09-03] 같은 모듈을 두 import 문으로 들이면 tsc 가 _js_2 를 낸다(renderer.ts 의 settingsModal) (categoryModalUtils, appEventsHandler 등)
   // (0, xxx_js_\d+.functionName)() -> functionName()
-  sanitized = sanitized.replace(/\(0,\s*(\w+)_js_\d+\.(\w+)\)/g, '$2');
+  // Only unwrap calls; slice(0, importedConstant) must retain its argument list.
+  sanitized = sanitized.replace(/\(0,\s*(\w+)_js_\d+\.(\w+)\)(?=\s*\()/g, '$2');
   // xxx_js_\d+.functionName -> functionName
   sanitized = sanitized.replace(/(\w+)_js_\d+\.(\w+)/g, '$2');
   // xxx_js_\d+['functionName'] -> functionName

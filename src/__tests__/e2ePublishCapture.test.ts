@@ -33,7 +33,7 @@ describe('E2E publish capture boundary', () => {
     const filePath = await capturePath();
     const body = ['1. first', '2. second', '3. third'].join('\n');
     const result = await captureE2EPublishPayload(
-      { title: 'ordered', content: body, naverPassword: 'secret', publishMode: 'publish' },
+      { title: 'ordered', content: body, naverPassword: 'secret', publishMode: 'publish', generatedImages: [{ heading: '사진', filePath: 'photo.png', caption: '사진 제공: 작가', captionTouched: true }] },
       { E2E_TEST: '1', E2E_PUBLISH_CAPTURE_FILE: filePath },
       true,
     );
@@ -42,5 +42,6 @@ describe('E2E publish capture boundary', () => {
     const record = JSON.parse((await fs.readFile(filePath, 'utf8')).trim());
     expect(record.payload.content).toBe(body);
     expect(record.payload.naverPassword).toBe('[redacted]');
+    expect(record.payload.generatedImages[0]).toMatchObject({ caption: '사진 제공: 작가', captionTouched: true });
   });
 });

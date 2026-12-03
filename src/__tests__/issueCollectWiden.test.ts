@@ -169,10 +169,13 @@ describe('collectWithAutoWiden', () => {
     expect(secondCall[1].scope.allowedSources).toBeUndefined();
     expect(secondCall[1].visionRoute).toBe(visionRoute);
     expect(secondCall[1].phashRegistry).toBe(registry);
-    expect(secondCall[1].youtubeSceneCapture).toBe(false);
-    expect(secondCall[1].instagramPhotoCapture).toBe(false);
+    expect(secondCall[1].youtubeSceneCapture).toBe(true);
+    expect(secondCall[1].youtubeSceneSession).toBe(firstCall[1].youtubeSceneSession);
+    expect(secondCall[1].instagramPhotoCapture).toBe(true);
+    expect(secondCall[1].instagramSourceSession).toBe(firstCall[1].instagramSourceSession);
     expect(out.images).toEqual({ 가: ['a'], 나: ['b'], 다: [] });
-    expect(out.widen).toEqual({ emptyCount: 2, filledCount: 1, lines: [widenNoticeLine(2), widenResultLine(1, 2)] });
+    expect(out.widen).toMatchObject({ emptyCount: 2, filledCount: 1 });
+    expect(out.widen?.lines).toEqual(expect.arrayContaining([widenNoticeLine(2), widenResultLine(1, 2)]));
   });
 
   it('넓힌 실행이 쓰는 걸러내기는 앞 실행이 배치한 주소를 알고 있다', async () => {
@@ -194,7 +197,7 @@ describe('collectWithAutoWiden', () => {
     const notice = progress.findIndex((p) => p.message === widenNoticeLine(2));
     expect(notice).toBeGreaterThanOrEqual(0);
     expect(progress.filter((p) => p.message === widenNoticeLine(2))).toHaveLength(1);
-    for (const p of progress.slice(notice)) { expect(p.percent).toBeGreaterThanOrEqual(95); expect(p.percent).toBeLessThanOrEqual(99); }
+    for (const p of progress.slice(notice)) { expect(p.percent).toBeGreaterThanOrEqual(65); expect(p.percent).toBeLessThanOrEqual(95); }
   });
 
   it('넓힌 실행이 멈춰도 앞서 찾은 사진은 그대로 돌려주고 이유를 알린다', async () => {
@@ -206,7 +209,8 @@ describe('collectWithAutoWiden', () => {
     const out = await collectWithAutoWiden(payload, options, deps);
     expect(out.images).toEqual({ 가: ['a'], 나: [], 다: [] });
     expect(out.widen?.filledCount).toBe(0);
-    expect(out.widen?.lines).toEqual([widenNoticeLine(2), widenStoppedLine('Claude 구독 사용 한도가 소진됐어요.')]);
+    expect(out.widen?.lines).toEqual(expect.arrayContaining([widenNoticeLine(2), widenStoppedLine('Claude 구독 사용 한도가 소진됐어요.')]));
+    expect(calls(deps)).toHaveLength(2); // A provider usage limit cannot be recovered by changing the search query.
     expect(progress.some((p) => p.message === widenStoppedLine('Claude 구독 사용 한도가 소진됐어요.'))).toBe(true);
   });
 
@@ -220,6 +224,7 @@ describe('collectWithAutoWiden', () => {
   it('넓혀도 못 채우면 그 사실을 결과 줄로 남긴다', async () => {
     const { deps, options } = setup(async (_payload, opts) => (opts.scope === COLLECT_PHOTOS_SCOPE ? result({ 가: ['a'], 나: [], 다: [] }) : result({ 나: [], 다: [] })));
     const out = await collectWithAutoWiden(payload, options, deps);
-    expect(out.widen?.lines).toEqual([widenNoticeLine(2), widenResultLine(0, 2)]);
+    expect(out.widen?.lines).toEqual(expect.arrayContaining([widenNoticeLine(2), widenResultLine(0, 2)]));
+    expect(calls(deps)).toHaveLength(3); // Two distinct strategies with no new evidence terminate the search.
   });
 });

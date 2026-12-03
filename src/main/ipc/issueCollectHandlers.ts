@@ -18,6 +18,7 @@ import { resolveSelectedEngineRoute } from './paraphraseAnalysisHandlers.js';
 import { COLLECT_PHOTOS_SCOPE } from '../services/collectPhotosEngine.js';
 import { buildIssueCollectSources } from '../services/issueCollectSources.js';
 import { collectWithAutoWiden } from '../services/issueCollectWiden.js';
+import { createInstagramLoginRecovery } from '../../social/instagram/instagramLoginRecovery.js';
 
 /**
  * The search-plan text engine and the image check the collector uses — both on the engine the owner chose.
@@ -117,6 +118,13 @@ export function registerIssueCollectHandlers(): void {
       // [2026-12-01] One way: the 관련 사진 찾기 scope (news / official / press hosts) first, then only the headings
       //   still empty are searched again with every source (collectWithAutoWiden). No "넓게 찾기" switch any more.
       console.log('[Main] issue:collectImages — 범위: 뉴스·공식 사진 먼저, 빈 소제목만 전체 소스로 넓혀 찾기');
+      const controller = new AbortController();
+      let lastCollectionPercent = 1;
+      const cancel = (): void => controller.abort();
+      _event.sender.once?.('destroyed', cancel);
+      const onInstagramLoginRequired = createInstagramLoginRecovery({ signal: controller.signal, notify: message => {
+        try { _event.sender.send('issue:collectProgress', { percent: lastCollectionPercent, message }); } catch { /* window may be gone */ }
+      } });
       const result = await collectWithAutoWiden(v.value, {
         scope: COLLECT_PHOTOS_SCOPE,
         planCaller,
@@ -124,11 +132,15 @@ export function registerIssueCollectHandlers(): void {
         visionRoute,
         youtubeSceneCapture,
         instagramPhotoCapture,
+        onInstagramLoginRequired,
+        signal: controller.signal,
         // 진행 상황을 렌더러 진행 모달로 실시간 중계
         onProgress: (info) => {
+          lastCollectionPercent = info.percent;
           try { _event.sender.send('issue:collectProgress', info); } catch { /* window may be gone */ }
         },
-      }, { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry });
+      }, { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry })
+        .finally(() => { _event.sender.removeListener?.('destroyed', cancel); });
 
       console.log(
         `[Main] ✅ issue:collectImages 완료: 후보 ${result.stats.totalCandidates} → 필터 ${result.stats.afterFilter}, 소스별 ${JSON.stringify(result.stats.perSource)}`,

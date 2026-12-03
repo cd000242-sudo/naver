@@ -4,7 +4,7 @@
  */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-const mocks = vi.hoisted(() => ({ handlers: new Map<string, (...args: unknown[]) => Promise<unknown>>(), collect: vi.fn() }));
+const mocks = vi.hoisted(() => ({ handlers: new Map<string, (...args: unknown[]) => Promise<unknown>>(), collect: vi.fn(), login: vi.fn() }));
 const electronMock = vi.hoisted(() => ({
   ipcMain: { handle: (channel: string, fn: (...args: unknown[]) => Promise<unknown>) => { mocks.handlers.set(channel, fn); } },
 }));
@@ -16,6 +16,7 @@ vi.mock('../main/utils/authUtils.js', () => ({ ensureLicenseValid: async () => t
 vi.mock('../main/ipc/paraphraseAnalysisHandlers.js', () => ({ resolveSelectedEngineRoute: () => null }));
 vi.mock('../main/services/issueCollectSources.js', () => ({ buildIssueCollectSources: async () => ({}) }));
 vi.mock('../crawler/issueHarness/harness.js', () => ({ collectIssueImages: mocks.collect }));
+vi.mock('../social/instagram/instagramSession.js', () => ({ openInstagramLoginWindow: mocks.login }));
 
 const { registerIssueCollectHandlers } = await import('../main/ipc/issueCollectHandlers.js');
 const { COLLECT_PHOTOS_SCOPE } = await import('../main/services/collectPhotosEngine.js');
@@ -37,6 +38,7 @@ const callArgs = (index: number) => mocks.collect.mock.calls[index] as [{ headin
 beforeEach(() => {
   mocks.handlers.clear();
   mocks.collect.mockReset();
+  mocks.login.mockReset().mockResolvedValue({ state: 'connected', message: 'ok' });
   registerIssueCollectHandlers();
   vi.spyOn(console, 'log').mockImplementation(() => {});
   vi.spyOn(console, 'warn').mockImplementation(() => {});
@@ -44,6 +46,31 @@ beforeEach(() => {
 });
 
 describe('issue:collectImages — 먼저 좁게, 빈 소제목만 넓게', () => {
+  it('keeps the current progress while a repair pass requests Instagram login', async () => {
+    mocks.collect.mockImplementation(async (_payload, options) => {
+      if (options.scope === COLLECT_PHOTOS_SCOPE) return done({ 가: ['a'], 나: [], 다: [] });
+      options.onProgress({ percent: 60, message: 'repair checkpoint' });
+      await options.onInstagramLoginRequired();
+      return done({ 나: ['b'], 다: ['c'] });
+    });
+    const { result, send } = await invoke();
+    expect(result.success).toBe(true);
+    const messages = send.mock.calls.map(([, info]) => info);
+    const checkpoint = messages.find(info => info.message === 'repair checkpoint');
+    const loginMessages = messages.filter(info => info.message.includes('인스타그램 로그인'));
+    expect(loginMessages).toHaveLength(2);
+    expect(checkpoint.percent).toBeGreaterThan(60);
+    expect(loginMessages.map(info => info.percent)).toEqual([checkpoint.percent, checkpoint.percent]);
+  });
+  it('shares one optional login recovery between the direct and widened runs', async () => {
+    mocks.collect.mockImplementation(async (_payload, options) => {
+      expect(await options.onInstagramLoginRequired()).toBe(true);
+      return options.scope === COLLECT_PHOTOS_SCOPE ? done({ 가: ['a'], 나: [], 다: [] }) : done({ 나: ['b'], 다: ['c'] });
+    });
+    expect((await invoke()).result.success).toBe(true);
+    expect(mocks.login).toHaveBeenCalledTimes(1);
+    expect(callArgs(0)[1].onInstagramLoginRequired).toBe(callArgs(1)[1].onInstagramLoginRequired);
+  });
   it('다 채워지면 한 번만 돌고 넓힌 줄이 없다', async () => {
     mocks.collect.mockResolvedValue(done({ 가: ['a'], 나: ['b'], 다: ['c'] }));
     const { result, send } = await invoke();
@@ -57,7 +84,7 @@ describe('issue:collectImages — 먼저 좁게, 빈 소제목만 넓게', () =>
   it('빈 소제목이 있으면 그 소제목만 전체 출처로 한 번 더 — 같은 검사 방식, 진행 기록에 안내 한 줄', async () => {
     mocks.collect.mockImplementation(async (_payload, options) => (options.scope === COLLECT_PHOTOS_SCOPE ? done({ 가: ['a'], 나: [], 다: [] }) : done({ 나: ['b'], 다: [] })));
     const { result, send } = await invoke({ breadth: 'wide' });
-    expect(mocks.collect).toHaveBeenCalledTimes(2);
+    expect(mocks.collect).toHaveBeenCalledTimes(4);
     expect(callArgs(1)[0].headings.map((h) => h.title)).toEqual(['나', '다']);
     expect(callArgs(1)[1].scope.allowedSources).toBeUndefined();
     expect(callArgs(1)[1].visionRoute).toBe(callArgs(0)[1].visionRoute);

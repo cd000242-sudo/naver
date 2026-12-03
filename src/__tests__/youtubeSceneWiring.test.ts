@@ -69,7 +69,7 @@ describe('checks keep subtitles and broadcaster logos of scenes', () => {
     const prompts: string[] = [];
     mocks.judge.mockImplementation(async (images: unknown[], prompt: string) => {
       prompts.push(prompt);
-      return JSON.stringify(images.map((_, i) => ({ index: i + 1, relevant: true, isPhoto: true, clean: true, soloSubject: false })));
+      return JSON.stringify(images.map((_, i) => ({ index: i + 1, relevant: true, sectionRelevant: true, relevanceScore: 90, qualityScore: 85, isPhoto: true, clean: true, soloSubject: false, watermark: true, textOverlay: true })));
     });
     const result = await refineHeadingCandidates([scene(sceneUrl), { url: sceneUrl.replace('youtube', 'x'), sourceName: 'naver', query: 'q' }], {
       visionRoute: { label: 'test', free: true, vendor: 'agent-claude' } as never,
@@ -81,7 +81,8 @@ describe('checks keep subtitles and broadcaster logos of scenes', () => {
     expect(result.clean.map((item) => item.candidate.sourceName)).toEqual(['youtube-scene']);
     expect(prompts).toHaveLength(1);
     expect(prompts[0]).toContain('방송 장면');
-    expect(prompts[0]).toContain('clean = relevant와 isPhoto가 모두 true이고 lowQuality가 아니오일 때만 true');
+    expect(prompts[0]).toContain('clean = relevant와 sectionRelevant가 true이고');
+    expect(prompts[0]).toContain('lowQuality가 아니오일 때만 true');
   });
 
   it('keeps the subtitle and watermark rule for other sources', async () => {
@@ -95,7 +96,7 @@ describe('checks keep subtitles and broadcaster logos of scenes', () => {
       subjectContext: { mainSubject: '김병만', heading: '골절' },
     });
     expect(prompts[0]).not.toContain('방송 장면');
-    expect(prompts[0]).toContain('watermark·textOverlay·lowQuality 3가지가 모두 아니오일 때만 true');
+    expect(prompts[0]).toContain('watermark·textOverlay·lowQuality가 모두 아니오일 때만 true');
   });
 });
 
@@ -107,10 +108,10 @@ describe('daily order and source line', () => {
     expect(dailyCandidateRank({ url: 'https://blog.naver.com/a' })).toBe(4);
   });
 
-  it('puts the scene first in a daily slot and writes its "사진 : …" line as the caption', async () => {
+  it('preserves the reviewed scene and its caption even when the pool lists news first', async () => {
     const news = { url: 'https://imgnews.naver.net/a.jpg', pageUrl: 'https://www.yna.co.kr/view/1', sourceName: 'naver', query: 'q' };
     const deps = {
-      collect: vi.fn(async () => ({ images: { 골절: [news.url] }, candidates: { 골절: [news, scene(sceneUrl)] } })),
+      collect: vi.fn(async () => ({ images: { 골절: [sceneUrl] }, candidates: { 골절: [news, scene(sceneUrl)] } })),
       fetch: vi.fn(async (c: { url: string }) => ({ buffer: Buffer.from(c.url), dhash: 0n })),
       save: vi.fn(async () => 'C:/collected/1.jpg'),
     };

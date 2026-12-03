@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { collectDailyImages, type DailyCollectDeps } from '../main/services/dailyImageCollect.js';
+import { collectDailyImages, dailyCollectHeadingBodies, type DailyCollectDeps } from '../main/services/dailyImageCollect.js';
 import { dailyImageSourceTier } from '../main/services/dailyImageSourcePolicy.js';
 import { completeDailyImages, missingDailyImageItems } from '../main/services/dailyImageRefill.js';
 import { validateDailyPlans } from '../scheduler/dailyPublishingModel.js';
@@ -39,29 +39,59 @@ describe('daily image source tiers (official first, then news, then search, then
 });
 
 describe('collectDailyImages', () => {
-  it('fills each heading with an official photo before a news photo, thumbnail first', async () => {
+  it('keeps reviewed picks ahead of source tiers and uses only the title-reviewed thumbnail', async () => {
     const d = deps({
-      images: { 하나: ['https://img/news1.jpg'] },
+      images: { 제목: ['https://img/title.jpg'], 하나: ['https://img/news1.jpg'] },
       candidates: {
+        제목: [candidate('https://img/title.jpg', 'https://www.yna.co.kr/view/title')],
         하나: [candidate('https://img/news1.jpg', 'https://www.yna.co.kr/view/1'), candidate('https://img/official1.jpg', 'https://program.kbs.co.kr/x')],
         둘: [candidate('https://img/official2.jpg', 'https://www.tving.com/contents/1')],
       },
     });
     const result = await collectDailyImages({ title: '제목', headings: ['하나', '둘'], slots: slotsFor(['하나', '둘']) }, d);
     expect(result.map(image => [image.heading, image.isThumbnail])).toEqual([['제목', true], ['하나', false], ['둘', false]]);
-    expect(d.saved).toEqual(['https://img/official1.jpg', 'https://img/news1.jpg', 'https://img/official2.jpg']);
-    expect(result[0].caption).toBe('출처: program.kbs.co.kr');
+    expect(d.saved).toEqual(['https://img/title.jpg', 'https://img/news1.jpg', 'https://img/official2.jpg']);
+    expect(result[0].caption).toBe('출처: yna.co.kr');
     // The thumbnail gets its own search: the title goes to the collector first.
     expect((d.collect as any).mock.calls[0][0].headings.map((h: { title: string }) => h.title)).toEqual(['제목', '하나', '둘']);
   });
-  it('borrows an unused photo of the post when a heading found nothing, and skips dead links and near-duplicates', async () => {
+  it.each([undefined, false, true])('never borrows another section photo, even with ownHeadingOnly=%s', async (ownHeadingOnly) => {
     const d = deps({
       images: {},
       candidates: { 하나: [candidate('https://img/a.jpg'), candidate('https://img/dead.jpg'), candidate('https://img/a-copy.jpg'), candidate('https://img/b.jpg')], 둘: [] },
     }, ['https://img/dead.jpg'], { 'https://img/a-copy.jpg': 'https://img/a.jpg' });
+    const log = vi.fn(); d.log = log;
+    const result = await collectDailyImages({ title: '제목', headings: ['하나', '둘'], slots: slotsFor(['하나', '둘']), scope: { ownHeadingOnly } }, d);
+    expect(result.map(image => image.heading)).toEqual(['하나']);
+    expect(d.saved).toEqual(['https://img/a.jpg']);
+    expect(log.mock.calls.some(([line]) => line.includes('둘') && line.includes('빈 슬롯'))).toBe(true);
+    expect(log.mock.calls.some(([line]) => line.includes('제목') && line.includes('빈 슬롯'))).toBe(true);
+  });
+  it('deduplicates URLs without changing the reviewed fallback order and skips dead and repeated photos', async () => {
+    const d = deps({ images: { 하나: ['https://img/a.jpg'], 둘: ['https://img/dead.jpg'] }, candidates: {
+      하나: [candidate('https://img/a.jpg')],
+      둘: [candidate('https://img/dead.jpg'), candidate('https://img/a-copy.jpg'), candidate('https://img/news.jpg', 'https://www.yna.co.kr/a'), candidate('https://img/official.jpg', 'https://www.korea.kr/a')],
+    } }, ['https://img/dead.jpg'], { 'https://img/a-copy.jpg': 'https://img/a.jpg' });
     const result = await collectDailyImages({ title: '제목', headings: ['하나', '둘'], slots: slotsFor(['하나', '둘']).slice(1) }, d);
     expect(result.map(image => image.heading)).toEqual(['하나', '둘']);
-    expect(d.saved).toEqual(['https://img/a.jpg', 'https://img/b.jpg']);
+    expect(d.saved).toEqual(['https://img/a.jpg', 'https://img/news.jpg']);
+    expect((d.fetch as any).mock.calls.map(([c]: any[]) => c.url)).toEqual(['https://img/a.jpg', 'https://img/dead.jpg', 'https://img/a-copy.jpg', 'https://img/news.jpg']);
+  });
+  it('uses the exact title pool when the title already appears after another heading', async () => {
+    const d = deps({ images: {}, candidates: { 하나: [candidate('https://img/wrong.jpg')], 제목: [candidate('https://img/title.jpg')] } });
+    await collectDailyImages({ title: '제목', headings: ['하나', '제목'], slots: slotsFor([]) }, d);
+    expect(d.saved).toEqual(['https://img/title.jpg']);
+  });
+  it('passes final heading paragraphs to the collector without shifting bodies across empty titles', async () => {
+    const headingBodies = dailyCollectHeadingBodies([
+      { title: '', content: '제목없는본문' }, { title: ' 하나 ', content: ' 첫째 본문 ' },
+      '본문 없는 소제목', { heading: '둘', body: '둘째 본문' }, { text: '셋', content: '', body: '셋째 본문' },
+    ]);
+    expect(headingBodies).toEqual({ 하나: '첫째 본문', 둘: '둘째 본문', 셋: '셋째 본문' });
+    expect(dailyCollectHeadingBodies(null)).toEqual({});
+    const d = deps({ images: {}, candidates: {} });
+    await collectDailyImages({ title: '제목', headings: ['하나', '둘'], headingBodies, slots: slotsFor(['하나', '둘']).slice(1) }, d);
+    expect(d.collect).toHaveBeenCalledWith({ title: '제목', headings: [{ title: '하나', body: '첫째 본문' }, { title: '둘', body: '둘째 본문' }] });
   });
   it('stops on cancel', async () => {
     const controller = new AbortController(); controller.abort();

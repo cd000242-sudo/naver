@@ -130,7 +130,7 @@ describe('수집 범위', () => {
     for (const excluded of ['reddit', 'dcinside', 'yandex', 'duckduckgo', 'google', 'youtube']) expect(allowed).not.toContain(excluded);
   });
 
-  it('범위가 없으면 예전처럼 다른 소제목 사진을 빌려 채우고, 자기 소제목만 쓰면 빈 칸으로 둔다', async () => {
+  it('기본 수집도 다른 소제목 사진을 빌리지 않고 검수된 자기 소제목 사진만 쓴다', async () => {
     const slots = [1, 2].map(n => ({ heading: `H${n}`, prompt: 'p', englishPrompt: 'p', isThumbnail: false, imageRatio: '1:1' }));
     const make = (): DailyCollectDeps => ({
       collect: async () => ({ images: {}, candidates: { H1: [{ url: 'https://a/1.jpg', sourceName: 's', query: 'q' }, { url: 'https://a/2.jpg', sourceName: 's', query: 'q' }], H2: [] } }),
@@ -138,7 +138,7 @@ describe('수집 범위', () => {
       save: async (_b, slot) => `C:/img/${slot.heading}.jpg`,
     });
     const input = { title: 'T', headings: ['H1', 'H2'], slots };
-    expect((await collectDailyImages(input, make())).map(i => i.heading)).toEqual(['H1', 'H2']);
+    expect((await collectDailyImages(input, make())).map(i => i.heading)).toEqual(['H1']);
     expect((await collectDailyImages({ ...input, scope: { ownHeadingOnly: true } }, make())).map(i => i.heading)).toEqual(['H1']);
   });
 

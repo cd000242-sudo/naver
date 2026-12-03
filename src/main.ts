@@ -4947,7 +4947,7 @@ import { getDailyPublishingContext, assertDailyPublishingImages, bindDailyPublis
 import { createPublishLane, dailyLeaseOwner } from './main/services/publishLane.js';
 import { createNoticeFlag, createTrayResidency, parseQuitChoice } from './main/dailyTrayResidency.js';
 import { completeDailyImages } from './main/services/dailyImageRefill.js';
-import { collectDailyImages, createDailyCollectDeps } from './main/services/dailyImageCollect.js';
+import { collectDailyImages, createDailyCollectDeps, dailyCollectHeadingBodies } from './main/services/dailyImageCollect.js';
 import { setCollectPhotosLogSink } from './main/services/collectPhotosEngine.js';
 import { dailyRealPhotoLine, generateImagesRealPhotoFirst, rememberPostRealPhotoField, resolveDailyRealPhotoMode } from './main/services/realPhotoFirstMain.js';
 import type { RealPhotoField } from './image/realPhotoFirst/realPhotoField.js';
@@ -6364,6 +6364,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
               },
               collect: missing => collectDailyImages({
                 title: dailyTitle, headings: dailyHeadings, slots: missing,
+                headingBodies: dailyCollectHeadingBodies(structuredContent?.headings),
                 intro: String(structuredContent?.introduction || '').slice(0, 1200) || undefined,
                 mainKeyword: dailyContext.source.type === 'keyword' ? dailyContext.source.value : undefined,
               }, createDailyCollectDeps({ title: dailyTitle, postId: String(options?.postId || ''), log: sendLog, signal: abortController.signal })) as Promise<any[]>,
@@ -9500,7 +9501,7 @@ const PRESERVE_FIELDS = [
   // 모델 ID(primaryGeminiTextModel)는 위 이유로 빼 두고, 엔진만 남기면 그 엔진의 기본 모델로 돈다.
   'defaultAiProvider',
   // ===== Article format choice (mix / modern / classic): without it every update resets the pick to mix =====
-  'bodyStyle',
+  'bodyStyle', 'bodyEmphasis',
   // ===== 사용자 표시 정보 =====
   'userDisplayName', 'userEmail', 'userTimezone', 'authorName',
 ] as const;

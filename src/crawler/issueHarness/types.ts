@@ -2,6 +2,9 @@
 // Issue endgame image collection harness — shared types.
 // Isolated from shopping/full-auto image pipelines by design (regression safety).
 
+export type EditorialImageRole = 'portrait' | 'group' | 'primary-material' | 'daily-life' | 'recording' | 'performance';
+export type EditorialEvidenceLevel = 'direct' | 'context' | 'portrait';
+
 /** Per-heading query variants produced by the AI fanout step. */
 export interface HeadingQuerySet {
   heading: string;
@@ -20,6 +23,9 @@ export interface HeadingQuerySet {
    * raised when the body clearly covers multiple scenes/steps/comparisons.
    */
   recommendedImages?: number;
+  preferredRoles?: EditorialImageRole[];
+  requiredRoles?: EditorialImageRole[];
+  focusedQuery?: string;
 }
 
 /** Result of the AI body analysis + query fanout. */
@@ -67,16 +73,29 @@ export interface IssueCandidateImage {
    * 그 값은 원문 캡션에 가깝다. 텍스트로 알 수 있는 것을 그림으로 되사지 않는다.
    */
   caption?: string;
+  /** Raw extraction provenance, not a claim that the photo fulfills an editorial role. */
+  articlePhotoKind?: 'body' | 'og';
+  /** This photo's own alt/caption text; excludes the article headline. */
+  photoCaption?: string;
   /** 이미지가 실린 문서 주소(있으면). 도메인·경로도 약한 신호가 된다. */
   pageUrl?: string;
   /** Ready-made source line placed under the photo (e.g. "사진 : JTBC 아는 형님" for a captured broadcast scene). */
   credit?: string;
+  /** Verified section suitability and visual quality, when the selected checker supplied scores. */
+  relevanceScore?: number;
+  qualityScore?: number;
+  verifiedRoles?: EditorialImageRole[];
+  evidenceLevel?: EditorialEvidenceLevel;
+  /** Explicit source publication metadata, never an inferred photo capture date. */
+  sourcePublishedAt?: string;
+  publicationDateSource?: 'news-api' | 'article-meta' | 'instagram-post';
+  sceneOrigin?: { videoId: string; videoUrl: string; second: number; channelName: string; videoTitle: string };
 }
 
 /** Common interface every source adapter implements. */
 export interface IssueSourceAdapter {
   name: string;
-  search(query: string, maxImages: number): Promise<IssueCandidateImage[]>;
+  search(query: string, maxImages: number, context?: { heading?: string }): Promise<IssueCandidateImage[]>;
   /** Releases what the source keeps for the whole run (the scene source's browser); the collector calls it at the end. */
   dispose?(): Promise<void>;
 }
@@ -133,6 +152,12 @@ export interface IssueHarnessOptions {
    * null/미지정이면 Vision 을 아예 돌리지 않고 무료 캡션 게이트만 쓴다.
    */
   visionRoute?: import('./visionRoute.js').IssueVisionRoute | null;
+  /** Shared across initial collection and bounded repair; inspected is cumulative. */
+  visionBudget?: import('./visionGate.js').VisionGateBudget;
+  /** Per-invocation inspection allowance within the unchanged shared budget. */
+  visionInspectionLimit?: number;
+  /** Attempted downloads, including failures, shared per heading across runs. */
+  attemptedUrlsByHeading?: Map<string, Set<string>>;
   /** Called at each pipeline stage — wired to the renderer progress modal. */
   onProgress?: (info: IssueProgressInfo) => void;
   /** Optional narrowing of sources and candidates; the daily post and the issue tab leave it out. */
@@ -142,11 +167,15 @@ export interface IssueHarnessOptions {
    * owner's setting (config.youtubeSceneCapture, on unless turned off); left out it stays off (no browser).
    */
   youtubeSceneCapture?: boolean;
+  /** External collection-session owner disposes this shared source. */
+  youtubeSceneSession?: import('./sources/youtubeSceneSource.js').YoutubeSceneSourceSession;
   /**
    * [2026-12-01] Photos from the people's own Instagram posts through the saved sub-account session (instagram source).
    * Callers pass config.instagramPhotoCapture (on unless turned off); left out it stays off (no browser).
    */
   instagramPhotoCapture?: boolean;
+  instagramSourceSession?: import('./sources/instagramSource.js').InstagramSourceSession;
+  onInstagramLoginRequired?: () => Promise<boolean>;
   /** Stops the scene captures between moments when the run is cancelled. */
   signal?: AbortSignal;
   /** [2026-12-01] A search plan made earlier (the second, widened run reuses the first run's plan instead of asking the model again). */

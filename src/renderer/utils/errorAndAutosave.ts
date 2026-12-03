@@ -7,6 +7,7 @@
 import type { ErrorLog, AutosaveData } from '../types/index.js';
 import { translateGeminiError } from './errorUtils.js';
 import { safeLocalStorageSetItem } from './storageUtils.js';
+import { issueCollectVerifiedMetadata } from '../modules/issueCollectPlacement.js';
 
 // ═══════════════════════════════════════════════════════════════
 // 상수
@@ -153,6 +154,9 @@ export function autosaveContent(data: AutosaveData): void {
                     heading: img.heading,
                     filePath: img.filePath || img.savedToLocal,
                     provider: img.provider,
+                    caption: img.caption,
+                    captionTouched: img.captionTouched,
+                    ...issueCollectVerifiedMetadata(img),
                 }))
             };
             jsonString = JSON.stringify(slimData);
@@ -235,6 +239,9 @@ export function createBackup(): void {
             heading: img.heading,
             filePath: img.filePath || img.savedToLocal,
             provider: img.provider,
+            caption: img.caption,
+            captionTouched: img.captionTouched,
+            ...issueCollectVerifiedMetadata(img),
         }));
 
         const backupData: AutosaveData = {
