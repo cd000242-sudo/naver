@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:02:06.896Z",
+ "builtAt": "2026-12-03T16:12:11.683Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "젠슨 황 상원 청문회",
+   "keyword": "농어촌 기본소득 선정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 11,
-   "press": 23,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-03T14:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 \"메가스피드의 中 우회 공급 없었다 믿어…기밀 제공 안해\"(종합...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-03T16:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447978"
+     "title": "농어촌 기본소득 지역 확대…조건-지급액?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T16:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292799"
     },
-    {
-     "title": "젠슨 황 “앨리스 황에 기밀 제공한 적 없다”…상원 청문회서 부인",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T15:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180368?sid=104"
-    },
-    {
-     "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-03T15:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493178?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌 기본소득 확대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T14:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "담양·양구·영동… ‘농어촌 기본소득’ 19곳 추가",
      "press": "chosun.com",
@@ -65,44 +39,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-03T15:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767326?sid=101"
-    },
-    {
-     "title": "양구·고성군민도 '월 15만원' 기본소득",
-     "press": "kado.net",
-     "publishedAt": "2026-12-03T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215109?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "사우디 시리아 장교 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T14:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
-    },
-    {
-     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
-    },
-    {
-     "title": "사우디서 시리아군 4명 사망...후티 공격설",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441985?sid=104"
     }
    ]
   },
@@ -140,6 +76,38 @@
    ]
   },
   {
+   "keyword": "사우디 시리아 장교 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T14:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
+    },
+    {
+     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
+    },
+    {
+     "title": "사우디서 시리아군 4명 사망...후티 공격설",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441985?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "차기 신한은행장에 김정남",
    "sources": [
     "nate"
@@ -168,6 +136,40 @@
      "press": "beyondpost.co.kr",
      "publishedAt": "2026-12-03T15:16:00.000Z",
      "link": "http://www.beyondpost.co.kr/view.php?ud=20261203235535440be44c0aacd_30"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨황 청문회",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T14:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'젠슨황 청문회 핵심인물' 앨리스황은 어디에…中정부가 숨겼나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479986?sid=104"
+    },
+    {
+     "title": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932780?sid=104"
+    },
+    {
+     "title": "[김대호 인물] 젠슨황 \"연방 검찰 소환장\"... 엔비디아 중국 유출",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-03T14:56:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612030844433341906806b77b_1"
     }
    ]
   },
@@ -239,8 +241,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2003,
-  "matched": 960,
-  "avgLeadMin": 750,
+  "matched": 959,
+  "avgLeadMin": 751,
   "recent": [
    {
     "keyword": "세종 중학교 흉기 사건",
