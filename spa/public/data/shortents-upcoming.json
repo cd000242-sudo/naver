@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:12:11.683Z",
+ "builtAt": "2026-12-03T16:22:15.016Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "농어촌 기본소득 선정",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-03T14:44:00.000Z",
+   "firstArticleAt": "2026-12-03T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "문정우 금산군수 공약 결실…군민 모두 월 15만원 '기본소득 시대' 연다",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-03T16:12:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149845"
+    },
     {
      "title": "농어촌 기본소득 지역 확대…조건-지급액?",
      "press": "topstarnews.net",
@@ -33,12 +39,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-03T15:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004013355?sid=101"
-    },
-    {
-     "title": "담양-영동 등 19개 군, 내년부터 농어촌기본소득",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767326?sid=101"
     }
    ]
   },
@@ -108,42 +108,9 @@
    ]
   },
   {
-   "keyword": "차기 신한은행장에 김정남",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T15:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신한은행장에 김정남",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013354?sid=101"
-    },
-    {
-     "title": "차기 신한은행장에 김정남 내정",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767327?sid=101"
-    },
-    {
-     "title": "신한금융, 차기 신한은행장에 김정남…정상혁 행장은 신한투자증권 이...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-03T15:16:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261203235535440be44c0aacd_30"
-    }
-   ]
-  },
-  {
    "keyword": "젠슨황 청문회",
    "sources": [
     "signal.bz",
-    "nate",
     "google"
    ],
    "articles90": 3,
@@ -224,16 +191,16 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000932781?sid=100"
     },
     {
-     "title": "탈많은 AG 금메달 병역특례…결국 제외 권고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570029?sid=100"
-    },
-    {
      "title": "야구·축구 금메달 따도 군대 간다?…병역특례 개편안 나왔다 [IS 이슈]",
      "press": "isplus.com",
      "publishedAt": "2026-12-03T15:01:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/241/0003545097"
+    },
+    {
+     "title": "탈많은 AG 금메달 병역특례…결국 제외 권고",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570029?sid=100"
     }
    ]
   }
