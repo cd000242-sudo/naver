@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T06:28:34.049Z",
+ "builtAt": "2026-12-03T06:38:38.067Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,39 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "서울 아파트값 하락 전환",
    "sources": [
+    "signal.bz",
     "nate",
     "daum"
    ],
-   "articles90": 89,
-   "recent20": 10,
-   "press": 67,
-   "firstArticleAt": "2026-12-03T05:00:00.000Z",
+   "articles90": 62,
+   "recent20": 14,
+   "press": 49,
+   "firstArticleAt": "2026-12-03T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[서울 집값 하락] 95주 만에 꺾였다…강남 밖도 추가 하락 압력",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T06:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203142845804"
+     "title": "서울 아파트값 94주 만에 하락 전환...0.01%↓",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82301"
     },
     {
-     "title": "서울 아파트값, 2년8개월만에 하락 전환",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479289?sid=101"
+     "title": "홍지선, 서울 집값 하락에 “달아올랐던 시장 제 속도 찾아”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656559"
     },
     {
-     "title": "서울 아파트값 2년8개월 만에 하락 전환... 0.01%↓",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-03T06:22:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106871"
-    }
-   ]
-  },
-  {
-   "keyword": "최윤정, SK바이오팜 승진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 73,
-   "recent20": 12,
-   "press": 64,
-   "firstArticleAt": "2026-12-03T04:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'최태원 장녀' 최윤정, SK바이오팜 전략·AX부문장 승진",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-03T06:26:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612030198"
-    },
-    {
-     "title": "‘젊은 피’ 수혈하는 SK … 80년대생 32명 임원 약진, 최윤정은 수펙스...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772925?sid=101"
-    },
-    {
-     "title": "SK바이오팜, '최태원 장녀' 최윤정에 성장전략·AI 전환 맡긴다",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644813"
+     "title": "서울아파트값 2년 8개월만에 하락 전환",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240126"
     }
    ]
   },
@@ -80,62 +49,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 8,
-   "press": 41,
+   "articles90": 52,
+   "recent20": 10,
+   "press": 45,
    "firstArticleAt": "2026-12-03T05:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반성·사과 없는 계엄 2년 '옥중 기도문'…윤석열 부부 \"대적 세력 다스...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523798?sid=102"
+     "title": "계엄 2년, 윤석열·김건희 부부 옥중 기도문 공개...\"나라 근본 무너져 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613960?sid=102"
     },
     {
-     "title": "비상계엄 2주년…\"나라 존망 위기\" 윤석열, 옥중 기도문 공개",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166639?sid=102"
+     "title": "尹부부, 12·3 비상계엄 2년 '옥중 기도문' 공개…\"대적 세력 다스려달라...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905505"
     },
     {
-     "title": "[속보] 윤석열 “자유·주권 수호 각성”, 김건희 “진실·정의 바로 서...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-03T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000134985?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 태권도 단독 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-03T05:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한 태권도, 유네스코 인류무형유산 '단독' 등재",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216677?sid=103"
-    },
-    {
-     "title": "북한, 태권도 유네스코 단독 등재…'남북 공동' 불발",
-     "press": "busan.com",
-     "publishedAt": "2026-12-03T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410266?sid=103"
-    },
-    {
-     "title": "태권도 유네스코 등재 북한에 뒤처진 한국...정부 안이한 대응 도마 위",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195715"
+     "title": "尹 부부, 계엄 2년에 '옥중기도문'···\"주님 대적 세력 다스려달라\"",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409663"
     }
    ]
   },
@@ -145,13 +82,19 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 33,
-   "recent20": 3,
+   "articles90": 32,
+   "recent20": 2,
    "press": 26,
-   "firstArticleAt": "2026-12-03T05:04:00.000Z",
+   "firstArticleAt": "2026-12-03T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'대장동 항소포기 반발' 정유미 검사 2심도 \"인사 취소하라\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558183?sid=102"
+    },
     {
      "title": "‘대장동 항소포기 비판’ 정유미, 강등 취소소송 2심도 승소",
      "press": "edaily.co.kr",
@@ -163,12 +106,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-03T06:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016479270?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 59,
+   "recent20": 14,
+   "press": 25,
+   "firstArticleAt": "2026-12-03T06:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[포토] 포즈 취하는 신의구슬 출연진들",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T06:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203153454244"
     },
     {
-     "title": "정유미 검사장 '사실상 강등' 인사 취소… 2심도 법무부 패소",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-03T06:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454436"
+     "title": "안보현 첫 사극 도전…'신의 구슬', 희망 찾아 위대한 원정 [ST종합]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110204870847"
+    },
+    {
+     "title": "[포토] 수현·안보현, '신의구슬'",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203152911196"
     }
    ]
   },
@@ -177,13 +146,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
+   "articles90": 23,
    "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-03T05:01:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-03T05:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법원, 김세의 보석 허가…구속 6개월여 만에 불구속 재판",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203153328240"
+    },
     {
      "title": "'김수현 명예훼손 혐의' 김세의, 구속 6개월 만에 보석 허가…불구속 재...",
      "press": "slist.kr",
@@ -195,44 +170,38 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-03T06:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558180?sid=102"
-    },
-    {
-     "title": "'김수현 명예훼손' 김세의, 보석 허가됐다…'구속 6개월만'",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-03T06:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642237"
     }
    ]
   },
   {
-   "keyword": "김건희 매관매직 징역 5년 확정",
+   "keyword": "김정은 톈진 방문 시찰",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-03T05:01:00.000Z",
+   "articles90": 27,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T05:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김건희 여사 ‘매관매직’ 징역 5년 확정…총 징역 형량 9년",
-     "press": "busan.com",
-     "publishedAt": "2026-12-03T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410271?sid=102"
+     "title": "김정은, 中톈진 유제품기업 시찰…리설주와 우유·요거트 맛봐",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479346?sid=104"
     },
     {
-     "title": "\"김건희는 겸허히 수용\" 뜻 전했는데…유정화 \"판결 존중 못 해\" 눈물",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523792?sid=102"
+     "title": "김정은, 톈진서 1박2일 산업 시찰…中 \"국빈방문 성공적\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362182?sid=104"
     },
     {
-     "title": "\"디올백·목걸이 등 수수 유죄\"…김건희 징역 5년 확정",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932609?sid=102"
+     "title": "김정은, 中톈진서 이틀째 일정…부인 리설주와 유제품기업 방문",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325598?sid=104"
     }
    ]
   },
@@ -241,94 +210,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 58,
-   "recent20": 11,
-   "press": 17,
+   "articles90": 62,
+   "recent20": 15,
+   "press": 21,
    "firstArticleAt": "2026-12-03T05:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T06:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689077?sid=100"
+     "title": "한동훈 \"계엄, 국민께 사죄⋯민주공화국에 큰 상처\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-03T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080929?sid=100"
     },
     {
-     "title": "한동훈, 신당 창당 질문에 한 답은? [현장영상]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-03T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369524?sid=100"
+     "title": "한동훈 \"尹 계엄 진솔하게 사과해야...탄핵 대신 조기퇴진 설득 못해 죄...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T06:35:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001096"
     },
     {
-     "title": "한동훈, 계엄 2년 맞아 사과…\"당 밖에서 총선 치르는 게 진짜 분열\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558171?sid=100"
+     "title": "한동훈 \"복당 문제 정치적 해결 어려워…尹, 계엄 사과하길\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479348?sid=100"
     }
    ]
   },
   {
-   "keyword": "김성태",
+   "keyword": "암",
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T05:02:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T05:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김성태 '뇌물공여' 檢 기소 적법 판단에...\"특검 수사 명분 약화\"",
+     "title": "면역항암제 안 듣는 고형암 잡는다…고려대, 세포치료제 개발",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362240?sid=102"
+    },
+    {
+     "title": "미 특허 획득 '암 환자식' 이르면 내년 초 국내 상용화 전망",
+     "press": "mkhealth.co.kr",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81164"
+    },
+    {
+     "title": "고려대 '암 속 정밀 타격'으로 면역항암제 내성 넘었다",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-03T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613928?sid=102"
-    },
-    {
-     "title": "쌍방울 김성태 '제3자 뇌물' 재판 다시 열린다…대법 \"이중기소 아냐\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-03T05:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468806?sid=102"
-    },
-    {
-     "title": "대법 \"김성태 '쌍방울 대북송금' 뇌물공여 이중기소 아냐\"…1심 다시",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162599?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬 문무 맞대결 기대해",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T05:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현·이성민 뭉쳤다…‘신의 구슬’, 연말 안방 정조준 [현장 LIVE]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T06:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005772924"
-    },
-    {
-     "title": "'신의 구슬' 정현민 작가 \"'문무', 진심으로 좋은 성과 냈으면…다양한...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T06:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055046"
-    },
-    {
-     "title": "‘신의 구슬’ 감독 “‘문무’와 사극 맞대결, 긍정적 시너지 기대”",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-03T06:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153128"
+     "publishedAt": "2026-12-03T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613956?sid=105"
     }
    ]
   },
@@ -337,13 +274,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T05:09:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석·정청래 '서울의 밤' 관람…金 \"국민 위해 뛸것\"(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325638?sid=100"
+    },
     {
      "title": "'서울의 밤' 관람 정청래 \"2년 전 모두 동지였는데…작금 현실 가슴 아파...",
      "press": "newspim.com",
@@ -355,141 +298,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-03T06:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012306322?sid=100"
-    },
-    {
-     "title": "\"손 한번 잡자\" 김민석, 깜짝제안…與의원들 '서울의 밤' 영화관 총출동",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T06:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450397?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 중앙시장 방문",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T05:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "계엄 2주년, 사과 대신 '내란몰이' 꺼낸 장동혁…당내선 \"사죄\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419771?sid=100"
-    },
-    {
-     "title": "천안 중앙시장 상인들 만난 장동혁 국민의힘 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325206?sid=100"
-    },
-    {
-     "title": "콩나물 구입하는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325201?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 회의 주재",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T05:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 이재명 대통령, 수석보좌관회의 모두발언",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180216?sid=100"
-    },
-    {
-     "title": "대수보 주재하는 이재명 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014361800?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 수석보좌관회의 주재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014361805?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "2026 미국 수입상담회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T04:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[무역 포토] 2026 미국 수입상담회(3)",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-03T05:28:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102560"
-    },
-    {
-     "title": "[무역 포토] 2026 미국 수입상담회(2)",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-03T05:26:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102559"
-    },
-    {
-     "title": "[무역 포토] 2026 미국 수입상담회(1)",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-03T05:24:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102558"
-    }
-   ]
-  },
-  {
-   "keyword": "피클",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T05:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "의대 출신 20대 한국인이 만든 AI 비서 ‘피클’…경품 응모까지 대신해...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689047?sid=102"
-    },
-    {
-     "title": "AI 비서 앱 '피클' 韓 월 이용자 급증…에이닷 이어 4위",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325398?sid=105"
-    },
-    {
-     "title": "[단독] 쿠팡 이어 무신사도 ‘피클’ 차단⋯AI 대리 리뷰도 막았다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T05:18:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656466"
     }
    ]
   },
@@ -498,13 +306,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-03T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "161엔까지 밀린 엔화…美·日, '공동 개입' 카드 또 꺼내나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T06:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162624?sid=104"
+    },
     {
      "title": "“이참에 도쿄나 가볼까”…원엔 환율 820원대 ‘뚝’",
      "press": "mk.co.kr",
@@ -516,12 +330,104 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-03T05:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009325469?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 중앙시장 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T05:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "계엄 2주년, 사과 대신 '내란몰이' 꺼낸 장동혁…당내선 \"사죄\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419771?sid=100"
     },
     {
-     "title": "지속되는 엔화 약세",
+     "title": "콩나물 구입하는 장동혁 대표",
      "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325467?sid=101"
+     "publishedAt": "2026-12-03T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325201?sid=100"
+    },
+    {
+     "title": "천안 중앙시장 상인들 만난 장동혁 국민의힘 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325206?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "피클",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T05:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 비서 '피클' 두 달 만에 이용자 58만명 … 신규 설치 건수 클로드 턱...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T06:36:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350297.html"
+    },
+    {
+     "title": "의대 출신 20대 한국인이 만든 AI 비서 ‘피클’…경품 응모까지 대신해...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689047?sid=102"
+    },
+    {
+     "title": "AI 비서 앱 '피클' 韓 월 이용자 급증…에이닷 이어 4위",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325398?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 회의 주재",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T05:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 이재명 대통령, 수석보좌관회의 모두발언",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T06:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180216?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 수석보좌관회의 주재",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361805?sid=100"
+    },
+    {
+     "title": "대수보 주재하는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361799?sid=100"
     }
    ]
   },
@@ -550,20 +456,50 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014361962?sid=102"
     },
     {
-     "title": "820원대로 내려온 원·엔 환율",
+     "title": "820원대로 내려온 원·엔 환율, 19년 만에 최저",
      "press": "newsis.com",
      "publishedAt": "2026-12-03T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014361942?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/003/0014361939?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 962,
-  "avgLeadMin": 695,
+  "flagged": 2023,
+  "matched": 966,
+  "avgLeadMin": 692,
   "recent": [
+   {
+    "keyword": "유재석 올해의 방송인상",
+    "hitKeyword": "구자욱 올해의 선수상",
+    "hitAt": "2026-12-03T15:30:00+09:00",
+    "leadMin": 364
+   },
+   {
+    "keyword": "서울 도심 마라톤 8개 제한",
+    "hitKeyword": "서울 도심 마라톤 제한",
+    "hitAt": "2026-12-03T15:30:00+09:00",
+    "leadMin": 203
+   },
+   {
+    "keyword": "스포츠서울 올해의 상 수상자들",
+    "hitKeyword": "구자욱 올해의 선수상",
+    "hitAt": "2026-12-03T15:30:00+09:00",
+    "leadMin": 162
+   },
+   {
+    "keyword": "최윤정 SK바이오팜 승진",
+    "hitKeyword": "최윤정 SK 수펙스 합류",
+    "hitAt": "2026-12-03T15:30:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "최윤정, SK바이오팜 승진",
+    "hitKeyword": "최윤정 SK 수펙스 합류",
+    "hitAt": "2026-12-03T15:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "김종국 웨딩사진 유재석 의심",
     "hitKeyword": "최고기 이주은 웨딩사진 공개",
@@ -593,36 +529,6 @@
     "hitKeyword": "KBS 사내 부부 탄생",
     "hitAt": "2026-12-03T15:00:00+09:00",
     "leadMin": 1179
-   },
-   {
-    "keyword": "이태현 KBS 사장 임명",
-    "hitKeyword": "KBS 사내 부부 탄생",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 1159
-   },
-   {
-    "keyword": "이태현 KBS 사장 임명 재가",
-    "hitKeyword": "KBS 사내 부부 탄생",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 1139
-   },
-   {
-    "keyword": "이태현 KBS 사장",
-    "hitKeyword": "KBS 사내 부부 탄생",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 1098
-   },
-   {
-    "keyword": "송혜교 공유 첫 작품 호흡",
-    "hitKeyword": "공유 송혜교 제작발표회",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 153
-   },
-   {
-    "keyword": "송혜교, 노희경과 세 번째 작품",
-    "hitKeyword": "공유 송혜교 제작발표회",
-    "hitAt": "2026-12-03T15:00:00+09:00",
-    "leadMin": 112
    }
   ]
  }
