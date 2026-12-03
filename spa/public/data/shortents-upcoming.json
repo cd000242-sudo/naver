@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T17:22:37.633Z",
+ "builtAt": "2026-12-03T17:32:41.520Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "러트닉 엔비디아 공개 청문회",
+   "keyword": "젠슨황 청문회",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T15:55:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 엔비디아 칩 중국 밀반입 첫 공개 인정… 기밀 유출은 부인",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T17:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969450?sid=104"
+     "title": "트럼프, '청문회 출석' 젠슨황 엄호…\"엔비디아 성장에 집중케 해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T17:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932800?sid=104"
+    },
+    {
+     "title": "트럼프, 젠슨황 청문회 중 SNS 엄호 “엔비디아 성장 집중하게 해야”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T17:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306681?sid=104"
     },
     {
      "title": "젠슨황, ‘엔비디아칩 중국 밀반입’ 공개석상 첫 인정…기밀유출 부인",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-03T17:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062759?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "농어촌 기본소득",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T16:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼수 끝에 뚫었다…완도군, 농어촌 기본소득 시범사업 쾌거",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-03T17:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089712"
     },
     {
-     "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정...의혹 대부분은 부인",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T17:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441994?sid=104"
+     "title": "문금주 의원, 고흥·장흥·강진 농어촌기본소득 시범사업... '싹쓸이'",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T17:16:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517858"
+    },
+    {
+     "title": "군비 5만원 더 얹었다…진도군, 농어촌 기본소득 월 20만원",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-03T17:10:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089695"
     }
    ]
   },
@@ -77,7 +110,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
+  "flagged": 2005,
   "matched": 959,
   "avgLeadMin": 751,
   "recent": [
