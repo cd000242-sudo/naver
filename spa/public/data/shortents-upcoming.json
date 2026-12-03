@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T05:48:19.574Z",
+ "builtAt": "2026-12-03T05:58:23.152Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "서울 아파트값 하락 전환",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 75,
+   "recent20": 21,
+   "press": 58,
+   "firstArticleAt": "2026-12-03T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "끝내 서울 아파트값 140주 만에 하락 전환…강남3구 이어 한강벨트도 약...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-03T05:54:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261203513056?OutUrl=naver"
+    },
+    {
+     "title": "서울 아파트값 140주 만에 하락...강남발 약세 한강벨트로 확산",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T05:54:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73946"
+    },
+    {
+     "title": "서울 집값 95주 만에 내렸다 … 수원·안양·용인기흥 등 경기 남부 강세...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T05:54:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350258.html"
+    }
+   ]
+  },
+  {
    "keyword": "북한 태권도 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
    "articles90": 50,
-   "recent20": 6,
-   "press": 43,
-   "firstArticleAt": "2026-12-03T04:28:00.000Z",
+   "recent20": 3,
+   "press": 42,
+   "firstArticleAt": "2026-12-03T04:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "태권도, 유네스코 인류무형유산 남북 공동등재 무산",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-03T05:54:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/088/0001043841"
+    },
     {
      "title": "북한, 태권도 유네스코 단독 등재‥'남북 공동' 무산",
      "press": "imnews.imbc.com",
@@ -33,44 +71,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-03T05:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209199?sid=104"
-    },
-    {
-     "title": "北, 태권도 유네스코 단독 등재…남북 공동 무산",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-03T05:38:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091015"
-    }
-   ]
-  },
-  {
-   "keyword": "SK에코플랜트 조직개편",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 39,
-   "recent20": 6,
-   "press": 32,
-   "firstArticleAt": "2026-12-03T04:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK에코플랜트, AI 데이터센터 부문 독립…현장·사업 인재 발탁",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-03T05:44:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103068"
-    },
-    {
-     "title": "SK에코플랜트, 데이터센터 부문 독립…AI 강화",
-     "press": "news.dealsitetv.com",
-     "publishedAt": "2026-12-03T05:42:00.000Z",
-     "link": "https://news.dealsitetv.com/articles/179597"
-    },
-    {
-     "title": "SK에코플랜트 머티리얼즈, 경영협의체 신설…AX 가속",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-03T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274882?sid=101"
     }
    ]
   },
@@ -79,63 +79,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 36,
-   "recent20": 5,
+   "articles90": 34,
+   "recent20": 7,
    "press": 30,
-   "firstArticleAt": "2026-12-03T04:21:00.000Z",
+   "firstArticleAt": "2026-12-03T04:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'韓 국가대표 캡틴' 손흥민 영입했던 인물이 맨유 합류한다? \"한 줄기 희...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-03T05:46:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227591"
+     "title": "손흥민 침묵하자 LAFC 3차전 패배, 세인트루이스에 1승2패 밀려 탈락…손...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-03T05:56:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142165"
     },
     {
-     "title": "2차전 멀티골도 마지막엔 못 웃었다…손흥민 LAFC, MLS컵 탈락",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-03T05:44:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031443086376de3f0aa1be_7"
+     "title": "‘손흥민 풀타임 침묵’ LAFC, 세인트루이스에 0-1 패배 ‘MLS컵 탈락’",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-03T05:55:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001308316"
     },
     {
-     "title": "LAFC, 세인트루이스에 0-1 패배…MLS컵 탈락으로 손흥민 시즌 마감",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T05:43:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/056/0012306302"
+     "title": "손흥민 '침묵'... LAFC MLS컵 PO 1라운드 탈락",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T05:50:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/469/0000969317"
     }
    ]
   },
   {
    "keyword": "김건희 징역 5년 확정",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 31,
+   "articles90": 34,
    "recent20": 7,
-   "press": 26,
+   "press": 29,
    "firstArticleAt": "2026-12-03T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공직 임명 등 이권 청탁 혐의 김건희 징역 5년 확정…로봇개 사업가로부...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-03T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235291?sid=102"
+     "title": "비상계엄 2년 되는 날 김건희 '매관매직' 징역 5년 확정 外 [오늘의 주요...",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-03T05:52:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251017"
     },
     {
-     "title": "김건희 '매관매직' 징역 5년 확정… 엇갈린 '정의의 무게'",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-03T05:44:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239333"
+     "title": "비상계엄 2주년, 김건희 '매관매직' 징역 5년 확정…총 9년으로 늘어난...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T05:50:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517728"
     },
     {
-     "title": "대법원, 김건희 '매관매직' 징역 5년 확정",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T05:42:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545851"
+     "title": "‘매관매직’ 김건희 징역 5년 확정…총 실형 9년으로 늘어",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-03T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062652?sid=100"
     }
    ]
   },
@@ -145,12 +144,18 @@
     "google"
    ],
    "articles90": 22,
-   "recent20": 4,
+   "recent20": 2,
    "press": 22,
-   "firstArticleAt": "2026-12-03T04:20:00.000Z",
+   "firstArticleAt": "2026-12-03T04:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법 \"김성태 '쌍방울 대북송금' 뇌물공여 이중기쇼 아냐\"…1심 다시",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162599?sid=102"
+    },
     {
      "title": "대법, 김성태 대북송금 뇌물공여 재판 다시 심리 확정…이재명 재판 영...",
      "press": "imaeil.com",
@@ -162,12 +167,38 @@
      "press": "newstomato.com",
      "publishedAt": "2026-12-03T05:38:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1322844&inflow=N"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 방문 시찰",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T04:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 中톈진 떠난 줄 알았는데…하루 더 머무른 정황 포착",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003569903?sid=104"
     },
     {
-     "title": "대법 \"김성태 '대북송금 뇌물' 이중기소 아냐\"…1심 다시",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T05:34:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545854"
+     "title": "김정은은 톈진, 김덕훈은 러시아로…대중·대러 균형외교 시동? [북*마크...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180204?sid=100"
+    },
+    {
+     "title": "김정은, 中 톈진서 1박 2일 체류… 신화통신 \"톈진항 등 시찰\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-03T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194388?sid=104"
     }
    ]
   },
@@ -177,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 3,
+   "recent20": 1,
    "press": 18,
    "firstArticleAt": "2026-12-03T05:00:00.000Z",
    "exclusive": false,
@@ -204,34 +235,34 @@
    ]
   },
   {
-   "keyword": "김정은 톈진 방문 시찰",
+   "keyword": "스포츠서울 올해의 상 수상자들",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T04:28:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 中톈진서 하루 체류…신화통신 \"톈진항 등 시찰\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613893?sid=104"
+     "title": "구자욱, 스포츠서울 올해의 선수…김도영 타자·고영표 투수상",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T05:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001407831"
     },
     {
-     "title": "김정은, 톈진서 1박2일 산업 시찰…中 \"국빈방문 완전한 성공\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T05:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479024?sid=104"
-    },
-    {
-     "title": "김정은, 39년 전 김일성이 찾았던 中공예점 방문…경제발전 모델 모색",
-     "press": "biz.heraldcorp.com",
+     "title": "구자욱, 올해의 상 시상식서 '올해의 선수'…김도영 타자·고영표 투수...",
+     "press": "newsis.com",
      "publishedAt": "2026-12-03T05:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732200?sid=104"
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014361844"
+    },
+    {
+     "title": "구자욱, 스포츠서울 올해의 선수 영예…김도영·고영표는 각각 올해의 ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T05:15:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149056"
     }
    ]
   },
@@ -240,10 +271,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T04:21:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-03T04:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,46 +299,14 @@
    ]
   },
   {
-   "keyword": "스포츠서울 올해의 상 수상자들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T04:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "구자욱, 올해의 상 시상식서 '올해의 선수'…김도영 타자·고영표 투수...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T05:27:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014361844"
-    },
-    {
-     "title": "구자욱, 스포츠서울 올해의 선수 영예…김도영·고영표는 각각 올해의 ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T05:15:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149056"
-    },
-    {
-     "title": "2026 스포츠서울 올해의 상 시상식",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T04:58:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/001/0016478825"
-    }
-   ]
-  },
-  {
    "keyword": "민주당 의원들 서울의 밤 관람",
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 5,
+   "articles90": 26,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-03T04:26:00.000Z",
+   "firstArticleAt": "2026-12-03T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -318,7 +317,7 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000655061?sid=100"
     },
     {
-     "title": "김민석, 정청래와 ‘서울의 밤’ 관람…“동지로서 그 겨울 다 이겨냈다...",
+     "title": "‘서울의 밤’ 관람 김민석 “이리 오세요”…정청래는 뒷뒷줄 갔다",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-03T05:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003569894?sid=100"
@@ -337,10 +336,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T04:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T04:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -377,31 +376,63 @@
    "capped": false,
    "samples": [
     {
-     "title": "콩나물 구입하는 장동혁 대표",
+     "title": "어르신과 인사 나누는 국민의힘 장동혁 대표",
      "press": "news1.kr",
      "publishedAt": "2026-12-03T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325201?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009325191?sid=100"
+    },
+    {
+     "title": "천안 중앙시장 방문한 장동혁 국민의힘 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325193?sid=100"
     },
     {
      "title": "천안 중앙시장 상인들 만난 장동혁 국민의힘 대표",
      "press": "news1.kr",
      "publishedAt": "2026-12-03T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325206?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009325194?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "부산국제아동도서전 개막",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-03T05:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산국제아동도서전 개막...'지도에 없는 세상' 주제 특별전시",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441782?sid=103"
     },
     {
-     "title": "어르신과 인사 나누는 국민의힘 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325191?sid=100"
+     "title": "[부산] '2026 부산국제아동도서전' 개막...오는 6일까지",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441749?sid=102"
+    },
+    {
+     "title": "부산국제아동도서전 개막…'지도에 없는 세상' 주제 특별전시",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478889?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
-  "matched": 959,
-  "avgLeadMin": 683,
+  "flagged": 2026,
+  "matched": 957,
+  "avgLeadMin": 684,
   "recent": [
    {
     "keyword": "김민수 레인저스 데뷔골",
