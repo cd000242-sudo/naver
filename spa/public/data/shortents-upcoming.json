@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T23:24:48.413Z",
+ "builtAt": "2026-12-03T23:34:51.227Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,165 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "보안 취약점",
+   "keyword": "젠슨 황 상원 청문회",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T21:58:00.000Z",
+   "articles90": 63,
+   "recent20": 31,
+   "press": 43,
+   "firstArticleAt": "2026-12-03T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 시스템 노린 해킹 9배 급증…빅테크, 사이버 보안 방어전 돌입",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-03T23:16:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568771"
+     "title": "엔비디아 황 CEO, 상원 증언 앞두고 반도체 우회 수출 의혹 재점화",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403520"
     },
     {
-     "title": "AI發 암호 위협에 글로벌 은행업계 보안 교체비 최대 250억달러",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-03T23:06:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026120408022361939a1f309431_1"
+     "title": "美 상원 은행위원장 팀 스콧, 황 CEO 청문회 앞두고 경고…\"국가안보 위...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403522"
     },
     {
-     "title": "“지금까지 사둔 거 어떡하지”…美 정부·빅테크 보안 경고 나오자 비...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689323?sid=104"
+     "title": "트럼프, 상원 청문회서 황 CEO 옹호…민주당 의원들 질문 방식 비판",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403525"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 48,
+   "recent20": 14,
+   "press": 30,
+   "firstArticleAt": "2026-12-03T22:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "코인셰어스 \"AI 거품 붕괴, 비트코인(BTC)엔 호재\"...2027년 9만 달러 돌...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "http://coinreaders.com/275740"
+    },
+    {
+     "title": "[뉴욕환시] 비트코인 급락에 빛바랜 美·日 구두개입…달러, 6일째 강세",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448011"
+    },
+    {
+     "title": "[국제금융 브리핑] 미 국가안보국, 양자내성암호 전환 촉구...비트코인...",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.tokenpost.kr/news/economy/448936"
+    }
+   ]
+  },
+  {
+   "keyword": "보안 취약점",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아직 양자 시대도 안 왔는데…AI가 흔든 인터넷 보안",
+     "press": "fortunekorea.co.kr",
+     "publishedAt": "2026-12-03T23:26:00.000Z",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54985"
+    },
+    {
+     "title": "AI발 암호체계 우려에 보안ㆍ양자컴주↑ vs 가상자산주↓ [뉴욕증시 무...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T23:26:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656767"
+    },
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] AI 암호 해독 우려에 보안주 폭등·비트코인...",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-03T23:20:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306498"
+    }
+   ]
+  },
+  {
+   "keyword": "청년고용 당정협의회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 56,
+   "recent20": 44,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "당정, 청년고용 확대 논의…\"중장년·청년 상생 가능한 해법 마련\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448012"
+    },
+    {
+     "title": "[포토] 당정 '청년고용 확대 정책 논의'",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-03T23:28:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001708"
+    },
+    {
+     "title": "[헤럴드pic] 청년고용 확대 정책 당정 입장하는 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732418?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T22:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "난리난 '어벤져스:둠스데이' 예매 오픈 하루만에 25만장 육박",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000523913"
+    },
+    {
+     "title": "‘듄3’ 제치고 15시간 만에 24만장…‘어벤져스: 둠스데이’ 예매 돌풍",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T23:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773236"
+    },
+    {
+     "title": "'어벤져스5' 예매량 25만장 '신기록'...'오디세이' '듄: 파트 3' 모두 제...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-03T23:28:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632584"
     }
    ]
   },
@@ -48,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T21:56:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T22:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 “미국 기밀 취급 인가 보유...앨리스 황과의 관계 보고 안 해”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T23:26:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73971"
+    },
     {
      "title": "젠슨 황 \"앨리스 황 관계 신고 안해\"…미 상원서 국가안보 공방",
      "press": "gokorea.kr",
@@ -62,48 +195,10 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888055"
     },
     {
-     "title": "상원 청문회 출석한 젠슨 황…기밀취급 인가 보유 인정 \"앨리스 황 관계...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976730"
-    },
-    {
-     "title": "젠슨 황, 美 기밀취급 인가 받고도 中 국적 내연녀 관계 신고 안 해",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395443?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "조세호, 연예인 할인 요구 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T21:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"연예인 DC 엄청 해달라 졸랐다\"...조세호, 뜻밖의 과거 폭로에 당황",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-03T23:12:00.000Z",
-     "link": "https://www.insight.co.kr/news/584746"
-    },
-    {
-     "title": "조세호, 결국 고개 숙였다…\"연예인 DC 해달라고 졸라\" 과거 소환에 진...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-03T22:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787444"
-    },
-    {
-     "title": "조세호, 21년 전 안경점 직원 폭로에…“연예인 할인 요구했다면 사과”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T22:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004180426"
+     "title": "젠슨 황 \"칩 중국 밀반입 인정...올해 초까지 불륜\" [뉴스UP]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442038?sid=104"
     }
    ]
   },
@@ -112,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-03T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "증시 급락에 증권사 3분기 순익 60% 급감",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730657"
+    },
     {
      "title": "증권사 3분기 순익 60% '뚝'…4분기 부진 속 반등 기대감도",
      "press": "g-enews.com",
@@ -130,12 +231,70 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-03T22:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002732401?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "백종원",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T22:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백종원, LA서 직접 피자 굽는다…'빽보이피자' 푸드트럭 티저 공개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326477?sid=101"
     },
     {
-     "title": "증시 급락에 국내증권사 3분기 순익 60% ‘뚝’…전분기比 3조 줄어",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T22:34:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656737"
+     "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361838?sid=101"
+    },
+    {
+     "title": "백종원, 미국 시장 진출 선언…LA서 직접 푸드트럭 운영 \"한국식 피자 판...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-03T23:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086735"
+    }
+   ]
+  },
+  {
+   "keyword": "이민",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T22:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 민주당 하원 대표 제프리스와 첫 통화…의료·이민 문제 논의",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403523"
+    },
+    {
+     "title": "부산시-출입국·외국인청, 부산형 이민정책 협력체계 구축",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363072?sid=102"
+    },
+    {
+     "title": "“이민단속 ICE 협력 의무화는 위헌” 이민사회, 켐프 주지사·셰리프 7...",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-03T22:58:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261203145732674"
     }
    ]
   },
@@ -144,10 +303,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T22:04:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,14 +331,46 @@
    ]
   },
   {
+   "keyword": "이기인 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:50:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 \"대법원장 탄핵 반대 요청에 이 대통령, 여기서 그런 얘기 안 돼...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442036?sid=100"
+    },
+    {
+     "title": "전병헌, '조희대 탄핵 반대' 단식 중인 이기인 격려 [정치오늘]",
+     "press": "sisaon.co.kr",
+     "publishedAt": "2026-12-03T23:12:00.000Z",
+     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206665"
+    },
+    {
+     "title": "[단독] '페루' 사례까지 담은 260쪽 '조희대 탄핵안'…\"백화점식 누더기...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655191?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "브런슨 한반도 개입 차단 훈련",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:56:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,78 +393,38 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005851832?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "백종원",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T22:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361838?sid=101"
-    },
-    {
-     "title": "백종원, 미국 시장 진출 선언…LA서 직접 푸드트럭 운영 \"한국식 피자 판...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-03T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086735"
-    },
-    {
-     "title": "피자 배달하던 백종원, 이번엔 미국서 피자 굽는다…현지 검증 거쳐 국...",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-03T22:54:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356407"
-    }
-   ]
-  },
-  {
-   "keyword": "이민",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T22:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산시-출입국·외국인청, 부산형 이민정책 협력체계 구축",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363072?sid=102"
-    },
-    {
-     "title": "“이민단속 ICE 협력 의무화는 위헌” 이민사회, 켐프 주지사·셰리프 7...",
-     "press": "koreadaily.com",
-     "publishedAt": "2026-12-03T22:58:00.000Z",
-     "link": "https://www.koreadaily.com/article/20261203145732674"
-    },
-    {
-     "title": "부산형 이민정책 구축…유학·의료관광·크루즈관광 협력",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T22:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480105?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2002,
-  "matched": 957,
-  "avgLeadMin": 732,
+  "flagged": 2007,
+  "matched": 961,
+  "avgLeadMin": 741,
   "recent": [
+   {
+    "keyword": "삼성중공업 자사주 소각",
+    "hitKeyword": "삼성중공업 임금 반환",
+    "hitAt": "2026-12-04T08:30:00+09:00",
+    "leadMin": 5404
+   },
+   {
+    "keyword": "삼성중공업",
+    "hitKeyword": "삼성중공업 임금 반환",
+    "hitAt": "2026-12-04T08:30:00+09:00",
+    "leadMin": 5304
+   },
+   {
+    "keyword": "전기차 세액공제 국회 통과",
+    "hitKeyword": "현대차 전기차 공장 준공",
+    "hitAt": "2026-12-04T08:30:00+09:00",
+    "leadMin": 1343
+   },
+   {
+    "keyword": "필라델피아 반도체 지수",
+    "hitKeyword": "젠슨 황 반도체 밀반입 인정",
+    "hitAt": "2026-12-04T08:30:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "SK하이닉스 전담 조직 신설",
     "hitKeyword": "SK하이닉스 전망",
@@ -309,30 +460,6 @@
     "hitKeyword": "젠슨황 청문회 증언",
     "hitAt": "2026-12-04T08:00:00+09:00",
     "leadMin": 438
-   },
-   {
-    "keyword": "젠슨 황 청문회 출석",
-    "hitKeyword": "젠슨황 청문회 증언",
-    "hitAt": "2026-12-04T08:00:00+09:00",
-    "leadMin": 297
-   },
-   {
-    "keyword": "젠슨 황 청문회 시작",
-    "hitKeyword": "젠슨황 청문회 증언",
-    "hitAt": "2026-12-04T08:00:00+09:00",
-    "leadMin": 257
-   },
-   {
-    "keyword": "젠슨 공개 청문회",
-    "hitKeyword": "젠슨황 청문회 증언",
-    "hitAt": "2026-12-04T08:00:00+09:00",
-    "leadMin": 217
-   },
-   {
-    "keyword": "김정은 방중 귀국",
-    "hitKeyword": "김정은 방중 후 귀국",
-    "hitAt": "2026-12-04T08:00:00+09:00",
-    "leadMin": 76
    }
   ]
  }
