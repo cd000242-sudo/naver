@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T07:59:06.475Z",
+ "builtAt": "2026-12-03T08:09:10.247Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "코스피 5500선 회복",
+   "keyword": "농어촌 기본소득 확대",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 5,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T06:34:00.000Z",
+   "articles90": 65,
+   "recent20": 22,
+   "press": 45,
+   "firstArticleAt": "2026-12-03T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[마감시황] 외인·기관 쌍끌이 '사자'…코스피 엿새째 상승에 5500선 탈환",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-03T07:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091199"
+     "title": "고흥군, 농어촌 기본소득 선정…내년 월 15만원 지급",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-03T08:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771656"
     },
     {
-     "title": "코스피, 외국인·기관 쌍끌이에 3.17% ↑…한 달 만에 5500선 탈환",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-03T07:54:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126196"
+     "title": "담양군, 농어촌 기본소득 최종 선정…내년부터 1인당 월 15만원",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851721?sid=102"
     },
     {
-     "title": "[마감시황] 코스피, 외국인·기관 동반 매수에 5500선 탈환... 6거래일째...",
-     "press": "meconomynews.com",
-     "publishedAt": "2026-12-03T07:50:00.000Z",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204493"
+     "title": "충남 서천·금산, 농어촌기본소득 시범사업 선정",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362528?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김정남 신한은행장 내정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 48,
+   "recent20": 23,
+   "press": 43,
+   "firstArticleAt": "2026-12-03T07:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-03T08:08:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759483"
+    },
+    {
+     "title": "신한은행장에 김정남 신한펀드파트너스 대표…정상혁 행장은 증권으로",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-03T08:08:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82953"
+    },
+    {
+     "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정··· 4년 만에 수...",
+     "press": "greenpostkorea.co.kr",
+     "publishedAt": "2026-12-03T08:08:00.000Z",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308250"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 국비 최대 확보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 63,
+   "recent20": 13,
+   "press": 43,
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남도, 내년 국비 13조 5722억 원 확보… 전년보다 1조 2499억 원 증가",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-03T08:08:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328640"
+    },
+    {
+     "title": "전남광주 국회의원 '원팀' 성과…국회서 국비 1조 원 가까이 증액",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-03T08:04:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931285"
+    },
+    {
+     "title": "전북 국가예산 11조원 시대…\"AI 동력 확보\"",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-12-03T08:02:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564777"
     }
    ]
   },
@@ -48,158 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
+   "articles90": 40,
    "recent20": 7,
-   "press": 41,
-   "firstArticleAt": "2026-12-03T06:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈 \"계엄 막지 못해 죄송… 尹이 진솔하게 사과해줬으면\" [뉴시스Pi...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362504?sid=100"
-    },
-    {
-     "title": "한동훈, 계엄 못 막은 데 사과… 尹엔 “진솔하게”, 장동혁엔 “국민이...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-03T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087474?sid=100"
-    },
-    {
-     "title": "한동훈 \"尹 조기퇴진 설득 못해 죄송…사과하셨으면 좋겠다\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T07:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063562?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "농어촌 기본소득 확대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 52,
-   "recent20": 17,
    "press": 38,
-   "firstArticleAt": "2026-12-03T06:30:00.000Z",
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "양구군, 농어촌 기본소득 선정 결실…내년부터 월 15만원 지급",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479670?sid=102"
+     "title": "한동훈 “계엄은 큰 잘못, 국민과 당원께 사과...尹도 사과했으면”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209273?sid=100"
     },
     {
-     "title": "충남 금산군·서천군, 농어촌 기본소득 시범사업 선정…월 15만 원 지급",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558241?sid=102"
+     "title": "충남 간 장동혁, 고개숙인 한동훈…국힘 의원들은 개별 반성문 [계엄 2년...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889111?sid=100"
     },
     {
-     "title": "완도군, 농어촌 기본소득 시범사업 최종 선정... '전 군민 월 17만 원' 지...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-03T07:52:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517793"
+     "title": "한동훈 \"계엄은 잘못\"…윤석열에 진솔한 사과 촉구",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771643"
     }
    ]
   },
   {
-   "keyword": "김정은 톈진 방문 시찰",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 10,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 국빈 초청한 시진핑, 사흘간 '특급예우'로 북중혈맹 과시",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407868?sid=104"
-    },
-    {
-     "title": "톈진서 1박 체류한 김정은… 中 외교부 \"국빈 방중 일정 마무리\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194411?sid=104"
-    },
-    {
-     "title": "김정은 국빈 초청한 시진핑, 사흘간 '특급예우'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T07:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932663?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "30대 여성 살해 피의자 구속",
+   "keyword": "김건희 매관매직 징역 5년 확정",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T06:31:00.000Z",
+   "articles90": 18,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "61만 원 뺏고 도망치자 잔혹 살해…30대 강도살인범 구속",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-03T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122816?sid=102"
+     "title": "[OBS 뉴스 오늘1] '계엄 2년' 여야 반응은…'매관매직' 김건희 징역 5년...",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-03T08:06:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545859"
     },
     {
-     "title": "대전서 SNS로 만난 여성 돈 빼앗고 살해한 30대 구속",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969369?sid=102"
+     "title": "김건희 '매관매직' 징역 5년 확정…총 징역 9년 [짤e몽땅]",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-03T08:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981057?sid=102"
     },
     {
-     "title": "대전서 30대 여성 위협해 61만원 뺏고 살해한 남성 구속…\"도주 우려\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T07:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203160638501"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 8,
-   "press": 18,
-   "firstArticleAt": "2026-12-03T07:17:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "李대통령 \"내란 진상규명 제대로 이뤄지는지 돌아볼 때\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-03T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002468841?sid=100"
-    },
-    {
-     "title": "[3일 오!정말] 이재명 \"2년 전 오늘 국민이 성공률 90% 친위쿠데타 좌절...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-03T07:50:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453649"
-    },
-    {
-     "title": "이 대통령 '내란 2년'에 \"누구도, 어떤 기관도 예외 아냐\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969384?sid=100"
+     "title": "비상계엄 2년 되는 날 김건희 '매관매직' 징역 5년 확정 [이슈ON]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441839?sid=102"
     }
    ]
   },
@@ -208,10 +175,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T06:32:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T06:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -238,129 +205,32 @@
   {
    "keyword": "안보현 첫 사극 도전",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T06:32:00.000Z",
+   "articles90": 14,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"피 땀 눈물에 뼈까지 갈아\"…'신의 구슬' 안보현X수현, '문무'와 흥행 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-03T07:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642255"
+     "title": "'신의 구슬' 안보현, 복서 출신 장군의 묵직한 안방 출정 [IZE 포커스]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-03T08:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021487"
     },
     {
-     "title": "'정도전'과 '재벌집' 만났을 때... ‘신의 구슬’, 안보현·이성민이 뛴...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-03T07:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648694"
+     "title": "연예계 음주운전으로 난리인데…'20년차' 수현, 첫 사극에 \"술 먹는 캐릭...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787395"
     },
     {
-     "title": "안보현·이성민의 고려 원정, 삼국유사에서 시작된 '신의 구슬' [SQ현장...",
-     "press": "newsq.co.kr",
-     "publishedAt": "2026-12-03T07:40:00.000Z",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501177"
-    }
-   ]
-  },
-  {
-   "keyword": "김종철 경찰청장 접견",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T06:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정순택 대주교, 김종철 경찰청장 면담…\"WYD 협조\"",
+     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
      "press": "newsis.com",
-     "publishedAt": "2026-12-03T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362489?sid=103"
-    },
-    {
-     "title": "조정식, 김종철 신임 경찰청장에 “불법 계엄 동원 엄중히 돌아봐야”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T07:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419828?sid=100"
-    },
-    {
-     "title": "조정식 의장, 김종철 경찰청장 접견...“계엄 과오 성찰하고 국민 신뢰...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-03T07:26:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73953"
-    }
-   ]
-  },
-  {
-   "keyword": "내년 국비 확보 10조 이상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T06:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전북도, 2027년 국가예산 11조988억원 확보…사상 첫 11조원 돌파",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-03T07:44:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120316291065293dfcd109a8_7"
-    },
-    {
-     "title": "국비 10조원 시대 연 대구…미래 성장동력 확보, 신공항은 숙제",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-03T07:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261203500514"
-    },
-    {
-     "title": "대구시 내년 국비 10조 시대 열었다... 역대 최대",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969350?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "채수빈 꽃은 미끼야",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T07:12:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우도환·채수빈의 로맨스…'꽃은 미끼야' 내년 방송",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479632?sid=103"
-    },
-    {
-     "title": "우도환X채수빈, 달콤한 고자극 블랙 로맨스…'꽃은 미끼야' 출연 확정",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-03T07:36:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110206028555"
-    },
-    {
-     "title": "[공식] 우도환·채수빈 동거한다…‘꽃은 미끼야’ 출연확정",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T07:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308335"
+     "publishedAt": "2026-12-03T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014362518"
     }
    ]
   },
@@ -370,10 +240,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T06:31:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-03T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -400,10 +270,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2002,
-  "matched": 958,
-  "avgLeadMin": 738,
+  "flagged": 1996,
+  "matched": 957,
+  "avgLeadMin": 737,
   "recent": [
+   {
+    "keyword": "김정은 톈진 방문 시찰",
+    "hitKeyword": "김정은 톈진 방문",
+    "hitAt": "2026-12-03T17:00:00+09:00",
+    "leadMin": 172
+   },
+   {
+    "keyword": "코스피 5500선 회복",
+    "hitKeyword": "코스피 5500선 돌파",
+    "hitAt": "2026-12-03T17:00:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "채수빈 꽃은 미끼야",
+    "hitKeyword": "SBS 꽃은 미끼야",
+    "hitAt": "2026-12-03T17:00:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "LG전자 이재명 대통령",
     "hitKeyword": "LG전자 IPMX 공개",
@@ -445,24 +333,6 @@
     "hitKeyword": "LG전자 IPMX 공개",
     "hitAt": "2026-12-03T16:30:00+09:00",
     "leadMin": 6001
-   },
-   {
-    "keyword": "젠슨 황, GTC 깜짝 등장",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 565
-   },
-   {
-    "keyword": "젠슨 황 GTC 깜짝 등장",
-    "hitKeyword": "젠슨 황 GTC 등장",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 524
-   },
-   {
-    "keyword": "서울 아파트값 하락 전환",
-    "hitKeyword": "서울 아파트값 하락",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 112
    }
   ]
  }
