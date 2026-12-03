@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T03:07:19.950Z",
+ "builtAt": "2026-12-03T03:17:23.460Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "현대차 울산EV공장 준공",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 80,
+   "recent20": 3,
+   "press": 64,
+   "firstArticleAt": "2026-12-03T02:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“미래 모빌리티 전환 이정표”..현대차, 울산EV공장 준공",
+     "press": "dailycar.co.kr",
+     "publishedAt": "2026-12-03T03:16:00.000Z",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63363"
+    },
+    {
+     "title": "현대차의 AI·로봇·자율주행 품은 ‘마더팩토리’… “미래차 이정표”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837400?sid=101"
+    },
+    {
+     "title": "정의선 현대차그룹 회장 \"전기차 구매 부담 낮출 방안 모색\"",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-03T02:58:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759416"
+    }
+   ]
+  },
   {
    "keyword": "내년 예산 확정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 87,
-   "recent20": 25,
+   "articles90": 86,
+   "recent20": 21,
    "press": 61,
-   "firstArticleAt": "2026-12-03T02:19:00.000Z",
+   "firstArticleAt": "2026-12-03T02:26:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "TK신공항 국비 예산 이번에도 불발…사업 방향 바뀌나",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889030?sid=102"
+     "title": "사상 최대 825조 예산 확정...정부안보다 4.1조 증가",
+     "press": "taxtimes.co.kr",
+     "publishedAt": "2026-12-03T03:16:00.000Z",
+     "link": "https://www.taxtimes.co.kr/news/article.html?no=278081"
     },
     {
-     "title": "복지부 내년 예산 153조원 확정…노인일자리 130만개",
-     "press": "cctoday.co.kr",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241437"
+     "title": "내년도 국방예산 72.6조원…전작권·군공항 이전 등 예산 증액",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851513?sid=100"
     },
     {
-     "title": "내년 과기정통부 예산 29.7조 '역대 최대'…AI 대전환에 9.4조 투입",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-03T03:04:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733830"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차 신공장 준공",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 73,
-   "recent20": 4,
-   "press": 59,
-   "firstArticleAt": "2026-12-03T01:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "30년 만에 국내 신공장…정의선 \"울산, 한국 제조 미래 이끌 것\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-03T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001274852?sid=101"
-    },
-    {
-     "title": "현대차, 30년 만의 국내 신공장 준공…울산EV공장 연 20만대 생산",
-     "press": "ezyeconomy.com",
-     "publishedAt": "2026-12-03T02:52:00.000Z",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242462"
-    },
-    {
-     "title": "‘30년만의 국내 신공장’ 현대차 울산EV공장 준공…“미래 모빌리티 이...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306230?sid=101"
+     "title": "방미통위 내년 예산 3,189억 원 확정…올해보다 21% 증액",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122674"
     }
    ]
   },
@@ -80,29 +80,29 @@
     "nate"
    ],
    "articles90": 78,
-   "recent20": 28,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T02:27:00.000Z",
+   "recent20": 18,
+   "press": 57,
+   "firstArticleAt": "2026-12-03T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김건희 '매관매직' 징역 5년 확정…총 형량 늘어",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932538?sid=102"
+     "title": "김건희, '매관매직' 상고심서 징역 5년 확정…총 형량 9년",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-03T03:16:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173545"
     },
     {
-     "title": "[포토] 대법, 김건희 '매관매직' 징역 5년 확정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203120505325"
+     "title": "김건희, 대법서 총 징역 9년 확정…관저특혜·통일교 집단입당 재판 남...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009324893?sid=102"
     },
     {
-     "title": "김건희, 매관매직 혐의도 징역 5년…총형기 '9년'으로 늘어 [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558045?sid=102"
+     "title": "대법원, '매관매직' 혐의 김건희 징역 5년 확정…'3대 의혹' 포함 총 '9년...",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261203500255"
     }
    ]
   },
@@ -111,94 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 6,
-   "press": 39,
-   "firstArticleAt": "2026-12-03T01:39:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 36,
+   "firstArticleAt": "2026-12-03T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남도, 내년 정부예산 13조 5722억 원 역대 최대 확보",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T03:10:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517690"
+    },
+    {
+     "title": "부산, 역대 최대 국비 11조 383억 원 확보… 해양수도 부산 완성 박차",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-03T03:10:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500620"
+    },
     {
      "title": "부산 국비 11조 시대…동남권투자공사 등 신규 첫발, 증가율은 해수부 ...",
      "press": "kukinews.com",
      "publishedAt": "2026-12-03T03:06:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612030110"
-    },
-    {
-     "title": "춘천시, 내년도 국비 '역대 최대' 6565억원 확보",
-     "press": "kado.net",
-     "publishedAt": "2026-12-03T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000214918?sid=102"
-    },
-    {
-     "title": "전남광주 국비 14조8998억 원 확보…증가율 국가예산 절반 수준",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-03T02:52:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612030102"
     }
    ]
   },
   {
-   "keyword": "삼성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 42,
-   "recent20": 19,
-   "press": 35,
-   "firstArticleAt": "2026-12-03T02:32:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "삼성화재, 간·폐·신장질환 반복치료비 배타적사용권 확보",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269425"
-    },
-    {
-     "title": "“구자욱 서울 거처 구했다”…삼성 떠나 두산·SSG로 가나",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T03:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180046"
-    },
-    {
-     "title": "'고통 분담' 잊지 않았다…삼성중공업, 퇴직자 임금 반납분 돌려준다",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-03T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114104?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 도심 마라톤 8개 제한",
+   "keyword": "김성태 대북송금 뇌물",
    "sources": [
     "daum"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-03T02:15:00.000Z",
+   "articles90": 45,
+   "recent20": 11,
+   "press": 31,
+   "firstArticleAt": "2026-12-03T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주말마다 꽉 막힌 서울 도로…결국 내년부터 '이렇게' 바뀐다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T02:56:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180051"
+     "title": "'대북송금 뇌물' 김성태, 다시 1심 받는다…대법 \"이중기소 아냐\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419633?sid=102"
     },
     {
-     "title": "서울시, 내년 도심 마라톤대회 8개로 제한…비도심도 40% 축소",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569852?sid=102"
+     "title": "대법, '대북송금 뇌물' 김성태 공소기각 파기 확정…1심 다시 재판(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009324894?sid=102"
     },
     {
-     "title": "\"매주 교통통제\" 불만…서울 도심마라톤 8개로 줄인다",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-03T02:48:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55491"
+     "title": "대법 \"김성태 '대북송금 뇌물' 이중기소 아냐\"…1심 재판 다시(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478607?sid=102"
     }
    ]
   },
@@ -207,30 +175,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 40,
+   "articles90": 30,
    "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T01:38:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-03T01:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인권위 '윤석열 방어권 보장 권고' 사과…안창호 불참 속 사퇴 압박 최...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523757?sid=102"
-    },
-    {
-     "title": "인권위, '尹방어권 보장 권고' 대국민 사과…\"중대한 과오\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016478538?sid=102"
+     "title": "인권위 '윤석열 방어권 보장 권고' 대국민 사과…반대측은 불참",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407792?sid=102"
     },
     {
      "title": "인권위, '尹 방어권 보장' 의결 사과…\"국민 인권 보호 책임 저버려\"",
      "press": "fnnews.com",
      "publishedAt": "2026-12-03T03:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005613768?sid=102"
+    },
+    {
+     "title": "인권위 '윤석열 방어권 보장 권고' 사과…안창호 불참 속 사퇴 압박 최...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523757?sid=102"
     }
    ]
   },
@@ -239,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-03T01:40:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,46 +235,14 @@
    ]
   },
   {
-   "keyword": "현대 싼타페",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차, '더 뉴 싼타페' 디자인 첫 공개…전·후면 H자 조명 적용",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90740"
-    },
-    {
-     "title": "현대차, ‘더 뉴 싼타페’ 디자인 최초 공개",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-03T02:40:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315651"
-    },
-    {
-     "title": "현대차, '더 뉴 싼타페' 티저 공개…'H-엣지 라이팅' 디자인 적용",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-03T02:36:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368396"
-    }
-   ]
-  },
-  {
    "keyword": "세종 중학교 흉기 난동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T01:46:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T01:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -335,13 +271,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T01:39:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T01:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 법원 16곳서 ‘曺탄핵 반대’ 판사회의… ‘7차 사법파동’ 전운",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837416?sid=102"
+    },
     {
      "title": "서울중앙지법, 7일 부장·단독판사회의 개최…‘조희대 탄핵’ 논의",
      "press": "news.kbs.co.kr",
@@ -353,12 +295,38 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-03T02:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395379?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "현대 싼타페",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T01:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차, '더 뉴 싼타페' 디자인 첫 공개…전·후면 H자 조명 적용",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-03T02:46:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90740"
     },
     {
-     "title": "서울중앙지법 단독·부장판사들, 7일 회의 개최…與 '조희대 탄핵 추진...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-03T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143524?sid=102"
+     "title": "현대차, ‘더 뉴 싼타페’ 디자인 최초 공개",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-03T02:40:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315651"
+    },
+    {
+     "title": "현대차, '더 뉴 싼타페' 티저 공개…'H-엣지 라이팅' 디자인 적용",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-03T02:36:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368396"
     }
    ]
   },
@@ -382,48 +350,48 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006419623?sid=102"
     },
     {
-     "title": "우체북·경찰청, 고령층에 ‘피싱 예방 편지’ 보낸다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T03:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656301"
-    },
-    {
      "title": "농어촌 고령층 40만 명에 '피싱 예방정보' 담은 편지 간다",
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-03T03:02:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350098.html"
+    },
+    {
+     "title": "우체북·경찰청, 고령층에 ‘피싱 예방 편지’ 보낸다",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T03:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656301"
     }
    ]
   },
   {
-   "keyword": "엔화 환율",
+   "keyword": "친위 쿠데타",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T01:40:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔화 160엔 돌파에…日재무상, 美베선트와 회담 추진",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419629?sid=101"
+     "title": "이 대통령 \"친위 쿠데타 저지한 국민 뜻 따라 분골쇄신\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407791?sid=100"
     },
     {
-     "title": "한일 실질환율 격차 역대 최대... 대일교역·글로벌경쟁 영향",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-03T02:42:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102555"
+     "title": "이 대통령 “친위 쿠데타 저지 국민 뜻 따라 분골쇄신”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306246?sid=100"
     },
     {
-     "title": "일본 여행 갈까…한일 실질환율 격차 '역대 최대'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547422?sid=101"
+     "title": "李대통령 \"친위쿠데타를 저지한 국민의 뜻 따라 분골쇄신할 것\"",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-03T02:58:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134510"
     }
    ]
   },
@@ -432,10 +400,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T01:45:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -460,34 +428,34 @@
    ]
   },
   {
-   "keyword": "피클 ai",
+   "keyword": "엔화 환율",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-03T01:55:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-03T02:08:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[단독]네이버, AI 에이전트 ‘피클’ 로그인 서비스 연동 제한",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361479?sid=105"
+     "title": "엔화 160엔 돌파에…日재무상, 美베선트와 회담 추진",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419629?sid=101"
     },
     {
-     "title": "AI 에이전트 전쟁…네카오가 빅테크에 맞설 무기는",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-03T02:34:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174017"
+     "title": "한일 실질환율 격차 역대 최대... 대일교역·글로벌경쟁 영향",
+     "press": "weeklytrade.co.kr",
+     "publishedAt": "2026-12-03T02:42:00.000Z",
+     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102555"
     },
     {
-     "title": "'AI 통행료'에 접속차단까지…주도권 싸움으로 번진 에이전틱 AI",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851469?sid=105"
+     "title": "일본 여행 갈까…한일 실질환율 격차 '역대 최대'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547422?sid=101"
     }
    ]
   },
@@ -563,7 +531,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-03T01:50:00.000Z",
    "exclusive": false,
@@ -594,10 +562,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T01:43:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -622,42 +590,42 @@
    ]
   },
   {
-   "keyword": "태연 서울 콘서트 매진",
+   "keyword": "한병도 원내대표 정책조정회의 참석",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T01:42:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "태연 보려면 시야제한석도 감수…팬클럽 선예매로 사흘치 표 동났다",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T02:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054963"
+     "title": "'12·3' 2년…한병도 \"국힘, 불법 계엄 사죄하라\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-03T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143519?sid=100"
     },
     {
-     "title": "태연, 솔로 데뷔 11주년 저력 입증…서울 콘서트 완판+中 QQ뮤직 ‘트리...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T01:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308237"
+     "title": "한병도 “국민의힘, 불법 계엄 국민 앞에 사죄해야”...계엄 재발 방지...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T01:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73912"
     },
     {
-     "title": "태연, 그룹·솔로 모두 '케이스포돔 매진' 기록 계속…서울 콘서트 전석...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T01:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014360875"
+     "title": "한병도 “국힘 '국민주권의 날' 불참은 민주주의 모독”",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T01:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240109"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
+  "flagged": 2028,
   "matched": 957,
   "avgLeadMin": 722,
   "recent": [
