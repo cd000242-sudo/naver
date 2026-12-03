@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T13:21:05.652Z",
+ "builtAt": "2026-12-03T13:31:10.953Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "해병대 사격장 총기 사고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T12:01:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-03T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,26 +35,64 @@
      "link": "https://n.news.naver.com/mnews/article/031/0001081093?sid=102"
     },
     {
-     "title": "사격장서 총기 안전점검하던 해병대 장교 총상…병원 후송",
-     "press": "view.asiae.co.kr",
+     "title": "해병대 사격장서 총기 사고…장교 관통상, 병원 후송",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-03T12:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851806?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/018/0006419965?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의 날 기념식",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-03T12:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T13:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441933?sid=100"
+    },
+    {
+     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T13:23:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
+    },
+    {
+     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-03T12:58:00.000Z",
+     "link": "https://vop.co.kr/A00001697893.html"
     }
    ]
   },
   {
    "keyword": "공격하는 실바",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-12-03T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘에이스’ 실바와 ‘슈퍼 조커’ 유서연…GS칼텍스, IBK 꺾고 전 구단 ...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T13:29:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/020/0003767287"
+    },
     {
      "title": "[V리그] '실바 37점 트리플크라운' GS칼텍스, 기업은행 꺾고 69개월 만에...",
      "press": "swtvnews.com",
@@ -66,45 +104,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-03T13:03:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/469/0000969442"
-    },
-    {
-     "title": "[SD 장충 라이브] 승부처마다 빛난 ‘쿠바 특급’ 실바, 시즌 첫 트리플...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T13:00:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/382/0001308373"
-    }
-   ]
-  },
-  {
-   "keyword": "국민주권의 날 기념식",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T12:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "응원봉 들고 시민들과 함께 첫 ‘국민주권의 날’ 기념한 이 대통령",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-03T12:58:00.000Z",
-     "link": "https://vop.co.kr/A00001697893.html"
-    },
-    {
-     "title": "[김종석의 리포트]계엄 2년 ‘국민주권의 날’…尹 부부, 반성 대신 옥중...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-03T12:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369589?sid=102"
-    },
-    {
-     "title": "국민의힘, ‘국민주권의 날’ 기념식 불참…의원회관 창문엔 “이재명...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689244?sid=100"
     }
    ]
   },
@@ -113,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T12:00:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T12:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,76 +140,12 @@
    ]
   },
   {
-   "keyword": "세무사 수석 영장 기각",
+   "keyword": "LG 정관장 7연승 저지",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 9,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T11:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘AI 부정행위’ 세무사 수석 합격자 구속 면해…불구속 수사",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T12:46:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030296"
-    },
-    {
-     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
-    },
-    {
-     "title": "'AI 부정행위' 세무냥이 구속영장 기각…자수 영향 미쳤나",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216845?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "박주호 안나 넷째 출산",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T11:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"넷째는 딸\" 박주호♥안나, 여섯 식구 됐다..\"많이 낳기로\" [핫피플]",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-03T13:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648915"
-    },
-    {
-     "title": "박주호 와이프 안나, 넷째 근황",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T13:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292743"
-    },
-    {
-     "title": "유방암 딛고 기적의 넷째 출산…박주호♥안나, 넷째 딸 품에 안으며 2남...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-03T13:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495657"
-    }
-   ]
-  },
-  {
-   "keyword": "LG, 정관장 7연승 저지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-03T12:11:00.000Z",
    "exclusive": false,
@@ -237,17 +172,23 @@
    ]
   },
   {
-   "keyword": "야노 시호 유토 사위 후보",
+   "keyword": "야노시호 유토 미래 사위",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-03T12:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "야노 시호, 추사랑·유토 둘만 남겨두고..\"우리 미래 사위\"[★밤TView][편...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-03T13:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491876"
+    },
     {
      "title": "[TVis] 유토, 언제 이렇게 컸어…추사랑 취향 꿰뚫고 “사랑이는 내가 잘...",
      "press": "isplus.com",
@@ -259,12 +200,6 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-03T12:48:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110210241003"
-    },
-    {
-     "title": "야노시호가 정한 '미래 사위' 정체..'15대째 의사 집안+잘생긴 외모' (편...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T12:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472149"
     }
    ]
   },
@@ -273,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T11:52:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T12:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 상무, 젠슨 황 의혹 관련 공개 청문회 출석…“숨길 것 없어”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570012?sid=104"
+    },
     {
      "title": "“숨길 것 없다”… 러트닉 美 상무장관, 젠슨 황 공개 청문회 출석 수...",
      "press": "biz.chosun.com",
@@ -291,44 +232,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-03T12:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004216844?sid=104"
-    },
-    {
-     "title": "러트닉, '젠슨 황 스캔들' 17일 공개 청문회 출석 수용",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-03T12:04:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466994"
-    }
-   ]
-  },
-  {
-   "keyword": "조상웅 6일 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T12:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'푸른길' 조상웅, 43세에 품절남 된다…미모의 예비 신부 공개",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T13:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130369"
-    },
-    {
-     "title": "'6일 결혼' 조상웅, 미모의 예비 신부와 웨딩사진 공개…\"평생 지켜주고...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-03T13:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086662"
-    },
-    {
-     "title": "뮤지컬 배우 조상웅, 6일 결혼 \"더 큰 책임감 가지고 살 것\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-03T12:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523894"
     }
    ]
   },
@@ -337,10 +240,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T11:59:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T12:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T11:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -399,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
-  "matched": 962,
-  "avgLeadMin": 748,
+  "flagged": 2006,
+  "matched": 961,
+  "avgLeadMin": 749,
   "recent": [
    {
     "keyword": "대한항공 KB손해보험 승리",
