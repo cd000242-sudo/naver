@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T09:39:42.701Z",
+ "builtAt": "2026-12-03T09:49:46.548Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "하나증권 각자대표 정영균 박재현",
+   "keyword": "하나증권 정영균 박재현 각자대표",
    "sources": [
     "nate"
    ],
-   "articles90": 92,
-   "recent20": 9,
-   "press": 88,
-   "firstArticleAt": "2026-12-03T08:10:00.000Z",
+   "articles90": 76,
+   "recent20": 5,
+   "press": 73,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,42 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/243/0000106686?sid=101"
     },
     {
-     "title": "강성묵 떠나는 하나증권, 각자대표 체제로 전환…IB 정영균·WM 한투 출...",
-     "press": "getnews.co.kr",
+     "title": "하나금융그룹, 하나증권-하나캐피탈 CEO 후보 추천 단행",
+     "press": "100ssd.co.kr",
      "publishedAt": "2026-12-03T09:36:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889499"
-    }
-   ]
-  },
-  {
-   "keyword": "차기 신한은행장에 김정남",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 71,
-   "recent20": 4,
-   "press": 67,
-   "firstArticleAt": "2026-12-03T08:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정남 신한은행장 '패스트 트랙' 발탁 배경은 '기업금융'",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722767"
-    },
-    {
-     "title": "[기업] 김정남 사장, 차기 신한은행장 내정",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T09:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441880?sid=101"
-    },
-    {
-     "title": "신한금융, 차기 은행장에 김정남 신한펀드파트너스 대표 내정",
-     "press": "insnews.co.kr",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94227"
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215051"
     }
    ]
   },
@@ -81,45 +49,82 @@
     "nate"
    ],
    "articles90": 88,
-   "recent20": 13,
-   "press": 59,
-   "firstArticleAt": "2026-12-03T08:22:00.000Z",
+   "recent20": 8,
+   "press": 57,
+   "firstArticleAt": "2026-12-03T08:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "양구군, '2027 농어촌 기본소득 시범사업' 최종 선정",
+     "title": "전북 '고창ㆍ임실, 농어촌 기본소득' 선정",
      "press": "breaknews.com",
-     "publishedAt": "2026-12-03T09:38:00.000Z",
-     "link": "http://www.breaknews.com/1256493"
+     "publishedAt": "2026-12-03T09:44:00.000Z",
+     "link": "http://www.breaknews.com/1256583"
     },
     {
-     "title": "강원 고성·양구군, 2027년 농어촌기본소득 시범사업 신규 대상지로 최...",
-     "press": "gw.newdaily.co.kr",
-     "publishedAt": "2026-12-03T09:36:00.000Z",
-     "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/03/2026120350397.html"
+     "title": "단양군, '농어촌 기본소득 시범사업' 최종 낙점… 2027년 1인당 월 17만 ...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-03T09:44:00.000Z",
+     "link": "http://www.breaknews.com/1256614"
     },
     {
-     "title": "농어촌 기본소득 확산…전남광주 12개군 월 15만원 지급",
-     "press": "4th.kr",
+     "title": "보은군, 농어촌 기본소득이 이끈 지역경제 선순환… 찾아가는 행복마트...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-03T09:44:00.000Z",
+     "link": "http://www.breaknews.com/1256586"
+    }
+   ]
+  },
+  {
+   "keyword": "차기 신한은행장에 김정남",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 55,
+   "recent20": 3,
+   "press": 52,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한금융, 차기 신한은행장 후보에 김정남...정상혁 행장은 신한투자증권...",
+     "press": "womentimes.co.kr",
+     "publishedAt": "2026-12-03T09:44:00.000Z",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108512"
+    },
+    {
+     "title": "차기 신한은행장에 김정남…4대 은행 중 3곳 수장 바뀐다",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547556?sid=101"
+    },
+    {
+     "title": "김정남 신한은행장 '패스트 트랙' 발탁 배경은 '기업금융'",
+     "press": "newsfreezone.co.kr",
      "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123380"
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722767"
     }
    ]
   },
   {
    "keyword": "대한항공 송보영 승진",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 1,
-   "press": 41,
-   "firstArticleAt": "2026-12-03T08:10:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 33,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "통합 대한항공 첫 사장에 송보영 아시아나 대표",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-03T09:42:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065605643082532"
+    },
     {
      "title": "대한항공, 통합 출범 맞춰 임원 25명 승진…조직 재정비",
      "press": "sportsseoul.com",
@@ -131,44 +136,70 @@
      "press": "bloter.net",
      "publishedAt": "2026-12-03T09:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/293/0000094264?sid=101"
-    },
-    {
-     "title": "'통합 대한항공' 첫 사장에 송보영",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614072?sid=101"
     }
    ]
   },
   {
-   "keyword": "김형년 부회장 사의",
+   "keyword": "HD한국조선해양 3척 수주",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 38,
+   "articles90": 26,
    "recent20": 2,
-   "press": 38,
-   "firstArticleAt": "2026-12-03T08:12:00.000Z",
+   "press": 26,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김형년 두나무 부회장 사의…“불합리한 규제와 싸울 것”",
-     "press": "etnews.com",
+     "title": "中 추격에도 수주 행진···HD한국조선해양, LNG선 3척 수주로 한 달 새...",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288616"
+    },
+    {
+     "title": "HD현대, '가스운반선 수주 랠리'…한 달 새 11척·2.2조 잭팟",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605854741586"
+    },
+    {
+     "title": "HD한국조선해양, LNG운반선 9892억 수주…한 달 새 2.2조",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-03T09:26:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368446"
+    }
+   ]
+  },
+  {
+   "keyword": "김형년 두나무 부회장 사임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "직함 벗는 두나무 창업자…김형년, 규제와의 싸움 예고",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-03T09:38:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261203180617823038169980b3_1"
+    },
+    {
+     "title": "김형년 두나무 부회장 사임…“과도한 규제로 네이버와 결합 어렵다”",
+     "press": "newstopkorea.com",
      "publishedAt": "2026-12-03T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493103?sid=101"
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49509"
     },
     {
      "title": "두나무 김형년 부회장 사임…\"더 완주 못 해\"",
      "press": "news.bizwatch.co.kr",
      "publishedAt": "2026-12-03T09:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/648/0000053248?sid=101"
-    },
-    {
-     "title": "\"빅딜 완주 못해\" 두나무 김형년 부회장 사의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614110?sid=101"
     }
    ]
   },
@@ -177,10 +208,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T08:12:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,78 +236,14 @@
    ]
   },
   {
-   "keyword": "윤석열 옥중 기도문",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T08:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "尹·김건희, '계엄 2년' 나란히 옥중기도문…\"나라 존망 위기\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932709?sid=102"
-    },
-    {
-     "title": "尹, 옥중 기도문 공개 … \"대적 세력 다스려달라\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T09:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350401.html"
-    },
-    {
-     "title": "尹 \"대적하는 세력 다스려 달라\" 옥중 기도문",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614134?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "HD한국조선해양, LNG선 3척 계약",
+   "keyword": "방탄, 투어 매출 1조.",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T08:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "HD현대, LNG선 3척 수주…친환경 경쟁력 입증",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-03T09:16:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304887"
-    },
-    {
-     "title": "HD한국조선해양, 가스선 3척 수주",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614069?sid=101"
-    },
-    {
-     "title": "中 LNG선 추격 속 HD현대 가스선 승부수…한 달 새 2.2조 수주",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-03T09:06:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123366"
-    }
-   ]
-  },
-  {
-   "keyword": "방탄소년단 1조 투어 매출",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T08:11:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,14 +268,78 @@
    ]
   },
   {
+   "keyword": "태권도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T08:24:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"회사 앞까지 데리러 오시나요?\"…SNS 달군 '태권도장' 왜?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655132?sid=102"
+    },
+    {
+     "title": "올림픽에선 한국이 키운 태권도, 유네스코엔 北이 먼저 올렸다",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-03T09:32:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/450/0000155797"
+    },
+    {
+     "title": "[전민우의 마음도장] 끝없는 태권도 대회, 학생 선수의 ‘교실’은 어디...",
+     "press": "mookas.com",
+     "publishedAt": "2026-12-03T08:52:00.000Z",
+     "link": "https://www.mookas.com/news/20249"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 연석회의 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T08:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "더불어민주당 전국지역위원장-국회의원 연석회의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362671?sid=100"
+    },
+    {
+     "title": "민주당 지역위원장ㆍ국회의원 연석회의, '그날처럼'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479796?sid=100"
+    },
+    {
+     "title": "전국지역위원장-국회의원 연석회의 참석한 김민석 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362668?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "청주 환경미화원 사망 대책위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T08:14:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -329,70 +360,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T08:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014362602?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "태권도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T08:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "올림픽에선 한국이 키운 태권도, 유네스코엔 北이 먼저 올렸다",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-03T09:32:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/450/0000155797"
-    },
-    {
-     "title": "[전민우의 마음도장] 끝없는 태권도 대회, 학생 선수의 ‘교실’은 어디...",
-     "press": "mookas.com",
-     "publishedAt": "2026-12-03T08:52:00.000Z",
-     "link": "https://www.mookas.com/news/20249"
-    },
-    {
-     "title": "조정현, 대한생활체육태권도협회 명예회장 추대…나눔으로 일군 '인생 ...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558263?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "국민주권의 날 기념전시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T08:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[Today is] 12월 3일 국민주권의 날···비상계엄 2년, 다시 새기는 헌법...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-03T09:32:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409686"
-    },
-    {
-     "title": "국회, 오늘 '12·3 국민주권의 날' 기념행사",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T09:06:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545880"
-    },
-    {
-     "title": "'국민주권의 날' 첫 기념식…국민의힘 불참",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932696?sid=100"
     }
    ]
   },
@@ -431,8 +398,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1990,
-  "matched": 952,
+  "flagged": 1992,
+  "matched": 951,
   "avgLeadMin": 735,
   "recent": [
    {
