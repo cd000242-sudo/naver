@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T00:06:16.755Z",
+ "builtAt": "2026-12-03T00:16:19.796Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 13,
-   "press": 44,
-   "firstArticleAt": "2026-12-02T22:40:00.000Z",
+   "articles90": 73,
+   "recent20": 16,
+   "press": 48,
+   "firstArticleAt": "2026-12-02T22:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "농식품부 예산 역대 최대 22.9조…농지 매입 1.2조 증액",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-03T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062537?sid=102"
+     "title": "고창군, 2027년 국가예산 4768억 확보…역대 최대",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-03T00:14:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722585"
     },
     {
-     "title": "농지매입 1.2조 늘리고 농업발전기금 신설…농식품부 예산 22.9조 확정",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324076?sid=101"
+     "title": "충남도, 내년 국비 13조5천억원 확보…올해보다 10.1%↑",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016477806?sid=100"
     },
     {
-     "title": "농지 매입 두 배로 늘린다…농식품부 내년 예산 22조8536억원 '역대 최대...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-03T00:02:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568406"
+     "title": "대전시 내년 국비 5조 5300억원 확보… 역대 최대",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T00:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454282"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성SDI ESS 첫 출하",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 30,
+   "recent20": 7,
+   "press": 29,
+   "firstArticleAt": "2026-12-02T23:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성SDI, 美서 LFP ESS 솔루션 첫 출하…북미 시장 공략 속도",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T00:14:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030018"
+    },
+    {
+     "title": "삼성SDI, 美서 LFP ESS 솔루션 첫 출하 … 북미 공략 속도",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T00:08:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350028.html"
+    },
+    {
+     "title": "[특징주] 삼성SDI, 美 ESS 배터리 첫 출하에 3%대 강세",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T00:06:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203090356374"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 43,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-02T22:39:00.000Z",
+   "articles90": 42,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-02T22:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北 \"김정은, 베이징 떠난 뒤 텐진 도시계획전람관 등 방문\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539686?sid=100"
+     "title": "김정은, 시진핑이 찾았던 中 톈진 인형 가게까지 방문… “중국 활용한...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-03T00:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013201?sid=104"
     },
     {
-     "title": "김정은, 中톈진서 도시개발·전통문화 시찰…귀국길 오른 듯",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-02T23:58:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090747"
+     "title": "김정은 톈진 방문에 쏠린 시선…북중 경제협력 확대 전망, 미국의 반응...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-03T00:08:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632849"
     },
     {
-     "title": "北김정은, 방중 마지막 날 톈진 시찰…도시건설 경험 살피고 귀국길",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-02T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851249?sid=100"
+     "title": "북중 밀착 과시한 김정은…트럼프 셈법 복잡해져",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-03T00:08:00.000Z",
+     "link": "https://www.naeil.com/news/read/610964?ref=naver"
     }
    ]
   },
@@ -80,12 +112,18 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-02T22:46:00.000Z",
+   "firstArticleAt": "2026-12-02T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395349?sid=101"
+    },
     {
      "title": "뉴욕증시, AI주 약세 속 혼조세…다우 7거래일 연속 상승",
      "press": "biz.sbs.co.kr",
@@ -97,12 +135,39 @@
      "press": "segyebiz.com",
      "publishedAt": "2026-12-02T23:40:00.000Z",
      "link": "http://www.segyebiz.com/newsView/20261203503335?OutUrl=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-02T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 또 사고쳤다...반도체 ‘충격’",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-03T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114086?sid=101"
     },
     {
-     "title": "호르무즈 해협 유조선 잇단 피격에 원유 수송 차질 우려...국제유가 이틀...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-02T23:38:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568385"
+     "title": "GTC 깜짝 등장한 젠슨 황…무대선 환호 의회선 질타",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523705?sid=104"
+    },
+    {
+     "title": "의회선 안보 의혹 '모르쇠' 젠슨 황, 엔비디아 행사 깜짝 등장해 \"국가 ...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-02T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969233?sid=104"
     }
    ]
   },
@@ -111,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-02T22:42:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-02T22:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,49 +190,48 @@
      "link": "https://www.etoday.co.kr/news/view/2656135"
     },
     {
-     "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-02T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
-    },
-    {
      "title": "중국 AI 기업들, 규제 우회로 찾았나…\"엔비디아 PC용 칩으로 훈련\"",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-02T23:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001980958?sid=104"
+    },
+    {
+     "title": "中, 일반 PC용 GPU로 AI 훈련...美 제재 우회 '꼼수'",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-02T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613531?sid=101"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "keyword": "박민영 김현이 추모",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T22:43:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-02T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 엔비디아 행사 깜짝 등장… '국가안보 외면' 질타 속 안보 강조",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-02T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969233?sid=104"
+     "title": "박민영, 마지막 '작별 인사' 전했다…하늘로 떠난 故 김현이에 \"다시 만...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-03T00:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410442"
     },
     {
-     "title": "황 CEO, 12시간 의회 조사 다음날 엔비디아 행사 깜짝 등장",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-02T23:46:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403011"
+     "title": "박민영, 액션배우 김현이 추모 \"예쁜 현이, 다시 만나자\"",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-03T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762677"
     },
     {
-     "title": "젠슨 황, 엔비디아 행사 깜짝 등장... 패널 세션서 20분 발언",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-02T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002447994?sid=105"
+     "title": "박민영, 故 액션배우 김현이 추모 \"마지막 촬영…다시 만나자\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T00:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014360412"
     }
    ]
   },
@@ -177,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-02T23:22:00.000Z",
    "exclusive": false,
@@ -204,75 +268,43 @@
    ]
   },
   {
-   "keyword": "박민영 김현이 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-02T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박민영, 액션배우 故김현이 추모…\"다시 만나자\" 먹먹한 인사",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-02T23:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642087"
-    },
-    {
-     "title": "“다시 만나자”…박민영, 교통사고 사망 액션배우 故 김현이 추모",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-02T23:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005772596"
-    },
-    {
-     "title": "박민영, 세상 떠난 액션 배우 故김현이와의 추억 회상 \"마지막 촬영..다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-02T23:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491724"
-    }
-   ]
-  },
-  {
    "keyword": "보조금",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-02T22:54:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-02T23:40:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "[Biz&Law] 포스코, 전력 보조금 산정 놓고 美 상계관세 불복",
+     "press": "the-biz.co.kr",
+     "publishedAt": "2026-12-03T00:12:00.000Z",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732610"
+    },
+    {
+     "title": "R]\"보조금 예산 바닥\"‥보육교사 급여 미지급 사태",
+     "press": "andongmbc.co.kr",
+     "publishedAt": "2026-12-03T00:10:00.000Z",
+     "link": "http://andongmbc.co.kr/adboard/NewsView86067"
+    },
     {
      "title": "[오늘 일본은] 日 기름값 다시 오르나…일본 정부, 이달 휘발유 보조금...",
      "press": "pointe.co.kr",
      "publishedAt": "2026-12-03T00:00:00.000Z",
      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88799"
-    },
-    {
-     "title": "보조금 끊기자 전기차 판매 반토막…BYD·테슬라는 '자체 보조금'으로 빈...",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-02T23:40:00.000Z",
-     "link": "https://theopiniontimes.news/%eb%b3%b4%ec%a1%b0%ea%b8%88-%eb%81%8a%ea%b8%b0%ec%9e%90-%ec%a0%84%ea%b8%b0%ec%b0%a8-%ed%8c%90%eb%a7%a4-%eb%b0%98%ed%86%a0%eb%a7%89byd%c2%b7%ed%85%8c%ec%8a%ac%eb%9d%bc%eb%8a%94-%ec%9e%90/"
-    },
-    {
-     "title": "\"전기차 샀는데 번호판이 없대요\"…보조금까지 날릴라, 무슨 일?",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-02T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001980946?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2005,
-  "matched": 969,
-  "avgLeadMin": 744,
+  "flagged": 2004,
+  "matched": 968,
+  "avgLeadMin": 742,
   "recent": [
    {
     "keyword": "KT, 소상공인 AI 마케팅 출시",
