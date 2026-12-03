@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:32:18.811Z",
+ "builtAt": "2026-12-03T16:42:22.947Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "농어촌 기본소득 선정",
+   "keyword": "사우디 시리아 장교 사망",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T15:08:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T15:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문정우 금산군수 공약 결실…군민 모두 월 15만원 '기본소득 시대' 연다",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-03T16:12:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149845"
+     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T16:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570087?sid=104"
     },
     {
-     "title": "농어촌 기본소득 지역 확대…조건-지급액?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T16:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292799"
+     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
     },
     {
-     "title": "담양·양구·영동… ‘농어촌 기본소득’ 19곳 추가",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013355?sid=101"
+     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T15:12:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T15:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,34 +76,34 @@
    ]
   },
   {
-   "keyword": "사우디 시리아 장교 사망",
+   "keyword": "양자내성암호",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
    "firstArticleAt": "2026-12-03T15:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
+     "title": "앤트로픽·오픈AI 등 8개 사, 양자내성암호 전환 촉구…정부는 즉각적 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-03T15:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180251"
+    },
+    {
+     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T16:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570087?sid=104"
+     "publishedAt": "2026-12-03T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570065?sid=104"
     },
     {
-     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
-    },
-    {
-     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
+     "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 가속 권고",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T15:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849712"
     }
    ]
   }
