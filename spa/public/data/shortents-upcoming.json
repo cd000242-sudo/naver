@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T17:42:45.820Z",
+ "builtAt": "2026-12-03T17:52:48.915Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-03T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황 \"앨리스 황과 불륜, 2024년 말부터 올해 초까지\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T17:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932801?sid=104"
+    },
     {
      "title": "젠슨황, 엔비디아 칩 中밀반입 첫 공개 인정…스파이 연루설은 부인",
      "press": "mt.co.kr",
@@ -34,12 +40,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-03T17:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932800?sid=104"
-    },
-    {
-     "title": "트럼프, 젠슨황 청문회 중 SNS 엄호 “엔비디아 성장 집중하게 해야”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T17:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306681?sid=104"
     }
    ]
   },
