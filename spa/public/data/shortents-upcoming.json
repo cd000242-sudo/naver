@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T22:54:37.887Z",
+ "builtAt": "2026-12-03T23:04:41.581Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,172 +8,75 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "뉴욕증시 혼조",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 50,
-   "recent20": 8,
-   "press": 45,
-   "firstArticleAt": "2026-12-03T21:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 젠슨 황 청문회 여파 속 혼조 마감",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539964?sid=101"
-    },
-    {
-     "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932844?sid=101"
-    },
-    {
-     "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395444?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 상원 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 55,
-   "recent20": 20,
-   "press": 40,
-   "firstArticleAt": "2026-12-03T22:04:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "트럼프, 젠슨 황 지지 입장에서 한 발 빼는 모습",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363054?sid=104"
-    },
-    {
-     "title": "“성관계는 올해 초까지”…젠슨 황, 청문회서 밝힌 불륜의 전말",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T22:52:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180280"
-    },
-    {
-     "title": "젠슨 황 \"트럼프와 엔비디아 주식투자 논의한 적 없어\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T22:52:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656743"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 방중 귀국",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-03T21:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 방중 마치고 오늘 귀국…\"中 발전성과 체감\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T22:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932843?sid=100"
-    },
-    {
-     "title": "김정은, 방중 마치고 오늘 귀국…\"中 발전 체감\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932841?sid=100"
-    },
-    {
-     "title": "김정은, 방중 마치고 오늘 새벽 귀국...\"중국 발전성과 체감\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442029?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "나솔",
+   "keyword": "보안 취약점",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T22:26:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'나솔사계' 14기 광수, 백합→작약→다시 백합…갈팡질팡 선택에 혼란[...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-03T22:52:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796338224532031010"
+     "title": "[탐방] 삼성 사내벤처서 보안 전문기업으로…유넷시스템즈의 기술 확장",
+     "press": "economytalk.kr",
+     "publishedAt": "2026-12-03T22:58:00.000Z",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425697"
     },
     {
-     "title": "‘나솔사계’ 14기 광수, 백합에 “서로 찍자” 해놓고 작약 선택... 또...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-03T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545125"
+     "title": "AI發 암호체계 위협…보안주 뛰고 가상화폐주 추락 [투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T22:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732400?sid=101"
     },
     {
-     "title": "14기 광수, 백합에 약속하고 작약 선택…또 마음 바꿨다 (나솔사계)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T22:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308390"
+     "title": "비트코인, 2년 만에 5만 달러선 붕괴…AI·양자 보안 경고에 '공포 매도...",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-03T22:46:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68927"
     }
    ]
   },
   {
-   "keyword": "2026년 12월 4일 운세",
+   "keyword": "다우 존스 산업평균지수",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:30:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T21:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 운세] 2026년 12월 4일 금요일 띠별 운세… 소띠 '대길', 말띠 '...",
-     "press": "newsclaim.co.kr",
+     "title": "AI 보안 위협에 뉴욕증시 혼조…다우 0.2%↓",
+     "press": "smedaily.co.kr",
      "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085479"
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367049"
     },
     {
-     "title": "[오늘의 운세] 4일 금요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-03T21:36:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196256"
+     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-03T22:32:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59682"
     },
     {
-     "title": "[오늘의 띠별 운세] 2026년 12월 4일 금요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-03T21:32:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771597"
+     "title": "[뉴욕증시] 비트코인 급락 충격 속 나스닥 반등…다우 7거래일 랠리 멈...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-03T22:16:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304922"
     }
    ]
   },
   {
-   "keyword": "조세호, DC 요구 진심 사과",
+   "keyword": "조세호, 연예인 할인 요구 사과",
    "sources": [
     "signal.bz"
    ],
@@ -203,105 +106,73 @@
      "link": "https://m.entertain.naver.com/article/396/0000762761"
     }
    ]
-  },
-  {
-   "keyword": "강원 2-0 프놈펜 16강 진출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원, 캄보디아 꺾고 ACL2 '16강' 진출 … 조 1위",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450013.html"
-    },
-    {
-     "title": "로테이션 논란? 결과로 증명한 정경호 감독 뚝심…기어이 ACL2 16강 1위로...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T22:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001285432"
-    },
-    {
-     "title": "강원FC, ACL2 H조 최하위서 1위로 뒤집었다…프놈펜 2-0 꺾고 16강 진출",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T22:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180273"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
-  "matched": 955,
-  "avgLeadMin": 741,
+  "flagged": 2005,
+  "matched": 964,
+  "avgLeadMin": 735,
   "recent": [
    {
-    "keyword": "SK그룹 임원 인사",
-    "hitKeyword": "최윤정 SK그룹 경영 합류",
-    "hitAt": "2026-12-04T07:30:00+09:00",
+    "keyword": "SK하이닉스 전담 조직 신설",
+    "hitKeyword": "SK하이닉스 전망",
+    "hitAt": "2026-12-04T08:00:00+09:00",
     "leadMin": 1042
    },
    {
-    "keyword": "SK그룹 조직 개편",
-    "hitKeyword": "최윤정 SK그룹 경영 합류",
-    "hitAt": "2026-12-04T07:30:00+09:00",
-    "leadMin": 1032
+    "keyword": "러트닉 엔비디아 공개 청문회",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 619
    },
    {
-    "keyword": "SK그룹 신규 임원 선임",
-    "hitKeyword": "최윤정 SK그룹 경영 합류",
-    "hitAt": "2026-12-04T07:30:00+09:00",
-    "leadMin": 1022
+    "keyword": "김정은 톈진 방문 시찰",
+    "hitKeyword": "김정은 방중 후 귀국",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 529
    },
    {
-    "keyword": "젠슨 황 앨리스 황 불륜",
-    "hitKeyword": "젠슨 황 불륜 진술",
-    "hitAt": "2026-12-04T07:30:00+09:00",
-    "leadMin": 6
+    "keyword": "실바 트리플크라운 GS칼텍스 6연승",
+    "hitKeyword": "GS칼텍스 6연승",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 478
    },
    {
-    "keyword": "삼성",
-    "hitKeyword": "구자욱 삼성 작별",
-    "hitAt": "2026-12-04T07:00:00+09:00",
-    "leadMin": 1163
+    "keyword": "청문회 출석하는 젠슨 황",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 458
    },
    {
-    "keyword": "젠슨황 청문회",
-    "hitKeyword": "젠슨황 불륜 인정",
-    "hitAt": "2026-12-04T07:00:00+09:00",
-    "leadMin": 348
+    "keyword": "젠슨 황 상원 청문회",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 438
    },
    {
-    "keyword": "게임",
-    "hitKeyword": "아시안게임 병역특례 폐지 검토",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 4079
+    "keyword": "젠슨 황 청문회 출석",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 297
    },
    {
-    "keyword": "주가",
-    "hitKeyword": "삼전닉스 주가 상승",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 1072
+    "keyword": "젠슨 황 청문회 시작",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 257
    },
    {
-    "keyword": "19년 만에 최저 환율",
-    "hitKeyword": "비트코인 2년 만에 최저",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 901
+    "keyword": "젠슨 공개 청문회",
+    "hitKeyword": "젠슨황 청문회 증언",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 217
    },
    {
-    "keyword": "병역",
-    "hitKeyword": "아시안게임 병역특례 폐지 검토",
-    "hitAt": "2026-12-04T06:30:00+09:00",
-    "leadMin": 489
+    "keyword": "김정은 방중 귀국",
+    "hitKeyword": "김정은 방중 후 귀국",
+    "hitAt": "2026-12-04T08:00:00+09:00",
+    "leadMin": 76
    }
   ]
  }
