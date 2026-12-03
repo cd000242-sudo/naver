@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T11:10:16.935Z",
+ "builtAt": "2026-12-03T11:20:19.606Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T09:44:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T09:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,49 +43,23 @@
    ]
   },
   {
-   "keyword": "한준호 원광보건대 누락 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T09:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T11:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209299?sid=100"
-    },
-    {
-     "title": "‘연세대 졸업’만 기재한 한준호, 원광보건대 졸업증명서 누락 사과",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180293?sid=100"
-    },
-    {
-     "title": "한준호, 인사청문요청안에 '원광보건대 졸업' 학력 누락…뒤늦게 사과",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-03T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143581?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "국민주권 기념식 참석한 이재명",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 15,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-12-03T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "12·3 국민주권의 날 기념식 \"철저히 단죄\"…국힘은 불참",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T11:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851797?sid=100"
+    },
     {
      "title": "李 대통령, 첫 '국민주권의 날' 기념식…\"헌정 수호 국민께 감사\"",
      "press": "goodnews1.com",
@@ -97,12 +71,70 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T10:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014362761?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 원광보건대 누락 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T09:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"연대 편입 전 원광보건대 졸업 사실 누락 사과…최종 학력만 제...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-03T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001043944?sid=100"
     },
     {
-     "title": "'국민주권의날' 기념식 참석한 이 대통령…'국민통합' 강조",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194486?sid=100"
+     "title": "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209299?sid=100"
+    },
+    {
+     "title": "‘연세대 졸업’만 기재한 한준호, 원광보건대 졸업증명서 누락 사과",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180293?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전요섭 사무처장 임명",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T10:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "금융위 신임 사무처장에 전요섭 금융정책국장 임명",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-03T10:58:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733906"
+    },
+    {
+     "title": "금융위, 신임 사무처장에 전요섭 금융정책국장 임명",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705852?sid=101"
+    },
+    {
+     "title": "금융위 사무처장에 전요섭 금정국장 임명",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614168?sid=101"
     }
    ]
   },
@@ -111,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T09:41:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T09:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209300?sid=101"
+    },
     {
      "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
      "press": "mt.co.kr",
@@ -129,12 +167,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-03T10:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002441900?sid=100"
-    },
-    {
-     "title": "국가안보실, 한미 현안 범부처 대응…NSC 상임위 개최",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-03T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493123?sid=101"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T09:50:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,43 +233,11 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014362719?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "SK바이오팜 신약 오파칼림",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T09:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK바이오팜, 최윤정에 AX 실행 일임…RPT 독립 성장축 육성",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-03T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094266?sid=101"
-    },
-    {
-     "title": "SK바이오팜 오파칼림 라이선스 거래 종결…독점권 확보",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558287?sid=101"
-    },
-    {
-     "title": "SK바이오팜, 뇌전증 신약 후보물질 '오파칼림' 독점권 확보…계약 최종...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-03T09:44:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207232"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1994,
+  "flagged": 1995,
   "matched": 947,
   "avgLeadMin": 728,
   "recent": [
