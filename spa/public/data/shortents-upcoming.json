@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T08:49:24.161Z",
+ "builtAt": "2026-12-03T08:59:27.378Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 91,
-   "recent20": 21,
-   "press": 54,
-   "firstArticleAt": "2026-12-03T07:21:00.000Z",
+   "articles90": 93,
+   "recent20": 23,
+   "press": 52,
+   "firstArticleAt": "2026-12-03T07:31:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "농어촌 기본소득 전국 36개 군으로 확대…내년부터 주민 월 15만원 지원",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T08:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849605"
+     "title": "담양·고흥·영광 등 19개 군, 농어촌 기본소득 시범사업 추가 선정",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851762?sid=101"
     },
     {
-     "title": "강진군 '농어촌기본소득 사업' 선정…'강진형 기본사회' 시동",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-03T08:46:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890212"
+     "title": "전남광주, 농어촌 기본소득 3차 공모 8개 군 선정…전국 최다",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=732213"
     },
     {
-     "title": "단양군, 내년 기본소득 557억 원 투입…전용 지역화폐 지급",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-03T08:44:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771715"
+     "title": "서천군, 농어촌 기본소득 시범사업 선정…내년 1인당 월 16만원",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261203518713?OutUrl=naver"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
+   "articles90": 33,
    "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-03T07:22:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-03T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당권파는 '대여투쟁', 비당권파 '사과' 표명… 계엄 2년, 갈라진 국민의...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969416?sid=100"
+     "title": "12·3 계엄 2년…국민의힘 추가 사과에 이견, 한동훈은 재차 사과",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-03T08:58:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093051"
     },
     {
-     "title": "12·3 계엄 2년…사법 공방·진영 균열 속 깊어지는 민생 한숨",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-03T08:46:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=589986"
+     "title": "윤석열 \"대적 세력 다스려 달라\"···한동훈 \"계엄 사과, 국민이 그만 ...",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94022"
     },
     {
-     "title": "한동훈·윤상현 릴레이 사과에도…장동혁, 귀 닫은 채 '내란 옹호'",
+     "title": "\"국힘, 불법계엄 사죄해야\"...\"민주, 내란몰이에 온힘\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441863?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 국빈 방중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 44,
+   "recent20": 10,
+   "press": 28,
+   "firstArticleAt": "2026-12-03T07:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국빈방문 김정은, 왜 中텐진 우유회사 찾아 갔나?",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547544?sid=104"
+    },
+    {
+     "title": "북중·북러 밀착 과시한 김정은… 北美대화 협상력 키웠다",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-03T08:58:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001655"
+    },
+    {
+     "title": "미, 김정은 놓고 냉·온탕…이면에 '트럼프' 주도권 싸움",
      "press": "newstomato.com",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322975&inflow=N"
+     "publishedAt": "2026-12-03T08:56:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322926&inflow=N"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-03T07:20:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T07:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,46 +139,14 @@
    ]
   },
   {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-03T07:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“북·중 관계 제1과업”이라던 김정은, 러시아에도 대표단 파견…‘줄...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486867?sid=100"
-    },
-    {
-     "title": "김정은, 톈진서 요구르트 맛 본 까닭은…“톈진 경험, 北 관광지 개발에...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013307?sid=100"
-    },
-    {
-     "title": "[김정은 방중] 北-中 관영매체 보도 미묘한 시각차…‘자국 우선’",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T08:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362604?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "항소",
    "sources": [
     "google"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T07:27:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,12 +176,18 @@
     "google"
    ],
    "articles90": 13,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T07:26:00.000Z",
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T07:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[전민우의 마음도장] 끝없는 태권도 대회, 학생 선수의 ‘교실’은 어디...",
+     "press": "mookas.com",
+     "publishedAt": "2026-12-03T08:52:00.000Z",
+     "link": "https://www.mookas.com/news/20249"
+    },
     {
      "title": "조정현, 대한생활체육태권도협회 명예회장 추대…나눔으로 일군 '인생 ...",
      "press": "news.tf.co.kr",
@@ -193,12 +199,38 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-03T08:38:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888028"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현 사극 신의 구슬 도전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'첫 사극 주연' 안보현 \"피·땀·눈물에 뼈까지 갈아 넣어\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479770?sid=103"
     },
     {
-     "title": "북한 태권도, 유네스코 인류무형문화유산 단독 등재",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T08:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110070?sid=102"
+     "title": "\"피·땀·눈물 갈아 넣었다\"…'신의 구슬', 고려시대 배경 대서사 예고",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-03T08:30:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467362"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 복서 출신 장군의 묵직한 안방 출정 [IZE 포커스]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-03T08:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021487"
     }
    ]
   },
@@ -207,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 7,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T07:20:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,34 +267,35 @@
    ]
   },
   {
-   "keyword": "안보현 사극 신의 구슬 도전",
+   "keyword": "발언하는 이혁 주일대사",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T07:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T07:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"피·땀·눈물 갈아 넣었다\"…'신의 구슬', 고려시대 배경 대서사 예고",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-03T08:30:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467362"
+     "title": "이혁 주일대사 \"한일관계, 수교 이래 가장 좋아\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419899?sid=100"
     },
     {
-     "title": "'신의 구슬' 안보현, 복서 출신 장군의 묵직한 안방 출정 [IZE 포커스]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-03T08:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021487"
+     "title": "이혁 주일대사 \"한일관계, 수교 이래 최상…과거사 해결 노력\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-03T08:36:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177462?division=NAVER"
     },
     {
-     "title": "사극 첫 주연 맡은 안보현 \"'신의 구슬'에 피·땀·눈물·뼈 갈아 넣었어...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014362518"
+     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T08:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203155443409"
     }
    ]
   },
@@ -272,10 +305,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T07:29:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -304,10 +337,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T07:26:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-03T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,76 +365,43 @@
    ]
   },
   {
-   "keyword": "발언하는 이혁 주일대사",
+   "keyword": "내년 국비 확보 시도",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T07:39:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이혁 주일대사 \"한일관계, 수교 이래 최상…과거사 해결 노력\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-03T08:36:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177462?division=NAVER"
+     "title": "허태정 \"반도체 거점 연구소 첫 국비, 정부·국회 직접 설득\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538266?sid=102"
     },
     {
-     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T08:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203155443409"
+     "title": "슈퍼 예산에도 … 지자체 국비 잔치 희비",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773103?sid=102"
     },
     {
-     "title": "이혁 주일대사 \"튼튼한 한일 관계, 다른 강국과의 관계에 '레버리지'\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407878?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "내년 국비 확보 10조 돌파",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T07:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충북도, 내년 정부예산에 숙원 사업 대거 반영",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2454825"
-    },
-    {
-     "title": "충북도 내년 정부예산 10조3천112억 확보…중부고속도로 확장 등 현안 대...",
-     "press": "inews365.com",
-     "publishedAt": "2026-12-03T07:52:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=946501"
-    },
-    {
-     "title": "전북도, 2027년 국가예산 11조988억원 확보…사상 첫 11조원 돌파",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-03T07:44:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120316291065293dfcd109a8_7"
+     "title": "충청권 사상 첫 국비 30조 시대… ‘연 5조’ 대전·충남 통합 논의 다시...",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-03T07:48:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261203010001306"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
-  "matched": 955,
-  "avgLeadMin": 737,
+  "flagged": 1997,
+  "matched": 953,
+  "avgLeadMin": 738,
   "recent": [
    {
     "keyword": "천천히 강렬하게",
