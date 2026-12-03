@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:40:47.827Z",
+ "builtAt": "2026-12-03T12:50:51.751Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "이 대통령 내란 가담자 단죄",
@@ -16,29 +16,93 @@
     "daum"
    ],
    "articles90": 33,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-03T11:11:00.000Z",
+   "recent20": 6,
+   "press": 28,
+   "firstArticleAt": "2026-12-03T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'단식 3일째' 이기인, 대통령에 \"曺 탄핵 반대해달라\" ‥ 李 \"이런데서 ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T12:36:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
+     "title": "이 대통령 \"내란 완전 종식…개헌 등 제도적 장치 마련\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932756?sid=100"
     },
     {
-     "title": "530일 넘게 특검·내란 수사중인데…李 \"내란 가담자 철저한 단죄\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655157?sid=100"
+     "title": "\"대법원장 탄핵 반대\" 이기인에…李대통령 \"그런 얘기 하는 거 아냐\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361777?sid=100"
     },
     {
-     "title": "李대통령 \"내란 가담자 철저 단죄… 완전 종식 이룰것\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614179?sid=100"
+     "title": "李대통령 \"사회 대개혁 속도…불공정·불평등 해소하고 격차 완화 \"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547560?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의 날 기념식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 38,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T11:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, ‘국민주권의 날’ 기념식 불참…의원회관 창문엔 “이재명...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689244?sid=100"
+    },
+    {
+     "title": "'계엄 2년' 첫 국민주권의 날 기념식…국힘 지도부 불참",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-03T12:46:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323011&inflow=N"
+    },
+    {
+     "title": "여야, 12·3계엄 2년 '국민주권의 날' 엇갈린 행보",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-03T12:43:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588279"
+    }
+   ]
+  },
+  {
+   "keyword": "코인",
+   "sources": [
+    "google"
+   ],
+   "articles90": 25,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T11:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"AI, 코인 암호체계 보안 위협\"우려에…비트코인 '11% 급락'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T12:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450599?sid=101"
+    },
+    {
+     "title": "비트코인까지 흔들 수 있다…빅테크 8곳, '암호 교체' 촉구 나선 이유",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395435?sid=101"
+    },
+    {
+     "title": "비트코인 ETF 유입, 블랙록이 독식…빼면 ‘순유출’",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-03T12:40:00.000Z",
+     "link": "http://coinreaders.com/275546"
     }
    ]
   },
@@ -47,15 +111,21 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 2,
-   "press": 15,
+   "press": 16,
    "firstArticleAt": "2026-12-03T11:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'단식 3일째' 이기인, 대통령에 \"曺 탄핵 반대해달라\" ‥ 李 \"이런데서 ...",
+     "title": "\"대법원장 탄핵 반대\" 이기인에…李대통령 \"그런 얘기 하는 거 아냐\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361777?sid=100"
+    },
+    {
+     "title": "'단식 3일째' 이기인 \"曺 탄핵 반대해달라\" … 李 \"이런데서 그런 얘기 ...",
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-03T12:36:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350444.html"
@@ -65,108 +135,39 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-03T12:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001043949?sid=100"
-    },
-    {
-     "title": "[단독] '페루' 사례까지 담은 260쪽 '조희대 탄핵안'…\"백화점식 누더기...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655148?sid=100"
     }
    ]
   },
   {
-   "keyword": "비트코인",
+   "keyword": "공격하는 실바",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T11:29:00.000Z",
+   "articles90": 10,
+   "recent20": 10,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "비트코인 폭락…AI발 암호체계 붕괴 우려 '패닉'",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-03T12:32:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123388"
+     "title": "실바 통산 4번째 트리플크라운…GS칼텍스, IBK에 패배 설욕(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T12:48:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016479967"
     },
     {
-     "title": "빅테크들 \"코인 안전하지 않다\", 비트코인 14% 폭락",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-03T12:32:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240132"
+     "title": "'실바 트리플크라운' GS칼텍스, 풀세트 접전 끝에 IBK기업은행 꺾고 6연...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-03T12:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110210183314"
     },
     {
-     "title": "[토큰분석] 비트코인 6만 달러 붕괴, 데드크로스까지…이번 하락장은 무...",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-03T12:26:00.000Z",
-     "link": "https://www.tokenpost.kr/news/insights/448547"
-    }
-   ]
-  },
-  {
-   "keyword": "국민주권의날",
-   "sources": [
-    "google"
-   ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T11:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[12.3내란 사태 2주년 ③] '맨손으로 총부리 막은' 국민주권의 날... 여전...",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-03T12:32:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457099"
-    },
-    {
-     "title": "국민주권의 날 기념식 불참한 국힘…의원회관 창문엔 '李 재판 재개'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326190?sid=100"
-    },
-    {
-     "title": "국민주권의 날 붙은 '이재명 재판 재개'",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-03T12:16:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513919"
-    }
-   ]
-  },
-  {
-   "keyword": "빅테크 암호체계 개편 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“AI가 암호체계 뚫는 시대…더 복잡한 양자내성암호로 바꿔야”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767281?sid=101"
-    },
-    {
-     "title": "“기존 암호 더 이상 안전하지 않다”…빅테크 8곳, 보안체계 개편 촉구",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773166?sid=101"
-    },
-    {
-     "title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689242?sid=104"
+     "title": "[현장리포트] '실바 앞세운' GS칼텍스, IBK기업은행에 1R 패배 설욕…6연...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-03T12:41:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/472/0000042726"
     }
    ]
   },
@@ -195,58 +196,63 @@
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=466994"
     },
     {
-     "title": "미 상무, ‘엔비디아 사태’ 공개 청문회 수용···“숨길 것 하나도 없...",
-     "press": "khan.co.kr",
+     "title": "젠슨 황, 청문회서 탈탈 털린 다음날…“국가안보 항상 염두”",
+     "press": "mk.co.kr",
      "publishedAt": "2026-12-03T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486939?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/009/0005773164?sid=101"
     }
    ]
   },
   {
-   "keyword": "공격하는 실바",
+   "keyword": "빅테크 암호체계 개편 촉구",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T11:16:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "GS칼텍스, 실바, 유서연 활약으로 전구단 상대 승리",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-03T12:36:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/139/0002256959"
+     "title": "“AI가 암호체계 뚫는 시대…더 복잡한 양자내성암호로 바꿔야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767281?sid=101"
     },
     {
-     "title": "공격하는 실바",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T12:35:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016479961"
+     "title": "“기존 암호 더 이상 안전하지 않다”…빅테크 8곳, 보안체계 개편 촉구",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773166?sid=101"
     },
     {
-     "title": "5년 9개월 만에 6연승! GS의 '미친 기세'...'37점' 실바 3세트에 트리플...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T12:34:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/117/0004130360"
+     "title": "빅테크 “암호체계 전면 개편해야”…비트코인 11% 급락",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689242?sid=104"
     }
    ]
   },
   {
-   "keyword": "금융위 사무처장 전요섭 임명",
+   "keyword": "금융위 사무처장에 전요섭",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-03T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금융위 신임 사무처장에 전요섭 금융정책국장",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216847?sid=101"
+    },
     {
      "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장",
      "press": "hankyung.com",
@@ -258,52 +264,78 @@
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-03T12:00:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350436.html"
-    },
-    {
-     "title": "금융위 신임 사무처장에 전요섭 금융정책국장 임명",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-03T11:44:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769729"
     }
    ]
   },
   {
-   "keyword": "agf",
+   "keyword": "이지혜 초2 딸 사교육 7개",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T11:16:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T11:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
-     "press": "gamechosun.co.kr",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
+     "title": "이지혜, 초2 딸 사교육 7개…\"주위 엄마들에 비해 안 시키는 편\" (관종언...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-03T12:32:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110210022831"
     },
     {
-     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
+     "title": "이지혜, 초2 딸 사교육만 7개인데…\"주변 엄마들에 비하면 안 시키는 것...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T11:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130356"
     },
     {
-     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
+     "title": "이지혜, 초2 딸 학습법 공개 \"사교육 7개 소화 중\" (관종언니)",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-03T11:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055140"
+    }
+   ]
+  },
+  {
+   "keyword": "헬기 이송 영아 수사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T11:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헬기 이송된 생후 6개월 신생아..아동학대 의심 수사",
+     "press": "mpmbc.co.kr",
+     "publishedAt": "2026-12-03T12:22:00.000Z",
+     "link": "https://mpmbc.co.kr/NewsArticle/1548633"
+    },
+    {
+     "title": "분유 먹이다 떨어뜨려 심정지? 목포서 서울 헬기 이송된 6개월 영아···...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T11:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486940?sid=102"
+    },
+    {
+     "title": "심정지로 헬기 이송된 6개월 영아…경찰, 아동학대 의심 수사",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689238?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
-  "matched": 961,
+  "flagged": 2005,
+  "matched": 960,
   "avgLeadMin": 735,
   "recent": [
    {
