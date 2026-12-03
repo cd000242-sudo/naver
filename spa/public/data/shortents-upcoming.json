@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T14:11:24.782Z",
+ "builtAt": "2026-12-03T14:21:28.324Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 1,
    "press": 14,
-   "firstArticleAt": "2026-12-03T12:45:00.000Z",
+   "firstArticleAt": "2026-12-03T12:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,23 +43,55 @@
    ]
   },
   {
+   "keyword": "한준호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T12:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"원광보건대 졸업 누락, 사과\"...인사청문요청안에 '연세대 졸업...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-03T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122840?sid=100"
+    },
+    {
+     "title": "'연세대 졸업' 한준호, 원광보건대 학력 누락 사과…입학 연도도 달라",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-03T13:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063565?sid=100"
+    },
+    {
+     "title": "한준호 측 “IQ 154…회비 미납 멘사 자격 만료”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837507?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "국민주권의 날 기념식",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T12:43:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T12:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘국민주권의날’ 기념식 참석한 李 “내란 반드시 종식”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180343?sid=100"
+     "title": "첫 '12·3 국민주권의 날' 국회서 열려…이재명 대통령 참석",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T14:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849704"
     },
     {
      "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
@@ -68,10 +100,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002441959?sid=100"
     },
     {
-     "title": "이 대통령, 제1회 국민주권의 날 기념식서 \"내란 완전 종식 이뤄낼 것\"",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-03T13:23:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500617"
+     "title": "‘국민주권의날’ 기념식 참석한 李 “내란 반드시 종식”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180343?sid=100"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T12:42:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T13:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,45 +140,13 @@
    ]
   },
   {
-   "keyword": "한준호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T12:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'연세대 졸업' 한준호, 원광보건대 학력 누락 사과…입학 연도도 달라",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063565?sid=100"
-    },
-    {
-     "title": "한준호 측 “IQ 154…회비 미납 멘사 자격 만료”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T13:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837507?sid=100"
-    },
-    {
-     "title": "[종합] 한준호 \"원광보건대 졸업→연세대 원주 편입·신촌서 복수전공…...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T13:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203212123413"
-    }
-   ]
-  },
-  {
    "keyword": "금융 포용",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-03T13:52:00.000Z",
    "exclusive": false,
@@ -173,76 +173,12 @@
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T12:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441966?sid=103"
-    },
-    {
-     "title": "[김종석의 리포트]북한, ‘태권도’ 유네스코 단독 등재",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-03T12:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369590?sid=100"
-    },
-    {
-     "title": "[미디어 포커스] 北 태권도, 유네스코 인류무형문화유산 등재…남북 공...",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-03T12:44:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567366"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 톈진 방문 시찰",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T12:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 톈진항·기업 시찰...밀착 노골화, 비핵화 뒷전",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441954?sid=104"
-    },
-    {
-     "title": "‘중국의 발전’ 배우고 간 김정은",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486969?sid=100"
-    },
-    {
-     "title": "김정은 北 국무위원장 첫 국빈 방중 마치고 귀국길",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-03T12:50:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001680"
-    }
-   ]
-  },
-  {
    "keyword": "진해성 허찬미 플러팅",
    "sources": [
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-03T13:08:00.000Z",
    "exclusive": false,
