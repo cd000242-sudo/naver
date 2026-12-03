@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T14:51:39.342Z",
+ "builtAt": "2026-12-03T15:01:42.916Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "이기인 단식 대법원장 탄핵 반대",
+   "keyword": "강원 16강 진출",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T13:25:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T14:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 아냐\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-03T14:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=786985"
+     "title": "신민하+최병찬 연속골로 프놈펜 원정서 2-0 완승, 강원 1위로 ACL2 16강 진...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-03T14:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001285415"
     },
     {
-     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
+     "title": "'신민하·최병찬 연속골' 강원, 캄보디아 프놈펜 2-0 격파…ACL2 16강 진출",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-03T14:30:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110210783971"
     },
     {
-     "title": "이기인 \"대법원장 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T13:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001427"
+     "title": "강원, 프놈펜 2-0 완파…ALC2 H조 1위로 16강 진출",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T14:27:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009326215"
+    }
+   ]
+  },
+  {
+   "keyword": "국민주권의 날 기념식",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T14:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 국민주권의날 첫 기념식...민주주의 수호 강조",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-03T14:56:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108604"
+    },
+    {
+     "title": "12·3 국민주권의 날 첫 기념식…공휴일 가능성도",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T14:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292774"
+    },
+    {
+     "title": "첫 '12·3 국민주권의 날' 국회서 열려…이재명 대통령 참석",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T14:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849704"
     }
    ]
   },
@@ -48,7 +81,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-03T13:51:00.000Z",
    "exclusive": false,
@@ -75,67 +108,34 @@
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T13:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "12·3 국민주권의 날 첫 기념식…공휴일 가능성도",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T14:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292774"
-    },
-    {
-     "title": "첫 '12·3 국민주권의 날' 국회서 열려…이재명 대통령 참석",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T14:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849704"
-    },
-    {
-     "title": "‘국민주권의날’ 기념식 참석한 李 “내란 반드시 종식”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180343?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "세무사 수석 영장 기각",
-   "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-03T13:38:00.000Z",
+   "firstArticleAt": "2026-12-03T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘부정행위’ 세무사 합격자 구속영장 기각",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306664?sid=102"
+     "title": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 아냐\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T14:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786985"
     },
     {
-     "title": "세무사 수석 합격자 구속영장 기각…법원 \"증거인멸 우려 낮아\"",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T14:28:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849705"
+     "title": "이기인 \"대법원장 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T13:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001427"
     },
     {
-     "title": "'AI 부정행위' 세무사 수석 합격자 구속영장 기각",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T13:57:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089786"
+     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-03T13:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북중 정상외교 '동맹·경협' 에 방점, 김정은 경제로 방중 마무리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T14:59:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001435"
+    },
     {
      "title": "김정은 국빈 방중 마치고 귀국길, 톈진서 '경제 해법' 구상",
      "press": "newspim.com",
@@ -162,12 +168,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-03T14:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012306661?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 흉기 사건",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T14:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세종 중학교 흉기 사건 유족 \"막을 수 없었나\"… 진상규명 촉구",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T14:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454564"
     },
     {
-     "title": "김정은이 고른 빨간 쇼핑백에 리설주 '활짝'…봉투에 적힌 세 글자",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063567?sid=104"
+     "title": "세종 피습 유족 \"위험물건 미리 치웠다는데…왜 못 막았나\"(종합2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362860?sid=102"
+    },
+    {
+     "title": "세종 흉기 피습 희생자 유족 \"철저한 진상 규명 촉구\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441957?sid=102"
     }
    ]
   },
@@ -176,10 +208,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T13:29:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T13:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,34 +236,34 @@
    ]
   },
   {
-   "keyword": "세종 중학교 흉기 사건",
+   "keyword": "실바 트리플크라운 GS칼텍스 6연승",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-03T14:01:00.000Z",
+   "firstArticleAt": "2026-12-03T13:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종 중학교 흉기 사건 유족 \"막을 수 없었나\"… 진상규명 촉구",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-03T14:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454564"
+     "title": "실바 통산 4번째 트리플크라운…GS칼텍스, IBK에 패배 설욕",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T14:25:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001407946"
     },
     {
-     "title": "세종 피습 유족 \"위험물건 미리 치웠다는데…왜 못 막았나\"(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362860?sid=102"
+     "title": "GS칼텍스, 실바 '트리플 크라운' 활약 속 IBK 침몰",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-03T13:55:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/450/0000155801"
     },
     {
-     "title": "세종 흉기 피습 희생자 유족 \"철저한 진상 규명 촉구\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441957?sid=102"
+     "title": "GS칼텍스, 실바 통산 4호 트리플크라운 폭발 속 IBK기업은행에 3-2 설욕승...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-03T13:40:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436294"
     }
    ]
   },
@@ -270,7 +302,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
+  "flagged": 2000,
   "matched": 960,
   "avgLeadMin": 754,
   "recent": [
