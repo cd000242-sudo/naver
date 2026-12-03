@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T02:47:12.773Z",
+ "builtAt": "2026-12-03T02:57:16.145Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "김건희 징역 5년 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 72,
-   "recent20": 46,
-   "press": 58,
-   "firstArticleAt": "2026-12-03T02:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'바쉐론 시계' 청탁 대가성 입증 못해 … 대법, 김건희 징역 5년 확정·...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350163.html"
-    },
-    {
-     "title": "[오늘의 그래픽] 김건희 '매관매직' 징역 5년…확정 형량 총 징역 9년",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324781?sid=102"
-    },
-    {
-     "title": "김건희 '매관매직' 징역 5년 확정…'바쉐론 시계' 수수는 무죄",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063553?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "내년 예산 확정",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 82,
-   "recent20": 38,
-   "press": 58,
-   "firstArticleAt": "2026-12-03T02:09:00.000Z",
+   "articles90": 85,
+   "recent20": 32,
+   "press": 59,
+   "firstArticleAt": "2026-12-03T02:12:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "과기정통부 예산 사상 30조원 육박…출연연 3조2천억원 확보",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-03T02:44:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106861"
+     "title": "해운·항만, 2조2170억원 확정···해수부, 내년 예산 총 '8조3482억원' ...",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T02:55:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500223"
     },
     {
-     "title": "이철규 의원, 동해·태백·삼척·정선 내년 국비 확정…진폐 진단수당 ...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T02:44:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203114108281"
+     "title": "내년 정부 R&D 예산 39.4조…정부안에서 750억원 감액",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478512?sid=105"
     },
     {
-     "title": "중기부, 내년 예산 18.3조원 확정 '역대 최대' … 벤처 성장·소상공인 ...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-03T02:44:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350157.html"
+     "title": "충북 숙원사업 2027 정부예산 대거 반영…10조 시대 활짝",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-03T02:52:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457055"
     }
    ]
   },
   {
-   "keyword": "서울중앙지법 판사회의",
+   "keyword": "김건희 징역 5년 확정",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 40,
-   "recent20": 4,
-   "press": 36,
-   "firstArticleAt": "2026-12-03T01:18:00.000Z",
-   "exclusive": true,
+   "articles90": 72,
+   "recent20": 44,
+   "press": 56,
+   "firstArticleAt": "2026-12-03T02:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵 반대' 확산… 중앙지법 부장판사회의 7일 오후 4시 개최",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-03T02:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454359"
+     "title": "김건희 '매관매직' 대법서 징역 5년 확정…총 형량 9년",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-03T02:56:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131338"
     },
     {
-     "title": "서울중앙지법 판사회의, 조희대 탄핵 반대 공동 의견 낼지 논의",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-03T02:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771110"
+     "title": "김건희 '매관매직' 징역 5년 확정…귀금속·그림·디올백(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478526?sid=102"
     },
     {
-     "title": "'조희대 탄핵 규탄' 일선 법원으로 확대...서울지법 판사회의 7일 개최",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-03T02:32:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133402"
+     "title": "김건희 '매관매직' 징역 5년 확정…총 형량 9년[노컷네컷]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216556?sid=102"
     }
    ]
   },
@@ -112,30 +80,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 41,
-   "recent20": 34,
-   "press": 35,
-   "firstArticleAt": "2026-12-03T02:26:00.000Z",
+   "articles90": 44,
+   "recent20": 27,
+   "press": 38,
+   "firstArticleAt": "2026-12-03T02:28:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "삼성SDI, 美서 LFP ESS 솔루션 'SBB 2.0' 첫 출하",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-03T02:56:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66290"
+    },
+    {
+     "title": "삼성화재, 간·폐·신장질환 담보 '배타적 사용권'...보험사들, 신상품 ...",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-03T02:56:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173742"
+    },
+    {
+     "title": "삼성전자, TV 플러스에 숏폼 드라마 채널 신설…북유럽 뉴스룸 2곳 개설",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-03T02:56:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065579282676915"
+    }
+   ]
+  },
+  {
+   "keyword": "서울중앙지법 판사회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-03T01:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울중앙지법 부장·단독판사회의 7일 소집…'조희대 탄핵반대' 분수령",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-03T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395379?sid=100"
+    },
+    {
+     "title": "서울중앙지법 단독·부장판사들, 7일 회의 개최…與 '조희대 탄핵 추진...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-03T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143524?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵 반대' 확산… 중앙지법 부장판사회의 7일 오후 4시 개최",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T02:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454359"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 후보자 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-03T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "게임 접속 없이 기본 앱으로 길드 대화·일정 관리…삼성전자·넥슨, '플...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96399"
+     "title": "[속보] 한준호 “위장전입 한 적 없어…추미애와 늘 관계 좋았다”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-03T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000134939?sid=100"
     },
     {
-     "title": "삼성·대우·현엔·현산 등 건설CEO 교체…내년 사업 전략도 윤곽",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602667"
+     "title": "한준호 \"지명 후 추미애가 가장 먼저 전화\"…추미애 견제용·불화설 일...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523754?sid=100"
     },
     {
-     "title": "삼성전자 - 넥슨, 갤럭시 게임 연동 서비스 '플레이커넥트' 공개 … 게임...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-03T02:46:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93128"
+     "title": "위장전입 의혹 선 그은 한준호 후보자 … 추미애 지사와의 '견제 인선론...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T02:50:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350162.html"
     }
    ]
   },
@@ -145,13 +177,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 28,
+   "articles90": 25,
    "recent20": 2,
-   "press": 28,
-   "firstArticleAt": "2026-12-03T01:18:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-03T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차, '더 뉴 싼타페' 디자인 첫 공개…전·후면 H자 조명 적용",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-03T02:46:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90740"
+    },
     {
      "title": "현대차, ‘더 뉴 싼타페’ 디자인 최초 공개",
      "press": "m.skyedaily.com",
@@ -163,44 +201,6 @@
      "press": "sisafocus.co.kr",
      "publishedAt": "2026-12-03T02:36:00.000Z",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368396"
-    },
-    {
-     "title": "현대차, '더 뉴 싼타페' 티저 이미지 공개…3년만에 부분 변경",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-03T02:22:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9161"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 후보자 출근",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 51,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-03T01:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 \"추미애가 가장 먼저 전화\"…경기도 \"재정위기 극복 기대\"",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-03T02:36:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338500"
-    },
-    {
-     "title": "'추미애 견제용' 인사?…한준호 \"지명 후 가장 먼저 전화 주신 분\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655003?sid=100"
-    },
-    {
-     "title": "한준호 행안장관 후보 \"비상계엄 잘못 바로잡겠다…위장전입 안해\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T02:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203102615854"
     }
    ]
   },
@@ -210,7 +210,7 @@
     "signal.bz"
    ],
    "articles90": 22,
-   "recent20": 3,
+   "recent20": 0,
    "press": 20,
    "firstArticleAt": "2026-12-03T01:29:00.000Z",
    "exclusive": false,
@@ -233,6 +233,38 @@
      "press": "donga.com",
      "publishedAt": "2026-12-03T02:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767167?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김민수 레인저스 데뷔골",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T01:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"정말 믿기지 않는다!\"...'韓 특급 유망주' 김민수, 레인저스 입단 4개월...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-03T02:51:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/139/0002256926"
+    },
+    {
+     "title": "[축구] 20세 공격수 김민수, 레인저스 이적 16경기 만에 데뷔골",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T02:46:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454361"
+    },
+    {
+     "title": "제2의 손흥민 떴다! 김민수, SON 연상 움직임 속 레인저스 데뷔골..\"골 넣...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-03T02:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227584"
     }
    ]
   },
@@ -269,103 +301,6 @@
    ]
   },
   {
-   "keyword": "김민수 레인저스 데뷔골",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T01:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제2의 손흥민 떴다! 김민수, SON 연상 움직임 속 레인저스 데뷔골..\"골 넣...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-03T02:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227584"
-    },
-    {
-     "title": "‘韓 축구 미래’ 김민수·김예건, 나란히 이적 후 데뷔골",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T02:26:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030093"
-    },
-    {
-     "title": "\"김민수 온 뒤 무패 행진, 우연 아니다\" 레인저스 감독, 실력에 인품까...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-03T02:20:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003491749"
-    }
-   ]
-  },
-  {
-   "keyword": "피클 ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T01:55:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독]네이버, AI 에이전트 ‘피클’ 로그인 서비스 연동 제한",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-03T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361479?sid=105"
-    },
-    {
-     "title": "AI 에이전트 전쟁…네카오가 빅테크에 맞설 무기는",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-03T02:34:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174017"
-    },
-    {
-     "title": "'AI 통행료'에 접속차단까지…주도권 싸움으로 번진 에이전틱 AI",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851469?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "아이폰 듀오",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T01:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-03T02:23:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
-    },
-    {
-     "title": "애플 아이폰 듀오 재고 풀렸지만 수리 부품은 부족, 화면 파손 결함에 ...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-03T02:10:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453567"
-    },
-    {
-     "title": "아이폰 듀오, 화면 결함에 수리 차질…애플 대응 지침 개편",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-03T02:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026644"
-    }
-   ]
-  },
-  {
    "keyword": "대기업",
    "sources": [
     "google"
@@ -394,6 +329,38 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-03T02:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454327"
+    }
+   ]
+  },
+  {
+   "keyword": "세무사 수석 구속 갈림길",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T01:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'세무냥이' 구속 갈림길…\"수험생에 죄송\" 180도 폴더 인사",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-03T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523755?sid=102"
+    },
+    {
+     "title": "[포토] 구속 갈림길 놓인 세무냥이 한원석 씨",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-03T02:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350175.html"
+    },
+    {
+     "title": "‘AI 부정행위 세무냥이’, 오늘 구속 갈림길…“공범 있나” 질문에 보...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732048?sid=102"
     }
    ]
   },
@@ -435,12 +402,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-03T01:26:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-03T01:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "태연 보려면 시야제한석도 감수…팬클럽 선예매로 사흘치 표 동났다",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-03T02:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000054963"
+    },
     {
      "title": "태연, 솔로 데뷔 11주년 저력 입증…서울 콘서트 완판+中 QQ뮤직 ‘트리...",
      "press": "sports.donga.com",
@@ -452,76 +425,71 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T01:47:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014360875"
-    },
-    {
-     "title": "태연, 서울 콘서트 전석 매진…독보적 존재감 과시",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-03T01:42:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612031015275556d3244b4fed_30"
     }
    ]
   },
   {
-   "keyword": "한병도 원내대표 정책조정회의 참석",
+   "keyword": "아이폰 듀오",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-03T01:24:00.000Z",
+   "firstArticleAt": "2026-12-03T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'12·3' 2년…한병도 \"국힘, 불법 계엄 사죄하라\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-03T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143519?sid=100"
+     "title": "\"화면 쩍 갈리더니\"···아이폰 듀오, '크랙 게이트'에 수리 부품도 부...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-03T02:23:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644755"
     },
     {
-     "title": "한병도 “국힘 '국민주권의 날' 불참은 민주주의 모독”",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-03T01:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240109"
+     "title": "애플 아이폰 듀오 재고 풀렸지만 수리 부품은 부족, 화면 파손 결함에 ...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-03T02:10:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453567"
     },
     {
-     "title": "한병도 “국민의힘, 불법 계엄 국민 앞에 사죄해야”...계엄 재발 방지...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-03T01:48:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73912"
+     "title": "아이폰 듀오, 화면 결함에 수리 차질…애플 대응 지침 개편",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-03T02:10:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026644"
     }
    ]
   },
   {
-   "keyword": "세무사 수석 구속 심사 죄송",
+   "keyword": "일본 엔",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-03T01:31:00.000Z",
+   "firstArticleAt": "2026-12-03T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AI 활용' 세무사 수석 구속 심사 출석...\"수험생들께 죄송\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441679?sid=102"
+     "title": "미국 국방부 당국자 \"일본, 태평양 리더 걸맞게 방위비 책정해야\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407782?sid=104"
     },
     {
-     "title": "‘AI 부정행위 세무냥이’, 오늘 구속 갈림길…“공범 있나” 질문에 보...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732048?sid=102"
+     "title": "일본 여행 갈까…한일 실질환율 격차 '역대 최대'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547422?sid=101"
     },
     {
-     "title": "AI 부정행위 세무사 수석 합격 '세무냥이', 구속 갈림길…\"수험생에 죄...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395366?sid=102"
+     "title": "“지금 일본행은 할인 여행”…한일 통화가치 격차 역대 최대…",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-03T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062597?sid=101"
     }
    ]
   },
@@ -554,6 +522,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-03T02:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005450159?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한병도 원내대표 정책조정회의 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T01:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'12·3' 2년…한병도 \"국힘, 불법 계엄 사죄하라\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-03T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143519?sid=100"
+    },
+    {
+     "title": "한병도 “국민의힘, 불법 계엄 국민 앞에 사죄해야”...계엄 재발 방지...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-03T01:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=73912"
+    },
+    {
+     "title": "한병도 “국힘 '국민주권의 날' 불참은 민주주의 모독”",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T01:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240109"
     }
    ]
   },
@@ -593,8 +593,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2026,
-  "matched": 959,
-  "avgLeadMin": 724,
+  "matched": 958,
+  "avgLeadMin": 722,
   "recent": [
    {
     "keyword": "kt",
