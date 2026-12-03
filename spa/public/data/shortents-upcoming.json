@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T10:40:05.632Z",
+ "builtAt": "2026-12-03T10:50:09.842Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,110 +15,51 @@
    "sources": [
     "daum"
    ],
-   "articles90": 55,
-   "recent20": 18,
-   "press": 30,
-   "firstArticleAt": "2026-12-03T09:25:00.000Z",
+   "articles90": 41,
+   "recent20": 23,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T10:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'국민주권의 날'에서 계엄 당시 영상 상영",
+     "title": "李대통령 \"빛의 혁명, 위대한 국민 승리…내란 완전한 종식 반드시 이뤄...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T10:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203175621143"
+    },
+    {
+     "title": "'국민주권의 날' 기념사 하는 이 대통령",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T10:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479866?sid=100"
+     "publishedAt": "2026-12-03T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479875?sid=100"
     },
     {
-     "title": "李대통령, ‘국민 주권의 날’ 기념식 참석... ‘헌정 수호’ 용기에 감...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-03T10:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163048?sid=100"
-    },
-    {
-     "title": "'국민주권의 날' 기념식에서 노래 부르는 이 대통령",
+     "title": "이재명 대통령, '국민주권의 날' 기념사",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479865?sid=100"
+     "publishedAt": "2026-12-03T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479878?sid=100"
     }
    ]
   },
   {
-   "keyword": "농어촌 기본소득 선정 확대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-03T09:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산청군 ‘농어촌 기본소득’ 선정",
-     "press": "knnews.co.kr",
-     "publishedAt": "2026-12-03T10:28:00.000Z",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556623"
-    },
-    {
-     "title": "임실-고창 '농어촌 기본소득' 최종 합류",
-     "press": "jjn.co.kr",
-     "publishedAt": "2026-12-03T10:24:00.000Z",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059168"
-    },
-    {
-     "title": "문금주 의원, 지역구 4개 군 농어촌기본소득 선정",
-     "press": "farmnmarket.com",
-     "publishedAt": "2026-12-03T10:20:00.000Z",
-     "link": "https://www.farmnmarket.com/news/article.html?no=28935"
-    }
-   ]
-  },
-  {
-   "keyword": "하나증권 각자대표 정영균 박재현",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T09:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하나증권, 각자대표 체제 전환…관리·WM 대표 후보 추천",
-     "press": "onews.tv",
-     "publishedAt": "2026-12-03T10:30:00.000Z",
-     "link": "https://www.onews.tv/news/articleView.html?idxno=293187"
-    },
-    {
-     "title": "하나증권 각자대표 체제로 전환…정영균·박재현 대표 후보 추천",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-03T10:30:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269447"
-    },
-    {
-     "title": "하나금융그룹, 각자대표이사 체제 전환에 따라 복수 최고경영자 후보 추...",
-     "press": "sisacast.kr",
-     "publishedAt": "2026-12-03T10:30:00.000Z",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102745"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 졸업자료 누락 사과",
+   "keyword": "한준호 학력 누락 사과",
    "sources": [
     "daum"
    ],
-   "articles90": 20,
+   "articles90": 18,
    "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T09:11:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-03T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘연세대 졸업’만 기재한 한준호, 원광보건대 졸업증명서 누락 사과",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180293?sid=100"
+    },
     {
      "title": "한준호, 인사청문요청안에 '원광보건대 졸업' 학력 누락…뒤늦게 사과",
      "press": "sisajournal.com",
@@ -130,44 +71,38 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-03T10:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005361760?sid=100"
-    },
-    {
-     "title": "한준호 후보자 \"원광보건대 졸업 이력 누락 사과\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441904?sid=100"
     }
    ]
   },
   {
-   "keyword": "차기 신한은행장에 김정남",
+   "keyword": "농어촌 기본소득 선정 확대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T09:12:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신한은행장에 김정남 펀드 대표, 70년생 부행장도 CEO로···키워드는 '...",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-03T10:38:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=2026120318391290805e6e69892f_18"
+     "title": "전남광주시, '농어촌 기본소득' 12개 군 확대…8곳 추가 선정",
+     "press": "kpinews.kr",
+     "publishedAt": "2026-12-03T10:47:00.000Z",
+     "link": "https://www.kpinews.kr/newsView/1065609304348175"
     },
     {
-     "title": "신한은행, 차기 행장 김정남 낙점… 세대교체보다 경륜 택했다",
-     "press": "hanyangeconomy.com",
-     "publishedAt": "2026-12-03T10:32:00.000Z",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80092"
+     "title": "산청군 ‘농어촌 기본소득’ 선정",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-03T10:28:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556623"
     },
     {
-     "title": "신한금융그룹, 자회사 사장단 후보 추천...차기 경영진 윤곽",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-03T10:30:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141713"
+     "title": "임실-고창 '농어촌 기본소득' 최종 합류",
+     "press": "jjn.co.kr",
+     "publishedAt": "2026-12-03T10:24:00.000Z",
+     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1059168"
     }
    ]
   },
@@ -177,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 0,
    "press": 15,
    "firstArticleAt": "2026-12-03T09:36:00.000Z",
    "exclusive": false,
@@ -208,168 +143,167 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T09:19:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여당 특위, '2037년 65살 정년' 법안 발의‥입법 절차 본격화",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539846?sid=100"
+    },
+    {
+     "title": "與, ‘65세 정년연장’ 중재안 발의…노사 이견은 국회로",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T10:42:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030286"
+    },
     {
      "title": "與특위, 2037년까지 정년 65세로 연장…법안 발의",
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-03T10:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000194485?sid=100"
-    },
-    {
-     "title": "與 정년연장특위, '2037년 65세 정년' 법안 발의...노사 합의 없이 개문...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T10:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001384"
-    },
-    {
-     "title": "2037년까지 법정 정년 65살로…민주당, ‘단계적 연장’ 법안 발의",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-03T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835313?sid=100"
     }
    ]
   },
   {
-   "keyword": "세종 흉기난동 유족",
+   "keyword": "하나증권 정영균 박재현 각자대표",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T09:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 중학교 피습 희생자 유족 \"교육당국, 보복 위험 알았는데... 충분히...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969435?sid=102"
-    },
-    {
-     "title": "”가해자 동료들 위험성 이미 알아”…세종 흉기난동 피해자 유가족의...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T10:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569999?sid=102"
-    },
-    {
-     "title": "흉기난동 희생자 유족 \"직원들, 위험성 알고 미리 송곳·날카로운 물건...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479857?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "문대림 선거법 위반 불기소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
+   "articles90": 12,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T09:16:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-03T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문대림 선거법 위반, 공소청 송치 하루 만 '혐의없음' 불기소",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216833?sid=102"
+     "title": "하나증권, 각자대표 체제 전환…관리·WM 대표 후보 추천",
+     "press": "onews.tv",
+     "publishedAt": "2026-12-03T10:30:00.000Z",
+     "link": "https://www.onews.tv/news/articleView.html?idxno=293187"
     },
     {
-     "title": "[종합] 공소청, 6.3지방선거 선거법 사건 문대림 의원 '불기소' 처분",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-12-03T09:50:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603249"
+     "title": "하나금융그룹, 각자대표이사 체제 전환에 따라 복수 최고경영자 후보 추...",
+     "press": "sisacast.kr",
+     "publishedAt": "2026-12-03T10:30:00.000Z",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=102745"
     },
     {
-     "title": "제주지사 민주 경선 출마 문대림 의원, 선거법 위반 불기소(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326066?sid=102"
+     "title": "하나증권 각자대표 체제로 전환…정영균·박재현 대표 후보 추천",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-03T10:30:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269447"
     }
    ]
   },
   {
-   "keyword": "한우",
+   "keyword": "SK바이오팜 오파칼림 확보",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 7,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T09:14:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-03T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전북한우, 전국평가대회 6점 수상",
-     "press": "sjbnews.com",
-     "publishedAt": "2026-12-03T10:07:00.000Z",
-     "link": "https://sjbnews.com/news/news.php?number=894477"
+     "title": "SK바이오팜, 최윤정에 AX 실행 일임…RPT 독립 성장축 육성",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-03T10:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094266?sid=101"
     },
     {
-     "title": "이마트, 한우·딸기 등 겨울철 신선식품 중심 연말 행사",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612031823156411204ead0791_12"
+     "title": "SK바이오팜 오파칼림 라이선스 거래 종결…독점권 확보",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558287?sid=101"
     },
     {
-     "title": "김해 이병희 농가, 전국한우능력평가 대통령상·역대 최고가 낙찰",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-03T09:19:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724415"
+     "title": "SK바이오팜, 뇌전증 신약 후보물질 '오파칼림' 독점권 확보…계약 최종...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-03T09:44:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207232"
     }
    ]
   },
   {
-   "keyword": "항소",
+   "keyword": "정상혁",
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T09:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘부행장 패스’ 김정남, ‘증권행’ 정상혁…신한의 승부수",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T10:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030241"
+    },
+    {
+     "title": "차기 신한은행장에 김정남 대표···정상혁 행장은 증권으로",
+     "press": "koreastocknews.com",
+     "publishedAt": "2026-12-03T10:04:00.000Z",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122662"
+    },
+    {
+     "title": "신한은행장에 김정남…정상혁은 증권사행 '파격 실험'",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-03T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053249?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "카리나의 매력",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-03T09:20:00.000Z",
+   "firstArticleAt": "2026-12-03T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "생활고 시달리다 아내 살해한 60대…항소심도 징역 2년",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216823?sid=102"
+     "title": "우즈, 무대 밖에서도 빛나는 매력 [포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T09:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194027"
     },
     {
-     "title": "전 연인 살해·유기 김영우 항소심서도 징역 23년",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216824?sid=102"
+     "title": "우즈, 자연스러운 표정이 매력적 [포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T09:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194023"
     },
     {
-     "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479823?sid=102"
+     "title": "엔하이픈 성훈, 담백한 매력이 빛나는 순간 [포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T09:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194018"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1996,
-  "matched": 950,
-  "avgLeadMin": 726,
+  "flagged": 1994,
+  "matched": 949,
+  "avgLeadMin": 727,
   "recent": [
    {
     "keyword": "엔비디아 법무총괄 증언",
