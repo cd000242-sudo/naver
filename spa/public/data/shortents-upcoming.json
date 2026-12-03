@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:03:57.183Z",
+ "builtAt": "2026-12-03T21:14:01.008Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 36,
-   "recent20": 9,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T19:36:00.000Z",
+   "articles90": 42,
+   "recent20": 17,
+   "press": 27,
+   "firstArticleAt": "2026-12-03T19:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황의 엔비디아 주식 34만 주, 묘연한 행방",
-     "press": "fortunekorea.co.kr",
-     "publishedAt": "2026-12-03T21:00:00.000Z",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54983"
+     "title": "젠슨 황, 엔비디아 칩 탑재 컴퓨터 中 밀반입 첫 공개 인정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T21:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204060750505"
     },
     {
-     "title": "젠슨 황, ‘스파이 의혹’ 불륜녀 구명까지 나섰다…“기밀취급 인가 있...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732359?sid=104"
+     "title": "젠슨 황, “엘리스 황과 성관계는”…2024년 말~올해 초까지 지속...불륜...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837521?sid=104"
     },
     {
-     "title": "\"엔비디아 흔들리면 금융시장 붕괴\"…트럼프, 젠슨 황 공개 엄호",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450652?sid=101"
+     "title": "젠슨 황 \"엔비디아 칩 밀수되고 있다\"…중국 우회 반출 첫 인정",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-03T21:10:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759571"
     }
    ]
   },
@@ -47,69 +47,69 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T19:35:00.000Z",
+   "articles90": 12,
+   "recent20": 7,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
+    },
+    {
+     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
+    },
+    {
+     "title": "비상계엄 2주기…李 “철저한 단죄” 與 “曺 탄핵” 野 “이재명 강점...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180407?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "계엄",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T20:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "계엄 2주년 '추가 사과' 없이 충남 찾은 장동혁…'국민 눈높이' 우려도",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162736?sid=100"
+    },
+    {
+     "title": "비상계엄 2주기…李 “철저한 단죄” 與 “曺 탄핵” 野 “이재명 강점...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180407?sid=100"
+    },
     {
      "title": "[이재윤 칼럼] 12·3 계엄, 빛의 혁명, 대법원장 탄핵",
      "press": "yeongnam.com",
      "publishedAt": "2026-12-03T21:02:00.000Z",
      "link": "https://www.yeongnam.com/web/view.php?key=20261203024444549"
-    },
-    {
-     "title": "전국 법원장들 오늘 모인다…'대법원장 탄핵' 규탄 의견 내나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480027?sid=102"
-    },
-    {
-     "title": "대법원장 탄핵 국면 속 오늘 전국법원장회의…탄핵 반대 동참 주목",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326317?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 태권도 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T19:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442008?sid=103"
-    },
-    {
-     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
-    },
-    {
-     "title": "北 신청 ‘태권도’ 인류유산에… 남북 공동 등재 무산",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767376?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2004,
+  "flagged": 2005,
   "matched": 957,
   "avgLeadMin": 747,
   "recent": [
