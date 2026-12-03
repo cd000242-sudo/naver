@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:44:12.343Z",
+ "builtAt": "2026-12-03T21:54:15.723Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 14,
-   "press": 36,
-   "firstArticleAt": "2026-12-03T20:18:00.000Z",
+   "articles90": 57,
+   "recent20": 15,
+   "press": 37,
+   "firstArticleAt": "2026-12-03T20:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 \"기밀취급 인가 있었지만 앨리스 황 관계 보고안해\"",
+     "title": "젠슨 황, 엔비디아 칩 中 밀반입 공개 인정…스파이 연루설 부인",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162748?sid=104"
+    },
+    {
+     "title": "나스닥, 0.3% 상승… '젠슨 황 청문회·AI 보안 우려' 혼조",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-03T21:52:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002594"
+    },
+    {
+     "title": "엔비디아 칩 중국 밀반입 공개 인정한 젠슨 황…의혹 대부분 부인",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-03T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614202?sid=104"
-    },
-    {
-     "title": "트럼프 \"젠슨 황 만한 사람 없어…의회, 큰 문제 없으면 조사 끝내야\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420021?sid=104"
-    },
-    {
-     "title": "젠슨황 \"앨리스황과 성적 관계, 올해초까지…사랑하는 사이 아냐\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420020?sid=101"
+     "publishedAt": "2026-12-03T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614207?sid=104"
     }
    ]
   },
@@ -67,42 +67,10 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001539921?sid=100"
     },
     {
-     "title": "브런슨 “한반도 무력 충돌 시 中·러 개입 차단 셀 운용”",
+     "title": "[사설] “유사시 중·러 개입 차단” 한·미, 전작권 전환도 신중해야",
      "press": "segye.com",
      "publishedAt": "2026-12-03T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180419?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "계엄",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T20:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "계엄 2년에도 엇갈린 국힘…비당권파 “사과” 장동혁 “與 진짜 내란”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689296?sid=100"
-    },
-    {
-     "title": "'계엄 선포' 영상 틀고 환호‥내란 재연하는 극우?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539918?sid=102"
-    },
-    {
-     "title": "계엄 막은 “진정한 영웅”도 불명예 전역…‘무죄·불기소’에도 쫓기...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306697?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/022/0004180418?sid=110"
     }
    ]
   },
@@ -111,30 +79,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 8,
-   "press": 9,
+   "articles90": 17,
+   "recent20": 7,
+   "press": 13,
    "firstArticleAt": "2026-12-03T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북, 김정은 국빈 방중 종료 보도…\"오늘 새벽 전용열차로 귀국\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363016?sid=100"
+     "title": "김정은, 중국 국빈 방문 마치고 새벽에 北으로 귀국",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837526?sid=100"
     },
     {
-     "title": "[속보] 김정은, 국빈 방중 마치고 4일 새벽 귀국",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-03T21:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043973?sid=100"
+     "title": "김정은, 방중 마치고 오늘 새벽 귀국…\"中인민 발전성과 체감\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480061?sid=100"
     },
     {
-     "title": "[속보]김정은, 방중 마치고 귀국…북 \"4일 새벽 전용열차로 국경 통과\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166706?sid=100"
+     "title": "[속보] 北 \"김정은, 국빈 방중 마치고 4일 새벽 귀국\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162746?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "계엄",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T20:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“좌파 아버지, 우파 친구들 정치 싸움에 입 닫았다”…계엄 2년, 쪼개진...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732372?sid=102"
+    },
+    {
+     "title": "계엄 2년 ‘댓글 민심’…“계엄에 분노” 대신 자리잡은 것",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306714?sid=102"
+    },
+    {
+     "title": "계엄 2년에도 엇갈린 국힘…비당권파 “사과” 장동혁 “與 진짜 내란”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689296?sid=100"
     }
    ]
   },
@@ -144,7 +144,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
@@ -171,13 +171,77 @@
    ]
   },
   {
+   "keyword": "기온",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산, 대체로 맑은 날씨…낮 최고기온 19도",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363014?sid=102"
+    },
+    {
+     "title": "올 겨울, 기온 큰 폭으로 떨어질 수 있어 가스난방기 수요 기대",
+     "press": "gasnews.com",
+     "publishedAt": "2026-12-03T21:38:00.000Z",
+     "link": "https://www.gasnews.com/news/articleView.html?idxno=128023"
+    },
+    {
+     "title": "[날씨] 전국 맑고 일교차 커‥낮 최고기온 19도",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539926?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 논의 중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 법원장들, 오늘 대법원 집결…‘조희대 탄핵’ 규탄 공동입장 주목",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-03T21:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2656723"
+    },
+    {
+     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
+    },
+    {
+     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "검사",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
@@ -190,16 +254,16 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=259706"
     },
     {
-     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T21:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194110"
-    },
-    {
      "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
      "press": "dnews.co.kr",
      "publishedAt": "2026-12-03T21:20:00.000Z",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
+    },
+    {
+     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T21:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194110"
     }
    ]
   },
@@ -209,7 +273,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-03T20:34:00.000Z",
    "exclusive": true,
@@ -234,43 +298,11 @@
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550602"
     }
    ]
-  },
-  {
-   "keyword": "조희대 탄핵 논의 중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
-    },
-    {
-     "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
-    },
-    {
-     "title": "오늘 전국법원장회의… 사법부 수뇌부도 '탄핵'에 목소리 낼까",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420007?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
+  "flagged": 2008,
   "matched": 959,
   "avgLeadMin": 746,
   "recent": [
