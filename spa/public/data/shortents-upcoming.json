@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:22:15.016Z",
+ "builtAt": "2026-12-03T16:32:18.811Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T15:02:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,12 +49,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T14:56:00.000Z",
+   "firstArticleAt": "2026-12-03T15:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토뉴스] 이재명 대통령, 제1회 ‘국민주권의 날’ 기념식 참석",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-03T16:26:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612040115159ce9"
+    },
     {
      "title": "국민주권의 날 첫 기념식…이재명 대통령, 내란 가담 철저 단죄·개헌 추...",
      "press": "cbci.co.kr",
@@ -66,12 +72,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-03T15:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570083?sid=100"
-    },
-    {
-     "title": "국회를 밝힌 1만여 개의 빛…첫 '국민주권의 날'",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-03T15:12:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321504"
     }
    ]
   },
@@ -81,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T14:57:00.000Z",
+   "firstArticleAt": "2026-12-03T15:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T16:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570087?sid=104"
+    },
     {
      "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
      "press": "segye.com",
@@ -98,109 +104,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-03T15:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
-    },
-    {
-     "title": "사우디서 시리아군 4명 사망...후티 공격설",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441985?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨황 청문회",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T14:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'젠슨황 청문회 핵심인물' 앨리스황은 어디에…中정부가 숨겼나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479986?sid=104"
-    },
-    {
-     "title": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932780?sid=104"
-    },
-    {
-     "title": "[김대호 인물] 젠슨황 \"연방 검찰 소환장\"... 엔비디아 중국 유출",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-03T14:56:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612030844433341906806b77b_1"
-    }
-   ]
-  },
-  {
-   "keyword": "양자내성암호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T15:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "앤트로픽·오픈AI 등 8개 사, 양자내성암호 전환 촉구…정부는 즉각적 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T15:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180251"
-    },
-    {
-     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570065?sid=104"
-    },
-    {
-     "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 가속 권고",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T15:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849712"
-    }
-   ]
-  },
-  {
-   "keyword": "병역",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"병역특례서 아시안게임 제외해야…올림픽은 유지\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T15:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932781?sid=100"
-    },
-    {
-     "title": "야구·축구 금메달 따도 군대 간다?…병역특례 개편안 나왔다 [IS 이슈]",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-03T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003545097"
-    },
-    {
-     "title": "탈많은 AG 금메달 병역특례…결국 제외 권고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570029?sid=100"
     }
    ]
   }
