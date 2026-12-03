@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:52:26.558Z",
+ "builtAt": "2026-12-03T17:02:30.056Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,77 +8,76 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "사우디 시리아 장교 사망",
+   "keyword": "러트닉 엔비디아 공개 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T15:24:00.000Z",
+   "articles90": 7,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T15:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479992?sid=104"
+     "title": "젠슨 황, 첫 공개 청문회서 엔비디아칩 중국 밀반입 인정",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932799?sid=104"
     },
     {
-     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T16:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570087?sid=104"
+     "title": "“엔비디아 반도체 中 밀수 실태 유감”… 젠슨 황, 공개 청문회서 첫 ...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209314?sid=104"
     },
     {
-     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
+     "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T16:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306679?sid=104"
     }
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "러시아 폴란드 미사일 격추 경고",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T15:31:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T15:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토뉴스] 이재명 대통령, 제1회 ‘국민주권의 날’ 기념식 참석",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-03T16:26:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612040115159ce9"
-    },
-    {
-     "title": "국민주권의 날 첫 기념식…이재명 대통령, 내란 가담 철저 단죄·개헌 추...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-03T15:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633194"
-    },
-    {
-     "title": "[사진] 계엄 2년, 첫 국민주권의 날…대통령 “반드시 내란 종식”",
+     "title": "“우크라 영공서 러 미사일·드론 격추 안돼”…러, 폴란드에 경고",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570083?sid=100"
+     "publishedAt": "2026-12-03T16:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570090?sid=104"
+    },
+    {
+     "title": "러 \"우크라 영공서 러 미사일 격추 안 돼\"...폴란드에 경고",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T16:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441991?sid=104"
+    },
+    {
+     "title": "러 \"폴란드, 우크라 영공서 미사일 격추 지원시 상응 대응\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T16:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362905?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
+  "flagged": 2004,
   "matched": 959,
   "avgLeadMin": 751,
   "recent": [
