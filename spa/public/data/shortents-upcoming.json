@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T11:50:30.160Z",
+ "builtAt": "2026-12-03T12:00:33.910Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "세무사 수석 구속영장 기각",
@@ -16,45 +16,51 @@
     "nate",
     "daum"
    ],
-   "articles90": 39,
-   "recent20": 13,
-   "press": 35,
+   "articles90": 46,
+   "recent20": 14,
+   "press": 40,
    "firstArticleAt": "2026-12-03T11:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AI 커닝' 세무사 수석 구속영장 기각...\"수험생·시험 관계자께 죄송\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-03T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122832?sid=102"
+     "title": "AI로 세무사 시험 부정행위…수석 합격자 구속영장 기각",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-03T11:58:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612032052264634ea13369bfa_1"
     },
     {
-     "title": "'AI 부정행위' 세무사 수석 구속영장 기각‥\"증거인멸 우려 적어\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539866?sid=102"
+     "title": "'AI 커닝' 세무사 수석 영장 기각…자수 참작 영향",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T11:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932736?sid=161"
     },
     {
-     "title": "'AI 부정행위' 세무사 수석 구속영장 기각…\"증거인멸 염려 없어\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T11:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203001398"
+     "title": "‘AI 부정행위’ 세무사 수석 합격자 구속영장 기각",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162718?sid=102"
     }
    ]
   },
   {
-   "keyword": "국민주권의 날 기념식",
+   "keyword": "국민주권의날",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 30,
-   "recent20": 18,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T11:07:00.000Z",
+   "articles90": 29,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T11:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'국민주권의날' 기념식 참석한 이 대통령, \"내란 가담자 철저한 단죄\" [...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362816?sid=100"
+    },
     {
      "title": "[12·3계엄 2년] 응원봉으로 국회 다시 밝힌 첫 '국민주권의 날'…李 \"빛...",
      "press": "polinews.co.kr",
@@ -66,12 +72,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-03T11:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558303?sid=100"
-    },
-    {
-     "title": "'국민주권의날' 기념식 참석한 이 대통령, \"내란 가담자 철저한 단죄\" [...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362816?sid=100"
     }
    ]
   },
@@ -80,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T10:25:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T10:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T10:25:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T10:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T10:21:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 톈진서 일정 하루 연장…도시 건설 등 시찰",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-03T11:54:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545925"
+    },
     {
      "title": "[뉴스초점] 김정은, 첫 국빈방중 마무리…북중 밀착 과시",
      "press": "yonhapnewstv.co.kr",
@@ -162,44 +168,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-03T11:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002441918?sid=104"
-    },
-    {
-     "title": "‘시진핑 뒷배’로 몸값 커진 김정은 “中 발전, 본보기”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T10:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180295?sid=100"
     }
    ]
   },
   {
-   "keyword": "NSC 상임위 개최",
+   "keyword": "급성심장정지 생존율",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-03T10:21:00.000Z",
+   "firstArticleAt": "2026-12-03T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“관세·반도체·쿠팡까지”… 경제부처 총출동한 ‘韓美 현안 NSC’ 개...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209300?sid=101"
+     "title": "일반인 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-03T11:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003486946?sid=102"
     },
     {
-     "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T11:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450586?sid=100"
+     "title": "전남 급성심정지 생존율 4.8%…전국 최하위",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-12-03T11:56:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796298600806021277"
     },
     {
-     "title": "국가안보실, 위성락 실재 주재로 NSC 상임위 개최",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441900?sid=100"
+     "title": "급성심정지 환자 생존율·뇌기능 회복률 사상 '최대'",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-03T10:34:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248221"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-03T10:53:00.000Z",
    "exclusive": false,
@@ -222,23 +222,23 @@
      "link": "https://m.sports.naver.com/volleyball/article/001/0016479939"
     },
     {
-     "title": "[포토] 실바, 강력한 직선 공격",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
-    },
-    {
      "title": "[포토] 실바, 멀리 보고 때린다",
      "press": "sportschosun.com",
      "publishedAt": "2026-12-03T11:16:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
+    },
+    {
+     "title": "[포토] 실바, 강력한 직선 공격",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1999,
+  "flagged": 1998,
   "matched": 946,
   "avgLeadMin": 728,
   "recent": [
