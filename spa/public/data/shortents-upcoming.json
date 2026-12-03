@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T20:53:53.073Z",
+ "builtAt": "2026-12-03T21:03:57.183Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황",
    "sources": [
     "google"
    ],
-   "articles90": 35,
-   "recent20": 8,
+   "articles90": 36,
+   "recent20": 9,
    "press": 20,
-   "firstArticleAt": "2026-12-03T19:24:00.000Z",
+   "firstArticleAt": "2026-12-03T19:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 민주·공화 양당 모두 젠슨 황 압박… \"진술 신뢰성 없다\"",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-03T20:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448213?sid=105"
+     "title": "젠슨 황의 엔비디아 주식 34만 주, 묘연한 행방",
+     "press": "fortunekorea.co.kr",
+     "publishedAt": "2026-12-03T21:00:00.000Z",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54983"
     },
     {
-     "title": "젠슨 황 \"엔비디아 반도체, 중국에 밀반입돼...앨리스 황 사랑하지 않아...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T20:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442012?sid=104"
+     "title": "젠슨 황, ‘스파이 의혹’ 불륜녀 구명까지 나섰다…“기밀취급 인가 있...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T20:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732359?sid=104"
     },
     {
-     "title": "젠슨황 \"앨리스황과 올해 초까지 성관계…사랑하진 않았다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655176?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "러트닉 엔비디아 공개 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T19:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[핫이슈] 엔비디아 A800, 중국 위성 '군사표적 AI' 학습에 사용…황 CEO ...",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-03T20:40:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94526"
-    },
-    {
-     "title": "젠슨 황, 엔비디아칩 중국 밀반입 인정…트럼프는 청문회 중 공개 엄호",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-03T20:27:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9196"
-    },
-    {
-     "title": "청문회로 변죽 울린 엔비디아 주가…무슨 말에 투자자 반응했나",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-03T19:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447988"
+     "title": "\"엔비디아 흔들리면 금융시장 붕괴\"…트럼프, 젠슨 황 공개 엄호",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T20:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450652?sid=101"
     }
    ]
   },
   {
    "keyword": "탄핵",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-03T19:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법, 7일 '대법원장 탄핵 규탄' 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T20:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932813?sid=102"
+     "title": "[이재윤 칼럼] 12·3 계엄, 빛의 혁명, 대법원장 탄핵",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-03T21:02:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261203024444549"
     },
     {
-     "title": "조희대, 오늘 '탄핵' 입장 말하나…법원장회의 인사말 주목",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362950?sid=102"
+     "title": "전국 법원장들 오늘 모인다…'대법원장 탄핵' 규탄 의견 내나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480027?sid=102"
     },
     {
-     "title": "내란 2년, 불똥은 사법부로…與 '조희대 탄핵' 속 민생 고민",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T20:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216865?sid=100"
+     "title": "대법원장 탄핵 국면 속 오늘 전국법원장회의…탄핵 반대 동참 주목",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326317?sid=102"
     }
    ]
   },
@@ -143,9 +110,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 2004,
-  "matched": 955,
-  "avgLeadMin": 748,
+  "matched": 957,
+  "avgLeadMin": 747,
   "recent": [
+   {
+    "keyword": "헬기 이송 영아 수사",
+    "hitKeyword": "목포 영아 학대 수사",
+    "hitAt": "2026-12-04T06:00:00+09:00",
+    "leadMin": 489
+   },
+   {
+    "keyword": "세무사 수석 영장 기각",
+    "hitKeyword": "세무냥이 영장 기각",
+    "hitAt": "2026-12-04T06:00:00+09:00",
+    "leadMin": 469
+   },
    {
     "keyword": "세종 중학교 흉기 사건",
     "hitKeyword": "세종 흉기 피습 유족 증언",
@@ -193,18 +172,6 @@
     "hitKeyword": "박주호 안나 넷째 출산",
     "hitAt": "2026-12-03T22:30:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "대한항공 KB손해보험 승리",
-    "hitKeyword": "대한항공 셧아웃패",
-    "hitAt": "2026-12-03T22:00:00+09:00",
-    "leadMin": 8623
-   },
-   {
-    "keyword": "대한항공 3연승",
-    "hitKeyword": "대한항공 셧아웃패",
-    "hitAt": "2026-12-03T22:00:00+09:00",
-    "leadMin": 8613
    }
   ]
  }
