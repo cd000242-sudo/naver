@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T23:04:41.581Z",
+ "builtAt": "2026-12-03T23:14:45.182Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,99 @@
  "measured": 22,
  "candidates": [
   {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T21:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美반도체 훈풍…프리마켓서 삼성전자 3%↑ SK하닉 5%↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T23:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363069?sid=101"
+    },
+    {
+     "title": "[속보] 삼성전자·SK하이닉스 프리마켓서 동반 급등 … 美 반도체주 강...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T23:08:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450018.html"
+    },
+    {
+     "title": "[뉴욕증시] 엔비디아 약세 속 반도체·보안주 강세…혼조 마감",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-03T23:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091244"
+    }
+   ]
+  },
+  {
    "keyword": "보안 취약점",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T21:42:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-03T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI發 암호 위협에 글로벌 은행업계 보안 교체비 최대 250억달러",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-03T23:06:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120408022361939a1f309431_1"
+    },
+    {
+     "title": "“지금까지 사둔 거 어떡하지”…美 정부·빅테크 보안 경고 나오자 비...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689323?sid=104"
+    },
     {
      "title": "[탐방] 삼성 사내벤처서 보안 전문기업으로…유넷시스템즈의 기술 확장",
      "press": "economytalk.kr",
      "publishedAt": "2026-12-03T22:58:00.000Z",
      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425697"
-    },
-    {
-     "title": "AI發 암호체계 위협…보안주 뛰고 가상화폐주 추락 [투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732400?sid=101"
-    },
-    {
-     "title": "비트코인, 2년 만에 5만 달러선 붕괴…AI·양자 보안 경고에 '공포 매도...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-03T22:46:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68927"
     }
    ]
   },
   {
-   "keyword": "다우 존스 산업평균지수",
+   "keyword": "sk바이오팜",
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T21:36:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 보안 위협에 뉴욕증시 혼조…다우 0.2%↓",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-03T22:40:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367049"
+     "title": "SK바이오팜, 美 바이오헤이븐 '뇌전증 신약' 글로벌 독점권 확보…1조원...",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-03T23:06:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110590"
     },
     {
-     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-03T22:32:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59682"
+     "title": "SK바이오팜·바이오헤이븐, 오파칼림 라이선스 종결",
+     "press": "dailymedi.com",
+     "publishedAt": "2026-12-03T22:18:00.000Z",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943281"
     },
     {
-     "title": "[뉴욕증시] 비트코인 급락 충격 속 나스닥 반등…다우 7거래일 랠리 멈...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-03T22:16:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304922"
+     "title": "SK바이오팜, 오파칼림 1조 계약 종결…추가 임상비 부담 상한 비대칭",
+     "press": "medicopharma.co.kr",
+     "publishedAt": "2026-12-03T22:12:00.000Z",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70793"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-03T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"연예인 DC 엄청 해달라 졸랐다\"...조세호, 뜻밖의 과거 폭로에 당황",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-03T23:12:00.000Z",
+     "link": "https://www.insight.co.kr/news/584746"
+    },
     {
      "title": "조세호, 결국 고개 숙였다…\"연예인 DC 해달라고 졸라\" 과거 소환에 진...",
      "press": "tenasia.co.kr",
@@ -98,12 +136,70 @@
      "press": "segye.com",
      "publishedAt": "2026-12-03T22:17:00.000Z",
      "link": "https://m.entertain.naver.com/article/022/0004180426"
+    }
+   ]
+  },
+  {
+   "keyword": "이민",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산시-출입국·외국인청, 부산형 이민정책 협력체계 구축",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363072?sid=102"
     },
     {
-     "title": "“연예인 DC 요구”…조세호, 과거 안경 구매 폭로에 “진심으로 사과”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-03T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762761"
+     "title": "“이민단속 ICE 협력 의무화는 위헌” 이민사회, 켐프 주지사·셰리프 7...",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-03T22:58:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261203145732674"
+    },
+    {
+     "title": "부산형 이민정책 구축…유학·의료관광·크루즈관광 협력",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480105?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 본격화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 법원장들 오늘 모인다…‘조희대 탄핵 반대’ 목소리 내나",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-03T23:14:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327367/?sc=Naver"
+    },
+    {
+     "title": "전국법원장회의에 조희대도 참석…'탄핵 추진' 입장 나올까",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655189?sid=102"
+    },
+    {
+     "title": "전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-03T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835354?sid=102"
     }
    ]
   }
@@ -111,8 +207,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2005,
-  "matched": 964,
-  "avgLeadMin": 735,
+  "matched": 960,
+  "avgLeadMin": 732,
   "recent": [
    {
     "keyword": "SK하이닉스 전담 조직 신설",
