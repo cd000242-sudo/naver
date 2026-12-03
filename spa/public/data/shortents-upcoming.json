@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T04:37:54.310Z",
+ "builtAt": "2026-12-03T04:47:57.620Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "현대차 울산 전기차 준공식",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 44,
-   "recent20": 20,
-   "press": 36,
-   "firstArticleAt": "2026-12-03T03:08:00.000Z",
+   "articles90": 48,
+   "recent20": 19,
+   "press": 40,
+   "firstArticleAt": "2026-12-03T03:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 30년 만에 국내 신공장…울산서 GV90 생산",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261203500324"
+     "title": "현대차, 울산EV공장 준공…2조6000억원 투입·연산 20만대 생산",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-03T04:44:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510832"
     },
     {
-     "title": "현대차. 2조6000억 들인 울산EV공장 준공...30년 만에 국내 새 생산기지",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207214"
+     "title": "현대차, 울산 전기차 공장 준공…GV90 만든 기술, 국내외로 넓힌다",
+     "press": "the-pr.co.kr",
+     "publishedAt": "2026-12-03T04:44:00.000Z",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63611"
     },
     {
-     "title": "“2조6000억원 투자”…현대차, 연산 20만대 규모 ‘울산EV공장’ 준공",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772793?sid=103"
+     "title": "정의선 \"울산 EV 공장, 미래車 전환 이정표\"…현대차, 30년 만에 신공장",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203094940635"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 태권도 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 45,
+   "recent20": 18,
+   "press": 38,
+   "firstArticleAt": "2026-12-03T03:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국 종주국 위상 위기… 北 태권도 유네스코 등재",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890018"
+    },
+    {
+     "title": "종주국 아닌가…북한 태권도 단독으로 '유네스코 유산'",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55495"
+    },
+    {
+     "title": "북한, 태권도 유네스코 단독 등재…'남북 공동' 무산",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327293/?sc=Naver"
     }
    ]
   },
@@ -50,127 +82,94 @@
     "nate",
     "daum"
    ],
-   "articles90": 48,
-   "recent20": 6,
-   "press": 33,
-   "firstArticleAt": "2026-12-03T03:10:00.000Z",
+   "articles90": 49,
+   "recent20": 11,
+   "press": 34,
+   "firstArticleAt": "2026-12-03T03:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김건희 '매관매직' 징역 5년 확정…\"무죄 선고했어야\"(종합)",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558106?sid=102"
+     "title": "김건희 ‘매관매직’ 혐의 징역 5년 확정…추징금 2440만원",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T04:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772804?sid=102"
     },
     {
-     "title": "김건희 '매관매직' 징역 5년 확정… 총 형량 9년으로",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194380?sid=102"
+     "title": "김건희 '매관매직' 징역 5년 확정... 바쉐론 시계는 무죄",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889385"
     },
     {
-     "title": "'매관매직' 징역 5년 확정에…권노갑까지 소환한 김건희 측 \"무죄여야\" ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419661?sid=102"
+     "title": "김건희 '매관매직' 징역 5년 확정…총 형량 9년으로",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932565?sid=102"
     }
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 35,
-   "recent20": 9,
-   "press": 30,
-   "firstArticleAt": "2026-12-03T03:36:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 태권도 유네스코 단독 등재… 이 대통령 \"안타깝다\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-03T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194381?sid=102"
-    },
-    {
-     "title": "[속보]북한, 태권도 유네스코 단독 등재…'남북 공동 등재' 끝내 무산",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-03T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122798?sid=103"
-    },
-    {
-     "title": "북한에 먼저 돌아간 태권도 유네스코 등재…한국은 빨라야 2030년 [종합...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-03T04:36:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2656428"
-    }
-   ]
-  },
-  {
-   "keyword": "lafc",
+   "keyword": "손흥민",
    "sources": [
     "google"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-03T03:35:00.000Z",
+   "articles90": 36,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-03T03:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "Son, LAFC out of MLS playoffs after loss to Jeong, St. Louis City",
-     "press": "en.yna.co.kr",
-     "publishedAt": "2026-12-03T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016478733?sid=104"
+     "title": "'손흥민 침묵' LAFC, 세인트루이스에 0-1 패배…MLS컵 탈락",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/666/0000134956"
     },
     {
-     "title": "'손흥민 풀타임에도' LAFC, 세인트루이스에 0-1 패배…MLS컵 탈락",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-03T04:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110200564724"
+     "title": "‘손흥민 시즌 마감’ LAFC, 세인트루이스에 0-1 패배…PO 1라운드 탈락",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030130"
     },
     {
-     "title": "손흥민의 LAFC, 세인트루이스에 0-1 덜미…MLS컵 PO 1R 탈락",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T04:28:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014361591"
+     "title": "[MLS REVIEW] 손흥민 우승 도전 끝…LAFC, 세인트루이스 시티에 0-1 패배→...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-03T04:41:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227588"
     }
    ]
   },
   {
    "keyword": "게임 플레이커넥트 공개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
+   "articles90": 25,
+   "recent20": 6,
    "press": 21,
-   "firstArticleAt": "2026-12-03T03:08:00.000Z",
+   "firstArticleAt": "2026-12-03T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "넥슨·삼성전자, 게임 밖에서도 소통하는 '플레이커넥트' 첫 공개",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-03T04:28:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134512"
+     "title": "삼성전자-넥슨, 게이밍 서비스 '플레이커넥트' 공개…게임과 일상 잇는...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155636"
     },
     {
-     "title": "[현장] 게임 접속 없이 출석체크 뚝딱...삼성전자·넥슨, '플레이커넥트...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-03T04:24:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510784"
+     "title": "게임 안 켜도 갤럭시로 길드 대화…삼성·넥슨 21일 시범 운영",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166600?sid=105"
     },
     {
-     "title": "\"게임과 일상 허문다\"…넥슨·삼성전자, '플레이커넥트' 출시",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-03T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053231?sid=105"
+     "title": "넥슨·삼성전자, 게임과 일상 경계 허문다... '플레이커넥트' 첫 공개",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-03T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492879?sid=105"
     }
    ]
   },
@@ -179,62 +178,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 10,
+   "articles90": 23,
+   "recent20": 8,
    "press": 18,
-   "firstArticleAt": "2026-12-03T03:10:00.000Z",
+   "firstArticleAt": "2026-12-03T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정의선 회장 \"전기차 세액공제 감사…EV 가격 낮출 방법 모색\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558108?sid=103"
-    },
-    {
-     "title": "GV90 차량 살펴보는 한성숙·정의선",
+     "title": "GV90 생산라인 둘러보는 한성숙·정의선",
      "press": "news1.kr",
-     "publishedAt": "2026-12-03T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009325053?sid=102"
+     "publishedAt": "2026-12-03T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325093?sid=102"
     },
     {
-     "title": "[현장] 현대차 울산 EV공장 준공…정의선 “전동화 전환 중요 이정표”",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-03T04:30:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=2026120313243636617492587736_18"
+     "title": "정의선 \"울산 EV 공장, 미래車 전환 이정표\"…현대차, 30년 만에 신공장",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203094940635"
+    },
+    {
+     "title": "현대차 울산EV공장 준공…나란히 선 한성숙·정의선",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325071?sid=102"
     }
    ]
   },
   {
-   "keyword": "인권위 윤석열 방어권 사과",
+   "keyword": "윤석열 방어권 권고 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T03:08:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-03T03:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "인권위, '尹 방어권 보장 권고' 관련 대국민 사과…\"중대한 과오\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-03T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143539?sid=102"
+     "title": "인권위 '윤석열 방어권 보장' 대국민 사과…위원장 불참",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932567?sid=102"
     },
     {
-     "title": "인권위, 안창호 불참 속 '尹 방어권 보장 권고' 대국민 사과‥\"중대한 ...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539756?sid=102"
+     "title": "인권위, '윤석열 방어권 보장' 대국민 사과…\"중대한 과오\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450278?sid=102"
     },
     {
-     "title": "‘尹 방어권’ 권고했던 인권위, 2년 만에 대국민 사과…안창호는 불참",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705692?sid=102"
+     "title": "인권위 '尹 방어권 보장 권고' 대국민 사과…\"국민 신뢰 훼손\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T04:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203111808213"
     }
    ]
   },
@@ -244,13 +243,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 7,
+   "articles90": 14,
+   "recent20": 5,
+   "press": 8,
    "firstArticleAt": "2026-12-03T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'올해의 선수' 구자욱, 서울 집 계약설에 발끈…\"도가 지나쳐\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:43:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009325091"
+    },
     {
      "title": "[포토] 영광의 푸른피의 수상자들",
      "press": "sportsseoul.com",
@@ -262,12 +267,70 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-03T04:34:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/088/0001043800"
+    }
+   ]
+  },
+  {
+   "keyword": "계엄 2년, 청년의 요구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T03:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[12·3 비상계엄 2년②] 버티기서 여론전까지 두 쪽 난 광장",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-03T04:40:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108573"
     },
     {
-     "title": "'스포츠서울 올해의 선수' 구자욱, 정규리그 타격왕·KS MVP에 최고 영예...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T04:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292431"
+     "title": "[오마이포토] 내란 막은 청년들의 요구, \"빛의 혁명 완수하라\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-03T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538194?sid=102"
+    },
+    {
+     "title": "[계엄 2년] ②'내란의 강' 못 건너는 보수…쪼개진 국민의힘과 꿈틀대는...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T04:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000718"
+    }
+   ]
+  },
+  {
+   "keyword": "민주당 의원들 서울의 밤 관람",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T03:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울의 밤 단체 관람하는 민주당",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325088?sid=100"
+    },
+    {
+     "title": "단체 관람하는 김민석 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325085?sid=100"
+    },
+    {
+     "title": "서울의 밤 단체 관람하는 더불어민주당",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325076?sid=100"
     }
    ]
   },
@@ -276,10 +339,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T03:11:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T03:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -304,44 +367,12 @@
    ]
   },
   {
-   "keyword": "2026 미국 수입상담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[SHOT+] 미국 수입상담회",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419652?sid=100"
-    },
-    {
-     "title": "무역협회 ‘2026 미국 수입상담회’ 개최",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:16:00.000Z",
-     "link": "https://www.naeil.com/news/read/611111?ref=naver"
-    },
-    {
-     "title": "2026 미국 수입상담회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014361412?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "엔화 환율",
    "sources": [
     "daum"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T03:26:00.000Z",
    "exclusive": false,
@@ -368,82 +399,24 @@
    ]
   },
   {
-   "keyword": "대법원장 탄핵 반대 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T03:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "예산안 고비 넘긴 범여권, ‘조희대 탄핵’ 속도 낸다",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611055?ref=naver"
-    },
-    {
-     "title": "[뉴스in뉴스] 초유의 대법원장 탄핵?…사법부 집단행동 나서나",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306261?sid=102"
-    },
-    {
-     "title": "7일 서울·8일 청주·9일 부산… 대법원장 탄핵반대 ‘법원 목소리’ 커...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837423?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[AI 카드뉴스] 별점 5점 리뷰, 어디까지 믿어도 될까?",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T04:34:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000892"
-    },
-    {
-     "title": "[뉴스+]현대모비스는 로봇 손, 삼성, LG는 휴머노이드…CES 2027서 격돌",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-03T04:32:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120884"
-    },
-    {
-     "title": "[포토뉴스]베트남서 ‘화천산천어축제 해외 설명회’ 열려",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-03T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235255?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "대한전선",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-03T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대한전선 18.77% 올라 2만4050원…인기종목 중 상승률 최고",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-03T04:42:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242737"
+    },
     {
      "title": "[산업 Pick] 한화·대한전선·고려아연, ESG 최상위 등급·한미 핵심광물...",
      "press": "lcnews.co.kr",
@@ -455,25 +428,82 @@
      "press": "widedaily.com",
      "publishedAt": "2026-12-03T04:12:00.000Z",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=305463"
+    }
+   ]
+  },
+  {
+   "keyword": "2026 미국 수입상담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T03:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[SHOT+] 미국 수입상담회",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006419652?sid=100"
     },
     {
-     "title": "SK하이닉스·삼성전자 거래 33% 감소…대한전선 2.7배↑",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-03T03:44:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1796269362694275276"
+     "title": "무역협회 ‘2026 미국 수입상담회’ 개최",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://www.naeil.com/news/read/611111?ref=naver"
+    },
+    {
+     "title": "2026 미국 수입상담회 둘러보는 김정관 장관",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361409?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 15,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스워커_HS효성첨단소재] 평가대상 기업 중 1% 수준…CDP 기후변화·수...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517706"
+    },
+    {
+     "title": "[뉴스워커_농심] 일본 수출용 라면이 국내로 돌아왔다…'삼계탕라면' 14...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517711"
+    },
+    {
+     "title": "[뉴스워커_안태준 의원] 경기 광주시 내년 국비 1684억원 확보…철도·도...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-03T04:46:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517680"
     }
    ]
   },
   {
    "keyword": "오세훈 시장, 경비노동자 점검",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T03:16:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-03T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -484,25 +514,57 @@
      "link": "https://www.newspim.com/news/view/20261203000757"
     },
     {
-     "title": "경비노동자 휴게시설 점검하는 오세훈 시장",
+     "title": "경비 노동자 근무환경 점검하는 오세훈 시장",
      "press": "newspim.com",
      "publishedAt": "2026-12-03T03:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000781"
+     "link": "https://www.newspim.com/news/view/20261203000780"
     },
     {
-     "title": "경비 노동자 휴게실 방문한 오세훈 시장",
+     "title": "경비 노동자 휴게시설 둘러보는 오세훈 시장",
      "press": "newspim.com",
      "publishedAt": "2026-12-03T03:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000779"
+     "link": "https://www.newspim.com/news/view/20261203000778"
+    }
+   ]
+  },
+  {
+   "keyword": "부산국제아동도서전 개막",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-03T03:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "책으로 떠나는 미지의 세계… 부산국제아동도서전 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478673?sid=101"
+    },
+    {
+     "title": "세계 어린이책 한자리에… 부산국제아동도서전 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016478666?sid=101"
+    },
+    {
+     "title": "부산국제아동도서전 개막",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361417?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2034,
-  "matched": 954,
-  "avgLeadMin": 708,
+  "flagged": 2035,
+  "matched": 952,
+  "avgLeadMin": 705,
   "recent": [
    {
     "keyword": "윤다훈 얼굴 시술 고백",
