@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T21:24:04.265Z",
+ "builtAt": "2026-12-03T21:34:07.575Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "젠슨 황 상원 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 20,
-   "press": 30,
-   "firstArticleAt": "2026-12-03T20:02:00.000Z",
-   "exclusive": false,
+   "articles90": 49,
+   "recent20": 15,
+   "press": 34,
+   "firstArticleAt": "2026-12-03T20:10:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 “앨리스 황과 올해 초까지 불륜… 스파이 의혹 보도 보고 알아...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-03T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209329?sid=104"
+     "title": "[속보] 뉴욕증시, '젠슨 황 청문회·AI發 보안 우려' 혼조 마감…나스닥...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-03T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162744?sid=104"
     },
     {
-     "title": "[뉴욕마감]젠슨 황 공개 청문회·AI 암호 해독 공포에도 나스닥 0.34% 상...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326352?sid=101"
+     "title": "[속보]뉴욕증시, '젠슨 황 청문회·AI발 보안 우려' 혼조…나스닥 0.3%↑",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166705?sid=101"
     },
     {
-     "title": "매서웠던 '젠슨 황' 청문회…\"반도체 칩 컴퓨터 中 밀수\" 첫 인정",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216869?sid=104"
+     "title": "젠슨 황, 美 상원 청문회에서 '中 간첩 의혹' 엘리스 황과 성관계 공식...",
+     "press": "monthly.chosun.com",
+     "publishedAt": "2026-12-03T21:28:00.000Z",
+     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72199"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-12-03T20:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "계엄 2년에도 엇갈린 국힘…비당권파 “사과” 장동혁 “與 진짜 내란”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689296?sid=100"
+    },
     {
      "title": "'계엄 선포' 영상 틀고 환호‥내란 재연하는 극우?",
      "press": "imnews.imbc.com",
@@ -65,12 +71,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-03T21:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012306697?sid=100"
-    },
-    {
-     "title": "계엄 2주년 '추가 사과' 없이 충남 찾은 장동혁…'국민 눈높이' 우려도",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162736?sid=100"
     }
    ]
   },
@@ -82,10 +82,16 @@
    "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-03T20:00:00.000Z",
+   "firstArticleAt": "2026-12-03T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "윤 ‘평양 무인기 투입’ 오늘 2심 선고…1심 징역 30년",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306700?sid=100"
+    },
     {
      "title": "윤석열 ‘평양무인기 투입 작전’ 2심 오늘 선고…1심 징역 30년",
      "press": "kukinews.com",
@@ -97,32 +103,27 @@
      "press": "mediatoday.co.kr",
      "publishedAt": "2026-12-03T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/006/0000139104?sid=102"
-    },
-    {
-     "title": "‘평양 무인기 투입’ 윤석열 오늘 2심 선고…‘일반이적’ 등 혐의 1심...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T20:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837519?sid=102"
     }
    ]
   },
   {
    "keyword": "검사",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-03T21:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194110"
+     "title": "HK이노엔 의료기기 사업 보폭 확대, 진단검사에서 혈당관리까지",
+     "press": "newsmp.com",
+     "publishedAt": "2026-12-03T21:32:00.000Z",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=259706"
     },
     {
      "title": "[2026 공동탐사포럼] (2) AI로 지하공동 자동탐사…장비 성능검사 제도 ...",
@@ -131,36 +132,37 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031059592910808"
     },
     {
-     "title": "반도체 검사장비 실적 견인…테크윙, 본업 회복에 '매각차익' [실적why]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326347?sid=101"
+     "title": "쌍둥이 개그맨 이상호 이상민 모친, 치매 검사 후 “엄마가 아파 미안해...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-03T21:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194110"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 논의 중",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
-    },
-    {
      "title": "여야, 예산 마치고 '조희대 탄핵' 국면으로…주도권 잡을 정당은 어디 ...",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-03T21:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003162735?sid=100"
+    },
+    {
+     "title": "세계 최대 법관단체 “曺 탄핵 추진 중단해야”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180416?sid=102"
     },
     {
      "title": "오늘 전국법원장회의… 사법부 수뇌부도 '탄핵'에 목소리 낼까",
@@ -171,44 +173,80 @@
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
+   "keyword": "근육",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-03T20:00:00.000Z",
+   "firstArticleAt": "2026-12-03T20:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "북한 태권도, 유네스코 인류무형문화유산 등재",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-03T21:02:00.000Z",
-     "link": "https://www.voakorea.com/a/unesco_tawkwondo/8230900.html"
+     "title": "이시영, 애둘맘 맞아? 쩍 갈라진 등 근육 ‘깜짝’",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T21:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130433"
     },
     {
-     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442008?sid=103"
+     "title": "나이 들수록 근육에 지방 쌓인다…근력 약해지는 또 다른 이유",
+     "press": "kpanews.co.kr",
+     "publishedAt": "2026-12-03T20:52:00.000Z",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550602"
     },
     {
-     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
+     "title": "[오피셜] ‘충격’ 공식발표 “햄스트링 근육 부상 확인” 이강인과 맞...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-03T20:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144171"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 956,
-  "avgLeadMin": 742,
+  "flagged": 2004,
+  "matched": 959,
+  "avgLeadMin": 746,
   "recent": [
+   {
+    "keyword": "게임",
+    "hitKeyword": "아시안게임 병역특례 폐지 검토",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 4079
+   },
+   {
+    "keyword": "주가",
+    "hitKeyword": "삼전닉스 주가 상승",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 1072
+   },
+   {
+    "keyword": "19년 만에 최저 환율",
+    "hitKeyword": "비트코인 2년 만에 최저",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 901
+   },
+   {
+    "keyword": "병역",
+    "hitKeyword": "아시안게임 병역특례 폐지 검토",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 489
+   },
+   {
+    "keyword": "세무사 구속영장 기각",
+    "hitKeyword": "강서구 방사선사 구속영장",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 348
+   },
+   {
+    "keyword": "젠슨 황",
+    "hitKeyword": "젠슨 황 칩 밀반입 인정",
+    "hitAt": "2026-12-04T06:30:00+09:00",
+    "leadMin": 107
+   },
    {
     "keyword": "헬기 이송 영아 수사",
     "hitKeyword": "목포 영아 학대 수사",
@@ -232,42 +270,6 @@
     "hitKeyword": "LG 정관장 연승 저지",
     "hitAt": "2026-12-03T23:30:00+09:00",
     "leadMin": 79
-   },
-   {
-    "keyword": "LG 정관장 7연승 저지",
-    "hitKeyword": "LG 정관장 연승 저지",
-    "hitAt": "2026-12-03T23:30:00+09:00",
-    "leadMin": 59
-   },
-   {
-    "keyword": "GS칼텍스 선두 탈환",
-    "hitKeyword": "GS칼텍스 6연승",
-    "hitAt": "2026-12-03T23:00:00+09:00",
-    "leadMin": 8663
-   },
-   {
-    "keyword": "스토킹",
-    "hitKeyword": "세종 흉기난동 스토킹",
-    "hitAt": "2026-12-03T23:00:00+09:00",
-    "leadMin": 1780
-   },
-   {
-    "keyword": "빅테크 암호체계 개편 촉구",
-    "hitKeyword": "빅테크 암호체계 개편 촉구",
-    "hitAt": "2026-12-03T23:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "비트코인 11% 급락",
-    "hitKeyword": "비트코인 급락",
-    "hitAt": "2026-12-03T22:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "박주호 안나 넷째 출산",
-    "hitKeyword": "박주호 안나 넷째 출산",
-    "hitAt": "2026-12-03T22:30:00+09:00",
-    "leadMin": 19
    }
   ]
  }
