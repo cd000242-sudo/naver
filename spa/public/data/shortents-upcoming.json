@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T14:41:35.689Z",
+ "builtAt": "2026-12-03T14:51:39.342Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 6,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T13:13:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T13:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,6 +39,38 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-03T13:41:00.000Z",
      "link": "https://www.newspim.com/news/view/20261203001427"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T13:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 “원광보건대 졸업 이력 누락 사과”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T14:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889184?sid=100"
+    },
+    {
+     "title": "한준호 \"계엄 잘못 바로잡겠다\"...위장전입 의혹은 부인",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-03T14:32:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108601"
+    },
+    {
+     "title": "한준호 \"원광보건대 졸업 누락, 사과\"...인사청문요청안에 '연세대 졸업...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-03T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122840?sid=100"
     }
    ]
   },
@@ -68,42 +100,10 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=849704"
     },
     {
-     "title": "'12·3 국민주권의 날' 첫 기념식...\"내란 꿈꿀 수 없는 나라 만들 것\"",
-     "press": "ytn.co.kr",
+     "title": "‘국민주권의날’ 기념식 참석한 李 “내란 반드시 종식”",
+     "press": "segye.com",
      "publishedAt": "2026-12-03T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441959?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T13:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 \"계엄 잘못 바로잡겠다\"...위장전입 의혹은 부인",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-03T14:32:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108601"
-    },
-    {
-     "title": "한준호 \"원광보건대 졸업 누락, 사과\"...인사청문요청안에 '연세대 졸업...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-03T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122840?sid=100"
-    },
-    {
-     "title": "'연세대 졸업' 한준호, 원광보건대 학력 누락 사과…입학 연도도 달라",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063565?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/022/0004180343?sid=100"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
    "firstArticleAt": "2026-12-03T13:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘부정행위’ 세무사 합격자 구속영장 기각",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306664?sid=102"
+    },
     {
      "title": "세무사 수석 합격자 구속영장 기각…법원 \"증거인멸 우려 낮아\"",
      "press": "jemin.com",
@@ -130,12 +136,38 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-03T13:57:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089786"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 톈진 방문 시찰",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T13:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 국빈 방중 마치고 귀국길, 톈진서 '경제 해법' 구상",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T14:49:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203001434"
     },
     {
-     "title": "‘AI 부정행위’ 세무사 수석 구속영장 기각",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T13:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180337?sid=102"
+     "title": "김정은, 선대 이어 톈진 시찰…방중 마치고 귀국길",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-03T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306661?sid=104"
+    },
+    {
+     "title": "김정은이 고른 빨간 쇼핑백에 리설주 '활짝'…봉투에 적힌 세 글자",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-03T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063567?sid=104"
     }
    ]
   },
@@ -145,7 +177,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T13:29:00.000Z",
    "exclusive": false,
@@ -172,44 +204,12 @@
    ]
   },
   {
-   "keyword": "김정은 톈진 방문 시찰",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T13:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 선대 이어 톈진 시찰…방중 마치고 귀국길",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306661?sid=104"
-    },
-    {
-     "title": "김정은이 고른 빨간 쇼핑백에 리설주 '활짝'…봉투에 적힌 세 글자",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-03T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063567?sid=104"
-    },
-    {
-     "title": "김정은, 톈진항·기업 시찰...밀착 노골화, 비핵화 뒷전",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-03T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002441954?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "세종 중학교 흉기 사건",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-03T14:01:00.000Z",
    "exclusive": false,
@@ -270,8 +270,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1999,
-  "matched": 961,
+  "flagged": 1998,
+  "matched": 960,
   "avgLeadMin": 754,
   "recent": [
    {
