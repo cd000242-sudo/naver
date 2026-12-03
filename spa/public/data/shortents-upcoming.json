@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T09:29:37.901Z",
+ "builtAt": "2026-12-03T09:39:42.701Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "하나증권 각자대표 정영균 박재현",
    "sources": [
     "nate"
    ],
-   "articles90": 94,
-   "recent20": 13,
-   "press": 90,
-   "firstArticleAt": "2026-12-03T08:08:00.000Z",
+   "articles90": 92,
+   "recent20": 9,
+   "press": 88,
+   "firstArticleAt": "2026-12-03T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나증권, 각자대표 체제 전환…IB·WM 수장 분리",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-03T09:22:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228092"
+     "title": "하나증권도 새 CEO 후보 추천...두 전문가가 하나증권 함께 이끈다",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-03T09:38:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173758"
     },
     {
-     "title": "하나증권, 각자대표 체제 전환…정영균·박재현 CEO 후보 추천",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-03T09:22:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209455"
+     "title": "하나금융, 은행장 교체 이어 증권 각자대표 체제…CEO 세대 재편",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-03T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000106686?sid=101"
     },
     {
-     "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 내정",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-03T09:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114132?sid=101"
+     "title": "강성묵 떠나는 하나증권, 각자대표 체제로 전환…IB 정영균·WM 한투 출...",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-03T09:36:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889499"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 76,
-   "recent20": 7,
-   "press": 72,
-   "firstArticleAt": "2026-12-03T08:07:00.000Z",
+   "articles90": 71,
+   "recent20": 4,
+   "press": 67,
+   "firstArticleAt": "2026-12-03T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정남 신한은행장 '패스트 트랙' 발탁 배경은 '기업금융'",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-03T09:34:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722767"
+    },
     {
      "title": "[기업] 김정남 사장, 차기 신한은행장 내정",
      "press": "ytn.co.kr",
@@ -65,59 +71,61 @@
      "press": "insnews.co.kr",
      "publishedAt": "2026-12-03T09:24:00.000Z",
      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94227"
-    },
-    {
-     "title": "신한은행장에 김정남…수탁고 1000조원 시대 연 31년 신한맨",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-03T09:20:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324724"
     }
    ]
   },
   {
    "keyword": "농어촌 기본소득 선정",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 89,
-   "recent20": 16,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T08:20:00.000Z",
+   "articles90": 88,
+   "recent20": 13,
+   "press": 59,
+   "firstArticleAt": "2026-12-03T08:22:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "충북 농어촌 기본소득 '5개 군으로 확대'…동남4군 모두 참여",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-03T09:28:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826295"
+     "title": "양구군, '2027 농어촌 기본소득 시범사업' 최종 선정",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-03T09:38:00.000Z",
+     "link": "http://www.breaknews.com/1256493"
     },
     {
-     "title": "고창군, 농어촌 기본소득 시범사업 선정",
-     "press": "kfenews.co.kr",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669312"
+     "title": "강원 고성·양구군, 2027년 농어촌기본소득 시범사업 신규 대상지로 최...",
+     "press": "gw.newdaily.co.kr",
+     "publishedAt": "2026-12-03T09:36:00.000Z",
+     "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/03/2026120350397.html"
     },
     {
-     "title": "'인구활력 플러스' 영광군, 농어촌 기본소득 시범사업 선정",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454531"
+     "title": "농어촌 기본소득 확산…전남광주 12개군 월 15만원 지급",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-03T09:34:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123380"
     }
    ]
   },
   {
    "keyword": "대한항공 송보영 승진",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 2,
-   "press": 48,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
+   "articles90": 41,
+   "recent20": 1,
+   "press": 41,
+   "firstArticleAt": "2026-12-03T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대한항공, 통합 출범 맞춰 임원 25명 승진…조직 재정비",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-03T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001285408?sid=101"
+    },
     {
      "title": "송보영 아시아나 대표, 통합 대한항공 사장으로…임원 25명 승진",
      "press": "bloter.net",
@@ -129,12 +137,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-03T09:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614072?sid=101"
-    },
-    {
-     "title": "대한항공, 통합 출범 앞두고 임원인사 단행…송보영 사장 승진",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-03T09:06:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603735480430"
     }
    ]
   },
@@ -143,13 +145,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 40,
-   "recent20": 3,
-   "press": 39,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
+   "articles90": 38,
+   "recent20": 2,
+   "press": 38,
+   "firstArticleAt": "2026-12-03T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김형년 두나무 부회장 사의…“불합리한 규제와 싸울 것”",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-03T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493103?sid=101"
+    },
     {
      "title": "두나무 김형년 부회장 사임…\"더 완주 못 해\"",
      "press": "news.bizwatch.co.kr",
@@ -161,60 +169,27 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-03T09:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614110?sid=101"
-    },
-    {
-     "title": "김형년 두나무 부회장 사의…\"과도한 규제·합병 심사 지연\"",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-03T09:16:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633036"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김일성처럼 국빈으로, 김정일처럼 톈진까지…김정은 귀국길(종합2보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326055?sid=104"
-    },
-    {
-     "title": "[그래픽] 북한 김정은 방중 일지",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479811?sid=100"
-    },
-    {
-     "title": "김정은, 톈진항 등 시찰…“도시 건설 경험 교류”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306461?sid=104"
     }
    ]
   },
   {
    "keyword": "항소",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T08:02:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "생활고에 골수암 의심 아내 촉탁 살해 60대…항소심도 징역 2년",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767270?sid=102"
+    },
     {
      "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
      "press": "yna.co.kr",
@@ -226,12 +201,38 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-03T09:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689206?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "윤석열 옥중 기도문",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T08:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "尹·김건희, '계엄 2년' 나란히 옥중기도문…\"나라 존망 위기\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T09:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932709?sid=102"
     },
     {
-     "title": "'횡령 유죄·배임 무죄' 김상철 한컴 회장·공소청 쌍방 항소",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-03T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094262?sid=105"
+     "title": "尹, 옥중 기도문 공개 … \"대적 세력 다스려달라\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-03T09:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350401.html"
+    },
+    {
+     "title": "尹 \"대적하는 세력 다스려 달라\" 옥중 기도문",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614134?sid=102"
     }
    ]
   },
@@ -240,10 +241,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T08:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -304,10 +305,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T08:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,49 +333,23 @@
    ]
   },
   {
-   "keyword": "안보현 사극 신의 구슬 도전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T08:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"피·땀·눈물에 뼈까지 갈아 넣었다\"…안보현♥수현 로맨스→이성민 브...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-03T09:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787411"
-    },
-    {
-     "title": "'첫 사극 주연' 안보현 \"피·땀·눈물에 뼈까지 갈아 넣어\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479770?sid=103"
-    },
-    {
-     "title": "\"피·땀·눈물 갈아 넣었다\"…'신의 구슬', 고려시대 배경 대서사 예고",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-03T08:30:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467362"
-    }
-   ]
-  },
-  {
    "keyword": "태권도",
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-03T08:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "올림픽에선 한국이 키운 태권도, 유네스코엔 北이 먼저 올렸다",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-03T09:32:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/450/0000155797"
+    },
     {
      "title": "[전민우의 마음도장] 끝없는 태권도 대회, 학생 선수의 ‘교실’은 어디...",
      "press": "mookas.com",
@@ -386,51 +361,44 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-03T08:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558263?sid=103"
-    },
-    {
-     "title": "북한 태권도, 유네스코 인류무형유산 단독 등재…'남북 공동' 무산",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888028"
     }
    ]
   },
   {
-   "keyword": "발언하는 이혁 주일대사",
+   "keyword": "국민주권의 날 기념전시",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T08:14:00.000Z",
+   "firstArticleAt": "2026-12-03T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이혁 주일대사 \"한일관계, 수교 이래 가장 좋아\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419899?sid=100"
+     "title": "[Today is] 12월 3일 국민주권의 날···비상계엄 2년, 다시 새기는 헌법...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-03T09:32:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409686"
     },
     {
-     "title": "이혁 주일대사 \"한일관계, 수교 이래 최상…과거사 해결 노력\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-03T08:36:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177462?division=NAVER"
+     "title": "국회, 오늘 '12·3 국민주권의 날' 기념행사",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-03T09:06:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545880"
     },
     {
-     "title": "주일대사 \"한일 관계 수교 이래 가장 좋아…과거사 풀며 협력 확대\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T08:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203155443409"
+     "title": "'국민주권의 날' 첫 기념식…국민의힘 불참",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932696?sid=100"
     }
    ]
   },
   {
    "keyword": "김상욱",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -453,52 +421,38 @@
      "link": "https://n.news.naver.com/mnews/article/047/0002538276?sid=102"
     },
     {
-     "title": "김상욱 “민주당, 조희대 탄핵 실패하면 정계 은퇴할 각오로 추진해야”",
-     "press": "ichannela.com",
+     "title": "\"김상욱 선거법 무혐의 결론‥정쟁 멈춰야\"",
+     "press": "usmbc.co.kr",
      "publishedAt": "2026-12-03T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369537?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국민주권의 날 기념전시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T08:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국회, 오늘 '12·3 국민주권의 날' 기념행사",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-03T09:06:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545880"
-    },
-    {
-     "title": "'국민주권의 날' 첫 기념식…국민의힘 불참",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932696?sid=100"
-    },
-    {
-     "title": "\"기억해야 할 역사\" vs \"계엄이 왜 불법?\"…'국민주권의 날' 두 시선",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006419882?sid=102"
+     "link": "https://www.usmbc.co.kr/NewsArticle/876870"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1994,
-  "matched": 951,
-  "avgLeadMin": 734,
+  "flagged": 1990,
+  "matched": 952,
+  "avgLeadMin": 735,
   "recent": [
+   {
+    "keyword": "100일의 거짓말",
+    "hitKeyword": "100일의 거짓말 종방연",
+    "hitAt": "2026-12-03T18:30:00+09:00",
+    "leadMin": 685
+   },
+   {
+    "keyword": "정의선",
+    "hitKeyword": "정의선 테슬라 격차 인정",
+    "hitAt": "2026-12-03T18:30:00+09:00",
+    "leadMin": 292
+   },
+   {
+    "keyword": "김정은 국빈 방중",
+    "hitKeyword": "김정은 톈진 시찰",
+    "hitAt": "2026-12-03T18:30:00+09:00",
+    "leadMin": 51
+   },
    {
     "keyword": "이만희 보석 허가",
     "hitKeyword": "김세의 보석 허가",
@@ -540,24 +494,6 @@
     "hitKeyword": "코스피 5500선 돌파",
     "hitAt": "2026-12-03T17:00:00+09:00",
     "leadMin": 41
-   },
-   {
-    "keyword": "채수빈 꽃은 미끼야",
-    "hitKeyword": "SBS 꽃은 미끼야",
-    "hitAt": "2026-12-03T17:00:00+09:00",
-    "leadMin": 1
-   },
-   {
-    "keyword": "LG전자 이재명 대통령",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 7218
-   },
-   {
-    "keyword": "LG전자, 멕시코 대학 캠퍼스 개관",
-    "hitKeyword": "LG전자 IPMX 공개",
-    "hitAt": "2026-12-03T16:30:00+09:00",
-    "leadMin": 6102
    }
   ]
  }
