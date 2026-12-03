@@ -51,6 +51,7 @@ import { initContentPolicyDashboard } from './modules/contentPolicyDashboard.js'
 import { initRevenueOperationsDashboard } from './modules/revenueOperationsDashboard.js';
 import { initDailyPublishingPanel } from './modules/dailyPublishingPanel.js';
 import { initLoginManageDialog } from './modules/loginManageDialog.js';
+import { initQuickAgentSelector } from './modules/quickAgentSelector.js';
 import { undoLastImageChange } from './modules/undoImageChange.js';
 import { collectFormData } from './modules/formAndAutomation.js';
 import { resolveFirstHeadingTitleForThumbnail, initThumbnailGenerator, updateThumbnailPreview } from './modules/thumbnailPreview.js';
@@ -954,6 +955,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCategorySelectionListener(); // ✅ 카테고리 모달 이벤트 리스너
   initHeadingImageButton();
   initSettingsModalFunc(); // ✅ [2026-01-25] 환경설정 모달 초기화
+  initQuickAgentSelector();
   // [2026-09-09] 소제목 직접 지정 패널 — 모든 모드 공용(반자동 편집 영역)
   initHeadingControlPanel();
   // [2026-10-13] 글 발행하기 탭을 "원고 가져오기(기본) / 앱에서 생성" 두 흐름으로 — 기존 칸 재배치만.
@@ -985,6 +987,7 @@ document.addEventListener('DOMContentLoaded', () => {
     //   저장값이 비어 엉뚱한 엔진으로 떨어지던 문제는 기본값을 설정에 써 넣는 것으로 막는다.
     try {
       await initStartupAgentAutoSetup();
+      window.dispatchEvent(new Event('text-engine-saved'));
       await refreshAgentQuotaBadge();
     } catch (error) {
       console.warn("[Startup] 에이전트 자동 점검 실패:", error);

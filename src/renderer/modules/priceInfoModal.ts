@@ -1596,6 +1596,7 @@ export async function initPriceInfoModal(): Promise<void> {
         });
 
         if (saveResult.success) {
+          window.dispatchEvent(new Event('text-engine-saved'));
           // ✅ 저장 성공 로그
           console.log('[Settings] 설정 저장 완료:', Object.keys(config).length, '개 항목');
 

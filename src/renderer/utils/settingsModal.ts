@@ -470,6 +470,7 @@ async function saveSettings(): Promise<void> {
 
         // 저장
         await (window as any).api.saveConfig(updatedConfig);
+        window.dispatchEvent(new Event('text-engine-saved'));
 
         // ✅ [2026-02-22 FIX] 저장 후 unified-generator 즉시 동기화
         const savedProvider = safeTextSelection.provider;
