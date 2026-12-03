@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T00:56:35.209Z",
+ "builtAt": "2026-12-03T01:06:38.672Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "CDP 기후변화 등급 획득",
+   "keyword": "CDP 기후변화 A 획득",
    "sources": [
     "nate"
    ],
-   "articles90": 89,
-   "recent20": 18,
+   "articles90": 88,
+   "recent20": 17,
    "press": 65,
-   "firstArticleAt": "2026-12-02T23:40:00.000Z",
+   "firstArticleAt": "2026-12-02T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금호타이어, CDP 기후변화 평가서 첫 최고 등급 A 획득",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261203095150959967191f6c6e_12"
+     "title": "금호타이어, 글로벌 기후변화 평가 최고 등급…2045년 탄소중립 추진",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002731961?sid=101"
     },
     {
-     "title": "대한전선, CDP 기후변화 평가 '리더십' 등급 획득",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492715?sid=105"
+     "title": "대한전선, CDP 기후변화 평가 '리더십 A-' 등급 획득",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613653?sid=101"
     },
     {
-     "title": "신성이엔지, 2년 연속 CDP 기후변화 평가 B등급 획득",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-03T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166550?sid=101"
+     "title": "KB금융, CDP 기후변화 대응 평가 3년 연속 최고등급",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-12-03T01:03:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103036"
     }
    ]
   },
@@ -49,172 +49,178 @@
     "nate"
    ],
    "articles90": 85,
-   "recent20": 44,
-   "press": 51,
-   "firstArticleAt": "2026-12-03T00:23:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "2027년 교육부 예산 119조 2288억 원 확정…고등교육·AI·민생 '전 주기...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T00:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203094940634"
-    },
-    {
-     "title": "무료 지방국립대 5000억, 3세 무상교육 6400억…교육부 내년 예산 119조원...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731943?sid=102"
-    },
-    {
-     "title": "반도체·전력망에 집중 투자... 기후부 25조, 산업부 13조원 확정",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-03T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013207?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 비상계엄 2년",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 50,
-   "recent20": 21,
-   "press": 49,
-   "firstArticleAt": "2026-12-02T23:36:00.000Z",
+   "recent20": 56,
+   "press": 52,
+   "firstArticleAt": "2026-12-03T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 “친위쿠데타 저지한 국민 뜻 따라 분골쇄신할 것”",
+     "title": "LH, 주택공급 위해 내년 64.8조 투자 추진…역대 최대 규모",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-03T01:06:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321431"
+    },
+    {
+     "title": "기후부, 내년 전기차 보조금 2.1조원 투입...지원 대상 13만대 늘린다",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568442"
+    },
+    {
+     "title": "성평등부 내년 예산 2.1조 확정…스토킹·교제폭력 피해자 보호 강화",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688903?sid=100"
-    },
-    {
-     "title": "李대통령 “위대하신 대한국민 감사·존경…분골쇄신하겠다”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180089?sid=100"
-    },
-    {
-     "title": "이 대통령 \"2년 전 쿠데타 좌절시킨 위대한 국민…존경하고 사랑한다\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089360"
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004688908?sid=102"
     }
    ]
   },
   {
-   "keyword": "삼성SDI LFP 첫 출하",
+   "keyword": "삼성SDI LFP ESS 첫 출하",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 13,
-   "press": 45,
-   "firstArticleAt": "2026-12-02T23:28:00.000Z",
+   "articles90": 43,
+   "recent20": 5,
+   "press": 43,
+   "firstArticleAt": "2026-12-02T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성SDI, 미국서 LFP 배터리 탑재 ESS 'SBB 2.0' 첫 출하…북미 공략 강화",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-03T01:00:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126116"
+    },
+    {
+     "title": "삼성SDI, 미국서 LFP 배터리 탑재 'SBB 2.0' 첫 출하",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-03T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001080725?sid=101"
+    },
     {
      "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 첫 출하…북미 고객 공급 본격화",
      "press": "econovill.com",
      "publishedAt": "2026-12-03T00:52:00.000Z",
      "link": "https://www.econovill.com/news/articleView.html?idxno=759377"
-    },
-    {
-     "title": "삼성SDI, 미국서 LFP ESS 배터리 첫 출하…현지 생산 체계 확대",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-03T00:50:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316845"
-    },
-    {
-     "title": "삼성SDI, 美 LFP ESS 'SBB 2.0' 첫 출하",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-03T00:50:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161363"
     }
    ]
   },
   {
-   "keyword": "DL이앤씨 업무지시 제한",
+   "keyword": "두번째 시그널 김혜수 공개",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 36,
-   "recent20": 13,
-   "press": 35,
-   "firstArticleAt": "2026-12-03T00:08:00.000Z",
-   "exclusive": true,
+   "articles90": 22,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-02T23:52:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "DL이앤씨, 이해욱 회장 직접 업무지시 차단… '오너 갑질' 파문 진화 안...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-03T00:52:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68868"
+     "title": "김혜수·이제훈·안재홍, '두번째 시그널' 캐릭터 티저...\"누군가는 해야...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T01:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786750"
     },
     {
-     "title": "DL이앤씨 쇄신안 내놨지만···이해욱 사과·책임은 여전히 제자리",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-03T00:52:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161367"
+     "title": "조진웅 대신 안재홍…'두번째 시그널', 캐릭터 티저·포스터 공개",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006419477"
     },
     {
-     "title": "갑질논란 6일만에 첫 조치..DL이앤씨 이사회 \"이해욱 회장, 직접 업무 지...",
-     "press": "realty.chosun.com",
-     "publishedAt": "2026-12-03T00:50:00.000Z",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120301115.html"
+     "title": "김혜수·이제훈·안재홍 ‘두번째 시그널’, 캐릭터 포스터·티저 공개...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-03T00:48:00.000Z",
+     "link": "http://www.breaknews.com/1256308"
     }
    ]
   },
   {
    "keyword": "김정은 톈진 방문",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 10,
-   "press": 22,
-   "firstArticleAt": "2026-12-02T23:27:00.000Z",
+   "articles90": 34,
+   "recent20": 11,
+   "press": 20,
+   "firstArticleAt": "2026-12-02T23:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "톈진 고문화 거리 둘러보는 김정은",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360572?sid=100"
+     "title": "김정은, '국가 주도 개발' 상징 톈진 시찰…'지방 현대화' 지원 기대(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009324289?sid=100"
     },
     {
-     "title": "김정은 북한 국무위원장, 중국 톈진시 방문",
+     "title": "톈진 방문 위해 베이징 떠나는 김정은",
      "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360566?sid=100"
+     "publishedAt": "2026-12-03T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360602?sid=100"
     },
     {
-     "title": "중국 톈진 방문한 김정은",
+     "title": "밝은 표정의 북한 김정은",
      "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360575?sid=100"
+     "publishedAt": "2026-12-03T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360580?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전기차 세액공제 국회 통과",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-02T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "자동차 업계, 전기차 생산세액공제 국회 통과 환영",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-03T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166549?sid=103"
+    },
+    {
+     "title": "자동차업계 \"전기차 세액공제 국회 통과 환영‥경쟁력 강화 기대\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539696?sid=101"
+    },
+    {
+     "title": "한국자동차모빌리티산업협회, '전기차 국내생산세액공제 국회 통과'에 ...",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-03T00:36:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63256"
     }
    ]
   },
   {
    "keyword": "이강인 1-2 패배",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-02T23:27:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-02T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이강인 53분' 아틀레티코, 바르사에 1-2 패배…리그 3위로",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T00:54:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/448/0000654970"
+    },
     {
      "title": "'아시아 최고' 이강인, 바르셀로나전에서 마주한 현실",
      "press": "ohmynews.com",
@@ -226,22 +232,16 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T00:36:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/003/0014360477"
-    },
-    {
-     "title": "'야말에 무너진 ATM' … 선발 이강인, 조기 교체+슈팅 0개+평점 6.7점",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-03T00:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350058.html"
     }
    ]
   },
   {
-   "keyword": "김민수, 16경기 만의 데뷔골",
+   "keyword": "김민수, 16경기 만에 데뷔골",
    "sources": [
     "nate"
    ],
    "articles90": 12,
-   "recent20": 4,
+   "recent20": 2,
    "press": 12,
    "firstArticleAt": "2026-12-02T23:48:00.000Z",
    "exclusive": false,
@@ -268,98 +268,66 @@
    ]
   },
   {
-   "keyword": "박민영 김현이 추모",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T23:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"다시 만나자\"…박민영, 액션배우 故김현이 추모",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000329934"
-    },
-    {
-     "title": "박민영, 故 김현이 추모…\"나의 예쁜 현이, 다시 만나자\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T00:31:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000237"
-    },
-    {
-     "title": "박민영, 故 김현이 추모…\"다시 만나자\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T00:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557878"
-    }
-   ]
-  },
-  {
    "keyword": "러시아 우크라이나 공습",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-02T23:31:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T00:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "러시아, 우크라 전역 공습…24명 숨지고 독일대사관도 피해",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-03T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407747?sid=104"
+    },
+    {
+     "title": "러, 우크라 공습에 최소 22명 사망…獨·英 대사관도 피해",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-03T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450061?sid=104"
+    },
     {
      "title": "러, 우크라 전역 공습…24명 숨지고 독일대사관도 피해",
      "press": "getnews.co.kr",
      "publishedAt": "2026-12-03T00:22:00.000Z",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889336"
-    },
-    {
-     "title": "“끔찍해” 젤렌스키 격분…러, 우크라 대규모 공습에 24명 숨졌다",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731906?sid=104"
-    },
-    {
-     "title": "러, 우크라 전역 대규모 공습…최소 24명 사망·90명 부상",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216445?sid=104"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 GTC 깜짝 등장",
+   "keyword": "설영우가 아우크스부르크를 8강",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-02T23:29:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T00:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[특징주] 젠슨 황, 우주 데이터센터 구상 재차 강조…우주항공株 강세",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T00:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000268"
+     "title": "'설영우 결승PK 유도'…아우크스부르크, 보훔 꺾고 독일컵 8강행",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000932477"
     },
     {
-     "title": "젠슨 황은 환호 속 복귀했는데…돌연 모습 감춘 '불륜 의혹' 女부사장",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450032?sid=104"
+     "title": "'36일 만의 선발' 설영우, 결승 PK 유도…아우크스부르크, 포칼 8강",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/079/0004216480"
     },
     {
-     "title": "美하원 정보위, 젠슨 황에 9일 청문회 출석 요구",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T00:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000159"
+     "title": "설영우, 결승골 만든 페널티킥 유도…아우크스부르크 포칼 8강 진출",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-03T00:27:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089327"
     }
    ]
   },
@@ -368,10 +336,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-02T23:28:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-02T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -394,137 +362,73 @@
      "link": "http://www.breaknews.com/1256289"
     }
    ]
-  },
-  {
-   "keyword": "리센느 미나미 MC 확정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T00:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'거제 야호' 리센느 미나미, 시상식 MC도 꿰찼다..전현무·장도연과 'MBC...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-03T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005648434"
-    },
-    {
-     "title": "전현무·장도연·미나미, '2026 MBC 방송연예대상' MC 확정…29일 생방송",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000054912"
-    },
-    {
-     "title": "전현무·장도연·미나미, '2026 MBC 방송연예대상' MC 확정",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T00:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000557865"
-    }
-   ]
-  },
-  {
-   "keyword": "크로스2 황정민 캐릭터 스틸",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'크로스2' 황정민·염정아, 캐릭터 스틸",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-03T00:20:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612030147"
-    },
-    {
-     "title": "황정민·염정아 부부, 비밀 임무 수행…윤경호 \"웃음기를 싹 뺀 악역\" (...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-03T00:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495409"
-    },
-    {
-     "title": "돌아온 황정민♥염정아→새로운 윤경호·차인표, ‘크로스2’ 캐릭터 스...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285150"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2011,
-  "matched": 966,
-  "avgLeadMin": 739,
+  "flagged": 2013,
+  "matched": 971,
+  "avgLeadMin": 747,
   "recent": [
+   {
+    "keyword": "정년 연장 노사 협의",
+    "hitKeyword": "65세 정년 연장 추진",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 8466
+   },
+   {
+    "keyword": "5차 국가철도망",
+    "hitKeyword": "5차 국가철도망 공청회",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 1407
+   },
+   {
+    "keyword": "철도망",
+    "hitKeyword": "5차 국가철도망 공청회",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 1345
+   },
+   {
+    "keyword": "워런 버핏 별세",
+    "hitKeyword": "워런 버핏 별세",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "박민영 김현이 추모",
+    "hitKeyword": "박민영 김현이 추모",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 84
+   },
+   {
+    "keyword": "김현이 추모",
+    "hitKeyword": "박민영 김현이 추모",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 74
+   },
+   {
+    "keyword": "박민영 故김현이 추모",
+    "hitKeyword": "박민영 김현이 추모",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "DL이앤씨 업무지시",
+    "hitKeyword": "이해욱 업무지시 배제",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 13
+   },
+   {
+    "keyword": "DL이앤씨 업무지시 제한",
+    "hitKeyword": "이해욱 업무지시 배제",
+    "hitAt": "2026-12-03T10:00:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "성과급",
     "hitKeyword": "국민연금 성과급 지급",
     "hitAt": "2026-12-03T09:30:00+09:00",
     "leadMin": 2364
-   },
-   {
-    "keyword": "모레노 감독",
-    "hitKeyword": "모레노 정식 감독 선임",
-    "hitAt": "2026-12-03T09:30:00+09:00",
-    "leadMin": 84
-   },
-   {
-    "keyword": "아틀레티코 패배",
-    "hitKeyword": "아틀레티코 바르사 패배",
-    "hitAt": "2026-12-03T09:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "중국 엔비디아 GPU 훈련",
-    "hitKeyword": "엔비디아 주가 하락",
-    "hitAt": "2026-12-03T09:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "KT, 소상공인 AI 마케팅 출시",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 5612
-   },
-   {
-    "keyword": "KT 소상공인 AI 마케팅 소마AI 출시",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 5592
-   },
-   {
-    "keyword": "KT 냅냅 서비스 출시",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 2738
-   },
-   {
-    "keyword": "KT 신규 서비스 NAPNAP 출시",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 2718
-   },
-   {
-    "keyword": "상속",
-    "hitKeyword": "버핏 유산 상속",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 1609
-   },
-   {
-    "keyword": "모두의 AI 출시",
-    "hitKeyword": "전국민 AI 서비스 출시",
-    "hitAt": "2026-12-03T09:00:00+09:00",
-    "leadMin": 1347
    }
   ]
  }
