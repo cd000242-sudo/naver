@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T06:48:41.439Z",
+ "builtAt": "2026-12-03T06:58:44.733Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 85,
-   "recent20": 21,
-   "press": 56,
-   "firstArticleAt": "2026-12-03T05:20:00.000Z",
+   "articles90": 87,
+   "recent20": 20,
+   "press": 59,
+   "firstArticleAt": "2026-12-03T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[보도국 지금] 충남 내년 국비 10% 증가…태안군 \"해양 산업 강화\"",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-03T06:44:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=564733"
+     "title": "춘천시, 내년 국비 6565억 원 확보…정원도시 조성 본격 추진",
+     "press": "lak.co.kr",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "http://www.lak.co.kr/news/boardview.php?id=24467"
     },
     {
-     "title": "경북도, 2027년 국비 13조 6603억원 확보…사상 첫 ‘13조원 시대’ 개막",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705774?sid=102"
+     "title": "강원도, 내년 국비 역대 최대 11조3730억원 확보",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772943?sid=102"
     },
     {
-     "title": "울산 내년 국가예산 첫 3조원 돌파…AI·교통·필수의료에 투입",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-03T06:44:00.000Z",
-     "link": "https://www.viva100.com/article/20261203501127"
+     "title": "창원시, 내년 국비 2조 3289억 원 확보…역대 최대",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021305"
     }
    ]
   },
@@ -46,64 +46,33 @@
    "keyword": "서울 아파트값 하락 전환",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 60,
-   "recent20": 12,
-   "press": 47,
-   "firstArticleAt": "2026-12-03T05:20:00.000Z",
+   "articles90": 57,
+   "recent20": 7,
+   "press": 44,
+   "firstArticleAt": "2026-12-03T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 아파트값 140주 만에 하락 전환…강남3구 이어 '마용성'도 약세",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-03T06:46:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126172"
+     "title": "서울 아파트값 하락 전환…강남 내리고 노원·금천 올랐다",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2026-12-03T06:58:00.000Z",
+     "link": "https://dealsite.co.kr/articles/174057"
     },
     {
-     "title": "최태원 장녀 최윤정 수펙스 합류부터 서울 아파트값 하락 전환까지 이시...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-03T06:44:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447925"
+     "title": "서울 아파트값 하락 전환에… 홍지선 국토장관 “한 주 하락보다 한 채...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209247?sid=101"
     },
     {
-     "title": "서울 집값 140주 만에 꺾였다…마용성 동반 하락",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-03T06:42:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031531277900895"
-    }
-   ]
-  },
-  {
-   "keyword": "명예훼손 김세의 보석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 30,
-   "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-03T05:23:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'김수현 명예훼손 혐의' 김세의 보석 석방…\"유튜브 금지\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T06:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362281?sid=102"
-    },
-    {
-     "title": "'김수현 명예훼손 혐의' 김세의 보석 석방…구속 6개월만",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-03T06:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762723"
-    },
-    {
-     "title": "'김수현 명예훼손' 김세의 석방 조건...전자장치 부착-방송·SNS 금지",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T06:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472006"
+     "title": "서울 아파트값 하락 전환…95주 만에 꺾였다",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322911&inflow=N"
     }
    ]
   },
@@ -112,30 +81,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 66,
-   "recent20": 11,
-   "press": 25,
-   "firstArticleAt": "2026-12-03T05:35:00.000Z",
+   "articles90": 67,
+   "recent20": 13,
+   "press": 32,
+   "firstArticleAt": "2026-12-03T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "계엄 2주년 오후 2시 겹친 한동훈 간담회와 윤석열·김건희 옥중기도문",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-03T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001043863?sid=100"
+     "title": "[포토] 계엄 2년 사과한 한동훈… 與 향해선 \"민주공화국 파괴 행위\"",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180220?sid=100"
     },
     {
-     "title": "한동훈, 계엄 2년 맞아 사과…“윤석열, 진솔하게 사과했으면”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T06:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030176"
+     "title": "한동훈, 계엄 2년 만에 대국민 사과···윤석열·장동혁에 동시 압박",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500262"
     },
     {
-     "title": "불법계엄 고개 숙인 한동훈…복당 의지는 꼿꼿[영상]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216704?sid=100"
+     "title": "[속보] 한동훈 “계엄은 잘못된 일…윤석열·장동혁 사과해야”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-03T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163001?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "명예훼손 김세의 보석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 5,
+   "press": 27,
+   "firstArticleAt": "2026-12-03T05:33:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김세의, 전자장치 부착하고 풀려난다…유튜브·SNS 금지",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772942?sid=102"
+    },
+    {
+     "title": "‘배우 김수현 명예훼손’ 김세의 석방…SNS서 사건 언급 금지 조건",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837467?sid=102"
+    },
+    {
+     "title": "'김수현 명예훼손' 김세의, 보석으로 석방…불구속 재판",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-03T06:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361591?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현 신의 구슬 사극",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 60,
+   "recent20": 11,
+   "press": 25,
+   "firstArticleAt": "2026-12-03T05:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"피땀눈물·뼈 갈아\"…'신의 구슬', 안보현·이성민의 역대급 만남(종합...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T06:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000558210"
+    },
+    {
+     "title": "[BS현장] “달리기 빼고 잘 맞아”…안보현X이성민, 사극 액션∙브로맨...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762726"
+    },
+    {
+     "title": "[TD영상] 안보현, '사극 첫 주연' 떨리지만 새로운 도전! '고려시대의 애...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055056"
     }
    ]
   },
@@ -145,30 +178,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-03T05:21:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘대장동 항소 포기’ 비판 정유미 전 검사장, 인사 취소 소송 2심도 승...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689099?sid=102"
+    },
+    {
+     "title": "‘항소포기’ 반발로 ‘강등’ 정유미, 또 승소…“요즘 인사에 모욕감...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-03T06:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889085?sid=102"
+    },
     {
      "title": "'대장동 항소 포기 반발' 정유미 검사장 '강등 취소' 2심도 승소",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-03T06:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001981038?sid=102"
-    },
-    {
-     "title": "\"친한 사람 아무나 앉히면 굴러가나\"…항소심도 이긴 정유미 검사장, 법...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-03T06:46:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089665"
-    },
-    {
-     "title": "'강등 취소' 또 승소 정유미 검사장 \"법무부 인사 망가져 가\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362254?sid=102"
     }
    ]
   },
@@ -178,12 +211,18 @@
     "google"
    ],
    "articles90": 20,
-   "recent20": 5,
+   "recent20": 2,
    "press": 20,
-   "firstArticleAt": "2026-12-03T05:25:00.000Z",
+   "firstArticleAt": "2026-12-03T05:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"목 뒤에 이상한 점이\"…이발사 한마디에 병원 갔다 피부암 발견",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851656?sid=104"
+    },
     {
      "title": "'영정사진' 속 미소→'혈액암 투병' 끝 떠난 故 김보규…친형 \"동생과의...",
      "press": "mhnse.com",
@@ -195,12 +234,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T06:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014362240?sid=102"
-    },
-    {
-     "title": "미 특허 획득 '암 환자식' 이르면 내년 초 국내 상용화 전망",
-     "press": "mkhealth.co.kr",
-     "publishedAt": "2026-12-03T06:36:00.000Z",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81164"
     }
    ]
   },
@@ -209,13 +242,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T05:22:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 中톈진 유제품기업 시찰‥리설주와 우유·요거트 맛봐",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-03T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539801?sid=104"
+    },
     {
      "title": "김정은, 中톈진 유제품기업 시찰…리설주와 우유·요거트 시식",
      "press": "yonhapnewstv.co.kr",
@@ -227,12 +266,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-03T06:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016479346?sid=104"
-    },
-    {
-     "title": "김정은, 톈진서 1박2일 산업 시찰…中 \"국빈방문 성공적\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362182?sid=104"
     }
    ]
   },
@@ -241,30 +274,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
+   "articles90": 22,
    "recent20": 3,
-   "press": 16,
+   "press": 17,
    "firstArticleAt": "2026-12-03T05:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'308억' 구자욱, 삼성 떠나 SSG 랜더스 FA 역사상 최고액 8년 계약",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-03T06:54:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292525"
+    },
+    {
+     "title": "'308억 잭팟' 구자욱 \"계약 규모가 내 가치 완성하는 것 아냐…그라운드...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-03T06:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=786924"
+    },
+    {
      "title": "'308억원에 SSG행' 구자욱 \"삼성 팬들께 죄송…최대 규모 계약 무거운 책...",
      "press": "newsis.com",
      "publishedAt": "2026-12-03T06:41:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/003/0014362270"
+    }
+   ]
+  },
+  {
+   "keyword": "엔화 환율",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T05:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무너지는 원·엔 환율에… 국내 車·소부장 ‘비명’",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689098?sid=101"
     },
     {
-     "title": "SSG가 밝힌 구자욱 계약 막전막후 \"11월26일 첫 만남, 반려견과의 생활도...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-03T06:36:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944680"
+     "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479429?sid=101"
     },
     {
-     "title": "구자욱, SSG와 8년 308억원 FA 계약···역대 최대 규모",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-03T06:30:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409661"
+     "title": "[포토] 지속되는 엔화 약세",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-03T06:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454472"
     }
    ]
   },
@@ -273,12 +338,12 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T05:33:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T05:59:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "김민석, 내란 2주년 '서울의 밤' 관람 \"손 한 번 잡으시죠\"",
@@ -301,34 +366,34 @@
    ]
   },
   {
-   "keyword": "신의 구슬 문무 맞대결 기대해",
+   "keyword": "육아",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T05:46:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"피·땀·눈물·뼈 갈아 넣어\" '신의 구슬', K-사극 열풍 일조할까(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T06:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009325682"
+     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-03T06:28:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
     },
     {
-     "title": "안보현·이성민 뭉쳤다…‘신의 구슬’, 연말 안방 정조준 [현장 LIVE]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T06:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005772924"
+     "title": "제주특별자치도육아종합지원센터, 5개년 발자취 보고서 발간",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-03T06:12:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157572"
     },
     {
-     "title": "'신의 구슬' 정현민 작가 \"'문무', 진심으로 좋은 성과 냈으면…다양한...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-03T06:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055046"
+     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-03T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
     }
    ]
   },
@@ -337,10 +402,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T05:19:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-03T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -365,77 +430,13 @@
    ]
   },
   {
-   "keyword": "엔화 환율",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T05:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 환율] 미국 달러 1,321.30원...엔화 820.53원·유로 1,429.38원",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-03T06:45:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324672"
-    },
-    {
-     "title": "161엔까지 밀린 엔화…美·日, '공동 개입' 카드 또 꺼내나",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-03T06:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162624?sid=104"
-    },
-    {
-     "title": "“이참에 도쿄나 가볼까”…원엔 환율 820원대 ‘뚝’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110064?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "육아",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T05:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대해상, 연말 육아행사 '온 동네가 초대합니다' 개최",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-03T06:28:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242854"
-    },
-    {
-     "title": "누구는 육아시간 쓰고 오후 4시 퇴근…“남은 2시간은 우리 몫이냐” 공...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689064?sid=102"
-    },
-    {
-     "title": "제주특별자치도육아종합지원센터, 5개년 발자취 보고서 발간",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-03T06:12:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157572"
-    }
-   ]
-  },
-  {
    "keyword": "피클",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T05:48:00.000Z",
    "exclusive": false,
@@ -464,9 +465,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2023,
-  "matched": 964,
-  "avgLeadMin": 694,
+  "flagged": 2021,
+  "matched": 961,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "유재석 올해의 방송인상",
