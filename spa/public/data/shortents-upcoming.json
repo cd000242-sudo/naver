@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T16:42:22.947Z",
+ "builtAt": "2026-12-03T16:52:26.558Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-03T15:14:00.000Z",
+   "firstArticleAt": "2026-12-03T15:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479992?sid=104"
+    },
     {
      "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
      "press": "joongang.co.kr",
@@ -33,12 +39,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-03T15:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180366?sid=104"
-    },
-    {
-     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-03T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539894?sid=104"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T15:31:00.000Z",
    "exclusive": false,
@@ -72,38 +72,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-03T15:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570083?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "양자내성암호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T15:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "앤트로픽·오픈AI 등 8개 사, 양자내성암호 전환 촉구…정부는 즉각적 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T15:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180251"
-    },
-    {
-     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570065?sid=104"
-    },
-    {
-     "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 가속 권고",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T15:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849712"
     }
    ]
   }
