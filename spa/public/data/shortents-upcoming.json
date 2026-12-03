@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T12:10:37.448Z",
+ "builtAt": "2026-12-03T12:20:40.620Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "이 대통령 내란 가담자 단죄",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 54,
+   "recent20": 7,
+   "press": 46,
+   "firstArticleAt": "2026-12-03T10:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 \"대법원장 탄핵 반대해 주십시오\"…李대통령 \"이런 데서 그런 얘...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614178?sid=100"
+    },
+    {
+     "title": "이재명 대통령, \"내란의 완전한 종식을 반드시 이뤄내겠다\" [한강로 사진...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-03T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180326?sid=100"
+    },
+    {
+     "title": "李 \"내란 가담자 철저한 단죄…개헌 등 제도적 장치 확고히 마련\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-03T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081090?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "세무사 구속영장 기각",
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 8,
-   "press": 43,
+   "articles90": 52,
+   "recent20": 4,
+   "press": 46,
    "firstArticleAt": "2026-12-03T11:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'AI사용' 세무사 수석 합격자 구속영장 기각",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890291"
+    },
+    {
+     "title": "'AI 부정행위' 세무냥이 구속영장 기각…자수 영향 미쳤나",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216845?sid=102"
+    },
+    {
      "title": "'AI 커닝' 세무사시험 수석, 구속 피했다…법원 \"증거인멸·도망 우려 적...",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-03T12:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001981104?sid=102"
-    },
-    {
-     "title": "법원, 'AI 이용 세무사시험 부정행위 자수' 수석합격자 구속영장 기각",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-03T12:04:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245087"
-    },
-    {
-     "title": "AI로 세무사 시험 부정행위…수석 합격자 구속영장 기각",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-03T11:58:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612032052264634ea13369bfa_1"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 17,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 18,
    "firstArticleAt": "2026-12-03T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이기인 \"대법원장 탄핵 반대해 주십시오\"…李대통령 \"이런 데서 그런 얘...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614178?sid=100"
+    },
     {
      "title": "이기인 \"대법원장 탄핵 반대해달라\" 李 대통령 \"그런 얘기 하는 거 아냐...",
      "press": "hankookilbo.com",
@@ -65,12 +103,6 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-03T12:06:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=133479"
-    },
-    {
-     "title": "개혁신당 이기인, 李 대통령 만나 \"대법원장 탄핵 반대해달라\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-03T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450595?sid=100"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T11:10:00.000Z",
+   "articles90": 36,
+   "recent20": 8,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T11:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "계엄 2년, 국회서 첫 ‘국민주권의 날’ 기념식…국민의힘 지도부 불참",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030275"
+     "title": "국민주권의 날 기념식 불참한 국힘…의원회관 창문엔 '李 재판 재개'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326190?sid=100"
     },
     {
-     "title": "국민주권의날 무대 찢은 이기인...\"내란몰이 멈추자\", \"조희대 탄핵 반...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133479"
+     "title": "국민주권의 날 붙은 '이재명 재판 재개'",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-03T12:16:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513919"
     },
     {
-     "title": "'국민주권의 날 기념식' 참석한 李 대통령 \"내란의 완전한 종식 이뤄낼...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558303?sid=100"
+     "title": "빛의 혁명 2주년 '12.3 국민주권의날' 기념식",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-03T12:16:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513917"
     }
    ]
   },
@@ -111,15 +143,15 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T10:46:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신임 금융위 사무처장에 전요섭 금융정책국장",
+     "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장",
      "press": "hankyung.com",
      "publishedAt": "2026-12-03T12:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005361774?sid=101"
@@ -139,19 +171,51 @@
    ]
   },
   {
+   "keyword": "agf",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T11:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-03T12:06:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
+    },
+    {
+     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
+    },
+    {
+     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
+    }
+   ]
+  },
+  {
    "keyword": "NSC 상임위 한미 현안",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T11:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 ‘쿠팡 과징금’ 압박에…靑 NSC서 ‘미국 기업 차별’ 주장 점검(종...",
+     "title": "“美 기업 공정대우 약속 어겼다”…백악관 쿠팡 압박에 靑 NSC서 대응 ...",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-03T11:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006419960?sid=100"
@@ -176,7 +240,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T10:54:00.000Z",
    "exclusive": false,
@@ -203,38 +267,6 @@
    ]
   },
   {
-   "keyword": "agf",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[AGF 2026] 두둑한 지갑은 필수! 놓치기 아까운 굿즈·출판 부스 15선",
-     "press": "gamechosun.co.kr",
-     "publishedAt": "2026-12-03T12:06:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228484"
-    },
-    {
-     "title": "넥슨·엔씨·넷마블, AGF 2026 집결…웹툰·음악까지 팬덤 경쟁 확대",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065602163727341"
-    },
-    {
-     "title": "로스트 소드, AGF 2026 굿즈샵 오세요",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113687"
-    }
-   ]
-  },
-  {
    "keyword": "공격하는 실바",
    "sources": [
     "signal.bz",
@@ -254,23 +286,23 @@
      "link": "https://m.sports.naver.com/volleyball/article/001/0016479952"
     },
     {
-     "title": "[포토] 실바, 강력한 직선 공격",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T11:16:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
-    },
-    {
      "title": "[포토] 실바, 멀리 보고 때린다",
      "press": "sportschosun.com",
      "publishedAt": "2026-12-03T11:16:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/076/0004472128"
+    },
+    {
+     "title": "[포토] 실바, 강력한 직선 공격",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T11:16:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004472127"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2001,
+  "flagged": 2002,
   "matched": 952,
   "avgLeadMin": 729,
   "recent": [
