@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T17:02:30.056Z",
+ "builtAt": "2026-12-03T17:12:34.093Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T15:33:00.000Z",
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T15:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정...의혹 대부분은 부인",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T17:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002441994?sid=104"
+    },
     {
      "title": "젠슨 황, 첫 공개 청문회서 엔비디아칩 중국 밀반입 인정",
      "press": "yonhapnewstv.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-03T16:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209314?sid=104"
-    },
-    {
-     "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T16:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306679?sid=104"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T15:36:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T15:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
