@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T10:09:54.773Z",
+ "builtAt": "2026-12-03T10:19:58.376Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,30 +17,30 @@
     "nate",
     "daum"
    ],
-   "articles90": 78,
+   "articles90": 60,
    "recent20": 10,
-   "press": 51,
-   "firstArticleAt": "2026-12-03T08:40:00.000Z",
+   "press": 43,
+   "firstArticleAt": "2026-12-03T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임실-고창도 전 주민 '기본소득' 지급",
-     "press": "sjbnews.com",
-     "publishedAt": "2026-12-03T10:07:00.000Z",
-     "link": "https://sjbnews.com/news/news.php?number=894473"
+     "title": "농어촌 기본소득 19개 군 추가 선정…내년 36개 군 주민에 월 15만원",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T10:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732318?sid=101"
     },
     {
-     "title": "고창군, 농어촌 기본소득 시범사업 최종 선정 978억원 확보",
-     "press": "sjbnews.com",
-     "publishedAt": "2026-12-03T10:07:00.000Z",
-     "link": "https://sjbnews.com/news/news.php?number=894470"
+     "title": "고흥군, 농어촌 기본소득 시범사업 선정…내년부터 1인당 월 15만원",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-03T10:10:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612031748008281b3d081a4a8_7"
     },
     {
-     "title": "봉화군도 '농어촌 기본소득' 선정…내년 2월부터 20만원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362705?sid=102"
+     "title": "농어촌기본소득 시범사업서 전남광주 8개 군 선정 전국 최다",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-03T10:10:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1796292474444364001"
     }
    ]
   },
@@ -49,10 +49,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 6,
-   "press": 36,
-   "firstArticleAt": "2026-12-03T08:40:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-03T08:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,17 +77,23 @@
    ]
   },
   {
-   "keyword": "한준호 학력자료 누락 사과",
+   "keyword": "한준호 학력 누락 사과",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 6,
+   "articles90": 23,
+   "recent20": 5,
    "press": 21,
    "firstArticleAt": "2026-12-03T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T10:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362713?sid=100"
+    },
     {
      "title": "한준호 “원광보건대 졸업증명서 누락 사과”…‘IQ는 154’ 밝혀",
      "press": "mk.co.kr",
@@ -99,12 +105,38 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-03T10:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558289?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 현안 NSC 개최",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T09:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국가안보실, 한미 현안 범부처 대응…NSC 상임위 개최",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-03T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493123?sid=101"
     },
     {
-     "title": "연대 편입 한준호, 원광보건대 졸업 이력 누락에…\"국민께 사과\"",
+     "title": "'한미관계 현안 NSC' 개최…재경부·산업부·공정위도 참석",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407902?sid=102"
+     "publishedAt": "2026-12-03T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001407903?sid=100"
+    },
+    {
+     "title": "靑, ‘한미관계 현안 NSC’ 개최…“부처 간 협업체계 구축”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705846?sid=100"
     }
    ]
   },
@@ -113,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T08:40:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "통합 대한항공 첫 수장에 송보영 발탁…17일 새 경영체제 출범",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T10:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849656"
+    },
     {
      "title": "대한항공, 통합 전 임원 25명 승진…아시아나항공 송보영 사장 발탁",
      "press": "asiatime.co.kr",
@@ -131,12 +169,6 @@
      "press": "weekly.hankooki.com",
      "publishedAt": "2026-12-03T09:54:00.000Z",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197142"
-    },
-    {
-     "title": "통합 대한항공 첫 사장에 송보영 아시아나 대표",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-03T09:42:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065605643082532"
     }
    ]
   },
@@ -145,13 +177,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-03T08:41:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김일성·김정일 이어 김정은…3대가 ‘톈진’, 왜?",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369556?sid=100"
+    },
     {
      "title": "北 김정은, 첫 국빈 방중 마쳐",
      "press": "topstarnews.net",
@@ -163,12 +201,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-03T09:40:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=849642"
-    },
-    {
-     "title": "우유·요거트 맛본 김정은 부부…중국 톈진 유제품 기업 시찰",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407898?sid=104"
     }
    ]
   },
@@ -178,7 +210,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-12-03T09:19:00.000Z",
    "exclusive": false,
@@ -205,46 +237,14 @@
    ]
   },
   {
-   "keyword": "서울 집값 하락인가?",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T08:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "95주만에 꺾인 서울 아파트값…강남3구 약세, 한강벨트 확산",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614131?sid=101"
-    },
-    {
-     "title": "1년 뒤 집값 '보합' 38.5% 최다... 직전보다 '상승' 전망 꺾이고 '하락' ...",
-     "press": "meconomynews.com",
-     "publishedAt": "2026-12-03T09:14:00.000Z",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204488"
-    },
-    {
-     "title": "서울 집값 하락에…홍지선 \"한 주 하락보다 한 채 착공\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-03T09:08:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106882"
-    }
-   ]
-  },
-  {
    "keyword": "두나무 부회장 사의 이유 규제",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T08:42:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-03T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,34 +269,34 @@
    ]
   },
   {
-   "keyword": "항소",
+   "keyword": "서울 집값 하락인가?",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-03T08:40:00.000Z",
+   "firstArticleAt": "2026-12-03T08:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전 연인 살해·유기 김영우 항소심서도 징역 23년",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216824?sid=102"
+     "title": "95주만에 꺾인 서울 아파트값…강남3구 약세, 한강벨트 확산",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614131?sid=101"
     },
     {
-     "title": "생활고 시달리다 아내 살해한 60대…항소심도 징역 2년",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-03T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216823?sid=102"
+     "title": "1년 뒤 집값 '보합' 38.5% 최다... 직전보다 '상승' 전망 꺾이고 '하락' ...",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-03T09:14:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204488"
     },
     {
-     "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-03T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016479823?sid=102"
+     "title": "서울 집값 하락에…홍지선 \"한 주 하락보다 한 채 착공\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-03T09:08:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106882"
     }
    ]
   },
@@ -357,10 +357,42 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016479796?sid=100"
     },
     {
-     "title": "전국지역위원장-국회의원 연석회의에 참석한 김민석 대표",
+     "title": "전국지역위원장-국회의원 연석회의 참석하는 김민석 대표",
      "press": "newsis.com",
      "publishedAt": "2026-12-03T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362663?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014362666?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "항소",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T09:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "생활고 시달리다 아내 살해한 60대…항소심도 징역 2년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216823?sid=102"
+    },
+    {
+     "title": "전 연인 살해·유기 김영우 항소심서도 징역 23년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216824?sid=102"
+    },
+    {
+     "title": "광주 화정아이파크 붕괴 항소심서 최고 징역 10년 구형",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T09:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016479823?sid=102"
     }
    ]
   },
@@ -370,10 +402,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T08:42:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -400,9 +432,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1999,
-  "matched": 954,
-  "avgLeadMin": 737,
+  "flagged": 1998,
+  "matched": 952,
+  "avgLeadMin": 739,
   "recent": [
    {
     "keyword": "베스티 해령",
