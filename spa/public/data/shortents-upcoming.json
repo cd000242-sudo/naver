@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T13:51:17.921Z",
+ "builtAt": "2026-12-03T14:01:20.957Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "공격하는 실바",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-03T12:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GS칼텍스, 실바 '트리플 크라운' 활약 속 IBK 침몰",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-03T13:55:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/450/0000155801"
+    },
+    {
+     "title": "GS칼텍스, 실바 통산 4호 트리플크라운 폭발 속 IBK기업은행에 3-2 설욕승...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-03T13:40:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436294"
+    },
+    {
+     "title": "‘에이스’ 실바와 ‘슈퍼 조커’ 유서연…GS칼텍스, IBK 꺾고 전 구단 ...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T13:29:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/020/0003767287"
+    }
+   ]
+  },
   {
    "keyword": "이기인 단식 대법원장 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-03T12:24:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-03T12:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
-    },
     {
      "title": "이기인 \"대법원장 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거...",
      "press": "newspim.com",
      "publishedAt": "2026-12-03T13:41:00.000Z",
      "link": "https://www.newspim.com/news/view/20261203001427"
+    },
+    {
+     "title": "與, 이기인 겨냥 “김혜경 여사 건넨 인사마저 곡해해 홍보에 활용”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570013?sid=100"
     },
     {
      "title": "이기인 \"조희대 탄핵 반대해달라\"…이 대통령 \"이런 데서 그런 얘기 안...",
@@ -76,34 +108,34 @@
    ]
   },
   {
-   "keyword": "LG 정관장 7연승 저지",
+   "keyword": "한준호",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-03T12:28:00.000Z",
+   "firstArticleAt": "2026-12-03T12:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[BK 플레이어] ‘이행 능력 UP’ 대표팀→소속팀 이식, LG 양홍석",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-03T13:09:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089720"
+     "title": "'연세대 졸업' 한준호, 원광보건대 학력 누락 사과…입학 연도도 달라",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-03T13:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063565?sid=100"
     },
     {
-     "title": "[현장분석] 유기상 없었던 LG. 양-양 듀오 37득점 합작. 어떻게 정관장 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T12:52:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004472150"
+     "title": "한준호 측 “IQ 154…회비 미납 멘사 자격 만료”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-03T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837507?sid=100"
     },
     {
-     "title": "LG 양준석 3점슛 4방에 19점 깜짝 활약, 양홍석·굿윈도 좋았다, 정관장...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T12:35:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/117/0004130362"
+     "title": "[종합] 한준호 \"원광보건대 졸업→연세대 원주 편입·신촌서 복수전공…...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T13:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203212123413"
     }
    ]
   },
@@ -140,34 +172,34 @@
    ]
   },
   {
-   "keyword": "한준호",
+   "keyword": "LG 정관장 7연승 저지",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-03T12:22:00.000Z",
+   "firstArticleAt": "2026-12-03T12:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 한준호 \"원광보건대 졸업→연세대 원주 편입·신촌서 복수전공…...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T13:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261203212123413"
+     "title": "[BK 플레이어] ‘이행 능력 UP’ 대표팀→소속팀 이식, LG 양홍석",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-03T13:09:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089720"
     },
     {
-     "title": "한준호 후보자 사과 인사청문 앞두고 학력누락 논란 … 원광보건대학교...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-03T13:10:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633134"
+     "title": "[현장분석] 유기상 없었던 LG. 양-양 듀오 37득점 합작. 어떻게 정관장 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T12:52:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004472150"
     },
     {
-     "title": "한준호 “원광보건대 졸업 누락, 사과드린다”…인사청문요청안에 ‘연...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T13:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486973?sid=100"
+     "title": "LG 양준석 3점슛 4방에 19점 깜짝 활약, 양홍석·굿윈도 좋았다, 정관장...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T12:35:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/117/0004130362"
     }
    ]
   },
@@ -177,7 +209,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-03T12:38:00.000Z",
    "exclusive": false,
@@ -234,11 +266,43 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771931"
     }
    ]
+  },
+  {
+   "keyword": "최요삼 김유나 눈물의 운명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에반, 백혈병 투병 고백…최요삼-김유나 데칼코마니 운명에 눈물 (꼬꼬...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-03T13:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330053"
+    },
+    {
+     "title": "'꼬꼬무' 최요삼·김유나, 생명을 잇는 장기기증의 울림",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-03T13:20:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306136"
+    },
+    {
+     "title": "\"승리의 순간 쓰러진 챔피언 최요삼과 18세 유학생 김유나\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-03T13:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771782"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2003,
+  "flagged": 2004,
   "matched": 959,
   "avgLeadMin": 745,
   "recent": [
