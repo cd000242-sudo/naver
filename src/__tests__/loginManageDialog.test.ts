@@ -65,7 +65,7 @@ describe('로그인 관리 window', () => {
     expect([...dialog().querySelectorAll<HTMLElement>('[data-site]')].map((el) => el.dataset.site))
       .toEqual(['naver', 'instagram', 'dropshot', 'genspark', 'flow', 'agent-claude', 'agent-codex', 'agent-gemini']);
     expect(row('agent-gemini').querySelector('.login-manage-name')!.textContent).toBe('Antigravity (Gemini)');
-    expect([...row('agent-codex').querySelectorAll('button')].map((b) => b.textContent)).toEqual(['로그인', '환경 설정에서 자세히']);
+    expect([...row('agent-codex').querySelectorAll('button')].map((b) => b.textContent)).toEqual(['로그인', '연결 확인', '설치 · 업데이트', '환경 설정에서 자세히']);
   });
 
   it('the settings no longer carry the saved-login lines (one place only)', async () => {

@@ -17,6 +17,8 @@ import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } 
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { performance } from 'node:perf_hooks';
+import { setImmediate as yieldToIo } from 'node:timers/promises';
 import { insertBase64ImageAtCursor, insertImageViaBase64, insertImagesAtCurrentCursor } from '../automation/imageHelpers.js';
 import { ImageUploadNotRetryableError, isImageUploadNotRetryable } from '../automation/imageUploadPreflight.js';
 
@@ -127,18 +129,45 @@ function makeRig(options: {
 }
 
 const logged = (rig: Rig): string => rig.self.log.mock.calls.map((c: unknown[]) => String(c[0])).join('\n');
+// Captured before beforeEach installs the virtual upload clock.
+const realSetTimeout = globalThis.setTimeout;
 
 async function drive<T>(promise: Promise<T>, maxMs = 180_000): Promise<{ value: T; finishedAt: number }> {
   let settled = false;
   const tracked = promise.then(() => undefined, () => undefined).finally(() => { settled = true; });
   void tracked;
   let elapsedMs = 0;
-  while (!settled && elapsedMs < maxMs) {
-    await vi.advanceTimersByTimeAsync(50);
-    elapsedMs += 50;
+  const realDeadline = performance.now() + 10_000;
+  while (!settled) {
+    if (performance.now() >= realDeadline) throw new Error('Upload clock is waiting for real I/O (>10s)');
+    // File access, decoding and module imports use the real event loop. Do not burn the
+    // virtual upload allowance before they can schedule their next upload timer.
+    if (vi.getTimerCount() === 0) { await yieldToIo(); continue; }
+    if (elapsedMs >= maxMs) throw new Error(`Virtual upload budget exceeded (${maxMs}ms)`);
+    const stepMs = Math.min(50, maxMs - elapsedMs);
+    await vi.advanceTimersByTimeAsync(stepMs);
+    elapsedMs += stepMs;
   }
   return { value: await promise, finishedAt: Date.now() };
 }
+
+describe('virtual upload clock driver', () => {
+  it('does not spend the upload budget while real I/O is pending', async () => {
+    const work = new Promise<string>(resolve => {
+      realSetTimeout(() => { setTimeout(() => resolve('uploaded'), 50); }, 30);
+    });
+    try {
+      await expect(drive(work, 100)).resolves.toMatchObject({ value: 'uploaded' });
+    } finally { await vi.runAllTimersAsync(); await work; }
+  });
+
+  it('rejects when the virtual upload budget is exhausted instead of waiting with a stopped clock', async () => {
+    const work = new Promise<string>(resolve => { setTimeout(() => resolve('late'), 200); });
+    try {
+      await expect(drive(work, 100)).rejects.toThrow('Virtual upload budget exceeded (100ms)');
+    } finally { await vi.runAllTimersAsync(); await work; }
+  });
+});
 
 describe('FileChooser upload (insertBase64ImageAtCursor)', () => {
   it('upload that lands after 8 s -> no Base64 fallback, exactly one image', async () => {

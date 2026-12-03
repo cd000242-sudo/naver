@@ -663,6 +663,7 @@ try {
     // [2026-12-01] 로그인 관리 window - after agentConnectFlow (agent [로그인]) and the utils above. Prefixes loginManageAgent* / loginManage*.
     'loginManageAgents.js',
     'loginManageDialog.js',
+    'quickAgentSelector.js',
     'continuousPublishModeHelpers.js',  // ✅ 연속발행 publishMode 해석 헬퍼 (continuousPublishing보다 먼저 로드)
     'continuousPublishing.js',
     'thumbnailStudioCore.js',

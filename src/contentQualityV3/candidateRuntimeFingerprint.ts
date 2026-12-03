@@ -920,6 +920,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/renderer/modules/publishFlowChooser.ts',
   'src/renderer/modules/publishStartPreflight.ts',
   'src/renderer/modules/publishingHandlers.ts',
+  'src/renderer/modules/quickAgentSelector.ts',
   'src/renderer/modules/rendererUtils.ts',
   'src/renderer/modules/retiredImageEngineGate.ts',
   'src/renderer/modules/revenueOperationsDashboard.ts',
