@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T20:03:34.755Z",
+ "builtAt": "2026-12-03T20:13:38.700Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T18:40:00.000Z",
+   "articles90": 36,
+   "recent20": 9,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T18:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기밀 유출했든 말든 트럼프는 젠슨 황 편",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705896?sid=104"
+     "title": "젠슨 황 \"앨리스 황과 사랑한 사이 아니었다\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-03T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547580?sid=101"
     },
     {
-     "title": "젠슨 황, 美 상원 공개 청문회서 \"엔비디아 칩 탑재 컴퓨터 中 밀반입\" ...",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-03T19:48:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467001"
+     "title": "트럼프, 젠슨황 엄호…\"엔비디아에 집중케 해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T20:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932804?sid=104"
     },
     {
-     "title": "\"거짓말하고 있다\"…美 상원, 젠슨 황 3시간30분 추궁",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T19:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614184?sid=101"
+     "title": "젠슨 황, 엔비디아 칩 중국 밀반입 공개 인정",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T20:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932803?sid=104"
     }
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
+   "keyword": "탄핵",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 3,
    "press": 3,
-   "firstArticleAt": "2026-12-03T18:36:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-03T19:35:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+     "title": "내란 2년, 불똥은 사법부로…與 '조희대 탄핵' 속 민생 고민",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-03T20:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216865?sid=100"
+    },
+    {
+     "title": "국힘, '조희대 탄핵·조작기소 특검' 대여투쟁 고삐…주말에도 장외집회",
      "press": "newsis.com",
      "publishedAt": "2026-12-03T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/003/0014362933?sid=100"
     },
     {
-     "title": "北 신청 ‘태권도’ 인류유산에… 남북 공동 등재 무산",
-     "press": "donga.com",
-     "publishedAt": "2026-12-03T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767376?sid=102"
-    },
-    {
-     "title": "[한국은 지금] “북한 태권도 유네스코 인류무형문화유산 단독 등재…한...",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-03T18:36:00.000Z",
-     "link": "https://www.voakorea.com/a/korea-now-120326/8230842.html"
+     "title": "예산안 처리한 與, 조희대 탄핵 추진 본격화…탄핵안 발의 시점 주목",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362928?sid=100"
     }
    ]
   }
