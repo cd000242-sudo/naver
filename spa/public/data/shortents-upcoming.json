@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T04:07:43.941Z",
+ "builtAt": "2026-12-03T04:17:47.319Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,96 +15,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 83,
-   "recent20": 20,
-   "press": 61,
-   "firstArticleAt": "2026-12-03T02:43:00.000Z",
+   "articles90": 76,
+   "recent20": 18,
+   "press": 56,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "예산안 고비 넘긴 범여권, ‘조희대 탄핵’ 속도 낸다",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611055?ref=naver"
+     "title": "‘동두천 옛 성병관리소’ 이전·보존 위한 연구용역 예산 국회서 통과",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://www.kyeongin.com/article/1775916"
     },
     {
-     "title": "[확정된 2027년 정부 예산 살펴보니] 수출패키지·피지컬AI 대폭 지원",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611038?ref=naver"
+     "title": "내년 복지부 예산 153조3397억원 확정… 양육·돌봄 지원 확대",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500721"
     },
     {
-     "title": "노동부 예산 39조원, 청년·산재 증액",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611050?ref=naver"
+     "title": "신보, 내년 보증 80조+α … 코로나 위기 이후 최대 규모로 기업 지원",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350183.html"
     }
    ]
   },
   {
-   "keyword": "김건희 징역 5년 확정",
+   "keyword": "김건희",
    "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
+    "google"
    ],
-   "articles90": 86,
-   "recent20": 8,
-   "press": 54,
-   "firstArticleAt": "2026-12-03T02:42:00.000Z",
+   "articles90": 70,
+   "recent20": 10,
+   "press": 46,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스1 PICK] 대법, 김건희 '매관매직 사건' 징역 5년 확정···총 징역 ...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325015?sid=102"
+    },
+    {
+     "title": "김건희 '매관매직' 징역 5년 확정…총형량 9년으로 늘어",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-03T04:08:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102553"
+    },
     {
      "title": "대법, '매관매직' 김건희 징역 5년 확정",
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-03T04:06:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230509"
-    },
-    {
-     "title": "대법원 김건희 '매관매직' 징역 5년 확정, 주가조작 등 포함 확정 형량...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453603"
-    },
-    {
-     "title": "김건희 '매관매직' 징역 5년 확정...대법, 바쉐론 시계 '무죄' 유지",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395385?sid=100"
     }
    ]
   },
   {
-   "keyword": "노희경 작가 천천히 강렬하게",
+   "keyword": "북한 태권도 단독 등재",
    "sources": [
     "daum"
    ],
-   "articles90": 74,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-03T03:06:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 28,
+   "recent20": 8,
+   "press": 26,
+   "firstArticleAt": "2026-12-03T03:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "‘천천히 강렬하게’ 송혜교·공유, 30년 차·25년 차에 처음 만났다…...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-03T03:58:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180080"
+     "title": "북한, 태권도 유네스코 단독 등재…평양냉면 등 이어 6번째",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732165?sid=103"
     },
     {
-     "title": "그 시절 강하던 연예계의 이야기 '천천히 강렬하게' [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T03:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000558089"
+     "title": "北 '태권도', 유네스코 인류무형문화유산 단독 등재",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466962"
     },
     {
-     "title": "[HD포토] 노희경 작가, '부담감 없이 편하게 집필한 작품…기대해 달라...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T03:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292413"
+     "title": "‘북한 태권도’ 유네스코 인류무형문화유산 단독 등재",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-03T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369496?sid=103"
     }
    ]
   },
@@ -113,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 3,
-   "press": 32,
-   "firstArticleAt": "2026-12-03T02:38:00.000Z",
+   "articles90": 28,
+   "recent20": 1,
+   "press": 25,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,66 +139,34 @@
    ]
   },
   {
-   "keyword": "삼성 넥슨 플레이커넥트 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-03T02:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자·넥슨 손잡았다…갤럭시 기본 앱으로 게임 소통하는 '플레이커...",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-03T04:04:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126163"
-    },
-    {
-     "title": "“아이템 받으려고 매번 컴퓨터 켰는데”⋯ 삼성 갤럭시, 게이머 접점 ...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-03T04:04:00.000Z",
-     "link": "https://www.viva100.com/article/20261203500702"
-    },
-    {
-     "title": "삼성전자, 넥슨과 신규 게임 서비스 '플레이커넥트' 韓 최초 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324976?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "현대차 울산 신공장 준공식",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-03T02:38:00.000Z",
+   "articles90": 25,
+   "recent20": 10,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "현대차 울산EV공장 준공…연 20만대 전기차 생산",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-03T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611093?ref=naver"
+     "title": "현대차, 울산EV공장 준공식...年 최대 20만 대 생산 규모 갖춰",
+     "press": "autotimes.co.kr",
+     "publishedAt": "2026-12-03T04:16:00.000Z",
+     "link": "http://autotimes.co.kr/detail.php?number=690245&thread=27"
     },
     {
-     "title": "현대차, 30년 만의 국내 신공장 '울산EV공장' 준공…전동화 허브 닻 올렸...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-03T03:54:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88836"
+     "title": "현대차 울산EV공장 준공 축사하는 한성숙 총리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325018?sid=102"
     },
     {
-     "title": "현대차, 국내 완성차 신공장 준공…정의선 \"미래 모빌리티 전환의 이정...",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-03T03:54:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173550"
+     "title": "현대차 울산EV공장 준공, 축사하는 한성숙 총리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-03T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009325017?sid=102"
     }
    ]
   },
@@ -237,34 +203,34 @@
    ]
   },
   {
-   "keyword": "인권위 윤석열 사과 권고",
+   "keyword": "삼성 넥슨 플레이커넥트 공개",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 19,
+   "articles90": 25,
    "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T02:40:00.000Z",
-   "exclusive": true,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T02:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인권위, '尹방어권 보장 권고' 대국민 사과. 안창호는 빠져",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-03T04:02:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240118"
+     "title": "[게임 레이더] 스마일게이트·크래프톤·넥슨, 협업·콘텐츠 확대…업서...",
+     "press": "thevaluenews.co.kr",
+     "publishedAt": "2026-12-03T04:14:00.000Z",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203970"
     },
     {
-     "title": "12·3 내란 2년 돼서야···인권위 ‘윤석열 방어권 보장 권고’ 대국민...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-03T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003486766?sid=102"
+     "title": "삼성전자·넥슨 손잡았다…갤럭시 기본 앱으로 게임 소통하는 '플레이커...",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-03T04:04:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126163"
     },
     {
-     "title": "인권위, 尹 탄핵심판 관련 권고에 공식 사과…위원장 불참 속 내부 갈등...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T03:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849535"
+     "title": "“아이템 받으려고 매번 컴퓨터 켰는데”⋯ 삼성 갤럭시, 게이머 접점 ...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-03T04:04:00.000Z",
+     "link": "https://www.viva100.com/article/20261203500702"
     }
    ]
   },
@@ -275,11 +241,17 @@
    ],
    "articles90": 25,
    "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-03T02:43:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-03T02:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[BS현장] ‘천천히 강렬하게’ 송혜교, 왜 민자에 끌렸나 “나에게 없는...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-03T04:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762709"
+    },
     {
      "title": "‘천천히 강렬하게’ 송혜교·공유, 30년 차·25년 차에 처음 만났다…...",
      "press": "wikitree.co.kr",
@@ -291,44 +263,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-03T03:50:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292411"
-    },
-    {
-     "title": "[현장] 송혜교 \"노희경 작가와 '천천히 강렬하게' 재회? 여전히 연기 어...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-03T03:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292380"
     }
    ]
   },
   {
-   "keyword": "尹 방어권 보장 사과",
+   "keyword": "인권위 윤석열 사과 권고",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T02:46:00.000Z",
+   "articles90": 21,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "인권위, '尹방어권 보장 권고' 대국민 사과. 안창호는 빠져",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-03T04:02:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240118"
+     "title": "윤석열 방어권 보장 권고 사과하는 인권위",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361478?sid=102"
     },
     {
-     "title": "인권위, 尹 탄핵심판 관련 권고에 공식 사과…위원장 불참 속 내부 갈등...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-03T03:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849535"
+     "title": "국가인권위원들, 윤석열 방어권 보장 의견 관련 사과",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361488?sid=102"
     },
     {
-     "title": "인권위, '尹 방어권 보장 권고' 대국민 사과…\"중대 과오였다\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-03T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851516?sid=102"
+     "title": "인권위, '윤석열 방어권 보장 권고' 대국민 사과",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014361477?sid=102"
     }
    ]
   },
@@ -366,17 +332,55 @@
    ]
   },
   {
+   "keyword": "尹 방어권 보장 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T02:58:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인권위, '尹방어권 보장 권고' 대국민 사과. 안창호는 빠져",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-03T04:02:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240118"
+    },
+    {
+     "title": "인권위, 尹 탄핵심판 관련 권고에 공식 사과…위원장 불참 속 내부 갈등...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T03:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849535"
+    },
+    {
+     "title": "인권위, '尹 방어권 보장 권고' 대국민 사과…\"중대 과오였다\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T03:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851516?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "엔비디아 법무총괄 증언",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T02:38:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T02:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔비디아 경영진 진술 엇갈렸다는 지적…美 의회, 중국향 AI 칩 유통 의...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-03T04:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849538"
+    },
     {
      "title": "엔비디아 법무총괄 “앨리스 황, 회사 대관 업무 일자리 요청”",
      "press": "biz.chosun.com",
@@ -388,12 +392,6 @@
      "press": "zdnet.co.kr",
      "publishedAt": "2026-12-03T03:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/092/0002448067?sid=105"
-    },
-    {
-     "title": "“앨리스 황, 젠슨 황에게 엔비디아 대관 업무 일자리 요청” …엔비디...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-03T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837408?sid=104"
     }
    ]
   },
@@ -402,10 +400,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T03:00:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-03T03:01:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -430,44 +428,12 @@
    ]
   },
   {
-   "keyword": "친위 쿠데타",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T02:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 계엄 2주년 맞아 \"친위쿠데타 저지한 국민뜻 따라 분골쇄신할...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-03T03:54:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612031251287229b3279dfb36_12"
-    },
-    {
-     "title": "[12·3 계엄 2주년] 제1회 국민주권의 날…李대통령 “친위쿠데타 저지...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-03T03:20:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L26120312125215a5"
-    },
-    {
-     "title": "이 대통령 \"친위 쿠데타 저지한 국민 뜻 따라 분골쇄신\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-03T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001407791?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 후보자 출근 중",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-03T02:50:00.000Z",
    "exclusive": false,
@@ -494,14 +460,78 @@
    ]
   },
   {
+   "keyword": "스포츠서울 올해의 상 수상자들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "구자욱, 스포츠서울 올해의 선수…김도영 타자·고영표 투수상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-03T04:15:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/001/0016478718"
+    },
+    {
+     "title": "김도영 독주 막았다! 'FA 최대어' 구자욱, 스포츠서울 올해의 선수상 영...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-03T04:00:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/108/0003491763"
+    },
+    {
+     "title": "[포토]스포츠서울 올해의 상, 영광의 수상자들",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-03T03:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/468/0001285241"
+    }
+   ]
+  },
+  {
+   "keyword": "오세훈 시장 점검",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T03:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오세훈 \"경비원 근무환경 열악…소규모 아파트까지 지원 확대\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T04:09:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000757"
+    },
+    {
+     "title": "경비노동자 휴게시설 점검하는 오세훈 시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T03:35:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000781"
+    },
+    {
+     "title": "경비 노동자 휴게실 방문한 오세훈 시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-03T03:35:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261203000779"
+    }
+   ]
+  },
+  {
    "keyword": "유지원 아나운서와 결혼",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T02:43:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-03T02:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -526,76 +556,12 @@
    ]
   },
   {
-   "keyword": "오세훈 시장 점검",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T02:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경비 노동자 휴게시설 둘러보는 오세훈 시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T03:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000778"
-    },
-    {
-     "title": "경비노동자 만나는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T03:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000784"
-    },
-    {
-     "title": "경비 노동자 근무환경 점검하는 오세훈 시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T03:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261203000780"
-    }
-   ]
-  },
-  {
-   "keyword": "스포츠서울 올해의 상 수상자들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김도영 독주 막았다! 'FA 최대어' 구자욱, 스포츠서울 올해의 선수상 영...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-03T04:00:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003491763"
-    },
-    {
-     "title": "[포토]스포츠서울 올해의 상, 영광의 수상자들",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T03:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/468/0001285241"
-    },
-    {
-     "title": "[포토] 올해의 상 ‘영광의 수상자들’",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T03:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/468/0001285235"
-    }
-   ]
-  },
-  {
    "keyword": "cgv",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-03T02:57:00.000Z",
    "exclusive": false,
