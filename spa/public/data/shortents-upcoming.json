@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T19:53:31.383Z",
+ "builtAt": "2026-12-03T20:03:34.755Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "젠슨 황",
    "sources": [
     "google"
    ],
-   "articles90": 31,
-   "recent20": 7,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T18:26:00.000Z",
+   "articles90": 29,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T18:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "기밀 유출했든 말든 트럼프는 젠슨 황 편",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-03T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003705896?sid=104"
+    },
     {
      "title": "젠슨 황, 美 상원 공개 청문회서 \"엔비디아 칩 탑재 컴퓨터 中 밀반입\" ...",
      "press": "goodnews1.com",
@@ -33,53 +39,47 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-03T19:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614184?sid=101"
-    },
-    {
-     "title": "젠슨 황 \"앨리스 황과 2024년 하반기부터 올해 초까지 관계\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-03T19:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000021"
     }
    ]
   },
   {
-   "keyword": "러트닉 엔비디아 공개 청문회",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T18:26:00.000Z",
-   "exclusive": false,
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T18:36:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "청문회로 변죽 울린 엔비디아 주가…무슨 말에 투자자 반응했나",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-03T19:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447988"
+     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
     },
     {
-     "title": "젠슨 황, 美 상원 공개 청문회서 \"엔비디아 칩 탑재 컴퓨터 中 밀반입\" ...",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-03T19:48:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467001"
+     "title": "北 신청 ‘태권도’ 인류유산에… 남북 공동 등재 무산",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767376?sid=102"
     },
     {
-     "title": "젠슨 황 청문회 3시간 20분 만 종료…2주 뒤 러트닉 청문회",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T19:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655175?sid=104"
+     "title": "[한국은 지금] “북한 태권도 유네스코 인류무형문화유산 단독 등재…한...",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-03T18:36:00.000Z",
+     "link": "https://www.voakorea.com/a/korea-now-120326/8230842.html"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2007,
-  "matched": 958,
-  "avgLeadMin": 747,
+  "flagged": 2005,
+  "matched": 957,
+  "avgLeadMin": 748,
   "recent": [
    {
     "keyword": "세종 중학교 흉기 사건",
