@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T20:33:45.531Z",
+ "builtAt": "2026-12-03T20:43:49.858Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 34,
-   "recent20": 7,
+   "articles90": 35,
+   "recent20": 5,
    "press": 22,
-   "firstArticleAt": "2026-12-03T19:07:00.000Z",
+   "firstArticleAt": "2026-12-03T19:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 엔비디아칩 중국 밀반입 인정…트럼프는 청문회 중 공개 엄호",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-03T20:27:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9196"
+     "title": "젠슨 황 \"앨리스 황과 성관계 올해 초까지\"…엔비디아칩 中 밀반입 인정",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-03T20:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001274959?sid=104"
     },
     {
-     "title": "내연녀 억류 땐 상무부 문의, 결별 뒤엔 취업 주선…젠슨 황 “中 연계...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-03T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570102?sid=104"
+     "title": "젠슨 황 \"엔비디아칩 중국 밀반입\" 인정...여야 \"국가안보·부패 스캔들...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442010?sid=104"
     },
     {
-     "title": "젠슨황, 기밀취급 인가 첫 확인…\"앨리스와 관계 보고 안 해\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-03T20:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547582?sid=101"
+     "title": "젠슨황 “앨리스황과 올해초까지 성관계했지만 사랑한 사이는 아니었다...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-03T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732357?sid=104"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-03T19:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[핫이슈] 엔비디아 A800, 중국 위성 '군사표적 AI' 학습에 사용…황 CEO ...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-03T20:40:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94526"
+    },
     {
      "title": "젠슨 황, 엔비디아칩 중국 밀반입 인정…트럼프는 청문회 중 공개 엄호",
      "press": "moneystorm.kr",
@@ -65,21 +71,16 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-03T19:50:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447988"
-    },
-    {
-     "title": "젠슨 황, 美 상원 공개 청문회서 \"엔비디아 칩 탑재 컴퓨터 中 밀반입\" ...",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-03T19:48:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467001"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 반대하라",
+   "keyword": "탄핵",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-03T19:35:00.000Z",
@@ -107,42 +108,42 @@
    ]
   },
   {
-   "keyword": "농어촌 기본소득",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-03T20:02:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-03T19:35:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고흥군, 기본소득 1,058억 원 투입…‘2030 인구 10만’ 향한 또 하나의...",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-03T20:16:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326510"
+     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-03T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442008?sid=103"
     },
     {
-     "title": "‘농어촌 기본소득’ 19개 군 추가 선정",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-03T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003705909?sid=102"
+     "title": "태권도, 남북 유네스코 공동등재 결국 무산…韓 등재 가능성은?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014362929?sid=103"
     },
     {
-     "title": "봉화군, 농어촌 기본소득 시범사업 선정…내년 2월 첫 지급",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-03T20:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204032256475"
+     "title": "北 신청 ‘태권도’ 인류유산에… 남북 공동 등재 무산",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767376?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2006,
-  "matched": 957,
+  "flagged": 2004,
+  "matched": 955,
   "avgLeadMin": 748,
   "recent": [
    {
