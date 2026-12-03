@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-03T01:06:38.672Z",
+ "builtAt": "2026-12-03T01:16:41.948Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 17,
-   "press": 65,
-   "firstArticleAt": "2026-12-02T23:56:00.000Z",
+   "articles90": 89,
+   "recent20": 15,
+   "press": 68,
+   "firstArticleAt": "2026-12-03T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금호타이어, 글로벌 기후변화 평가 최고 등급…2045년 탄소중립 추진",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-03T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002731961?sid=101"
+     "title": "금호타이어, CDP 기후변화 대응 평가 최고 등급 '리더십 A' 획득",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-03T01:14:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141368"
     },
     {
-     "title": "대한전선, CDP 기후변화 평가 '리더십 A-' 등급 획득",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-03T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005613653?sid=101"
+     "title": "한화, CDP 기후변화대응 리더십 A 획득...3년 연속 최상위 등급",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-03T01:14:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141374"
     },
     {
-     "title": "KB금융, CDP 기후변화 대응 평가 3년 연속 최고등급",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-03T01:03:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103036"
+     "title": "KB금융, 글로벌 기후변화 평가 3년 연속 최고 등급",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-03T01:12:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141650"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 85,
-   "recent20": 56,
+   "articles90": 86,
+   "recent20": 64,
    "press": 52,
-   "firstArticleAt": "2026-12-03T00:36:00.000Z",
+   "firstArticleAt": "2026-12-03T00:48:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "LH, 주택공급 위해 내년 64.8조 투자 추진…역대 최대 규모",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-03T01:06:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321431"
+     "title": "내년 정부 R&D 예산 39조4000억원…AI 연구에 4조 투입",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-03T01:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261203100455738"
     },
     {
-     "title": "기후부, 내년 전기차 보조금 2.1조원 투입...지원 대상 13만대 늘린다",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-03T01:04:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568442"
+     "title": "문체부 2027년 예산 9조6307억원 확정…영화·영상 AI 지원에 181억원",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-03T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005613673?sid=103"
     },
     {
-     "title": "성평등부 내년 예산 2.1조 확정…스토킹·교제폭력 피해자 보호 강화",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-03T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004688908?sid=102"
+     "title": "과기정통부 예산 29조7290억원 확정…\"글로벌 최상위급 AI 모델 개발 착...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-03T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005851358?sid=105"
     }
    ]
   },
@@ -80,30 +80,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 43,
+   "articles90": 39,
    "recent20": 5,
-   "press": 43,
-   "firstArticleAt": "2026-12-02T23:40:00.000Z",
+   "press": 39,
+   "firstArticleAt": "2026-12-02T23:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성SDI, 미국서 LFP 배터리 탑재 ESS 'SBB 2.0' 첫 출하…북미 공략 강화",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-03T01:00:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126116"
+     "title": "삼성SDI, 美서 LFP ESS 솔루션 첫 출하",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-03T01:10:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026412"
     },
     {
-     "title": "삼성SDI, 미국서 LFP 배터리 탑재 'SBB 2.0' 첫 출하",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-03T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001080725?sid=101"
+     "title": "삼성SDI, 美 LFP ESS 첫 출하…삼성전자, CES2027서 AI신제품 공개",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-03T01:10:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065572062539108"
     },
     {
-     "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 첫 출하…북미 고객 공급 본격화",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-03T00:52:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759377"
+     "title": "삼성SDI, 미국산 LFP 배터리 담은 ESS ‘SBB 2.0’ 첫 출하",
+     "press": "busan.com",
+     "publishedAt": "2026-12-03T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410175?sid=101"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 22,
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
    "firstArticleAt": "2026-12-02T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "빠진 조진웅 대신 안재홍…'두 번째 시그널', 3人 티저포스터 공개",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-03T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642099"
+    },
     {
      "title": "김혜수·이제훈·안재홍, '두번째 시그널' 캐릭터 티저...\"누군가는 해야...",
      "press": "slist.kr",
@@ -130,12 +136,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-03T00:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/018/0006419477"
-    },
-    {
-     "title": "김혜수·이제훈·안재홍 ‘두번째 시그널’, 캐릭터 포스터·티저 공개...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-03T00:48:00.000Z",
-     "link": "http://www.breaknews.com/1256308"
     }
    ]
   },
@@ -145,29 +145,61 @@
     "signal.bz"
    ],
    "articles90": 34,
-   "recent20": 11,
-   "press": 20,
-   "firstArticleAt": "2026-12-02T23:39:00.000Z",
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-02T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, '국가 주도 개발' 상징 톈진 시찰…'지방 현대화' 지원 기대(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-03T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009324289?sid=100"
+     "title": "김정은, 톈진 시찰…북 \"북중정상, 중요문제에 공동인식 이룩\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-03T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014360698?sid=100"
     },
     {
-     "title": "톈진 방문 위해 베이징 떠나는 김정은",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360602?sid=100"
+     "title": "김정은, 베이징 떠나 톈진 들러 도시계획전람관 등 방문…오늘 귀국",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005772651?sid=100"
     },
     {
-     "title": "밝은 표정의 북한 김정은",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-03T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014360580?sid=100"
+     "title": "[뉴스초점] 김정은 귀국길…\"트럼프, 북미회담 간절하진 않아\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932481?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민수, 16경기 만에 데뷔골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-02T23:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민수 드디어 첫 골 터졌다, 레인저스 이적 16경기 만에 데뷔골",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-03T01:14:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142054"
+    },
+    {
+     "title": "스무살 김민수, 스코틀랜드 레인저스 이적 16경기만 데뷔골",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-03T01:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/025/0003569814"
+    },
+    {
+     "title": "\"최고 수준의 골\" 감독도 엄지척! '차세대 공격수' 김민수, 마침내 레인...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T01:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004471845"
     }
    ]
   },
@@ -176,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-02T23:40:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-02T23:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전기차 국내생산세액공제 국회 본회의 통과…車업계 “제조기반 유지 기...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-03T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003492737?sid=103"
+    },
     {
      "title": "자동차 업계, 전기차 생산세액공제 국회 통과 환영",
      "press": "sidae.com",
@@ -194,12 +232,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-03T00:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001539696?sid=101"
-    },
-    {
-     "title": "한국자동차모빌리티산업협회, '전기차 국내생산세액공제 국회 통과'에 ...",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-03T00:36:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63256"
     }
    ]
   },
@@ -208,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-02T23:44:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -232,38 +264,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-03T00:36:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/003/0014360477"
-    }
-   ]
-  },
-  {
-   "keyword": "김민수, 16경기 만에 데뷔골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-02T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민수, 레인저스 16경기 만에 데뷔골…수비 4명 뚫은 환상적인 쐐기포",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-03T00:52:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629220"
-    },
-    {
-     "title": "레인저스 김민수, 이적 16경기 만에 데뷔골…팀 3대 0 승리 견인",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-03T00:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/056/0012306087"
-    },
-    {
-     "title": "유망주 공격수 김민수, 레인저스 이적 후 16경기 만에 데뷔골 '쾅'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-03T00:46:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110195041962"
     }
    ]
   },
@@ -312,16 +312,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "'설영우 결승PK 유도'…아우크스부르크, 보훔 꺾고 독일컵 8강행",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-03T01:04:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000932477"
-    },
-    {
      "title": "'36일 만의 선발' 설영우, 결승 PK 유도…아우크스부르크, 포칼 8강",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-03T01:04:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/079/0004216480"
+    },
+    {
+     "title": "'설영우 결승PK 유도'…아우크스부르크, 보훔 꺾고 독일컵 8강행",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-03T01:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/422/0000932477"
     },
     {
      "title": "설영우, 결승골 만든 페널티킥 유도…아우크스부르크 포칼 8강 진출",
@@ -337,7 +337,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-02T23:48:00.000Z",
    "exclusive": false,
