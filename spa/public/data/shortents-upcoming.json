@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T00:45:17.000Z",
+ "builtAt": "2026-12-04T00:55:20.460Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 23,
-   "press": 39,
+   "articles90": 54,
+   "recent20": 10,
+   "press": 43,
    "firstArticleAt": "2026-12-04T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 美 반도체 훈풍에 장중 5600선 탈환",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-04T00:44:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040045"
+     "title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-04T00:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053265?sid=101"
     },
     {
-     "title": "코스피, 반도체주 강세에 5600선 회복…7거래일 연속 상승",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-04T00:43:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356414"
+     "title": "[개장] 코스피, 7거래일 연속 상승…한 달 만에 5600선 회복",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T00:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890437"
     },
     {
-     "title": "삼전닉스 달린다…코스피, 7거래일 연속 상승 [시황]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162808?sid=101"
+     "title": "외국인·반도체주 쌍끌이에 코스피 2%대 상승…5650선 넘어",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004216915?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 11,
+   "articles90": 28,
+   "recent20": 7,
    "press": 24,
-   "firstArticleAt": "2026-12-03T23:20:00.000Z",
+   "firstArticleAt": "2026-12-03T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "BYD, 헝가리 승용차 공장 내년 가동…유럽 현지 생산 확대",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-04T00:54:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87679"
+    },
+    {
+     "title": "당정 “청년취업 지원 확대...정년연장, 청년과 충분한 소통 필요”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-04T00:54:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142364"
+    },
     {
      "title": "당정 “민간 연계 인턴 10만개” 청년 고용책 강화…정년연장안엔 “공...",
      "press": "sedaily.com",
      "publishedAt": "2026-12-04T00:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689358?sid=100"
-    },
-    {
-     "title": "정년 연장에 청년 채용 위축 우려…당정, 청년고용 확대 총력",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-04T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135104?sid=100"
-    },
-    {
-     "title": "당정, 청년 채용연계 인턴십 10만개로 확대…정년연장 고용 영향 검토",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614301?sid=100"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 5,
+   "articles90": 24,
+   "recent20": 4,
    "press": 21,
-   "firstArticleAt": "2026-12-03T23:16:00.000Z",
+   "firstArticleAt": "2026-12-03T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "외신 \"금융위기 이후 가장 적대적 청문회\"...젠슨 황 위상 '흔들'",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-04T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448246?sid=105"
+    },
+    {
+     "title": "불륜이지만 사랑은 안 했다는 젠슨황... 칩 중국 밀반입도 인정",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-04T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538312?sid=104"
+    },
     {
      "title": "의혹 부인 젠슨 황 \"앨리스 황과 불륜 올해초까지\"",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-04T00:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932879?sid=104"
-    },
-    {
-     "title": "젠슨 황 구해줄 땐 몰랐나…트럼프, 국가안보 논란에 “마음 바꿀 수도...",
-     "press": "nownews.seoul.co.kr",
-     "publishedAt": "2026-12-04T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706000?sid=104"
-    },
-    {
-     "title": "'중국 밀반입' 공개 인정‥\"사랑한 사이 아냐\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001539975?sid=104"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 13,
+   "articles90": 33,
+   "recent20": 6,
+   "press": 17,
    "firstArticleAt": "2026-12-03T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정남 \"잘하는 분야서 리딩뱅크 격차 벌릴 것\"",
-     "press": "kbanker.co.kr",
+     "title": "“은행은 하나로, 수익은 다각화”...김정남號 신한은행 경영 청사진",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-04T00:50:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230772"
+    },
+    {
+     "title": "[포토] 김정남 신한은행장 내정자 \"고객과 현장 목소리 듣겠다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-04T00:50:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091282"
+    },
+    {
+     "title": "김정남 신한은행장 내정자 “신뢰가 출발점 … 계열사 협업으로 One 신한...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-04T00:48:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450068.html"
+    }
+   ]
+  },
+  {
+   "keyword": "빌보드 재팬 연간 1위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T23:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방탄소년단 ‘아리랑’ 재팬 연간 차트 정상 “일상에 오래도록 함께하...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-04T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815213"
+    },
+    {
+     "title": "방탄소년단 ‘아리랑’, 2026 빌보드 재팬 연간 차트 ‘핫 앨범’ 1위.....",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-04T00:48:00.000Z",
+     "link": "http://www.breaknews.com/1256703"
+    },
+    {
+     "title": "코르티스, 빌보드 재팬 히트시커스 3위",
+     "press": "topstarnews.net",
      "publishedAt": "2026-12-04T00:42:00.000Z",
-     "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226612"
-    },
-    {
-     "title": "김정남 신한은행장 내정자 \"기업금융·WM 강화⋯지분 투자로 해외 개척...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-04T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081149?sid=101"
-    },
-    {
-     "title": "김정남 신한은행장 내정자 \"기업금융·글로벌 앞세워 리딩뱅크 탈환\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T00:26:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448033"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292989"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-03T23:16:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-03T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,46 +203,14 @@
    ]
   },
   {
-   "keyword": "빌보드 재팬 연간 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-03T23:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코르티스, 빌보드 재팬 히트시커스 3위",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T00:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292989"
-    },
-    {
-     "title": "코르티스, 빌보드 재팬 연간 차트 해외 가수 최고 순위",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-04T00:38:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787134"
-    },
-    {
-     "title": "방탄소년단 ‘아리랑’, 2026 빌보드 재팬 연간 차트 정상 찍었다",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-04T00:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285453"
-    }
-   ]
-  },
-  {
    "keyword": "서울 지하철 5호선",
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T23:16:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-03T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,14 +235,46 @@
    ]
   },
   {
+   "keyword": "jtbc",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T00:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신영숙, 7일 JTBC '아침&' 일일 기상캐스터로 깜짝 등장…'레베카' 소개",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T00:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772156"
+    },
+    {
+     "title": "노혜주, JTBC '신의 구슬' 몽골 여전사 변신",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T00:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292979"
+    },
+    {
+     "title": "린, JTBC 사극 ‘신의 구슬’ OST 부른다…13일 ‘하루였고 전부였다’ ...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-04T00:34:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065572655633371"
+    }
+   ]
+  },
+  {
    "keyword": "장윤정 작심하고 네 노래야",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T23:17:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-03T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -259,42 +291,10 @@
      "link": "https://m.entertain.naver.com/article/421/0009326667"
     },
     {
-     "title": "장윤정, 후배 커버곡에 \"네 노래야? 이 XX들\" 작심 발언",
-     "press": "insight.co.kr",
+     "title": "“이게 네 노래야? 이 XX들”…작심하고 총대 멘 장윤정, 무슨 일이",
+     "press": "mk.co.kr",
      "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://www.insight.co.kr/news/584747"
-    }
-   ]
-  },
-  {
-   "keyword": "jtbc",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T00:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기윤, JTBC '신의 구슬' 승려 법항 합류",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T00:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292978"
-    },
-    {
-     "title": "린, JTBC 사극 ‘신의 구슬’ OST 부른다…13일 ‘하루였고 전부였다’ ...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-04T00:34:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065572655633371"
-    },
-    {
-     "title": "노혜주, JTBC '신의 구슬' 몽골 여전사 변신",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T00:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292979"
+     "link": "https://n.news.naver.com/mnews/article/009/0005773238?sid=103"
     }
    ]
   },
@@ -305,7 +305,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-04T00:09:00.000Z",
    "exclusive": false,
@@ -330,44 +330,12 @@
      "link": "https://n.news.naver.com/mnews/article/016/0002732448?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "이준호 팬콘 전석 매진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-03T23:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이준호, 티켓파워 터졌다..2년만 팬콘 '트와일라잇' 전석 매진 '쾌거'",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-03T23:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472225"
-    },
-    {
-     "title": "표 한 장 안 남았다···이준호 팬콘 전석 매진",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153241"
-    },
-    {
-     "title": "이준호, 팬콘도 ‘완판’",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-03T23:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153237"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2011,
-  "matched": 954,
+  "flagged": 2010,
+  "matched": 953,
   "avgLeadMin": 739,
   "recent": [
    {
