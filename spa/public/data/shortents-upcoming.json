@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T22:18:07.694Z",
+ "builtAt": "2026-12-04T22:28:11.080Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-04T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주말 나들이 어쩌나…전국 강한 비에 돌풍, 많은 곳 120㎜ 이상",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362262?sid=103"
+    },
     {
      "title": "주말 나들이 어쩌나…전국에 비바람, 일부 지역 120㎜ 이상",
      "press": "mk.co.kr",
@@ -33,12 +39,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-04T22:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209589?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이선민 금연 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "구성환, 20년 가까이 금연 중인데…담배 피우면 '1억 기부' 파격 공약 (...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087189"
     },
     {
-     "title": "[오늘 날씨] 주말 전국에 최대 120㎜ '겨울 폭우'-돌풍·천둥까지-수도권...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-04T22:00:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448223"
+     "title": "도합 1억 3천만 원 걸렸다…구성환·이선민, 초유의 '금연 공약' 선언",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-04T22:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472492"
+    },
+    {
+     "title": "도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\" [나혼...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-04T21:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492085"
     }
    ]
   },
@@ -49,7 +81,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T21:02:00.000Z",
    "exclusive": false,
@@ -74,12 +106,76 @@
      "link": "https://www.kukinews.com/article/view/kuk202612030281"
     }
    ]
+  },
+  {
+   "keyword": "드라마",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "BL 드라마 ‘동절기’ 이동건X임영민, 아슬아슬한 공조 끝 하룻밤!",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T22:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153383"
+    },
+    {
+     "title": "'25점 차를 뒤집었다' 삼성, 신동혁 역전포 앞세워 대역전 드라마...KCC ...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-04T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/472/0000042738"
+    },
+    {
+     "title": "시청률 13.6% 터지더니…'주연' 바꿔서 시즌2로 돌아오는 SBS 한국 드라마",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-04T21:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179738"
+    }
+   ]
+  },
+  {
+   "keyword": "이현중 위닝 3점!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T21:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이현중 3점슛 얼마나 믿으면, 확인도 않고 박수 친 감독... 결국 위닝샷...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-04T21:55:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003492086"
+    },
+    {
+     "title": "NBA 보인다! G리그서 자신의 가치 증명한 이현중 “어떻게 하면 더 발전...",
+     "press": null,
+     "publishedAt": "2026-12-04T21:33:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000305579"
+    },
+    {
+     "title": "\"초대박!\" '위닝 3점슛' 국가대표 이현중, 연장전서 승리 이끈 '역전 외...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-04T21:27:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004472486"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 1004,
+  "flagged": 2028,
+  "matched": 1003,
   "avgLeadMin": 684,
   "recent": [
    {
