@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T05:42:00.575Z",
+ "builtAt": "2026-12-04T05:52:04.264Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "오픈 ai",
+   "keyword": "코스닥 매도 사이드카",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 68,
+   "recent20": 34,
+   "press": 47,
+   "firstArticleAt": "2026-12-04T05:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 코스닥 이어 코스피도...매도 사이드카 발동",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162892?sid=101"
+    },
+    {
+     "title": "[속보]코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767469?sid=101"
+    },
+    {
+     "title": "코스피, 매도 사이드카 발동",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114340"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 법원 사명",
    "sources": [
     "daum"
    ],
-   "articles90": 71,
-   "recent20": 23,
-   "press": 50,
-   "firstArticleAt": "2026-12-04T04:20:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 56,
+   "recent20": 22,
+   "press": 45,
+   "firstArticleAt": "2026-12-04T05:03:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[AI 자산관리] AI가 내 카드로 결제…‘챗GPT 월렛’ 미국서 먼저",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "http://coinreaders.com/275848"
+     "title": "조희대 \"사법부, 전례 없는 변화 직면…본연의 사명 다해야\"",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261204510026?OutUrl=naver"
     },
     {
-     "title": "\"업무 위탁 개인 정보, AI가 학습했다면 위법 소지...활용 범위 명확히 ...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081296?sid=105"
+     "title": "조희대 \"어떤 시련에도 법원 사명 다해야...중심 잃으면 법치주의 토대...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568934"
     },
     {
-     "title": "\"목적지만 말하세요\"…코엑스 교통정보 안내에 AI 음성 도입",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63378"
+     "title": "조희대 \"사법부 전례 없는 도전 직면...법원 중심 잃으면 법치 흔들려\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327424/?sc=Naver"
     }
    ]
   },
@@ -47,62 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 61,
-   "recent20": 30,
-   "press": 45,
-   "firstArticleAt": "2026-12-04T05:02:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "삼성금거래소, 호반 편입 후 첫 '수출의 탑'...수출 10억불 돌파",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "https://www.insight.co.kr/news/584870"
-    },
-    {
-     "title": "파이오링크, 700만불 수출의 탑…日 매출 2년 새 50%↑",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420339?sid=105"
-    },
-    {
-     "title": "LS일렉트릭, 제63회 무역의 날 '10억불 수출탑' 수상…해외 매출 비중 절...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-04T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852176?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "코스닥 매도 사이드카",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 41,
-   "recent20": 26,
-   "press": 35,
-   "firstArticleAt": "2026-12-04T05:13:00.000Z",
+   "articles90": 52,
+   "recent20": 33,
+   "press": 42,
+   "firstArticleAt": "2026-12-04T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스닥 5% 하락...매도사이드카 발동",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432376"
+     "title": "딥엑스, '200만불 수출의 탑' 수상",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890526"
     },
     {
-     "title": "코스닥, 매도 사이드카 발동…장중 5%대 급락",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364267?sid=101"
+     "title": "삼양식품, 식품업계 최초 ‘10억불 수출의 탑’ 수상",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=20261204144636449b5b890e35c_18"
     },
     {
-     "title": "장중 5%대 급락한 코스닥…매도 사이드카 발동",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889316?sid=101"
+     "title": "해외 매출 비중 51%...LS일렉트릭, '10억불 수출탑' 수상",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-04T05:48:00.000Z",
+     "link": "https://www.insight.co.kr/news/584857"
     }
    ]
   },
@@ -112,10 +112,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-04T04:23:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T04:34:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -132,10 +132,42 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009327581?sid=102"
     },
     {
-     "title": "장바구니 덮친 기후위기…극한기상 땐 물가상승률 0.57%p 높아져",
-     "press": "ziksir.com",
+     "title": "한은·금감원·기상청 '기후리스크 관리' 손잡았다",
+     "press": "fnnews.com",
      "publishedAt": "2026-12-04T05:26:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155812"
+     "link": "https://n.news.naver.com/mnews/article/014/0005614473?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이현중",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T04:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이현중, 연장전 역전 결승 3점슛 작렬…‘임팩트 남겼다’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/056/0012307019"
+    },
+    {
+     "title": "이현중, NBA G리그 연장서 결승 3점 슛 작렬…17점 활약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:46:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/421/0009327609"
+    },
+    {
+     "title": "이현중이 끝냈다…연장서 결승 3점포 작렬, G리그서 17점 활약",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T05:46:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040116"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 2,
    "press": 11,
    "firstArticleAt": "2026-12-04T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 시내버스 통상임금 ‘월 209시간’ 인정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327636?sid=102"
+    },
     {
      "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
      "press": "yna.co.kr",
@@ -162,76 +200,6 @@
      "press": "delighti.co.kr",
      "publishedAt": "2026-12-04T05:28:00.000Z",
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126242"
-    },
-    {
-     "title": "서울버스 통상임금 '209시간' 인정…서울시 재정 부담·노사 갈등 불씨",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450881?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이현중",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T04:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이현중, 연장전 끝내기 3점슛 폭발...립시티 1점 차 승리 견인",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/018/0006420336"
-    },
-    {
-     "title": "'NBA 도전' 이현중, 밸리전서 위닝샷 폭발…3점 5개와 함께 17점",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T05:31:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014364251"
-    },
-    {
-     "title": "134-136에서 터진 결승 3점포… 이현중, 연장 재역전승 이끌었다",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T05:15:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/469/0000969533"
-    }
-   ]
-  },
-  {
-   "keyword": "특검 김건희 징역 2년 구형",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T04:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'비례대표 의석 약속'이 구형 근거로…특검, 김건희에 징역 2년",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204142733674"
-    },
-    {
-     "title": "김건희 '통일교 당원가입' 징역 2년 구형…특검 \"정치 공정성 훼손\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-04T05:20:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888143"
-    },
-    {
-     "title": "특검, '통일교 집단 입당' 김건희·한학자 징역 2년 구형",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558499?sid=102"
     }
    ]
   },
@@ -240,13 +208,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 56,
+   "articles90": 55,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-04T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘 의원 만난 이명박 \"대한민국은 바뀌는데 여의도는 그대로\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655319?sid=100"
+    },
     {
      "title": "[시포TV] 여의도 찾은 이명박 \"대한민국 바뀌는데 여의도는 안 바뀌어\"",
      "press": "sisafocus.co.kr",
@@ -258,12 +232,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-04T05:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014364138?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "특검 김건희 징역 2년 구형",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T04:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "특검, '통일교인 집단 입당' 김건희·한학자 징역 2년 구형",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655320?sid=102"
     },
     {
-     "title": "국힘 의원들 만난 이명박 “대한민국은 바뀌는데 여의도는 그대로”",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T05:06:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000737"
+     "title": "특검, '삼부토건 주가조작' 이일준 징역 10년 구형…\"패가망신 보여줘야...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T05:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558524?sid=102"
+    },
+    {
+     "title": "'비례대표 의석 약속'이 구형 근거로…특검, 김건희에 징역 2년",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T05:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204142733674"
     }
    ]
   },
@@ -273,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-04T04:53:00.000Z",
    "exclusive": false,
@@ -292,10 +292,10 @@
      "link": "https://m.sports.naver.com/kfootball/article/003/0014364215"
     },
     {
-     "title": "“통제 아닌 상생” 유승민 회장, FIFA·AFC 실사단과 공동 TF 구성 합의",
-     "press": "sports.khan.co.kr",
+     "title": "박지성 \"FIFA·AFC와 합의점 찾을 것…선거 방식·선거인단 규모가 쟁점...",
+     "press": "news1.kr",
      "publishedAt": "2026-12-04T05:17:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153302"
+     "link": "https://n.news.naver.com/mnews/article/421/0009327519?sid=102"
     }
    ]
   },
@@ -304,30 +304,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 21,
+   "recent20": 6,
+   "press": 6,
    "firstArticleAt": "2026-12-04T04:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사랑의 열매 전달식 참석한 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481123?sid=100"
+     "title": "한성숙 총리, 사랑의 열매 성금 전달식",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:44:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000790"
     },
     {
-     "title": "이웃 돕기 성금 전달하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481060?sid=100"
+     "title": "사랑의 열매 뱃지 전달받는 한성숙 국무총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:44:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000791"
     },
     {
-     "title": "사랑의 열매 전달 받는 한성숙 총리",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327469?sid=100"
+     "title": "성금 전달하는 한성숙 국무총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000786"
     }
    ]
   },
@@ -336,30 +336,158 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-04T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "한준호 후보자, 학력 기재 오류 재차 사과…신문배달 경력 해명",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-04T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493378?sid=105"
+    },
+    {
+     "title": "野 \"한준호, 허위학력 수사 받아야\"…한준호 측 \"과거 기억 정확치 못했...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852177?sid=100"
+    },
+    {
      "title": "학력·경력 의혹 행안부 장관 후보…한준호, “단순 착오·기억 오류”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-04T05:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570187?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 중국차 금지 법안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T05:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 의회, '중국차 시장 진입 차단' 추진…현대차·기아 경쟁 부담 덜까",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-04T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395493?sid=101"
     },
     {
-     "title": "한준호, 학력·경력 의혹 해명…\"연세대 입학 연도·신문 배달 기간 착오...",
+     "title": "美의회, 중국차 수입·판매 금지 추진…미국 내 생산도 제한",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-04T05:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251036?sid=105"
+    },
+    {
+     "title": "“2042년까지 중국차 못 들어온다” 美 초강수…현대차·기아 반사이익...",
+     "press": "thedrive.co.kr",
+     "publishedAt": "2026-12-04T05:40:00.000Z",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065591472118484"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티 연애의 조건",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T05:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "걸그룹 베스티 '연애의 조건' 음악방송 영상 조회수 5000만회 돌파",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T05:49:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090014"
+    },
+    {
+     "title": "베스티 완전체 무대, 도합 5000만번 봤다",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T05:46:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040121"
+    },
+    {
+     "title": "리센느 이어 베스티까지… 또 한번의 반전 만드나",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085558"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장윤정 \"이게 네 노래야? 선배님 노래라고 얘기해\"…총대 메고 일침한 ...",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-04T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614457?sid=100"
+     "publishedAt": "2026-12-04T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614487?sid=102"
     },
     {
-     "title": "최수진 국민의힘 수석대변인, 與 사법 압박·100조 탕감·한준호 거취 비...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-04T05:00:00.000Z",
-     "link": "http://www.breaknews.com/1256801"
+     "title": "장윤정 경기도의원, 유사 교육사업 이중 예산 편성 우려… 정책 일원화...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-04T05:34:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=661088"
+    },
+    {
+     "title": "“갑자기 임영웅은 왜?” 장윤정, 트로트 후배들 향한 일침에 커뮤니티...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T05:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285547"
+    }
+   ]
+  },
+  {
+   "keyword": "타이거 우즈",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "867일 만에 돌아온 우즈, 첫날 5오버파로 최하위…장타는 여전",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T05:44:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204143946703"
+    },
+    {
+     "title": "‘돌아온 황제’ 우즈, 2년 5개월 만의 복귀전 첫날 ‘5오버파→전체 꼴...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-04T05:09:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/382/0001308503"
+    },
+    {
+     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
+     "press": "thegolftimes.co.kr",
+     "publishedAt": "2026-12-04T04:38:00.000Z",
+     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
     }
    ]
   },
@@ -369,7 +497,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-04T05:09:00.000Z",
    "exclusive": false,
@@ -394,173 +522,13 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012307005?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "미국 중국차 금지 법안",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T05:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“2042년까지 중국차 못 들어온다” 美 초강수…현대차·기아 반사이익...",
-     "press": "thedrive.co.kr",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065591472118484"
-    },
-    {
-     "title": "“중국차 비상” 미국 시장 ‘빨간불’",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-04T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114151?sid=101"
-    },
-    {
-     "title": "美의회 ‘중국車 수입·판매·생산 금지’ 법안 추진…트럼프 서명 미지...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767457?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "장윤정",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T04:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장윤정 경기도의원, 유사 교육사업 이중 예산 편성 우려… 정책 일원화...",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-04T05:34:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=661088"
-    },
-    {
-     "title": "“갑자기 임영웅은 왜?” 장윤정, 트로트 후배들 향한 일침에 커뮤니티...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-04T05:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285547"
-    },
-    {
-     "title": "장윤정, 선배 곡 자기 노래처럼 부르는 후배들에 일침…\"네 노래야?\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657006"
-    }
-   ]
-  },
-  {
-   "keyword": "타이거 우즈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T04:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘돌아온 황제’ 우즈, 2년 5개월 만의 복귀전 첫날 ‘5오버파→전체 꼴...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-04T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/382/0001308503"
-    },
-    {
-     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
-     "press": "thegolftimes.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
-    },
-    {
-     "title": "867일 만에 돌아온 우즈, 복귀전서 5오버파 부진…20명 중 최하위",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/448/0000655287"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티 연애의 조건",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T05:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "리센느 이어 베스티까지… 또 한번의 반전 만드나",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-04T05:18:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085558"
-    },
-    {
-     "title": "베스티 ‘연애의 조건’, 음악 방송 영상 합산 5000만뷰 돌파..식지 않는...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-04T05:16:00.000Z",
-     "link": "http://www.breaknews.com/1256804"
-    },
-    {
-     "title": "베스티 '연애의 조건' 무대 영상 5000만 회…댓글 6만 개 육박",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-04T05:04:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629529"
-    }
-   ]
-  },
-  {
-   "keyword": "open ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T04:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[Opening Market] KOSPI Tops 5,680 on Semiconductor Rally",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-04T05:28:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282954"
-    },
-    {
-     "title": "신세계그룹 정용진 클라우드 기술에서 인간 뇌에 이르는 '광폭 AI 투자'...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-04T05:16:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262662"
-    },
-    {
-     "title": "Government Boosts AI, Science Budget to Record High",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-04T04:22:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282938"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2031,
-  "matched": 959,
-  "avgLeadMin": 716,
+  "flagged": 2029,
+  "matched": 957,
+  "avgLeadMin": 717,
   "recent": [
    {
     "keyword": "2026 K-브랜드 부문 수상",
