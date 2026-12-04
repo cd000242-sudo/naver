@@ -20,7 +20,7 @@ const ratioText = (r: number) => r.toLocaleString('ko-KR', { minimumFractionDigi
 const GRADE_COLOR: Record<string, string> = { S: 'var(--lw-positive)', A: 'var(--lw-positive)', B: 'var(--lw-accent-ink)' };
 const GRADE_BG: Record<string, string> = { S: 'var(--lw-positive-soft)', A: 'var(--lw-positive-soft)', B: 'var(--lw-accent-soft)' };
 
-export function assessmentForGolden(item: { keywordEvidence?: unknown[] }, golden: Golden, assessment: AffiliateRecommendation, now: number, collectedAt?: string | null, failed = false) {
+export function assessmentForGolden(item: { keywordEvidence?: unknown[] }, golden: Golden, assessment: AffiliateRecommendation, now: number, collectedAt?: string | null, failed = false): AffiliateRecommendation {
     const key = enrichKey(golden.query);
     let selected = assessment;
     if (key !== enrichKey(assessment.query)) {
