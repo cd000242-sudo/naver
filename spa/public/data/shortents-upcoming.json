@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T21:58:00.774Z",
+ "builtAt": "2026-12-04T22:08:03.929Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,14 +8,86 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
- "candidates": [],
+ "measured": 21,
+ "candidates": [
+  {
+   "keyword": "전국 강한 비 예보",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주말 나들이 어쩌나…전국에 비바람, 일부 지역 120㎜ 이상",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773680?sid=103"
+    },
+    {
+     "title": "전국 천둥·번개 동반 강한 비… 많은 곳 120㎜ 이상",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-04T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209589?sid=102"
+    },
+    {
+     "title": "[오늘 날씨] 주말 전국에 최대 120㎜ '겨울 폭우'-돌풍·천둥까지-수도권...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-04T22:00:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448223"
+    }
+   ]
+  },
+  {
+   "keyword": "계엄",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T21:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408231?sid=102"
+    },
+    {
+     "title": "계엄 이후에도 여전한 정치 불신…2030은 무엇에 실망했나 [계엄 2년, 청...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T21:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612030281"
+    },
+    {
+     "title": "계엄에 스스로 무너진 경찰 수뇌부...2년 만에 정상화 시동",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442426?sid=102"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 1003,
-  "avgLeadMin": 683,
+  "flagged": 2027,
+  "matched": 1004,
+  "avgLeadMin": 684,
   "recent": [
+   {
+    "keyword": "번개",
+    "hitKeyword": "전국 천둥 번개 폭우",
+    "hitAt": "2026-12-05T07:00:00+09:00",
+    "leadMin": 918
+   },
    {
     "keyword": "11월 물가 2.7% 상승",
     "hitKeyword": "미국 11월 고용 감소",
@@ -69,12 +141,6 @@
     "hitKeyword": "OECD 한국 성장률 상향",
     "hitAt": "2026-12-05T06:00:00+09:00",
     "leadMin": 505
-   },
-   {
-    "keyword": "OECD 내년 성장률 3.1% 상향",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 435
    }
   ]
  }
