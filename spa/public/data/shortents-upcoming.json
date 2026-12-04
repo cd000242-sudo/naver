@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T06:22:14.913Z",
+ "builtAt": "2026-12-04T06:32:21.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "코스닥 매도 사이드카",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 82,
-   "recent20": 15,
-   "press": 62,
-   "firstArticleAt": "2026-12-04T05:26:00.000Z",
+   "articles90": 83,
+   "recent20": 9,
+   "press": 63,
+   "firstArticleAt": "2026-12-04T05:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피·코스닥 매도 사이드카 잇따라 발동…증시 급락",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-04T06:18:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106922"
+     "title": "[속보] AI 수익성 우려에...코스피·코스닥 잇따라 매도 사이드카 발동",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969554?sid=101"
     },
     {
-     "title": "코스닥 이어 코스피도 매도 사이드카…외인 1조 순매도 돌변",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T06:18:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448113"
+     "title": "오픈AI발 충격에 무너진 국내 증시…코스피·코스닥 사이드카 연쇄 발동",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849868"
     },
     {
-     "title": "코스닥 5%대 폭락에 매도 사이드카 발동...코스피 5250선까지 밀려",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-04T06:16:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633413"
+     "title": "오픈AI발 충격에 다시 꺾인 코스피…동반 매도 사이드카 발동",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T06:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217110?sid=101"
     }
    ]
   },
@@ -47,30 +48,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 24,
-   "press": 51,
-   "firstArticleAt": "2026-12-04T05:42:00.000Z",
+   "articles90": 67,
+   "recent20": 13,
+   "press": 53,
+   "firstArticleAt": "2026-12-04T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "파미셀, 3000만불 수출의 탑 수상…김현수 대표 석탑산업훈장",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420381?sid=105"
+     "title": "삼양식품, 10억불 수출의 탑 수상···삼양1963 캠페인도 대상",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-04T06:30:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026742"
     },
     {
-     "title": "석경에이티, '700만달러 수출의 탑' 수상…해외 매출 비중 65.7%",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-04T06:18:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120970"
+     "title": "LS일렉트릭, '10억불 수출탑' 수상…북미 수출 48% 증가",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-04T06:30:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026732"
     },
     {
-     "title": "파이오링크, '7백만불 수출의 탑' 수상…글로벌 기업 도약 가속화",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-04T06:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448317?sid=105"
+     "title": "'무역의날' 현대무벡스, '7000만불 수출의 탑' 수상…글로벌 영토 확장",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-04T06:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091483"
+    }
+   ]
+  },
+  {
+   "keyword": "오픈 ai",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 58,
+   "recent20": 10,
+   "press": 48,
+   "firstArticleAt": "2026-12-04T05:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대우건설, 측량부터 안전관리…AI·로봇 기반 스마트건설 혁신 속도전",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-12-04T06:30:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212571"
+    },
+    {
+     "title": "[속보] AI 수익성 우려에...코스피·코스닥 잇따라 매도 사이드카 발동",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969554?sid=101"
+    },
+    {
+     "title": "오픈AI발 충격에 무너진 국내 증시…코스피·코스닥 사이드카 연쇄 발동",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849868"
     }
    ]
   },
@@ -79,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 24,
-   "press": 26,
+   "articles90": 55,
+   "recent20": 20,
+   "press": 27,
    "firstArticleAt": "2026-12-04T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법원장회의…조희대 \"사법부, 전례없는 도전 직면\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217107?sid=102"
+     "title": "조희대 \"법원이 중심 잃으면 법치주의 토대 흔들려\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-04T06:30:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230631"
     },
     {
-     "title": "전국법원장회의 시작…조희대 \"흔들림 없이 사명 다해야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933011?sid=102"
+     "title": "조희대 \"법원 중심 잃으면, 법치·국민 기본권 흔들려\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-04T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002468990?sid=102"
     },
     {
-     "title": "전국 법원장 46명 한자리에…조희대 \"시련 속 사명 다해야\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-04T06:19:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090026"
+     "title": "침묵 깬 조희대 “사법부 전례 없는 도전 직면…시련 속 사명 다해야”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040134"
     }
    ]
   },
@@ -111,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 19,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T04:53:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-04T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FIFA·AFC 실사단, 내일 축구협회·혁신위 회의 후 종합 브리핑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T06:23:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014364438"
+    },
     {
      "title": "'대한체육회·문체부와 대면' FIFA·AFC 대표단, 5일 K-혁신위 접견… 회...",
      "press": "footballist.co.kr",
@@ -129,12 +168,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-04T06:11:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/079/0004217092"
-    },
-    {
-     "title": "FIFA·AFC와 대체육회, 축구협회 선거 개편 논의한다…공동 TF 구성 합의",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-04T05:55:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/241/0003545220"
     }
    ]
   },
@@ -143,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T04:53:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,61 +210,29 @@
     "google"
    ],
    "articles90": 15,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T05:11:00.000Z",
+   "recent20": 9,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'한국은행·금융감독원·기상청 공동 기후 금융 컨퍼런스'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T06:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481298?sid=102"
+     "title": "주먹 불끈 쥔 이찬진 금감원장-신현송 한은 총재-이미선 기상청장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000913"
     },
     {
-     "title": "파이팅 하는 '한국은행·금융감독원·기상청' 수장들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481293?sid=102"
+     "title": "한국은행-금감원-기상청 공동 기후 금융 컨퍼런스",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000912"
     },
     {
-     "title": "축사하는 이미선 기상청장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T06:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481284?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이현중",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T05:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "행선지는 일본! 최준용, 이현중 뛰었던 나가사키 입단···EASL서 친정팀...",
-     "press": null,
-     "publishedAt": "2026-12-04T06:02:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000305527"
-    },
-    {
-     "title": "이현중, 연장전 역전 결승 3점슛 작렬…‘임팩트 남겼다’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/056/0012307019"
-    },
-    {
-     "title": "이현중이 끝냈다…연장서 결승 3점포 작렬, G리그서 17점 활약",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-04T05:46:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040116"
+     "title": "나란히 자리한 이찬진 금감원장-신현송 한은 총재-이미선 기상청장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T06:25:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000911"
     }
    ]
   },
@@ -240,62 +241,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 1,
+   "articles90": 14,
+   "recent20": 3,
    "press": 5,
-   "firstArticleAt": "2026-12-04T04:54:00.000Z",
+   "firstArticleAt": "2026-12-04T05:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "韓총리, 사랑의열매에 성금 기부…\"꼭 필요한 이웃에게 전해지길\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327823?sid=100"
+    },
+    {
+     "title": "한성숙 국무총리, 사랑의열매 '희망2027나눔캠페인'에 성금 전달",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T06:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614523?sid=103"
+    },
     {
      "title": "한 총리, 사랑의 열매 성금 기부…\"나눔 캠페인에 많은 국민 함께 해주...",
      "press": "newsis.com",
      "publishedAt": "2026-12-04T06:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014364432?sid=100"
-    },
-    {
-     "title": "사랑의 열매 뱃지 전달받는 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T05:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000791"
-    },
-    {
-     "title": "한성숙 총리, 사랑의 열매 성금 전달식",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T05:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000790"
-    }
-   ]
-  },
-  {
-   "keyword": "open ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T05:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시높시스·엔비디아 파트너십 1주년...‘GTC DC 2026’서 에이전틱 AI·가...",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-04T06:06:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026120414495026709aeda69934_7"
-    },
-    {
-     "title": "카카오, 엔비디아보다 한국어 음성 인식 오류율 68% 낮췄다…자체 AI 기...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-04T06:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568803"
-    },
-    {
-     "title": "엔비디아 악재에도 GPU 임대료 상승…AI 거품 붕괴 신호 아직 없다",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-04T05:58:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720686"
     }
    ]
   },
@@ -305,12 +274,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-04T05:24:00.000Z",
+   "firstArticleAt": "2026-12-04T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[현장] '플리스 성방'이 킨텍스에, 넥슨 '아주르 프로밀리아' AGF 상륙",
+     "press": "gamevu.co.kr",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62851"
+    },
     {
      "title": "애니메이션·게임 축제 ‘AGF 2026’ 킨텍스서 개막…참가사 49% 늘어 역...",
      "press": "dizzotv.com",
@@ -322,53 +297,47 @@
      "press": "efnews.co.kr",
      "publishedAt": "2026-12-04T05:38:00.000Z",
      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134539"
-    },
-    {
-     "title": "[AGF 2026] 킨텍스에 뜬 전술인형들… '소녀전선: 블루코버넌트', 총성 울...",
-     "press": "khgames.co.kr",
-     "publishedAt": "2026-12-04T05:36:00.000Z",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311066"
     }
    ]
   },
   {
-   "keyword": "A2O LITE 보라",
+   "keyword": "윤호중",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T04:56:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T05:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[C포토] A2O LITE(에이투오 라이트) 시그니처 포즈를 '분석중~'",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-04T05:16:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633394"
+     "title": "윤호중, 李대통령·민주 비판 유시민에 \"진보적 지성의 몰락\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-04T06:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787228"
     },
     {
-     "title": "[C포토] A2O LITE(에이투오 라이트) 등장은 '충격 그 자체'",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-04T05:14:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633393"
+     "title": "윤호중 행안 “추미애, 경기도 재정위기 과장해 유감”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T05:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767467?sid=102"
     },
     {
-     "title": "[C포토] A2O LITE(에이투오 라이트) 'Neon and beyond' 보면 자꾸 맴돌아!",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-04T05:14:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633392"
+     "title": "윤호중, 유시민 향해 \"진보적 지성의 몰락 보는 듯\" 직격",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-04T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981191?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 953,
-  "avgLeadMin": 707,
+  "flagged": 2021,
+  "matched": 951,
+  "avgLeadMin": 698,
   "recent": [
    {
     "keyword": "서울버스 통상임금 209시간",
