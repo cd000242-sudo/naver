@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T09:03:20.879Z",
+ "builtAt": "2026-12-04T09:13:24.543Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,22 +8,86 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "국가철도망 계획안 반영",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 71,
+   "recent20": 18,
+   "press": 50,
+   "firstArticleAt": "2026-12-04T08:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "민주당 경북도당 \"경북 철도 11개 노선 반영 환영…균형발전 전환점\"",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-04T09:12:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093143"
+    },
+    {
+     "title": "인천시 \"5차 철도망 계획에 5개 건의 사업 모두 반영\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T09:12:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546026"
+    },
+    {
+     "title": "지하철 3호선 파주 연장, 제5차 국가철도망 본사업 반영",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180575?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "AGF 2026",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 68,
+   "recent20": 15,
+   "press": 47,
+   "firstArticleAt": "2026-12-04T08:14:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[르포] 엔씨·넥슨, AGF서 서브컬처 맞대결…'아스오라'·'파레이돌리아...",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-04T09:12:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219500"
+    },
+    {
+     "title": "엔씨, AGF 최대 규모 150부스 운영… '아스오라' PC 버전 공개",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-04T09:08:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45992"
+    },
+    {
+     "title": "[포토] 네오위즈, 'AGF 2026' 참가···고양이와 스프·브라운더스트2 부...",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-04T09:07:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501005"
+    }
+   ]
+  },
   {
    "keyword": "평양 무인기 윤석열 징역 23년",
    "sources": [
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 9,
-   "press": 49,
-   "firstArticleAt": "2026-12-04T07:35:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 44,
+   "firstArticleAt": "2026-12-04T07:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤석열 ‘평양 무인기 작전’ 항소심 징역 23년…“북한 도발 유도하고...",
+     "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것...",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-04T09:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002835458?sid=102"
@@ -35,42 +99,42 @@
      "link": "https://n.news.naver.com/mnews/article/437/0000524029?sid=102"
     },
     {
-     "title": "尹 '평양 무인기' 2심서 징역 23년…일반이적 유죄 유지",
-     "press": "daily.hankooki.com",
+     "title": "윤석열·김용현 '평양 무인기' 2심 징역 23년…일반이적죄 범위 제한",
+     "press": "4th.kr",
      "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432503"
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123471"
     }
    ]
   },
   {
-   "keyword": "국가철도망 계획안 반영",
+   "keyword": "NH투자증권 정보 추가 유출",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 68,
-   "recent20": 17,
-   "press": 46,
-   "firstArticleAt": "2026-12-04T07:56:00.000Z",
+   "articles90": 38,
+   "recent20": 8,
+   "press": 38,
+   "firstArticleAt": "2026-12-04T07:44:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "서산~천안~울진 잇는다…'중부권 동서 횡단철도' 국가철도망 구축계획 ...",
-     "press": "gocj.net",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "http://www.gocj.net/news/articleView.html?idxno=155166"
+     "title": "NH투자증권, 고객 2859명 정보 추가 유출 확인",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T09:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614589?sid=101"
     },
     {
-     "title": "최현덕 남양주시장, 핵심 철도노선 5개 국가계획안 반영...100만 도시 교...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T08:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204171800262"
+     "title": "NH투자증권, 고객정보 2859명 추가 유출…‘계좌번호 안전하다’던 사흘...",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-04T09:10:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326540"
     },
     {
-     "title": "5차 철도망 계획에 경기도 29개 철도 사업 반영…예상 웃도는 규모에 경...",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776014"
+     "title": "NH증권, 2859명 정보 추가 유출…해킹 피해 7961명으로 확대",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364815?sid=101"
     }
    ]
   },
@@ -79,30 +143,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 39,
-   "firstArticleAt": "2026-12-04T07:34:00.000Z",
+   "articles90": 35,
+   "recent20": 6,
+   "press": 35,
+   "firstArticleAt": "2026-12-04T07:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나금융, 남궁원·양동원 연임 추천…13개 계열사 CEO 인선 마무리",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90887"
+     "title": "하나금융, 남궁원 하나생명·양동원 하나저축은행 사장 연임 추천",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-04T09:12:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51216"
     },
     {
-     "title": "하나금융그룹, 하나생명·하나저축은행 CEO 모두 연임…남궁원·양동원...",
-     "press": "insidevina.com",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44676"
+     "title": "하나금융, 하나생명 등 CEO 후보에 현 사장 연임 추천...11월 'CEO' 관심도...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-04T09:10:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754242215d0a8833aad_23"
     },
     {
-     "title": "하나금융 '적자'에도 하나생명 남궁원 연임 추천 : 대내외 불확실성 속...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-04T08:46:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262693"
+     "title": "하나생명 남궁원·하나저축은행 양동원 대표 연임",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-04T09:08:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759680"
     }
    ]
   },
@@ -112,13 +176,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-04T07:34:00.000Z",
-   "exclusive": true,
+   "articles90": 33,
+   "recent20": 4,
+   "press": 29,
+   "firstArticleAt": "2026-12-04T07:45:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"김민석의 '미친' 예측\" 재조명… 曺 탄핵 앞두고 힘 싣기?",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969608?sid=100"
+    },
     {
      "title": "법원장들도 '조희대 탄핵 규탄' 논의…입장문 낼듯",
      "press": "yonhapnewstv.co.kr",
@@ -130,12 +200,38 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-04T09:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001081416?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 북미대화 평화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강경화 \"JFS 협의 재개 시점 미정…북미 대화 가능성 열려 있어\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T09:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204172329273"
     },
     {
-     "title": "[4일 오!정말] 민주당 전용기, 조희대 탄핵 두고 \"기각시키면 헌법재판...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-04T08:54:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453775"
+     "title": "이 대통령 “남북, 적대와 대결 넘어 평화의 길 열어야”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T09:08:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500889"
+    },
+    {
+     "title": "李대통령 “북미대화 가능성 등 작은 평화 불씨라도 살리기 위해 최선”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706199?sid=100"
     }
    ]
   },
@@ -144,13 +240,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-04T07:36:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-04T07:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "깊어지는 '크립토 윈터'…비트코인 반토막 아래로 '눈물'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-04T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547733?sid=101"
+    },
     {
      "title": "[사토시인덱스] 24시간 상위 트레이더 롱 비중 38%에서 19%로…비트코인...",
      "press": "tokenpost.kr",
@@ -162,77 +264,6 @@
      "press": "ppss.kr",
      "publishedAt": "2026-12-04T08:51:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324945"
-    },
-    {
-     "title": "국내 비트코인 7000만선 붕괴…보안 공포에 급락",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T08:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655387?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 북미대화 평화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T08:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강경화 주미대사 \"북미 대화 가능성 여전히 있다\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420514?sid=100"
-    },
-    {
-     "title": "이 대통령 \"북미 대화 등 평화 불씨 살리기 위해 최선\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442282?sid=100"
-    },
-    {
-     "title": "이 대통령 \"북미대화 가능성 비롯 평화 불씨 살리기 위해 최선\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408164?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "사법권 독립 논의키로",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T07:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국법원장회의 진행 중...'사법권 독립' 현안 집중 논의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442279?sid=102"
-    },
-    {
-     "title": "정례 안건 마친 법원장들, '사법권 독립' 토론…曺 탄핵 공동 입장 낼까",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T08:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204173332303"
-    },
-    {
-     "title": "전국법원장회의 진행 중...'사법권 독립' 논의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442275?sid=102"
     }
    ]
   },
@@ -242,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 5,
+   "recent20": 2,
    "press": 13,
    "firstArticleAt": "2026-12-04T08:04:00.000Z",
    "exclusive": true,
@@ -269,67 +300,34 @@
    ]
   },
   {
-   "keyword": "최준용, 나가사키 입단",
+   "keyword": "강경화 대사 기자간담회",
    "sources": [
     "nate"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 7,
    "press": 10,
-   "firstArticleAt": "2026-12-04T07:41:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KCC 최준용 일본서 뛴다…이현중 뛰었던 나가사키 입단",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T08:38:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/028/0002835454"
-    },
-    {
-     "title": "최준용, 일본 프로농구 도전...'이현중 전 소속팀' 나가사키 벨카 입단",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T08:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001082"
-    },
-    {
-     "title": "'해외 진출 선언' 최준용, 이현중 뛴 일본 B리그 나가사키 입단",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T08:27:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009328076"
-    }
-   ]
-  },
-  {
-   "keyword": "김용현",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T07:35:00.000Z",
+   "firstArticleAt": "2026-12-04T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤석열·김용현 '평양 무인기' 2심 징역 23년…일반이적죄 범위 제한",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123471"
+     "title": "강경화 주미대사 \"북미 대화 가능성 여전히 열려있어\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-04T09:10:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177482?division=NAVER"
     },
     {
-     "title": "'평양 무인기' 윤석열·김용현, 2심서 징역 23년으로 줄어",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362115?sid=102"
+     "title": "강경화 \"JFS 협의 재개 시점 미정…북미 대화 가능성 열려 있어\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T09:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204172329273"
     },
     {
-     "title": "'평양 무인기' 윤석열·김용현, 2심서 징역 23년",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-04T08:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166816?sid=102"
+     "title": "강경화 주미대사 \"북미 대화 가능성 여전히 있다\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364819?sid=100"
     }
    ]
   },
@@ -366,34 +364,34 @@
    ]
   },
   {
-   "keyword": "강경화 대사 기자간담회",
+   "keyword": "최준용, 나가사키 입단",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 8,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-04T07:34:00.000Z",
+   "firstArticleAt": "2026-12-04T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강경화 \"북미대화 가능성 여전히 있어\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217196?sid=100"
+     "title": "'해외 도전' 최준용, 이현중 뛰었던 일본 B리그 나가사키 입단",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T09:03:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/214/0001540088"
     },
     {
-     "title": "강경화 주미대사 \"북미 대화 가능성 여전히 있다\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420514?sid=100"
+     "title": "KCC 최준용 일본서 뛴다…이현중 뛰었던 나가사키 입단",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-04T08:38:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/028/0002835454"
     },
     {
-     "title": "강경화 주미대사 \"북미대화 가능성 여전히 있어…美와 긴밀공조\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481649?sid=100"
+     "title": "최준용, 일본 프로농구 도전...'이현중 전 소속팀' 나가사키 벨카 입단",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T08:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204001082"
     }
    ]
   },
@@ -430,12 +428,78 @@
    ]
   },
   {
-   "keyword": "황하나 남편",
+   "keyword": "사법권 독립 논의키로",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T07:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법원장회의 진행 중...'사법권 독립' 현안 집중 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442279?sid=102"
+    },
+    {
+     "title": "정례 안건 마친 법원장들, '사법권 독립' 토론…曺 탄핵 공동 입장 낼까",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T08:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204173332303"
+    },
+    {
+     "title": "전국법원장회의 진행 중...'사법권 독립' 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T08:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442275?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김용현",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T07:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤석열·김용현 '평양 무인기' 2심 징역 23년…일반이적죄 범위 제한",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-04T08:56:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123471"
+    },
+    {
+     "title": "'평양 무인기' 윤석열·김용현, 2심서 징역 23년으로 줄어",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362115?sid=102"
+    },
+    {
+     "title": "'평양 무인기' 윤석열·김용현, 2심서 징역 23년",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-04T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166816?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "황하나",
+   "sources": [
+    "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-04T07:44:00.000Z",
    "exclusive": false,
@@ -460,45 +524,13 @@
      "link": "https://m.entertain.naver.com/article/468/0001285585"
     }
    ]
-  },
-  {
-   "keyword": "서인영 재혼 겹경사 100만",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T07:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서인영, 재혼 이어 겹경사… 유튜브 구독자 100만 돌파",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T08:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969598"
-    },
-    {
-     "title": "'사업가♥' 서인영, 재혼 앞두고 겹경사…채널 '개과천선' 9개월 만에 1...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-04T08:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410667"
-    },
-    {
-     "title": "서인영, 재혼 앞두고 터진 겹경사 \"너무 감사합니다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T07:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014364653"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 966,
-  "avgLeadMin": 695,
+  "flagged": 2023,
+  "matched": 963,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "탬파베이 라스무센 3년 계약",
