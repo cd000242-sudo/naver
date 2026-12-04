@@ -20,18 +20,31 @@ const ratioText = (r: number) => r.toLocaleString('ko-KR', { minimumFractionDigi
 const GRADE_COLOR: Record<string, string> = { S: 'var(--lw-positive)', A: 'var(--lw-positive)', B: 'var(--lw-accent-ink)' };
 const GRADE_BG: Record<string, string> = { S: 'var(--lw-positive-soft)', A: 'var(--lw-positive-soft)', B: 'var(--lw-accent-soft)' };
 
-export function assessmentForGolden(item: { keywordEvidence?: unknown[] }, golden: Golden, assessment: AffiliateRecommendation, now: number, collectedAt?: string | null) {
-    if (enrichKey(golden.query) === enrichKey(assessment.query)) return assessment;
-    const evidence = (Array.isArray(item.keywordEvidence) ? item.keywordEvidence : []).filter((entry) =>
-        entry && typeof entry === 'object' && 'query' in entry && typeof entry.query === 'string' && enrichKey(entry.query) === enrichKey(golden.query));
-    return assessAffiliateRecommendation({
-        ...item, needKeyword: golden.query, needVolume: golden.volume, needDocs: golden.docs, keywordEvidence: evidence,
-    }, { now, collectedAt });
+export function assessmentForGolden(item: { keywordEvidence?: unknown[] }, golden: Golden, assessment: AffiliateRecommendation, now: number, collectedAt?: string | null, failed = false) {
+    const key = enrichKey(golden.query);
+    let selected = assessment;
+    if (key !== enrichKey(assessment.query)) {
+        const evidence = (Array.isArray(item.keywordEvidence) ? item.keywordEvidence : []).filter((entry) =>
+            entry && typeof entry === 'object' && 'query' in entry && typeof entry.query === 'string' && enrichKey(entry.query) === key);
+        selected = assessAffiliateRecommendation({
+            ...item, needKeyword: golden.query, needVolume: golden.volume, needDocs: golden.docs, keywordEvidence: evidence,
+        }, { now, collectedAt });
+    }
+    // High exact-title density describes first-page difficulty even when total documents are scarce.
+    if (!failed && golden.golden && golden.priority?.crowded && golden.priority.tier <= 2
+        && selected.status === 'excluded' && selected.reasons.length === 1 && selected.reasons[0] === 'competition-saturated'
+        && selected.demand.status === 'verified' && selected.competition.status === 'verified'
+        && selected.demand.monthlySearches === golden.volume && selected.competition.documentCount === golden.docs
+        && (selected.competition.serpTop?.exact ?? 0) >= 6) {
+        return { ...selected, status: 'research', reasons: ['direct-competition-needs-review'] };
+    }
+    return selected;
 }
 
 // A separate, independently verified query can clear an earlier exclusion. Until then keep it under the expandable research list.
 export function displayGolden(golden: Golden, initial: AffiliateRecommendation, selected: AffiliateRecommendation): Golden {
-    if (golden.priority?.tier === 0 && initial.status === 'excluded' && selected.status !== 'ready') {
+    if (golden.priority?.tier === 0 && initial.status === 'excluded' && selected.status !== 'ready'
+        && !(golden.priority.crowded && selected.reasons.length === 1 && selected.reasons[0] === 'direct-competition-needs-review')) {
         return { ...golden, priority: { ...golden.priority, tier: 2, label: '상품·검색 경쟁 추가 확인' } };
     }
     return golden;
@@ -100,6 +113,7 @@ export function GoldenRatioBadge({ golden }: { golden: Golden }) {
             {golden.priority && <strong style={{ color: golden.priority.tier === 0 ? 'var(--lw-positive)' : 'var(--lw-text-secondary)', fontSize: 13 }}>
                 {golden.priority.label} · {golden.priority.intent}
             </strong>}
+            {golden.priority?.crowded && <span style={{ fontWeight: 600, color: 'var(--lw-accent-ink)' }}>첫 화면 경쟁 높음</span>}
             <span
                 title="황금비율은 같은 검색어의 월 검색량을 블로그 문서수로 나눈 값입니다. 높을수록 검색 수요에 비해 경쟁 문서가 적습니다."
                 style={{ color, background: bg, borderRadius: 999, padding: '2px 8px', fontWeight: 600, fontSize: 13, fontVariantNumeric: 'tabular-nums' }}

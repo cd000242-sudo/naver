@@ -36,12 +36,15 @@ export function purchasePriority(candidate, item, context, evidence, recommendat
     && modelTokens.every(token => productTokens.includes(token));
   const buying = candidate.query.match(commercial);
   const intent = buying ? '구매 전 ' + buying[0] : '상품명 검색';
-  const priority = (tier, label) => ({ tier, label, intent, buying: Boolean(buying) });
+  const top = evidence?.serpTop;
+  const crowded = evidence?.source === 'naver-searchad+blog-search' && enrichKey(evidence.serpQuery) === key
+    && Number.isInteger(top?.sampled) && Number.isInteger(top?.exact) && top.exact >= 6 && top.exact <= top.sampled;
+  const priority = (tier, label) => ({ tier, label, intent, buying: Boolean(buying), crowded });
   if (afterPurchase.test(key)) return { tier: 3, label: '구매 후 정보 탐색', intent: '사용·관리 검색', buying: false };
-  if (!matches || (recommendation?.status === 'excluded' && enrichKey(recommendation.query) === key))
+  const crowdOnly = crowded && recommendation?.reasons?.length === 1 && recommendation.reasons[0] === 'competition-saturated';
+  if (!matches || (recommendation?.status === 'excluded' && enrichKey(recommendation.query) === key && !crowdOnly))
     return priority(3, '상품 일치 또는 검색 경쟁 재확인');
-  if (evidence && (evidence.source !== 'naver-searchad+blog-search'
-    || (enrichKey(evidence.serpQuery) === key && evidence.serpTop?.exact >= 6))) return priority(3, '검색 근거 재확인');
+  if (evidence && evidence.source !== 'naver-searchad+blog-search') return priority(3, '검색 근거 재확인');
   if (failed || !fresh(collectedAt, now, 2 * DAY)) return priority(2, '최근 상품 목록 확인 필요');
   const measuredAt = evidence ? evidence.measuredAt : context.measuredAt;
   if (!fresh(measuredAt, now, 2 * DAY)) return priority(2, '검색량·문서수 갱신 필요');

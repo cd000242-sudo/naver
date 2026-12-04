@@ -211,7 +211,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
         const options = { enrich, now: nowMs, collectedAt: freshness.collectedAt, measuredAt: item.measuredAt ?? null, failed: freshness.failed };
         const initial = assessAffiliateRecommendation(item, options);
         const golden = goldenOf(item, initial, options);
-        const selected = assessmentForGolden(item, golden, initial, nowMs, freshness.collectedAt);
+        const selected = assessmentForGolden(item, golden, initial, nowMs, freshness.collectedAt, freshness.failed);
         const recommendation = freshness.failed && selected.status === 'ready'
             ? { ...selected, status: 'research' as const, reasons: [...selected.reasons, 'collection-failed'] }
             : selected;

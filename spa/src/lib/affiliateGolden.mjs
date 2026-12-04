@@ -83,6 +83,7 @@ const tier = (g) => (g.golden ? 0 : g.docRatio === null ? 3 : (g.volume ?? 0) >=
 export function compareGolden(a, b) {
   return tier(a) - tier(b)
     || (a.priority?.tier ?? 2) - (b.priority?.tier ?? 2)
+    || Number(Boolean(a.priority?.crowded)) - Number(Boolean(b.priority?.crowded))
     || Number(Boolean(b.priority?.buying)) - Number(Boolean(a.priority?.buying))
     || (a.golden && b.golden && a.priority && b.priority ? opportunity(b) - opportunity(a) : 0)
     || (a.docRatio ?? Infinity) - (b.docRatio ?? Infinity)

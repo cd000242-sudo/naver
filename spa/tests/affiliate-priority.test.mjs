@@ -93,6 +93,19 @@ function observation(query, monthlySearches, documentCount, measuredAt) {
   return { source: 'naver-searchad+blog-search', query, serpQuery: query, monthlySearches, documentCount, measuredAt };
 }
 
+test('브랜드 검색 결과에 같은 브랜드가 많아도 적기와 황금비율을 충족하면 경쟁을 표시하고 덜 붐비는 상품 다음에 둔다', () => {
+  const item = product('아누아 세럼', 26310, 16426);
+  const evidence = { ...observation(item.keyword, 26310, 16426, collectedAt), serpTop: { sampled: 10, exact: 10 } };
+  const opts = options([[item.keyword, 'season-soon']]);
+  const excluded = { status: 'excluded', query: item.keyword, reasons: ['competition-saturated'] };
+  const crowded = goldenOf({ ...item, keywordEvidence: [evidence] }, excluded, opts);
+  const open = goldenOf({ ...item, keywordEvidence: [{ ...evidence, serpTop: { sampled: 10, exact: 2 } }] }, null, opts);
+  assert.equal(crowded.priority.tier, 0);
+  assert.equal(crowded.priority.crowded, true);
+  assert.equal([crowded, open].sort(compareGolden)[0], open);
+  assert.notEqual(goldenOf({ ...item, keywordEvidence: [evidence] }, { ...excluded, reasons: ['competition-saturated', 'product-intent-mismatch'] }, opts).priority.tier, 0);
+});
+
 test('최신 동일 검색어 실측값이 비면 과거 상품명 수치로 황금을 복구하지 않는다', () => {
   const item = product('블루투스 스피커');
   const old = observation(item.keyword, 3000, 300, '2026-12-02T00:00:00Z');
