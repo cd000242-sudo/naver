@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T16:05:55.493Z",
+ "builtAt": "2026-12-04T16:15:59.214Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 19,
+   "articles90": 22,
+   "recent20": 1,
+   "press": 20,
    "firstArticleAt": "2026-12-04T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, ‘150억 입찰비리’ 업체 대표 3명 구속영장 모두 기각",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-04T16:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209570?sid=102"
+    },
     {
      "title": "‘선거용품 입찰비리’ 업체 대표 3명 구속영장 기각",
      "press": "munhwa.com",
@@ -33,44 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-04T15:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614622?sid=102"
-    },
-    {
-     "title": "선거용품 150억원 입찰비리 의혹… 업체 대표 3명 영장 기각",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T15:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454862"
-    }
-   ]
-  },
-  {
-   "keyword": "SK하이닉스 공장 계획 철회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T14:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK하이닉스, 60조 규모 미국 낸드플래시 공장 건설 계획 철회",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-04T15:56:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327487/?sc=Naver"
-    },
-    {
-     "title": "SK하이닉스, 美 뉴욕 59조원 규모 낸드공장 건설 철회",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T15:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614623?sid=101"
-    },
-    {
-     "title": "SK하이닉스, 美 60조 낸드공장 접나…로이터 \"철회\"",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-04T15:40:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305152"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 2,
    "press": 9,
    "firstArticleAt": "2026-12-04T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 11월 비농업 고용 6천명 감소 '쇼크'…9·10월도 7.8만명 하향(종합)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T16:12:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448148"
+    },
     {
      "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 ...",
      "press": "hankyung.com",
@@ -97,12 +71,6 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-04T15:46:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448147"
-    },
-    {
-     "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T15:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614621?sid=101"
     }
    ]
   },
@@ -112,10 +80,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T14:41:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-04T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
+  "flagged": 2025,
   "matched": 989,
   "avgLeadMin": 688,
   "recent": [
