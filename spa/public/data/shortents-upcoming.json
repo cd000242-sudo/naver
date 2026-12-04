@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T00:35:13.272Z",
+ "builtAt": "2026-12-04T00:45:17.000Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,148 +8,241 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "청년고용 확대 논의",
+   "keyword": "코스피 5619.51 출발",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 10,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "articles90": 50,
+   "recent20": 23,
+   "press": 39,
+   "firstArticleAt": "2026-12-04T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정 \"청년 인턴·공공일자리 확대…정년연장, 당정 입장 아냐\"(종합)",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420134?sid=100"
+     "title": "코스피, 美 반도체 훈풍에 장중 5600선 탈환",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612040045"
     },
     {
-     "title": "당정 \"청년 고용 여건 개선 총력...취업 밀착 지원\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442054?sid=100"
+     "title": "코스피, 반도체주 강세에 5600선 회복…7거래일 연속 상승",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-04T00:43:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356414"
     },
     {
-     "title": "당정, 청년고용 확대 협의…정년 연장 영향도 점검",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-04T00:30:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49514"
+     "title": "삼전닉스 달린다…코스피, 7거래일 연속 상승 [시황]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162808?sid=101"
     }
    ]
   },
   {
-   "keyword": "어벤져스 둠스데이 예매",
+   "keyword": "청년고용 확대 논의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T23:17:00.000Z",
-   "exclusive": true,
+   "articles90": 34,
+   "recent20": 11,
+   "press": 24,
+   "firstArticleAt": "2026-12-03T23:20:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘어벤져스: 둠스데이’, 개봉 12일 전인데…예매량 25만장 돌파",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-04T00:26:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796342513532035011"
+     "title": "당정 “민간 연계 인턴 10만개” 청년 고용책 강화…정년연장안엔 “공...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689358?sid=100"
     },
     {
-     "title": "‘어벤져스: 둠스데이’, ‘듄3’ 꺾었다…하루 만에 사전 예매량 25만 ...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-04T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815211"
+     "title": "정년 연장에 청년 채용 위축 우려…당정, 청년고용 확대 총력",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-04T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135104?sid=100"
     },
     {
-     "title": "로다주 귀환 통했다…'어벤져스: 둠스데이' 예매 오픈 3시간만 13만장 돌...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-04T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330069"
+     "title": "당정, 청년 채용연계 인턴십 10만개로 확대…정년연장 고용 영향 검토",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614301?sid=100"
     }
    ]
   },
   {
    "keyword": "젠슨 황 엔비디아 밀반입 인정",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-03T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황 \"엔비디아 칩 중국 밀반입\" 인정...미 여야, 이례적 집중 포화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442053?sid=104"
+     "title": "의혹 부인 젠슨 황 \"앨리스 황과 불륜 올해초까지\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932879?sid=104"
     },
     {
-     "title": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523927?sid=104"
+     "title": "젠슨 황 구해줄 땐 몰랐나…트럼프, 국가안보 논란에 “마음 바꿀 수도...",
+     "press": "nownews.seoul.co.kr",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706000?sid=104"
     },
     {
-     "title": "[종합] “엔비디아 이사회는 F학점”…美 여야 한목소리 질타에 젠슨 황...",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-04T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002250952?sid=105"
+     "title": "'중국 밀반입' 공개 인정‥\"사랑한 사이 아냐\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001539975?sid=104"
     }
    ]
   },
   {
-   "keyword": "빌보드 재팬 연간 1위 아리랑",
+   "keyword": "김정남 신한은행장 내정",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
+   "articles90": 29,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-03T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정남 \"잘하는 분야서 리딩뱅크 격차 벌릴 것\"",
+     "press": "kbanker.co.kr",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226612"
+    },
+    {
+     "title": "김정남 신한은행장 내정자 \"기업금융·WM 강화⋯지분 투자로 해외 개척...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-04T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081149?sid=101"
+    },
+    {
+     "title": "김정남 신한은행장 내정자 \"기업금융·글로벌 앞세워 리딩뱅크 탈환\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T00:26:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448033"
+    }
+   ]
+  },
+  {
+   "keyword": "우즈, 2년 5개월 만 복귀 최하위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-03T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "867일 만에 돌아온 타이거 우즈…330m 장타 날리고도 꼴찌",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890432"
+    },
+    {
+     "title": "'골프 황제' 우즈, 2년 5개월 만의 복귀전서 5오버파…20명 중 최하위",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-04T00:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110212717330"
+    },
+    {
+     "title": "867일 만의 필드 복귀한 타이거 우즈, 14m 넘는 버디 잡았지만···쇼트...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T00:33:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/144/0001153254"
+    }
+   ]
+  },
+  {
+   "keyword": "빌보드 재팬 연간 1위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "firstArticleAt": "2026-12-03T23:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "올해 일본서 가장 많이 울려 퍼진 ‘아리랑’… BTS의 힘",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420123"
+     "title": "코르티스, 빌보드 재팬 히트시커스 3위",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292989"
+    },
+    {
+     "title": "코르티스, 빌보드 재팬 연간 차트 해외 가수 최고 순위",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-04T00:38:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787134"
     },
     {
      "title": "방탄소년단 ‘아리랑’, 2026 빌보드 재팬 연간 차트 정상 찍었다",
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-04T00:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001285453"
-    },
-    {
-     "title": "방탄소년단 'ARIRANG', 빌보드 재팬 '연간 앨범차트 1위'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000558334"
     }
    ]
   },
   {
-   "keyword": "장윤정 작심 발언",
+   "keyword": "서울 지하철 5호선",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T23:07:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-03T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황희, 계단 앞에서 또 한숨\"… 서울지하철 출입구 10곳 중 6곳 '에스컬레...",
+     "press": "dailyt.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://www.dailyt.co.kr/newsView/dlt202612040001"
+    },
+    {
+     "title": "서울지하철 출입구 64% 에스컬레이터 없어… 1·6·4호선 순",
+     "press": "safetynews.co.kr",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251960"
+    },
+    {
+     "title": "이기형 김포시장, '선교통·자족도시' 승부수… 5호선·한강 교량 등 4대...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-04T00:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261204091332144220ae620e86_1"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤정 작심하고 네 노래야",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -166,75 +259,10 @@
      "link": "https://m.entertain.naver.com/article/421/0009326667"
     },
     {
-     "title": "장윤정, 후배 커버 무대 작심 발언...“네 노래야?”, “선배님 노래라...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285451"
-    }
-   ]
-  },
-  {
-   "keyword": "만에 돌아온 우즈 최하위",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T23:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "필드로 돌아온 우즈, 히어로 월드챌린지 첫날 77타 최하위",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-04T00:16:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326523"
-    },
-    {
-     "title": "2년 5개월만에 돌아온 타이거 우즈, '골프 황제'였어요?",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-04T00:10:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001728"
-    },
-    {
-     "title": "867일 만에 돌아온 '골프 황제' 우즈…330m 장타 날렸지만 최하위",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T23:50:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/018/0006420088"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 지하철 5호선",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-03T23:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이기형 김포시장, '선교통·자족도시' 승부수… 5호선·한강 교량 등 4대...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-04T00:20:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261204091332144220ae620e86_1"
-    },
-    {
-     "title": "황희, 서울지하철 출입구 64.3% 에스컬레이터 미설치… 교통약자 이동권...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-04T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001285456?sid=100"
-    },
-    {
-     "title": "김포시, 국토부에 5호선 연장·광역교통망 확충 등 4대 과제 건의",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-04T00:04:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=660974"
+     "title": "장윤정, 후배 커버곡에 \"네 노래야? 이 XX들\" 작심 발언",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.insight.co.kr/news/584747"
     }
    ]
   },
@@ -244,18 +272,12 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 4,
+   "recent20": 3,
    "press": 3,
    "firstArticleAt": "2026-12-04T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "노혜주, JTBC '신의 구슬' 몽골 여전사 변신",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T00:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292979"
-    },
     {
      "title": "기윤, JTBC '신의 구슬' 승려 법항 합류",
      "press": "topstarnews.net",
@@ -267,38 +289,12 @@
      "press": "swtvnews.com",
      "publishedAt": "2026-12-04T00:34:00.000Z",
      "link": "https://swtvnews.com/news/newsview.php?ncode=1065572655633371"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 멘사 자격 만료",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-03T23:50:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 측 “원광보건대 졸업 누락 사과…IQ 154·멘사 가입은 사실”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-04T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135103?sid=100"
     },
     {
-     "title": "[단독] 한준호 행안부 장관 후보자, 'IQ·멘사 이력'마저 과거 방송 기록...",
-     "press": "monthly.chosun.com",
-     "publishedAt": "2026-12-04T00:02:00.000Z",
-     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72201"
-    },
-    {
-     "title": "[단독] '2009년 멘사 가입' 한준호, `07년부터 \"멘사 회원\" 밝혀",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558331?sid=100"
+     "title": "노혜주, JTBC '신의 구슬' 몽골 여전사 변신",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T00:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292979"
     }
    ]
   },
@@ -309,29 +305,61 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "firstArticleAt": "2026-12-04T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아시안게임 우승해도 군 복무하나…체육요원 선발 기준 개편 움직임",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849806"
+    },
+    {
+     "title": "\"아시안게임 金 따도 군대 가라\"…병무청 연구용역 발표, 병역특례 대폭...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T00:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/445/0000495731"
+    },
     {
      "title": "“군대 안 갑니다” 하더니 결국…아시안게임 병역특례 ‘제외’ 권고안...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-04T00:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002732448?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이준호 팬콘 전석 매진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-03T23:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이준호, 티켓파워 터졌다..2년만 팬콘 '트와일라잇' 전석 매진 '쾌거'",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-03T23:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472225"
     },
     {
-     "title": "'군대 안 갑니다, 후배들 앞길 막는다'…병무청 연구 결과 발표 '아시안...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-03T23:10:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/117/0004130454"
+     "title": "표 한 장 안 남았다···이준호 팬콘 전석 매진",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153241"
     },
     {
-     "title": "\"군대 안 갑니다\" 논란 두 달 만에…\"아시안게임 병역특례 폐지\" 권고",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-03T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655196?sid=100"
+     "title": "이준호, 팬콘도 ‘완판’",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-03T23:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153237"
     }
    ]
   }
@@ -339,8 +367,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2011,
-  "matched": 957,
-  "avgLeadMin": 737,
+  "matched": 954,
+  "avgLeadMin": 739,
   "recent": [
    {
     "keyword": "뉴스",
