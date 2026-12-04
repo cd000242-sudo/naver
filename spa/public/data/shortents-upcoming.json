@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T05:21:53.029Z",
+ "builtAt": "2026-12-04T05:31:56.431Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,145 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "오픈 ai",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 66,
+   "recent20": 18,
+   "press": 49,
+   "firstArticleAt": "2026-12-04T04:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "WSJ \"오픈AI 성장 정체…4분기 매출, 내부 목표 20% 미달\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481125?sid=101"
+    },
+    {
+     "title": "AI 위협에 주저앉은 비트코인...월가는 \"왈가왈부\"",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-04T05:30:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147952"
+    },
+    {
+     "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450885?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 상원 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 11,
+   "press": 29,
+   "firstArticleAt": "2026-12-04T04:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“이 정도로 순진했다는 걸 믿으라고?”…젠슨 황에 쏟아진 비아냥 [현...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307014?sid=121"
+    },
+    {
+     "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450885?sid=101"
+    },
+    {
+     "title": "젠슨 황, 청문회 질타에도 \"후계자 지명 못해\"…사임요구 거부",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-04T05:26:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889577"
+    }
+   ]
+  },
+  {
+   "keyword": "기상",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T04:23:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "장바구니 덮친 기후위기…극한기상 땐 물가상승률 0.57%p 높아져",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-04T05:26:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155812"
+    },
+    {
+     "title": "한은·금감원·기상청 '기후리스크 관리' 손잡았다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T05:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614473?sid=101"
+    },
+    {
+     "title": "기후위기에 금융권 31조 손실 우려…금감원·한은·기상청 기후리스크 ...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-04T05:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041322124750013"
+    }
+   ]
+  },
+  {
+   "keyword": "서울버스 통상임금 209시간",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-04T04:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법원 \"서울버스 '통상임금' 기준은 월 209시간\"… \"1인 평균 2776만원씩 ...",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-04T05:28:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126242"
+    },
+    {
+     "title": "서울버스 통상임금 '209시간' 인정…서울시 재정 부담·노사 갈등 불씨",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450881?sid=102"
+    },
+    {
+     "title": "법원, 서울 버스기사 통상임금 月 209시간…1인당 2776만원 추가 지급",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90847"
+    }
+   ]
+  },
   {
    "keyword": "LG이노텍 무역의 산업포장",
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 33,
-   "firstArticleAt": "2026-12-04T03:57:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T04:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,110 +171,14 @@
    ]
   },
   {
-   "keyword": "젠슨 황 상원 청문회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T03:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황이 입술 깨문 이유…'6가지 의회 모먼트'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420318?sid=104"
-    },
-    {
-     "title": "젠슨 황, 지난해 초부터 中 반도체 우회 반출 가능성 인지",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-04T05:14:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95457"
-    },
-    {
-     "title": "\"젠슨황 거취 입장 바꿀 수 있다\"...트럼프, 상원 청문회 후 '거리두기'",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-04T05:14:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327415/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "기상",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-04T04:23:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "기후위기에 금융권 31조 손실 우려…금감원·한은·기상청 기후리스크 ...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-04T05:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041322124750013"
-    },
-    {
-     "title": "한은·금감원·기상청, 기후금융 공동회의…2030년까지 금융 위험 점검",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T05:18:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849857"
-    },
-    {
-     "title": "\"폭염·호우 덮치면 성장률 1.2% 하락\"…한은·금감원·기상청, 기후 스...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-04T05:16:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88907"
-    }
-   ]
-  },
-  {
-   "keyword": "서울버스 통상임금 209시간",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T03:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울버스 통상임금 '209시간' 인정…서울시 재정 부담·노사 갈등 불씨",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450881?sid=102"
-    },
-    {
-     "title": "법원, 서울 버스기사 통상임금 月 209시간…1인당 2776만원 추가 지급",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-04T05:18:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90847"
-    },
-    {
-     "title": "서울 시내버스 통상임금 소송 첫 판결…기사 439명 일부 승소, 121억원 지...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-04T05:16:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102635"
-    }
-   ]
-  },
-  {
    "keyword": "김건희 징역 2년",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T03:55:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T04:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 55,
+   "articles90": 56,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-04T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[시포TV] 여의도 찾은 이명박 \"대한민국 바뀌는데 여의도는 안 바뀌어\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-04T05:28:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368473"
+    },
     {
      "title": "국힘 의원들 만난 이명박 “대한민국은 바뀌는데 여의도는 그대로”",
      "press": "newspim.com",
@@ -193,12 +231,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-04T05:01:00.000Z",
      "link": "https://www.newspim.com/news/view/20261204000732"
-    },
-    {
-     "title": "이명박, 국민의힘 의원들 만나 “대한민국 바뀌는데 여의도는 안 바뀌어...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306999?sid=100"
     }
    ]
   },
@@ -208,18 +240,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
    "firstArticleAt": "2026-12-04T04:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“통제 아닌 상생” 유승민 회장, FIFA·AFC 실사단과 공동 TF 구성 합의",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-04T05:17:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153302"
+     "title": "박지성 \"징계는 절대로 안 돼…FIFA·AFC와 합의점 찾을 것\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T05:27:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014364215"
     },
     {
      "title": "박지성 \"FIFA·AFC와 합의점 찾을 것…선거 방식·선거인단 규모가 쟁점...",
@@ -228,10 +260,10 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009327519?sid=102"
     },
     {
-     "title": "FIFA·AFC 만난 유승민 \"조속한 KFA 회장 선거 합의…공동 TF 구성\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T05:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000745"
+     "title": "“통제 아닌 상생” 유승민 회장, FIFA·AFC 실사단과 공동 TF 구성 합의",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T05:17:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153302"
     }
    ]
   },
@@ -268,35 +300,34 @@
    ]
   },
   {
-   "keyword": "장윤정",
+   "keyword": "베스티 연애의 조건",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-04T03:56:00.000Z",
+   "firstArticleAt": "2026-12-04T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“갑자기 임영웅은 왜?” 장윤정, 트로트 후배들 향한 일침에 커뮤니티...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-04T05:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285547"
+     "title": "리센느 이어 베스티까지… 또 한번의 반전 만드나",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085558"
     },
     {
-     "title": "장윤정, 선배 곡 자기 노래처럼 부르는 후배들에 일침…\"네 노래야?\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657006"
+     "title": "베스티 ‘연애의 조건’, 음악 방송 영상 합산 5000만뷰 돌파..식지 않는...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-04T05:16:00.000Z",
+     "link": "http://www.breaknews.com/1256804"
     },
     {
-     "title": "\"네 노래야? 이XX들\"…트로트 후배들에 버럭한 장윤정, 무슨일?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655286?sid=102"
+     "title": "베스티 '연애의 조건' 무대 영상 5000만 회…댓글 6만 개 육박",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-04T05:04:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629529"
     }
    ]
   },
@@ -306,7 +337,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-04T04:14:00.000Z",
    "exclusive": false,
@@ -333,43 +364,43 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "open ai",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T04:32:00.000Z",
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘신의 구슬’ 첫방 D-1…안보현부터 이성민까지 막강 배우 총출동",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T04:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649146"
+     "title": "[Opening Market] KOSPI Tops 5,680 on Semiconductor Rally",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-04T05:28:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282954"
     },
     {
-     "title": "심우성, ‘신의 구슬’ 합류…충직한 심복 강치 변신",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-04T04:42:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306174"
+     "title": "신세계그룹 정용진 클라우드 기술에서 인간 뇌에 이르는 '광폭 AI 투자'...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-04T05:16:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262662"
     },
     {
-     "title": "노행하→노혜주, 개명 후 '신의 구슬' 출연",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T04:32:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040211"
+     "title": "Government Boosts AI, Science Budget to Record High",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-04T04:22:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282938"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2035,
-  "matched": 960,
-  "avgLeadMin": 706,
+  "flagged": 2027,
+  "matched": 954,
+  "avgLeadMin": 701,
   "recent": [
    {
     "keyword": "일본",
