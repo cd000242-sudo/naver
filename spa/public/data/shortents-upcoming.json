@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T16:15:59.214Z",
+ "builtAt": "2026-12-04T16:26:02.430Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "업체 대표 구속영장 기각",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 22,
-   "recent20": 1,
+   "recent20": 0,
    "press": 20,
    "firstArticleAt": "2026-12-04T14:58:00.000Z",
    "exclusive": false,
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T14:48:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-04T14:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T16:24:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448149"
+    },
     {
      "title": "美 11월 비농업 고용 6천명 감소 '쇼크'…9·10월도 7.8만명 하향(종합)",
      "press": "news.einfomax.co.kr",
@@ -65,12 +71,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-04T16:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005362250?sid=104"
-    },
-    {
-     "title": "美 11월 고용 사실상 제자리…비농업 고용 6천명 줄어(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T15:46:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448147"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T14:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-04T14:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 0,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-04T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540141?sid=100"
+    },
+    {
+     "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540140?sid=102"
+    },
+    {
      "title": "전국 법원장 “부당 탄핵 단호히 반대”",
      "press": "chosun.com",
      "publishedAt": "2026-12-04T15:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004013612?sid=102"
-    },
-    {
-     "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T15:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057496?sid=110"
-    },
-    {
-     "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-04T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013533?sid=110"
     }
    ]
   }
