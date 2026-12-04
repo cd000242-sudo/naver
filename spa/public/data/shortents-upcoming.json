@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T03:11:04.515Z",
+ "builtAt": "2026-12-04T03:21:07.750Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "국가철도망 반영",
    "sources": [
     "nate"
    ],
-   "articles90": 72,
-   "recent20": 25,
-   "press": 48,
-   "firstArticleAt": "2026-12-04T02:24:00.000Z",
+   "articles90": 73,
+   "recent20": 19,
+   "press": 47,
+   "firstArticleAt": "2026-12-04T02:30:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "‘5차 국가철도망계획’에 호남반도체 노선 등 53조 반영",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837737?sid=101"
+     "title": "사천우주항공선, 제5차 국가철도망 구축계획안 반영! 사업 추진에 청신...",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=590005"
     },
     {
-     "title": "성남·수원 숙원 ‘경기남부광역철도’, 제5차 국가철도망 계획안 반영",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-04T03:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041057352420989"
+     "title": "평택~부발선, 제5차 국가철도망 계획안 초안 반영…안성 철도시대 '청신...",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97600"
     },
     {
-     "title": "‘5차 철도망’ 75개 신규사업 반영…‘5극3특ㆍ메가프로젝트’ 시너지...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-04T03:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041154124340002"
-    }
-   ]
-  },
-  {
-   "keyword": "수출 1조 달러",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 67,
-   "recent20": 16,
-   "press": 48,
-   "firstArticleAt": "2026-12-04T01:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수출 1조달러 시대···반도체 편중 넘어 무역구조 다변화 추진한다",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-04T03:10:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500756"
-    },
-    {
-     "title": "LS일렉트릭, 제63회 무역의 날 '10억불 수출탑' 수상",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-04T03:08:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107607"
-    },
-    {
-     "title": "무협 ‘수출 1조달러’ 기념 드론쇼",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837740?sid=101"
+     "title": "파주시, 20년 염원 풀리나…3호선 연장 국가계획 반영",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-04T03:18:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149878"
     }
    ]
   },
@@ -80,9 +48,9 @@
     "nate"
    ],
    "articles90": 52,
-   "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-04T01:47:00.000Z",
+   "recent20": 2,
+   "press": 42,
+   "firstArticleAt": "2026-12-04T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +75,14 @@
    ]
   },
   {
-   "keyword": "축사하는 이재명 대통령",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-04T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, ‘수출 1조 달러’ 달성 무역의 날 축사... \"대체불가 무역강...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-04T03:04:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612041202244752b3279dfb36_12"
-    },
-    {
-     "title": "이대통령 ‘수출 1조달러’ 성과 띄우며… “모두의 성장 대전환”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837726?sid=100"
-    },
-    {
-     "title": "李대통령 \"수출 1조 달러 넘어 세계 수출 4강 눈앞…모두의 성장으로 대...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162863?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "공소청 지방선거 사범 기소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 10,
-   "press": 30,
-   "firstArticleAt": "2026-12-04T01:42:00.000Z",
+   "articles90": 32,
+   "recent20": 0,
+   "press": 29,
+   "firstArticleAt": "2026-12-04T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,98 +107,99 @@
    ]
   },
   {
+   "keyword": "대법원 조희대 대법원장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 40,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-04T01:52:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與 전용기 “조희대 탄핵안 기각시 헌재 문 닫아야”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180482?sid=100"
+    },
+    {
+     "title": "전국 법원장들 모여 회의…조희대 대법원장 참석 예정",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408080?sid=102"
+    },
+    {
+     "title": "서울대 동기→연수원 동기→법관대표까지…'조희대 탄핵 반대' 성명 릴...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-04T03:16:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905648"
+    }
+   ]
+  },
+  {
    "keyword": "서울버스 통상임금 209시간 인정",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
+   "articles90": 30,
    "recent20": 5,
-   "press": 30,
-   "firstArticleAt": "2026-12-04T01:45:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-04T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울버스 통상임금 노조 일부 승소…월 209시간 인정",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180483?sid=102"
+    },
+    {
+     "title": "법원 \"정기상여금도 통상임금\"…서울 시내버스 기사 439명에 121억 지급...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-04T03:18:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245140"
+    },
     {
      "title": "서울 시내버스 통상임금 첫 판결…근로자 일부 승소에도 ‘209시간’ 인...",
      "press": "kukinews.com",
      "publishedAt": "2026-12-04T03:10:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612040071"
-    },
-    {
-     "title": "서울 버스기사 임금 소송 1심 결론…法, 평균 2776만원 지급 판단",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570168?sid=102"
-    },
-    {
-     "title": "서울 버스업계, 통상임금 판결로 \"5천200억원대 추가지급 부담\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-04T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547673?sid=103"
     }
    ]
   },
   {
-   "keyword": "대법원 조희대 대법원장",
+   "keyword": "축사하는 이재명 대통령",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 49,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T01:42:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법원장 한 자리에‥조희대 메시지 나오나",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540015?sid=102"
-    },
-    {
-     "title": "김경수·김현 등 71명 “대법원장 탄핵추진은 헌법 위반”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837717?sid=102"
-    },
-    {
-     "title": "대법원에 모인 법원장 46명…‘조희대 탄핵 부당·사법부 독립’ 논의",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837719?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 도시 순방",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 0,
-   "press": 22,
-   "firstArticleAt": "2026-12-04T02:15:00.000Z",
+   "articles90": 26,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-04T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈, 7박 9일 아시아 5개 도시 순방… 용산ㆍ달빛야장 해법 찾는다",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-04T02:42:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031806427510942"
+     "title": "李대통령, ‘수출 1조 달러’ 달성 무역의 날 축사... \"대체불가 무역강...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-04T03:04:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612041202244752b3279dfb36_12"
     },
     {
-     "title": "오세훈, 아시아 5개 도시 순방…미래교통·도시개발 해법 찾는다",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T02:36:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500403"
+     "title": "이대통령 ‘수출 1조달러’ 성과 띄우며… “모두의 성장 대전환”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837726?sid=100"
     },
     {
-     "title": "오세훈 시장, 아시아 5개 도시 순방…미래교통·야간경제 구상",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-04T02:33:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=7&idx_800=3538922&seq_800=20531823"
+     "title": "李대통령 \"수출 1조 달러 넘어 세계 수출 4강 눈앞…모두의 성장으로 대...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162863?sid=100"
     }
    ]
   },
@@ -272,10 +208,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-04T01:44:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-04T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,14 +236,78 @@
    ]
   },
   {
-   "keyword": "김정남 신한은행장 후보 출근",
+   "keyword": "소방관",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T01:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하이트진로, 순직 소방관 유가족 지원 9년째 이어",
+     "press": "nextdaily.co.kr",
+     "publishedAt": "2026-12-04T03:10:00.000Z",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255700"
+    },
+    {
+     "title": "한림대의료원, 위런위로 모금 4500만원 소방관·화상 환자 지원",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420249?sid=102"
+    },
+    {
+     "title": "전남광주농기원, 치유농업으로 소방관 마음 돌봄",
+     "press": "farmnmarket.com",
+     "publishedAt": "2026-12-04T02:18:00.000Z",
+     "link": "https://www.farmnmarket.com/news/article.html?no=28939"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 참석",
    "sources": [
     "nate"
    ],
    "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T01:44:00.000Z",
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T01:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“내부서 갈라치기”… 김민석, 주재 첫 확대간부회의서 쓴소리",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837751?sid=100"
+    },
+    {
+     "title": "서울대 동기→연수원 동기→법관대표까지…'조희대 탄핵 반대' 성명 릴...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-04T03:16:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905648"
+    },
+    {
+     "title": "이성윤·한민수 최고위원과 회의 참석한 김민석 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327151?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정남 신한은행장 후보 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,55 +332,23 @@
    ]
   },
   {
-   "keyword": "소방관",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T01:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한림대의료원, 위런위로 모금 4500만원 소방관·화상 환자 지원",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420249?sid=102"
-    },
-    {
-     "title": "전남광주농기원, 치유농업으로 소방관 마음 돌봄",
-     "press": "farmnmarket.com",
-     "publishedAt": "2026-12-04T02:18:00.000Z",
-     "link": "https://www.farmnmarket.com/news/article.html?no=28939"
-    },
-    {
-     "title": "소방관 3명 중 1명 마음건강 관리 필요…서울시, '119마음회복센터' 조성",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T02:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204103846142"
-    }
-   ]
-  },
-  {
    "keyword": "경기남부광역철도",
    "sources": [
     "google",
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-04T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "성남·수원 숙원 ‘경기남부광역철도’, 제5차 국가철도망 계획안 반영",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-04T03:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041057352420989"
+     "title": "이재준 수원시장 “경기남부광역철도, 미래 성장동력 잇는 핵심축”",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-04T03:18:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120412111923984c878f8fa1_30"
     },
     {
      "title": "용인특례시, 경기남부광역철도 등 핵심 철도사업 국가철도망 구축계획...",
@@ -389,42 +357,10 @@
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448202"
     },
     {
-     "title": "경기남부 광역철도 5차 국가철도망 반영…103조6천억원 투입, GTX D·E·F도...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-04T02:50:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633362"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T01:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이성윤·한민수 최고위원과 회의 참석한 김민석 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327151?sid=100"
-    },
-    {
-     "title": "與, 청년고용 확대 당정…김민석, 첫 확대간부회의 주재",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216980?sid=100"
-    },
-    {
-     "title": "김민석 “광주 군공항 이전 합의 환영...적극 뒷받침할 것”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-04T02:20:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142421"
+     "title": "성남·수원 숙원 ‘경기남부광역철도’, 제5차 국가철도망 계획안 반영",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-04T03:02:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041057352420989"
     }
    ]
   },
@@ -434,13 +370,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T01:50:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "우리금융, 나틱시스와 2억5000만 달러 규모 글로벌 사모대출 펀드 2호 조...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-04T03:10:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448199"
+    },
     {
      "title": "엔·원 환율, 19년래 최저치 수준...\"800선 깨질수도\"",
      "press": "mdtoday.co.kr",
@@ -452,44 +394,6 @@
      "press": "lkp.news",
      "publishedAt": "2026-12-04T02:34:00.000Z",
      "link": "http://www.lkp.news/news/articleView.html?idxno=86820"
-    },
-    {
-     "title": "[올댓차이나] 위안화 기준치 1달러=6.7050위안…0.003% 절상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363751?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "엔화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T01:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔화 끝없는 추락",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837692?sid=101"
-    },
-    {
-     "title": "810원대까지 떨어진 엔화…日 원정 쇼핑 증가 지켜보는 백화점 업계, 새...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-04T02:10:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517925"
-    },
-    {
-     "title": "美日 공조의지 재확인에도 엔화 매도 이어져…\"금리차 의식\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480682?sid=104"
     }
    ]
   },
@@ -498,10 +402,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-04T01:51:00.000Z",
+   "firstArticleAt": "2026-12-04T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -522,6 +426,38 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-04T01:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487025?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "엔화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T01:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔화 끝없는 추락",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837692?sid=101"
+    },
+    {
+     "title": "810원대까지 떨어진 엔화…日 원정 쇼핑 증가 지켜보는 백화점 업계, 새...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-04T02:10:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517925"
+    },
+    {
+     "title": "美日 공조의지 재확인에도 엔화 매도 이어져…\"금리차 의식\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480682?sid=104"
     }
    ]
   },
@@ -560,9 +496,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 964,
-  "avgLeadMin": 724,
+  "flagged": 2024,
+  "matched": 962,
+  "avgLeadMin": 725,
   "recent": [
    {
     "keyword": "코스피 7거래일 연속 상승",
