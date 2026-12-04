@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T00:15:06.738Z",
+ "builtAt": "2026-12-04T00:25:10.055Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-03T22:47:00.000Z",
+   "articles90": 26,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-03T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[종합] “엔비디아 이사회는 F학점”…美 여야 한목소리 질타에 젠슨 황...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-04T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002250952?sid=105"
+    },
     {
      "title": "[월드앤이슈] 젠슨 황, 中 밀반입 공개 인정…트럼프 또 두둔",
      "press": "yonhapnewstv.co.kr",
@@ -34,76 +40,103 @@
      "press": "ngonews.kr",
      "publishedAt": "2026-12-04T00:04:00.000Z",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245105"
-    },
-    {
-     "title": "젠슨 황, 엔비디아 칩 중국 우회 반출 인정…의혹 대부분은 부인",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-04T00:00:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545958"
     }
    ]
   },
   {
-   "keyword": "청년고용 확대 정책 당정",
+   "keyword": "어벤져스 둠스데이 예매",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 71,
-   "recent20": 14,
+   "articles90": 19,
+   "recent20": 8,
    "press": 19,
-   "firstArticleAt": "2026-12-03T23:19:00.000Z",
+   "firstArticleAt": "2026-12-03T23:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로다주 귀환 통했다…'어벤져스: 둠스데이' 예매 오픈 3시간만 13만장 돌...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-04T00:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330069"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 15시간 만에 예매량 25만 장 육박…일부 극장은 시...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T00:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086795"
+    },
+    {
+     "title": "[공식] ‘둠스데이’, 예매 오픈 15시간만에 24만장 돌파…올해 개봉작...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T00:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649000"
+    }
+   ]
+  },
+  {
+   "keyword": "청년고용 확대 논의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청년고용 확대 정책 당정, 발언하는 이형일 부총리",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773256?sid=100"
+     "title": "청년 일자리 불안 커지는데…당정, 고용 확대 대책 마련 나서",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T00:24:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890400"
     },
     {
-     "title": "청년고용 확대 정책 당정협의회서 발언하는 김민석 대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T00:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772100"
+     "title": "민주당, 청년고용 확대 당정협의회… \"청년 취업 全주기 밀착 지원\"",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-04T00:24:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612040921218811b3279dfb36_12"
     },
     {
-     "title": "당정에서 발언하는 이형일 부총리",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T00:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772095"
+     "title": "당정, 청년고용 확대 논의…\"중장년·청년 상생 가능한 해법 마련\"(종합...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T00:18:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448026"
     }
    ]
   },
   {
-   "keyword": "이선민 금연 후 101KG",
+   "keyword": "빌보드 재팬 연간 1위 아리랑",
    "sources": [
     "nate"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-03T23:04:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이선민, '금연'은 성공했는데..\"몸무게 101kg 찍었다\" 고백 [나혼산]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-04T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491922"
+     "title": "올해 일본서 가장 많이 울려 퍼진 ‘아리랑’… BTS의 힘",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T00:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420123"
     },
     {
-     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T23:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308421"
-    },
-    {
-     "title": "이선민, 한껏 덩어리진 근황 “최근 101㎏ 찍어”(‘나 혼자 산다’)",
+     "title": "방탄소년단 ‘아리랑’, 2026 빌보드 재팬 연간 차트 정상 찍었다",
      "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285452"
+     "publishedAt": "2026-12-04T00:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285453"
+    },
+    {
+     "title": "방탄소년단 'ARIRANG', 빌보드 재팬 '연간 앨범차트 1위'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000558334"
     }
    ]
   },
@@ -113,125 +146,29 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-03T22:50:00.000Z",
+   "firstArticleAt": "2026-12-03T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'2년 5개월 만에 복귀' 우즈, 복귀전 첫날 5오버파 '꼴찌'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T00:23:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/003/0014363195"
+    },
+    {
+     "title": "필드로 돌아온 우즈, 히어로 월드챌린지 첫날 77타 최하위",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-04T00:16:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326523"
+    },
     {
      "title": "2년 5개월만에 돌아온 타이거 우즈, '골프 황제'였어요?",
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-04T00:10:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001728"
-    },
-    {
-     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-04T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013439?sid=104"
-    },
-    {
-     "title": "867일 만에 돌아온 '골프 황제' 우즈…330m 장타 날렸지만 최하위",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T23:50:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/018/0006420088"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스 둠스데이 예매 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 6,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'둠스데이' 39.1% vs '듄3' 27.4%…사전 예매율 70프로 장악",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-04T00:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000132933"
-    },
-    {
-     "title": "'어벤져스: 둠스데이', 15시간 만에 예매량 25만 육박…올해 최단 기록 ...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-04T00:12:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110211999500"
-    },
-    {
-     "title": "'어벤져스: 둠스데이', 예매 오픈 동시 예매율 1위…25만명 찜했다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420109"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은, 중국 참관",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T22:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 방중 마치고 오늘 새벽 귀국…\"성과적 방문\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-04T00:04:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106896"
-    },
-    {
-     "title": "김정은 北 국무위원장, 4일 방중 마치고 북한으로 돌아가",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-03T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163077?sid=100"
-    },
-    {
-     "title": "김정은, 첫 국빈 방중 마치고 北 귀국...톈진 유제품 공장·항만 시찰",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-03T23:48:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568793"
-    }
-   ]
-  },
-  {
-   "keyword": "장윤정 총대 네 노래야",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-03T23:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"네 노래야? 이 OO들\"…장윤정, 트로트계 '상도덕' 꼬집었다→후배들에...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-04T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410575"
-    },
-    {
-     "title": "\"선배 곡이 네 노래야?\" 장윤정, 트로트 후배들에 일침",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T23:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969479"
-    },
-    {
-     "title": "“이게 네 노래야? 이 XX들”…작심하고 총대 멘 장윤정, 무슨 일이",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773238?sid=103"
     }
    ]
   },
@@ -273,39 +210,167 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-03T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이기형 김포시장, '선교통·자족도시' 승부수… 5호선·한강 교량 등 4대...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-04T00:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261204091332144220ae620e86_1"
+    },
+    {
+     "title": "황희, 서울지하철 출입구 64.3% 에스컬레이터 미설치… 교통약자 이동권...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001285456?sid=100"
+    },
+    {
      "title": "김포시, 국토부에 5호선 연장·광역교통망 확충 등 4대 과제 건의",
      "press": "kmaeil.com",
      "publishedAt": "2026-12-04T00:04:00.000Z",
      "link": "https://www.kmaeil.com/news/articleView.html?idxno=660974"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤정 작심하고 네 노래야",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-03T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“이게 네 노래야? 이 XX들”…작심하고 총대 멘 장윤정, 무슨 일이",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773238?sid=103"
     },
     {
-     "title": "서울 지하철 출입구 10곳 중 6곳 에스컬레이터 '전무'",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-03T23:44:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261204500030"
+     "title": "장윤정, 후배 커버곡에 \"네 노래야? 이 XX들\" 작심 발언",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://www.insight.co.kr/news/584747"
     },
     {
-     "title": "김포시, 국토부에 5호선 연장 등 광역교통 4대 현안 건의",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-03T23:16:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091246"
+     "title": "\"선배 곡이 네 노래냐?\"…장윤정, '상도덕' 잃은 트로트 후배에 결국 폭...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-03T23:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642327"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 방중 후 귀국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 1박2일 텐진서 中산업현장 시찰..北경제발전 구상",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T00:20:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890382"
+    },
+    {
+     "title": "김정은, 방중 마무리 4일 새벽 귀국…유제품 공장·항만 시찰",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T23:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558327?sid=100"
+    },
+    {
+     "title": "김정은, 中꽈배기 건네며 웃음꽃…리설주 요거트 시식후 “맛있다”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-03T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767391?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "아시안 게임",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T23:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“군대 안 갑니다” 하더니 결국…아시안게임 병역특례 ‘제외’ 권고안...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732448?sid=100"
+    },
+    {
+     "title": "'군대 안 갑니다, 후배들 앞길 막는다'…병무청 연구 결과 발표 '아시안...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-03T23:10:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/117/0004130454"
+    },
+    {
+     "title": "\"군대 안 갑니다\" 논란 두 달 만에…\"아시안게임 병역특례 폐지\" 권고",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-03T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655196?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 멘사 자격 만료",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-03T22:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] 한준호 행안부 장관 후보자, 'IQ·멘사 이력'마저 과거 방송 기록...",
+     "press": "monthly.chosun.com",
+     "publishedAt": "2026-12-04T00:02:00.000Z",
+     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72201"
+    },
+    {
+     "title": "[단독] '2009년 멘사 가입' 한준호, `07년부터 \"멘사 회원\" 밝혀",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558331?sid=100"
+    },
+    {
+     "title": "연세대 편입 한준호, 원광보건대 졸업증명서 미제출.. \"국민께 사과, 멘...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-03T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087493?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2012,
-  "matched": 962,
-  "avgLeadMin": 744,
+  "flagged": 2014,
+  "matched": 959,
+  "avgLeadMin": 738,
   "recent": [
    {
     "keyword": "소방관",
