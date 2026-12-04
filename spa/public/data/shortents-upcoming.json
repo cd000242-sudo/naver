@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T17:16:21.537Z",
+ "builtAt": "2026-12-04T17:26:25.013Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,14 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "SK하이닉스, 뉴욕 공장 계획 철회",
+   "keyword": "SK하이닉스, 미국 공장 계획 철회",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T15:52:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T16:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-04T15:48:00.000Z",
+   "firstArticleAt": "2026-12-04T16:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, '북중회담' 묻자 \"우린 만날 것\"‥자세한 설명 안해",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T17:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540149?sid=104"
+    },
     {
      "title": "트럼프, 북중 정상회담 질문에 짧게 \"우린 만날 것\"",
      "press": "ytn.co.kr",
@@ -65,44 +71,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-04T16:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005451064?sid=104"
-    },
-    {
-     "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T16:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933186?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "재판 독립 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T15:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T16:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
-    },
-    {
-     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T16:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
-    },
-    {
-     "title": "창원서 서울중앙지법까지 번진 법관회의…사법부 독립 위기감",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-04T16:38:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632254"
     }
    ]
   },
@@ -112,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T16:05:00.000Z",
    "exclusive": false,
@@ -143,13 +111,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T15:48:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T16:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'선거용품 입찰비리' 3명 구속영장 모두 기각…특검 수사 난항",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-04T17:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981282?sid=102"
+    },
     {
      "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
      "press": "lawtimes.co.kr",
@@ -161,19 +135,78 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-04T16:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209570?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "재판 독립 침해 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T16:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T16:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
     },
     {
-     "title": "‘선거용품 입찰비리’ 업체 대표 3명 구속영장 기각",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837800?sid=100"
+     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T16:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
+    },
+    {
+     "title": "[사설] 법관 이어 법원장들도 ‘정치적 탄핵’ 반대",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-04T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889391?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "내란 특수본 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T16:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내란특수본 찾은 李 “누구도 다시 내란 꿈꿀 수 없도록 수사”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T16:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767570?sid=100"
+    },
+    {
+     "title": "이재명, 내란 특수본 찾아 \"다시는 내란 꿈꾸지 못하도록 수사\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T16:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773003"
+    },
+    {
+     "title": "[사진] 이 대통령, 내란특수본 깜짝 방문",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T16:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057518?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
+  "flagged": 2028,
   "matched": 989,
   "avgLeadMin": 688,
   "recent": [
