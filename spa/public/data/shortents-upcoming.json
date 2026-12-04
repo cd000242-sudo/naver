@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T03:21:07.750Z",
+ "builtAt": "2026-12-04T03:31:11.083Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "국가철도망 반영",
+   "keyword": "수출의 탑 수상",
    "sources": [
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 19,
-   "press": 47,
-   "firstArticleAt": "2026-12-04T02:30:00.000Z",
+   "articles90": 58,
+   "recent20": 3,
+   "press": 48,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수출 1조 달러 시대 연 한국… 삼성전자 첫 '2000억불탑' 수상",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T03:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454686"
+    },
+    {
+     "title": "LS일렉트릭, '10억불 수출탑' 수상…해외 매출 비중 51%",
+     "press": "thetracker.co.kr",
+     "publishedAt": "2026-12-04T03:25:00.000Z",
+     "link": "https://thetracker.co.kr/View.aspx?No=4343791"
+    },
+    {
+     "title": "알테오젠, 무역의 날 ‘1억弗 수출의 탑’ 수상",
+     "press": "biospectator.com",
+     "publishedAt": "2026-12-04T03:12:00.000Z",
+     "link": "https://www.biospectator.com/view/news_view.php?varAtcId=30631"
+    }
+   ]
+  },
+  {
+   "keyword": "국가철도망 반영 계획",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 74,
+   "recent20": 20,
+   "press": 46,
+   "firstArticleAt": "2026-12-04T02:36:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "사천우주항공선, 제5차 국가철도망 구축계획안 반영! 사업 추진에 청신...",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-04T03:20:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=590005"
+     "title": "광운대역서 인천공항 30분대… GTX-E, 국가철도망 계획 반영",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852112?sid=102"
     },
     {
-     "title": "평택~부발선, 제5차 국가철도망 계획안 초안 반영…안성 철도시대 '청신...",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-04T03:20:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=97600"
+     "title": "서울 2호선 신정지선 김포 연장, 국가 철도·교통계획 반영 추진",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-04T03:28:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091365"
     },
     {
-     "title": "파주시, 20년 염원 풀리나…3호선 연장 국가계획 반영",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-04T03:18:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149878"
+     "title": "중부권 동서횡단철도 등 경북 철도사업 11개 '국가철도망 계획'에 반영",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-04T03:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180402"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 2,
-   "press": 42,
-   "firstArticleAt": "2026-12-04T01:55:00.000Z",
+   "articles90": 43,
+   "recent20": 1,
+   "press": 38,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건희 징역 2년 구형…총 11년 되나?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T03:26:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293098"
+    },
     {
      "title": "‘통일교 집단 입당’ 혐의 김건희·한학자에 각각 징역 2년 구형",
      "press": "biz.chosun.com",
@@ -65,12 +103,6 @@
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-04T03:04:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905653"
-    },
-    {
-     "title": "'정당법 위반' 김건희·한학자 1심 결심…징역 2년 구형",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-04T02:54:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230789"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 0,
+   "articles90": 31,
+   "recent20": 1,
    "press": 29,
-   "firstArticleAt": "2026-12-04T01:53:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[단독] ‘교육감 선거 관여’ 백승아 기소… 6·3 지방선거 관련 현역 의...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013464?sid=102"
+    },
     {
      "title": "공소청, 6·3 지방선거사범 1947명 기소…당선자 138명 포함",
      "press": "news.kbs.co.kr",
@@ -97,12 +135,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-04T03:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009327261?sid=102"
-    },
-    {
-     "title": "경기남부경찰청, 6·3 지방선거 선거사범 962명 수사…216명 송치",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558463?sid=102"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 7,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T01:52:00.000Z",
+   "articles90": 36,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -125,48 +157,48 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004180482?sid=100"
     },
     {
+     "title": "여, 조희대 탄핵 속도...국힘-개혁신당 \"함께 싸울 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442130?sid=100"
+    },
+    {
      "title": "전국 법원장들 모여 회의…조희대 대법원장 참석 예정",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-04T03:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001408080?sid=102"
-    },
-    {
-     "title": "서울대 동기→연수원 동기→법관대표까지…'조희대 탄핵 반대' 성명 릴...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-04T03:16:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905648"
     }
    ]
   },
   {
-   "keyword": "서울버스 통상임금 209시간 인정",
+   "keyword": "한준호 졸업 누락 사과",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 30,
-   "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T01:52:00.000Z",
-   "exclusive": false,
+   "articles90": 26,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울버스 통상임금 노조 일부 승소…월 209시간 인정",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180483?sid=102"
+     "title": "野, 한준호 행안후보 ‘학력누락 사과’에 \"의도적 의혹\" \"스스로 거취 ...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-04T03:26:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612041224178091b3279dfb36_12"
     },
     {
-     "title": "법원 \"정기상여금도 통상임금\"…서울 시내버스 기사 439명에 121억 지급...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-04T03:18:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245140"
+     "title": "\"한준호, 나 때문에 MBC 그만둔 것처럼 새빨간 거짓말\"",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-04T03:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180395"
     },
     {
-     "title": "서울 시내버스 통상임금 첫 판결…근로자 일부 승소에도 ‘209시간’ 인...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-04T03:10:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040071"
+     "title": "한준호 사과 하루 만에 커진 사퇴론… 한동훈 “더 망신당하기 전에 접...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-04T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087512?sid=100"
     }
    ]
   },
@@ -176,10 +208,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T01:54:00.000Z",
+   "articles90": 22,
+   "recent20": 0,
+   "press": 21,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,14 +236,78 @@
    ]
   },
   {
+   "keyword": "김정남 신한은행장 후보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-04T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정남 신한은행장 후보 \"내부통제 철저하게…포용금융 비용 아니야\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217013?sid=101"
+    },
+    {
+     "title": "빅3 줄줄이 '교체'…신한 김정남 \"기업금융·비이자 확대\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-04T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547665?sid=101"
+    },
+    {
+     "title": "김정남 은행장 발탁·정상혁 증권으로···성과 중심 인사로 본 진옥동...",
+     "press": "womaneconomy.co.kr",
+     "publishedAt": "2026-12-04T02:40:00.000Z",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261921"
+    }
+   ]
+  },
+  {
+   "keyword": "평화지대 상생발전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T02:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강원도, 경기·인천과 평화지대 협약…포천~철원 고속도로 추진",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614422?sid=102"
+    },
+    {
+     "title": "‘5극3특1평’…강원-경기-인천 접경지 ‘평화지대 상생발전’ 손잡았다",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-04T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235535?sid=100"
+    },
+    {
+     "title": "인천시-경기도-강원특별자치도, 평화지대 상생발전 업무협약식",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363806?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "진, 생일 맞아 3억 기부",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T01:53:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-04T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,14 +332,46 @@
    ]
   },
   {
+   "keyword": "정점식 원내대표 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T02:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식, 대통령에 ‘조희대 탄핵 3자회담’ 제안",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837720?sid=100"
+    },
+    {
+     "title": "발언하는 정점식 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363832?sid=100"
+    },
+    {
+     "title": "발언하는 정점식 국민의힘 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363830?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "소방관",
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T01:54:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,66 +396,34 @@
    ]
   },
   {
-   "keyword": "김민석 대표 참석",
+   "keyword": "유승민 FIFA·AFC 면담",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T01:55:00.000Z",
+   "articles90": 27,
+   "recent20": 8,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T02:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“내부서 갈라치기”… 김민석, 주재 첫 확대간부회의서 쓴소리",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837751?sid=100"
+     "title": "대한체육회와 면담하는 FIFA·AFC 실사단",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T03:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000606"
     },
     {
-     "title": "서울대 동기→연수원 동기→법관대표까지…'조희대 탄핵 반대' 성명 릴...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-04T03:16:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905648"
+     "title": "대한체육회, FIFA·AFC 실사단 면담",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T03:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000607"
     },
     {
-     "title": "이성윤·한민수 최고위원과 회의 참석한 김민석 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327151?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정남 신한은행장 후보 출근",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T01:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정남 신한은행장 후보 \"내부통제 철저하게…포용금융 비용 아니야\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217013?sid=101"
-    },
-    {
-     "title": "김정남 신한은행장 내정자 \"신뢰 회복·AI 혁신 중요\"",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-04T02:34:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629490"
-    },
-    {
-     "title": "김정남 신한은행장 내정자 \"고객 신뢰 최우선…기업금융·비이자이익 강...",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-04T02:22:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759592"
+     "title": "유승민 대한체육회장과 면담 중인 FIFA·AFC 실사단",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T03:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000608"
     }
    ]
   },
@@ -337,24 +433,24 @@
     "google",
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 3,
+   "articles90": 8,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-04T01:57:00.000Z",
+   "firstArticleAt": "2026-12-04T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "용인시 철도사업 3개 신규 노선 포함…경기남부광역철도 추진 기대",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-04T03:28:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091394"
+    },
     {
      "title": "이재준 수원시장 “경기남부광역철도, 미래 성장동력 잇는 핵심축”",
      "press": "beyondpost.co.kr",
      "publishedAt": "2026-12-04T03:18:00.000Z",
      "link": "http://www.beyondpost.co.kr/view.php?ud=2026120412111923984c878f8fa1_30"
-    },
-    {
-     "title": "용인특례시, 경기남부광역철도 등 핵심 철도사업 국가철도망 구축계획...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-04T03:02:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448202"
     },
     {
      "title": "성남·수원 숙원 ‘경기남부광역철도’, 제5차 국가철도망 계획안 반영",
@@ -370,13 +466,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-04T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오늘 달러 환율·엔화 환율 12월 4일 전망...원달러 1315원대·엔화 19년...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-04T03:30:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379071"
+    },
     {
      "title": "우리금융, 나틱시스와 2억5000만 달러 규모 글로벌 사모대출 펀드 2호 조...",
      "press": "econonews.co.kr",
@@ -388,44 +490,6 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-04T02:40:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629473"
-    },
-    {
-     "title": "매출 최대인데 순익 85% 꺾인 실리콘투…스터닝밸류 \"환율 탓, 안정 땐 ...",
-     "press": "lkp.news",
-     "publishedAt": "2026-12-04T02:34:00.000Z",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=86820"
-    }
-   ]
-  },
-  {
-   "keyword": "미군",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T01:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[영상] '미군기지 총기 난사' 美군의관 5일 총살형…대법원에 중지 요청",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480802?sid=104"
-    },
-    {
-     "title": "새벽배송 택배기사 목 조른 주한미군…한국 법원이 재판할 수 있나",
-     "press": "lawtalknews.co.kr",
-     "publishedAt": "2026-12-04T02:24:00.000Z",
-     "link": "https://lawtalknews.co.kr/article/BPVX8D9Q8KZV"
-    },
-    {
-     "title": "주한미군사령관 “한·미, 한반도 유사시 중국과 러시아 개입 차단 조직...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-04T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487025?sid=100"
     }
    ]
   },
@@ -434,13 +498,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T01:55:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔화 가치 하락, 엔 캐리 트레이드 청산은?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293096"
+    },
     {
      "title": "엔화 끝없는 추락",
      "press": "munhwa.com",
@@ -452,52 +522,14 @@
      "press": "newsworker.co.kr",
      "publishedAt": "2026-12-04T02:10:00.000Z",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517925"
-    },
-    {
-     "title": "美日 공조의지 재확인에도 엔화 매도 이어져…\"금리차 의식\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480682?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T01:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최장신 사극 '신의 구슬' 177cm 수현 · 187cm 안보현 · 191cm 윤균상 등...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-04T02:36:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61789"
-    },
-    {
-     "title": "노혜주, 개명 후 러브콜 쏟아진다…‘신의 구슬’· ‘국제시장2’ 출연",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T02:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649058"
-    },
-    {
-     "title": "노행하, 노혜주로 개명…'신의 구슬'·'국제시장2' 합류 경사",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T01:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000523951"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 962,
+  "flagged": 2029,
+  "matched": 960,
   "avgLeadMin": 725,
   "recent": [
    {
