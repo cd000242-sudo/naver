@@ -73,7 +73,8 @@ test('사이트는 워커의 AI 액션을 부르지 않고, 글 진단 체크리
     }
     assert.match(api, /'post-audit-analyze', \{\s*aiVia: 'app',/);
     // 워커로 가는 키 묶음은 요청을 만드는 곳에서 한 번 더 옛 토큰 칸을 뺀다.
-    assert.match(api, /keys: stripLegacyClaudeFields\(loadUserKeys\(\)\)/);
+    assert.match(api, /const keys = stripLegacyClaudeFields\(loadUserKeys\(\)\)/);
+    assert.match(api, /keys: keysForAction\(action\)/);
 });
 
 test('AI 화면은 워커 대신 앱 브리지를 부른다', () => {

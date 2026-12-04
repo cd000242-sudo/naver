@@ -7,7 +7,7 @@
  * 화면에 나가는 값은 전부 실측이다. 여기서 점수·확률·예상치를 만들지 않는다.
  */
 import { GAS_URL } from './siteOps';
-import { loadUserKeys } from './userKeys';
+import { loadUserKeys, sharedKeys, type UserKeys } from './userKeys';
 import { stripLegacyClaudeFields } from './legacyClaudeState.mjs';
 
 const ENDPOINT = GAS_URL;
@@ -212,6 +212,16 @@ export async function callWorkerRaw(action: string, params: Record<string, strin
     } catch { return null; }
 }
 
+function keysForAction(action: string): UserKeys {
+    const keys = stripLegacyClaudeFields(loadUserKeys());
+    if (action !== 'keyword-coupang' && action !== 'keyword-coupang-deeplink' && action !== 'keyword-coupang-board') return sharedKeys(keys);
+    const { coupangAccessKey, coupangSecretKey, coupangSubId } = keys;
+    const coupang = { coupangAccessKey, coupangSecretKey, coupangSubId };
+    if (action !== 'keyword-coupang-board') return coupang;
+    const { searchAdLicense, searchAdSecret, searchAdCustomer, openApiId, openApiSecret, apihubKeyId, apihubKey } = keys;
+    return { ...coupang, searchAdLicense, searchAdSecret, searchAdCustomer, openApiId, openApiSecret, apihubKeyId, apihubKey };
+}
+
 async function call<T>(action: string, params: Record<string, string>): Promise<KeywordApiResult<T>> {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), timeoutFor(action));
@@ -227,8 +237,8 @@ async function call<T>(action: string, params: Record<string, string>): Promise<
                 visitorId: visitorId(),
                 licenseCode: getStoredLicense(),
                 // 옛 클로드 구독 토큰 칸은 워커·GAS 로 절대 싣지 않는다 — 읽을 때 이미 빠지지만 요청을 만드는 여기서 한 번 더 뺀다(사장님 결정 2026-09-16).
-                keys: stripLegacyClaudeFields(loadUserKeys()),
                 ...params,
+                keys: keysForAction(action),
             }),
             cache: 'no-store',
             signal: controller.signal,

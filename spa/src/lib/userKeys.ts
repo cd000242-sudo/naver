@@ -10,6 +10,7 @@
  */
 
 import { purgeLegacyClaudeStorage, stripLegacyClaudeFields } from './legacyClaudeState.mjs';
+import { loadSession } from './lewordAuth';
 
 const STORE_KEY = 'leaderspro.keyword.userKeys.v1';
 
@@ -43,6 +44,26 @@ export type UserKeyField =
     | 'brightDataToken';
 
 export type UserKeys = Partial<Record<UserKeyField, string>>;
+
+const affiliateFields: readonly UserKeyField[] = ['coupangAccessKey', 'coupangSecretKey', 'coupangSubId', 'brandconnectSpaceId'];
+
+export function currentKeyOwner(): string {
+    return loadSession()?.userId.trim() || '';
+}
+
+export function affiliateKeys(keys: UserKeys): UserKeys {
+    return Object.fromEntries(affiliateFields.filter(field => typeof keys[field] === 'string' && keys[field]?.trim()).map(field => [field, keys[field]]));
+}
+
+export function sharedKeys(keys: UserKeys): UserKeys {
+    const shared = { ...keys };
+    for (const field of affiliateFields) delete shared[field];
+    return shared;
+}
+
+function memberStore(owner: string): string {
+    return `leaderspro.keyword.affiliateKeys.v1.${encodeURIComponent(owner)}`;
+}
 
 export type KeyGroup = {
     id: 'searchad' | 'openapi' | 'apihub' | 'youtube' | 'coupang' | 'brandconnect' | 'brightdata';
@@ -147,7 +168,12 @@ export function loadUserKeys(): UserKeys {
     try {
         const parsed = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
         // 옛 클로드 구독 토큰 칸은 읽는 순간 뺀다(사장님 결정 2026-09-16) — 어떤 호출부도 그 값을 들고 나가지 못하게.
-        return parsed && typeof parsed === 'object' ? stripLegacyClaudeFields(parsed) : {};
+        const clean = stripLegacyClaudeFields(parsed);
+        const shared = sharedKeys(clean);
+        if (affiliateFields.some(field => field in clean)) localStorage.setItem(STORE_KEY, JSON.stringify(shared));
+        const owner = currentKeyOwner();
+        const member = owner ? JSON.parse(localStorage.getItem(memberStore(owner)) || '{}') : {};
+        return { ...shared, ...affiliateKeys(member || {}) };
     } catch {
         return {};
     }
@@ -183,7 +209,9 @@ export function markKeysSyncedToApp(): void {
     saveUserKeysMeta({ ...loadUserKeysMeta(), pendingToApp: false });
 }
 
-export function saveUserKeys(keys: UserKeys, options: { source?: UserKeysSaveSource; savedAt?: string } = {}): void {
+export function saveUserKeys(keys: UserKeys, options: { source?: UserKeysSaveSource; savedAt?: string; owner?: string } = {}): void {
+    const owner = currentKeyOwner();
+    if (options.owner !== undefined && options.owner !== owner) return;
     const source: UserKeysSaveSource = options.source || 'user';
     if (source === 'user') saveUserKeysMeta({ savedAt: new Date().toISOString(), pendingToApp: true });
     if (source === 'app') saveUserKeysMeta({ savedAt: options.savedAt || loadUserKeysMeta().savedAt, pendingToApp: false });
@@ -196,7 +224,8 @@ export function saveUserKeys(keys: UserKeys, options: { source?: UserKeysSaveSou
             const trimmed = String(value || '').trim();
             if (trimmed) cleaned[field as UserKeyField] = trimmed;
         }
-        localStorage.setItem(STORE_KEY, JSON.stringify(cleaned));
+        localStorage.setItem(STORE_KEY, JSON.stringify(sharedKeys(cleaned)));
+        if (owner && source !== 'app') localStorage.setItem(memberStore(owner), JSON.stringify(affiliateKeys(cleaned)));
         // 계정 동기화(keySync)가 이 이벤트를 받아 암호문을 올린다 — 저장 지점이 여럿이라 여기서 한 번.
         // detail.source — 앱 맞춤('app')으로 생긴 저장은 앱 맞춤을 다시 부르지 않는다(무한 반복 방지).
         try { window.dispatchEvent(new CustomEvent('leword:keys-saved', { detail: { source } })); } catch { /* 이벤트가 없어도 저장은 됐다 */ }
@@ -205,9 +234,11 @@ export function saveUserKeys(keys: UserKeys, options: { source?: UserKeysSaveSou
     }
 }
 
-export function clearUserKeys(): void {
+export function clearUserKeys(owner = currentKeyOwner()): void {
+    if (currentKeyOwner() !== owner) return;
     try {
         localStorage.removeItem(STORE_KEY);
+        if (owner) localStorage.removeItem(memberStore(owner));
     } catch {
         // noop
     }
@@ -228,7 +259,7 @@ export function purgeLegacyClaudeState(): boolean {
 /** 그룹 하나가 쓸 수 있는 상태인지(필수 항목이 전부 찼는지). */
 export function isGroupReady(group: KeyGroup, keys: UserKeys): boolean {
     // 네이버·쿠팡 등은 키 세트가 한 몸이라 전부 있어야 한다(AI 는 위 엔진 목록 소관).
-    return group.fields.every((field) => String(keys[field.key] || '').trim().length > 0);
+    return group.fields.every((field) => field.minLength === 0 || String(keys[field.key] || '').trim().length > 0);
 }
 
 /** 하나라도 자기 키를 넣었는지. 화면 문구를 바꾸는 데 쓴다. */

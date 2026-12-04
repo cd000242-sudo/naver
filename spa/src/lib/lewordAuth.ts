@@ -20,6 +20,7 @@ const APP_ID = 'com.leword.keyword.master';
  * — 그대로 두면 같은 계정을 돌려쓰던 브라우저들이 예전 로그인으로 계속 열려 있다.
  */
 const SESSION_KEY = 'leaderspro.leword.session.v2';
+export { SESSION_KEY as LEWORD_SESSION_KEY };
 /** 이 브라우저의 임의 ID — 서버가 "같은 브라우저 재로그인"과 "다른 곳"을 가른다. 개인정보가 아니다. */
 const DEVICE_KEY = 'leaderspro.leword.device.v1';
 const TIMEOUT_MS = 20000;
@@ -213,7 +214,7 @@ function toFailure(payload: Record<string, unknown>): AuthResult {
  * 다만 예전 경로(verify-credentials)는 세션 토큰을 덮어써서 **그 PC 의 데스크톱
  * 앱이 로그아웃된다.** 그래서 폴백일 뿐이고, 서버가 갱신되면 스스로 안 쓰인다.
  */
-export async function login(userId: string, userPassword: string): Promise<AuthResult> {
+export async function login(userId: string, userPassword: string, existingSession?: LewordSession): Promise<AuthResult> {
     try {
         // deviceId — 서버가 다른 브라우저가 10분 안에 쓰고 있으면 ALREADY_LOGGED_IN 으로 막는다(먼저 쓰는 쪽이 이김, 2026-10-07).
         let payload = await callGas({ action: 'verify-web-login', userId, userPassword, deviceId: getDeviceId() });
@@ -221,6 +222,12 @@ export async function login(userId: string, userPassword: string): Promise<AuthR
             payload = await callGas({ action: 'verify-credentials', userId, userPassword });
         }
         if (!payload.ok || !payload.valid) return toFailure(payload);
+        if (existingSession) {
+            const active = loadSession();
+            if (active?.userId !== existingSession.userId || active.webSessionToken !== existingSession.webSessionToken) {
+                return { ok: false, code: 'SESSION_CHANGED', message: '로그인 계정이 변경되었습니다.' };
+            }
+        }
         const session = toSession(payload, userId);
         saveSession(session);
         return { ok: true, session };

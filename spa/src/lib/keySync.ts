@@ -10,7 +10,7 @@
  * 정책: 로그인 시 원격 blob 이 있고 로컬이 비었으면 채운다. 로컬에 키가 있으면 로컬을 올린다(마지막 저장 기기가 이긴다).
  * 이후 '내 API 키'에서 저장할 때마다 다시 올린다(userKeys.saveUserKeys 가 쏘는 이벤트).
  */
-import { hasAnyUserKey, loadUserKeys, saveUserKeys, type UserKeys } from './userKeys';
+import { affiliateKeys, currentKeyOwner, hasAnyUserKey, sharedKeys, loadUserKeys, saveUserKeys, type UserKeys } from './userKeys';
 import { callWorkerRaw } from './keywordApi';
 import { hasLegacyClaudeFields, stripLegacyClaudeFields } from './legacyClaudeState.mjs';
 
@@ -32,8 +32,14 @@ function cryptoOk(): boolean {
 function loadRecord(): SyncRecord | null {
     try {
         const parsed = JSON.parse(localStorage.getItem(SYNC_KEY) || 'null');
-        return parsed && typeof parsed.slot === 'string' && typeof parsed.key === 'string' ? parsed : null;
+        return parsed && typeof parsed.slot === 'string' && typeof parsed.key === 'string'
+            && parsed.userId && parsed.userId === currentKeyOwner() ? parsed : null;
     } catch { return null; }
+}
+
+function currentRecord(record: SyncRecord): boolean {
+    const active = loadRecord();
+    return active?.slot === record.slot && active.userId === record.userId;
 }
 
 export function clearKeySync(): void {
@@ -60,7 +66,7 @@ async function aesKey(record: SyncRecord, usage: KeyUsage[]): Promise<CryptoKey>
     return crypto.subtle.importKey('raw', fromB64(record.key), { name: 'AES-GCM' }, false, usage);
 }
 
-async function encryptKeys(record: SyncRecord, keys: UserKeys): Promise<string> {
+async function encryptKeys(record: SyncRecord, keys: unknown): Promise<string> {
     const iv = crypto.getRandomValues(new Uint8Array(12));
     const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await aesKey(record, ['encrypt']), enc.encode(JSON.stringify(keys))));
     return toB64(new Uint8Array([...iv, ...ct]));
@@ -109,9 +115,14 @@ export async function pushUserKeysDetailed(keys: UserKeys = loadUserKeys()): Pro
     if (!record || !cryptoOk()) return { ok: false, count: 0, slotId: null };
     try {
         // 옛 클로드 구독 토큰 칸은 암호문에 싣지 않는다(사장님 결정 2026-09-16) — 넘어온 묶음에 섞여 있어도 여기서 뺀다.
+        // Only member-scoped storage can supply affiliate credentials for this slot.
         const clean = stripLegacyClaudeFields(keys);
-        const count = Object.values(clean).filter((v) => typeof v === 'string' && v.trim()).length;
-        const blob = count > 0 ? await encryptKeys(record, clean) : '';
+        const shared = sharedKeys(clean);
+        const member = affiliateKeys(loadUserKeys());
+        const count = Object.values({ ...shared, ...member }).filter((v) => typeof v === 'string' && v.trim()).length;
+        const payload = Object.keys(member).length ? { ...shared, memberAffiliate: { owner: record.userId, keys: member } } : shared;
+        const blob = count > 0 ? await encryptKeys(record, payload) : '';
+        if (!currentRecord(record)) return { ok: false, count: 0, slotId: null };
         const res = await callWorkerRaw('user-keys-put', { slot: record.slot, blob });
         return { ok: Boolean(res && res.ok), count, slotId: record.slot.slice(0, 6) };
     } catch { return { ok: false, count: 0, slotId: record.slot.slice(0, 6) }; }
@@ -124,15 +135,17 @@ export type KeySyncOutcome = 'pulled' | 'pushed' | 'nothing' | 'wrong-password' 
  * 로컬이 비었고 원격이 있으면 채운다(pulled). 로컬에 키가 있으면 올린다(pushed).
  */
 export async function enableKeySync(userId: string, password: string): Promise<KeySyncOutcome> {
-    if (!cryptoOk() || !userId.trim() || !password) return 'unavailable';
+    if (!cryptoOk() || !userId.trim() || userId.trim() !== currentKeyOwner() || !password) return 'unavailable';
     const record = await deriveRecord(userId, password);
+    if (record.userId !== currentKeyOwner()) return 'unavailable';
     try { localStorage.setItem(SYNC_KEY, JSON.stringify(record)); } catch { /* 기억 못 해도 이번 동기화는 한다 */ }
     // 로컬과 원격을 합친다(로컬 칸 우선, 빈 칸만 원격으로) → 합친 결과를 올린다. 어느 기기가 먼저였든 잃는 칸이 없다.
     const pulled = await pullUserKeys();
+    if (!currentRecord(record)) return 'unavailable';
     if (pulled.status === 'merged') return pulled.filled > 0 ? 'pulled' : 'pushed';
     if (pulled.status === 'wrong-password') return 'wrong-password';
     const local = loadUserKeys();
-    if (hasAnyUserKey(local)) return (await pushUserKeys(local)) ? 'pushed' : 'nothing';
+    if (hasAnyUserKey(local) || Object.keys(affiliateKeys(local)).length) return (await pushUserKeys(local)) ? 'pushed' : 'nothing';
     return 'nothing';
 }
 
@@ -174,20 +187,24 @@ export async function pullUserKeys(options: { waitMs?: number; onWait?: (elapsed
                 await new Promise((r) => setTimeout(r, 3000));
                 options.onWait?.(Date.now() - started);
             }
+            if (!currentRecord(record)) return { status: 'unavailable', filled: 0, savedAt: null };
             const res = await callWorkerRaw('user-keys-get', { slot: record.slot });
             blob = res && res.ok && typeof res.blob === 'string' ? res.blob : '';
             savedAt = res && typeof res.savedAt === 'number' ? res.savedAt : null;
         }
         if (!blob) return { status: 'none', filled: 0, savedAt: null };
         const received = await decryptKeys(record, blob);
+        if (!currentRecord(record)) return { status: 'unavailable', filled: 0, savedAt: null };
         if (!received) return { status: 'wrong-password', filled: 0, savedAt };
         /*
          * 옛 사이트가 올린 암호문에는 클로드 구독 토큰이 들어 있을 수 있다(사장님 결정 2026-09-16).
          * 받은 묶음에서 버리고, 동기화가 켜진(로그인한) 상태이므로 뺀 묶음을 곧바로 다시 올려 서버 암호문에서도 없앤다.
          */
         const legacy = hasLegacyClaudeFields(received);
-        const remote = stripLegacyClaudeFields(received);
-        if (!hasAnyUserKey(remote)) {
+        // Old flat blobs were built from a shared browser store. Their affiliate fields have no verified owner.
+        const { memberAffiliate, ...flat } = stripLegacyClaudeFields(received) as UserKeys & { memberAffiliate?: { owner: string; keys: UserKeys } };
+        const remote = { ...sharedKeys(flat), ...(memberAffiliate?.owner === record.userId && memberAffiliate.keys ? affiliateKeys(memberAffiliate.keys) : {}) };
+        if (!hasAnyUserKey(remote) && !Object.keys(affiliateKeys(remote)).length) {
             if (legacy) await pushUserKeys(loadUserKeys());
             return { status: 'none', filled: 0, savedAt };
         }
@@ -197,7 +214,7 @@ export async function pullUserKeys(options: { waitMs?: number; onWait?: (elapsed
         for (const [field, value] of Object.entries(remote)) {
             if (!local[field as keyof UserKeys] && value) filled += 1;
         }
-        saveUserKeys(merged, { source: 'cloud' }); // 저장 이벤트 → 합친 결과가 다시 올라간다. 사람 저장이 아니라 앱 맞춤의 "마지막 저장" 시각은 그대로.
+        saveUserKeys(merged, { source: 'cloud', owner: record.userId });
         if (legacy) await pushUserKeys(loadUserKeys());
         return { status: 'merged', filled, savedAt };
     } catch { return { status: 'unavailable', filled: 0, savedAt: null }; }

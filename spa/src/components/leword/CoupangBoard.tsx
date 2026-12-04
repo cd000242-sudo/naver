@@ -1,11 +1,13 @@
+import { publicProductUrl } from '../../lib/affiliateMemberShare.mjs';
+import MemberAffiliateShare from './MemberAffiliateShare';
 import { useEffect, useState } from 'react';
 import { useEvidenceClock } from './useEvidenceClock';
-import { createCoupangDeeplink, fetchAffiliateBoard, type AffiliateProduct } from '../../lib/keywordApi';
+import { fetchAffiliateBoard, type AffiliateProduct } from '../../lib/keywordApi';
 import { type LaneId } from './affiliateLanes';
 import { affiliateTitle, recommendationReason } from '../../lib/recommendationView.mjs';
 import { assessAffiliateRecommendation } from '../../lib/affiliateRecommendation.mjs';
 import AffiliateTitles from './AffiliateTitles';
-import { assessCoupangDiscovery, compareCoupangDiscovery, coupangProductUrl } from '../../lib/coupangDiscovery.mjs';
+import { assessCoupangDiscovery, compareCoupangDiscovery } from '../../lib/coupangDiscovery.mjs';
 import CoupangDiscoveryBrief from './CoupangDiscoveryBrief';
 import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from '../../lib/affiliateGolden.mjs';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
@@ -19,7 +21,7 @@ import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '.
  * 실용적인 상품 자체의 탈락 사유는 아니다. 기존 API 응답을 재사용하며,
  * 두 보기를 전환해도 수집·AI 호출을 추가하지 않는다.
  */
-function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: string) => void; lane?: LaneId }) {
+function CoupangBoard({ onAnalyze, member, lane = 'coupang' }: { member: string; onAnalyze: (keyword: string) => void; lane?: LaneId }) {
     const [rows, setRows] = useState<AffiliateProduct[] | null>(null);
     const nowMs = useEvidenceClock();
     const [state, setState] = useState<'idle' | 'loading' | 'ready' | 'needs-keys' | 'error'>('idle');
@@ -33,31 +35,12 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
     const [enrich, setEnrich] = useState<Map<string, KeywordEnrich>>(() => new Map());
     const [discoveryView, setDiscoveryView] = useState<'all' | 'candidate'>('all');
     const discoveryMode = route === 'discovery';
-    // 제휴링크 버튼의 행별 상태. 링크는 방문자 본인 키로 만들어지는 본인 수익 링크다.
-    const [linkState, setLinkState] = useState<{ key: string; label: string } | null>(null);
     // 토스·브랜드커넥트 레인의 복사 버튼 — 콘솔 검색창에 붙여넣을 재료.
     const [copiedKey, setCopiedKey] = useState('');
     const copyText = (key: string, text: string) => {
         navigator.clipboard?.writeText(text);
         setCopiedKey(key);
         window.setTimeout(() => setCopiedKey(''), 1500);
-    };
-
-    const makeLink = async (row: AffiliateProduct) => {
-        setLinkState({ key: row.url, label: '만드는 중…' });
-        // 원본 주소로 변환한다 — API 의 productUrl 은 이미 추적 링크라 재변환이 "url convert failed" 로 죽는다.
-        const target = coupangProductUrl(row.rawUrl) || coupangProductUrl(row.url);
-        if (!target) { setLinkState({ key: row.url, label: '쿠팡 상품 주소 확인 필요' }); return; }
-        const res = await createCoupangDeeplink(target);
-        const shorten = res.data?.shortenUrl;
-        if (!res.ok || !shorten) {
-            setLinkState({ key: row.url, label: res.message || '실패 — 다시 시도' });
-            window.setTimeout(() => setLinkState(null), 3200);
-            return;
-        }
-        try { await navigator.clipboard?.writeText(shorten); } catch { /* 복사가 막혀도 링크는 유효하다 */ }
-        setLinkState({ key: row.url, label: `복사됨! ${shorten.replace('https://', '')}` });
-        window.setTimeout(() => setLinkState(null), 4200);
     };
 
     const load = async () => {
@@ -83,6 +66,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
             <div className="lw-note lw-note-limit">
                 <strong>쿠팡 파트너스 키가 필요합니다</strong>
                 <p>내 API 키 탭에 ACCESS KEY와 SECRET KEY를 넣으면 쿠팡 상품 목록을 조회할 수 있습니다.</p>
+                <a href="?tab=keys">내 쿠팡 파트너스 키 등록</a>
             </div>
         );
     }
@@ -125,7 +109,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                 const query = discoveryMode ? row.keyword : golden.query;
                 const sameQuery = enrichKey(query) === enrichKey(row.keyword);
                 const forged = affiliateTitle(row);
-                const productUrl = coupangProductUrl(row.url);
+                const productUrl = publicProductUrl('coupang', row.rawUrl) || publicProductUrl('coupang', row.url);
                 return (
                     <li key={row.url} className="lw-product">
                         <span className="lw-product-rank">{!discoveryMode ? rank : '·'}</span>
@@ -224,13 +208,6 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                                 target="_blank"
                                 rel="noreferrer"
                             >네이버 검색분석</a>
-                            {lane === 'coupang' && (
-                                <button type="button" className="lw-act lw-act-gold" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }} disabled={!productUrl} onClick={() => void makeLink(row)}>
-                                    {linkState?.key === row.url
-                                        ? linkState.label
-                                        : (<>내 제휴링크 복사<span className="lw-act-sub" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>(API키 있어야됨)</span></>)}
-                                </button>
-                            )}
                             {lane === 'toss' && (
                                 /*
                                  * 발급은 웹 콘솔이 아니라 토스 앱에서만 된다(공식 가이드
@@ -252,6 +229,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                                 </a>
                             )}
                         </div>
+                        {lane === 'coupang' && <MemberAffiliateShare member={member} lane={lane} name={row.name} image={row.image} canonical={productUrl} />}
                         {!discoveryMode && <AffiliateGoldenAids golden={golden} enrich={enrich.get(enrichKey(golden.query))} facing={sameQuery && row.serpTop?.sampled ? row.serpTop.exact : null} coupang={lane === 'coupang'} />}
                         {/* 세 레인이 같은 부품을 쓴다 — 제목 교리를 갈라 놓지 않는다. */}
                         {!discoveryMode && <AffiliateTitles
@@ -290,7 +268,11 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                 <RankedAffiliateProducts key={activeCategory} rows={visible} renderRow={renderRow} />
                 <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={all.map((e) => e.row.name)} />
             </>}
-            <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ row, golden }) => ({ key: row.url, name: row.name, golden }))} />
+            <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ row, golden }) => ({
+                key: row.url, name: row.name, golden,
+                share: <MemberAffiliateShare member={member} lane={lane} name={row.name} image={row.image}
+                    canonical={publicProductUrl('coupang', row.rawUrl) || publicProductUrl('coupang', row.url)} />,
+            }))} />
         </>
     );
 }

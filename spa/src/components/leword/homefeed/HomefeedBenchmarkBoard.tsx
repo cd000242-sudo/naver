@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { benchmarkTime, benchmarkView, filterBenchmarks, normalizeBenchmarkBoard, type BenchmarkBoard } from '../../../lib/homefeedBenchmarkModel.mjs';
 import { mergeLiveBoardOffThread } from '../../../lib/homefeedLiveOffThread';
+import { BENCHMARK_TOPICS } from '../../../lib/homefeedTopic.mjs';
 import { fetchLiveFeeds } from '../../../lib/homefeedLiveFetch';
 import { withGuides } from '../../../lib/homefeedGuides.mjs';
 import { shuffleWithinTiers } from '../../../lib/hourlyShuffle.mjs';
@@ -103,7 +104,12 @@ export default function HomefeedBenchmarkBoard() {
  useEffect(()=>setLimit(12),[category,status,query,sort]);
  const view=useMemo(()=>data ? benchmarkView(data,now) : null,[data,now]);
  const [seed,reshuffle]=useShuffleSeed();
- const categories=useMemo(()=>['전체',...new Set(view?.candidates.map(c=>c.category)??[])],[view]);
+ const categoryCounts=useMemo(()=>{
+  const counts=new Map<string,number>();
+  for(const card of data?.candidates??[]) counts.set(card.category,(counts.get(card.category)??0)+1);
+  return counts;
+ },[data]);
+ const categories=['전체',...BENCHMARK_TOPICS.filter(topic=>categoryCounts.has(topic)||topic===category)];
  /*
   * 확인된 홈판 증거가 있는 소재를 맨 앞에(같은 글 → 비슷한 소재 → 내 유입), 그다음 ★ · 나머지 · 시점 재검토.
   * 묶음 안은 매시 정각 새로 섞는다(2026-10-10 사장님 "워낙 많아서 상위만 본다 — 1시간 주기로 섞고 수동 버튼").
@@ -114,8 +120,9 @@ export default function HomefeedBenchmarkBoard() {
   return shuffleWithinTiers(cards,(c)=>rank(c)*4+(c.recommended?0:2)+(c.status==='stale'?1:0),seed);
  },[view,advisor,seed]);
  const written=useWrittenTopics();
- const beginnerOrder=useMemo(()=>sortForBeginner(annotated),[annotated]);
- const ordered=sort==='beginner'?beginnerOrder:annotated;
+ const scoped=useMemo(()=>category==='전체'?annotated:annotated.filter(card=>card.category===category),[annotated,category]);
+ const beginnerOrder=useMemo(()=>sortForBeginner(scoped),[scoped]);
+ const ordered=sort==='beginner'?beginnerOrder:scoped;
  const picks=useMemo(()=>pickToday(beginnerOrder,written.list),[beginnerOrder,written.list]);
  const followUp=useMemo(()=>view?findFollowUp(written.list,beginnerOrder,now):null,[view,written.list,beginnerOrder,now]);
  const [pendingId,setPendingId]=useState<string|null>(null);
@@ -126,7 +133,7 @@ export default function HomefeedBenchmarkBoard() {
   return filterBenchmarks(ordered,{category,status,query}) as typeof annotated;
  },[ordered,category,status,query]);
  /* [안내 보기] — clear filters, show the card (raise the list limit if needed), then scroll to its "이렇게 쓰세요" block. */
- const showCard=useCallback((id:string)=>{setCategory('전체');setStatus('all');setQuery('');setSort('beginner');setPendingId(id);},[setSort]);
+ const showCard=useCallback((id:string)=>{setStatus('all');setQuery('');setSort('beginner');setPendingId(id);},[setSort]);
  useEffect(()=>{
   if(!pendingId) return;
   const index=items.findIndex(c=>c.id===pendingId);
@@ -165,11 +172,11 @@ export default function HomefeedBenchmarkBoard() {
    </details>
    <p className="hfb-proof-summary">{proofSummary ? proofText : 'LEWORD 앱에서 네이버 로그인(어드바이저) 후 로그인 · 동기화하면, 실제 홈판에 오른 소재와 내 블로그 홈판 유입 소재를 카드에 표시합니다.'}</p>
    {/* 오늘의 홈판 흐름(2026-10-06) — 수집기가 판에 실은 trends. 옛 판엔 없어서 그때는 안 그린다. */}
-   {view.trends && <HomefeedTrendsPanel trends={view.trends} realTitles={advisor?.daily?.homefeedTitles ?? []} onPickCategory={(name)=>{ setCategory(name); setStatus('all'); setQuery(''); }} />}
+   {view.trends && <HomefeedTrendsPanel trends={view.trends} availableTopics={categories} realTitles={advisor?.daily?.homefeedTitles ?? []} onPickCategory={(name)=>{ setCategory(name); setStatus('all'); setQuery(''); }} />}
    <div className="hfb-filters">
     <div className="hfb-filter-row hfb-sort" role="group" aria-label="보는 순서"><span>보는 순서</span>{([['beginner','초보용'],['popular','전체 인기']] as const).map(([id,label])=><button type="button" key={id} aria-pressed={sort===id} onClick={()=>setSort(id)}>{label}</button>)}</div>
-    <div className="hfb-filter-row" role="group" aria-label="검토 상태">{FILTERS.map(([id,label])=><button type="button" key={id} aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{id==='all'?view.candidates.length:id==='recommended'?view.candidates.filter(c=>c.recommended).length:view.candidates.filter(c=>c.status===id).length}</span></button>)}{proofSummary&&PROOF_FILTERS.map(([id,label])=><button type="button" key={id} className="proof" aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{annotated.filter(c=>id==='homefeed'?c.evidence.homefeed:c.evidence.mine).length}</span></button>)}</div>
-    <div className="hfb-filter-bottom"><div className="hfb-categories" role="group" aria-label="분야">{categories.map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>setCategory(c)}>{c}</button>)}</div><input type="search" aria-label="벤치마크 소재 검색" placeholder="키워드·이야기 검색" value={query} onChange={e=>setQuery(e.target.value)}/></div>
+    <div className="hfb-filter-row" role="group" aria-label="검토 상태">{FILTERS.map(([id,label])=><button type="button" key={id} aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{id==='all'?scoped.length:id==='recommended'?scoped.filter(c=>c.recommended).length:scoped.filter(c=>c.status===id).length}</span></button>)}{proofSummary&&PROOF_FILTERS.map(([id,label])=><button type="button" key={id} className="proof" aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{scoped.filter(c=>id==='homefeed'?c.evidence.homefeed:c.evidence.mine).length}</span></button>)}</div>
+    <div className="hfb-filter-bottom"><div className="hfb-categories" role="group" aria-label="분야">{categories.map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>setCategory(c)}>{c} <small>{c==='전체'?view.candidates.length:(categoryCounts.get(c)??0)}</small></button>)}</div><input type="search" aria-label="벤치마크 소재 검색" placeholder="키워드·이야기 검색" value={query} onChange={e=>setQuery(e.target.value)}/></div>
    </div>
    <div className="hfb-shuffle"><button type="button" onClick={()=>{reshuffle();setLimit(12);}}>순서 섞기</button><small>{sort==='beginner'?'매시 정각 새 순서로 섞입니다 · 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저':'매시 정각 새 순서로 섞입니다 · 실제 홈판 증거 · ★ 소재가 먼저'}</small></div>
    <p className="hfb-legend">★는 최근 이틀 안에 벤치마크 채널 두 곳 이상이 함께 다룬 소재입니다. 홈판 노출 확인과는 별개이며, 제목은 작성용 제안입니다. 방금 새로 잡힌 소재는 다음 정기 수집(매시) 때 홈판 제목이 붙습니다.</p>

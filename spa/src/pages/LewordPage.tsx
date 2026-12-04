@@ -8,6 +8,7 @@ import { LEWORD_GUIDE_URL } from '../lib/purchaseGuide.mjs';
 const WEB_SESSION_PING_MS = 3 * 60 * 1000;
 import { Link, useSearchParams } from 'react-router-dom';
 import AffiliateTab from '../components/leword/AffiliateTab';
+import AffiliateAdmin from '../components/leword/AffiliateAdmin';
 import AnalyzeTab from '../components/leword/AnalyzeTab';
 import PostPlanTab from '../components/leword/PostPlanTab';
 import { GoldenTabWithEnrich } from '../components/leword/GoldenTab';
@@ -443,7 +444,10 @@ function LewordPage() {
                 {!lockedTab && activeTab === 'kin' && <KinGoldenTab onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'analyze' && <AnalyzeTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'plan' && <PostPlanTab initialKeyword={handoffKeyword} />}
-                {!lockedTab && activeTab === 'affiliate' && <AffiliateTab onAnalyze={sendToAnalyze} />}
+                {!lockedTab && activeTab === 'affiliate' && <div key={session?.userId}>
+                    <AffiliateAdmin />
+                    <AffiliateTab onAnalyze={sendToAnalyze} />
+                </div>}
                 {!lockedTab && activeTab === 'youtube' && <YoutubeTab onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'radar' && <RadarTab initialUrl={handoffPostUrl} />}
                 {!lockedTab && activeTab === 'rank' && <RankTab initialKeyword={handoffKeyword} onAnalyze={sendToAnalyze} />}

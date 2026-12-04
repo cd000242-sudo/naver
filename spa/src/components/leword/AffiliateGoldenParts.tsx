@@ -12,7 +12,7 @@ import { enrichKey, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import type { AffiliateGolden as Golden, AffiliateCategorySummary } from '../../lib/affiliateGolden.mjs';
 import { categoryGoldenTop, matchOwnProduct, type CategoryGoldenKeyword } from '../../lib/affiliateCategoryGolden.mjs';
 import KeywordAids from './shared/KeywordAids';
-import { useRef, type ReactNode, type RefObject } from 'react';
+import { useRef, useState, type ReactNode, type RefObject } from 'react';
 import { useReveal } from '../motion/Reveal';
 
 const fmt = (n: number | null) => (n === null ? '—' : n.toLocaleString('ko-KR'));
@@ -128,20 +128,22 @@ export function GoldenRatioBadge({ golden }: { golden: Golden }) {
  * 황금이 아닌 상품 — 문서가 검색보다 많거나 검색량 100 미만 · 안 잰 것. 목록에 섞지 않고 맨 아래 접어서 이름과 숫자만.
  * 지우지 않는 이유: 제휴 링크는 있어서 상품 자체를 찾는 사람에게는 쓸모가 있다.
  */
-export function NonGoldenList({ rows }: { rows: Array<{ key: string; name: string; golden: Golden }> }) {
+export function NonGoldenList({ rows }: { rows: Array<{ key: string; name: string; golden: Golden; share?: ReactNode }> }) {
+    const [expanded, setExpanded] = useState(false);
     if (!rows.length) return null;
     return (
-        <details style={{ margin: '16px 0 0', padding: '0 12px', border: '1px solid var(--lw-line)', borderRadius: 10, background: 'var(--lw-raised)' }}>
+        <details onToggle={event => setExpanded(event.currentTarget.open)} style={{ margin: '16px 0 0', padding: '0 12px', border: '1px solid var(--lw-line)', borderRadius: 10, background: 'var(--lw-raised)' }}>
             <summary style={{ cursor: 'pointer', fontSize: 13, color: 'var(--lw-text-secondary)', padding: '12px 0' }}>
                 기타 수집 상품 {rows.length}개 · 검색 수치 및 상품 일치 확인용
             </summary>
             <ul style={{ margin: '0 0 12px', paddingLeft: 20, display: 'grid', gap: 4, fontSize: 13, color: 'var(--lw-text-secondary)' }}>
-                {rows.map(({ key, name, golden }) => (
+                {expanded && rows.map(({ key, name, golden, share }) => (
                     <li key={key}>
                         {name}
                         {golden.ratio !== null
                             ? <> — 「{golden.query}」 검색 {fmt(golden.volume)} / 문서 {fmt(golden.docs)} · 검색÷문서 {ratioText(golden.ratio)}배</>
                             : <> — 검색량 · 문서수 미측정</>}
+                        {share}
                     </li>
                 ))}
             </ul>

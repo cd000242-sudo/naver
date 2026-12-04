@@ -3,6 +3,8 @@
  * 질문 체크리스트 · 제휴 후보 규칙은 앱 레포 src/utils/post-plan/post-plan-model.ts 와 같다(두 곳을 같이 고칠 것).
  * 추정치(확률 · 예상 유입)는 만들지 않는다.
  */
+import { publicProductUrl } from './affiliateMemberShare.mjs';
+
 const whereOf = (item) => {
   if (item.source === 'kin') return '지식인';
   if (item.source === 'cafearticle') return item.cafeName ? `카페 · ${item.cafeName}` : '카페';
@@ -36,13 +38,13 @@ export function affiliateCandidates(keyword, snapshot, limit) {
   if (!words.length || !snapshot || !snapshot.sites) return [];
   const scored = [];
   let order = 0;
-  for (const site of Object.values(snapshot.sites)) {
+  for (const [lane, site] of Object.entries(snapshot.sites)) {
     for (const item of Array.isArray(site && site.items) ? site.items : []) {
       const text = `${item && item.name || ''} ${item && item.keyword || ''}`;
       const score = words.filter((w) => text.includes(w)).reduce((sum, w) => sum + w.length, 0);
       order += 1;
       if (!score || !item.name) continue;
-      scored.push({ score, order, item: { name: String(item.name), platform: String(site.label || ''), keyword: String(item.keyword || ''), reward: String(item.reward || ''), link: String(item.url || item.link || '') } });
+      scored.push({ score, order, item: { name: String(item.name), platform: String(site.label || ''), keyword: String(item.keyword || ''), reward: String(item.reward || ''), link: publicProductUrl(lane, item.url || item.link) } });
     }
   }
   return scored.sort((a, b) => b.score - a.score || a.order - b.order).slice(0, limit).map((s) => s.item);

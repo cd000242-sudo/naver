@@ -21,9 +21,16 @@ const STATS: Array<[keyof Omit<BenchmarkTrends['writing']['stats'], 'count' | 'l
     ['colloquial', '말하듯 끝냄(~요)'],
 ];
 
-export default function HomefeedTrendsPanel({ trends, realTitles, onPickCategory }: {
+const COLLECTED_TOPICS: Record<string, string[]> = {
+    '패션·뷰티': ['패션', '뷰티'], '자동차·IT': ['자동차', 'IT'], '스포츠·게임': ['스포츠', '게임'],
+    '문화·연예': ['문화', '연예'], '여행·생활': ['여행', '생활'], '생활경제·주거': ['생활경제', '주거'],
+    '사회·이슈': ['사회', '이슈'],
+};
+
+export default function HomefeedTrendsPanel({ trends, realTitles, availableTopics, onPickCategory }: {
     trends: BenchmarkTrends;
     realTitles: { title: string; url?: string }[];
+    availableTopics: string[];
     onPickCategory: (category: string) => void;
 }) {
     const cats = trends.categories.slice(0, 8);
@@ -42,7 +49,7 @@ export default function HomefeedTrendsPanel({ trends, realTitles, onPickCategory
                 <div className="hft-head-text">
                     <span className="hft-eyebrow">TODAY · 최근 {trends.windowHours}시간</span>
                     <h3>오늘의 홈판 흐름</h3>
-                    <p>벤치마크 채널 {trends.channels.toLocaleString('ko-KR')}곳이 올린 글 {trends.posts.toLocaleString('ko-KR')}개를 분야별로 셌습니다. 분야를 누르면 아래 소재가 그 분야로 걸러집니다.</p>
+                    <p>벤치마크 채널 {trends.channels.toLocaleString('ko-KR')}곳의 글 {trends.posts.toLocaleString('ko-KR')}개를 수집 당시의 분야로 집계했습니다. 세부 분야를 누르면 해당 소재만 볼 수 있습니다.</p>
                 </div>
                 <button type="button" className="hft-toggle" onClick={toggle} aria-expanded={open} aria-controls="hft-body">{open ? '접기 ▲' : '펼치기 ▼'}</button>
             </div>
@@ -53,12 +60,16 @@ export default function HomefeedTrendsPanel({ trends, realTitles, onPickCategory
                     <ol className="hft-cats">
                         {cats.map((c, i) => (
                             <li key={c.category}>
-                                <button type="button" onClick={() => onPickCategory(c.category)} aria-label={`${c.category} 소재만 보기`}>
+                                <div className="hft-total">
                                     <span className="hft-rank">{i + 1}</span>
                                     <span className="hft-name">{c.category}</span>
                                     <span className="hft-bar" aria-hidden="true"><i style={{ width: `${Math.max(6, Math.round((c.channels / max) * 100))}%` }} /></span>
                                     <span className="hft-num">채널 {c.channels} · 글 {c.posts}</span>
-                                </button>
+                                </div>
+                                <div className="hft-topics">
+                                    {(COLLECTED_TOPICS[c.category] ?? [c.category]).filter(topic => availableTopics.includes(topic)).map(topic =>
+                                        <button type="button" key={topic} aria-label={`${topic} 소재만 보기`} onClick={() => onPickCategory(topic)}>{topic}</button>)}
+                                </div>
                                 {c.stories.length > 0 && (
                                     <div className="hft-stories">{c.stories.map((s) => <span key={s.keyword} title={s.title}>{s.keyword}<b>{s.channels}곳</b></span>)}</div>
                                 )}
@@ -122,8 +133,11 @@ const CSS = `
 .hft-card h4{margin:0 0 12px;font-size:15px;font-weight:600;color:var(--lw-text)}
 .hft-card h5{margin:12px 0 8px;font-size:15px;font-weight:600;color:var(--lw-text)}
 .hft-cats{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.hft-cats button{width:100%;min-height:44px;display:grid;grid-template-columns:20px 92px minmax(40px,1fr) auto;align-items:center;gap:8px;background:none;border:0;color:inherit;padding:4px;border-radius:10px;text-align:left;transition:background-color var(--lw-fast) var(--lw-ease)}
-.hft-cats button:hover{background:var(--lw-raised)}
+.hft-total{display:grid;grid-template-columns:20px 92px minmax(40px,1fr) auto;align-items:center;gap:8px;padding:4px}
+.hft-topics{display:flex;flex-wrap:wrap;gap:6px;margin-left:28px}
+.hft-topics button{min-height:36px;padding:0 12px;color:var(--lw-accent-ink);font:inherit;font-size:13px;border:1px solid var(--lw-line);border-radius:99px;background:var(--lw-surface);cursor:pointer}
+.hft-topics button:hover{background:var(--lw-raised)}
+.hft-topics button:focus-visible{outline:2px solid var(--lw-accent);outline-offset:2px}
 .hft-rank{font-size:13px;color:var(--lw-text-muted);font-variant-numeric:tabular-nums}
 .hft-name{font-weight:600;font-size:13px;color:var(--lw-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hft-bar{height:8px;border-radius:99px;background:var(--lw-raised);border:1px solid var(--lw-line);overflow:hidden}
@@ -149,6 +163,6 @@ const CSS = `
 .hft-real{margin-bottom:16px}
 .hft-ex-grid small{font-size:13px;color:var(--lw-text-muted)}
 @media(max-width:860px){.hft-grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.hft{padding:16px}.hft-cats button{grid-template-columns:18px 78px minmax(30px,1fr)}.hft-num{grid-column:2/-1}.hft-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.hft-toggle,.hft-cats button{transition:none}}
+@media(max-width:520px){.hft{padding:16px}.hft-total{grid-template-columns:18px 78px minmax(30px,1fr)}.hft-num{grid-column:2/-1}.hft-topics button{min-height:44px}.hft-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.hft-toggle{transition:none}}
 `;

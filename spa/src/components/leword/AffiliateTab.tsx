@@ -7,7 +7,9 @@ import { AFFILIATE_LANES, type LaneId } from './affiliateLanes';
 import { affiliateTitle, recommendationReason } from '../../lib/recommendationView.mjs';
 import { assessAffiliateRecommendation } from '../../lib/affiliateRecommendation.mjs';
 import { useEvidenceClock } from './useEvidenceClock';
-import { loadUserKeys } from '../../lib/userKeys';
+import { publicProductUrl } from '../../lib/affiliateMemberShare.mjs';
+import { useLewordSession } from '../../lib/useLewordSession';
+import MemberAffiliateShare from './MemberAffiliateShare';
 import { campaignFreshness } from '../../lib/affiliateFreshness.mjs';
 import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from '../../lib/affiliateGolden.mjs';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
@@ -165,46 +167,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
     }, []);
 
     const active = AFFILIATE_LANES.find((item) => item.id === lane)!;
-    /*
-     * 브랜드커넥트 상품 화면은 **내 스페이스 ID**가 주소에 있어야 열린다(실측:
-     * 없으면 "삭제되었거나 존재하지 않는 페이지"). 내 API 키 탭에 넣어 두면
-     * 사장님 계정의 그 상품 화면으로 바로 가서 로그인된 채 링크를 발급받는다.
-     * 없으면 콘솔 홈으로 보내고 상품명을 복사해 준다 — 검색해서 찾으면 된다.
-     */
-    const spaceId = String(loadUserKeys().brandconnectSpaceId || '').trim();
-
-    /**
-     * 이미 발급된 제휴링크인가.
-     *
-     * 브랜드커넥트 API 의 shortenUrl 은 **이미 제휴링크다**(실측 2026-08-20:
-     * naver.me/FlB3RnSN → brandconnect.naver.com/affiliates/{id}?channelProductNo=…).
-     * 그동안 이걸 두고 콘솔 주소를 손으로 조립해 "링크발급 하러 가기" 를 시켰다.
-     * 그 주소는 SPA 라 어떤 경로든 200 을 주는 탓에 틀린 걸 눈치채지 못했다.
-     * 발급받으러 갈 필요가 없다 — 링크는 이미 손에 있다.
-     */
-    const readyLink = (item: CampaignItem) => {
-        const url = String(item.url || '');
-        /*
-         * 토스 발급 링크는 toss.im/_m/{코드} 다(사장님 실측 2026-08-20 —
-         * toss.shopping/t/{id}?referrer=affiliate 로 풀리는 추적 링크).
-         * 콘솔 상품 딥링크는 못 만든다: 수집 API 의 productId 와 상품 페이지
-         * id 가 다른 체계다(교차 확인 3건 전부 404).
-         */
-        return /naver\.me\/|brandconnect\.naver\.com\/affiliates\/|toss\.im\/_m\//.test(url) ? url : '';
-    };
-
-    /*
-     * 발급된 링크가 없을 때 갈 곳. 상품 딥링크는 만들지 않는다 — 확인할 수
-     * 없는 주소다. 토스는 여기 안 온다: 발급이 웹 콘솔이 아니라 **토스 앱**
-     * 상품 상세 → 공유 → "쉐어링크 공유하기" 에서만 된다(공식 가이드
-     * sharelink-docs.toss.im 실측 2026-08-21 — 콘솔엔 상품 검색 자체가 없다).
-     */
-    const consoleUrl = () => (
-        spaceId
-            ? `https://brandconnect.naver.com/${spaceId}/affiliate/products`
-            : 'https://brandconnect.naver.com/'
-    );
-
+    const member = useLewordSession()?.userId || '';
     const campaigns = lane === 'coupang' ? null : (snapshot?.sites?.[lane] ?? null);
     const freshness = campaignFreshness(snapshot, lane, nowMs);
     const assessed = (campaigns?.items || []).map(item => {
@@ -294,6 +257,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                             const badge = { label: recommendation.status === 'ready' ? '근거 통과 · 성과 보장 아님' : recommendation.status === 'excluded' ? '추천 제외 · 보관' : '추가 조사 필요', color: recommendation.status === 'ready' ? 'var(--lw-positive)' : 'var(--lw-accent-ink)', bg: recommendation.status === 'ready' ? 'var(--lw-positive-soft)' : 'var(--lw-accent-soft)' };
                             // 글 제목 1줄 — AI 추론 제목(스냅샷) 우선, 없으면 규칙 조립 폴백.
                             const titleLine = affiliateTitle(item);
+                            const productUrl = publicProductUrl(lane, item.url);
                             return (
                                 <li key={item.url || item.name} className="lw-product">
                                     <span className="lw-product-rank">{rank}</span>
@@ -322,17 +286,6 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                             )}
                                             {item.reward && <span className="lw-discount">{item.reward}</span>}
                                             {item.brand && <span className="lw-goldbox">{item.brand}</span>}
-                                            {/*
-                                              * 링크가 이미 있는지를 눈에 보이게 한다(사장님 실측 2026-08-20:
-                                              * "제휴링크 복사 누르니까 그냥 브랜드커넥트로 들어가는데?").
-                                              * shortenUrl 은 **이미 발급받은 상품에만** 온다 — 7건 중 2건뿐이었다.
-                                              * 버튼만 바뀌면 왜 다른지 알 수가 없어 고장으로 읽힌다.
-                                              */}
-                                            {readyLink(item)
-                                                ? <span className="lw-linktag on">링크 발급됨</span>
-                                                : item.inConsoleList
-                                                    ? <span className="lw-linktag ready" title="콘솔 '상품 조회' 목록에 있는 상품 — 거기서 바로 발급됩니다">발급 가능</span>
-                                                    : <span className="lw-linktag">발급 필요</span>}
                                         </div>
                                         {/*
                                           * 토스는 공개 상품 페이지가 없다(전 URL 403 실측). 예전엔 없는
@@ -341,13 +294,13 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                           * 없으면 링크인 척하지 않는다 — 이름을 복사해 주고 그렇게
                                           * 말한다. 토스 앱 검색에 붙여넣는 재료다.
                                           */}
-                                        {item.url ? (
-                                            <a className="lw-product-name" href={item.url} target="_blank" rel="noreferrer">{item.name}</a>
+                                        {productUrl ? (
+                                            <a className="lw-product-name" href={productUrl} target="_blank" rel="noreferrer">{item.name}</a>
                                         ) : (
                                             <button
                                                 type="button"
                                                 className="lw-product-name lw-product-name-copy"
-                                                title="상품명 복사 — 토스 앱 쇼핑 검색에 붙여넣으세요"
+                                                title="상품명 복사"
                                                 onClick={() => {
                                                     navigator.clipboard?.writeText(item.name);
                                                     setCopied(`name:${item.name}`);
@@ -427,57 +380,9 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                             target="_blank"
                                             rel="noreferrer"
                                         >네이버 검색분석</a>
-                                        {readyLink(item) ? (
-                                            <button
-                                                type="button"
-                                                className="lw-act lw-act-gold" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-                                                onClick={() => {
-                                                    navigator.clipboard?.writeText(readyLink(item));
-                                                    setCopied(item.productId || item.name);
-                                                    window.setTimeout(() => setCopied(''), 2200);
-                                                }}
-                                            >
-                                                {copied === (item.productId || item.name) ? '복사했습니다' : '제휴링크 복사'}
-                                                <span className="lw-act-sub" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                                    {item.reward || '이미 발급된 링크입니다'}
-                                                </span>
-                                            </button>
-                                        ) : lane === 'toss' ? (
-                                            /*
-                                             * 발급 화면은 홈이 아니라 **상품 조회**다(2026-08-21 실측).
-                                             * 홈은 큐레이션이라 거기 뜬 상품이 상품 조회 목록에
-                                             * 거의 없다 — 그래서 "콘솔에서 발급"이 늘 막다른 홈이었다.
-                                             * 이제 목록 자체를 상품 조회에서 받아오므로, 그 화면에
-                                             * 같은 이름의 카드가 있고 카드마다 [링크 발급] 버튼이 있다.
-                                             */
-                                            <a
-                                                className="lw-act lw-act-gold" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-                                                href="https://sharelink.toss.im/links/recommended-products"
-                                                target="_blank"
-                                                rel="noreferrer"
-                                                title="상품명이 복사됩니다 — 상품 조회 화면에서 Ctrl+F 로 붙여넣어 찾은 뒤 [링크 발급]"
-                                                onClick={() => navigator.clipboard?.writeText(item.name)}
-                                            >
-                                                상품 조회에서 발급
-                                                <span className="lw-act-sub" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                                    {item.inConsoleList
-                                                        ? '이름 복사됨 — Ctrl+F 로 찾아 [링크 발급]'
-                                                        : '이름 복사됨 — 목록에 없으면 토스 앱 공유로 발급'}
-                                                </span>
-                                            </a>
-                                        ) : (
-                                            <a
-                                                className="lw-act lw-act-gold" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-                                                href={consoleUrl()}
-                                                target="_blank"
-                                                rel="noreferrer"
-                                                onClick={() => navigator.clipboard?.writeText(item.name)}
-                                            >
-                                                콘솔에서 발급받기
-                                                <span className="lw-act-sub" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>상품명 복사됨 — 검색창에 붙여넣기</span>
-                                            </a>
-                                        )}
                                     </div>
+                                    <MemberAffiliateShare lane={lane} member={member} name={item.name} productId={item.productId}
+                                        brand={item.brand} image={item.image} sourceUrl={item.url} canonical={productUrl} />
                                     {/*
                                       * 브리프(풀폭 한 줄)는 버튼 열 **뒤에** 둔다 — 앞에 두면 격자 첫 줄이 끊겨
                                       * 버튼 열이 다음 줄 26px 순위 칸으로 밀려 글자가 세로로 쌓였다(사장님 2026-10-06).
@@ -503,7 +408,11 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                             );
                         }} />
                     <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={(campaigns?.items || []).map((i) => i.name)} />
-                    <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ item, golden }) => ({ key: item.url || item.name, name: item.name, golden }))} />
+                    <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ item, golden }) => ({
+                        key: item.productId || item.url || item.name, name: item.name, golden,
+                        share: <MemberAffiliateShare member={member} lane={lane} name={item.name} productId={item.productId}
+                            brand={item.brand} image={item.image} sourceUrl={item.url} canonical={publicProductUrl(lane, item.url)} />,
+                    }))} />
                 </>
             )}
 
@@ -518,7 +427,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
             )}
 
             {lane === 'coupang' && (
-                <CoupangBoard onAnalyze={onAnalyze} lane={lane} />
+                <CoupangBoard key={member} member={member} onAnalyze={onAnalyze} lane={lane} />
             )}
         </>
     );

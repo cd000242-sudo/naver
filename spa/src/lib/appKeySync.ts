@@ -5,7 +5,7 @@
  * 사이트 키가 바뀌면 저장 이벤트로 계정 동기화(keySync)가 암호문을 올려 다른 기기까지 간다.
  */
 import { bridgeApiKeys, bridgeSaveApiKeys } from './bridge';
-import { loadUserKeys, loadUserKeysMeta, markKeysSyncedToApp, saveUserKeys, type UserKeys } from './userKeys';
+import { currentKeyOwner, sharedKeys, loadUserKeys, loadUserKeysMeta, markKeysSyncedToApp, saveUserKeys, type UserKeys } from './userKeys';
 import { planKeySync } from './appKeySyncPlan.mjs';
 
 export type AppKeySyncResult = { status: 'synced' | 'offline' | 'outdated'; toApp: number; toSite: number };
@@ -14,11 +14,12 @@ let running: Promise<AppKeySyncResult> | null = null;
 
 export function syncKeysWithApp(): Promise<AppKeySyncResult> {
     if (running) return running;
+    const owner = currentKeyOwner();
     running = (async (): Promise<AppKeySyncResult> => {
         const app = await bridgeApiKeys();
         if (app.status !== 'ok') return { status: app.status, toApp: 0, toSite: 0 };
         const meta = loadUserKeysMeta();
-        const site = loadUserKeys();
+        const site = sharedKeys(loadUserKeys());
         const plan = planKeySync({ siteKeys: site as Record<string, string>, siteSavedAt: meta.savedAt, sitePending: meta.pendingToApp, appKeys: app.keys, appSavedAt: app.savedAt });
         let toApp = 0;
         if (plan.appChanged) {
@@ -29,7 +30,8 @@ export function syncKeysWithApp(): Promise<AppKeySyncResult> {
             toApp = Object.keys(plan.toApp).length;
         }
         const toSite = Object.keys(plan.nextSite).filter((k) => plan.nextSite[k] !== (site as Record<string, string | undefined>)[k]).length;
-        if (plan.siteChanged) saveUserKeys(plan.nextSite as UserKeys, { source: 'app', savedAt: app.savedAt || new Date().toISOString() });
+        if (owner !== currentKeyOwner()) return { status: 'synced', toApp, toSite: 0 };
+        if (plan.siteChanged) saveUserKeys(plan.nextSite as UserKeys, { source: 'app', owner, savedAt: app.savedAt || new Date().toISOString() });
         else if (meta.pendingToApp) markKeysSyncedToApp();
         return { status: 'synced', toApp, toSite };
     })().finally(() => { running = null; });

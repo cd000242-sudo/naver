@@ -10,6 +10,7 @@ import {
 } from '../../lib/bridge';
 import { enableKeySync, keySyncInfo, pullUserKeys, pushUserKeysDetailed } from '../../lib/keySync';
 import { loadSession, login } from '../../lib/lewordAuth';
+import { useLewordSession } from '../../lib/useLewordSession';
 import { syncKeysWithApp } from '../../lib/appKeySync';
 import {
     KEY_GROUPS,
@@ -84,6 +85,11 @@ const AGENT_CHAIN = [
  * 넣으라고 하면서 어디로 가는지 안 알려주는 건 못 할 짓이다.
  */
 function KeysTab() {
+    const owner = useLewordSession()?.userId.trim() || '';
+    return <MemberKeysForm key={owner} owner={owner} />;
+}
+
+function MemberKeysForm({ owner }: { owner: string }) {
     const [keys, setKeys] = useState<UserKeys>(() => loadUserKeys());
     const [saved, setSaved] = useState(false);
     const [boardPreference, setBoardPreference] = useState(boardPreferenceState);
@@ -116,15 +122,15 @@ function KeysTab() {
     const [syncNote, setSyncNote] = useState('');
     const enableSync = async () => {
         const session = loadSession();
-        if (!session) { setSyncNote('먼저 로그인해 주세요.'); return; }
+        if (!session || session.userId.trim() !== owner) { setSyncNote('먼저 로그인해 주세요.'); return; }
         setSyncBusy(true);
         try {
             /*
              * 임의 문자열은 받지 않는다(사장님 2026-09-10 "비밀번호도 그대로 써야 맞지 않겠니, 악용하면 어쩌려고").
              * 서버 로그인으로 비밀번호가 맞는지 먼저 확인하고, 맞을 때만 그 비밀번호로 동기화 키를 만든다.
              */
-            const verified = await login(session.userId, syncPassword);
-            if (!verified.ok) { setSyncNote('로그인 비밀번호가 아닙니다 — 이 계정의 로그인 비밀번호를 넣어 주세요.'); return; }
+            const verified = await login(session.userId, syncPassword, session);
+            if (!verified.ok) { setSyncNote(verified.message); return; }
             const outcome = await enableKeySync(session.userId, syncPassword);
             setSyncPassword('');
             setSyncRekey(false);
@@ -273,7 +279,7 @@ function KeysTab() {
         // 형식이 이상하면 저장하지 않는다. 자동완성으로 들어온 로그인 정보를
         // 그대로 저장하면 다음 조회에서 그게 서버로 간다.
         if (problems.length > 0) return;
-        saveUserKeys(keys);
+        saveUserKeys(keys, { owner });
         setKeys(loadUserKeys());
         // Saved: every filled key goes back to masked and locked.
         setEdited({});
@@ -283,7 +289,7 @@ function KeysTab() {
     };
 
     const removeAll = () => {
-        clearUserKeys();
+        clearUserKeys(owner);
         setKeys({});
         setEdited({});
         setRevealed({});
@@ -446,7 +452,7 @@ function KeysTab() {
                                         onClick={() => {
                                             const next = { ...keys, aiProvider: item.id };
                                             setKeys(next);
-                                            saveUserKeys(next);
+                                            saveUserKeys(next, { owner });
                                             setLoginNote(`${item.label} 선택을 브라우저에 저장했습니다. 오늘의 글감 앱 적용 상태는 위 안내를 확인하세요.`);
                                         }}
                                     >{active ? '사용 중' : '사용'}</button>
@@ -514,12 +520,13 @@ function KeysTab() {
 
             {KEY_GROUPS.map((group) => {
                 const ready = isGroupReady(group, keys);
+                const memberGroup = group.id === 'coupang' || group.id === 'brandconnect';
                 return (
                     <section key={group.id} className="lw-panel" aria-label={group.label}>
                         <div className="lw-panel-head">
                             <h2>{group.label}</h2>
                             <span className={ready ? 'lw-key-on' : ''}>
-                                {ready ? '● 사용 중' : '미입력 — 사장님 키로 조회'}
+                                {ready ? '● 사용 중' : memberGroup ? owner ? '내 계정에 미등록' : '로그인 후 등록' : '미입력 — 사장님 키로 조회'}
                             </span>
                             <a className="lw-key-issue" href={group.issueUrl} target="_blank" rel="noreferrer">발급받기 →</a>
                         </div>
@@ -539,6 +546,7 @@ function KeysTab() {
                                         <span>{field.label}</span>
                                         <div>
                                             <input
+                                                disabled={memberGroup && !owner}
                                                 type={showing ? 'text' : 'password'}
                                                 value={keys[field.key] || ''}
                                                 readOnly={locked}

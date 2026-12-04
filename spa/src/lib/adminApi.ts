@@ -1,10 +1,12 @@
 import { GAS_URL, type HomeNotice, type SiteContent } from './siteOps';
+import { LEWORD_SESSION_KEY, loadSession, SESSION_CHANGED_EVENT } from './lewordAuth';
 
 const ADMIN_SESSION_KEY = 'leaderspro.admin.session.v1';
 
 type AdminSession = {
     token: string;
     expiresAt: number;
+    affiliateAccount?: string;
 };
 
 type AdminResponse = {
@@ -26,12 +28,18 @@ function responseOk(payload: AdminResponse): boolean {
     return payload.ok === true || payload.success === true;
 }
 
-function readSession(): AdminSession | null {
+export function affiliateAccount(): string {
+    const session = loadSession();
+    return JSON.stringify(session ? [session.userId, session.savedAt] : []);
+}
+
+function readSession(revokeAffiliate = false): AdminSession | null {
     try {
         const raw = sessionStorage.getItem(ADMIN_SESSION_KEY);
         if (!raw) return null;
         const session = JSON.parse(raw) as AdminSession;
-        if (!session.token || Number(session.expiresAt) <= Date.now()) {
+        if (!session.token || !(Number(session.expiresAt) > Date.now()) ||
+            (session.affiliateAccount !== undefined && (revokeAffiliate || session.affiliateAccount !== affiliateAccount()))) {
             sessionStorage.removeItem(ADMIN_SESSION_KEY);
             return null;
         }
@@ -39,6 +47,18 @@ function readSession(): AdminSession | null {
     } catch {
         return null;
     }
+}
+
+// Session changes must revoke the affiliate-issued admin token even on a different SPA route.
+if (typeof window !== 'undefined') {
+    window.addEventListener(SESSION_CHANGED_EVENT, () => { readSession(true); });
+    window.addEventListener('storage', event => {
+        if (event.key === null || event.key === LEWORD_SESSION_KEY) readSession(true);
+    });
+}
+
+export function hasAffiliateAdminSession(account: string): boolean {
+    return readSession()?.affiliateAccount === account;
 }
 
 /**
@@ -50,7 +70,7 @@ function readSession(): AdminSession | null {
  */
 const DEFAULT_SESSION_MS = 12 * 60 * 60 * 1000;
 
-function writeSession(token: string, session?: { expiresIn?: number; expiresAt?: string }): void {
+function writeSession(token: string, session?: { expiresIn?: number; expiresAt?: string }, affiliateAccount?: string): void {
     const fromIso = session?.expiresAt ? Date.parse(session.expiresAt) : NaN;
     const fromSeconds = Number(session?.expiresIn) > 0
         ? Date.now() + Number(session?.expiresIn) * 1000
@@ -58,7 +78,7 @@ function writeSession(token: string, session?: { expiresIn?: number; expiresAt?:
     const expiresAt = Number.isFinite(fromIso) ? fromIso
         : Number.isFinite(fromSeconds) ? fromSeconds
             : Date.now() + DEFAULT_SESSION_MS;
-    sessionStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify({ token, expiresAt }));
+    sessionStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify({ token, expiresAt, affiliateAccount }));
 }
 
 async function post<T extends AdminResponse>(body: Record<string, unknown>): Promise<T> {
@@ -90,11 +110,15 @@ export async function requestAdminOtp(email: string): Promise<void> {
     if (!responseOk(payload)) throw new Error(payload.error || payload.message || '로그인 코드를 보낼 수 없습니다.');
 }
 
-export async function loginWithAdminPassword(loginId: string, password: string): Promise<void> {
+export async function loginWithAdminPassword(loginId: string, password: string,
+    affiliate?: { account: string; stillCurrent: () => boolean }): Promise<void> {
     const payload = await post<AdminResponse>({ action: 'admin-password-login', loginId: loginId.trim(), password });
     const token = payload.session?.token || '';
     if (!responseOk(payload) || !token) throw new Error(payload.error || payload.message || '아이디 또는 비밀번호가 올바르지 않습니다.');
-    writeSession(token, payload.session);
+    if (affiliate && (!affiliate.stillCurrent() || affiliate.account !== affiliateAccount())) {
+        throw new Error('로그인 화면이나 계정이 변경되었습니다.');
+    }
+    writeSession(token, payload.session, affiliate?.account);
 }
 
 export async function verifyAdminOtp(email: string, code: string): Promise<void> {
@@ -150,11 +174,8 @@ export function clearAdminSession(): void {
 
 export async function logoutAdmin(): Promise<void> {
     const session = readSession();
-    try {
-        if (session) await post<AdminResponse>({ action: 'admin-logout', adminToken: session.token });
-    } finally {
-        clearAdminSession();
-    }
+    clearAdminSession();
+    if (session) await post<AdminResponse>({ action: 'admin-logout', adminToken: session.token });
 }
 
 export async function saveSiteContent(content: SiteContent): Promise<void> {
