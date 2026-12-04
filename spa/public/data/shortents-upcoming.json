@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T01:15:28.092Z",
+ "builtAt": "2026-12-04T01:25:31.921Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 61,
-   "recent20": 17,
-   "press": 34,
-   "firstArticleAt": "2026-12-04T00:01:00.000Z",
+   "articles90": 60,
+   "recent20": 18,
+   "press": 35,
+   "firstArticleAt": "2026-12-04T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사법연수원 17기 “탄핵 정당화할 중대한 위반 없다”…조희대 탄핵 중...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889267?sid=102"
+     "title": "\"법치주의 위협\"…해외 법조계, 한국 '조희대 탄핵' 추진에 경고",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361936?sid=102"
     },
     {
-     "title": "전국 법원장회의 열린다…'조희대 탄핵' 대응 주목",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-04T01:12:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091287"
+     "title": "연수원 17기 법조인 71명 \"대법원장 탄핵은 헌법 위반\"…즉각 중단 촉구",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888100"
     },
     {
-     "title": "[전격시사] 박성준 더불어민주당 수석대변인 - “조희대 사법부 판결 등...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306870?sid=100"
+     "title": "이기인, 조희대 탄핵 반대 요청···李대통령 \"이런 데서 할 얘기 아냐...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409709"
+    }
+   ]
+  },
+  {
+   "keyword": "김정남 신한은행장 후보 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 59,
+   "recent20": 7,
+   "press": 33,
+   "firstArticleAt": "2026-12-04T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"은행의 미래는 신뢰\"…김정남, 보안·기업금융 승부수",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5063559"
+    },
+    {
+     "title": "김정남 신한은행장 후보 \"출발점은 고객 신뢰\"···계열사 협업도 강조",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161516"
+    },
+    {
+     "title": "김정남 신한은행장 후보 \"고객 신뢰 회복 최우선…3년간 정보보호에 330...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T01:16:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432248"
     }
    ]
   },
@@ -47,62 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 7,
-   "press": 27,
+   "articles90": 39,
+   "recent20": 11,
+   "press": 31,
    "firstArticleAt": "2026-12-04T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "GTX D·E·F 신설 추진…철도망 확충에 최대 103조원",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-04T01:14:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467010"
+     "title": "GTX A·B·C 노선 연장 속도…지방정부가 사업비 부담",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82332"
     },
     {
-     "title": "5차 철도망 103조 투입…GTX D·E·F 신설하고 지방 연결망 확충",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-04T01:14:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155761"
+     "title": "국토부 \"GTX-A·B·C 연장, 지방정부 부담으로 추진\"",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-04T01:21:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644935"
     },
     {
-     "title": "전국 철도망 대수술에 236조 투입…GTX 추가 건설·지방 광역교통 시대...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T01:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849809"
-    }
-   ]
-  },
-  {
-   "keyword": "윤호중 유시민 몰락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 25,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤호중, 이 대통령·민주당 비판한 유시민에 “진보적 지성의 몰락”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835372?sid=102"
-    },
-    {
-     "title": "윤호중 \"유시민, 진보 지성의 몰락 보는 듯\"… 추미애엔 \"재정 위기 과장...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-04T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194513?sid=100"
-    },
-    {
-     "title": "퇴임 앞둔 윤호중, 유시민에 \"진보적 지성의 몰락\" 직격",
+     "title": "GTX-C '천안·아산 연장' 추진… 지역 국회의원 5인 \"적극 환영\"",
      "press": "newspim.com",
-     "publishedAt": "2026-12-04T01:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000333"
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000360"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 9,
-   "press": 22,
-   "firstArticleAt": "2026-12-03T23:46:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-03T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[시진핑과 김정은, 두 당의 불안(1부)] 시진핑이 김정은에게 \"두 당 장기...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-04T01:18:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94536"
+    },
     {
      "title": "김정은, 중국 국빈 방문 마치고 귀국… “中 인민 발전 성과 직접 체감...",
      "press": "biz.chosun.com",
@@ -129,12 +135,102 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-04T01:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689372?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "제5차 국가철도망 구축계획",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-04T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 철도 숙원 5개 모두 국가철도망 계획에 담겼다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837622?sid=102"
     },
     {
-     "title": "북한 김정은, 중국 일정 마치고 귀국",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363384?sid=100"
+     "title": "서울 2호선 신정지선 김포 연장, 제5차 국가철도망·광역교통계획 반영...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T01:24:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500218"
+    },
+    {
+     "title": "염태영 의원 \"7년 노력 결실\" 경기남부광역철도 국가철도망 계획안 반영",
+     "press": "financialreview.co.kr",
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46863"
+    }
+   ]
+  },
+  {
+   "keyword": "김규하 합참의장 후보자",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 51,
+   "recent20": 8,
+   "press": 18,
+   "firstArticleAt": "2026-12-04T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "합참의장 후보자 \"안보환경 변화…연합연습 변화 필요\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852016?sid=100"
+    },
+    {
+     "title": "합참의장 후보자, 북중러 안보 협력에 \"심각하게 보고 있어\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204095832947"
+    },
+    {
+     "title": "김규하 합참의장 후보자 “전작권 전환 추진 20여년, 큰 제약 없다”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732529?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 엔비디아 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-03T23:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황의 복귀와 가속화되는 엔비디아의 DSX POD전략",
+     "press": "ekoreanews.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89572"
+    },
+    {
+     "title": "젠슨 황, '법 위반·위증' 사법 리스크 증폭··· \"中 밀반입·외국인 관...",
+     "press": "greenpostkorea.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308257"
+    },
+    {
+     "title": "미 의회 청문회 압박 직면한 엔비디아…'우주 AI 슈퍼컴퓨터' 승부수로...",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-04T01:20:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771617"
     }
    ]
   },
@@ -143,41 +239,41 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 21,
    "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-03T23:47:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-03T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨 황, '법 위반·위증' 사법 리스크 증폭··· \"中 밀반입·외국인 관...",
+     "press": "greenpostkorea.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308257"
+    },
+    {
+     "title": "‘불륜은 인정, 사랑은 아냐’…174조 부자 젠슨 황의 ‘기묘한 해명’",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T01:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285484"
+    },
     {
      "title": "젠슨 황, 엔비디아칩 中 밀반입 인정… 공급망 유출 우려",
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-04T01:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000194514?sid=104"
-    },
-    {
-     "title": "젠슨 황, 반도체 中 밀반입 첫 공개 인정… 美 여야 맹공에 트럼프도 거...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T01:12:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732305"
-    },
-    {
-     "title": "'젠슨 황 악재' 이제 끝?…증권가 눈여겨보는 '이 종목들' [분석+]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361923?sid=101"
     }
    ]
   },
   {
-   "keyword": "한준호 원광보건대 졸업",
+   "keyword": "한준호 졸업증명서 누락",
    "sources": [
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 17,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-04T00:02:00.000Z",
    "exclusive": true,
    "capped": false,
@@ -189,96 +285,37 @@
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403538"
     },
     {
-     "title": "\"한준호 고의적 학력 은폐... 거짓 성공신화로 장관까지 하려 하나\"",
+     "title": "“한준호(행안장관 후보자)는 거짓말 사기꾼... 진실한 게 한 개도 없다...",
      "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-04T01:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180342"
+     "publishedAt": "2026-12-04T01:02:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180335"
     },
     {
-     "title": "한준호 'IQ 163 천재'인 줄 알았는데…19년 전 방송 재조명",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361924?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 후보자",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 47,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-04T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "합참의장 후보자 “북중러 안보협력 강화, 매우 심각하게 보고 있어”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306857?sid=100"
-    },
-    {
-     "title": "김규하 합참의장 후보 \"싸워 이길 강군 위해 전력투구할 것\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558376?sid=102"
-    },
-    {
-     "title": "합참의장 후보자 \"전작권 전환, 성년의 나이 됐다…큰 제약 없을 것\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326806?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "제5차 국가철도망 구축계획",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 고속철도 연결선, 5차 국가철도망 계획안 반영…전국 연결 기대",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-04T01:14:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106902"
-    },
-    {
-     "title": "한기호 \"경원선 연천~백마고지역 전철화 국가철도망 계획안 반영\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326831?sid=102"
-    },
-    {
-     "title": "철도망 10년 청사진…136조 투입·GTX-D·E·F 신설 [5차 국가철도망]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614338?sid=101"
+     "title": "한준호, 연세대 편입 전 원광보건대 졸업 이력 누락에…“국민께 사과”",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-04T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142348?sid=100"
     }
    ]
   },
   {
    "keyword": "청년고용 확대 발언",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T23:48:00.000Z",
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T23:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "당정, 청년고용 지원 확대…2030년까지 민간 연계 인턴 10만개 추진",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432201"
+    },
     {
      "title": "'청년고용' 당정 \"민간연계 인턴 10만개…정년연장안 공식입장 아냐\"",
      "press": "mt.co.kr",
@@ -290,12 +327,38 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-04T01:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395465?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이 예매 25만 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T00:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-04T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328491"
     },
     {
-     "title": "당정, 정년연장에 청년고용 위축 커지자 \"중장년·청년 상생 해법 마련...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162828?sid=100"
+     "title": "[순위표] '어벤져스: 둠스데이', 하루 만에 사전 예매 25만 돌파",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-04T01:00:00.000Z",
+     "link": "http://www.joynews24.com/view/2033835"
+    },
+    {
+     "title": "'마블민국' 부활인가…'어벤져스:둠스데이', 예매 하루만에 24만5천 '돌...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642338"
     }
    ]
   },
@@ -304,10 +367,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-03T23:50:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T00:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -337,7 +400,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-04T00:04:00.000Z",
    "exclusive": false,
@@ -360,6 +423,38 @@
      "press": "safetynews.co.kr",
      "publishedAt": "2026-12-04T00:42:00.000Z",
      "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251960"
+    }
+   ]
+  },
+  {
+   "keyword": "엔화 환율",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T00:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원·엔 환율 820원 붕괴 직전…‘슈퍼 엔저’ 직격탄 맞은 소부장",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-04T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101"
+    },
+    {
+     "title": "[오늘의 환율] 12월 4일 원·달러 환율 1315.50원…주요국 통화 대비 원...",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242970"
+    },
+    {
+     "title": "엔화 820원에 환전하려 했는데 “700원대까지 떨어진다고?”…증권가 전...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-04T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689379?sid=102"
     }
    ]
   },
@@ -396,13 +491,44 @@
    ]
   },
   {
-   "keyword": "아시안 게임",
+   "keyword": "MLS, 2027년 추춘제 전환",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손흥민 뛰는 MLS, 2027년 추춘제 전환…상반기는 단축 시즌으로",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T01:22:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/055/0001408045"
+    },
+    {
+     "title": "[MLS] 2027년부터 추춘제 전환…30개 구단 5개 디비전으로 재편",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T00:49:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000306"
+    },
+    {
+     "title": "손흥민 뛰는 MLS, 2027-2028시즌부터 추춘제 전환…새 경기 방식 공개",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110212571629"
+    }
+   ]
+  },
+  {
+   "keyword": "아시안 게임",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-04T00:09:00.000Z",
    "exclusive": false,
@@ -427,75 +553,11 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=849806"
     }
    ]
-  },
-  {
-   "keyword": "발언하는 정점식 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 \"대법원장 탄핵 기각되면 민주당 정당 해산 약속하라\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T01:10:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448046"
-    },
-    {
-     "title": "[포토] 발언하는 정점식 원내대표",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-04T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005851998?sid=100"
-    },
-    {
-     "title": "정점식 \"대법원장 탄핵 기각되면 與 의원 전원 사퇴·해산하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T00:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326709?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이선민 금연 후 101KG 됐다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-03T23:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이선민 금연 후 식욕 대폭발…결국 몸무게 101kg 찍었다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T00:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014363208"
-    },
-    {
-     "title": "이선민, '금연'은 성공했는데..\"몸무게 101kg 찍었다\" 고백 [나혼산]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-04T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003491922"
-    },
-    {
-     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T23:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308421"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2013,
+  "flagged": 2017,
   "matched": 949,
   "avgLeadMin": 737,
   "recent": [
