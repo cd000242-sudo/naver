@@ -5,13 +5,13 @@ import AffiliateTitles from './AffiliateTitles';
 import CoupangBoard from './CoupangBoard';
 import { AFFILIATE_LANES, type LaneId } from './affiliateLanes';
 import { affiliateTitle, recommendationReason } from '../../lib/recommendationView.mjs';
-import { assessAffiliateRecommendation, compareAffiliateRecommendations } from '../../lib/affiliateRecommendation.mjs';
+import { assessAffiliateRecommendation } from '../../lib/affiliateRecommendation.mjs';
 import { useEvidenceClock } from './useEvidenceClock';
 import { loadUserKeys } from '../../lib/userKeys';
 import { campaignFreshness } from '../../lib/affiliateFreshness.mjs';
 import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from '../../lib/affiliateGolden.mjs';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
-import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RevealOl } from './AffiliateGoldenParts';
+import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RankedAffiliateProducts, assessmentForGolden, displayGolden } from './AffiliateGoldenParts';
 import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '../../lib/affiliateCategoryGolden.mjs';
 
 /**
@@ -28,6 +28,7 @@ import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '.
 
 /** 로컬 세션 수집기가 발행한 스냅샷. 계약은 scripts/affiliate-campaigns.js 가 만든다. */
 type CampaignItem = {
+    measuredAt?: string;
     keywordEvidence?: unknown[];
     productEvidence?: unknown[];
     name: string;
@@ -205,20 +206,17 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
     );
 
     const campaigns = lane === 'coupang' ? null : (snapshot?.sites?.[lane] ?? null);
-    const freshness = campaignFreshness(snapshot, lane);
+    const freshness = campaignFreshness(snapshot, lane, nowMs);
     const assessed = (campaigns?.items || []).map(item => {
-        const recommendation = assessAffiliateRecommendation(item, { now: nowMs, collectedAt: freshness.collectedAt });
-        if (freshness.failed && recommendation.status === 'ready') {
-            const failed = { ...recommendation, status: 'research' as const, reasons: [...recommendation.reasons, 'collection-failed'] };
-            return { item, recommendation: failed, golden: goldenOf(item, failed), category: affiliateCategory(item) };
-        }
-        return { item, recommendation, golden: goldenOf(item, recommendation), category: affiliateCategory(item) };
-    }).sort(compareAffiliateRecommendations);
-    /*
-     * 목록 = 황금(문서수 < 검색량, 검색 100+)이면서 추천 제외(상품과 다른 말 · 포화)가 아닌 상품만, 문서÷검색 낮은 순.
-     * 사장님 2026-10-29 "여전히 검색비율이 낮네요 문서비율이 높구요" — 줄만 바꾸고 문서가 더 많은 상품을 다 보여 준 것이 잘못이었다.
-     * 나머지는 맨 아래 접힌 칸에 이름과 숫자만. 근거 통과 / 추가 조사 상태는 카드 배지가 말한다.
-     */
+        const options = { enrich, now: nowMs, collectedAt: freshness.collectedAt, measuredAt: item.measuredAt ?? null, failed: freshness.failed };
+        const initial = assessAffiliateRecommendation(item, options);
+        const golden = goldenOf(item, initial, options);
+        const selected = assessmentForGolden(item, golden, initial, nowMs, freshness.collectedAt);
+        const recommendation = freshness.failed && selected.status === 'ready'
+            ? { ...selected, status: 'research' as const, reasons: [...selected.reasons, 'collection-failed'] }
+            : selected;
+        return { item, recommendation, golden: displayGolden(golden, initial, recommendation), category: affiliateCategory(item) };
+    });
     const inView = assessed.filter(entry => entry.golden.golden && entry.recommendation.status !== 'excluded');
     const nonGolden = assessed.filter(entry => !inView.includes(entry)).sort((a, b) => compareGolden(a.golden, b.golden));
     const categorySummary = mergeCategorySummary(summarizeCategories(inView), catGolden.byCategory);
@@ -247,7 +245,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
         <>
             <TabIntro
                 title="제휴 황금키워드"
-                desc="쿠팡은 실용 기능·사용 장면에서 출발하는 상품 발견과 검색 유입 공략을 구분합니다. 검색량이 적다고 상품 자체를 제외하지 않습니다. 다른 제휴 플랫폼은 동일 검색어의 수요·경쟁 근거를 연결합니다. 미확인 성능이나 수익을 보장하지 않습니다."
+                desc="월 검색량이 블로그 문서수보다 많은 상품에서 지금 쓸 후보를 고릅니다. 카드에서 최근 검색 추이 또는 계절 근거와 구매 관련 검색어를 확인하세요."
                 source={`쿠팡 파트너스 베스트셀러·골드박스 · 네이버 검색광고 · 블로그 검색 API · ${staleNote}`}
             />
 
@@ -280,7 +278,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                         <strong>{active.label} 캠페인</strong> — 콘솔에서 받아온 실제 목록입니다.
                         {collectedLabel && <span style={{ opacity: .7 }}> · {collectedLabel} 수집</span>}
                         {snapshot?.enrichedAt && Number.isFinite(Date.parse(snapshot.enrichedAt)) && (
-                            <span style={{ opacity: .7 }}> · 자리·검색량·글감 실측 {new Date(snapshot.enrichedAt).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}</span>
+                            <span style={{ opacity: .7 }}> · 전체 자료 보완 회차 {new Date(snapshot.enrichedAt).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}</span>
                         )}
                     </p>
                     {(freshness.stale || freshness.failed) && (
@@ -289,23 +287,16 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                             {' '}위 수집 시각의 마지막 확인 목록입니다. 판매 여부와 수수료는 제휴 콘솔에서 다시 확인해주세요.
                         </p>
                     )}
-                    {inView.length === 0 && (
-                        <p role="status" className="lw-note">
-                            지금 목록 {assessed.length}개 중 문서수가 검색량보다 적은 검색어를 가진 상품이 없습니다. 문서가 더 많은 상품을 황금으로 내보이지 않습니다 — 아래 접힌 칸에서 숫자를 볼 수 있습니다.
-                        </p>
-                    )}
                     <CategoryChips summary={categorySummary} value={activeCategory} total={inView.length} onChange={setCategory} />
-                    <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={(campaigns?.items || []).map((i) => i.name)} />
-                    <RevealOl key={`${active.label}|${activeCategory}`} className="lw-product-list">
-                        {displayed.map(({ item, recommendation, golden }, index) => {
-                            // 분석·검색은 니즈 검색어가 우선 — 상품명 검색어는 수요가 없다(실측 0~140).
-                            const query = golden.golden ? golden.query : recommendation.demand.status === 'verified' ? recommendation.query : item.keyword || item.name;
+                    <RankedAffiliateProducts key={`${active.label}|${activeCategory}`} rows={displayed}
+                        renderRow={({ item, recommendation, golden }, rank) => {
+                            const query = golden.query;
                             const badge = { label: recommendation.status === 'ready' ? '근거 통과 · 성과 보장 아님' : recommendation.status === 'excluded' ? '추천 제외 · 보관' : '추가 조사 필요', color: recommendation.status === 'ready' ? 'var(--lw-positive)' : 'var(--lw-accent-ink)', bg: recommendation.status === 'ready' ? 'var(--lw-positive-soft)' : 'var(--lw-accent-soft)' };
                             // 글 제목 1줄 — AI 추론 제목(스냅샷) 우선, 없으면 규칙 조립 폴백.
                             const titleLine = affiliateTitle(item);
                             return (
                                 <li key={item.url || item.name} className="lw-product">
-                                    <span className="lw-product-rank">{index + 1}</span>
+                                    <span className="lw-product-rank">{rank}</span>
                                     {item.image
                                         ? <img src={item.image} alt="" loading="lazy" />
                                         : <span />}
@@ -319,7 +310,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                                     padding: '2px 8px', fontWeight: 600, fontSize: 13,
                                                 }}>{badge.label}</span>
                                             )}
-                                            {seatBadge(item) && (
+                                            {item.seat && enrichKey(item.seat.keyword) === enrichKey(query) && seatBadge(item) && (
                                                 <span
                                                     title={`블로그탭 상위 ${item.seat?.sampled}개를 실제로 받아 잰 값 · 검색어 '${item.seat?.keyword}' · ${item.seat ? new Date(item.seat.measuredAt).toLocaleDateString('ko-KR') : ''}`}
                                                     style={{
@@ -491,7 +482,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                       * 브리프(풀폭 한 줄)는 버튼 열 **뒤에** 둔다 — 앞에 두면 격자 첫 줄이 끊겨
                                       * 버튼 열이 다음 줄 26px 순위 칸으로 밀려 글자가 세로로 쌓였다(사장님 2026-10-06).
                                       */}
-                                    {item.brief && (
+                                    {item.brief && item.seat && enrichKey(item.seat.keyword) === enrichKey(query) && (
                                         <div className="lw-card-brief lw-product-brief" title={item.brief.basis}>
                                             <div className="lw-card-brief-head">
                                                 <strong className={`lw-briefs-timing is-${item.brief.timing.toLowerCase()}`}>{item.brief.timing}</strong>
@@ -507,12 +498,12 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                         </div>
                                     )}
                                     <AffiliateGoldenAids golden={golden} enrich={enrich.get(enrichKey(golden.query))} facing={item.seat && item.seat.keyword === golden.query ? item.seat.facing : recommendation.competition.serpTop?.exact ?? null} />
-                                    <AffiliateTitles keyword={query} product={item.name} item={item} assessment={recommendation} onAnalyze={onAnalyze} />
+                                    <AffiliateTitles keyword={query} product={item.name} item={{ ...item, keyword: query }} assessment={recommendation} onAnalyze={onAnalyze} />
                                 </li>
                             );
-                        })}
-                    </RevealOl>
-                    <NonGoldenList rows={nonGolden.map(({ item, golden }) => ({ key: item.url || item.name, name: item.name, golden }))} />
+                        }} />
+                    <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={(campaigns?.items || []).map((i) => i.name)} />
+                    <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ item, golden }) => ({ key: item.url || item.name, name: item.name, golden }))} />
                 </>
             )}
 

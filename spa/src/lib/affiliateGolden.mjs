@@ -12,6 +12,9 @@
  * 어느 규칙에도 안 맞으면 지어내지 않고 '기타'로 둔다.
  */
 
+import { purchasePriority } from './affiliatePurchasePriority.mjs';
+import { enrichKey } from './keywordEnrich.mjs';
+
 /** 기존 제휴 판의 수요 하한(compareSeat 의 월 100)과 같다 — 등급 A 하한과도 같다. */
 export const AFFILIATE_GOLDEN_MIN_VOLUME = 100;
 
@@ -35,24 +38,43 @@ function pair(query, volume, docs) {
   return { query: String(query || ''), volume: v, docs: d, ratio: measured ? v / d : null, docRatio, grade, golden: grade !== null };
 }
 
-const byGolden = (a, b) => a.docRatio - b.docRatio || b.volume - a.volume;
-
 /**
  * 이 상품의 황금 검색어. 잰 후보(추천 판정이 고른 말 · 니즈 · 상품명 · 근거 · 자리 잰 확장어) 중
  * 황금인 것이 있으면 문서÷검색이 가장 낮은 말. 없으면 추천 판정이 고른 말 → 니즈 → 상품명의 숫자를 그대로 보여 준다.
  */
-export function goldenOf(item = {}, recommendation = null) {
+export function goldenOf(item = {}, recommendation = null, context = null) {
   const fromRec = recommendation ? pair(recommendation.query, recommendation.demand?.monthlySearches, recommendation.competition?.documentCount) : null;
   const need = pair(item.needKeyword, item.needVolume, item.needDocs);
   const product = pair(item.keyword || item.name, item.searchVolume, item.documentCount);
-  const evidence = (Array.isArray(item.keywordEvidence) ? item.keywordEvidence : []).map((e) => pair(e?.query, e?.monthlySearches, e?.documentCount));
-  const slots = (Array.isArray(item.slots) ? item.slots : []).map((s) => pair(s?.keyword, s?.volume, s?.documentCount));
+  const records = Array.isArray(item.keywordEvidence) ? item.keywordEvidence : [];
+  const evidence = records.map((e) => pair(e?.query, e?.monthlySearches, e?.documentCount));
+  const slotRows = Array.isArray(item.slots) ? item.slots : [];
+  const slots = slotRows.map((s) => pair(s?.keyword, s?.volume, s?.documentCount));
   const candidates = [fromRec, item.needKeyword ? need : null, product, ...evidence, ...slots].filter((c) => c && c.query);
-  const best = candidates.filter((c) => c.golden).sort(byGolden)[0];
+  const observations = new Map();
+  const datedSlots = slotRows.filter(s => s?.measuredAt).map(s => ({
+    query: s.keyword, monthlySearches: s.volume, documentCount: s.documentCount,
+    source: 'naver-searchad+blog-search', measuredAt: s.measuredAt,
+  }));
+  for (const entry of [...records, ...datedSlots]) {
+    if (!entry?.query) continue;
+    const key = enrichKey(entry.query);
+    const prev = observations.get(key);
+    const previousTime = Date.parse(prev?.measuredAt);
+    if (!prev || (Number.isFinite(Date.parse(entry.measuredAt)) && (!Number.isFinite(previousTime) || Date.parse(entry.measuredAt) > previousTime))) {
+      observations.set(key, entry);
+    }
+  }
+  const ranked = context ? candidates.map(candidate => {
+    const record = observations.get(enrichKey(candidate.query));
+    const measured = record ? pair(record.query, record.monthlySearches, record.documentCount) : candidate;
+    return { ...measured, priority: purchasePriority(measured, item, context, record, recommendation) };
+  }) : candidates;
+  const best = ranked.filter((c) => c.golden).sort(compareGolden)[0];
   if (best) return best;
-  const shown = candidates.find((c) => c.docRatio !== null);
+  const shown = ranked.find((c) => c.docRatio !== null);
   if (shown) return shown;
-  return { ...product, query: fromRec?.query || item.needKeyword || item.keyword || item.name || '' };
+  return ranked[0] || product;
 }
 
 const tier = (g) => (g.golden ? 0 : g.docRatio === null ? 3 : (g.volume ?? 0) >= AFFILIATE_GOLDEN_MIN_VOLUME ? 1 : 2);
@@ -60,8 +82,16 @@ const tier = (g) => (g.golden ? 0 : g.docRatio === null ? 3 : (g.volume ?? 0) >=
 /** 황금 먼저 → 문서÷검색 낮은 순(검색량은 많고 문서는 적은 순) → 같으면 검색량 큰 순. 수치 없는 것은 맨 뒤. */
 export function compareGolden(a, b) {
   return tier(a) - tier(b)
+    || (a.priority?.tier ?? 2) - (b.priority?.tier ?? 2)
+    || Number(Boolean(b.priority?.buying)) - Number(Boolean(a.priority?.buying))
+    || (a.golden && b.golden && a.priority && b.priority ? opportunity(b) - opportunity(a) : 0)
     || (a.docRatio ?? Infinity) - (b.docRatio ?? Infinity)
     || (b.volume ?? -1) - (a.volume ?? -1);
+}
+
+// 같은 시기·의도에서는 수요와 검색÷문서가 모두 커질 때 우선순위가 올라간다.
+function opportunity(golden) {
+  return Math.log2(1 + golden.volume / AFFILIATE_GOLDEN_MIN_VOLUME) * Math.log2(1 + golden.ratio);
 }
 
 /** 네이버 쇼핑 대분류 번호(브랜드커넥트 shoppingCategory) → 통일 분류. */

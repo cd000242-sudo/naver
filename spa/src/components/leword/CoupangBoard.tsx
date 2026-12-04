@@ -3,13 +3,13 @@ import { useEvidenceClock } from './useEvidenceClock';
 import { createCoupangDeeplink, fetchAffiliateBoard, type AffiliateProduct } from '../../lib/keywordApi';
 import { type LaneId } from './affiliateLanes';
 import { affiliateTitle, recommendationReason } from '../../lib/recommendationView.mjs';
-import { assessAffiliateRecommendation, compareAffiliateRecommendations } from '../../lib/affiliateRecommendation.mjs';
+import { assessAffiliateRecommendation } from '../../lib/affiliateRecommendation.mjs';
 import AffiliateTitles from './AffiliateTitles';
 import { assessCoupangDiscovery, compareCoupangDiscovery, coupangProductUrl } from '../../lib/coupangDiscovery.mjs';
 import CoupangDiscoveryBrief from './CoupangDiscoveryBrief';
 import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from '../../lib/affiliateGolden.mjs';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
-import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RevealOl } from './AffiliateGoldenParts';
+import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RankedAffiliateProducts, RevealOl, assessmentForGolden, displayGolden } from './AffiliateGoldenParts';
 import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '../../lib/affiliateCategoryGolden.mjs';
 
 /**
@@ -103,10 +103,12 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
             documentCount: row.documentCount, serpTop: row.serpTop,
             measuredAt: row.measuredAt, source: 'naver-searchad+blog-search',
         }] };
-        const recommendation = assessAffiliateRecommendation(item, { now: nowMs, collectedAt: row.measuredAt });
-        return { row: item, recommendation, discovery: assessCoupangDiscovery(row, { now: nowMs }),
-            golden: goldenOf(item, recommendation), category: affiliateCategory(row) };
-    }).sort(discoveryMode ? compareCoupangDiscovery : compareAffiliateRecommendations);
+        const options = { enrich, now: nowMs, collectedAt: row.measuredAt, measuredAt: row.measuredAt };
+        const initial = assessAffiliateRecommendation(item, options);
+        const golden = goldenOf(item, initial, options);
+        const recommendation = assessmentForGolden(item, golden, initial, nowMs, row.measuredAt);
+        return { row: item, recommendation, golden: displayGolden(golden, initial, recommendation), discovery: assessCoupangDiscovery(row, { now: nowMs }), category: affiliateCategory(row) };
+    });
     const candidateCount = all.filter(entry => entry.discovery.status === 'candidate').length;
     const inView = all.filter(entry => discoveryMode
         ? discoveryView === 'all' || entry.discovery.status === 'candidate'
@@ -115,11 +117,13 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
     const nonGolden = discoveryMode ? [] : all.filter(entry => !inView.includes(entry)).sort((a, b) => compareGolden(a.golden, b.golden));
     const categorySummary = discoveryMode ? summarizeCategories(inView) : mergeCategorySummary(summarizeCategories(inView), catGolden.byCategory);
     const activeCategory = category === '전체' || categorySummary.some((s) => s.category === category) ? category : '전체';
-    // 검색 유입 공략은 문서÷검색 낮은 순. 발견 보기는 원래 순서(실용 단서 → 목록 위치)를 지킨다.
+    // 제휴 글 추천과 실용 상품 발견은 각자 정렬 기준을 쓴다.
     const filtered = inView.filter(entry => activeCategory === '전체' || entry.category === activeCategory);
-    const visible = discoveryMode ? filtered : [...filtered].sort((a, b) => compareGolden(a.golden, b.golden));
+    const visible = discoveryMode ? [...filtered].sort(compareCoupangDiscovery) : [...filtered].sort((a, b) => compareGolden(a.golden, b.golden));
 
     const renderRow = ({ row, recommendation: assessment, discovery, golden }: typeof all[number], rank: number) => {
+                const query = discoveryMode ? row.keyword : golden.query;
+                const sameQuery = enrichKey(query) === enrichKey(row.keyword);
                 const forged = affiliateTitle(row);
                 const productUrl = coupangProductUrl(row.url);
                 return (
@@ -129,7 +133,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                         <div className="lw-product-body">
                             <div className="lw-product-tags">
                                 {!discoveryMode && <GoldenRatioBadge golden={golden} />}
-                                {!discoveryMode && row.serpTop && row.serpTop.sampled > 0 && (() => {
+                                {!discoveryMode && sameQuery && row.serpTop && row.serpTop.sampled > 0 && (() => {
                                     const exact = row.serpTop!.exact;
                                     const verdict = exact <= 2
                                         ? { label: `상위 제목 정면 ${exact}개 · 본문 경쟁 별도 확인`, color: 'var(--lw-positive)', bg: 'var(--lw-positive-soft)' }
@@ -195,7 +199,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                         </div>
                         <div className="lw-product-actions">
                             {/* 검색 분석은 서버에서 실제 측정한 동일 검색어로 연결한다. */}
-                            <button type="button" className="lw-act lw-act-blue" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }} onClick={() => onAnalyze(row.keyword)}>LEWORD 키워드분석</button>
+                            <button type="button" className="lw-act lw-act-blue" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }} onClick={() => onAnalyze(query)}>LEWORD 키워드분석</button>
                             {lane === 'coupang' && (
                                 <a
                                     className="lw-act lw-act-orange" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
@@ -216,7 +220,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                             {/* 정면 수치를 못 믿겠으면 직접 세어 보라 — 실측을 파는 보드는 검증 동선까지 줘야 한다. */}
                             <a
                                 className="lw-act lw-act-green" style={{ minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-                                href={`https://search.naver.com/search.naver?ssc=tab.blog.all&sm=tab_jum&query=${encodeURIComponent(row.keyword)}`}
+                                href={`https://search.naver.com/search.naver?ssc=tab.blog.all&sm=tab_jum&query=${encodeURIComponent(query)}`}
                                 target="_blank"
                                 rel="noreferrer"
                             >네이버 검색분석</a>
@@ -248,12 +252,12 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                                 </a>
                             )}
                         </div>
-                        {!discoveryMode && <AffiliateGoldenAids golden={golden} enrich={enrich.get(enrichKey(golden.query))} facing={row.serpTop?.sampled ? row.serpTop.exact : null} coupang={lane === 'coupang'} />}
+                        {!discoveryMode && <AffiliateGoldenAids golden={golden} enrich={enrich.get(enrichKey(golden.query))} facing={sameQuery && row.serpTop?.sampled ? row.serpTop.exact : null} coupang={lane === 'coupang'} />}
                         {/* 세 레인이 같은 부품을 쓴다 — 제목 교리를 갈라 놓지 않는다. */}
                         {!discoveryMode && <AffiliateTitles
-                            keyword={row.keyword}
+                            keyword={query}
                             product={row.name}
-                            item={row}
+                            item={{ ...row, keyword: query }}
                             assessment={assessment}
                             onAnalyze={onAnalyze}
                         />}
@@ -265,7 +269,7 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
         <>
             <div className="lw-segment lw-segment-wrap" role="group" aria-label="쿠팡 발굴 방식">
                 <button type="button" className={discoveryMode ? 'on' : ''} aria-pressed={discoveryMode} onClick={() => setRoute('discovery')}>신기·실용 상품 발견</button>
-                <button type="button" className={!discoveryMode ? 'on' : ''} aria-pressed={!discoveryMode} onClick={() => setRoute('search')}>검색 유입 공략</button>
+                <button type="button" className={!discoveryMode ? 'on' : ''} aria-pressed={!discoveryMode} onClick={() => setRoute('search')}>지금 쓸 제휴 상품</button>
             </div>
             {discoveryMode ? <>
                 <p className="lw-write-hint">검색량이 적어도 발견 후보에서 제외하지 않습니다. 구체적인 기능 표기와 사용 장면이 연결되는 상품을 먼저 보여줍니다. 상품명 기준 조사 후보이며, 실제 신기함·성능·판매 성과가 검증된 추천은 아닙니다. 목록 위치는 판매량 순위가 아닙니다.</p>
@@ -275,20 +279,18 @@ function CoupangBoard({ onAnalyze, lane = 'coupang' }: { onAnalyze: (keyword: st
                 </div>
                 {visible.length === 0 && <p role="status" className="lw-note">현재 상품명에서 실용 기능 단서를 찾은 후보가 없습니다. 전체 상품에서 상세정보를 확인할 수 있습니다. 검색량 때문에 제외한 것은 아닙니다.</p>}
             </> : <>
-            <p className="lw-write-hint">
-                <strong>상위10 정면이란?</strong> 이 검색어로 검색했을 때 첫 화면에 나오는 글 10개 중,
-                제목이 이 검색어를 그대로 다룬 글이 몇 개인지 실제로 센 숫자입니다.
-                {' '}다른 표현으로 같은 질문에 답한 글이 있을 수 있으므로, 이 숫자만으로 노출 가능성을 확정하지 않습니다.
-            </p>
-            {inView.length === 0 && <p role="status" className="lw-note">지금 쿠팡 상품 {all.length}개 중 문서수가 검색량보다 적은 검색어를 가진 상품이 없습니다. 문서가 더 많은 상품을 황금으로 내보이지 않습니다 — 아래 접힌 칸에서 숫자를 볼 수 있습니다.</p>}
+            <p className="lw-write-hint">같은 검색어의 월 검색량과 블로그 문서수를 비교하고, 최근 수요와 구매 의도를 함께 반영합니다.</p>
             </>}
             <CategoryChips summary={categorySummary} value={activeCategory} total={inView.length} onChange={setCategory} />
-            {/* 그룹 헤더는 뺐다(사장님: 정면 설명 빼고 다 없애). 판정은 카드 배지가 이미 말한다. */}
-            {!discoveryMode && <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={all.map((e) => e.row.name)} />}
-            <RevealOl key={`${discoveryMode}|${activeCategory}`} className="lw-product-list">
-                {visible.map((entry, index) => renderRow(entry, index + 1))}
-            </RevealOl>
-            <NonGoldenList rows={nonGolden.map(({ row, golden }) => ({ key: row.url, name: row.name, golden }))} />
+            {discoveryMode ? (
+                <RevealOl key={`discovery|${activeCategory}`} className="lw-product-list">
+                    {visible.map((entry, index) => renderRow(entry, index + 1))}
+                </RevealOl>
+            ) : <>
+                <RankedAffiliateProducts key={activeCategory} rows={visible} renderRow={renderRow} />
+                <CategoryGoldenKeywords category={activeCategory} byCategory={catGolden.byCategory} builtAt={catGolden.builtAt} onAnalyze={onAnalyze} productNames={all.map((e) => e.row.name)} />
+            </>}
+            <NonGoldenList rows={nonGolden.filter(entry => activeCategory === '전체' || entry.category === activeCategory).map(({ row, golden }) => ({ key: row.url, name: row.name, golden }))} />
         </>
     );
 }
