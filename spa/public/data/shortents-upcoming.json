@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T21:37:54.114Z",
+ "builtAt": "2026-12-04T21:47:57.652Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,43 +9,10 @@
   "minPress": 2
  },
  "measured": 22,
- "candidates": [
-  {
-   "keyword": "보안",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T20:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-04T21:36:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002683"
-    },
-    {
-     "title": "비트코인 5만 달러 위협…양자보안주 급등",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-04T21:22:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96629"
-    },
-    {
-     "title": "[주간코인시황] 비트코인, 7천만원 붕괴… 보안 위협 충격",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-04T21:20:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002666"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
+  "flagged": 2027,
   "matched": 1004,
   "avgLeadMin": 685,
   "recent": [
