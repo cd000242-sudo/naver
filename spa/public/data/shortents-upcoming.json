@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T23:48:38.569Z",
+ "builtAt": "2026-12-04T23:58:41.686Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "삼성전자 모덱서스 인수",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T22:20:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T22:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 17,
    "recent20": 3,
-   "press": 10,
+   "press": 12,
    "firstArticleAt": "2026-12-04T22:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'가능한 사랑' 크리틱스 초이스 3개 부문 후보…전도연, 한국 배우 최초...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969658?sid=103"
+     "title": "전도연, 한국 배우 최초 크리틱스 초이스 여우주연상 도전…'가능한 사...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T23:55:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090190"
     },
     {
-     "title": "'NYFCC 아시안 최초 수상' 전도연, 1억대 고담 어워즈 패션도 화제",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365102"
+     "title": "전도연, 韓최초 크리틱스초이스 여우주연상 후보",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002837825"
     },
     {
-     "title": "전도연 ‘미국 시상식’ 질주 무섭다, 韓 최초 크리틱스초이스 여우주연...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-04T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194591"
+     "title": "‘가능한 사랑’·‘참교육’, 크리틱스 초이스 후보…전도연 여우주연...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162964?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "우승",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T22:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'손흥민 스승 바뀌었다' … LA, 'MLS컵 우승 경험' 낭시 감독 선임",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-04T23:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550008.html"
+    },
+    {
+     "title": "손흥민 뛰는 LAFC, MLS컵 플레이오프 ‘탈락’ 충격파…우승 ‘경험’ 있...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T23:47:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/468/0001285609"
+    },
+    {
+     "title": "손흥민의 LAFC, 'MLS컵 우승 경험' 낭시 감독 선임",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T23:44:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009328362"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T22:25:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴욕증시] 겹악재 '혼돈의 AI', '속슬' 20%↓···엔비디아 8%↓·앤트로...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-04T23:53:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645026"
+    },
     {
      "title": "뉴욕증시, AI 악재에 일제히 하락…엔비디아 7.81% 급락",
      "press": "kjdaily.com",
@@ -97,44 +135,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-04T23:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933199?sid=104"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 악재로 하락…나스닥 2.4%↓[투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732874?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "날씨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사찰 날씨] 12월 5일(음 10.27) 전국 강하고 많은 비… 주말 법회 우천...",
-     "press": "bulkyo21.com",
-     "publishedAt": "2026-12-04T23:32:00.000Z",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65731"
-    },
-    {
-     "title": "[전국 지역별 오늘의 날씨 및 주말날씨]오늘부터 전국 돌풍.천둥.번개 ...",
-     "press": "economytalk.kr",
-     "publishedAt": "2026-12-04T23:16:00.000Z",
-     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425726"
-    },
-    {
-     "title": "12월 05일 토요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-04T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251084"
     }
    ]
   },
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-04T22:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국 연계 AI 해커, 美 CIA·FBI 전산망 잇단 침투",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-04T23:52:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123491"
+    },
     {
      "title": "AI로 美 CIA·FBI까지 뚫었다… 中 연계 해커 소행 추정",
      "press": "ajunews.com",
@@ -161,21 +167,15 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-04T23:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016481942?sid=104"
-    },
-    {
-     "title": "美 CIA·FBI 전산망까지 뚫렸다⋯\"中 해커, AI로 연쇄 침투\"",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-04T23:08:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602765"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 995,
-  "avgLeadMin": 690,
+  "flagged": 2022,
+  "matched": 992,
+  "avgLeadMin": 692,
   "recent": [
    {
     "keyword": "김민재 결장 뮌헨 8강행",
