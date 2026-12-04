@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T04:51:42.443Z",
+ "builtAt": "2026-12-04T05:01:45.938Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "지방선거 사범 송치",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 37,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T03:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산경찰, 지방선거사범 477명 단속, 199명 송치",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-04T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163092?sid=100"
-    },
-    {
-     "title": "제주경찰, 6.3 지방선거 선거법 위반 40명 송치...현직 도의원 3명 포함",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-12-04T04:48:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603283"
-    },
-    {
-     "title": "부산 지방선거 등 사범 199명 송치…현역 구청장 3명 기소",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-04T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163087?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "젠슨 황 상원 청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 7,
+   "articles90": 25,
+   "recent20": 6,
    "press": 23,
-   "firstArticleAt": "2026-12-04T03:22:00.000Z",
+   "firstArticleAt": "2026-12-04T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"영구 사임이 진정한 리더십\" 비판에도…젠슨 황, 퇴진 거부",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932981?sid=104"
+     "title": "코스피 장중 하락 전환...엔비디아 젠슨 황 \"중국 밀반입 인정\" 반도체주...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-04T04:58:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379074"
     },
     {
-     "title": "中 칩 밀반입 인정한 젠슨황…판매한 칩도 추적, 조직도 개편",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570181?sid=101"
+     "title": "\"당신 말은 믿을 수 없다\", 젠슨 황 몰아세운 미국 여야 의원들 : 중국 ...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262668"
     },
     {
-     "title": "젠슨 황, 사임 요구에 \"더 나은 CEO 될 것\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-04T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410409?sid=104"
+     "title": "美 상원 질타에도 젠슨 황 \"후계자 지명 안 한다…사임 의사 없어\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T04:51:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089968"
     }
    ]
   },
@@ -83,10 +51,16 @@
    "articles90": 15,
    "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-04T03:26:00.000Z",
+   "firstArticleAt": "2026-12-04T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'주가조작 패가망신' 시험대...삼부토건 회장 880억 벌금 구형",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108629"
+    },
     {
      "title": "특검, 김건희 '통일교 집단 입당' 혐의 징역 2년 구형",
      "press": "iminju.net",
@@ -98,12 +72,38 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-04T04:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000932968?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이명박 초청 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 57,
+   "recent20": 12,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T04:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이명박 전 대통령 초청 간담회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481001?sid=100"
     },
     {
-     "title": "특검, '통일교 집단 입당 의혹' 김건희 여사에 징역 2년 구형",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-04T04:24:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467018"
+     "title": "이명박 전 대통령 맞이하는 정점식 원내대표와 나경원 의원",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480999?sid=100"
+    },
+    {
+     "title": "이명박 전 대통령 초청 간담회 사전 차담회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480998?sid=100"
     }
    ]
   },
@@ -112,30 +112,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T03:24:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"내년 1월 한·일 정상회담 개최지 '온천 명소' 후쿠이현으로 조율\"",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180509?sid=100"
+    },
+    {
+     "title": "제천은 미식, 예산은 온천, 태안은 바다…리솜이 제안하는 3色 연말",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-04T04:56:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733957"
+    },
     {
      "title": "일 언론 \"한일, 1월초 후쿠이 온천마을서 정상회담 조율 중\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T04:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442154?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "유승민과 FIFA·AFC 실사단 면담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T03:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "FIFA-대한체육회, 축구협회장 선거 관련 공동 TF 구성하기로",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T04:54:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/214/0001540037"
     },
     {
-     "title": "천안·아산 국회의원, \"수원~천안·아산 온양온천 GTX-C 연장 환영\"",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261204010001653"
+     "title": "무거운 공기 속 FIFA·AFC 실사 착수...유승민 체육회장 접견",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T04:53:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003570183"
     },
     {
-     "title": "부산 동래온천 테마 팝업 17일까지…롯데 동래점에 지역 브랜드 19곳",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T04:32:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849846"
+     "title": "박지성 혁신위원장 \"FIFA·AFC 실사단과 소통해 합의점 찾겠다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T03:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014363938"
     }
    ]
   },
@@ -146,7 +178,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T04:02:00.000Z",
    "exclusive": false,
@@ -171,76 +203,11 @@
      "link": "https://n.news.naver.com/mnews/article/032/0003487048?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "국립고궁박물관 만국박람회 앞에 선",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T03:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 소장 조선시대 의장기 5점, 국립고궁박물관 만국박람회 특별전에 공...",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-04T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448291?sid=103"
-    },
-    {
-     "title": "국립고궁박물관, '만국박람회 세계 앞에 선 조선과 대한제국' 특별전",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361982?sid=102"
-    },
-    {
-     "title": "[SHOT+] 국립고궁박물관, 만국박람회 특별전",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420267?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "FIFA·AFC 실사단 면담",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T03:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박지성 혁신위원장 \"FIFA·AFC 실사단과 소통해 합의점 찾겠다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T03:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014363938"
-    },
-    {
-     "title": "FIFA·AFC 실사단, 유승민 체육회장 면담…축구협회 선거제도 점검 착수",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T03:45:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/005/0001889294"
-    },
-    {
-     "title": "FIFA·AFC 실사단 면담 참석한 유승민 회장과 바히드 카르다니 사무부총...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T03:31:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000615"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2033,
+  "flagged": 2034,
   "matched": 962,
   "avgLeadMin": 708,
   "recent": [
