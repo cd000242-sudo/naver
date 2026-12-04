@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T05:52:04.264Z",
+ "builtAt": "2026-12-04T06:02:07.716Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "코스닥 매도 사이드카",
+   "keyword": "코스닥 매도 사이드카 발동",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 68,
-   "recent20": 34,
-   "press": 47,
-   "firstArticleAt": "2026-12-04T05:13:00.000Z",
+   "articles90": 74,
+   "recent20": 32,
+   "press": 56,
+   "firstArticleAt": "2026-12-04T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 코스닥 이어 코스피도...매도 사이드카 발동",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162892?sid=101"
-    },
-    {
      "title": "[속보]코스닥 이어 코스피도 매도 사이드카…4%대 급락",
      "press": "donga.com",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767469?sid=101"
+     "publishedAt": "2026-12-04T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767472?sid=101"
     },
     {
-     "title": "코스피, 매도 사이드카 발동",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114340"
+     "title": "코스피·코스닥 장후반 매도 사이드카…코스피 5,200선까지 후퇴",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307029?sid=101"
+    },
+    {
+     "title": "AI 수익성 우려 재점화…코스피·코스닥 매도 사이드카",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323056&inflow=N"
     }
    ]
   },
   {
-   "keyword": "조희대 법원 사명",
+   "keyword": "오픈 ai",
    "sources": [
     "daum"
    ],
-   "articles90": 56,
-   "recent20": 22,
-   "press": 45,
-   "firstArticleAt": "2026-12-04T05:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
+   "articles90": 68,
+   "recent20": 33,
+   "press": 49,
+   "firstArticleAt": "2026-12-04T05:11:00.000Z",
+   "exclusive": false,
+   "capped": true,
    "samples": [
     {
-     "title": "조희대 \"사법부, 전례 없는 변화 직면…본연의 사명 다해야\"",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261204510026?OutUrl=naver"
+     "title": "AI 수익성 우려 재점화…코스피·코스닥 매도 사이드카",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323056&inflow=N"
     },
     {
-     "title": "조희대 \"어떤 시련에도 법원 사명 다해야...중심 잃으면 법치주의 토대...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568934"
+     "title": "[속보] 오픈AI발 충격에 코스피·코스닥 동반 '매도 사이드카' 발동",
+     "press": "kado.net",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215186?sid=101"
     },
     {
-     "title": "조희대 \"사법부 전례 없는 도전 직면...법원 중심 잃으면 법치 흔들려\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327424/?sc=Naver"
+     "title": "한컴, AI 직원으로 美 소기업 공략…'노마디안' 베타 출시 임박",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890422"
     }
    ]
   },
   {
    "keyword": "수출의 탑 수상",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 33,
-   "press": 42,
-   "firstArticleAt": "2026-12-04T05:22:00.000Z",
+   "articles90": 57,
+   "recent20": 36,
+   "press": 43,
+   "firstArticleAt": "2026-12-04T05:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "딥엑스, '200만불 수출의 탑' 수상",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890526"
+     "title": "'K-전력기기' 수출 5년 새 2배 껑충…무역의 날 수출탑·포상 대거 수상",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375698"
     },
     {
-     "title": "삼양식품, 식품업계 최초 ‘10억불 수출의 탑’ 수상",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-04T05:50:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=20261204144636449b5b890e35c_18"
+     "title": "알테오젠, '1억불 수출의 탑' 수상…SC 제형 전환 플랫폼 상업화·기술수...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305715"
     },
     {
-     "title": "해외 매출 비중 51%...LS일렉트릭, '10억불 수출탑' 수상",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-04T05:48:00.000Z",
-     "link": "https://www.insight.co.kr/news/584857"
+     "title": "호반그룹 삼성금거래소, '10억불 수출의 탑' 받았다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614502?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "참석하는 조희대 대법원장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 48,
+   "recent20": 32,
+   "press": 27,
+   "firstArticleAt": "2026-12-04T05:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 조희대 \"법원 평탄치 않아…중심잃으면 기본권 보장어려워\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-04T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139109?sid=100"
+    },
+    {
+     "title": "전국법원장회의서 국민의례 하는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327735?sid=102"
+    },
+    {
+     "title": "탄핵 추진 속 법원장들 만난 조희대 \"어떠한 시련에도 본연의 사명 다해...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454734"
     }
    ]
   },
@@ -112,30 +145,94 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 18,
+   "articles90": 17,
    "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T04:34:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-04T05:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "한국은행·금융감독원·기상청, 기후 금융 컨퍼런스",
+     "title": "축사하는 이미선 기상청장",
      "press": "news1.kr",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327582?sid=102"
+     "publishedAt": "2026-12-04T05:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327684?sid=102"
+    },
+    {
+     "title": "이미선 기상청장, 기후 금융 컨퍼런스 축사",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327677?sid=102"
     },
     {
      "title": "한국은행·금융감독원·기상청 '기후 금융 컨퍼런스'",
      "press": "news1.kr",
      "publishedAt": "2026-12-04T05:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009327581?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울버스 통상임금 209시간",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T04:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'서울 시내버스 통상임금' 소송서 기사들 일부 승소…각 3000만원 등 지급...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T05:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364293?sid=102"
     },
     {
-     "title": "한은·금감원·기상청 '기후리스크 관리' 손잡았다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614473?sid=101"
+     "title": "서울 시내버스 통상임금 ‘월 209시간’ 인정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327637?sid=102"
+    },
+    {
+     "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481141?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이명박 전 대통령 간담회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 35,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T04:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이명박 전 대통령, 국힘 의원 40여 명과 간담회…\"잘 안 바뀌는 데가 여...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173632"
+    },
+    {
+     "title": "\"나를 가장 존경한다고\"...이명박 \"젊은 사람들 보니 한국 미래 밝다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523983?sid=100"
+    },
+    {
+     "title": "국민의힘 의원 만난 이명박 \"대한민국은 바뀌는데 여의도는 그대로\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655319?sid=100"
     }
    ]
   },
@@ -144,10 +241,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T04:28:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T04:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,137 +269,9 @@
    ]
   },
   {
-   "keyword": "서울버스 통상임금 209시간",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T04:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 시내버스 통상임금 ‘월 209시간’ 인정",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327636?sid=102"
-    },
-    {
-     "title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481141?sid=102"
-    },
-    {
-     "title": "법원 \"서울버스 '통상임금' 기준은 월 209시간\"… \"1인 평균 2776만원씩 ...",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-04T05:28:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126242"
-    }
-   ]
-  },
-  {
-   "keyword": "이명박 전 대통령 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 55,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T04:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 의원 만난 이명박 \"대한민국은 바뀌는데 여의도는 그대로\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655319?sid=100"
-    },
-    {
-     "title": "[시포TV] 여의도 찾은 이명박 \"대한민국 바뀌는데 여의도는 안 바뀌어\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-04T05:28:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368473"
-    },
-    {
-     "title": "이명박 \"최근 젊은 세대로부터 많은 편지 받아… 뭔가 바뀌고 있어\" [뉴...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364138?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "특검 김건희 징역 2년 구형",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특검, '통일교인 집단 입당' 김건희·한학자 징역 2년 구형",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655320?sid=102"
-    },
-    {
-     "title": "특검, '삼부토건 주가조작' 이일준 징역 10년 구형…\"패가망신 보여줘야...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T05:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558524?sid=102"
-    },
-    {
-     "title": "'비례대표 의석 약속'이 구형 근거로…특검, 김건희에 징역 2년",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T05:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204142733674"
-    }
-   ]
-  },
-  {
-   "keyword": "FIFA·AFC 실사단 면담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T04:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'FIFA·AFC 만나는' 박지성 \"잘 대화해 합의점 찾겠다... 선거 방식·선거...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-04T05:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003491969"
-    },
-    {
-     "title": "박지성 \"징계는 절대로 안 돼…FIFA·AFC와 합의점 찾을 것\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T05:27:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014364215"
-    },
-    {
-     "title": "박지성 \"FIFA·AFC와 합의점 찾을 것…선거 방식·선거인단 규모가 쟁점...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327519?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "사랑의 열매와 한성숙 총리",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 21,
    "recent20": 6,
@@ -312,86 +281,22 @@
    "capped": false,
    "samples": [
     {
-     "title": "한성숙 총리, 사랑의 열매 성금 전달식",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T05:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000790"
-    },
-    {
      "title": "사랑의 열매 뱃지 전달받는 한성숙 국무총리",
      "press": "newspim.com",
      "publishedAt": "2026-12-04T05:44:00.000Z",
      "link": "https://www.newspim.com/news/view/20261204000791"
     },
     {
-     "title": "성금 전달하는 한성숙 국무총리",
+     "title": "한성숙 총리, 사랑의 열매 성금 전달식",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:44:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000790"
+    },
+    {
+     "title": "사랑의 열매 모형을 전달받는 한성숙 국무총리",
      "press": "newspim.com",
      "publishedAt": "2026-12-04T05:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000786"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 학력 경력 의혹 착오 오류",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 후보자, 학력 기재 오류 재차 사과…신문배달 경력 해명",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-04T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493378?sid=105"
-    },
-    {
-     "title": "野 \"한준호, 허위학력 수사 받아야\"…한준호 측 \"과거 기억 정확치 못했...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-04T05:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852177?sid=100"
-    },
-    {
-     "title": "학력·경력 의혹 행안부 장관 후보…한준호, “단순 착오·기억 오류”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570187?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 중국차 금지 법안",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T05:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 의회, '중국차 시장 진입 차단' 추진…현대차·기아 경쟁 부담 덜까",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395493?sid=101"
-    },
-    {
-     "title": "美의회, 중국차 수입·판매 금지 추진…미국 내 생산도 제한",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-04T05:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251036?sid=105"
-    },
-    {
-     "title": "“2042년까지 중국차 못 들어온다” 美 초강수…현대차·기아 반사이익...",
-     "press": "thedrive.co.kr",
-     "publishedAt": "2026-12-04T05:40:00.000Z",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065591472118484"
+     "link": "https://www.newspim.com/news/view/20261204000787"
     }
    ]
   },
@@ -428,12 +333,44 @@
    ]
   },
   {
+   "keyword": "open ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T05:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "카카오, 엔비디아보다 한국어 음성 인식 오류율 68% 낮췄다…자체 AI 기...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-04T06:00:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568803"
+    },
+    {
+     "title": "엔비디아 악재에도 GPU 임대료 상승…AI 거품 붕괴 신호 아직 없다",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-04T05:58:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720686"
+    },
+    {
+     "title": "구글, 인터넷 없이 작동하는 의료 AI 공개…환자 기록 조회·병원 지침까...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-04T05:54:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720653"
+    }
+   ]
+  },
+  {
    "keyword": "장윤정",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-04T04:38:00.000Z",
    "exclusive": false,
@@ -458,77 +395,13 @@
      "link": "https://m.entertain.naver.com/article/468/0001285547"
     }
    ]
-  },
-  {
-   "keyword": "타이거 우즈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T04:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "867일 만에 돌아온 우즈, 첫날 5오버파로 최하위…장타는 여전",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T05:44:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204143946703"
-    },
-    {
-     "title": "‘돌아온 황제’ 우즈, 2년 5개월 만의 복귀전 첫날 ‘5오버파→전체 꼴...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-04T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/382/0001308503"
-    },
-    {
-     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
-     "press": "thegolftimes.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 청문회 출석과 사임 요구 거부",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T05:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 청문회 질타에도 \"후계자 지명 못해\"…사임요구 거부",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-04T05:26:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889577"
-    },
-    {
-     "title": "中 반도체 우회 반출 인정한 젠슨 황…美 의회 사임 압박에도 거부",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-04T05:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143628?sid=101"
-    },
-    {
-     "title": "젠슨 황, 청문회 질타에도 후계자 지명·사임 ‘거부’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307005?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2029,
-  "matched": 957,
-  "avgLeadMin": 717,
+  "matched": 956,
+  "avgLeadMin": 716,
   "recent": [
    {
     "keyword": "2026 K-브랜드 부문 수상",
