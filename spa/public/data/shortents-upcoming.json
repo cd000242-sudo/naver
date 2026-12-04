@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T05:01:45.938Z",
+ "builtAt": "2026-12-04T05:11:49.659Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,46 +15,83 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-04T03:34:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-04T03:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 장중 하락 전환...엔비디아 젠슨 황 \"중국 밀반입 인정\" 반도체주...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-04T04:58:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379074"
+     "title": "젠슨 황, 청문회 질타에도 후계자 지명·사임 ‘거부’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307005?sid=104"
     },
     {
-     "title": "\"당신 말은 믿을 수 없다\", 젠슨 황 몰아세운 미국 여야 의원들 : 중국 ...",
-     "press": "huffingtonpost.kr",
+     "title": "젠슨 황, 청문회서 후계자 사전 지명 일축…사임 요구에도 잔류 의지",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T05:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204135516541"
+    },
+    {
+     "title": "젠슨 황, 청문회 질타에도 \"후계자 지명 못해\"…사임 요구 거부",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408097?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "서울버스 통상임금 209시간",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T03:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 시내버스 통상임금 1심 첫 판결… '기준 209시간' 인정에 1인당 평...",
+     "press": "hanyangeconomy.com",
+     "publishedAt": "2026-12-04T05:10:00.000Z",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80106"
+    },
+    {
+     "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327460?sid=102"
+    },
+    {
+     "title": "\"1명당 2776만 더 지급\"...서울 시내버스 '통상임금 소송' 일부 승소",
+     "press": "economist.co.kr",
      "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262668"
-    },
-    {
-     "title": "美 상원 질타에도 젠슨 황 \"후계자 지명 안 한다…사임 의사 없어\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-04T04:51:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089968"
+     "link": "https://n.news.naver.com/mnews/article/243/0000106712?sid=101"
     }
    ]
   },
   {
    "keyword": "김건희 징역 2년 구형",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T03:34:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-04T03:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, '통일교 집단 입당' 김건희·한학자 징역 2년 구형",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558499?sid=102"
+    },
     {
      "title": "'주가조작 패가망신' 시험대...삼부토건 회장 880억 벌금 구형",
      "press": "00news.co.kr",
@@ -66,12 +103,6 @@
      "press": "iminju.net",
      "publishedAt": "2026-12-04T04:44:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173627"
-    },
-    {
-     "title": "특검, '통일교 집단 입당' 김건희·한학자 징역 2년 구형",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000932968?sid=102"
     }
    ]
   },
@@ -81,29 +112,29 @@
     "nate"
    ],
    "articles90": 57,
-   "recent20": 12,
-   "press": 7,
+   "recent20": 16,
+   "press": 8,
    "firstArticleAt": "2026-12-04T04:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이명박 전 대통령 초청 간담회",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481001?sid=100"
+     "title": "국힘 의원들 만난 이명박 “대한민국은 바뀌는데 여의도는 그대로”",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:06:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000737"
     },
     {
-     "title": "이명박 전 대통령 맞이하는 정점식 원내대표와 나경원 의원",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480999?sid=100"
+     "title": "MB, 국힘 의원 40여명과 오찬 간담회서 정책 중요성 강조…\"여의도 잘 안...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364114?sid=100"
     },
     {
-     "title": "이명박 전 대통령 초청 간담회 사전 차담회",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480998?sid=100"
+     "title": "국힘 의원들 만난 이명박 전 대통령",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:01:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000732"
     }
    ]
   },
@@ -140,9 +171,42 @@
    ]
   },
   {
-   "keyword": "유승민과 FIFA·AFC 실사단 면담",
+   "keyword": "타이거 우즈",
    "sources": [
-    "signal.bz"
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T04:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘돌아온 황제’ 우즈, 2년 5개월 만의 복귀전 첫날 ‘5오버파→전체 꼴...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-04T05:09:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/382/0001308503"
+    },
+    {
+     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
+     "press": "thegolftimes.co.kr",
+     "publishedAt": "2026-12-04T04:38:00.000Z",
+     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
+    },
+    {
+     "title": "867일 만에 돌아온 우즈, 복귀전서 5오버파 부진…20명 중 최하위",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T04:16:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/448/0000655287"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA·AFC 실사단 면담",
+   "sources": [
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
    "recent20": 2,
@@ -172,45 +236,50 @@
    ]
   },
   {
-   "keyword": "타이거 우즈",
+   "keyword": "윤호중 유시민 비판",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T04:02:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T04:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
-     "press": "thegolftimes.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
+     "title": "윤호중, 유시민 향해 \"진보적 지성의 몰락 보는 듯\" 직격",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-04T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981191?sid=100"
     },
     {
-     "title": "867일 만에 돌아온 우즈, 복귀전서 5오버파 부진…20명 중 최하위",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/448/0000655287"
+     "title": "윤호중 유시민 비판 ,40년 인연 발언…동물농장 '논란'",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-04T04:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633349"
     },
     {
-     "title": "867일 만에 돌아온 ‘골프 황제’ 우즈, 복귀전 77타 최하위 “하루 종일...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-04T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487048?sid=102"
+     "title": "윤호중, 장관 퇴임 앞두고 유시민 직격…\"진보적 지성의 몰락\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T04:14:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732340"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2034,
-  "matched": 962,
-  "avgLeadMin": 708,
+  "flagged": 2028,
+  "matched": 960,
+  "avgLeadMin": 706,
   "recent": [
+   {
+    "keyword": "일본",
+    "hitKeyword": "일본 도랑 차량 구조",
+    "hitAt": "2026-12-04T14:00:00+09:00",
+    "leadMin": 39
+   },
    {
     "keyword": "KT 대니엘과 재계약",
     "hitKeyword": "힐리어드 KT 재계약",
@@ -264,12 +333,6 @@
     "hitKeyword": "국가철도망 5차 계획",
     "hitAt": "2026-12-04T12:30:00+09:00",
     "leadMin": 145
-   },
-   {
-    "keyword": "국가철도망 반영",
-    "hitKeyword": "국가철도망 5차 계획",
-    "hitAt": "2026-12-04T12:30:00+09:00",
-    "leadMin": 29
    }
   ]
  }
