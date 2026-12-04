@@ -29290,7 +29290,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-14T02:39:59.180Z",
+    "checkedAt": "2026-12-04T00:51:06.240Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -42726,7 +42726,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-12-01T11:08:31.271Z",
+    "checkedAt": "2026-12-04T00:50:44.692Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -82319,7 +82319,12 @@
    "peakConfidence": "작년엔 다른 달",
    "effectiveVolume": 3390,
    "preemptRank": 3,
-   "carried": true
+   "carried": true,
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-12-04T00:51:01.442Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
+   }
   },
   {
    "serpSections": [
@@ -116769,7 +116774,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-12-01T11:08:32.156Z",
+    "checkedAt": "2026-12-04T00:50:45.607Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -126550,5 +126555,5 @@
    ]
   }
  ],
- "revalidatedAt": "2026-12-01T11:08:54.147Z"
+ "revalidatedAt": "2026-12-04T00:51:06.240Z"
 }
