@@ -67,6 +67,11 @@ jobs:
           exit 1
 
       - name: Release gate (lint, tests, coverage, build, IPC, self-test, E2E)
+        # Same E2E allowances as the owner's PC launcher: one retry for load flakes, and a longer
+        # per-test budget because Electron shutdown can outlast 60s after every test passed.
+        env:
+          E2E_RETRIES: '1'
+          E2E_TIMEOUT_MS: '150000'
         run: node scripts/release-gate.js
 
       - name: Clear sensitive settings
