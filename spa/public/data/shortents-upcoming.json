@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T16:46:10.239Z",
+ "builtAt": "2026-12-04T16:56:13.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T15:20:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,12 +43,45 @@
    ]
   },
   {
+   "keyword": "재판 독립 침해 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T15:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T16:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
+    },
+    {
+     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T16:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
+    },
+    {
+     "title": "[사설] 법관 이어 법원장들도 ‘정치적 탄핵’ 반대",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-04T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889391?sid=110"
+    }
+   ]
+  },
+  {
    "keyword": "미국 11월 고용 감소",
    "sources": [
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-04T15:37:00.000Z",
    "exclusive": false,
@@ -107,47 +140,14 @@
    ]
   },
   {
-   "keyword": "재판 독립 침해 탄핵 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T15:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 법관 이어 법원장들도 ‘정치적 탄핵’ 반대",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889391?sid=110"
-    },
-    {
-     "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540141?sid=100"
-    },
-    {
-     "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540140?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "코드쿤스트 앨범 공개",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-04T15:23:00.000Z",
+   "firstArticleAt": "2026-12-04T15:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,7 +174,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
+  "flagged": 2026,
   "matched": 989,
   "avgLeadMin": 688,
   "recent": [
