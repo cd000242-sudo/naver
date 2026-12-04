@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:23:55.073Z",
+  "generatedAt": "2026-12-04T23:09:46.397Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -485,74 +485,6 @@
           "views": 141,
           "answers": 2,
           "askedAt": "2026.09.14"
-        }
-      ]
-    },
-    {
-      "id": "2d76f434f5ab3a2d",
-      "urls": [
-        "https://flameleaf.tistory.com/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EC%88%98%EB%A0%B9-%EC%8B%9C%EC%9E%91-%EB%82%98%EC%9D%B4-2026%EB%85%84-%EC%A1%B0%EA%B8%B0%EC%88%98%EB%A0%B9-vs-%EC%A0%95%EA%B7%9C%EC%88%98%EB%A0%B9-%EC%99%84%EB%B2%BD-%EB%B9%84%EA%B5%90",
-        "https://donpoint.co.kr/pension-early-break-even/"
-      ],
-      "guide": {
-        "direction": "검색자는 조기수령(60세)과 정규수령(65세) 중 어느 쪽이 유리한지, 몇 년 차에 손익이 뒤집히는지 직접 계산이 안 돼서 막힌다. 고수 글은 '완벽 비교'라 했지만 감액률·가산율을 반영한 손익분기 연차를 숫자로 안 보여준다. 출생연도별 개시 나이표와 손익분기 계산 예시, 내 예상액 조회 순서를 같이 주면 그 글로 끝난다.",
-        "searchTargets": [
-          "국민연금 수령나이",
-          "국민연금 수령액 조회",
-          "국민연금 수령조건",
-          "국민연금 수령액 계산"
-        ],
-        "mustInclude": [
-          "출생연도별 정규수령 개시 나이표(확인 필요: 국민연금공단 고시)",
-          "조기수령 감액률 1년당 비율(확인 필요: 국민연금법)",
-          "조기수령 vs 정규수령 누적액 손익분기점 계산 예시",
-          "내 국민연금 예상 수령액 조회 방법(공단 홈페이지·앱 경로)",
-          "2026년 A값 3,193,511원 기준 조기노령연금 소득 판단 기준"
-        ],
-        "mustAvoid": [
-          "조기수령이 무조건 손해라고 단정하기(건강·소득활동 여부에 따라 달라짐)",
-          "기초연금·개인연금과 국민연금 수령나이를 혼동해서 서술",
-          "본인 소득·가입기간 반영 없이 손익분기점을 일반화해 단정"
-        ],
-        "checkBefore": [
-          "출생연도별 정규수령 개시 나이와 조기·연기수령 감액·가산율을 국민연금공단 공식 홈페이지에서 확인",
-          "2026년 A값(3,193,511원) 적용 기준을 국민연금법 및 공단 고시에서 확인"
-        ],
-        "solves": [
-          "몇 살부터 받아야 유리한지 몰라 신청을 미루는 문제 → 조기·정규수령 누적액 교차 연차를 계산 예시로 제시",
-          "내 가입이력 기준 예상 수령액을 어디서 조회하는지 모르는 문제 → 공단 홈페이지·앱 조회 순서 안내",
-          "소득이 있으면 조기수령이 안 되는지 헷갈리는 문제 → 2026년 A값 기준 소득 판단 기준 설명"
-        ],
-        "actionTitles": [
-          "국민연금 수령나이 조기수령 vs 정규수령 계산 비교",
-          "내 국민연금 수령액 조회 방법과 손익분기점 확인",
-          "국민연금 수령조건 조기수령 감액률 계산해보기"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국민연금 수령금액",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495915154&answerNo=3&qb=6rWt66+87Jew6riI7IiY66C5",
-          "views": 188,
-          "answers": 6,
-          "askedAt": "2026.11.11"
-        },
-        {
-          "title": "국민연금 수령 연령에 따른 누적 지급액의 함....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=408&docId=495604325&answerNo=2&qb=6rWt66+87Jew6riI7IiY66C5",
-          "views": 167,
-          "answers": 3,
-          "askedAt": "2026.11.19"
-        },
-        {
-          "title": "김장훈처럼 국민연금 예상 수령액 확인하려....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495897939&answerNo=3&qb=6rWt66+87Jew6riI7IiY66C5",
-          "views": 163,
-          "answers": 3,
-          "askedAt": "2026.11.22"
         }
       ]
     },
@@ -2434,77 +2366,6 @@
       "at": "2026-12-02T16:02:50.662Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "64f08938b3ccaed0",
-      "urls": [
-        "https://flameleaf.tistory.com/entry/%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4-%EC%BA%90%EC%8B%9C%EB%B0%B1-2026-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95%EB%B6%80%ED%84%B0-%EC%A0%88%EC%95%BD-%ED%8C%81%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
-        "https://digital-33.tistory.com/entry/%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4-%EC%A0%88%EC%95%BD-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%A1%B0%ED%9A%8C%EA%B0%80-%EC%95%88-%EB%90%A0-%EB%95%8C%EF%BD%9C%EA%B3%A0%EA%B0%9D%EB%B2%88%ED%98%B8%C2%B7%EA%B2%80%EC%B9%A8%EA%B8%B0%EA%B0%84%C2%B7%EC%9D%B4%EC%82%AC-%ED%99%95%EC%9D%B8%EB%B2%95",
-        "https://refininfo.com/boiler-away-mode-gas-bill-steps/",
-        "https://digital-33.tistory.com/entry/%EC%9D%B4%EC%82%AC-%ED%9B%84-%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4-%EC%A0%88%EC%95%BD-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EB%B0%9B%EC%9C%BC%EB%A0%A4%EB%A9%B4-%EA%B3%A0%EA%B0%9D%EC%8B%9D%EB%B3%84%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD%EA%B3%BC-%EC%A7%80%EA%B8%89-%EC%A1%B0%EA%B1%B4",
-        "https://digital-33.tistory.com/entry/20262027-%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4-%EC%A0%88%EC%95%BD-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%8B%A0%EC%B2%AD-%EC%A4%80%EB%B9%84%EF%BD%9C%EA%B3%A0%EA%B0%9D%EB%B2%88%ED%98%B8-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EC%A1%B4-%ED%9A%8C%EC%9B%90-%EC%9E%90%EB%8F%99-%EC%B0%B8%EC%97%AC-%EB%82%9C%EB%B0%A9%EB%B9%84-%EC%A0%88%EC%95%BD-%EA%B3%84%EC%82%B0"
-      ],
-      "guide": {
-        "direction": "지식인에서는 '계좌인증이 안 돼요', '이사했는데 자동승계 되나요', '효과가 있긴 한가요'처럼 신청 과정의 구체적 막힘과 실효성 의심이 핵심이다. 고수 글들이 조회·고객번호·이사 승계·보일러 외출모드까지 다뤘지만 계좌인증 오류의 원인별 해결과 아파트(공동주택) 신청 특이사항은 비어 있다. 오류 원인별 체크리스트와 '절감률→캐시백 금액' 구조를 표로 보여주면 독자가 바로 신청까지 끝낸다.",
-        "searchTargets": [
-          "도시가스 캐시백 신청 기간",
-          "도시가스 캐시백 입금",
-          "도시가스 캐시백 아파트",
-          "도시가스 캐시백 뜻"
-        ],
-        "mustInclude": [
-          "신청 기간(시작~마감일) (확인 필요: 한국가스공사·지자체 공지)",
-          "계좌인증 실패 원인별 체크(계좌번호 오탈자, 심야시간대 오류 등)",
-          "이사 시 고객식별번호·공급사 다를 때 재등록 절차",
-          "기존 가입자 자동 참여 여부와 아파트 거주자 신청 시 특이사항",
-          "지급 구조: 전년 대비 절감량에 비례, 큰 금액은 아니라는 현실적 설명"
-        ],
-        "mustAvoid": [
-          "캐시백 금액을 과장해 기대치를 부풀리는 서술",
-          "공급사·지자체마다 다른 고객번호 체계를 전국 동일 절차처럼 단정",
-          "작년 캐시백 조건을 올해도 동일하다고 확정적으로 쓰기"
-        ],
-        "checkBefore": [
-          "2026~2027 신청기간·대상 지역은 한국가스공사 또는 지자체 공식 공지 확인",
-          "계좌인증 오류 해결법은 운영 공식 안내·고객센터 확인"
-        ],
-        "solves": [
-          "계좌인증이 계속 안 돼서 신청을 못 함 → 오류 원인별(오탈자, 시간대) 체크리스트 제공",
-          "이사했는데 캐시백이 자동으로 이어지는지 몰라 불안함 → 고객번호·공급사 재확인 절차 정리",
-          "캐시백이 정말 효과 있는지 의심됨 → 절감률 대비 지급 구조와 현실적 금액대 설명"
-        ],
-        "actionTitles": [
-          "도시가스 캐시백 신청 기간, 놓치기 전에 확인하는 법",
-          "도시가스 캐시백 입금 안 될 때 계좌인증 해결하는 법",
-          "도시가스 캐시백 아파트 거주자도 가입 전 꼭 볼 것"
-        ]
-      },
-      "at": "2026-12-02T16:02:50.662Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "도시가스캐시백",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40701&docId=479358192&answerNo=7&qb=64+E7Iuc6rCA7Iqk7LqQ7Iuc67Cx",
-          "views": 2670,
-          "answers": 40,
-          "askedAt": "2024.12.23"
-        },
-        {
-          "title": "도시가스 캐시백 계좌인증",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=410&docId=461716978&answerNo=1&qb=64+E7Iuc6rCA7Iqk7LqQ7Iuc67Cx",
-          "views": 1296,
-          "answers": 16,
-          "askedAt": "2024.01.07"
-        },
-        {
-          "title": "도시가스 캐시백",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40701&docId=480357809&answerNo=23&qb=64+E7Iuc6rCA7Iqk7LqQ7Iuc67Cx",
-          "views": 978,
-          "answers": 30,
-          "askedAt": "2025.12.30"
-        }
-      ]
     },
     {
       "id": "0ff6d21d08914698",
