@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T23:18:28.371Z",
+ "builtAt": "2026-12-04T23:28:31.480Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "반도체 산업",
+   "keyword": "엔비디아 나스닥 하락 2.4%",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-04T21:50:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T22:03:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 필라델피아 반도체지수 6.4% 급락…엔비디아·AMD 동반 약세",
-     "press": "slist.kr",
+     "title": "[뉴욕증시] AI 수익성 우려에 기술주 급락…나스닥 2.4% 하락",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-04T23:22:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68976"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 악재로 하락…나스닥 2.4%↓[투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732874?sid=101"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
+     "press": "munhwa.com",
      "publishedAt": "2026-12-04T23:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787344"
-    },
-    {
-     "title": "[주간브리핑] '투자의 귀재' 워렌 버핏 별세…젠슨 황, AI 반도체 中 우...",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-04T23:10:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219399"
-    },
-    {
-     "title": "엔비디아 7.8% 급락… AI 성장 의구심에 반도체주 털썩",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T23:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205075516583"
+     "link": "https://n.news.naver.com/mnews/article/021/0002837820?sid=101"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T21:54:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,14 +76,46 @@
    ]
   },
   {
+   "keyword": "신의 구슬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T22:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신의구슬, 노혜주 몽골 여전사 변신",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T23:20:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050050"
+    },
+    {
+     "title": "JTBC, 사극으로 ‘문무’랑 붙는다! ‘신의 구슬’ 안보현 “피·땀·눈...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004180645"
+    },
+    {
+     "title": "JTBC 새 토일드라마 '신의 구슬' 5일 첫 방송",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T23:07:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090185"
+    }
+   ]
+  },
+  {
    "keyword": "중국 해커 CIA FBI 해킹",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T21:52:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-04T22:00:00.000Z",
    "exclusive": false,
@@ -145,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T22:08:00.000Z",
    "exclusive": false,
@@ -177,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-04T22:02:00.000Z",
    "exclusive": false,
@@ -202,44 +234,12 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454860"
     }
    ]
-  },
-  {
-   "keyword": "하정우 차정원 결혼식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T22:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하정우 결혼식, 축가 성시경·잔나비",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T22:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050036"
-    },
-    {
-     "title": "하정우♥차정원, 결혼식…콘서트급 라인업 '성시경·잔나비' 축가",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451092"
-    },
-    {
-     "title": "하정우·차정원, 결혼식 축가 라인업도 호화…성시경·잔나비",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T22:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365075"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 997,
+  "flagged": 2025,
+  "matched": 996,
   "avgLeadMin": 694,
   "recent": [
    {
