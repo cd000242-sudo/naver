@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T01:35:35.272Z",
+ "builtAt": "2026-12-04T01:45:39.197Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,23 +11,146 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "코스피 7거래일 연속 상승",
+   "keyword": "대법원 조희대 대법원장",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 56,
-   "recent20": 7,
-   "press": 49,
-   "firstArticleAt": "2026-12-04T00:06:00.000Z",
+   "articles90": 63,
+   "recent20": 14,
+   "press": 38,
+   "firstArticleAt": "2026-12-04T00:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[증시 프리즘] 코스피 2.7% 급등해 5,660선…외국인 반도체 집중 매수",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-04T01:32:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9207"
+     "title": "정점식, 李대통령 향해 \"대법원장 탄핵 문제 논의할 여야 회동 촉구\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558412?sid=100"
     },
+    {
+     "title": "정점식 “조희대 탄핵 기각 시 與 전원 사퇴·해산 약속하라”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013451?sid=100"
+    },
+    {
+     "title": "정점식, 李대통령에 '조희대 탄핵' 여야 지도부 회동 촉구",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-04T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493265?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "당정 청년고용 확대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 42,
+   "recent20": 12,
+   "press": 36,
+   "firstArticleAt": "2026-12-04T00:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 이형일 부총리, 청년고용 확대정책 당정협의회 발언",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T01:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454659"
+    },
+    {
+     "title": "[포토] 당정협의회 발언하는 이형일 부총리",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T01:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454657"
+    },
+    {
+     "title": "민주, 청년고용 확대 정책 당정협의회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T01:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772227"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 50,
+   "recent20": 9,
+   "press": 33,
+   "firstArticleAt": "2026-12-04T00:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[크립토 레이더]AI發 암호체계 위협에 급락한 비트코인…흔들리는 신뢰",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852043?sid=101"
+    },
+    {
+     "title": "사토시 시대 비트코인 800개 깨어났다…양자컴퓨터 공포 속 17년 만에 이...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-04T01:42:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720590"
+    },
+    {
+     "title": "일론 머스크, 주총서 \"비트코인 장기 전망 좋다\"…급락장에도 확신한 이...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-04T01:42:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720582"
+    }
+   ]
+  },
+  {
+   "keyword": "서울버스 통상임금 승소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 5,
+   "press": 33,
+   "firstArticleAt": "2026-12-04T00:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[3보] 서울버스 통상임금 기준 209시간 인정…2024년까지 소급",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480571?sid=102"
+    },
+    {
+     "title": "서울버스 통상임금 소송 근로자 일부 승소",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-04T01:38:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=245087"
+    },
+    {
+     "title": "[속보] 서울 버스 통상임금 첫 판결…“월 209시간 기준”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-04T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835379?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 5600선 회복",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 1,
+   "press": 26,
+   "firstArticleAt": "2026-12-04T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "일주일 새 17% 급등하자 \"본전 찾나\" 개미들 화색…추락하던 코스피의 ...",
      "press": "wowtv.co.kr",
@@ -35,124 +158,101 @@
      "link": "https://n.news.naver.com/mnews/article/215/0001274995?sid=101"
     },
     {
-     "title": "엔비디아 주춤한 사이 메모리 질주…코스피 5650선",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-04T01:30:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200689"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원 조희대 대법원장",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 58,
-   "recent20": 7,
-   "press": 35,
-   "firstArticleAt": "2026-12-04T00:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연수원 17기 71명 \"조희대 위헌·위법 없어…탄핵 추진 중단하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326910?sid=102"
+     "title": "무려 7일째 달리는 코스피, 장중 5600선 회복…‘140만닉스’도 돌아왔...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732523?sid=101"
     },
     {
-     "title": "與전용기 “조희대 탄핵 기각시키면 헌법재판소 문 닫아야”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-04T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013449?sid=100"
-    },
-    {
-     "title": "\"법치주의 위협\"…해외 법조계, 한국 '조희대 탄핵' 추진에 경고",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361936?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "서울버스 통상임금 일부 승소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 38,
-   "recent20": 8,
-   "press": 32,
-   "firstArticleAt": "2026-12-04T00:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]서울 버스 통상임금 첫 판결…법원 “월 209시간 기준” 기사들 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835379?sid=102"
-    },
-    {
-     "title": "서울 버스기사 손 들어준 법원…1인당 2776만원 추가 지급 판결",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-04T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369614?sid=102"
-    },
-    {
-     "title": "서울버스 기사들 통상임금 소송 일부 승소…‘월 209시간’ 인정",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012306880?sid=102"
+     "title": "코스피, 외인 매수에 2% 상승...5600선 회복",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-04T01:10:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730683"
     }
    ]
   },
   {
    "keyword": "김규하 합참의장 후보자",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 56,
-   "recent20": 10,
-   "press": 19,
-   "firstArticleAt": "2026-12-04T00:12:00.000Z",
+   "articles90": 58,
+   "recent20": 9,
+   "press": 20,
+   "firstArticleAt": "2026-12-04T00:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김규하 “안보환경 많이 변해…한미연합연습 방식 변화 필요”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773296?sid=100"
+     "title": "김규하 합참의장 후보자 “북중러 안보협력 강화, 심각하게 보고 있다”",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523948?sid=100"
     },
     {
-     "title": "[헤럴드pic] 소감 밝히는 김규하 합동참모의장 후보자",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732543?sid=100"
+     "title": "김규하 합참의장 후보자 “북중러 안보협력 강화 심각”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T01:40:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040048"
     },
     {
-     "title": "[헤럴드pic] 답변하는 김규하 합참의장 후보자",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732541?sid=100"
+     "title": "김규하 \"전작권 전환 조건에 많은 관점 있어…합리적 합의 도출시 큰 제...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363531?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 국빈 방중",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-04T00:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은도 못 참은 꽈배기? 리설주에게 쇼핑백 건네며 '싱글벙글",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T01:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852038?sid=100"
+    },
+    {
+     "title": "김정은 방중…“북중 군사 동맹 재확인·경제적 의존성 보여줘”",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363534?sid=104"
+    },
+    {
+     "title": "[시진핑과 김정은, 두 당의 불안(1부)] 시진핑이 김정은에게 \"두 당 장기...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-04T01:18:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94536"
     }
    ]
   },
   {
    "keyword": "젠슨 황 엔비디아 논란",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T00:06:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-04T00:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공화당 이어 젠슨황도 외면한 'SI'…체면 구긴 트럼프",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480556?sid=104"
+    },
     {
      "title": "젠슨 황, 美 의회서 中 반도체 밀수 인정… 불륜·안보 논란 집중 추궁",
      "press": "mediawatch.kr",
@@ -164,76 +264,38 @@
      "press": "ekoreanews.co.kr",
      "publishedAt": "2026-12-04T01:22:00.000Z",
      "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89572"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 불륜 의혹 부인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T00:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 美 의회서 中 반도체 밀수 인정… 불륜·안보 논란 집중 추궁",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-04T01:32:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262004"
     },
     {
      "title": "젠슨 황, '법 위반·위증' 사법 리스크 증폭··· \"中 밀반입\" 증언",
      "press": "greenpostkorea.co.kr",
      "publishedAt": "2026-12-04T01:22:00.000Z",
      "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308257"
-    }
-   ]
-  },
-  {
-   "keyword": "재경부 내년 예산",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "재경부, 내년도 예산 39조 확정… '전략투자·공급망 안정' 방점",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-04T01:30:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323022&inflow=N"
     },
     {
-     "title": "20조원대 한국판 '전략형 국부펀드' 나온다...재경부, 내년 5천억 출자",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-04T01:30:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207253"
-    },
-    {
-     "title": "내년 재경부 예산 39조원 확정…‘한국형 국부펀드’에 5000억",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-04T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163081?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T00:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[시진핑과 김정은, 두 당의 불안(1부)] 시진핑이 김정은에게 \"두 당 장기...",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-04T01:18:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94536"
-    },
-    {
-     "title": "김정은, 중국 국빈 방문 마치고 귀국… “中 인민 발전 성과 직접 체감...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-04T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209395?sid=100"
-    },
-    {
-     "title": "김정은이 ‘빨간 쇼핑백’ 건네자 활짝 웃은 리설주…손에 들린 中 선물...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-04T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689372?sid=104"
+     "title": "‘불륜은 인정, 사랑은 아냐’…174조 부자 젠슨 황의 ‘기묘한 해명’",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T01:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285484"
     }
    ]
   },
@@ -243,10 +305,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T00:06:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-04T00:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -271,195 +333,34 @@
    ]
   },
   {
-   "keyword": "남경읍 남경주 선처 탄원서",
+   "keyword": "엔화 환율",
    "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T00:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"떳떳하냐, 콩가루 집안\"…남경주 '탄원서 리스트' 일파만파→형 남경읍...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-04T01:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410592"
-    },
-    {
-     "title": "남경주 친형 남경읍도 ‘선처 탄원서’ 논란…유준상‧송승환은 사과",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162845?sid=103"
-    },
-    {
-     "title": "남경읍, 남경주 선처 탄원 역풍…SNS 비난 계속",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-04T01:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110213694014"
-    }
-   ]
-  },
-  {
-   "keyword": "청년고용 확대 정책 관련 발언들",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T00:14:00.000Z",
-   "exclusive": true,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T01:04:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정, 청년고용 지원 확대…2030년까지 민간 연계 인턴 10만개 추진",
-     "press": "daily.hankooki.com",
+     "title": "엔화 급반등하면 비트코인도 무너진다?…일본발 매도 충격 경고",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-04T01:40:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720572"
+    },
+    {
+     "title": "원·엔 환율 820원 붕괴 직전…‘슈퍼 엔저’ 직격탄 맞은 소부장",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-04T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101"
+    },
+    {
+     "title": "[오늘의 환율] 12월 4일 원·달러 환율 1315.50원…주요국 통화 대비 원...",
+     "press": "job-post.co.kr",
      "publishedAt": "2026-12-04T01:22:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432201"
-    },
-    {
-     "title": "'청년고용' 당정 \"민간연계 인턴 10만개…정년연장안 공식입장 아냐\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450756?sid=100"
-    },
-    {
-     "title": "당정 \"65세 정년연장법, 공식 입장 아냐\"...'청년고용' 대책 고심",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395465?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 멘사 회원",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T00:33:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] 한준호, 2002년부터 ‘멘사 회원’ 언급…해명자료엔 ‘2009년 가...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773290?sid=100"
-    },
-    {
-     "title": "한준호 'IQ 163 천재'인 줄 알았는데…19년 전 방송 재조명",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361924?sid=100"
-    },
-    {
-     "title": "“한준호(행안장관 후보자)는 거짓말 사기꾼... 진실한 게 한 개도 없다...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-04T01:02:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180335"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 안보현·수현, 전쟁 속 로맨스… 이성민과 호송대 결성",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T01:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454643"
-    },
-    {
-     "title": "노혜주, '신의 구슬'서 몽골군 여전사 변신… 영화 '국제시장2'도 출연",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T01:20:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454640"
-    },
-    {
-     "title": "심우성, JTBC '신의 구슬' 강치 역 합류",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T01:08:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293009"
-    }
-   ]
-  },
-  {
-   "keyword": "미군",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T00:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미군 필요없다\"…'멕시칸 델타포스' 박쥐부대, 마약왕 소탕 맹활약",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326864?sid=104"
-    },
-    {
-     "title": "발언하는 브런슨 주한미군사령관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480463?sid=100"
-    },
-    {
-     "title": "미국 언론 \"엔비디아 칩으로 훈련한 중국 위성, 이란 미군기지 공격에 ...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408040?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "100 일 의 거짓말",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T00:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009326844"
-    },
-    {
-     "title": "진짜 누구지…안영미, 파격 분장까지 \"'100일의 거짓말'에서 헤어나오지...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086803"
-    },
-    {
-     "title": "'100일의 거짓말' 후유증, 김우빈·안보현·송혜교가 달랜다⋯新 드라마...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-04T00:48:00.000Z",
-     "link": "http://www.joynews24.com/view/2033834"
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242970"
     }
    ]
   },
@@ -496,77 +397,44 @@
    ]
   },
   {
-   "keyword": "서울 지하철 5호선",
+   "keyword": "100 일 의 거짓말",
    "sources": [
     "google"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-04T00:15:00.000Z",
+   "firstArticleAt": "2026-12-04T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이기형 김포시장, 국토장관에게 5호선 연장·광역교통망 확충 촉구",
+     "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
      "press": "news1.kr",
-     "publishedAt": "2026-12-04T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009326792?sid=102"
+     "publishedAt": "2026-12-04T01:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009326844"
     },
     {
-     "title": "황희, 계단 앞에서 또 한숨\"… 서울지하철 출입구 10곳 중 6곳 '에스컬레...",
-     "press": "dailyt.co.kr",
-     "publishedAt": "2026-12-04T00:44:00.000Z",
-     "link": "https://www.dailyt.co.kr/newsView/dlt202612040001"
+     "title": "진짜 누구지…안영미, 파격 분장까지 \"'100일의 거짓말'에서 헤어나오지...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T00:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002086803"
     },
     {
-     "title": "서울지하철 출입구 64% 에스컬레이터 없어… 1·6·4호선 순",
-     "press": "safetynews.co.kr",
-     "publishedAt": "2026-12-04T00:42:00.000Z",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251960"
-    }
-   ]
-  },
-  {
-   "keyword": "엔화 환율",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T01:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원·엔 환율 820원 붕괴 직전…‘슈퍼 엔저’ 직격탄 맞은 소부장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-04T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689381?sid=101"
-    },
-    {
-     "title": "[오늘의 환율] 12월 4일 원·달러 환율 1315.50원…주요국 통화 대비 원...",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-04T01:22:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242970"
-    },
-    {
-     "title": "엔화 820원에 환전하려 했는데 “700원대까지 떨어진다고?”…증권가 전...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-04T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689379?sid=102"
+     "title": "'100일의 거짓말' 후유증, 김우빈·안보현·송혜교가 달랜다⋯新 드라마...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-04T00:48:00.000Z",
+     "link": "http://www.joynews24.com/view/2033834"
     }
    ]
   },
   {
    "keyword": "MLS, 2027년 추춘제 전환",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T00:17:00.000Z",
    "exclusive": false,
@@ -591,13 +459,77 @@
      "link": "http://www.stoo.com/article.php?aid=110212571629"
     }
    ]
+  },
+  {
+   "keyword": "서울 지하철 5호선",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T00:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기형 김포시장, 국토장관에게 5호선 연장·광역교통망 확충 촉구",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326792?sid=102"
+    },
+    {
+     "title": "황희, 계단 앞에서 또 한숨\"… 서울지하철 출입구 10곳 중 6곳 '에스컬레...",
+     "press": "dailyt.co.kr",
+     "publishedAt": "2026-12-04T00:44:00.000Z",
+     "link": "https://www.dailyt.co.kr/newsView/dlt202612040001"
+    },
+    {
+     "title": "서울지하철 출입구 64% 에스컬레이터 없어… 1·6·4호선 순",
+     "press": "safetynews.co.kr",
+     "publishedAt": "2026-12-04T00:42:00.000Z",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=251960"
+    }
+   ]
+  },
+  {
+   "keyword": "미군",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T01:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"미군 필요없다\"…'멕시칸 델타포스' 박쥐부대, 마약왕 소탕 맹활약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009326864?sid=104"
+    },
+    {
+     "title": "발언하는 브런슨 주한미군사령관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016480463?sid=100"
+    },
+    {
+     "title": "미국 언론 \"엔비디아 칩으로 훈련한 중국 위성, 이란 미군기지 공격에 ...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408040?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2019,
-  "matched": 955,
-  "avgLeadMin": 732,
+  "flagged": 2023,
+  "matched": 954,
+  "avgLeadMin": 733,
   "recent": [
    {
     "keyword": "차기 신한은행장에 김정남",
