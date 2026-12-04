@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T22:48:17.987Z",
+ "builtAt": "2026-12-04T22:58:21.404Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 27,
+   "articles90": 30,
+   "recent20": 4,
+   "press": 28,
    "firstArticleAt": "2026-12-04T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "엔비디아·오픈AI 악재 직격탄 맞은 뉴욕증시 나스닥 2.37% 급락",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-04T22:54:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42056"
+    },
+    {
+     "title": "\"엔비디아, 분기보고서 마감시한 넘길 듯\"…주가 7%대 급락",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-04T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275092?sid=105"
+    },
+    {
      "title": "엔비디아 7%대 급락·비트코인 5만달러 붕괴…AI 악재에 위험자산 흔들...",
      "press": "megaeconomy.co.kr",
      "publishedAt": "2026-12-04T22:42:00.000Z",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566293887918"
-    },
-    {
-     "title": "[지난밤 뉴욕에선] 나스닥 2.37% 하락…엔비디아·오라클 급락",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-04T22:40:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317008"
-    },
-    {
-     "title": "엔비디아, 분기보고서 기한 내 제출 못해…\"내부통제에 중대한 취약점\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420612?sid=101"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 3,
+   "articles90": 21,
+   "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-04T21:25:00.000Z",
+   "firstArticleAt": "2026-12-04T21:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T21:21:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘날씨] 서울 낮부터 시간당 20mm 강한 비…주말 곳곳 120mm 이상",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T22:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294123"
+    },
     {
      "title": "[오늘 날씨] 대구·경북 천둥·번개 동반 강한 비…최대 100㎜",
      "press": "kbsm.net",
@@ -97,12 +103,6 @@
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-04T22:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087550?sid=103"
-    },
-    {
-     "title": "[날씨] 주말 전국 많은 비...오후부터 시간당 20mm 안팎",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442441?sid=103"
     }
    ]
   },
@@ -113,7 +113,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-04T22:02:00.000Z",
    "exclusive": false,
@@ -140,12 +140,44 @@
    ]
   },
   {
+   "keyword": "미국 11월 고용 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T21:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국증시 급락, AI 수익성 위기 부각",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T22:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294124"
+    },
+    {
+     "title": "美 11월 고용, 예상 외 6000명 감소...0.25%p 금리인상 전망 유효",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-04T22:46:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147970"
+    },
+    {
+     "title": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T22:38:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448165"
+    }
+   ]
+  },
+  {
    "keyword": "드라마",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T21:30:00.000Z",
    "exclusive": false,
@@ -172,34 +204,34 @@
    ]
   },
   {
-   "keyword": "미국 11월 고용 감소",
+   "keyword": "하정우 차정원 결혼식",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-04T21:36:00.000Z",
+   "firstArticleAt": "2026-12-04T22:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 11월 고용, 예상 외 6000명 감소...0.25%p 금리인상 전망 유효",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-04T22:46:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147970"
+     "title": "하정우 결혼식, 축가 성시경·잔나비",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T22:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050036"
     },
     {
-     "title": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T22:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448165"
+     "title": "하정우♥차정원, 결혼식…콘서트급 라인업 '성시경·잔나비' 축가",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005451092"
     },
     {
-     "title": "[뉴욕유가] 고용 부진+파키스탄 중재 압박에 장중 WTI 81달러대 터치",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T22:08:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448163"
+     "title": "하정우·차정원, 결혼식 축가 라인업도 호화…성시경·잔나비",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T22:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365075"
     }
    ]
   },
@@ -232,38 +264,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-04T21:46:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003492085"
-    }
-   ]
-  },
-  {
-   "keyword": "전국법원장회의 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T21:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540163?sid=102"
-    },
-    {
-     "title": "[천지일보 이슈종합] 조희대 대법원장 탄핵·전국 법원장 반발·한국 성...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454860"
-    },
-    {
-     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T21:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307416?sid=102"
     }
    ]
   },
@@ -302,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2031,
-  "matched": 1002,
-  "avgLeadMin": 691,
+  "flagged": 2030,
+  "matched": 1001,
+  "avgLeadMin": 692,
   "recent": [
    {
     "keyword": "나스닥 지수",
