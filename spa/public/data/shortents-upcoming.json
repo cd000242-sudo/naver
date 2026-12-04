@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T10:33:56.895Z",
+ "builtAt": "2026-12-04T10:44:00.824Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "재판 독립 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 79,
-   "recent20": 12,
-   "press": 55,
+   "articles90": 83,
+   "recent20": 10,
+   "press": 59,
    "firstArticleAt": "2026-12-04T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵에 법원장 전원 반발…사법 독립 내세우고 내부 성찰은 침묵",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-04T10:30:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102666"
+     "title": "법원장 46명까지 조희대 탄핵 반대…민주당은 폭주 멈춰야 [사설]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773639?sid=110"
     },
     {
-     "title": "전국 법원장 46명 전원 집결…“조희대 대법원장 탄핵 반대”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180583?sid=102"
+     "title": "전국법원장회의 “사법 독립 위협…부당한 탄핵 반대”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-04T10:36:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261204022319149"
     },
     {
-     "title": "전국법원장회의 \"부당한 탄핵 등 정치적 시도 단호히 반대\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368507"
+     "title": "조희대 탄핵 추진에 전국 법원장 공동 입장…재판 독립 침해에 반대",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T10:36:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849912"
     }
    ]
   },
@@ -48,62 +47,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 75,
-   "recent20": 12,
-   "press": 51,
-   "firstArticleAt": "2026-12-04T09:07:00.000Z",
+   "articles90": 78,
+   "recent20": 11,
+   "press": 53,
+   "firstArticleAt": "2026-12-04T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵에 법원장 전원 반발…사법 독립 내세우고 내부 성찰은 침묵",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-04T10:30:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102666"
+     "title": "법원장 46명까지 조희대 탄핵 반대…민주당은 폭주 멈춰야 [사설]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773639?sid=110"
     },
     {
-     "title": "전국 법원장 46명 전원 집결…“조희대 대법원장 탄핵 반대”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180583?sid=102"
+     "title": "與 '조희대 탄핵' 고삐…野 \"3자 회담하자\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T10:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933124?sid=100"
     },
     {
-     "title": "전국법원장회의 \"부당한 탄핵 등 정치적 시도 단호히 반대\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368507"
+     "title": "조희대 탄핵 추진에 전국 법원장 공동 입장…재판 독립 침해에 반대",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T10:36:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849912"
     }
    ]
   },
   {
-   "keyword": "이 대통령 내란 특수본 방문",
+   "keyword": "OECD 한국 성장률 전망",
    "sources": [
     "daum"
    ],
-   "articles90": 40,
+   "articles90": 48,
    "recent20": 5,
-   "press": 36,
-   "firstArticleAt": "2026-12-04T09:21:00.000Z",
+   "press": 42,
+   "firstArticleAt": "2026-12-04T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"다시는 내란 꿈꿀 수 없게 수사하라\"…'내란 특수본' 방문",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T10:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001143"
+     "title": "OECD, 한국 내년 성장률 3.1%로 올려…9월 전망보다 0.5%p 상향",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T10:40:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849914"
     },
     {
-     "title": "특수본 방문한 李 \"누구도 다시 내란 꿈꿀 수 없도록\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204192514454"
+     "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 전망",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408176?sid=104"
     },
     {
-     "title": "이 대통령, 내란사건 중·경 합동 특별수사본부 방문...\"엄중한 수사\" 당...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-04T10:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142592"
+     "title": "OECD, 韓 성장률 전망 올해 3.8%·내년 3.1%로 상향 … \"재정지원 줄여야...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-04T10:36:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450317.html"
     }
    ]
   },
@@ -112,43 +111,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
+   "articles90": 40,
    "recent20": 5,
-   "press": 35,
+   "press": 37,
    "firstArticleAt": "2026-12-04T09:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "내란특수본 방문한 이 대통령 “다신 감히 내란 꿈 못 꾸게 수사”",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-04T10:34:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327480/?sc=Naver"
+    },
+    {
+     "title": "내란 특수본 찾은 李대통령 “누구도 내란 꿈꿀 수 없도록 철저히 수사...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T10:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570252?sid=100"
+    },
+    {
      "title": "李대통령 \"다시는 내란 꿈꿀 수 없게 수사하라\"…'내란 특수본' 방문",
      "press": "newspim.com",
      "publishedAt": "2026-12-04T10:29:00.000Z",
      "link": "https://www.newspim.com/news/view/20261204001143"
-    },
-    {
-     "title": "특수본 방문한 李 \"누구도 다시 내란 꿈꿀 수 없도록\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T10:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204192514454"
-    },
-    {
-     "title": "이 대통령, 내란사건 중·경 합동 특별수사본부 방문...\"엄중한 수사\" 당...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-04T10:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142592"
     }
    ]
   },
   {
    "keyword": "산업은행 해킹 정황 조사",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-04T09:06:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-04T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -159,7 +157,7 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569024"
     },
     {
-     "title": "산은, 퇴직연금-뱅킹 시스템 해킹 의심… NH투자증권도 추가 유출 확인",
+     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
      "press": "donga.com",
      "publishedAt": "2026-12-04T10:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767536?sid=101"
@@ -173,34 +171,66 @@
    ]
   },
   {
-   "keyword": "한준호 착오",
+   "keyword": "퇴직연금 유출 가능성",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T09:29:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T09:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연세대 편입 시기 1년 앞당겨 기재…한준호 해명은?",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-04T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369687?sid=100"
+     "title": "산업은행, 퇴직연금 고객정보 유출 가능성…당국 5일 현장점검",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-04T10:28:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569024"
     },
     {
-     "title": "“IQ가 154? 163? 여의도 전청조”…한준호 학력·이력·IQ 논란, 韓 측 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-04T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062840?sid=100"
+     "title": "산업은행 고객정보 유출 정황..금융당국 현장점검 예정",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-04T10:24:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734004"
     },
     {
-     "title": "학력·경력 의혹 확산…한준호 \"일부 착오\" 해명",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933119?sid=161"
+     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T10:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767536?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "남경주 탄원 철회서 제출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T09:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남경주, 제자 성폭행 실형에도 구속 피했는데…공소청 불복에 항소심 간...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-04T10:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130677"
+    },
+    {
+     "title": "공소청, ‘제자 성폭행’ 남경주 1심 징역 1년6개월에 항소",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837785?sid=102"
+    },
+    {
+     "title": "‘제자 성폭행’ 남경주 1심 징역 1년 6개월에 공소청 항소",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-04T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135190?sid=102"
     }
    ]
   },
@@ -209,13 +239,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-04T09:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “태권도, 남북 공동 문화유산으로 등재 노력”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-04T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135193?sid=100"
+    },
     {
      "title": "李 \"태권도, 남북 공동 문화유산 등재 방법 찾을 것\"",
      "press": "inews24.com",
@@ -227,25 +263,50 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-04T09:24:00.000Z",
      "link": "https://www.viva100.com/article/20261204500894"
+    }
+   ]
+  },
+  {
+   "keyword": "최준용, 일본 나가사키 입단",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T09:33:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이현중 빈자리 최준용이 채운다…디펜딩 챔피언 나가사키 입단, 2027년 1...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-04T10:34:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/382/0001308536"
     },
     {
-     "title": "이 대통령 \"태권도, 남북 공동 문화유산 등재 방법 찾을 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T09:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442295?sid=100"
+     "title": "‘해외 도전’ 최준용, 미국 대신 일본 B리그 나가사키 입단",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T10:14:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/056/0012307151"
+    },
+    {
+     "title": "[공식발표] '해외 도전' 최준용, 미국 대신 일본행 확정...'이현중 친정...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/109/0005649321"
     }
    ]
   },
   {
    "keyword": "김건희 징역 2년 구형",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T09:14:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T09:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -270,76 +331,43 @@
    ]
   },
   {
-   "keyword": "최준용, 일본 나가사키 입단",
+   "keyword": "어벤져스 예매 32만 돌파",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-04T09:33:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘해외 도전’ 최준용, 미국 대신 일본 B리그 나가사키 입단",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T10:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/056/0012307151"
-    },
-    {
-     "title": "[공식발표] '해외 도전' 최준용, 미국 대신 일본행 확정...'이현중 친정...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T09:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/109/0005649321"
-    },
-    {
-     "title": "최준용, 日 나가사키 벨카 입단…이현중 뛰었던 팀에서 새 도전",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-04T09:33:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003545290"
-    }
-   ]
-  },
-  {
-   "keyword": "주사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T09:06:00.000Z",
+   "firstArticleAt": "2026-12-04T09:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "환자들 주사액에 몰래 락스·세제…경찰, 방사선사 구속영장 신청",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-04T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981254?sid=102"
+     "title": "돌아온 스티브 로저스·강렬한 로다주…'어벤져스: 둠스데이', 압도적 2...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087093"
     },
     {
-     "title": "주사액에 락스·주방세제 섞은 방사선사…'특수상해' 구속영장 신청",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T10:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362200?sid=102"
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481686?sid=103"
     },
     {
-     "title": "박나래 '주사이모', 또 전현무 저격…사진 박제하더니→\"언론 카르텔\" [...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-04T09:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495955"
+     "title": "'어벤져스: 둠스데이' 예매 오픈 24시간만 32만 돌파…역대급 흥행 예고",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-04T09:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330173"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 979,
-  "avgLeadMin": 689,
+  "flagged": 2028,
+  "matched": 977,
+  "avgLeadMin": 688,
   "recent": [
    {
     "keyword": "유수호 별세",
