@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T08:02:54.781Z",
+ "builtAt": "2026-12-04T08:12:59.445Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "코스닥 코스피 매도 사이드카",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 94,
-   "recent20": 16,
-   "press": 88,
-   "firstArticleAt": "2026-12-04T06:54:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "7거래일 상승 문턱서 급락한 코스피…AI 수익성 우려 재점화",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-04T08:02:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120416234314757"
-    },
-    {
-     "title": "이제 제대로 반등하나 했더니...오픈AI발 악재에 코스피 5% 급락하며 휘...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-04T08:00:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207277"
-    },
-    {
-     "title": "AI 투심 위축에 찾아온 '검은 금요일'… 양대 시장에 매도 사이드카",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T08:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454769"
-    }
-   ]
-  },
   {
    "keyword": "평양 무인기 윤석열 징역 23년",
    "sources": [
     "nate"
    ],
-   "articles90": 90,
-   "recent20": 12,
-   "press": 75,
-   "firstArticleAt": "2026-12-04T06:52:00.000Z",
+   "articles90": 93,
+   "recent20": 15,
+   "press": 77,
+   "firstArticleAt": "2026-12-04T06:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘평양 무인기’ 윤석열 2심서 징역 23년…“계엄 위해 北도발 유도”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-04T08:00:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040166"
+     "title": "'평양 무인기' 尹 항소심서 징역 23년... \"계엄 위해 北도발 유도\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889614"
     },
     {
-     "title": "‘평양 무인기’ 尹 2심서 징역 23년…7년 감형",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-04T07:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706180?sid=102"
+     "title": "윤석열 평양 무인기, 전쟁 일으키려 했나?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293434"
     },
     {
-     "title": "계엄 명분 만들려 '평양에 무인기'…윤석열·김용현, 2심 징역 23년",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005450971?sid=102"
+     "title": "'평양 무인기' 2심서 징역 30년→23년 감형",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408150?sid=102"
     }
    ]
   },
@@ -81,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 75,
-   "recent20": 17,
-   "press": 58,
-   "firstArticleAt": "2026-12-04T06:58:00.000Z",
+   "articles90": 73,
+   "recent20": 20,
+   "press": 57,
+   "firstArticleAt": "2026-12-04T07:07:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "효성, 무역의 날 수출의 탑·석탑산업훈장 수상",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-04T08:02:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307629"
+     "title": "석경에이티, ‘700만불 수출의 탑’ 수상…지난해 수출 41%↑",
+     "press": "thevaluenews.co.kr",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204060"
     },
     {
-     "title": "알테오젠, 무역의 날 '1억불 수출의 탑'",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-04T08:02:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432482"
+     "title": "사피엔반도체, 제63회 무역의 날 '1,000만불 수출의 탑' 수상",
+     "press": "datanet.co.kr",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300915"
     },
     {
-     "title": "삼성금거래소, 10억불 수출의 탑 수상",
-     "press": "ikld.kr",
-     "publishedAt": "2026-12-04T08:00:00.000Z",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=345469"
+     "title": "파이오링크, '700만불 수출의 탑' 수상…日 매출 2년 새 50%↑",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493437?sid=105"
     }
    ]
   },
@@ -113,30 +80,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 9,
-   "press": 49,
-   "firstArticleAt": "2026-12-04T06:33:00.000Z",
+   "articles90": 59,
+   "recent20": 10,
+   "press": 51,
+   "firstArticleAt": "2026-12-04T06:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "수퍼예산 끝내자 조희대 겨눈 與 “탄핵 기각 땐 헌재 문닫아야”",
-     "press": "joongang.co.kr",
+     "title": "전국 법원장 '조희대 탄핵' 논의 돌입…'사법권 독립' 집중 토론",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-04T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143669?sid=102"
+    },
+    {
+     "title": "전국 법원장들 회동…조희대 \"법원 중심 잃으면 법치 흔들려\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408151?sid=102"
+    },
+    {
+     "title": "오늘(4일) 조희대 넥타이에 새겨진 의미심장한 '글씨' 내용",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-04T08:06:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180468"
+    }
+   ]
+  },
+  {
+   "keyword": "오픈ai 매출",
+   "sources": [
+    "google"
+   ],
+   "articles90": 59,
+   "recent20": 8,
+   "press": 50,
+   "firstArticleAt": "2026-12-04T07:11:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "오픈AI發 충격에 코스피·코스닥 급락…매도 사이드카 동반 발동(종합)",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-04T08:04:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261204500309"
+    },
+    {
+     "title": "코스피 5% 급락해 5200선 마감…\"오픈AI 성장 둔화 우려\"",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-04T08:04:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90880"
+    },
+    {
+     "title": "\"오픈 AI 성장 정체\" 보도‥약세로 돌아서",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T08:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540075?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "사법권 독립 논의키로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 38,
+   "recent20": 2,
+   "press": 31,
+   "firstArticleAt": "2026-12-04T06:59:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 법원장 '조희대 탄핵' 논의 돌입…'사법권 독립' 집중 토론",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-04T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143669?sid=102"
+    },
+    {
+     "title": "법원장들 요청에‥'사법권 독립' 논의 시작",
+     "press": "imnews.imbc.com",
      "publishedAt": "2026-12-04T07:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570224?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/214/0001540069?sid=102"
     },
     {
-     "title": "'법 앞에 평등' 넥타이 맨 조희대 \"사법부, 전례 없는 도전 직면\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T07:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204164900168"
-    },
-    {
-     "title": "\"사법부, 전례없는 도전 직면\"...조희대, 與 탄핵에 '작심 발언'",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-04T07:54:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228123"
+     "title": "전국 법원장들 '사법권 독립' 논의 돌입...조희대 탄핵규탄 대응수위 관...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T07:48:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732349"
     }
    ]
   },
@@ -145,62 +176,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-04T06:40:00.000Z",
+   "articles90": 30,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-04T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'멘사 출신' 한준호, 전문대 이력 빠뜨려 사과 [정치ON]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442257?sid=104"
+     "title": "한준호, 잇따른 허위 이력 의혹 파문...野, 즉각 사퇴·선거법 위반 수사...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-04T08:12:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195810"
     },
     {
-     "title": "주진우 \"한준호, 공직선거법 공소시효 만료일에 맞춰 원광보건대 졸업 ...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408147?sid=100"
+     "title": "與 “한준호, 학위 부풀리기 아닌 누락·오기... 경력 부풀린 건 김건희...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420493?sid=100"
     },
     {
-     "title": "野, 한준호 겨냥 \"여의도 전청조\"…학력 의혹 등 전방위 공세(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T07:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364679?sid=100"
+     "title": "국민의힘, 한준호에 \"여의도 전청조\" \"스펙냥이\"…후보직 사퇴 압박",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-04T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044064?sid=100"
     }
    ]
   },
   {
-   "keyword": "FIFA AFC TF 구성",
+   "keyword": "세종 중학교 흉기 난동",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T06:34:00.000Z",
-   "exclusive": false,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T07:18:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "AFC-FIFA-체육회, 축구협회 선거제도 관련 TF 만든다",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-04T07:46:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944781"
+     "title": "[속보] 세종시 중학교 무단침입 후 흉기난동 30대男, 신상 공개 결정",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162933?sid=102"
     },
     {
-     "title": "충돌 우려했던 FIFA와 대한체육회, 일단 손잡았다 축구협회 정상화 위한...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T07:46:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005649275"
+     "title": "세종 중학교 흉기 난동 피의자, 2년간 41차례 스토킹",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546000"
     },
     {
-     "title": "FIFA·AFC·대한체육회, 축구협회 정상화 공감대… 공동 TF 구성 합의",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-04T07:37:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000762800"
+     "title": "세종 중학교 흉기난동 30대, 신상 공개된다",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-04T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143668?sid=102"
     }
    ]
   },
@@ -211,12 +242,18 @@
     "google"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-04T06:40:00.000Z",
+   "firstArticleAt": "2026-12-04T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T08:07:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/056/0012307100"
+    },
     {
      "title": "유수호 전 KBS 스포츠 캐스터 별세…향년 79세",
      "press": "sportsworldi.com",
@@ -228,76 +265,38 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-04T07:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001194384"
-    },
-    {
-     "title": "‘하일성 명콤비’ 유명 스포츠캐스터 유수호, 7월 별세",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180553?sid=103"
     }
    ]
   },
   {
-   "keyword": "lg전자",
+   "keyword": "FIFA AFC TF 구성",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T06:38:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-04T06:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "목소리로 가족 구분…LG전자, AI홈 진화",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002676"
+     "title": "\"축구협회장 선거 조속 실시\"... 대한체육회·FIFA·AFC, 공동 TF 만든다",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T08:06:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732350"
     },
     {
-     "title": "케이블 줄이고 AI 더했다…LG전자, 사이니지 넘어 솔루션 승부",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-04T07:32:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261204500337"
+     "title": "AFC-FIFA-체육회, 축구협회 선거제도 관련 TF 만든다",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-04T07:46:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944781"
     },
     {
-     "title": "LG전자, 씽큐 온에 ‘보이스 ID’ 탑재…가족 목소리 구분해 개인 일정...",
-     "press": "thetracker.co.kr",
-     "publishedAt": "2026-12-04T07:28:00.000Z",
-     "link": "https://thetracker.co.kr/View.aspx?No=4344195"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 중학교 흉기 난동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T07:18:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종 중학교 흉기 난동 피의자, 신상 공개 결정",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180557?sid=102"
-    },
-    {
-     "title": "세종시 중학교 '흉기 난동' 피의자 신상 공개",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248269"
-    },
-    {
-     "title": "[속보] '세종 중학교 흉기살인' 피의자, 신상 공개 결정",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-04T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081381?sid=102"
+     "title": "충돌 우려했던 FIFA와 대한체육회, 일단 손잡았다 축구협회 정상화 위한...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T07:46:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005649275"
     }
    ]
   },
@@ -307,12 +306,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-04T06:35:00.000Z",
+   "firstArticleAt": "2026-12-04T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박기영, '국민주권의 날'서 무대 했다가 악플…\"강경 대응할 것\" [전문]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-04T08:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055309"
+    },
     {
      "title": "박기영, '국민 주권의 날' 공연 후 악플 세례 \"'빨갱이' 반응 애통...강...",
      "press": "starnewsk.com",
@@ -324,54 +329,40 @@
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-04T07:45:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001410658"
-    },
-    {
-     "title": "박기영, '국민주권의 날' 축하무대 섰다 \"빨갱이\" 악플 몸살…\"애통하기...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-04T07:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642411"
-    }
-   ]
-  },
-  {
-   "keyword": "판결",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T07:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "서울 버스 통상임금 첫 판결…209시간 인정, 준공영제 재정부담 변수",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T07:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204161719096"
-    },
-    {
-     "title": "서울 버스 통상임금 첫 판결… 5200억 부담 전망·준공영제 시험대",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969575?sid=102"
-    },
-    {
-     "title": "서울버스 2곳에 기사 1인당 평균 2776만원 임금 지급 판결…준공영제 시...",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-04T07:00:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261204500166"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
-  "matched": 958,
-  "avgLeadMin": 697,
+  "flagged": 2021,
+  "matched": 961,
+  "avgLeadMin": 695,
   "recent": [
+   {
+    "keyword": "이현중",
+    "hitKeyword": "이현중 역전 결승 3점",
+    "hitAt": "2026-12-04T17:00:00+09:00",
+    "leadMin": 138
+   },
+   {
+    "keyword": "판결",
+    "hitKeyword": "서울버스 임금 1심 판결",
+    "hitAt": "2026-12-04T17:00:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "코스닥 코스피 매도 사이드카",
+    "hitKeyword": "코스피 매도 사이드카",
+    "hitAt": "2026-12-04T17:00:00+09:00",
+    "leadMin": 17
+   },
+   {
+    "keyword": "코스피 코스닥 매도 사이드카 발동",
+    "hitKeyword": "코스피 매도 사이드카",
+    "hitAt": "2026-12-04T17:00:00+09:00",
+    "leadMin": 7
+   },
    {
     "keyword": "오픈ai",
     "hitKeyword": "오픈AI 매출 목표 미달",
@@ -407,30 +398,6 @@
     "hitKeyword": "젠슨 황 청문회 질타",
     "hitAt": "2026-12-04T16:00:00+09:00",
     "leadMin": 169
-   },
-   {
-    "keyword": "유승민과 FIFA·AFC 실사단 면담",
-    "hitKeyword": "FIFA 실사단 방한",
-    "hitAt": "2026-12-04T16:00:00+09:00",
-    "leadMin": 138
-   },
-   {
-    "keyword": "FIFA·AFC 실사단 면담",
-    "hitKeyword": "FIFA 실사단 방한",
-    "hitAt": "2026-12-04T16:00:00+09:00",
-    "leadMin": 128
-   },
-   {
-    "keyword": "젠슨 황 청문회 출석과 사임 요구 거부",
-    "hitKeyword": "젠슨 황 청문회 질타",
-    "hitAt": "2026-12-04T16:00:00+09:00",
-    "leadMin": 78
-   },
-   {
-    "keyword": "FIFA·AFC 공동 TF",
-    "hitKeyword": "FIFA 실사단 방한",
-    "hitAt": "2026-12-04T16:00:00+09:00",
-    "leadMin": 38
    }
   ]
  }
