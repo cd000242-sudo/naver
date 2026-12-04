@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T18:06:39.611Z",
+ "builtAt": "2026-12-04T18:16:43.589Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-04T16:44:00.000Z",
+   "firstArticleAt": "2026-12-04T17:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,38 +43,6 @@
    ]
   },
   {
-   "keyword": "재판 독립 침해 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T16:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법원장들, 부당한 탄핵 등 정치적 시도에 단호히 반대",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T18:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773037"
-    },
-    {
-     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T16:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
-    },
-    {
-     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T16:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "SK하이닉스, 뉴욕공장 계획 철회",
    "sources": [
     "signal.bz",
@@ -88,7 +56,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "[종합] SK하이닉스, 美 뉴욕 낸드공장 계획 철회…인디애나 HBM 투자는 지...",
+     "title": "[종합] SK하이닉스, 솔리다임 美 뉴욕 낸드공장 계획 철회…인디애나 H...",
      "press": "joongangenews.com",
      "publishedAt": "2026-12-04T17:30:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569026"
