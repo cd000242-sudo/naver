@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T14:35:23.481Z",
+ "builtAt": "2026-12-04T14:45:27.567Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 26,
-   "recent20": 5,
+   "recent20": 2,
    "press": 24,
    "firstArticleAt": "2026-12-04T13:32:00.000Z",
    "exclusive": false,
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 8,
-   "press": 22,
+   "articles90": 25,
+   "recent20": 7,
+   "press": 23,
    "firstArticleAt": "2026-12-04T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "SK하이닉스 美 뉴욕주 공장 철회 왜?…주가 5%대 하락 출발",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T14:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362233?sid=104"
+    },
+    {
+     "title": "SK하이닉스, 美 60조 규모 낸드공장 접나…뉴욕주 \"트럼프 탓\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420577?sid=101"
+    },
+    {
      "title": "“SK하이닉스 솔리다임, 59조 美낸드 공장 건설 계획 철회”",
      "press": "munhwa.com",
      "publishedAt": "2026-12-04T14:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837795?sid=101"
-    },
-    {
-     "title": "\"SK하이닉스 솔리다임, 450억 달러 美 낸드 공장 건설 철회\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T14:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454854"
-    },
-    {
-     "title": "[속보] SK하이닉스, 450억달러 뉴욕 낸드 반도체 공장 계획 철회…中 다...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-04T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062845?sid=104"
     }
    ]
   },
@@ -80,30 +80,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-04T13:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'굿파트너2' 장나라, 불륜 당한 전남편 이혼소송 맡았다…시청자 \"밟아...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-04T14:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787584"
+    },
+    {
+     "title": "‘굿파트너2’ 불륜남 지승현, 재혼 아내 외도에 ‘2번째’ 이혼 위기…...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153366"
+    },
+    {
      "title": "'굿파트너2' 김혜윤, 엄마 불륜 숨기려 거짓말까지…\"아빠가 상처받는 ...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-04T14:21:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002087145"
-    },
-    {
-     "title": "'굿파트너2' 장나라·김혜윤, 유나 위해 지승현 '두 번째' 이혼 사건 맡...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-04T14:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055331"
-    },
-    {
-     "title": "장나라, 딸 유나 속마음 뒤늦게 알고 무너졌다…모녀 오열('굿파트너2')...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-04T14:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796392769532111006"
     }
    ]
   },
@@ -206,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 991,
-  "avgLeadMin": 688,
+  "flagged": 2026,
+  "matched": 990,
+  "avgLeadMin": 689,
   "recent": [
    {
     "keyword": "쌍둥이 개그맨 고깃집 운영 중",
