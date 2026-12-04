@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T11:54:26.892Z",
+ "builtAt": "2026-12-04T12:04:30.016Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "조희대 탄핵",
+   "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 4,
-   "press": 35,
-   "firstArticleAt": "2026-12-04T10:26:00.000Z",
+   "articles90": 34,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-04T10:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,50 +43,23 @@
    ]
   },
   {
-   "keyword": "재판 독립 침해 탄핵 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-04T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"부당한 탄핵, 단호히 반대\"…이 시각 대법원",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408194?sid=102"
-    },
-    {
-     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837788?sid=100"
-    },
-    {
-     "title": "‘탄핵 반대’ 내건 법원장들…사법파동 전운 고조",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-04T11:38:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323109&inflow=N"
-    }
-   ]
-  },
-  {
-   "keyword": "내란 특수본 방문 강조",
+   "keyword": "내란 특수본 방문",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-04T10:26:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-04T10:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
+    },
     {
      "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
      "press": "hidomin.com",
@@ -98,108 +71,70 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-04T11:34:00.000Z",
      "link": "https://www.viva100.com/article/20261204500909"
-    },
-    {
-     "title": "'내란 특수본' 찾은 李대통령 \"예산·인력 지원\"…신고 포상도 검토(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328217?sid=100"
     }
    ]
   },
   {
-   "keyword": "유준상·송승환, 성폭행 탄원 철회",
+   "keyword": "김주애 후계자 국정원",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T10:25:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T11:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘제자 성폭행’ 남경주 1심 징역 1년 6개월에 공소청 항소",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-04T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163119?sid=102"
+     "title": "국정원 \"北 김주애 오빠 존재 확인중…있어도 후계자 될 상황 아냐\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420563?sid=104"
     },
     {
-     "title": "'제자 성폭행' 남경주 친형도 탄원서…비판 잇따라",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000933133"
-    },
-    {
-     "title": "'제자 성폭행' 남경주 1심 징역 1년 6개월에…공소청 항소",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362216?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한일 드림 게임 전야제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T10:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한일전 13연패… 韓 야구 전설들 \"투수력 보완해야\"",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-04T10:56:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890666"
-    },
-    {
-     "title": "'한일전 13연패' 이제는 끝낼까…의미심장 예고 남긴 돌부처 \"준비하고...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T10:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649372"
-    },
-    {
-     "title": "[사진]이대호-정근우-박용택-황재균, 타자게임 '번트 볼링' 승리",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T10:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649373"
-    }
-   ]
-  },
-  {
-   "keyword": "이선영 가슴 붕대 고백",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T10:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"임신 8개월, 가슴 붕대로 싸맸다\"…이선영 아나운서 고백, 왜?",
-     "press": "mt.co.kr",
+     "title": "국정원 “김주애 오빠, 있더라도 후계자 될 상황 아냐”",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-04T11:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451049"
+     "link": "https://n.news.naver.com/mnews/article/277/0005852318?sid=100"
     },
     {
-     "title": "이선영 아나운서, 임신 7개월에 붕대까지 감았다…“가슴 부각 싫어”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-04T11:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545302"
+     "title": "국정원 \"김주애 동생 있는듯, 오빠는 미확인·후계 가능성 X\"…사촌오빠...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-04T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044085?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "송영천 한라장사 등극",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T10:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "송영천, 영암천하장사 씨름대회서 생애 2번째 한라장사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014364918"
     },
     {
-     "title": "이선영 아나, \"임신 중 가슴에 붕대 감고 뉴스 진행…가슴 큰게 싫었다...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-04T10:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472419"
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328215"
+    },
+    {
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사 등극",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328214"
     }
    ]
   },
@@ -234,14 +169,58 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014364901?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "그냥 사람 친구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'55'세 이서진, 한지민 잡도리 \"내가 늙크크야?\" ('그냥사람친구')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T11:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649438"
+    },
+    {
+     "title": "‘그냥사람친구’, 암스테르담 ‘따로 또 같이’ 여행 시작",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-04T11:36:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306183"
+    },
+    {
+     "title": "\"아빠한테 말하고 사귀어\" '한혜진♥' 기성용, 11살 딸 남자친구 단속",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T11:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649397"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
-  "matched": 981,
-  "avgLeadMin": 685,
+  "flagged": 2030,
+  "matched": 983,
+  "avgLeadMin": 684,
   "recent": [
+   {
+    "keyword": "최준용, 일본 나가사키 입단",
+    "hitKeyword": "최준용 나가사키 입단",
+    "hitAt": "2026-12-04T21:00:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "유준상·송승환, 성폭행 탄원 철회",
+    "hitKeyword": "남경주 성폭행 2심",
+    "hitAt": "2026-12-04T21:00:00+09:00",
+    "leadMin": 16
+   },
    {
     "keyword": "박기영, 국민주권의 날 악플에 애통",
     "hitKeyword": "박기영 악플 법적 대응",
@@ -289,18 +268,6 @@
     "hitKeyword": "OECD 한국 성장률 상향",
     "hitAt": "2026-12-04T20:30:00+09:00",
     "leadMin": 6
-   },
-   {
-    "keyword": "두번째 시그널 김혜수 공개",
-    "hitKeyword": "김혜수 시그널2 홍보",
-    "hitAt": "2026-12-04T20:00:00+09:00",
-    "leadMin": 2033
-   },
-   {
-    "keyword": "산업은행 해킹 정황 조사",
-    "hitKeyword": "산업은행 해킹 정황",
-    "hitAt": "2026-12-04T20:00:00+09:00",
-    "leadMin": 26
    }
   ]
  }
