@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T07:52:51.039Z",
+ "builtAt": "2026-12-04T08:02:54.781Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "코스피 코스닥 매도 사이드카 발동",
+   "keyword": "코스닥 코스피 매도 사이드카",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 96,
-   "recent20": 26,
-   "press": 91,
-   "firstArticleAt": "2026-12-04T06:48:00.000Z",
+   "articles90": 94,
+   "recent20": 16,
+   "press": 88,
+   "firstArticleAt": "2026-12-04T06:54:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "'오픈AI 충격' 코스피·코스닥 동반 급락…비트코인도 2년여 만 최저치",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969585?sid=101"
+     "title": "7거래일 상승 문턱서 급락한 코스피…AI 수익성 우려 재점화",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-04T08:02:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120416234314757"
     },
     {
-     "title": "코스피 7거래일 만에 하락…오픈AI 성장 우려에 5% 급락",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403778"
+     "title": "이제 제대로 반등하나 했더니...오픈AI발 악재에 코스피 5% 급락하며 휘...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207277"
     },
     {
-     "title": "상승 출발한 코스피 5%대 급락 마감…매도 사이드카 발동",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288684"
+     "title": "AI 투심 위축에 찾아온 '검은 금요일'… 양대 시장에 매도 사이드카",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454769"
+    }
+   ]
+  },
+  {
+   "keyword": "평양 무인기 윤석열 징역 23년",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 90,
+   "recent20": 12,
+   "press": 75,
+   "firstArticleAt": "2026-12-04T06:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘평양 무인기’ 윤석열 2심서 징역 23년…“계엄 위해 北도발 유도”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040166"
+    },
+    {
+     "title": "‘평양 무인기’ 尹 2심서 징역 23년…7년 감형",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706180?sid=102"
+    },
+    {
+     "title": "계엄 명분 만들려 '평양에 무인기'…윤석열·김용현, 2심 징역 23년",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T07:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450971?sid=102"
     }
    ]
   },
@@ -48,106 +81,106 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 78,
+   "articles90": 75,
    "recent20": 17,
-   "press": 62,
-   "firstArticleAt": "2026-12-04T06:52:00.000Z",
+   "press": 58,
+   "firstArticleAt": "2026-12-04T06:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "인바운드 관광 전문 이투어리즘, 제63회 무역의 날 '500만 불 수출의 탑...",
-     "press": "itbiznews.com",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=233775"
+     "title": "효성, 무역의 날 수출의 탑·석탑산업훈장 수상",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-04T08:02:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307629"
     },
     {
-     "title": "효성티앤씨, 무역의 날 '10억불 수출의 탑' 수상…효성重 김정현 전무 석...",
-     "press": "newsmap.co.kr",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6322"
+     "title": "알테오젠, 무역의 날 '1억불 수출의 탑'",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T08:02:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432482"
     },
     {
-     "title": "플리토, 3년 연속 수출의 탑…AI 데이터 수출 확대",
-     "press": "koit.co.kr",
-     "publishedAt": "2026-12-04T07:48:00.000Z",
-     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210284"
-    }
-   ]
-  },
-  {
-   "keyword": "윤석열 평양 무인기 2심",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 75,
-   "recent20": 12,
-   "press": 61,
-   "firstArticleAt": "2026-12-04T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“계엄 위해 北도발 유도” 윤석열·김용현 2심서 징역 23년…여인형 징...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-04T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235575?sid=102"
-    },
-    {
-     "title": "‘평양 무인기 작전’ 윤석열 2심 징역 23년…7년 감형",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-04T07:48:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657144"
-    },
-    {
-     "title": "‘평양 무인기 투입’ 윤석열 2심서 징역 23년으로 형량 줄었다 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732784?sid=102"
+     "title": "삼성금거래소, 10억불 수출의 탑 수상",
+     "press": "ikld.kr",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=345469"
     }
    ]
   },
   {
    "keyword": "전국법원장회의 조희대 대법원장",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 67,
-   "recent20": 15,
-   "press": 53,
-   "firstArticleAt": "2026-12-04T06:23:00.000Z",
+   "articles90": 57,
+   "recent20": 9,
+   "press": 49,
+   "firstArticleAt": "2026-12-04T06:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 \"법원이 중심 잃으면 법치주의 흔들리고 기본권 보장 어려워\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-04T07:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091524"
+     "title": "수퍼예산 끝내자 조희대 겨눈 與 “탄핵 기각 땐 헌재 문닫아야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570224?sid=100"
     },
     {
-     "title": "전국 법원장 오늘 한자리에…'조희대 탄핵' 규탄 목소리 나올까",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467006"
+     "title": "'법 앞에 평등' 넥타이 맨 조희대 \"사법부, 전례 없는 도전 직면\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T07:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204164900168"
     },
     {
-     "title": "법원장들도 '조희대 탄핵 규탄' 논의…입장문 주목",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933054?sid=102"
+     "title": "\"사법부, 전례없는 도전 직면\"...조희대, 與 탄핵에 '작심 발언'",
+     "press": "newspost.kr",
+     "publishedAt": "2026-12-04T07:54:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228123"
     }
    ]
   },
   {
-   "keyword": "FIFA·AFC 공동 TF 구성",
+   "keyword": "한준호 원광보건대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 5,
+   "press": 25,
+   "firstArticleAt": "2026-12-04T06:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'멘사 출신' 한준호, 전문대 이력 빠뜨려 사과 [정치ON]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T07:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442257?sid=104"
+    },
+    {
+     "title": "주진우 \"한준호, 공직선거법 공소시효 만료일에 맞춰 원광보건대 졸업 ...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408147?sid=100"
+    },
+    {
+     "title": "野, 한준호 겨냥 \"여의도 전청조\"…학력 의혹 등 전방위 공세(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364679?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA AFC TF 구성",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T06:23:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T06:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +210,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T06:31:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-04T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,49 +238,23 @@
    ]
   },
   {
-   "keyword": "이용철 법무부 장관 접견",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T06:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조정식 국회의장, 신임 법무부 장관 접견…형사사법체계 안착 협력 강조",
-     "press": "factin.co.kr",
-     "publishedAt": "2026-12-04T07:42:00.000Z",
-     "link": "https://www.factin.co.kr/news/articleView.html?idxno=7500"
-    },
-    {
-     "title": "조정식 국회의장, 이용철 신임 법무부 장관 접견",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-04T07:30:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514737"
-    },
-    {
-     "title": "「M포토」 조정식 국회의장, 이용철 법무부 장관 접견",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-04T07:02:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74008"
-    }
-   ]
-  },
-  {
    "keyword": "lg전자",
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-04T06:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "목소리로 가족 구분…LG전자, AI홈 진화",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-04T07:52:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002676"
+    },
     {
      "title": "케이블 줄이고 AI 더했다…LG전자, 사이니지 넘어 솔루션 승부",
      "press": "asiatime.co.kr",
@@ -259,24 +266,50 @@
      "press": "thetracker.co.kr",
      "publishedAt": "2026-12-04T07:28:00.000Z",
      "link": "https://thetracker.co.kr/View.aspx?No=4344195"
+    }
+   ]
+  },
+  {
+   "keyword": "세종 중학교 흉기 난동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T07:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세종 중학교 흉기 난동 피의자, 신상 공개 결정",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T07:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180557?sid=102"
     },
     {
-     "title": "LG전자 베스트샵 동래본점, 새단장 오픈 기념 행사 진행",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-04T07:26:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074410"
+     "title": "세종시 중학교 '흉기 난동' 피의자 신상 공개",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-04T07:50:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248269"
+    },
+    {
+     "title": "[속보] '세종 중학교 흉기살인' 피의자, 신상 공개 결정",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-04T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081381?sid=102"
     }
    ]
   },
   {
    "keyword": "박기영, 국민주권의 날 악플에 애통하다",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T06:32:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-04T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,38 +334,6 @@
    ]
   },
   {
-   "keyword": "김정은 국빈 방중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T06:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[정국진단] 신범철 \"김정은 방중 키워드는 '국빈'…중국의 전략적 의도...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T07:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001007"
-    },
-    {
-     "title": "김정은 방중이 남긴 것…북중 '군사동맹'과 '경제 의존'",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-04T07:28:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888179"
-    },
-    {
-     "title": "북한TV, 김정은 방중 기록영화 방영",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481505?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "판결",
    "sources": [
     "google"
@@ -342,7 +343,7 @@
    "press": 3,
    "firstArticleAt": "2026-12-04T07:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "서울 버스 통상임금 첫 판결…209시간 인정, 준공영제 재정부담 변수",
@@ -367,9 +368,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2024,
-  "matched": 959,
-  "avgLeadMin": 696,
+  "flagged": 2025,
+  "matched": 958,
+  "avgLeadMin": 697,
   "recent": [
    {
     "keyword": "오픈ai",
