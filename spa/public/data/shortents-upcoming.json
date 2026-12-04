@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T13:24:56.550Z",
+ "builtAt": "2026-12-04T13:34:59.754Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,12 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 11,
@@ -45,16 +46,21 @@
   {
    "keyword": "내일 날씨",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T12:00:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내일~모레 전국 비…강한 비바람 주의",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T13:32:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546081"
+    },
     {
      "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
      "press": "news.kbs.co.kr",
@@ -66,54 +72,143 @@
      "press": "cwn.kr",
      "publishedAt": "2026-12-04T13:02:00.000Z",
      "link": "https://www.cwn.kr/news/articleView.html?idxno=63442"
-    },
-    {
-     "title": "[날씨] 제주 내일 거센 비바람 주의!…낮 기온 20도 넘어",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307325?sid=103"
     }
    ]
   },
   {
-   "keyword": "박병호 레전드 홈런더비",
+   "keyword": "주말 전국 많은 비",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 8,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-04T12:16:00.000Z",
+   "firstArticleAt": "2026-12-04T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "역시 국민 거포였다! 박병호, '이대호 前 동료' 마쓰다 꺾고 '한일레전...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-04T12:30:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003492061"
+     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
     },
     {
-     "title": "[사진]박병호, 레전드 홈런더비 우승이다",
+     "title": "[날씨] 주말부터 전국 많은 비…최대 120㎜ 이상",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655430?sid=103"
+    },
+    {
+     "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T12:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442345?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "김용건",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T12:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"손 너무 많이 가\" 박정수, 김용건 캐스팅한 나영석에 극대노",
      "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T13:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649479"
+    },
+    {
+     "title": "[TVis] 김용건, 윤여정에 주민등록증 깠다…“동갑이라고 우기더라” (그...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-04T12:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545308"
+    },
+    {
+     "title": "'정을영♥' 박정수, 김용건에 파격 '합방' 제안 \"그냥 나랑 한방 쓸래?\"...",
+     "press": "sportschosun.com",
      "publishedAt": "2026-12-04T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649466"
+     "link": "https://m.entertain.naver.com/article/076/0004472459"
+    }
+   ]
+  },
+  {
+   "keyword": "박관천 경호처 정책관 사의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T12:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'정윤회 문건' 작성자 박관천 경호처 정책관 사의",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T12:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420569?sid=100"
     },
     {
-     "title": "박병호 코치, 선수 복귀해도 되는 거 아냐? '韓日 레전드 매치' 드림 플...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T12:25:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649460"
+     "title": "박관천 경호처 정책관 사의…\"일신상의 이유\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933155?sid=100"
+    },
+    {
+     "title": "'정윤회 문건' 박관천 경호천 정책관 사의",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969623?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 987,
-  "avgLeadMin": 685,
+  "flagged": 2026,
+  "matched": 991,
+  "avgLeadMin": 702,
   "recent": [
+   {
+    "keyword": "삼성생명 신한은행 공동 1위",
+    "hitKeyword": "우리은행 삼성생명 승리",
+    "hitAt": "2026-12-04T22:30:00+09:00",
+    "leadMin": 10042
+   },
+   {
+    "keyword": "BNK, 삼성생명 3위!",
+    "hitKeyword": "우리은행 삼성생명 승리",
+    "hitAt": "2026-12-04T22:30:00+09:00",
+    "leadMin": 7389
+   },
+   {
+    "keyword": "BNK 삼성생명 3위 도약",
+    "hitKeyword": "우리은행 삼성생명 승리",
+    "hitAt": "2026-12-04T22:30:00+09:00",
+    "leadMin": 7339
+   },
+   {
+    "keyword": "삼성화재 고객 전화번호 유출",
+    "hitKeyword": "삼성화재 KB전 패배",
+    "hitAt": "2026-12-04T22:30:00+09:00",
+    "leadMin": 3169
+   },
+   {
+    "keyword": "박병호 레전드 홈런더비",
+    "hitKeyword": "박병호 홈런더비 우승",
+    "hitAt": "2026-12-04T22:30:00+09:00",
+    "leadMin": 25
+   },
    {
     "keyword": "러시아 캄차카 지진",
     "hitKeyword": "러시아 핵연구소 화재",
@@ -143,36 +238,6 @@
     "hitKeyword": "러시아 핵연구소 화재",
     "hitAt": "2026-12-04T22:00:00+09:00",
     "leadMin": 2636
-   },
-   {
-    "keyword": "러시아 폴란드 미사일 격추 경고",
-    "hitKeyword": "러시아 핵연구소 화재",
-    "hitAt": "2026-12-04T22:00:00+09:00",
-    "leadMin": 1197
-   },
-   {
-    "keyword": "한소희와 카리나 비주얼",
-    "hitKeyword": "카리나 산타걸 패러디",
-    "hitAt": "2026-12-04T22:00:00+09:00",
-    "leadMin": 176
-   },
-   {
-    "keyword": "경기 남부 광역철도",
-    "hitKeyword": "전북권 광역철도 추진",
-    "hitAt": "2026-12-04T21:30:00+09:00",
-    "leadMin": 604
-   },
-   {
-    "keyword": "오픈ai 매출",
-    "hitKeyword": "오픈AI 충격 코스피 급락",
-    "hitAt": "2026-12-04T21:30:00+09:00",
-    "leadMin": 257
-   },
-   {
-    "keyword": "서인영 재혼 겹경사 100만",
-    "hitKeyword": "서인영 100만 돌파",
-    "hitAt": "2026-12-04T21:30:00+09:00",
-    "leadMin": 207
    }
   ]
  }
