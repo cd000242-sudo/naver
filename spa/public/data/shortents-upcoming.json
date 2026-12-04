@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T21:27:50.893Z",
+ "builtAt": "2026-12-04T21:37:54.114Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,89 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "미국 11월 고용 감소",
+   "keyword": "보안",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T20:18:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T20:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美고용 쇼크…9만명 증가 예상했는데 6000명 감소",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T21:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050011"
+     "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-04T21:36:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002683"
     },
     {
-     "title": "美 실업률 4.0%로 하락…11월 고용, 예상 밖 6천명 감소",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-04T20:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547748?sid=104"
+     "title": "비트코인 5만 달러 위협…양자보안주 급등",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-04T21:22:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96629"
     },
     {
-     "title": "美 11월 고용 쇼크 속...달러 약세, 엔화환율은 '하락'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-04T20:18:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173797"
+     "title": "[주간코인시황] 비트코인, 7천만원 붕괴… 보안 위협 충격",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-04T21:20:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002666"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 997,
-  "avgLeadMin": 681,
+  "flagged": 2029,
+  "matched": 1004,
+  "avgLeadMin": 685,
   "recent": [
+   {
+    "keyword": "11월 물가 2.7% 상승",
+    "hitKeyword": "미국 11월 고용 감소",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 4097
+   },
+   {
+    "keyword": "이선민 금연 후 101KG",
+    "hitKeyword": "이선민 금연 공약",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 1285
+   },
+   {
+    "keyword": "이선민 금연 후 101KG 됐다",
+    "hitKeyword": "이선민 금연 공약",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 1225
+   },
+   {
+    "keyword": "산업은행 해킹 개인정보 유출",
+    "hitKeyword": "산업은행 정보유출 정황",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 505
+   },
+   {
+    "keyword": "미국 11월 고용 감소",
+    "hitKeyword": "미국 11월 고용 감소",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 445
+   },
+   {
+    "keyword": "이선민 금연 공약",
+    "hitKeyword": "이선민 금연 공약",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 354
+   },
+   {
+    "keyword": "이선민",
+    "hitKeyword": "이선민 금연 공약",
+    "hitAt": "2026-12-05T06:30:00+09:00",
+    "leadMin": 334
+   },
    {
     "keyword": "퇴직연금 유출 가능성",
     "hitKeyword": "홍창기 이적 가능성",
@@ -66,48 +108,6 @@
     "hitKeyword": "OECD 한국 성장률 상향",
     "hitAt": "2026-12-05T06:00:00+09:00",
     "leadMin": 435
-   },
-   {
-    "keyword": "SK하이닉스 공장 계획 철회",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 385
-   },
-   {
-    "keyword": "SK하이닉스 낸드 공장 철회",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 354
-   },
-   {
-    "keyword": "트럼프 북중회담 만날 것",
-    "hitKeyword": "트럼프 젠슨 황 엄호",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 264
-   },
-   {
-    "keyword": "SK하이닉스, 뉴욕 공장 계획 철회",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 234
-   },
-   {
-    "keyword": "SK하이닉스, 미국 공장 계획 철회",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 214
-   },
-   {
-    "keyword": "SK하이닉스, 낸드 공장 계획 철회",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 후폭풍 예고",
-    "hitAt": "2026-12-05T00:00:00+09:00",
-    "leadMin": 25
    }
   ]
  }
