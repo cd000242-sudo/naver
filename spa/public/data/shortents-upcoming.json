@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T09:43:35.309Z",
+ "builtAt": "2026-12-04T09:53:39.499Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,61 @@
     "nate"
    ],
    "articles90": 53,
-   "recent20": 17,
-   "press": 46,
-   "firstArticleAt": "2026-12-04T08:14:00.000Z",
+   "recent20": 11,
+   "press": 47,
+   "firstArticleAt": "2026-12-04T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세종 중학교 피습 피의자 35살 김건학 신상 공개",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835464?sid=102"
+     "title": "세종 중학교 살인 사건 피의자 신상공개 결정",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-04T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538428?sid=102"
     },
     {
-     "title": "세종 중학교 칼부림 피의자, 35세 김건학",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T09:38:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040260"
+     "title": "세종 중학교 흉기살인 피의자는 35세 김건학",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328167?sid=102"
     },
     {
-     "title": "세종 중학교 흉기 살인 피의자 신상 공개…35세 김건학",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-04T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063587?sid=102"
+     "title": "세종 중학교 행정실 직원 살해범은 35세 김건학…신상 공개",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-04T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033822?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵",
+   "sources": [
+    "google"
+   ],
+   "articles90": 51,
+   "recent20": 26,
+   "press": 36,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넥타이로 뭉친 대법원 수뇌부·법원장 46명, 與 탄핵에 '집단 경고'",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162943?sid=102"
+    },
+    {
+     "title": "이기인, 이 대통령에 탄핵 반대 요청…민주 \"정치적 주장 공간으로 악용...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981241?sid=100"
+    },
+    {
+     "title": "[속보] 전국 법원장들 “재판 독립 침해하는 부당한 탄핵 시도 단호히 ...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135189?sid=102"
     }
    ]
   },
@@ -48,13 +80,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 31,
-   "recent20": 11,
-   "press": 26,
+   "articles90": 32,
+   "recent20": 7,
+   "press": 27,
    "firstArticleAt": "2026-12-04T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "산업은행도 해킹 피해...금융당국, 5일 현장점검 착수",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-04T09:48:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026120418475174760"
+    },
     {
      "title": "산업은행 \"비정상 외부 접근 확인···퇴직연금 등 정보 유출 가능성\"",
      "press": "seoulfn.com",
@@ -66,44 +104,6 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-04T09:42:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612041839372283a6e8311f64_1"
-    },
-    {
-     "title": "산업은행도 털리고, NH투자증권은 해킹 추가 피해 확인...일상화하는 해...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-04T09:42:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207278"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵",
-   "sources": [
-    "google"
-   ],
-   "articles90": 28,
-   "recent20": 10,
-   "press": 25,
-   "firstArticleAt": "2026-12-04T08:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[2보] 전국 법원장 \"재판 독립 침해하는 부당한 탄핵 반대\" 공동입장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481688?sid=102"
-    },
-    {
-     "title": "與 탄핵 압박 속 조희대가 다시 맨 넥타이엔…'자유·평등·정의'",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044072?sid=102"
-    },
-    {
-     "title": "[속보] 전국 법원장들, 조희대 탄핵 추진에 \"부당한 탄핵 단호히 반대\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969615?sid=102"
     }
    ]
   },
@@ -112,30 +112,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-04T08:20:00.000Z",
+   "articles90": 28,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스룸 오프닝] '이적행위' 징역 23년 / '학력 의혹' 재차 해명 / '중국...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524037?sid=100"
+     "title": "'평양 무인기' 尹 2심서 징역 23년…\"계엄 목적으로 北도발\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-04T09:52:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321574"
     },
     {
-     "title": "‘평양 무인기 투입’ 尹, 2심서 징역 23년…“계엄 위해 北도발 유도”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837781?sid=100"
+     "title": "尹 '평양 무인기' 2심서 소수의견 눈길…\"일반이적은 이중기소\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481699?sid=102"
     },
     {
-     "title": "'평양 무인기 작전' 윤석열·김용현 항소심 징역 23년",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-04T09:34:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230644"
+     "title": "'평양 무인기' 윤석열 2심 징역 23년...\"계엄 목적 인정\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442302?sid=102"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 23,
    "recent20": 3,
-   "press": 19,
+   "press": 20,
    "firstArticleAt": "2026-12-04T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강경화 “북미대화 가능성 여전히 있어…미국 차기 상원서 JFS 공감대”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-04T09:44:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142586"
+    },
     {
      "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전...",
      "press": "mt.co.kr",
@@ -162,12 +168,38 @@
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-04T09:40:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432517"
+    }
+   ]
+  },
+  {
+   "keyword": "전국법원장 사법권 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 8,
+   "press": 19,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법원장회의 \"재판 독립 침해하는 '부당 탄핵' 단호히 반대\" 입장 표...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T09:49:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204001127"
     },
     {
-     "title": "李대통령 \"북미대화 가능성 비롯 평화 불씨 살리고자 최선\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T09:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001043"
+     "title": "전국 법원장들 \"부당한 탄핵 등 정치적 시도 단호히 반대\" [대법원장 탄...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614598?sid=102"
+    },
+    {
+     "title": "전국 법원장들 \"부당한 탄핵 단호히 반대…사법부 독립 수호\"(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852299?sid=102"
     }
    ]
   },
@@ -176,30 +208,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T08:22:00.000Z",
+   "articles90": 19,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-04T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451031?sid=100"
+     "title": "강경화 \"곧 미 고위급과 북중회담 관련 분석 공유\"...한·미 정보공유 '...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524040?sid=100"
     },
     {
-     "title": "강경화 \"북미대화 가능성 여전\"…한미 정상합의 후속 협의도 재개 기대",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432517"
+     "title": "강경화 \"북미 대화 가능성 여전히 있어…美와 긴밀히 공조\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933095?sid=100"
     },
     {
-     "title": "강경화, \"북미대화 가능성 여전히 열려 있어\"",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-04T09:34:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467041"
+     "title": "강경화 “북미대화 가능성 여전히 있어…미국 차기 상원서 JFS 공감대”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-04T09:44:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142586"
     }
    ]
   },
@@ -208,30 +240,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
+   "articles90": 19,
+   "recent20": 3,
+   "press": 19,
    "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[따져보기]'흙수저 치장'한준호 논란, 과연 행안부 장관에 적합한가?…...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-04T09:52:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330012"
+    },
+    {
+     "title": "학력부터 멘사·정계 입문까지…한준호 '거짓말 의혹' 확산",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328159?sid=100"
+    },
+    {
      "title": "한준호 학력·멘사 논란 급부상…野 \"사퇴\" vs 與 \"낙인찍기\"",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-04T09:34:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090142"
-    },
-    {
-     "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481677?sid=100"
-    },
-    {
-     "title": "[맞수토론] 한준호 '선택적 학력'에 과거 영상 파묘…\"학벌만능주의 보...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T09:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524033?sid=100"
     }
    ]
   },
@@ -243,10 +275,16 @@
    "articles90": 13,
    "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2026-12-04T08:20:00.000Z",
+   "firstArticleAt": "2026-12-04T08:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李 \"태권도, 남북 공동 문화유산 등재 방법 찾을 것\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-04T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081425?sid=100"
+    },
     {
      "title": "이 대통령, 北 태권도 유네스코 단독 등재에 “남북 공동 등재 추진할 ...",
      "press": "viva100.com",
@@ -258,44 +296,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T09:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442295?sid=100"
-    },
-    {
-     "title": "李대통령, 北 태권도 유네스코 단독 등재에 \"남북 공동 등재 추진\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420524?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전국법원장 사법권 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T08:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835466?sid=102"
-    },
-    {
-     "title": "[속보] 전국 법원장들, 조희대 탄핵 추진에 \"부당한 탄핵 단호히 반대\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969615?sid=102"
-    },
-    {
-     "title": "전국 법원장들 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T09:36:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732355"
     }
    ]
   },
@@ -304,13 +304,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
+   "articles90": 11,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-04T08:17:00.000Z",
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'통일교 집단 입당' 김건희·한학자 징역 2년 구형…내년 1월 선고(종합...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558648?sid=102"
+    },
     {
      "title": "[이슈] '평양 무인기 투입·일반이적' 尹 항소심서 징역 23년으로 감형…...",
      "press": "polinews.co.kr",
@@ -322,12 +328,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T09:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442290?sid=102"
-    },
-    {
-     "title": "김건희 '통일교 집단입당' 징역 2년 구형…특검 \"정당 자율성 훼손\"",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-04T09:02:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432515"
     }
    ]
   },
@@ -337,10 +337,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T08:21:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,10 +369,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T08:15:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -397,14 +397,46 @@
    ]
   },
   {
+   "keyword": "주사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박나래 '주사이모', 또 전현무 저격…사진 박제하더니→\"언론 카르텔\" [...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T09:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495955"
+    },
+    {
+     "title": "당진성모병원 사용기한 4개월 지난 인슐린 주사, 당뇨 환자에 지급",
+     "press": "djtimes.co.kr",
+     "publishedAt": "2026-12-04T08:56:00.000Z",
+     "link": "http://www.djtimes.co.kr/news/articleView.html?idxno=114509"
+    },
+    {
+     "title": "‘주사이모’ 지목 A씨 또 전현무 저격 “SBS ‘연예대상’ MC는 언론 카...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T08:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153337"
+    }
+   ]
+  },
+  {
    "keyword": "사이드카",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T08:18:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T08:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -431,7 +463,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2023,
+  "flagged": 2021,
   "matched": 966,
   "avgLeadMin": 691,
   "recent": [
