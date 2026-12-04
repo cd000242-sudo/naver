@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T11:34:19.508Z",
+ "builtAt": "2026-12-04T11:44:23.785Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "조희대 탄핵",
    "sources": [
     "google"
    ],
-   "articles90": 59,
-   "recent20": 9,
-   "press": 42,
-   "firstArticleAt": "2026-12-04T10:05:00.000Z",
+   "articles90": 49,
+   "recent20": 7,
+   "press": 36,
+   "firstArticleAt": "2026-12-04T10:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법원장들 \"부당한 탄핵 시도에 단호히 반대\" 공동입장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T11:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933137?sid=161"
+    },
+    {
+     "title": "‘탄핵 반대’ 내건 법원장들…사법파동 전운 고조",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-04T11:38:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323109&inflow=N"
+    },
     {
      "title": "전국 법원장 46명 모였다…조희대 \"시련 속에서도 사명 다해야\"",
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-04T11:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001981278?sid=102"
-    },
-    {
-     "title": "법원장들도 \"부당한 탄핵 단호히 반대\"…범여권 발의 앞두고 '일촉즉발...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317002"
-    },
-    {
-     "title": "조희대 탄핵 추진에 법원장 46명 전원 “단호히 반대”...與 “명백한 헌...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395525?sid=100"
     }
    ]
   },
@@ -48,56 +48,56 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 53,
-   "recent20": 8,
-   "press": 42,
-   "firstArticleAt": "2026-12-04T10:05:00.000Z",
+   "articles90": 45,
+   "recent20": 6,
+   "press": 35,
+   "firstArticleAt": "2026-12-04T10:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵 추진에 법원장 46명 전원 “단호히 반대”...與 “명백한 헌...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395525?sid=100"
+     "title": "‘탄핵 반대’ 내건 법원장들…사법파동 전운 고조",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-04T11:38:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323109&inflow=N"
+    },
+    {
+     "title": "법원장들 \"부당한 탄핵 시도에 단호히 반대\" 공동입장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T11:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933137?sid=161"
     },
     {
      "title": "\"재판 이유로 사법독립 위협… 헌법질서 아래 용인 안 돼\"",
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-04T11:32:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230649"
-    },
-    {
-     "title": "법원장들도 \"부당한 탄핵 단호히 반대\"…범여권 발의 앞두고 '일촉즉발...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317002"
     }
    ]
   },
   {
-   "keyword": "내란 특수본 방문",
+   "keyword": "내란 특수본 방문 강조",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-04T10:05:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 내란 특수본 방문…“누구도 내란 꿈꿀 수 없도록 수사해야...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T11:34:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500909"
+    },
     {
      "title": "'내란 특수본' 찾은 李대통령 \"예산·인력 지원\"…신고 포상도 검토(종...",
      "press": "news1.kr",
      "publishedAt": "2026-12-04T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009328217?sid=100"
-    },
-    {
-     "title": "이 대통령 “철저한 단죄 통한 내란 종식…신고·제보 활성화 위한 포상...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307223?sid=100"
     },
     {
      "title": "이 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
@@ -108,14 +108,110 @@
    ]
   },
   {
+   "keyword": "유준상·송승환, 성폭행 탄원 철회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T10:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘제자 성폭행’ 남경주 1심 징역 1년 6개월에 공소청 항소",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-04T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163119?sid=102"
+    },
+    {
+     "title": "'제자 성폭행' 남경주 친형도 탄원서…비판 잇따라",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T11:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000933133"
+    },
+    {
+     "title": "'제자 성폭행' 남경주 1심 징역 1년 6개월에…공소청 항소",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362216?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한일 드림 게임 전야제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T10:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한일전 13연패… 韓 야구 전설들 \"투수력 보완해야\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-04T10:56:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890666"
+    },
+    {
+     "title": "'한일전 13연패' 이제는 끝낼까…의미심장 예고 남긴 돌부처 \"준비하고...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649372"
+    },
+    {
+     "title": "[사진]이대호-정근우-박용택-황재균, 타자게임 '번트 볼링' 승리",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649373"
+    }
+   ]
+  },
+  {
+   "keyword": "조슈아 웡 항소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T10:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍콩 민주활동가 조슈아 웡, 징역 10년에 항소",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-04T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487112?sid=104"
+    },
+    {
+     "title": "'징역 10년' 홍콩 민주화 운동가 조슈아 웡 항소…형량 유지 땐 40세 출...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T11:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420556?sid=104"
+    },
+    {
+     "title": "석방 앞두고 국보법 위반 10년형 추가된 홍콩 조슈아 웡 항소(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364901?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "주사",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T10:08:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T10:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,8 +238,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
-  "matched": 984,
+  "flagged": 2030,
+  "matched": 982,
   "avgLeadMin": 684,
   "recent": [
    {
