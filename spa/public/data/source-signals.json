@@ -8,30 +8,30 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "SK하이닉스 뉴욕 공장 계획 철회",
-          "title": "SK하이닉스 뉴욕 공장 계획 철회",
-          "rawKeyword": "SK하이닉스 뉴욕 공장 계획 철회",
+          "keyword": "비트코인 5만 달러 붕괴",
+          "title": "비트코인 5만 달러 붕괴",
+          "rawKeyword": "비트코인 5만 달러 붕괴",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "SK하이닉스 주가",
-            "철회 뜻",
-            "철회하다",
-            "청약철회",
-            "반품철회",
-            "대출철회",
-            "네이버 반품철회",
-            "개통철회"
+            "5만달러",
+            "비트코인 시세",
+            "비트코인 전망",
+            "비트코인 갤러리",
+            "비트코인 가격",
+            "비트코인 하락이유",
+            "비트코인 차트",
+            "비트코인 도미넌스"
           ],
-          "expansionSeed": "SK하이닉스"
+          "expansionSeed": "비트코인"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "트럼프 젠슨 황 지지 재확인",
-          "title": "트럼프 젠슨 황 지지 재확인",
-          "rawKeyword": "트럼프 젠슨 황 지지 재확인",
+          "keyword": "트럼프 젠슨 황 반도체 지지",
+          "title": "트럼프 젠슨 황 반도체 지지",
+          "rawKeyword": "트럼프 젠슨 황 반도체 지지",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
@@ -50,53 +50,11 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "미국 11월 고용 감소",
-          "title": "미국 11월 고용 감소",
-          "rawKeyword": "미국 11월 고용 감소",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "미국 환율",
-            "미국증시",
-            "미국시간",
-            "미국구글",
-            "미국 이란 전쟁",
-            "미국 금리",
-            "미국 이란",
-            "미국 수도"
-          ],
-          "expansionSeed": "미국"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "전국 강한 비 예보",
-          "title": "전국 강한 비 예보",
-          "rawKeyword": "전국 강한 비 예보",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "강한나",
-            "강한울",
-            "강한선배",
-            "날씨예보",
-            "일기예보",
-            "예보링",
-            "기상청동네예보",
-            "동네예보"
-          ],
-          "expansionSeed": "강한"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
           "keyword": "굿파트너 2",
           "title": "굿파트너 2",
           "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "굿파트너 2화 등장인물",
@@ -111,109 +69,130 @@
           "expansionSeed": "굿파트너 2"
         },
         {
-          "id": "naver-6",
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "중국 해커 CIA FBI 해킹",
+          "title": "중국 해커 CIA FBI 해킹",
+          "rawKeyword": "중국 해커 CIA FBI 해킹",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "중국 환율",
+            "중국집",
+            "중국 무비자",
+            "중국 여행",
+            "중국 입국신고서",
+            "중국 이심",
+            "중국 지도",
+            "중국 비자"
+          ],
+          "expansionSeed": "중국"
+        },
+        {
+          "id": "naver-5",
           "rank": 6,
-          "keyword": "김미지 치어리더 신나는 응원",
-          "title": "김미지 치어리더 신나는 응원",
-          "rawKeyword": "김미지 치어리더 신나는 응원",
+          "keyword": "손흥민 LAFC 감독 선임",
+          "title": "손흥민 LAFC 감독 선임",
+          "rawKeyword": "손흥민 LAFC 감독 선임",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "손흥민 이적",
+            "손흥민 맨유",
+            "손흥민 경기",
+            "손흥민 나무위키",
+            "손흥민 연봉",
+            "손흥민 경기일정",
+            "손흥민 여자",
+            "손흥민 골"
+          ],
+          "expansionSeed": "손흥민"
+        },
+        {
+          "id": "naver-6",
+          "rank": 7,
+          "keyword": "미국 11월 고용 감소",
+          "title": "미국 11월 고용 감소",
+          "rawKeyword": "미국 11월 고용 감소",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "김미지 치어리더",
-            "치어리더 갤러리",
-            "이주은 치어리더",
-            "이예은 치어리더",
-            "치어리더 하지원",
-            "치어리더 순위",
-            "최희원 치어리더",
-            "하지원 치어리더"
+            "미국 환율",
+            "미국증시",
+            "미국시간",
+            "미국구글",
+            "미국 이란 전쟁",
+            "미국 금리",
+            "미국 이란",
+            "미국 수도"
           ],
-          "expansionSeed": "김미지"
+          "expansionSeed": "미국"
         },
         {
           "id": "naver-7",
-          "rank": 7,
-          "keyword": "셰필드 유나이티드 대 웨스트 햄",
-          "title": "셰필드 유나이티드 대 웨스트 햄",
-          "rawKeyword": "셰필드 유나이티드 대 웨스트 햄",
+          "rank": 8,
+          "keyword": "한준호 학력 논란 해명",
+          "title": "한준호 학력 논란 해명",
+          "rawKeyword": "한준호 학력 논란 해명",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "셰필드 웨스트햄",
-            "셰필드 유나이티드",
-            "셰필드 웬즈데이",
-            "셰필드대학교",
-            "셰필드 축구",
-            "셰필드 블랙퍼스트",
-            "셰필드 여행",
-            "셰필드 웬즈데이 FC"
+            "한준호 학력",
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호의원",
+            "한준호 아나운서",
+            "한준호 국회의원",
+            "한준호 프로필",
+            "한준호 행안부장관"
           ],
-          "expansionSeed": "셰필드"
+          "expansionSeed": "한준호"
         },
         {
           "id": "naver-8",
-          "rank": 8,
-          "keyword": "계엄 공휴일",
-          "title": "계엄",
-          "rawKeyword": "계엄",
+          "rank": 9,
+          "keyword": "국가보훈부",
+          "title": "국가보훈부",
+          "rawKeyword": "국가보훈부",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "12.3 비상계엄",
-            "계엄 뜻",
-            "계엄령",
-            "윤석열 계엄",
-            "계엄 공휴일",
-            "123계엄",
-            "비상계엄",
-            "계엄휴무"
+            "국가보훈부 장관",
+            "국가보훈부 홈페이지",
+            "국가보훈부 취업",
+            "국가보훈부 채용",
+            "국가보훈부 예산",
+            "국가보훈부 차관",
+            "국가보훈부 위치",
+            "국가보훈부 누리집"
           ],
-          "expansionSeed": "계엄"
+          "expansionSeed": "국가보훈부"
         },
         {
           "id": "naver-9",
-          "rank": 9,
-          "keyword": "축구협회 선거 개혁 TF",
-          "title": "축구협회 선거 개혁 TF",
-          "rawKeyword": "축구협회 선거 개혁 TF",
+          "rank": 10,
+          "keyword": "전국법원장회의 탄핵 반대",
+          "title": "전국법원장회의 탄핵 반대",
+          "rawKeyword": "전국법원장회의 탄핵 반대",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "대한축구협회",
-            "대한축구협회 회장",
-            "경기도축구협회",
-            "대한축구협회장",
-            "축구협회장",
-            "대전축구협회",
-            "서울시축구협회",
-            "대한미식축구협회"
+            "전국법원장회의",
+            "전국법원장회의 언제",
+            "전국법원장회의 인원수",
+            "전국법원장회의 장소",
+            "전국법원장회의 뜻",
+            "전국법원장회의 나무위키",
+            "반대매매",
+            "반대 영어로"
           ],
-          "expansionSeed": "축구협회"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "폐암 초기증상",
-          "title": "폐암",
-          "rawKeyword": "폐암",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "폐암 초기증상",
-            "폐암 4기 생존율",
-            "폐암 증상",
-            "폐암 생존율",
-            "폐암에 좋은 음식",
-            "폐암 4기",
-            "폐암 1기",
-            "폐암 검사"
-          ],
-          "expansionSeed": "폐암"
+          "expansionSeed": "전국법원장회"
         }
       ]
     },
@@ -224,35 +203,56 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "하정우 결혼식 축가 라인업",
-          "title": "하정우 결혼식 축가 라인업",
-          "rawKeyword": "하정우 결혼식 축가 라인업",
+          "keyword": "하정우 차정원 결혼식",
+          "title": "하정우 차정원 결혼식",
+          "rawKeyword": "하정우 차정원 결혼식",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
             "하정우 차정원",
+            "차정원 하정우",
             "하정우 아빠",
             "하정우 수석",
             "하정우 와인",
             "하정우 나무위키",
             "하정우 영화",
-            "하정우 동생",
-            "하정우 족보"
+            "하정우 동생"
           ],
           "expansionSeed": "하정우"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "비트코인 5만달러 붕괴",
-          "title": "비트코인 5만달러 붕괴",
-          "rawKeyword": "비트코인 5만달러 붕괴",
+          "keyword": "법원장 탄핵 규탄",
+          "title": "법원장 탄핵 규탄",
+          "rawKeyword": "법원장 탄핵 규탄",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "비트코인 5만달러",
+            "대법원장 탄핵",
+            "법원장회의",
+            "전국법원장회의",
+            "창원지방법원장",
+            "조미연 법원장",
+            "서울고등법원장",
+            "청주지방법원장",
+            "법원장날"
+          ],
+          "expansionSeed": "법원장"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "비트코인 5만 달러 붕괴",
+          "title": "비트코인 5만 달러 붕괴",
+          "rawKeyword": "비트코인 5만 달러 붕괴",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "5만달러",
             "비트코인 시세",
             "비트코인 전망",
             "비트코인 갤러리",
@@ -264,32 +264,11 @@
           "expansionSeed": "비트코인"
         },
         {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "박관천 경호처 정책관 사의",
-          "title": "박관천 경호처 정책관 사의",
-          "rawKeyword": "박관천 경호처 정책관 사의",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "보건정책관리학부",
-            "정책관 과장 차이",
-            "대통령경호처 채용",
-            "경호처장",
-            "대통령경호처",
-            "대통령 경호처장",
-            "경호처 채용",
-            "경호처 방호직"
-          ],
-          "expansionSeed": "정책관"
-        },
-        {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "이서진 화사 매력",
-          "title": "이서진 화사 매력",
-          "rawKeyword": "이서진 화사 매력",
+          "keyword": "이서진 화사 실물",
+          "title": "이서진 화사 실물",
+          "rawKeyword": "이서진 화사 실물",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
@@ -308,67 +287,11 @@
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "김건학 신상 공개",
-          "title": "김건학 신상 공개",
-          "rawKeyword": "김건학 신상 공개",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "김건학 신상공개"
-          ],
-          "expansionSeed": "김건학 신상 공개"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "신의 구슬",
-          "title": "신의 구슬",
-          "rawKeyword": "신의 구슬",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "신의 구슬 ott",
-            "신의 구슬 몇부작",
-            "신의 구슬 등장인물",
-            "신의 구슬 나무위키",
-            "신의 구슬 원작",
-            "신의 구슬 넷플릭스",
-            "신의 구슬 게임",
-            "신의 구슬 윤균상"
-          ],
-          "expansionSeed": "신의 구슬"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "오픈 ai",
-          "title": "오픈 ai",
-          "rawKeyword": "오픈 ai",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "오픈 ai 주가",
-            "오픈 ai 주식",
-            "오픈 AI란",
-            "오픈 AI 실적",
-            "오픈 ai 엔비디아",
-            "오픈 ai 적자",
-            "오픈 ai 관련주 국내",
-            "오픈 ai 소프트뱅크"
-          ],
-          "expansionSeed": "오픈 ai"
-        },
-        {
-          "id": "daum-8",
-          "rank": 8,
           "keyword": "리플리 증후군",
           "title": "리플리 증후군",
           "rawKeyword": "리플리 증후군",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "리플리 증후군 뜻",
@@ -383,39 +306,99 @@
           "expansionSeed": "리플리 증후군"
         },
         {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "한준호 학력 누락",
+          "title": "한준호 학력 누락",
+          "rawKeyword": "한준호 학력 누락",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "한준호 학력",
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호의원",
+            "한준호 아나운서",
+            "한준호 국회의원",
+            "한준호 프로필",
+            "한준호 행안부장관"
+          ],
+          "expansionSeed": "한준호"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "김건학 신상 공개",
+          "title": "김건학 신상 공개",
+          "rawKeyword": "김건학 신상 공개",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "김건학 신상공개"
+          ],
+          "expansionSeed": "김건학 신상 공개"
+        },
+        {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "무엇이든 해줄지니",
+          "title": "무엇이든 해줄지니",
+          "rawKeyword": "무엇이든 해줄지니",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "무엇이든 해줄지니 - 비서진",
+            "무엇이든 해줄지니 지수",
+            "무엇이든 해줄지니 비서진 화사",
+            "무엇이든 해줄지니 화사",
+            "무엇이든 해줄지니 비서진 11회",
+            "무엇이든 해줄지니 비서진 9회",
+            "무엇이든 해줄지니 비서진 12회",
+            "무엇이든 해줄지니 재방"
+          ],
+          "expansionSeed": "무엇이든 해줄지니"
+        },
+        {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "g20 국가",
-          "title": "g20 국가",
-          "rawKeyword": "g20 국가",
+          "keyword": "신의 구슬",
+          "title": "신의 구슬",
+          "rawKeyword": "신의 구슬",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "g20 국가 순위",
-            "g20 국가 이름",
-            "g20 국가 뜻",
-            "g20 국가 개최국",
-            "g20 국가들",
-            "g20 국가 순서",
-            "g20 국가별부채비율",
-            "g20 국가 언제"
+            "신의 구슬 ott",
+            "신의 구슬 몇부작",
+            "신의 구슬 등장인물",
+            "신의 구슬 나무위키",
+            "신의 구슬 원작",
+            "신의 구슬 넷플릭스",
+            "신의 구슬 게임",
+            "신의 구슬 윤균상"
           ],
-          "expansionSeed": "g20 국가"
+          "expansionSeed": "신의 구슬"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "이선영 아나운서",
-          "title": "이선영 아나운서",
-          "rawKeyword": "이선영 아나운서",
+          "keyword": "판사 이한영",
+          "title": "판사 이한영",
+          "rawKeyword": "판사 이한영",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "MBC 이선영 아나운서"
+            "판사 이한영 시즌2",
+            "판사 이한영 ott",
+            "판사 이한영 결말",
+            "판사이한영넷플릭스",
+            "판사이한영14회줄거리"
           ],
-          "expansionSeed": "이선영 아나운서"
+          "expansionSeed": "판사 이한영"
         }
       ]
     },
@@ -464,53 +447,11 @@
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "SK하이닉스 계획 철회",
-          "title": "SK하이닉스 계획 철회",
-          "rawKeyword": "SK하이닉스 계획 철회",
+          "keyword": "입찰비리 구속영장 기각",
+          "title": "입찰비리 구속영장 기각",
+          "rawKeyword": "입찰비리 구속영장 기각",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "SK하이닉스 주가",
-            "철회 뜻",
-            "철회하다",
-            "청약철회",
-            "반품철회",
-            "대출철회",
-            "네이버 반품철회",
-            "개통철회"
-          ],
-          "expansionSeed": "SK하이닉스"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "김미지 치어리더 신나게",
-          "title": "김미지 치어리더 신나게",
-          "rawKeyword": "김미지 치어리더 신나게",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "김미지 치어리더",
-            "네일도신나게",
-            "신나게 띄어쓰기",
-            "신나게 놀아볼까잉",
-            "신나게 노는 꿈",
-            "신나게신자는",
-            "신나게 뜻",
-            "신나게 달려간다"
-          ],
-          "expansionSeed": "김미지"
-        },
-        {
-          "id": "nate-5",
-          "rank": 5,
-          "keyword": "입찰비리 3명 기각",
-          "title": "입찰비리 3명 기각",
-          "rawKeyword": "입찰비리 3명 기각",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
           "source": "nate",
           "expansions": [
             "입찰비리 포상금",
@@ -523,6 +464,48 @@
             "전광훈 기각"
           ],
           "expansionSeed": "입찰비리"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "손흥민 LAFC 선임",
+          "title": "손흥민 LAFC 선임",
+          "rawKeyword": "손흥민 LAFC 선임",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "손흥민 이적",
+            "손흥민 맨유",
+            "손흥민 경기",
+            "손흥민 나무위키",
+            "손흥민 연봉",
+            "손흥민 경기일정",
+            "손흥민 여자",
+            "손흥민 골"
+          ],
+          "expansionSeed": "손흥민"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
+          "keyword": "이서진 화사",
+          "title": "이서진 화사",
+          "rawKeyword": "이서진 화사",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "nate",
+          "expansions": [
+            "이서진 나무위키",
+            "이서진 한지민",
+            "이서진 여자",
+            "이서진 집안",
+            "이서진 mbti",
+            "이서진 양모이불",
+            "이서진 치약",
+            "이서진 하지원"
+          ],
+          "expansionSeed": "이서진"
         }
       ]
     },
@@ -2038,11 +2021,185 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+          "title": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+          "rawKeyword": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+          "description": "스타뉴스 최신 기사 · 김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120507345675703",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "김무열 윤승아",
+            "김무열 패딩",
+            "김무열 나무위키",
+            "김무열 참교육",
+            "김무열 영화",
+            "강하늘 김무열",
+            "존시나 김무열",
+            "김무열 리즈"
+          ],
+          "expansionSeed": "김무열",
+          "ago": "19분 전",
+          "agoMinutes": 19,
+          "publishedLabel": "2026-12-04T22:48:24.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507345675703_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트 최신 이슈와 핵심 내용 정리",
+              "home": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트, 김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트 관련 확인할 점",
+              "topic": "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120507345675703",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507345675703_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "김무열 '참교육', 美 크리틱스 초이스 후보 노미네이트"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-04T23:09:12.900Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+          "title": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+          "rawKeyword": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+          "description": "스타뉴스 최신 기사 · 전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120507145550373",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "행안부장관후보",
+            "21대 대통령 후보",
+            "한전 사장 후보",
+            "장관후보",
+            "007 후보",
+            "대선후보",
+            "교육부 장관 후보",
+            "신한은행장 후보"
+          ],
+          "expansionSeed": "전도연",
+          "ago": "35분 전",
+          "agoMinutes": 35,
+          "publishedLabel": "2026-12-04T22:33:20.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507145550373_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보 최신 이슈와 핵심 내용 정리",
+              "home": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보, 전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보 관련 확인할 점",
+              "topic": "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120507145550373",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507145550373_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "전도연, 또 최초의 기록..美크리틱스초이스 여우주연상 후보"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-04T23:09:12.900Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+          "title": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+          "rawKeyword": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+          "description": "스타뉴스 최신 기사 · 서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120507041431858",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "최지훈 대표",
+            "무기징역",
+            "무기폐",
+            "무기자차 선크림",
+            "무기 종류",
+            "무기력증",
+            "장손무기",
+            "서인영 예비신랑"
+          ],
+          "expansionSeed": "서인영",
+          "ago": "54분 전",
+          "agoMinutes": 54,
+          "publishedLabel": "2026-12-04T22:13:41.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507041431858_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기 최신 이슈와 핵심 내용 정리",
+              "home": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기, 서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기 관련 확인할 점",
+              "topic": "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120507041431858",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120507041431858_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "서인영, ♥최지훈 대표 12월 재혼 이어 겹경사 터졌다.. 솔직함이 무기"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-04T23:09:12.900Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\"",
           "title": "도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\"",
           "rawKeyword": "도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\"",
           "description": "스타뉴스 최신 기사 · 도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\"",
-          "priority": 100,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120500184134638",
           "sourceLabel": "스타뉴스",
@@ -2057,8 +2214,8 @@
             "1억동"
           ],
           "expansionSeed": "도합",
-          "ago": "22분 전",
-          "agoMinutes": 22,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-04T21:46:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120500184134638_1.jpg",
           "insight": {
@@ -2094,13 +2251,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "한가인, 두 자녀 남다른 어휘력 비결 \"하루 종일 책만 읽어줘\"",
           "title": "한가인, 두 자녀 남다른 어휘력 비결 \"하루 종일 책만 읽어줘\"",
           "rawKeyword": "한가인, 두 자녀 남다른 어휘력 비결 \"하루 종일 책만 읽어줘\"",
           "description": "스타뉴스 최신 기사 · 한가인, 두 자녀 남다른 어휘력 비결 \"하루 종일 책만 읽어줘\"",
-          "priority": 99,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120418275728104",
           "sourceLabel": "스타뉴스",
@@ -2115,8 +2272,8 @@
             "남다른농수산"
           ],
           "expansionSeed": "한가인",
-          "ago": "27분 전",
-          "agoMinutes": 27,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-04T21:41:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120418275728104_1.jpg",
           "insight": {
@@ -2152,13 +2309,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 \"머리 6바늘 꿰매\"",
           "title": "'혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 \"머리 6바늘 꿰매\"",
           "rawKeyword": "'혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 \"머리 6바늘 꿰매\"",
           "description": "스타뉴스 최신 기사 · '혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 \"머리 6바늘 꿰매\"",
-          "priority": 98,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120500310246638",
           "sourceLabel": "스타뉴스",
@@ -2173,8 +2330,8 @@
             "혈액암 4기"
           ],
           "expansionSeed": "혈액암",
-          "ago": "41분 전",
-          "agoMinutes": 41,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-04T21:27:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120500310246638_1.jpg",
           "insight": {
@@ -2206,17 +2363,17 @@
               "'혈액암 투병' 진성, 아내 추락 사고 뒤늦게 알았다 \"머리 6바늘 꿰매\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:41:31.963Z"
+            "collectedAt": "2026-12-04T23:09:12.900Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "소이현, 훌쩍 큰 12세 딸에 뭉클 \"이제 눈높이 비슷..옷·신발도 공유\"",
           "title": "소이현, 훌쩍 큰 12세 딸에 뭉클 \"이제 눈높이 비슷..옷·신발도 공유\"",
           "rawKeyword": "소이현, 훌쩍 큰 12세 딸에 뭉클 \"이제 눈높이 비슷..옷·신발도 공유\"",
           "description": "스타뉴스 최신 기사 · 소이현, 훌쩍 큰 12세 딸에 뭉클 \"이제 눈높이 비슷..옷·신발도 공유\"",
-          "priority": 97,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120417215610941",
           "sourceLabel": "스타뉴스",
@@ -2231,8 +2388,8 @@
             "훌쩍 지나가다"
           ],
           "expansionSeed": "소이현",
-          "ago": "48분 전",
-          "agoMinutes": 48,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-04T21:20:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120417215610941_1.jpg",
           "insight": {
@@ -2264,17 +2421,17 @@
               "소이현, 훌쩍 큰 12세 딸에 뭉클 \"이제 눈높이 비슷..옷·신발도 공유\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:41:31.963Z"
+            "collectedAt": "2026-12-04T23:09:12.900Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "코쿤, BTS 정국과 만난 이유..\"처음부터 정국이가 불러줬으면\"",
           "title": "코쿤, BTS 정국과 만난 이유..\"처음부터 정국이가 불러줬으면\"",
           "rawKeyword": "코쿤, BTS 정국과 만난 이유..\"처음부터 정국이가 불러줬으면\"",
           "description": "스타뉴스 최신 기사 · 코쿤, BTS 정국과 만난 이유..\"처음부터 정국이가 불러줬으면\"",
-          "priority": 96,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/05/2026120423423534881",
           "sourceLabel": "스타뉴스",
@@ -2289,8 +2446,8 @@
             "코쿤 나무위키"
           ],
           "expansionSeed": "정국과",
-          "ago": "6시간 전",
-          "agoMinutes": 360,
+          "ago": "7시간 전",
+          "agoMinutes": 420,
           "publishedLabel": "2026-12-04T15:17:17.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120423423534881_1.jpg",
           "insight": {
@@ -2322,17 +2479,17 @@
               "코쿤, BTS 정국과 만난 이유..\"처음부터 정국이가 불러줬으면\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
+            "collectedAt": "2026-12-04T23:09:12.900Z"
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "구성환, 담배 피우면 1억 내놓는다 \"만약 흡연할 시 기부\"",
           "title": "구성환, 담배 피우면 1억 내놓는다 \"만약 흡연할 시 기부\"",
           "rawKeyword": "구성환, 담배 피우면 1억 내놓는다 \"만약 흡연할 시 기부\"",
           "description": "스타뉴스 최신 기사 · 구성환, 담배 피우면 1억 내놓는다 \"만약 흡연할 시 기부\"",
-          "priority": 95,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/04/2026120423052858776",
           "sourceLabel": "스타뉴스",
@@ -2379,17 +2536,17 @@
               "구성환, 담배 피우면 1억 내놓는다 \"만약 흡연할 시 기부\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
+            "collectedAt": "2026-12-04T23:09:12.900Z"
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "이선민, 금연 현상금 3000만원 공개 선언 \"제보하면 기부합니다\"",
           "title": "이선민, 금연 현상금 3000만원 공개 선언 \"제보하면 기부합니다\"",
           "rawKeyword": "이선민, 금연 현상금 3000만원 공개 선언 \"제보하면 기부합니다\"",
           "description": "스타뉴스 최신 기사 · 이선민, 금연 현상금 3000만원 공개 선언 \"제보하면 기부합니다\"",
-          "priority": 94,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/04/2026120423045792499",
           "sourceLabel": "스타뉴스",
@@ -2436,182 +2593,11 @@
               "이선민, 금연 현상금 3000만원 공개 선언 \"제보하면 기부합니다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-          "title": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-          "rawKeyword": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-          "description": "스타뉴스 최신 기사 · '2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/04/2026120423004435451",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "2026 최저시급",
-            "2026 mama",
-            "2026년 달력",
-            "2026수능",
-            "2026년 띠",
-            "2026 청룡영화상",
-            "2026 mma",
-            "2026 월드컵"
-          ],
-          "expansionSeed": "2026",
-          "ago": "2026.12.04 ・ 23:17",
-          "publishedLabel": "2026-12-04T14:17:41.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120423004435451_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\" 최신 이슈와 핵심 내용 정리",
-              "home": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\", '2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\" 관련 확인할 점",
-              "topic": "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/04/2026120423004435451",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120423004435451_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'2026 AAA' 가오슝도 교통 통제..\"팬 교통 체증 없는 공간\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-          "title": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-          "rawKeyword": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-          "description": "스타뉴스 최신 기사 · 서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/04/2026120422533395319",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "서현진 드라마",
-            "서현진 나무위키",
-            "서현진 배우",
-            "서현진 아나운서",
-            "서현진 전세",
-            "라이어 서현진",
-            "서현진 부친상",
-            "유연석 나무위키"
-          ],
-          "expansionSeed": "서현진",
-          "ago": "2026.12.04 ・ 23:04",
-          "publishedLabel": "2026-12-04T14:04:53.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120422533395319_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩' 최신 이슈와 핵심 내용 정리",
-              "home": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩', 서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩' 관련 확인할 점",
-              "topic": "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/04/2026120422533395319",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120422533395319_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "서현진 아니면 임성재?..'사망' 유연석 은신처서 칼·목걸이 발견 '충격 엔딩'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-          "title": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-          "rawKeyword": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-          "description": "스타뉴스 최신 기사 · 유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/04/2026120422211467515",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "차라리 죽여",
-            "난 차라리 웃고",
-            "차라리 날 지워버려",
-            "차라리 뜻",
-            "차라리 영어로",
-            "차라리 다 끝났다고",
-            "압구정 차라리",
-            "차라리 죽여 ott"
-          ],
-          "expansionSeed": "유연석",
-          "ago": "2026.12.04 ・ 22:53",
-          "publishedLabel": "2026-12-04T13:53:30.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120422211467515_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\" 최신 이슈와 핵심 내용 정리",
-              "home": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\", 유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\" 관련 확인할 점",
-              "topic": "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/04/2026120422211467515",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120422211467515_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "유연석, 하나뿐인 아들에게 외면 당했다..\"아빠 차라리 없어졌으면\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-04T21:09:31.695Z"
+            "collectedAt": "2026-12-04T23:09:12.900Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-04T22:11:23.413Z"
+  "updatedAt": "2026-12-04T23:11:14.298Z"
 }
