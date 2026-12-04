@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:47:25.347Z",
+  "generatedAt": "2026-12-04T19:23:55.073Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -657,69 +657,6 @@
       "at": "2026-11-30T23:49:51.185Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "d2c0467174e51114",
-      "urls": [
-        "https://apt-view.com/%eb%8c%80%ec%b6%9c-%ec%a4%91%eb%8f%84%ec%83%81%ed%99%98-%ec%88%98%ec%88%98%eb%a3%8c-%eb%a9%b4%ec%a0%9c-%ea%b8%b0%ec%a4%80%ea%b3%bc-%ec%9d%b4%ec%9e%90-%ec%a4%84%ec%9d%b4%eb%8a%94-%ea%b3%84%ec%82%b0/",
-        "https://landibagu.com/mortgage-refinance-switch-guide-2027/"
-      ],
-      "guide": {
-        "direction": "검색자는 중도상환 수수료를 면제받을 조건과 실제 이자 절감액 계산법을 몰라 지식인에서 예금해지·학자금대출 면제 여부와 혼동해 질문한다. 고수 블로그는 대환 2027처럼 특정 상품 갈아타기에 초점을 맞춰, 본인 대출이 면제 대상인지 스스로 계산하는 법은 안 짚어준다. 이 글은 대출 종류별 면제 조건표와 중도상환 시점별 이자 절감액 계산 순서를 제시해 독자가 직접 계산하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "대출 종류별(주택담보대출/학자금대출/신용대출) 중도상환수수료 면제 조건 비교표",
-          "중도상환수수료 계산 공식(잔액×수수료율×잔존기간/최장기간, 확인 필요: 대출은행 공시)",
-          "3년 경과 후 면제되는 일반 기준(확인 필요: 은행연합회 공시)",
-          "학자금대출은 중도상환수수료가 전액 면제된다는 사실",
-          "수수료 면제분과 이자 절감분을 비교한 예시 계산"
-        ],
-        "mustAvoid": [
-          "예금해지 위약금과 대출 중도상환수수료를 같은 개념으로 혼동",
-          "모든 대출에 3년 면제가 똑같이 적용된다고 단정(상품마다 기준 다름)",
-          "개인회생·신용회복 중인 사례를 일반 중도상환 계산과 섞어서 설명"
-        ],
-        "checkBefore": [
-          "본인 대출의 중도상환수수료율과 면제 시점(대출은행 앱·은행연합회 공시)",
-          "학자금대출 면제 여부(한국장학재단 공지)"
-        ],
-        "solves": [
-          "예금해지와 대출 중도상환수수료를 헷갈려 계산 못함 → 대출 종류별 수수료 공식과 예시로 구분",
-          "학자금대출 한달 안에 갚으면 수수료가 얼마인지 모름 → 전액 면제 기준과 일할계산 사례 제시",
-          "면제 조건이 은행마다 달라 내 대출 해당 여부를 모름 → 조건표로 자가진단"
-        ],
-        "actionTitles": [
-          "중도상환수수료 면제조건 확인하고 이자 줄이는 계산법",
-          "대출 중도상환 수수료 계산기로 내 수수료 미리 계산하기",
-          "학자금대출 중도상환수수료 면제 여부 바로 확인하는 법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "예금해지 or 중도상환 수수료 이자 계산",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010502&docId=448350054&answerNo=7&qb=7KSR64+E7IOB7ZmYIOuptOygnCDspITsnbQg6rOE7IKw67KV",
-          "views": 2309,
-          "answers": 10,
-          "askedAt": "2026.10.16"
-        },
-        {
-          "title": "개인회생 중 미납",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40106&docId=496035922&answerNo=5&qb=7KSR64+E7IOB7ZmYIOuptOygnCDspITsnbQg6rOE7IKw67KV",
-          "views": 538,
-          "answers": 11,
-          "askedAt": "2026.11.21"
-        },
-        {
-          "title": "지식산업센터 중도금 대출을 받으면서 받은 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60203&docId=496093247&answerNo=2&qb=7KSR64+E7IOB7ZmYIOuptOygnCDspITsnbQg6rOE7IKw67KV",
-          "views": 416,
-          "answers": 8,
-          "askedAt": "2026.11.25"
-        }
-      ]
     },
     {
       "id": "7955470d45b76ff4",
