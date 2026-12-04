@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T20:57:33.427Z",
+ "builtAt": "2026-12-04T21:07:37.023Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "SK하이닉스, 낸드 공장 계획 철회",
+   "keyword": "미국 11월 고용 감소",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-04T20:04:00.000Z",
+   "firstArticleAt": "2026-12-04T20:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로이터 \"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"",
+     "title": "美고용 쇼크…9만명 증가 예상했는데 6000명 감소",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T21:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050011"
+    },
+    {
+     "title": "美 실업률 4.0%로 하락…11월 고용, 예상 밖 6천명 감소",
      "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-04T20:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547750?sid=104"
+     "publishedAt": "2026-12-04T20:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547748?sid=104"
     },
     {
-     "title": "로이터 \"SK하이닉스, 미 뉴욕주 450억달러 낸드 공장 계획 철회\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-04T20:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981283?sid=104"
-    },
-    {
-     "title": "SK하이닉스, 뉴욕주 450억달러 낸드 공장 계획 철회",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-04T20:04:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261205010001989"
+     "title": "美 11월 고용 쇼크 속...달러 약세, 엔화환율은 '하락'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-04T20:18:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173797"
     }
    ]
   }
@@ -46,68 +46,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 2029,
-  "matched": 989,
-  "avgLeadMin": 688,
+  "matched": 998,
+  "avgLeadMin": 685,
   "recent": [
+   {
+    "keyword": "퇴직연금 유출 가능성",
+    "hitKeyword": "홍창기 이적 가능성",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 656
+   },
+   {
+    "keyword": "OECD 한국 성장률 상향",
+    "hitKeyword": "OECD 한국 성장률 상향",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 505
+   },
+   {
+    "keyword": "OECD 내년 성장률 3.1% 상향",
+    "hitKeyword": "OECD 한국 성장률 상향",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 435
+   },
+   {
+    "keyword": "SK하이닉스 공장 계획 철회",
+    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 385
+   },
+   {
+    "keyword": "SK하이닉스 낸드 공장 철회",
+    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 354
+   },
+   {
+    "keyword": "트럼프 북중회담 만날 것",
+    "hitKeyword": "트럼프 젠슨 황 엄호",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 264
+   },
+   {
+    "keyword": "SK하이닉스, 뉴욕 공장 계획 철회",
+    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 234
+   },
+   {
+    "keyword": "SK하이닉스, 미국 공장 계획 철회",
+    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 214
+   },
+   {
+    "keyword": "SK하이닉스, 낸드 공장 계획 철회",
+    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
+    "hitAt": "2026-12-05T06:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "굿파트너 2",
     "hitKeyword": "굿파트너2 후폭풍 예고",
     "hitAt": "2026-12-05T00:00:00+09:00",
     "leadMin": 25
-   },
-   {
-    "keyword": "주말 전국 많은 비",
-    "hitKeyword": "전국 주말 겨울비 예보",
-    "hitAt": "2026-12-05T00:00:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "쌍둥이 개그맨 고깃집 운영 중",
-    "hitKeyword": "박은영 쌍둥이 언니 결혼",
-    "hitAt": "2026-12-04T23:30:00+09:00",
-    "leadMin": 966
-   },
-   {
-    "keyword": "러블리즈 진 깜짝 결혼",
-    "hitKeyword": "러블리즈 진 결혼 발표",
-    "hitAt": "2026-12-04T23:30:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "우리은행 삼성생명 완파",
-    "hitKeyword": "우리은행 삼성생명 완파",
-    "hitAt": "2026-12-04T23:30:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 외도 목격",
-    "hitAt": "2026-12-04T23:00:00+09:00",
-    "leadMin": 7691
-   },
-   {
-    "keyword": "어벤져스 예매 32만 돌파",
-    "hitKeyword": "어벤져스: 둠스데이 공개",
-    "hitAt": "2026-12-04T23:00:00+09:00",
-    "leadMin": 196
-   },
-   {
-    "keyword": "어벤져스 둠스데이 돌파",
-    "hitKeyword": "어벤져스: 둠스데이 공개",
-    "hitAt": "2026-12-04T23:00:00+09:00",
-    "leadMin": 176
-   },
-   {
-    "keyword": "주말 전국 많은 비",
-    "hitKeyword": "전국 주말 호우 예보",
-    "hitAt": "2026-12-04T23:00:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "BNK, 삼성생명 3위!",
-    "hitKeyword": "우리은행 삼성생명 승리",
-    "hitAt": "2026-12-04T22:30:00+09:00",
-    "leadMin": 7389
    }
   ]
  }
