@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T14:05:12.298Z",
+ "builtAt": "2026-12-04T14:15:17.043Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 18,
+   "articles90": 21,
+   "recent20": 6,
+   "press": 20,
    "firstArticleAt": "2026-12-04T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 11월 '고용 충격'…예상 밖 전월 대비 6천명 감소",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-04T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044088?sid=104"
+    },
     {
      "title": "미국 11월 고용 6천명 줄어…예상치 밑돌아",
      "press": "yonhapnewstv.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000933164?sid=104"
     },
     {
-     "title": "[속보] 美 11월 ‘고용 충격’…예상 밖 전월 대비 6000명 감소",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570262?sid=101"
-    },
-    {
-     "title": "美 11월 '고용 충격'…비농업 일자리 예상 밖 6000명 감소·실업률 4.0%",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614618?sid=101"
+     "title": "[종합] 美 11월 비농업 고용 6000명 감소 '깜짝 쇼크'…실업률은 4.0%로 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T14:02:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204001179"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 4,
+   "articles90": 7,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-04T12:44:00.000Z",
+   "firstArticleAt": "2026-12-04T12:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T12:36:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T13:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,102 +135,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-04T13:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558661?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "러블리즈 진 깜짝 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T12:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러블리즈 진, 결혼 발표 4일 전 대놓고 럽스타…♥비연예인과 \"1년 넘게...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T13:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087120"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T13:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451056"
-    },
-    {
-     "title": "“19살에 데뷔해 어느덧 결혼” 러블리즈 진, 깜짝 발표… 유지애♥곽시...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-04T13:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706222?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "우리은행 삼성생명 완파",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T12:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여자농구 우리은행, 삼성생명 완파…이명관 19점",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T13:11:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001408210"
-    },
-    {
-     "title": "'이명관 19점' 우리은행, 삼성생명 완파",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T13:08:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/052/0002442355"
-    },
-    {
-     "title": "[AI상보] '이명관 19점' 우리은행, 삼성생명 77-58 완파…2연승 단독 4위",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T13:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001167"
-    }
-   ]
-  },
-  {
-   "keyword": "산업은행 해킹 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T12:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황...유출 가능성 조사\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T13:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442374?sid=101"
-    },
-    {
-     "title": "산업은행 \"퇴직연금 시스템 해킹 정황…유출 가능성 조사\"",
-     "press": "fins.co.kr",
-     "publishedAt": "2026-12-04T13:46:00.000Z",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110821"
-    },
-    {
-     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307246?sid=101"
     }
    ]
   },
@@ -267,76 +171,43 @@
    ]
   },
   {
-   "keyword": "한지민",
+   "keyword": "러블리즈 진 깜짝 결혼",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T12:40:00.000Z",
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T13:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이서진, 한지민에 막 대하더니 화사는 달랐나…\"예쁘니까 가능, 제일 매...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-04T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410695"
+     "title": "러블리즈 진, 결혼 발표 4일 전 대놓고 럽스타…♥비연예인과 \"1년 넘게...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T13:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087120"
     },
     {
-     "title": "\"나는 손 많이 가는 스타일\" '최정훈♥' 한지민, 여행 중 속내 고백",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T13:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649495"
+     "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T13:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005451056"
     },
     {
-     "title": "\"떨어져 있고 싶어\" 한지민, '갱년기' 발언한 이서진에 거리두기",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T12:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649469"
-    }
-   ]
-  },
-  {
-   "keyword": "김용건",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T12:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"한 방 쓸까?\" 박정수, '♥정을영'과 사실혼 중 김용건에 깜짝 발언",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649510"
-    },
-    {
-     "title": "\"손 너무 많이 가\" 박정수, 김용건 캐스팅한 나영석에 극대노",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T13:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649479"
-    },
-    {
-     "title": "[TVis] 김용건, 윤여정에 주민등록증 깠다…“동갑이라고 우기더라” (그...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-04T12:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545308"
+     "title": "“19살에 데뷔해 어느덧 결혼” 러블리즈 진, 깜짝 발표… 유지애♥곽시...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T13:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706222?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 991,
-  "avgLeadMin": 700,
+  "flagged": 2025,
+  "matched": 989,
+  "avgLeadMin": 691,
   "recent": [
    {
     "keyword": "굿파트너 2",
@@ -361,12 +232,6 @@
     "hitKeyword": "전국 주말 호우 예보",
     "hitAt": "2026-12-04T23:00:00+09:00",
     "leadMin": 25
-   },
-   {
-    "keyword": "삼성생명 신한은행 공동 1위",
-    "hitKeyword": "우리은행 삼성생명 승리",
-    "hitAt": "2026-12-04T22:30:00+09:00",
-    "leadMin": 10042
    },
    {
     "keyword": "BNK, 삼성생명 3위!",
@@ -397,6 +262,12 @@
     "hitKeyword": "러시아 핵연구소 화재",
     "hitAt": "2026-12-04T22:00:00+09:00",
     "leadMin": 8546
+   },
+   {
+    "keyword": "러시아 우크라이나 공습",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 4313
    }
   ]
  }
