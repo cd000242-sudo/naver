@@ -1361,6 +1361,18 @@ export function initHeadingImageGeneration(): void {
         // [2026-11-06] 관련 사진 찾기: 소제목 전체를 수집기에 한 번에 물어 받은 사진(칸 위치 → 사진). 못 찾은 칸은 여기에 없고, 아래 엔진 분기가 빈 칸으로 건너뛴다.
         let collectTabPrefetched = new Map<number, any>();
 
+        // [2026-12-04 customer report] "The thumbnail gets the AI mark, the subheading images do not."
+        //   This loop kept only the image URL from the engine result, so every body image reached publish
+        //   without a provider and the AI mark step skipped it as "unknown". Carry the engine name and the
+        //   collected flag; publish (imageProvenance) decides from those and never marks a collected photo.
+        const headingEngineMeta = (image: any, fallbackProvider: string): Record<string, unknown> => {
+          const provider = String(image?.provider || fallbackProvider || '').trim();
+          return {
+            ...(provider ? { provider } : {}),
+            ...(image?.isCollected === true ? { isCollected: true } : {}),
+          };
+        };
+
         const generateOne = async (heading: any, i: number): Promise<any | null> => {
           try {
             // ✅ [2026-02-24 UPDATED] 전용 썸네일은 이미 별도 생성됨 → 모든 소제목은 순수 이미지
@@ -1395,12 +1407,14 @@ export function initHeadingImageGeneration(): void {
 
             let imageUrl: string;
             let collectedMeta: Record<string, unknown> = {}; // [2026-11-06] 관련 사진 찾기로 받은 실사진의 꼬리표(출처 캡션 · AI 표시 제외). 다른 엔진에서는 비어 있다.
+            let engineMeta: Record<string, unknown> = {}; // [2026-12-04] Which engine drew this slot (AI mark at publish). Empty for searched / collected photos.
             const collectTabReady = collectTabPrefetched.get(i);
             const gsTabReady = gsTabPrefetched.get(i);
 
             if (gsTabReady) {
               // 젠스파크·Codex 구독 이미지로 한꺼번에 받은 칸 — 다시 만들지 않는다.
               imageUrl = gsTabReady.previewDataUrl || gsTabReady.filePath;
+              engineMeta = headingEngineMeta(gsTabReady, imageSource);
               appendLog(`  ✨ ${gsPrefetchLabel(imageSource)}: 한꺼번에 받은 이미지를 씁니다`, 'images-log-output');
             } else if (collectTabReady) {
               // [2026-11-06] 관련 사진 찾기: 소제목 전체를 한 번에 물어 받은 사진 — 칸마다 다시 찾지 않는다.
@@ -1447,6 +1461,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], '');
               } else {
                 throw new Error(imageResult.message || '🛒 쇼핑커넥트: 수집된 제품 이미지가 없습니다. 먼저 "쇼핑몰 이미지 수집" 버튼으로 제품 이미지를 크롤링하세요.');
               }
@@ -1468,6 +1483,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], imageSource);
               } else {
                 throw new Error(imageResult.message || '나노 바나나 프로 이미지 생성 실패');
               }
@@ -1489,6 +1505,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], imageSource);
               } else {
                 throw new Error(imageResult.message || 'DALL-E 이미지 생성 실패');
               }
@@ -1511,6 +1528,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], imageSource);
               } else {
                 throw new Error(imageResult.message || 'ImageFX 이미지 생성 실패. Google 로그인 상태를 확인해주세요.');
               }
@@ -1533,6 +1551,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], imageSource);
               } else {
                 throw new Error(imageResult.message || 'Flow 이미지 생성 실패. Google 로그인 + AI Pro 쿼터 확인 필요.');
               }
@@ -1558,6 +1577,7 @@ export function initHeadingImageGeneration(): void {
               });
               if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
                 imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
+                engineMeta = headingEngineMeta(imageResult.images[0], imageSource);
               } else {
                 throw new Error(imageResult.message || `${imageSource} 이미지 생성 실패`);
               }
@@ -1589,6 +1609,7 @@ export function initHeadingImageGeneration(): void {
             liveImagePreview.addLog(`✅ [${completedCount}/${totalHeadings}] ${String(heading.title || '').trim()} 완료`);
 
             return {
+              ...engineMeta,
               // [SPEC-NAVER-IMAGE-2026] Keep the thumbnail director's flags (provider / no-overlay / real photo).
               ...takeThumbnailDirectorMeta(headingForImage, imageUrl),
               url: imageUrl,
