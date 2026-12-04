@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T17:56:36.140Z",
+ "builtAt": "2026-12-04T18:06:39.611Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T16:33:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T16:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +43,47 @@
    ]
   },
   {
-   "keyword": "트럼프 북중회담 만날 것",
+   "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T16:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-04T16:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, ‘북중 정상회담’ 물음에 “우린 만날 것”…추가 언급은 없어",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T17:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307390?sid=104"
+     "title": "전국 법원장들, 부당한 탄핵 등 정치적 시도에 단호히 반대",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T18:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773037"
     },
     {
-     "title": "트럼프, '북중회담' 묻자 \"우린 만날 것\"‥자세한 설명 안해",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T17:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540149?sid=104"
+     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T16:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
     },
     {
-     "title": "트럼프, 북중 정상회담 질문에 짧게 \"우린 만날 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T17:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442405?sid=104"
+     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T16:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
     }
    ]
   },
   {
    "keyword": "SK하이닉스, 뉴욕공장 계획 철회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T16:35:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-04T16:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,39 +104,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-04T16:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005362252?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "재판 독립 침해 탄핵 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T16:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“부당한 탄핵 단호히 반대”…전국 법원장들 일제 성토",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T16:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057526?sid=100"
-    },
-    {
-     "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T16:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767605?sid=102"
-    },
-    {
-     "title": "[사설] 법관 이어 법원장들도 ‘정치적 탄핵’ 반대",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889391?sid=110"
     }
    ]
   }
