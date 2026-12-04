@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T16:26:02.430Z",
+ "builtAt": "2026-12-04T16:36:05.471Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "업체 대표 구속영장 기각",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T14:58:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T15:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-04T16:34:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230656"
+    },
     {
      "title": "선관위 특검, ‘150억 입찰비리’ 업체 대표 3명 구속영장 모두 기각",
      "press": "biz.chosun.com",
@@ -33,12 +39,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-04T15:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837800?sid=100"
-    },
-    {
-     "title": "'150억대 선거용품 입찰비리' 업체 대표 3명 구속영장 기각…선관위 특...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T15:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614622?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T14:57:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-04T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328270?sid=104"
+    },
     {
      "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
      "press": "news.einfomax.co.kr",
@@ -65,60 +71,60 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-04T16:12:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448148"
-    },
-    {
-     "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 ...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T16:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362250?sid=104"
     }
    ]
   },
   {
-   "keyword": "이선민",
+   "keyword": "트럼프 북중회담 만날 것",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-04T14:57:00.000Z",
+   "firstArticleAt": "2026-12-04T15:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이선민 금연 공약에 판 커졌다…구성환, \"담배 피우면 1억 기부\" ('나혼...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-04T15:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410700"
+     "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T16:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933186?sid=104"
     },
     {
-     "title": "이선민, 흡연 장면 제보 땐 3000만원 기부…구성환은 1억 공약",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-04T15:22:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629672"
+     "title": "트럼프, 북중 정상회담 질문에 “우린 만날 것”… 상대는 언급 안 해",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-04T16:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209569?sid=104"
     },
     {
-     "title": "이선민, 흡연하다 걸리면 3천만 원…낮췄던 금연 공약 다시 올렸다 (나...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T15:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087154"
+     "title": "트럼프, '북중회담' 물음에 대뜸 \"우린 만날 것이다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T16:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408217?sid=104"
     }
    ]
   },
   {
    "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-04T15:04:00.000Z",
+   "firstArticleAt": "2026-12-04T15:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 법관 이어 법원장들도 ‘정치적 탄핵’ 반대",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-04T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889391?sid=110"
+    },
     {
      "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
      "press": "imnews.imbc.com",
@@ -130,19 +136,45 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-04T15:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540140?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "코드쿤스트 앨범 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T15:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"목소리 누구야?\" 스튜디오 발칵…코드쿤스트, BTS 정국과 한국 아티스...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649545"
     },
     {
-     "title": "전국 법원장 “부당 탄핵 단호히 반대”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-04T15:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013612?sid=102"
+     "title": "코드쿤스트 깜짝 폭식, 짜장라면+피자+저스틴 비버 먹은 케이크 폭풍흡...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-04T15:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194559"
+    },
+    {
+     "title": "코드 쿤스트, \"한국 아티스트 최초로 BTS 정국과 피처링 성사\"... DPR 이안...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T15:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495996"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
+  "flagged": 2027,
   "matched": 989,
   "avgLeadMin": 688,
   "recent": [
