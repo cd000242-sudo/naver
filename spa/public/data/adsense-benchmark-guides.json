@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:13:57.153Z",
+  "generatedAt": "2026-12-04T10:20:59.743Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -240,74 +240,6 @@
       ]
     },
     {
-      "id": "3ed882bc4290aa2d",
-      "urls": [
-        "https://seniorguides.tistory.com/166",
-        "https://yhcode.tistory.com/entry/%EC%95%84%EC%9D%B4%ED%8F%B0-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A0%95%EB%A6%AC-5%EB%8B%A8%EA%B3%84-%EC%9C%84%EC%A0%AF%C2%B7%EC%95%B1-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%9C%EC%9A%A9%EB%B2%95%EA%B3%BC-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD",
-        "https://penstock100.co.kr/%ec%8b%9c%ea%b7%b8%eb%84%90-%ec%8a%a4%ed%81%ac%eb%a6%b0%ec%83%b7-%ec%b0%a8%eb%8b%a8-%ea%b0%91%ec%9e%90%ea%b8%b0-%ec%ba%a1%ec%b2%98-%ec%95%88-%eb%90%a0-%eb%95%8c-%ec%95%84%ec%9d%b4%ed%8f%b0%c2%b7/"
-      ],
-      "guide": {
-        "direction": "지식인에는 '화면캡처 방법' 질문이 몰리는데 실제로는 홈버튼 유무에 따라 캡처·녹화 버튼 조합이 다른 걸 모르는 경우가 많다. '회색 기록 버튼' 제목은 제어센터에 버튼을 추가하는 법과 녹화 중 마이크(소리) 켜는 법을 따로 다루지 않는다. 기기별 제어센터 진입법, 녹화 버튼 추가, 마이크 켜기를 순서대로 주고 화면 꺼짐·깜빡임은 별개의 디스플레이 문제로 구분해준다.",
-        "searchTargets": [
-          "아이폰 화면 녹화",
-          "아이폰 화면녹화 소리",
-          "아이폰 화면 안꺼짐",
-          "아이폰 화면 깜빡임"
-        ],
-        "mustInclude": [
-          "설정 > 제어센터 > 화면 기록 추가(기본 내장 안 된 모델 존재)",
-          "녹화 중 소리(마이크) 켜는 법: 제어센터 기록 버튼 길게 눌러 마이크 활성화",
-          "홈버튼 모델과 Face ID 모델의 제어센터 진입 스와이프 방향 차이",
-          "화면 캡처(스크린샷)와 화면 녹화는 버튼 조합이 다른 별개 기능이라는 구분",
-          "'화면 안꺼짐·꺼짐·깜빡임·어두워짐'은 녹화 설정이 아니라 자동잠금·밝기 설정 문제임을 구분"
-        ],
-        "mustAvoid": [
-          "화면 녹화 설정과 디스플레이 고장(꺼짐·깜빡임·어두워짐)을 같은 원인처럼 섞어 설명",
-          "지식인 답변 속 특정 수리업체 가격(2만5천원 등)을 공식 정보처럼 인용",
-          "미러링(에어플레이)·번역 기능을 녹화 설정과 혼동해 안내"
-        ],
-        "checkBefore": [
-          "iOS 버전·홈버튼 유무별 제어센터 UI 차이 — 애플 공식 지원 문서 확인",
-          "녹화 시 마이크 켜는 아이콘 위치가 최신 iOS에서 동일한지 — 애플 공식 지원 문서 확인"
-        ],
-        "solves": [
-          "화면캡처(녹화) 방법을 몰라 헤맴 → 기기별 제어센터 진입·녹화 버튼 추가 순서 안내",
-          "화면 녹화에 소리가 안 들어감 → 마이크 켜는 길게 누르기 설정 단계별 안내",
-          "화면이 안 꺼지거나 깜빡이는 게 녹화 설정 문제인지 고장인지 모름 → 체크리스트로 구분"
-        ],
-        "actionTitles": [
-          "아이폰 화면 녹화 방법, 소리까지 켜는 설정 순서",
-          "아이폰 화면 꺼짐·깜빡임, 녹화 설정과 구분하는 법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "iphone에서 화면캡처 방법좀...",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070401&docId=170387448&answerNo=2&qb=7JWE7J207Y+w7ZmU66m0",
-          "views": 564,
-          "answers": 3,
-          "askedAt": "2026.09.16"
-        },
-        {
-          "title": "iphone 13 pro max 화면 하얀 버벅임, 연결 불안정",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070401&docId=494277410&answerNo=3&qb=7JWE7J207Y+w7ZmU66m0",
-          "views": 218,
-          "answers": 4,
-          "askedAt": "2026.07.12"
-        },
-        {
-          "title": "아이팟 배경화면 아이폰듀오용",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070401&docId=496073652&answerNo=1&qb=7JWE7J207Y+w7ZmU66m0",
-          "views": 174,
-          "answers": 1,
-          "askedAt": "2026.11.24"
-        }
-      ]
-    },
-    {
       "id": "6ab18590cd8f9768",
       "urls": [
         "https://niscity.com/check-eligibility-criteria-living/",
@@ -489,71 +421,6 @@
           "views": 1816,
           "answers": 6,
           "askedAt": "2026.11.21"
-        }
-      ]
-    },
-    {
-      "id": "8703f8e7098f1805",
-      "urls": [
-        "https://funding.tistory.com/entry/2026%EB%85%84-11%EC%9B%94-%EC%84%9C%EC%9A%B8-%EC%95%84%ED%8C%8C%ED%8A%B8-%EB%A7%A4%EB%AC%BC-8%EB%A7%8C-%EA%B1%B4-%EC%A0%81%EC%B2%B4%EC%99%80-%ED%95%98%EB%9D%BD-%EC%A7%80%EC%97%AD-9%EA%B3%B3-%ED%99%95%EB%8C%80-%EC%A7%84%EC%A7%9C-%EC%A7%91%EA%B0%92-%EB%B3%80%EA%B3%A1%EC%A0%90%EC%9D%BC%EA%B9%8C",
-        "https://financialfragrance.com/2027-%ec%b2%ad%eb%85%84%eb%ac%b8%ed%99%94%ed%8c%a8%ec%8a%a4-34%ec%84%b8-%ed%99%95%eb%8c%80-%ec%b6%94%ec%a7%84-%ec%88%98%eb%8f%84%ea%b6%8c-%eb%b9%84%ec%88%98%eb%8f%84%ea%b6%8c-%ec%a7%80%ec%9b%90/",
-        "https://wvnco.co.kr/entry/%EC%84%9C%EC%9A%B8-%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92-%ED%95%98%EB%9D%BD-%EC%A0%84%ED%99%98-%EC%96%B8%EC%A0%9C-%EA%B8%88%EB%A6%AC-%EC%9D%B8%EC%83%81-%ED%9B%84-%EC%A7%91%EA%B0%92-%EC%98%81%ED%96%A5-4%EA%B0%80%EC%A7%80-%EC%B2%B4%ED%81%AC"
-      ],
-      "guide": {
-        "direction": "검색자는 '매물 8만건, 하락지역 9곳'이라는 숫자가 내가 보는 지역(여의도 등)에도 해당하는지, 매수·매도 타이밍을 어떻게 잡을지 몰라 막힌다. 고수 글의 '변곡점'·'금리 영향 4가지'는 전국 단위 설명이라 하락지역 9곳 명단과 지역별 가격 비교는 못 짚었다. 하락지역 9곳 리스트와 지역별 매매·전세 가격표를 주면 이 글로 끝난다.",
-        "searchTargets": [
-          "서울 아파트 매매",
-          "서울 아파트 가격",
-          "여의도 서울아파트",
-          "서울 아파트 전세"
-        ],
-        "mustInclude": [
-          "서울 아파트 매물 8만 건 적체 수치(확인 필요: 국토부·한국부동산원 통계)",
-          "하락 전환 지역 9곳 명단(확인 필요: 원문 기사)",
-          "지역별 매매·전세·월세 가격 비교표",
-          "여의도 등 특정 지역 매물·가격 추이"
-        ],
-        "mustAvoid": [
-          "특정 단지·지역을 '지금 사야 한다/팔아야 한다'로 단정",
-          "토지거래허가구역 등 다른 규제 이슈와 매물 적체 통계를 혼동"
-        ],
-        "checkBefore": [
-          "매물 8만건·하락지역 9곳 수치는 원문 기사 또는 한국부동산원 통계로 재확인"
-        ],
-        "solves": [
-          "서울 집값이 진짜 꺾였는지 궁금함 → 매물 적체 수치와 하락지역 9곳 리스트로 확인",
-          "내 지역(여의도 등)도 하락권인지 궁금함 → 지역별 매매·전세 가격 비교표 제공"
-        ],
-        "actionTitles": [
-          "서울 아파트 매매 가격, 하락 지역 9곳 리스트로 확인하기",
-          "여의도 서울아파트 포함 매물 8만건 적체 지역 비교",
-          "서울 아파트 전세·매매 가격, 변곡점 여부 체크하는 법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "부동산 전문가 형님들의 고견 여쭙습니다. (....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010501&docId=492578893&answerNo=6&qb=7ISc7Jq47JWE7YyM7Yq4",
-          "views": 391,
-          "answers": 7,
-          "askedAt": "2026.11.21"
-        },
-        {
-          "title": "서울 아파트 매수시 토지거래허가 가능할까....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60202&docId=495956413&answerNo=3&qb=7ISc7Jq47JWE7YyM7Yq4",
-          "views": 163,
-          "answers": 4,
-          "askedAt": "2026.11.16"
-        },
-        {
-          "title": "20대 30대 아파트 서울 경기도 부산 인천",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1201&docId=496083220&answerNo=2&qb=7ISc7Jq47JWE7YyM7Yq4",
-          "views": 103,
-          "answers": 2,
-          "askedAt": "2026.11.25"
         }
       ]
     },
@@ -855,67 +722,6 @@
       ]
     },
     {
-      "id": "35e2f876f038840f",
-      "urls": [
-        "https://kimboarm92.tistory.com/155",
-        "https://blog.signalplanner.co.kr/16551/"
-      ],
-      "guide": {
-        "direction": "검색자는 이다해·세븐이 택했다는 중국 산후조리원이 실제 어디인지, 한국보다 정말 좋은지, 비용이 얼마나 차이나는지 궁금해한다. 고수 글들은 연예인 소식과 산후조리원 보험 정보를 따로 다뤄 '중국 조리원 비용이 보험으로 얼마나 보장되는지'는 아직 비교해주지 않는다. 한국vs중국 조리원 비용표와 실손·태아보험 보장 체크리스트를 같이 주면 글이 끝난다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "이다해·세븐 임신·출산 발표 시점(확인 필요: 본인 SNS·소속사 공지)",
-          "화제가 된 중국 산후조리원 명칭·위치(확인 필요: 원문기사)",
-          "한국 산후조리원 평균비용 대비 중국 조리원 비용 비교표",
-          "실손보험·태아보험의 산후조리원 비용 보장 여부 조항"
-        ],
-        "mustAvoid": [
-          "이다해·세븐의 임신 경과·건강상태에 대한 사생활 추측",
-          "중국 의료·시설 안전성을 근거없이 과장하거나 폄하",
-          "원정출산(국적취득 목적) 이슈와 단순 산후조리 이슈를 혼동"
-        ],
-        "checkBefore": [
-          "이다해·세븐의 출산 관련 발표는 본인 SNS·소속사 공식 공지로 확인",
-          "해당 중국 산후조리원 명칭·시설 정보는 보도 원문기사로 확인",
-          "산후조리원 비용의 보험 보장 여부는 보험사 약관·공식 공지로 확인"
-        ],
-        "solves": [
-          "이다해 중국 산후조리원이 어디인지, 왜 화제인지 궁금 → 보도된 사실관계와 시설 특징 정리",
-          "산후조리원 비용을 보험으로 보장받을 수 있는지 모름 → 실손·태아보험 보장범위 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "한국 vs 중국 산후조리원 비용 비교 체크리스트",
-          "산후조리원 보험 보장 여부, 가입 전 확인하는 방법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "출산증명서 90년대에 포항에서 태어났",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=323445678&answerNo=1&qb=7IKw7ZuE7KGw66as7JuQIOuztOyepeuwmyDstpzsgrAg7JWM7JWE65GQ66m0",
-          "views": 649,
-          "answers": 1,
-          "askedAt": "2019.03.18"
-        },
-        {
-          "title": "원정출산 아이 미국국적 선택",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010101&docId=470075947&answerNo=1&qb=7IKw7ZuE7KGw66as7JuQIOuztOyepeuwmyDstpzsgrAg7JWM7JWE65GQ66m0",
-          "views": 505,
-          "answers": 2,
-          "askedAt": "2024.05.28"
-        },
-        {
-          "title": "원정출산 증빙",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60217&docId=445518164&answerNo=1&qb=7IKw7ZuE7KGw66as7JuQIOuztOyepeuwmyDstpzsgrAg7JWM7JWE65GQ66m0",
-          "views": 472,
-          "answers": 1,
-          "askedAt": "2023.05.13"
-        }
-      ]
-    },
-    {
       "id": "b604c7efa3213488",
       "urls": [
         "https://orbitjournal.tistory.com/entry/%EC%8B%A0%EC%9A%A9%EB%8C%80%EC%B6%9C-%EB%8C%80%ED%99%98%EB%8C%80%EC%B6%9C-%EA%B0%88%EC%95%84%ED%83%80%EA%B8%B0-%EC%95%B1%EC%9C%BC%EB%A1%9C-%EA%B8%88%EB%A6%AC-%EB%82%AE%EC%B6%94%EB%8A%94-%EB%B0%A9%EB%B2%95%EA%B3%BC-%EC%A1%B0%EA%B1%B4",
@@ -1044,67 +850,6 @@
           "views": 4205,
           "answers": 5,
           "askedAt": "2021.08.25"
-        }
-      ]
-    },
-    {
-      "id": "075ab9158e6dbe61",
-      "urls": [
-        "https://www.activitycamp.kr/feeds/7315034096493755703/comments/default",
-        "https://jcks100.com/entry/2425-%ED%8F%AC%EC%B2%9C-%EB%B0%B1%EC%9A%B4%EA%B3%84%EA%B3%A1-%EB%8F%99%EC%9E%A5%EA%B5%B0%EC%B6%95%EC%A0%9C-%EA%B8%B0%EA%B0%84-%EC%9E%85%EC%9E%A5%EB%A3%8C-%EA%B0%80%EA%B2%A9-%EC%98%88%EB%A7%A4-%EB%B0%A9%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "검색자가 막힌 지점은 '입장료가 정확히 얼마인지'와 '아이들과 가도 대기줄이 괜찮은지, 주차·온천 연계는 어떻게 짜는지'다. 고수 글은 '입장료 총정리'만 짚었고 주말 혼잡 시간대·주차 위치·한화리조트 온천 연계 동선은 비워뒀다. 입장료·체험권 가격표, 주말 혼잡 시간대, 주차 위치, 온천 연계 동선을 한 번에 표로 정리하면 이 글로 끝난다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "축제 기간 12/24~ 종료일 (확인 필요: 주최 측 공지)",
-          "입장료·눈썰매·얼음낚시 체험권 가격표 (확인 필요: 공식 홈페이지)",
-          "주말 기준 실내빙어낚시·눈썰매 대기 혼잡 정도 (확인 필요: 현장 공지)",
-          "축제장 인근 주차 정보 (확인 필요: 포천시 공지)",
-          "한화리조트 온천 연계 동선·이용 팁"
-        ],
-        "mustAvoid": [
-          "비슷한 이름의 다른 포천·백운계곡 겨울축제와 혼동하지 않기",
-          "현장에서 바뀔 수 있는 입장료를 확인 없이 단정해 적지 않기"
-        ],
-        "checkBefore": [
-          "정확한 축제 기간·입장료는 포천시·백운계곡 동장군축제 공식 공지 확인",
-          "한화리조트 온천 운영시간·요금은 리조트 공식 홈페이지 확인"
-        ],
-        "solves": [
-          "눈썰매장 주말 대기 얼마나 되나 → 주말 기준 혼잡 시간대와 대기 줄 정보 제공",
-          "축제 후 온천 사우나 연계 동선 궁금 → 한화리조트 온천 이용 팁과 연계 루트 정리",
-          "아이들과 가도 괜찮은가 → 체험별 난이도·대기 정도를 가족 단위 기준으로 정리"
-        ],
-        "actionTitles": [
-          "포천 동장군축제 입장료 총정리, 가격표로 한눈에 확인",
-          "포천 백운계곡 동장군축제 눈썰매·얼음낚시 가격 비교"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "포천 백운계곡 동장군 축제에서 즐길 수 있는....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=90102&docId=491001596&answerNo=1&qb=7Y+s7LKc67Cx7Jq06rOE6rOh64+Z7J6l6rWw7LaV7KCc",
-          "views": 154,
-          "answers": 2,
-          "askedAt": "2025.12.26"
-        },
-        {
-          "title": "포천 백운계곡 동장군 축제, 아이들과 가기 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=120929&docId=491747177&answerNo=1&qb=7Y+s7LKc67Cx7Jq06rOE6rOh64+Z7J6l6rWw7LaV7KCc",
-          "views": 136,
-          "answers": 1,
-          "askedAt": "2026.02.03"
-        },
-        {
-          "title": "포천 백운계곡 동장군 축제 후 한화리조트 온....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=90103&docId=490846843&answerNo=1&qb=7Y+s7LKc67Cx7Jq06rOE6rOh64+Z7J6l6rWw7LaV7KCc",
-          "views": 108,
-          "answers": 1,
-          "askedAt": "2025.12.19"
         }
       ]
     },
@@ -1291,75 +1036,6 @@
           "views": 195,
           "answers": 4,
           "askedAt": "2026.01.29"
-        }
-      ]
-    },
-    {
-      "id": "d52e5fd8a767fe0a",
-      "urls": [
-        "https://yjfreelifestyle.tistory.com/entry/%EB%B3%B4%EA%B2%80-%EB%A7%A4%EC%A7%81%EC%BB%AC2-%EA%B8%B0%EB%B3%B8%EC%A0%95%EB%B3%B4-%EB%B0%A9%EC%86%A1%EC%8B%9C%EA%B0%84%C2%B7%EC%B6%9C%EC%97%B0%EC%A7%84%C2%B7%EC%B4%AC%EC%98%81%EC%A7%80-%EC%8B%9C%EC%A6%8C1%EA%B3%BC-%EB%8B%AC%EB%9D%BC%EC%A7%84-%EC%A0%90",
-        "https://www.uptoinfo.com/feeds/7490538041869929087/comments/default"
-      ],
-      "guide": {
-        "direction": "검색자는 시즌2가 시즌1과 뭐가 달라졌는지, 방송시간·몇부작·OTT·촬영지가 어딘지 막막해서 검색한다. 고수 글 제목은 '통영 촬영지'를 단정하지만 지식인엔 '새로운 마을'이라는 변경 질문도 있어 장소 확정 여부가 아직 안 풀렸다. 독자는 편성표·회차·OTT·촬영지·출연진(시즌1 대비 변경)을 한 표로 정리받고 글을 끝낸다.",
-        "searchTargets": [
-          "보검매직컬2 촬영지",
-          "보검매직컬2 ott",
-          "보검 매직컬2 편성표",
-          "보검매직컬2 고경표"
-        ],
-        "mustInclude": [
-          "tvN 예능, 11월 29일 첫방송 (확인 필요: 공식 편성표)",
-          "시즌1 출연 박보검·이상이·곽동연 + 시즌2 고경표 합류 여부 (확인 필요: 공식 캐스팅 발표)",
-          "시즌1 '이용사 자격증' 미용실 콘셉트와 시즌2 콘셉트 차이 (확인 필요: 방송 소개)",
-          "촬영지/촬영장소 시즌1 대비 변경 여부 (확인 필요: 제작사 보도)",
-          "몇 부작, 재방송 편성, OTT 서비스처"
-        ],
-        "mustAvoid": [
-          "고경표 합류를 확정 사실처럼 쓰지 말 것(지식인엔 질문으로만 등장)",
-          "시즌1 촬영지·설정을 시즌2와 섞어서 혼동 유발하지 말 것",
-          "나무위키 등 비공식 출처 정보를 공식 편성 정보처럼 단정하지 말 것"
-        ],
-        "checkBefore": [
-          "tvN 공식 편성표 및 방송일정",
-          "고경표 출연 여부 공식 캐스팅 발표",
-          "촬영지 관련 제작사·보도자료"
-        ],
-        "solves": [
-          "고경표가 진짜 합류하나요? → 공식 캐스팅 발표 기준으로 확인 여부 정리",
-          "촬영지가 어디로 바뀌었나요? → 시즌1·시즌2 촬영장소 비교",
-          "몇 부작이고 어디서 보나요? → 편성시간·회차·OTT 정리"
-        ],
-        "actionTitles": [
-          "보검매직컬2 촬영지·편성표·OTT 한번에 확인하는 법",
-          "보검매직컬2 고경표 합류 여부 캐스팅 확인하는 법",
-          "보검매직컬2 재방송·OTT 다시보기 시청 방법 찾기"
-        ]
-      },
-      "at": "2026-12-01T06:34:07.501Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "보검 매직컬2, 고경표 합류로 더 재밌어질까....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3010203&docId=494305226&answerNo=5&qb=67O06rKA66ek7KeB7LusMg==",
-          "views": 471,
-          "answers": 5,
-          "askedAt": "2026.11.15"
-        },
-        {
-          "title": "보검 매직컬 시즌2, 새로운 마을에서의 이야....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=210&docId=492863486&answerNo=1&qb=67O06rKA66ek7KeB7LusMg==",
-          "views": 69,
-          "answers": 1,
-          "askedAt": "2026.04.09"
-        },
-        {
-          "title": "보검 매직컬 시즌2, 이전 시즌과 어떤 점이 달....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=210&docId=492882860&answerNo=1&qb=67O06rKA66ek7KeB7LusMg==",
-          "views": 67,
-          "answers": 1,
-          "askedAt": "2026.04.10"
         }
       ]
     },
@@ -1841,70 +1517,6 @@
           "views": 616,
           "answers": 2,
           "askedAt": "2023.05.13"
-        }
-      ]
-    },
-    {
-      "id": "ab2682b014956a60",
-      "urls": [
-        "https://expert-j.com/entry/%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8-%EC%97%B0%EB%82%A9-%ED%95%A0%EC%9D%B8-2027%EB%85%84-1%EC%9B%94-%EC%8B%A0%EC%B2%AD%ED%95%98%EB%A9%B4-%EC%96%BC%EB%A7%88-%EC%8B%A0%EC%B2%AD-%EA%B8%B0%EA%B0%84-1%EC%9B%94-1631%EC%9D%BC-%EC%97%B0%EC%84%B8%EC%95%A1-%EC%95%BD-458-%EA%B3%B5%EC%A0%9C-%EA%B3%84%EC%82%B0",
-        "https://bangulnote.com/entry/car-tax-annual-prepay-qa/"
-      ],
-      "guide": {
-        "direction": "검색자는 '1월에 내면 5% 할인'이라는 말과 실제 공제액(연세액 약 4.58%)이 안 맞아 왜 덜 깎이는지 계산이 막힌다. 고수 블로그 제목들은 신청기간과 환급 Q&A까지 다뤘다지만 지자체별 마감일 차이와 중간에 차를 팔았을 때 환급 절차는 비워둔 경우가 많다. 이 글은 공제 계산 공식, 1월 16~31일 신청표, 지역별 확인 방법, 환급 신청 순서까지 한 번에 정리해 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "신청기간 1월 16~31일, 연세액 약 4.58% 공제 수치",
-          "5% 할인율과 실제 4.58% 공제액 차이가 나는 계산 공식(잔여 개월 기준)",
-          "위택스 신청 방법과 전화 신청 가능 여부",
-          "지자체별 마감일 차이(예: 서울시, 확인 필요)",
-          "연납 후 차를 팔았을 때 환급 신청 절차"
-        ],
-        "mustAvoid": [
-          "모든 지자체 마감일이 동일하다고 일반화하지 않기",
-          "5%와 4.58%를 혼용해 독자가 할인을 못 받았다고 오해하게 하지 않기",
-          "전화신청 가능 여부를 전국 공통인 것처럼 쓰지 않기"
-        ],
-        "checkBefore": [
-          "위택스 공식 공지로 2027년 1월 연납 정확한 공제율(4.58%) 확인",
-          "거주 지자체(예: 서울시) 연납 마감일 별도 확인",
-          "차량 매도 시 환급 절차는 위택스·관할 구청 안내 확인"
-        ],
-        "solves": [
-          "1월에 내면 5%라는데 왜 실제로는 4.58%만 깎이나 → 공제 계산 공식으로 설명",
-          "자동차세 연납 신청기간과 지역별 마감일이 다른지 → 신청기간표와 확인 방법 정리",
-          "연납 신청한 차를 중간에 팔면 세금 환급받는 법 → 환급 신청 절차 안내"
-        ],
-        "actionTitles": [
-          "자동차세 연납 2027년 1월 신청, 4.58% 공제 계산법",
-          "자동차세 연납 신청기간 1월 16~31일, 환급까지 정리",
-          "자동차세 연납 할인 5%인데 왜 4.58%? 계산으로 확인"
-        ]
-      },
-      "at": "2026-12-01T17:46:40.038Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "자동차세 연납 신청으로 세금 할인 받는 방법....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40308&docId=486903420&answerNo=18&qb=7J6Q64+Z7LCo7IS47Jew64Kp7Iug7LKt6riw6rCE",
-          "views": 1778,
-          "answers": 20,
-          "askedAt": "2026.08.13"
-        },
-        {
-          "title": "자동차세 연납 신청, 지역별로 납부 기한이 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40308&docId=491664912&answerNo=3&qb=7J6Q64+Z7LCo7IS47Jew64Kp7Iug7LKt6riw6rCE",
-          "views": 229,
-          "answers": 4,
-          "askedAt": "2026.01.31"
-        },
-        {
-          "title": "자동차세 연납 신청기간과 할인율이 궁금합....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=493143043&answerNo=1&qb=7J6Q64+Z7LCo7IS47Jew64Kp7Iug7LKt6riw6rCE",
-          "views": 578,
-          "answers": 1,
-          "askedAt": "2026.04.27"
         }
       ]
     },
@@ -2706,124 +2318,6 @@
       ]
     },
     {
-      "id": "745307ac3e298886",
-      "urls": [
-        "https://ezecon.co.kr/invest/warren-buffett-dies-at-96-berkshire-hathaway/"
-      ],
-      "guide": {
-        "direction": "검색자는 '오마하의 현인'이 누구를 가리키는 호칭인지, 왜 워런 버핏에게 붙었는지부터 막혀 자동완성으로 '오마하 현인 뜻'을 찾는다. 고수 블로그 제목은 속보 전달에 그쳐 호칭 유래, 생애·투자 철학 요약, 버크셔 해서웨이 후계 구도 같은 정리 정보를 담지 않는다. 이 글은 호칭 뜻풀이와 생애·투자 연표, 후계자 정보를 표로 정리해 궁금증을 한 번에 끝내준다.",
-        "searchTargets": [
-          "오마하 현인",
-          "오마하 현인 뜻"
-        ],
-        "mustInclude": [
-          "'오마하의 현인' 호칭의 유래와 뜻풀이",
-          "사망 일시·장소·향년 96세 (확인 필요: 버크셔 해서웨이 공식 발표/통신사 부고기사)",
-          "주요 투자 이력·대표 명언 요약표",
-          "가치투자 철학 핵심 키워드 정리"
-        ],
-        "mustAvoid": [
-          "다른 유명 투자자(조지 소로스 등)와 호칭·경력 혼동"
-        ],
-        "checkBefore": [
-          "'오마하의 현인' 호칭 유래 정확성 확인 (경제 사전/공신력 있는 전기 자료)"
-        ],
-        "solves": [
-          "오마하의 현인이 누구이고 무슨 뜻인지 모르는 문제 → 호칭 유래와 버핏 약력을 정리해 설명",
-          "별세 소식의 정확한 사실이 궁금한 문제 → 확인된 날짜·나이·경위를 표로 정리"
-        ],
-        "actionTitles": [
-          "오마하 현인 워런 버핏 생애와 투자철학 한눈에 확인",
-          "워런 버핏 별세, 버크셔 해서웨이 후계자 정리 확인"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "한남뉴타운과 송도국제도시중 어떤것을 선택....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=402&docId=35072811&answerNo=3&qb=7Jik66eI7ZWYIO2YhOyduCDsp4Dri6Qg7Yis7J6QIOq3gOyerA==",
-          "views": 20207,
-          "answers": 3,
-          "askedAt": "2008.10.27"
-        },
-        {
-          "title": "한국경제 생글생글 경제상식퀴즈(323회 ~ 351회....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4&docId=157498157&answerNo=0&qb=7Jik66eI7ZWYIO2YhOyduCDsp4Dri6Qg7Yis7J6QIOq3gOyerA==",
-          "views": 848,
-          "answers": 0,
-          "askedAt": "2012.09.01"
-        }
-      ]
-    },
-    {
-      "id": "fb42fea06b5893ea",
-      "urls": [
-        "https://naver-doc.com/life/invest/lh-%ec%b2%ad%ec%95%bd-%eb%8b%b9%ec%b2%a8-%ed%9b%84-%ea%b0%80%ec%9e%a5-%eb%a8%bc%ec%a0%80-%ed%99%95%ec%9d%b8%ed%95%b4%ec%95%bc-%ed%95%a0-%ea%b2%83/"
-      ],
-      "guide": {
-        "direction": "검색자는 당첨 발표를 언제·어떻게 조회하는지, 그리고 '당첨'이 확정인지 예비인지 구분하지 못해 막힌다. 고수 블로그 제목은 '가장 먼저 확인해야 할 것'이라 말하면서도 청약통장 해지 시점, 기존 전세·임대 계약 처리 순서처럼 실제 실수 지점은 짚지 않는다. 이 글은 발표 조회법→당첨 뜻 구분→통장 해지 시점→기존 계약 처리 순으로 체크리스트를 제시해 끝낸다.",
-        "searchTargets": [
-          "lh청약 당첨 조회",
-          "LH 청약 당첨 발표 시간",
-          "lh청약 당첨 후 입주시기",
-          "LH 청약 당첨 뜻"
-        ],
-        "mustInclude": [
-          "당첨자 발표 후 청약통장은 계약 체결 이후 해지해야 한다는 시점 체크리스트",
-          "중기청·행복주택 등 기존 임대 계약 중 당첨 시 처리 순서(임대인 협의, 기관 동시 상담)",
-          "'당첨'과 '예비자' 뜻 구분표",
-          "당첨 조회 경로(LH청약플러스 마이페이지) (확인 필요: LH청약플러스 공식)",
-          "유형별(신혼희망타운·행복주택 등) 중복신청 가능 여부 (확인 필요: 해당 공고문)"
-        ],
-        "mustAvoid": [
-          "고객센터 전화로 청약 취소가 된다는 식의 잘못된 안내",
-          "공고마다 다른 입주시기를 하나의 숫자로 일반화",
-          "신혼희망타운·행복주택 등 유형별 규정을 섞어서 설명"
-        ],
-        "checkBefore": [
-          "입주 예정시기와 계약 조건은 해당 공고문에서 확인",
-          "통장 해지 가능 시점은 LH 공고문·고객센터 공지에서 확인"
-        ],
-        "solves": [
-          "'당첨 후 청약통장 언제 해지?' → 계약체결 이후 해지해야 하는 시점과 이유 안내",
-          "'중기청 전세 계약 중 당첨되면?' → LH·기존 기관 동시 상담 순서 제공",
-          "'당첨 발표 몇시?' → 조회 경로와 발표 시간대 정리"
-        ],
-        "actionTitles": [
-          "LH청약 당첨 후 청약통장 해지 시점, 지금 확인하세요",
-          "lh청약 당첨 조회 방법과 발표 시간, 지금 확인하기"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "lh 신혼희망타운 당첨 후 주택청약통장해지",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40203&docId=494789495&answerNo=4&qb=bGgg7LKt7JW9IOuLueyyqCDqsIDsnqUg66i87KCA",
-          "views": 255,
-          "answers": 6,
-          "askedAt": "2026.09.04"
-        },
-        {
-          "title": "전세사기 lh매입 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4020201&docId=495972435&answerNo=2&qb=bGgg7LKt7JW9IOuLueyyqCDqsIDsnqUg66i87KCA",
-          "views": 191,
-          "answers": 5,
-          "askedAt": "2026.11.16"
-        },
-        {
-          "title": "중기청 전세계약중 LH(행복주택) 청약 당첨 시",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4020201&docId=494094110&answerNo=2&qb=bGgg7LKt7JW9IOuLueyyqCDqsIDsnqUg66i87KCA",
-          "views": 152,
-          "answers": 3,
-          "askedAt": "2026.06.29"
-        }
-      ]
-    },
-    {
       "id": "09868f9f76404b33",
       "urls": [
         "https://cheerful24.com/%eb%a7%88%ec%9d%b4%eb%84%88%ec%8a%a4%ed%86%b5%ec%9e%a5-%ec%8b%a0%ec%9a%a9%ec%a0%90%ec%88%98-%ec%96%bc%eb%a7%88%eb%82%98-%eb%96%a8%ec%96%b4%ec%a7%88%ea%b9%8c-%ea%b0%9c%ec%84%a4%c2%b7%ec%82%ac%ec%9a%a9/"
@@ -2884,59 +2378,6 @@
           "views": 708,
           "answers": 3,
           "askedAt": "2022.04.21"
-        }
-      ]
-    },
-    {
-      "id": "99197ccf59bb8e84",
-      "urls": [
-        "https://vyomakesa.com/%ea%b8%88%ec%9c%b5%ea%b8%b0%ea%b4%80%eb%b3%84-%ec%a0%95%ea%b8%b0%ec%a0%81%ea%b8%88-best-10/",
-        "https://vyomakesa.com/%ea%b8%88%ec%9c%b5%ea%b8%b0%ea%b4%80%eb%b3%84-%ec%a0%95%ea%b8%b0%ec%98%88%ea%b8%88-best-10/"
-      ],
-      "guide": {
-        "direction": "검색자는 '오늘' 기준으로 어디 적금 금리가 가장 높은지, 또 자신 조건(미성년자 등)으로 가입 가능한지 궁금해한다(지식인: 18살 자퇴생 적금 질문). 고수 글들은 날짜별 금리만 나열하고 가입조건(나이·최소금액·비과세 여부)은 다루지 않는다. 이 글은 은행·저축은행·농협·신협·새마을금고 금리를 조건표로 정리해 검색자가 표만 보고 끝내게 해야 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "12월 2일 기준 은행/저축은행/농협/신협/새마을금고별 금리 비교표(확인 필요: 각사 공시일)",
-          "36개월 만기 등 기간별 최고금리 상품명과 수치(확인 필요: 최신 공시 기준)",
-          "저축은행 vs 시중은행 금리차 비교"
-        ],
-        "mustAvoid": [
-          "지식인 답변 속 과거 금리(수협 5.0%, 광주은행 4%대 등)를 현재 금리처럼 인용",
-          "예금자보호 한도 설명 없이 특정 저축은행을 보장처럼 추천"
-        ],
-        "checkBefore": [
-          "각 은행·저축은행 공식 홈페이지 또는 금융상품통합비교공시(파인)에서 최신 금리 확인",
-          "비과세 적금 조건은 해당 기관 공지로 확인"
-        ],
-        "solves": [
-          "오늘 기준 어디 적금금리가 제일 높은지 모르겠다 → 12월 2일자 은행별 최고금리 표로 정리(확인 필요: 공시 기준)",
-          "미성년자도 가입되는 적금이 있는지 모르겠다 → 가입대상 조건을 별도 표시",
-          "저축은행과 은행 금리차가 얼마나 나는지 모르겠다 → 업권별 비교표 제공"
-        ],
-        "actionTitles": [
-          "12월 2일 정기적금 금리비교, 은행별 조건표로 확인",
-          "정기예금 금리비교, 농협·신협·저축은행까지 한번에",
-          "미성년자 적금 가입조건, 오늘자 금리표로 확인하기"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "18살 자퇴생 적금관련 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40101&docId=35017713&answerNo=2&qb=7Jik64qY7J6QIOydgO2WieuzhCDsoJXquLDsoIHquIgg7KCA7LaV7J2A7ZaJIOuGje2YkQ==",
-          "views": 1124,
-          "answers": 2,
-          "askedAt": "2008.09.24"
-        },
-        {
-          "title": "(내공) 제가 예금 이나 적금 좀 하고 싶어서 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40101&docId=33906747&answerNo=5&qb=7Jik64qY7J6QIOydgO2WieuzhCDsoJXquLDsoIHquIgg7KCA7LaV7J2A7ZaJIOuGje2YkQ==",
-          "views": 682,
-          "answers": 4,
-          "askedAt": "2006.10.10"
         }
       ]
     },
@@ -3806,71 +3247,6 @@
           "views": 72,
           "answers": 3,
           "askedAt": "2026.09.22"
-        }
-      ]
-    },
-    {
-      "id": "47fbcd2af754396e",
-      "urls": [
-        "https://healphy.co.kr/%ed%9a%8c%ec%a0%84%ea%b7%bc%ea%b0%9c%ed%8c%8c%ec%97%b4-%ec%88%98%ec%88%a0/"
-      ],
-      "guide": {
-        "direction": "수술 여부를 묻는 검색자는 부분파열인지 완전파열인지에 따라 기준이 갈린다는 것까지는 알지만 본인 상태에 맞는 구체적 기준표를 못 찾아 헤맨다. 고수 블로그 제목은 수술 여부 판단까지만 다루고, 수술을 선택했을 때 이어지는 비용·보험·재활시기·음주 제한 같은 후속 질문은 비워둔다. 이 글은 파열 크기별 비수술·수술 갈림 기준표와 수술 후 비용·재활 일정을 한 번에 정리해 끝까지 읽히게 한다.",
-        "searchTargets": [
-          "회전근개파열 수술비용",
-          "회전근개파열 수술 후 통증",
-          "회전근개파열 수술 보험",
-          "회전근개파열 수술후 재활시기"
-        ],
-        "mustInclude": [
-          "부분파열·완전파열 등 파열 크기별 비수술과 수술 갈림 기준표(확인 필요: 병원 진료 기준)",
-          "수술비용 대략 범위와 실손보험 적용 여부(확인 필요: 병원 수가·보험사 공지)",
-          "수술 후 보조기 착용 기간과 재활 단계별 재활시기 일정",
-          "수술 후 통증 관리 방법과 음주 제한 기간"
-        ],
-        "mustAvoid": [
-          "특정 병원·의사를 \"명의\"로 단정 추천(의료광고법 저촉 위험)",
-          "비수술로 방치해도 괜찮다는 식의 과장된 안심 유도",
-          "의사 진단 없이 파열 범위만으로 수술 여부를 단정"
-        ],
-        "checkBefore": [
-          "파열 크기별 치료 기준은 정형외과 공식 진료 가이드라인으로 확인",
-          "수술비용·실손보험 적용 범위는 최신 병원 수가표·보험사 공지로 확인"
-        ],
-        "solves": [
-          "\"꼭 수술해야 하나\" 고민 → 파열 크기·통증 지속기간별 비수술/수술 기준표 제공",
-          "수술 결정 후 비용·보험이 또 궁금해지는 문제 → 수술비용·보험 적용 범위를 이어서 정리",
-          "\"수술 후 보조기·음주·재활시기\"가 막연함 → 단계별 재활 일정 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "회전근개파열 수술비용과 보험 적용 범위 한눈에 확인하기",
-          "회전근개파열 수술 여부 판단 기준표로 바로 확인하기"
-        ]
-      },
-      "at": "2026-12-02T16:02:50.662Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "어깨회전근개파열수술 꼭 해야 할까요? ㅜㅜ(....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496027487&answerNo=1&qb=7ZqM7KCE6re86rCc7YyM7Je0IOyImOyIoCDtlbTslbwg7ZWg6rmMIOu5hOyImOyIoA==",
-          "views": 73,
-          "answers": 1,
-          "askedAt": "2026.11.20"
-        },
-        {
-          "title": "회전근개 부분파열 진단받았어요, 수술 없이 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=495894330&answerNo=1&qb=7ZqM7KCE6re86rCc7YyM7Je0IOyImOyIoCDtlbTslbwg7ZWg6rmMIOu5hOyImOyIoA==",
-          "views": 59,
-          "answers": 1,
-          "askedAt": "2026.11.10"
-        },
-        {
-          "title": "회전근개파열 비수술적치료 문의(파주 운정 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70308&docId=496017679&answerNo=1&qb=7ZqM7KCE6re86rCc7YyM7Je0IOyImOyIoCDtlbTslbwg7ZWg6rmMIOu5hOyImOyIoA==",
-          "views": 41,
-          "answers": 1,
-          "askedAt": "2026.11.19"
         }
       ]
     },
