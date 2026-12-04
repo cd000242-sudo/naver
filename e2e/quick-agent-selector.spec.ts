@@ -4,6 +4,9 @@ import fs from 'node:fs/promises';
 import { createElectronTestProfile, closeElectronApp, closeElectronTestSession, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 let profile: ElectronTestProfile, app: ElectronApplication, page: Page;
+// The connection row reports the real Codex CLI on the machine. The GitHub release runner has none, so the
+// truthful state there is "설치 필요"; on the owner's PC (Codex installed and signed in) it must read "연결됨".
+const codexIsOnThisMachine = process.env.GITHUB_ACTIONS !== 'true';
 async function launch() {
   app = await electron.launch({ args: [path.join(__dirname, '..', 'dist/main.js')], cwd: path.join(__dirname, '..'), env: { ...process.env, ...profile.env } });
   page = await waitForMainWindow(app);
@@ -41,11 +44,11 @@ test('settings and header stay in sync and connection management opens without s
   const agent = page.locator('#login-manage-dialog [data-site="agent-codex"]');
   await expect(agent.locator('[data-action="install"]')).toBeVisible();
   await agent.locator('[data-action="check"]').click();
-  await expect(agent).toContainText('현재 상태: 연결됨');
+  await expect(agent).toContainText(codexIsOnThisMachine ? '현재 상태: 연결됨' : '현재 상태: 설치 필요');
   await page.locator('#login-manage-dialog [data-action="close"]').click();
   await page.locator('[data-quick-refresh]').click();
   await expect(page.locator('[data-quick-refresh]')).toBeEnabled();
-  await expect(page.locator('[data-quick-agent="codex"]')).toContainText('연결됨');
+  if (codexIsOnThisMachine) await expect(page.locator('[data-quick-agent="codex"]')).toContainText('연결됨');
 });
 
 test('header controls remain reachable in cream, dark and narrow layouts', async () => {
