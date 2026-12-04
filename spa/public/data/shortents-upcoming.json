@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T11:44:23.785Z",
+ "builtAt": "2026-12-04T11:54:26.892Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "조희대 탄핵",
    "sources": [
     "google"
    ],
-   "articles90": 49,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-04T10:15:00.000Z",
+   "articles90": 45,
+   "recent20": 4,
+   "press": 35,
+   "firstArticleAt": "2026-12-04T10:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"부당한 탄핵, 단호히 반대\"…이 시각 대법원",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408194?sid=102"
+    },
+    {
+     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837788?sid=100"
+    },
     {
      "title": "법원장들 \"부당한 탄핵 시도에 단호히 반대\" 공동입장",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-04T11:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933137?sid=161"
-    },
-    {
-     "title": "‘탄핵 반대’ 내건 법원장들…사법파동 전운 고조",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-04T11:38:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323109&inflow=N"
-    },
-    {
-     "title": "전국 법원장 46명 모였다…조희대 \"시련 속에서도 사명 다해야\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-04T11:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981278?sid=102"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 6,
-   "press": 35,
-   "firstArticleAt": "2026-12-04T10:15:00.000Z",
+   "articles90": 41,
+   "recent20": 4,
+   "press": 33,
+   "firstArticleAt": "2026-12-04T10:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"부당한 탄핵, 단호히 반대\"…이 시각 대법원",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408194?sid=102"
+    },
+    {
+     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837788?sid=100"
+    },
     {
      "title": "‘탄핵 반대’ 내건 법원장들…사법파동 전운 고조",
      "press": "newstomato.com",
      "publishedAt": "2026-12-04T11:38:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323109&inflow=N"
-    },
-    {
-     "title": "법원장들 \"부당한 탄핵 시도에 단호히 반대\" 공동입장",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933137?sid=161"
-    },
-    {
-     "title": "\"재판 이유로 사법독립 위협… 헌법질서 아래 용인 안 돼\"",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-04T11:32:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230649"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T10:18:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-04T10:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T11:44:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
+    },
     {
      "title": "이 대통령, 내란 특수본 방문…“누구도 내란 꿈꿀 수 없도록 수사해야...",
      "press": "viva100.com",
@@ -98,12 +104,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-04T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009328217?sid=100"
-    },
-    {
-     "title": "이 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408187?sid=100"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T10:18:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T10:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,12 +172,44 @@
    ]
   },
   {
+   "keyword": "이선영 가슴 붕대 고백",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T10:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"임신 8개월, 가슴 붕대로 싸맸다\"…이선영 아나운서 고백, 왜?",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T11:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005451049"
+    },
+    {
+     "title": "이선영 아나운서, 임신 7개월에 붕대까지 감았다…“가슴 부각 싫어”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-04T11:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545302"
+    },
+    {
+     "title": "이선영 아나, \"임신 중 가슴에 붕대 감고 뉴스 진행…가슴 큰게 싫었다...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-04T10:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472419"
+    }
+   ]
+  },
+  {
    "keyword": "조슈아 웡 항소",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-04T10:45:00.000Z",
    "exclusive": false,
@@ -202,45 +234,13 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014364901?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "주사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T10:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649401"
-    },
-    {
-     "title": "주사액에 락스 섞은 방사선사 구속영장",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T11:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293595"
-    },
-    {
-     "title": "환자들 주사액에 몰래 락스·세제…경찰, 방사선사 구속영장 신청",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-04T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981254?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 982,
-  "avgLeadMin": 684,
+  "flagged": 2029,
+  "matched": 981,
+  "avgLeadMin": 685,
   "recent": [
    {
     "keyword": "박기영, 국민주권의 날 악플에 애통",
