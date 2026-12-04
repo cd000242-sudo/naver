@@ -23,12 +23,13 @@ test('제휴 관리자 세션은 기존 계정과 서버 인증을 모두 확인
     replace('fetch', async () => ({ json: async () => ({ ok: true, session: { token: 'test-only' } }) }));
     try {
         const api = await vite.ssrLoadModule('/src/lib/affiliateAdminSession.ts');
-        const { default: Admin, AffiliateConsoleLinks } = await vite.ssrLoadModule('/src/components/leword/AffiliateAdmin.tsx');
+        const { default: Admin } = await vite.ssrLoadModule('/src/components/leword/AffiliateAdmin.tsx');
         const beforeLogin = renderToStaticMarkup(createElement(Admin));
-        assert.match(beforeLogin, /관리자 로그인/);
-        assert.doesNotMatch(beforeLogin, /partners\.coupang\.com/);
-        const links = renderToStaticMarkup(createElement(AffiliateConsoleLinks));
-        for (const url of ['partners.coupang.com', 'brandconnect.naver.com', 'sharelink.toss.im', 'tab=keys']) assert.ok(links.includes(url));
+        assert.equal(beforeLogin, '');
+        const { isListedOperator } = await vite.ssrLoadModule('/src/lib/affiliateOperator.ts');
+        assert.equal(isListedOperator('member', 'owner'), false);
+        assert.equal(isListedOperator('', ''), false);
+        assert.equal(isListedOperator('Owner', 'owner'), true);
         const auth = await vite.ssrLoadModule('/src/lib/lewordAuth.ts');
         const admin = await vite.ssrLoadModule('/src/lib/adminApi.ts');
         localStorage.setItem(auth.LEWORD_SESSION_KEY, JSON.stringify({ userId: 'one', savedAt: 'start' }));

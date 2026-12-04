@@ -7,7 +7,8 @@ import { AFFILIATE_LANES, type LaneId } from './affiliateLanes';
 import { affiliateTitle, recommendationReason } from '../../lib/recommendationView.mjs';
 import { assessAffiliateRecommendation } from '../../lib/affiliateRecommendation.mjs';
 import { useEvidenceClock } from './useEvidenceClock';
-import { publicProductUrl } from '../../lib/affiliateMemberShare.mjs';
+import { officialIssueUrl, publicProductUrl } from '../../lib/affiliateMemberShare.mjs';
+import { loadUserKeys } from '../../lib/userKeys';
 import { useLewordSession } from '../../lib/useLewordSession';
 import MemberAffiliateShare from './MemberAffiliateShare';
 import { campaignFreshness } from '../../lib/affiliateFreshness.mjs';
@@ -168,6 +169,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
 
     const active = AFFILIATE_LANES.find((item) => item.id === lane)!;
     const member = useLewordSession()?.userId || '';
+    const memberSpace = loadUserKeys().brandconnectSpaceId;
     const campaigns = lane === 'coupang' ? null : (snapshot?.sites?.[lane] ?? null);
     const freshness = campaignFreshness(snapshot, lane, nowMs);
     const assessed = (campaigns?.items || []).map(item => {
@@ -206,6 +208,18 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
 
     return (
         <>
+            <nav aria-label="회원용 제휴 플랫폼 로그인" style={{ padding: 16, marginBottom: 16, border: '1px solid var(--lw-line)', borderRadius: 12, background: 'var(--lw-surface)' }}>
+                <strong>내 제휴 계정으로 로그인</strong>
+                <p style={{ margin: '4px 0 10px' }}>본인 계정으로 상품 링크를 발급한 뒤, 아래 상품 카드에서 내 링크와 이미지를 함께 복사하세요.</p>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                    {AFFILIATE_LANES.map(platform => (
+                        <a key={platform.id} className="lw-act lw-act-gold" href={officialIssueUrl(platform.id, memberSpace)}
+                            target="_blank" rel="noreferrer" onClick={() => { setLane(platform.id); setCategory('전체'); }}>
+                            {platform.label} 로그인 ↗
+                        </a>
+                    ))}
+                </div>
+            </nav>
             <TabIntro
                 title="제휴 황금키워드"
                 desc="월 검색량이 블로그 문서수보다 많은 상품에서 지금 쓸 후보를 고릅니다. 카드에서 최근 검색 추이 또는 계절 근거와 구매 관련 검색어를 확인하세요."

@@ -101,13 +101,31 @@ test('제휴 키는 저장한 회원에게만 보이고 이전 앱·클라우드
     };
     await api.analyzeKeyword('keyword');
     await api.createCoupangDeeplink('https://www.coupang.com/vp/products/123');
-    await api.fetchAffiliateBoard();
     await api.fetchCoupangProducts('상품');
     assert.deepEqual(requests['keyword-analyze'], { ...naverKeys, youtubeKey: 'youtube-C' });
     assert.deepEqual(requests['keyword-coupang-deeplink'], coupangKeys);
     assert.deepEqual(requests['keyword-coupang'], coupangKeys);
-    assert.deepEqual(requests['keyword-coupang-board'], { ...naverKeys, ...coupangKeys });
     session('member-B');
     await api.createCoupangDeeplink('https://www.coupang.com/vp/products/123');
     assert.deepEqual(requests['keyword-coupang-deeplink'], {});
+
+    let captured;
+    const collectedAt = '2026-12-01T09:00:00Z';
+    const products = [{ name: '수납 선반', keyword: '수납 선반', url: 'https://www.coupang.com/vp/products/123' }];
+    globalThis.fetch = async (url, options) => {
+        captured = { url, options };
+        return Response.json({ collectedAt, products });
+    };
+    const get = t.mock.method(storage, 'getItem');
+    const board = await api.fetchAffiliateBoard();
+    assert.deepEqual(board.data, { collectedAt, products });
+    assert.equal(get.mock.callCount(), 0, '목록 조회에는 회원 키와 라이선스 조회가 필요 없다');
+    assert.equal(captured.url, '/data/coupang-affiliate-board.json');
+    assert.equal(captured.options.method || 'GET', 'GET');
+    assert.equal(captured.options.credentials, 'omit');
+    assert.equal(captured.options.body, undefined);
+    globalThis.fetch = async () => Response.json({ products: [] });
+    assert.equal((await api.fetchAffiliateBoard()).ok, false);
+    globalThis.fetch = async () => new Response(null, { status: 404 });
+    assert.equal((await api.fetchAffiliateBoard()).ok, false);
 });

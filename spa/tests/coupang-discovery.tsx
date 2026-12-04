@@ -17,12 +17,11 @@ const products = [
     { ...base, name: '테스트 접이식 수납 바구니', keyword: '테스트 바구니', url: 'https://link.coupang.com/a/fixture3', source: '골드박스 특가', bestRank: 1 },
     { ...base, name: '테스트 틈새 청소 브러시', keyword: '테스트 브러시', url: 'https://link.coupang.com/a/fixture4', measuredAt: '2020-01-01T00:00:00Z' },
 ];
-window.fetch = async (_url, options) => {
-    const action = JSON.parse(String(options?.body || '{}')).action;
-    if (action !== 'keyword-coupang-board') throw new Error('Fixture blocks all other requests');
+window.fetch = async (url, options) => {
+    if (url !== '/data/coupang-affiliate-board.json' || options?.body || options?.credentials !== 'omit') throw new Error('Fixture blocks all other requests');
     document.getElementById('network')!.textContent = `모의 API 호출 ${++calls}회 · 외부 네트워크 차단`;
-    return new Response(JSON.stringify({ ok: true, needsKeys: false, products }), { headers: { 'Content-Type': 'application/json' } });
+    return Response.json({ collectedAt: base.measuredAt, products });
 };
-createRoot(document.getElementById('root')!).render(<><LewordStyles /><CoupangBoard onAnalyze={keyword => {
+createRoot(document.getElementById('root')!).render(<><LewordStyles /><CoupangBoard member="" onAnalyze={keyword => {
     document.getElementById('network')!.textContent += ` · 분석 대상 ${keyword}`;
 }} /></>);

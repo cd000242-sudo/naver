@@ -43,10 +43,17 @@ export function shareStorageKey(member, lane, { productId, canonical, brand, nam
 }
 
 export function officialIssueUrl(lane, spaceId = '') {
+  if (lane === 'coupang') return 'https://partners.coupang.com/';
   if (lane === 'toss') return 'https://sharelink.toss.im/links/recommended-products';
   if (lane === 'brandconnect') return /^[\w-]+$/.test(spaceId)
     ? 'https://brandconnect.naver.com/' + spaceId + '/affiliate/products' : 'https://brandconnect.naver.com/';
   return '';
+}
+
+export function clipboardIssuedLink(lane, text) {
+  const urls = String(text || '').match(/https:\/\/[^\s<>"']+/gi) || [];
+  const links = new Set(urls.map(url => issuedLink(lane, url.replace(/[).,\]]+$/, ''))).filter(Boolean));
+  return links.size === 1 ? [...links][0] : '';
 }
 
 export function productImageUrl(value) { return httpsUrl(value)?.href || ''; }

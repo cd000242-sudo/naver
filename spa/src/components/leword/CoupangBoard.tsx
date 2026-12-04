@@ -24,17 +24,17 @@ import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '.
 function CoupangBoard({ onAnalyze, member, lane = 'coupang' }: { member: string; onAnalyze: (keyword: string) => void; lane?: LaneId }) {
     const [rows, setRows] = useState<AffiliateProduct[] | null>(null);
     const nowMs = useEvidenceClock();
-    const [state, setState] = useState<'idle' | 'loading' | 'ready' | 'needs-keys' | 'error'>('idle');
+    const [state, setState] = useState<'loading' | 'ready' | 'error'>('loading');
+    const [collectedAt, setCollectedAt] = useState('');
+    const [attempt, setAttempt] = useState(0);
     const [message, setMessage] = useState('');
-    // 첫 화면은 황금비 순 '검색 유입 공략'(2026-10-29 사장님 "문서수가 낮고 검색량이 높은 순") — 발견 보기는 판매 목록 위치순이라 반대로 보였다.
-    const [route, setRoute] = useState<'discovery' | 'search'>('search');
+    const [route, setRoute] = useState<'discovery' | 'search' | null>(null);
     const [category, setCategory] = useState('전체');
     // 카테고리 황금 검색어(앱 affiliate-golden-keywords.cjs, 매일) — 상품명 말보다 넓게 잰 연관어 중 문서 < 검색인 것.
     const [catGolden, setCatGolden] = useState<CategoryGolden>(() => ({ builtAt: '', byCategory: new Map() }));
     useEffect(() => { let alive = true; void loadCategoryGolden().then((data) => { if (alive) setCatGolden(data); }); return () => { alive = false; }; }, []);
     const [enrich, setEnrich] = useState<Map<string, KeywordEnrich>>(() => new Map());
     const [discoveryView, setDiscoveryView] = useState<'all' | 'candidate'>('all');
-    const discoveryMode = route === 'discovery';
     // 토스·브랜드커넥트 레인의 복사 버튼 — 콘솔 검색창에 붙여넣을 재료.
     const [copiedKey, setCopiedKey] = useState('');
     const copyText = (key: string, text: string) => {
@@ -43,61 +43,53 @@ function CoupangBoard({ onAnalyze, member, lane = 'coupang' }: { member: string;
         window.setTimeout(() => setCopiedKey(''), 1500);
     };
 
-    const load = async () => {
+    useEffect(() => {
+        const controller = new AbortController();
         setState('loading');
-        const response = await fetchAffiliateBoard();
-        if (!response.ok || !response.data) {
-            setState('error');
-            setMessage(response.message || '상품을 불러오지 못했습니다.');
-            return;
-        }
-        if (response.data.needsKeys) { setState('needs-keys'); return; }
-        setRows(response.data.products);
-        setState(response.data.products.length > 0 ? 'ready' : 'error');
-        if (response.data.products.length === 0) setMessage('지금 수집된 쿠팡 상품이 없습니다.');
-    };
-
-    useEffect(() => { void load(); }, []);
+        void fetchAffiliateBoard(controller.signal).then(response => {
+            if (controller.signal.aborted) return;
+            if (!response.ok) { setState('error'); setMessage(response.message); return; }
+            setRows(response.data.products);
+            setCollectedAt(response.data.collectedAt);
+            setState('ready');
+        });
+        return () => controller.abort();
+    }, [attempt]);
     useEffect(() => { let alive = true; void loadKeywordEnrich().then((map) => { if (alive) setEnrich(map); }); return () => { alive = false; }; }, []);
 
-    if (state === 'loading') return <><div className="lw-note">쿠팡 상품을 받아 수요·경쟁을 재는 중입니다…</div><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>;
-    if (state === 'needs-keys') {
-        return (
-            <div className="lw-note lw-note-limit">
-                <strong>쿠팡 파트너스 키가 필요합니다</strong>
-                <p>내 API 키 탭에 ACCESS KEY와 SECRET KEY를 넣으면 쿠팡 상품 목록을 조회할 수 있습니다.</p>
-                <a href="?tab=keys">내 쿠팡 파트너스 키 등록</a>
-            </div>
-        );
-    }
+    if (state === 'loading') return <><div className="lw-note">수집된 쿠팡 상품 목록을 불러오는 중입니다…</div><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>;
     if (state === 'error') {
         return (
             <div className="lw-note lw-note-error">
                 <strong>{message}</strong>
-                <button type="button" className="lw-mini" style={{ minHeight: 44 }} onClick={() => void load()}>다시 시도</button>
+                <button type="button" className="lw-mini" style={{ minHeight: 44 }} onClick={() => setAttempt(value => value + 1)}>다시 시도</button>
             </div>
         );
     }
 
+    const collectionTime = new Date(collectedAt).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' });
+    if (!rows?.length) return <p className="lw-note" role="status">최근 수집한 쿠팡 상품이 없습니다. · 수집 {collectionTime} (한국 시각)</p>;
+
     // v1 endpoint contract: keyword (not needKeyword) is the exact query for all three measurements.
     // Preserve the server's measuredAt. Never stamp a cached result with the current time.
-    const all = (rows || []).map(row => {
-        const item = { ...row, collectedAt: row.measuredAt, keywordEvidence: [{
+    const all = rows.map(row => {
+        const item = { ...row, collectedAt, keywordEvidence: [{
             query: row.keyword, serpQuery: row.keyword, monthlySearches: row.searchVolume,
             documentCount: row.documentCount, serpTop: row.serpTop,
             measuredAt: row.measuredAt, source: 'naver-searchad+blog-search',
         }] };
-        const options = { enrich, now: nowMs, collectedAt: row.measuredAt, measuredAt: row.measuredAt };
+        const options = { enrich, now: nowMs, collectedAt, measuredAt: row.measuredAt };
         const initial = assessAffiliateRecommendation(item, options);
         const golden = goldenOf(item, initial, options);
-        const recommendation = assessmentForGolden(item, golden, initial, nowMs, row.measuredAt);
+        const recommendation = assessmentForGolden(item, golden, initial, nowMs, collectedAt);
         return { row: item, recommendation, golden: displayGolden(golden, initial, recommendation), discovery: assessCoupangDiscovery(row, { now: nowMs }), category: affiliateCategory(row) };
     });
     const candidateCount = all.filter(entry => entry.discovery.status === 'candidate').length;
-    const inView = all.filter(entry => discoveryMode
-        ? discoveryView === 'all' || entry.discovery.status === 'candidate'
-        // 검색 유입 공략 = 황금(문서수 < 검색량, 검색 100+)이면서 추천 제외가 아닌 것만(2026-10-29 "문서비율이 높구요 반대가 되어야").
-        : entry.golden.golden && entry.recommendation.status !== 'excluded');
+    const qualified = all.filter(entry => entry.golden.golden && entry.recommendation.status !== 'excluded');
+    const discoveryMode = route === 'discovery' || (route === null && qualified.length === 0);
+    const inView = discoveryMode
+        ? all.filter(entry => discoveryView === 'all' || entry.discovery.status === 'candidate')
+        : qualified;
     const nonGolden = discoveryMode ? [] : all.filter(entry => !inView.includes(entry)).sort((a, b) => compareGolden(a.golden, b.golden));
     const categorySummary = discoveryMode ? summarizeCategories(inView) : mergeCategorySummary(summarizeCategories(inView), catGolden.byCategory);
     const activeCategory = category === '전체' || categorySummary.some((s) => s.category === category) ? category : '전체';
@@ -245,11 +237,13 @@ function CoupangBoard({ onAnalyze, member, lane = 'coupang' }: { member: string;
 
     return (
         <>
+            <p className="lw-write-hint">상품 {rows.length}개 · 수집 <time dateTime={collectedAt}>{collectionTime}</time> (한국 시각)</p>
             <div className="lw-segment lw-segment-wrap" role="group" aria-label="쿠팡 발굴 방식">
                 <button type="button" className={discoveryMode ? 'on' : ''} aria-pressed={discoveryMode} onClick={() => setRoute('discovery')}>신기·실용 상품 발견</button>
                 <button type="button" className={!discoveryMode ? 'on' : ''} aria-pressed={!discoveryMode} onClick={() => setRoute('search')}>지금 쓸 제휴 상품</button>
             </div>
             {discoveryMode ? <>
+                {qualified.length === 0 && <p className="lw-write-hint">이번 수집에서 검색 추천 기준을 통과한 상품은 0개입니다. 아래에서 수집 상품과 이미지를 확인할 수 있습니다.</p>}
                 <p className="lw-write-hint">검색량이 적어도 발견 후보에서 제외하지 않습니다. 구체적인 기능 표기와 사용 장면이 연결되는 상품을 먼저 보여줍니다. 상품명 기준 조사 후보이며, 실제 신기함·성능·판매 성과가 검증된 추천은 아닙니다. 목록 위치는 판매량 순위가 아닙니다.</p>
                 <div className="lw-segment lw-segment-wrap" role="group" aria-label="쿠팡 발견 후보">
                     <button type="button" className={discoveryView === 'all' ? 'on' : ''} aria-pressed={discoveryView === 'all'} onClick={() => setDiscoveryView('all')}>전체 상품 <em>{all.length}</em></button>

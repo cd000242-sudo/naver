@@ -26,7 +26,7 @@ const WORKER_ENDPOINT = 'https://leword-keyword-api.leword.workers.dev/';
  * 이 PC 의 LEWORD 앱 브리지(lib/bridge.ts)로만 돈다(사장님 결정 2026-09-16 "브리지 전용으로 정리").
  * post-audit-analyze 는 실측 체크리스트만 받는다(aiVia 'app' — 워커가 AI 를 돌리지 않는다).
  */
-const WORKER_ACTIONS = new Set(['keyword-bid', 'keyword-coupang-board', 'keyword-coupang-deeplink', 'blog-audit-posts', 'blog-audit-check', 'kin-question', 'post-audit-analyze', 'kin-search', 'radar-search', 'keyword-volumes', 'keyword-docs', 'keyword-frontal', 'keyword-expansions', 'youtube-trending', 'rank-by-tabs', 'realtime-issues', 'issue-brief', 'hot-keywords', 'user-keys-get', 'user-keys-put']);
+const WORKER_ACTIONS = new Set(['keyword-bid', 'keyword-coupang-deeplink', 'blog-audit-posts', 'blog-audit-check', 'kin-question', 'post-audit-analyze', 'kin-search', 'radar-search', 'keyword-volumes', 'keyword-docs', 'keyword-frontal', 'keyword-expansions', 'youtube-trending', 'rank-by-tabs', 'realtime-issues', 'issue-brief', 'hot-keywords', 'user-keys-get', 'user-keys-put']);
 /**
  * 장부(쿼터)가 필요해 GAS 에 남은 키워드 액션들은 엣지 방패(leaderspro-edge)를
  * 거친다 — 같은 질문은 15분 캐시로 즉답(0.5초), 처음 질문만 GAS 로 간다(장부도
@@ -214,12 +214,9 @@ export async function callWorkerRaw(action: string, params: Record<string, strin
 
 function keysForAction(action: string): UserKeys {
     const keys = stripLegacyClaudeFields(loadUserKeys());
-    if (action !== 'keyword-coupang' && action !== 'keyword-coupang-deeplink' && action !== 'keyword-coupang-board') return sharedKeys(keys);
+    if (action !== 'keyword-coupang' && action !== 'keyword-coupang-deeplink') return sharedKeys(keys);
     const { coupangAccessKey, coupangSecretKey, coupangSubId } = keys;
-    const coupang = { coupangAccessKey, coupangSecretKey, coupangSubId };
-    if (action !== 'keyword-coupang-board') return coupang;
-    const { searchAdLicense, searchAdSecret, searchAdCustomer, openApiId, openApiSecret, apihubKeyId, apihubKey } = keys;
-    return { ...coupang, searchAdLicense, searchAdSecret, searchAdCustomer, openApiId, openApiSecret, apihubKeyId, apihubKey };
+    return { coupangAccessKey, coupangSecretKey, coupangSubId };
 }
 
 async function call<T>(action: string, params: Record<string, string>): Promise<KeywordApiResult<T>> {
@@ -663,8 +660,22 @@ export type AffiliateProduct = {
 export const createCoupangDeeplink = (url: string) =>
     call<{ shortenUrl: string; landingUrl: string }>('keyword-coupang-deeplink', { url });
 
-export async function fetchAffiliateBoard() {
-    return call<{ products: AffiliateProduct[]; needsKeys: boolean }>('keyword-coupang-board', {});
+type AffiliateBoardSnapshot = { products: AffiliateProduct[]; collectedAt: string };
+type AffiliateBoardResult = { ok: true; data: AffiliateBoardSnapshot } | { ok: false; message: string };
+
+export async function fetchAffiliateBoard(signal?: AbortSignal): Promise<AffiliateBoardResult> {
+    try {
+        const response = await fetch('/data/coupang-affiliate-board.json', { cache: 'no-store', credentials: 'omit', signal });
+        if (!response.ok) return { ok: false, message: response.status === 404 ? '아직 게시된 쿠팡 상품 목록이 없습니다.' : '쿠팡 상품 목록을 불러오지 못했습니다.' };
+        const data = await response.json() as AffiliateBoardSnapshot | null;
+        if (!data || !Array.isArray(data.products) || typeof data.collectedAt !== 'string' || !Number.isFinite(Date.parse(data.collectedAt))
+            || !data.products.every(row => row && typeof row.name === 'string' && typeof row.keyword === 'string' && typeof row.url === 'string')) {
+            return { ok: false, message: '게시된 쿠팡 상품 목록의 형식을 확인할 수 없습니다.' };
+        }
+        return { ok: true, data: { products: data.products, collectedAt: data.collectedAt } };
+    } catch {
+        return { ok: false, message: '게시된 쿠팡 상품 목록을 읽지 못했습니다. 잠시 뒤 다시 시도해 주세요.' };
+    }
 }
 
 /*
