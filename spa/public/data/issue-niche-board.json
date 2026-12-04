@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-03T20:55:43.112Z",
+  "publishedAt": "2026-12-04T03:38:40.199Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
@@ -15,6 +15,149 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "순천대 과잠",
+      "issue": "순천대",
+      "topic": "순천대",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 107,
+      "documentCountMeasured": true,
+      "searchVolume": 20,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 20",
+        "문서수 107",
+        "선점 후보 — 경쟁 문서 107건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 6,
+      "kinTop": [
+        {
+          "title": "전남대 순천대 조선대 수능 최저등급",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=333419683&answerNo=2",
+          "views": 2185,
+          "answers": 3
+        },
+        {
+          "title": "순천대 과잠에 S라고 되어 있어서 서울대처럼 자부심을",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=460825055&answerNo=1",
+          "views": 262,
+          "answers": 3
+        },
+        {
+          "title": "순천대 과잠",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8040103&docId=468863551&answerNo=0",
+          "views": 24,
+          "answers": null
+        },
+        {
+          "title": "신입생 과잠 과티 신청하는거 공짜인가요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110502&docId=295838752&answerNo=2",
+          "views": null,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-04T03:37:40.983Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "교통량 단위 PCU뜻",
+      "issue": "교통량",
+      "topic": "교통량",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 9,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 9",
+        "선점 후보 — 경쟁 문서 9건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": [
+        {
+          "title": "교통량 조사결과 1887 pcu/h 라고 되었는데.. 여기에 쓰인 단위?....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1113&docId=61658213&answerNo=1",
+          "views": 6153,
+          "answers": 1
+        },
+        {
+          "title": "교통량 조사에서 쓰이는 PHF란 것이 무엇을 의미하나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=613&docId=63095085&answerNo=0",
+          "views": 20,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-04T03:37:40.983Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "영국 의회 좌석수",
       "issue": "영국 의회",
@@ -65,7 +208,8 @@
       "monetize": null,
       "measuredAt": "2026-12-03T20:54:58.053Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "경북대 AICOSS",
@@ -113,7 +257,8 @@
       "monetize": null,
       "measuredAt": "2026-12-03T20:54:58.053Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "발언하는 이혁 주일대사",
@@ -798,626 +943,6 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "제주 퀵배달 침입",
-      "issue": "제주 퀵배달 침입",
-      "topic": "제주 퀵배달 침입",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 108,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 108",
-        "선점 후보 — 경쟁 문서 108건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "퀵배달이라 속여 여성 집에 침입·폭행한 30대가 마약 양성 반응을 보여서",
-        "basis": "뉴스 헤드라인 3건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "제주 퀵배달 침입 30대 마약 양성 사건 경위",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "제주 퀵배달 침입 수법 듣고 나서 한밤중에 문 함부로 못 열겠더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-02T03:30:17.535Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "렌즈 제로 4B",
-      "issue": "렌즈 제로",
-      "topic": "렌즈 제로",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 106,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 106",
-        "선점 후보 — 경쟁 문서 106건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "샤오미가 픽셀 단위 공간을 인식하는 4B 모델 '렌즈 제로'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "렌즈 제로 4B 샤오미 공간 인식 AI 모델 성능 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "렌즈 제로 4B가 픽셀 단위로 공간을 읽는다는데 여기서 좀 갈리더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-02T03:30:17.535Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "오유진 역전극",
-      "issue": "오유진",
-      "topic": "오유진",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 119,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 119",
-        "선점 후보 — 경쟁 문서 119건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "오유진 역전극 5년 만에 되찾은 여자기성전 통산 7번째 우승",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "오유진 역전극 1패 뒤 흐름이 묘하게 바뀌던데 9단 바둑 다시 봤어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "오유진 프로필",
-          "searchVolume": 6750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "오유진 바둑",
-          "searchVolume": 1610,
-          "frame": "generic"
-        },
-        {
-          "keyword": "오유진 9단",
-          "searchVolume": 120,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "오유진 프로필",
-          "searchVolume": 6750,
-          "documentCount": 2463,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 바둑",
-          "searchVolume": 1610,
-          "documentCount": 3903,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 9단",
-          "searchVolume": 120,
-          "documentCount": 5415,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 바둑기사",
-          "searchVolume": 50,
-          "documentCount": 2559,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-02T03:30:17.535Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "오유진 통산 타이틀",
-      "issue": "오유진",
-      "topic": "오유진",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 198,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 198",
-        "선점 후보 — 경쟁 문서 198건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "오유진 통산 타이틀 7번째, 5년 만에 여자기성전 우승",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "오유진 통산 타이틀 숫자 늘어가는 걸 보다가 바둑 이력을 다시 찾아봤네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "오유진 프로필",
-          "searchVolume": 6750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "오유진 나이",
-          "searchVolume": 3680,
-          "frame": "generic"
-        },
-        {
-          "keyword": "오유진 바둑",
-          "searchVolume": 1610,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "오유진 프로필",
-          "searchVolume": 6750,
-          "documentCount": 2463,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 나이",
-          "searchVolume": 3680,
-          "documentCount": 4628,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 바둑",
-          "searchVolume": 1610,
-          "documentCount": 3903,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 9단",
-          "searchVolume": 120,
-          "documentCount": 5415,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "오유진 바둑기사",
-          "searchVolume": 50,
-          "documentCount": 2559,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-02T03:30:17.535Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "크루온에이아이 모티프",
-      "issue": "크루온에이아이",
-      "topic": "크루온에이아이",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "크루온에이아이가 모티프와 기업용 AI 사업화 협력",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "크루온에이아이 모티프 기업용 AI 협력 뭐가 달라지나",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "크루온에이아이가 모티프랑 기업용 AI 손잡은 거 생각보다 큰 그림이더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "크루온에이아이",
-          "searchVolume": 200,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "크루온에이아이",
-          "searchVolume": 200,
-          "documentCount": 462,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-01T21:30:13.701Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "간호조무사 라운딩 뜻",
-      "issue": "간호조무사",
-      "topic": "간호조무사",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 114,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 114",
-        "선점 후보 — 경쟁 문서 114건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "병원장 간병 간호조무사가 억대 아내 유품 절도",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "간호조무사 라운딩 뜻 간호사 라운딩과 뭐가 다른지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "간호조무사 라운딩 뜻 자격증 공부할 땐 안 알려주던데 현장 가니까 매일 하더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "간호조무사 자격증",
-          "searchVolume": 17050,
-          "frame": "generic"
-        },
-        {
-          "keyword": "간호조무사 월급",
-          "searchVolume": 1840,
-          "frame": "generic"
-        },
-        {
-          "keyword": "간호조무사 하는일",
-          "searchVolume": 1150,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "간호조무사 자격증",
-          "searchVolume": 17050,
-          "documentCount": 166753,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "간호조무사 월급",
-          "searchVolume": 1840,
-          "documentCount": 31766,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "간호조무사 하는일",
-          "searchVolume": 1150,
-          "documentCount": 241752,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "간호조무사 업무범위",
-          "searchVolume": 140,
-          "documentCount": 16610,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "mixed",
-        "points": [
-          {
-            "text": "1) '라운딩 뜻'은 정의 한 줄이면 끝나는 질의다. 검색자는 '회진 돌 때 환자 상태 체크하는 것' 한 문장을 손에 넣으면 즉시 만족하고 닫는다. 도구도 구매처도 절차도 필요 없는 순수 정보형이다."
-          },
-          {
-            "text": "2) '라운딩 뜻' 자체엔 상업 의도가 전혀 없다 — 이미 현장에 있거나 곧 투입될 사람이 모르는 용어를 확인하는 단계라 구매 상태가 아니다. 반면 같은 클러스터의 '간호조무사 자격증(월 17050)'은 학원·교육과정 같은 고CPC 광고가 붙는 전형적 상업 질의고, '간호조무사 월급(월 1840)'도 취업·교육 광고를 유발한다. 즉 광고 수익은 '라운딩 뜻'이 아니라 옆 키워드가 만든다."
-          },
-          {
-            "text": "3) 체류시간: '라운딩 뜻'은 한 줄 얻고 나가는 검색이라 단독으로 쓰면 이탈률만 올라간다. 하지만 '간호조무사 하는일(월 1150)', '간호조무사 업무범위(월 140)', '간호조무사 태움'은 '실제로 뭘 시키나 / 어디까지가 내 일인가 / 분위기는 어떤가'를 읽어서 풀어야 하는 질의다 — 이쪽은 사람이 끝까지 읽는다."
-          },
-          {
-            "text": "4) 결론이 mixed인 이유: '라운딩 뜻'을 사전식 단독 글로 쓰면 bad(한 줄 이탈, 광고 클릭 상태 아님). 그러나 이 용어를 '하는일·업무범위·태움' 현장 맥락의 진입 미끼로 쓰고, 월 17050짜리 '자격증' 질의를 같은 글/내부링크로 흡수하면 체류와 상업 광고가 동시에 붙는다. 쓸지 말지는 단독이냐 클러스터 묶음이냐에 전적으로 달렸다."
-          }
-        ],
-        "angle": "'라운딩 뜻'은 리드 한 문단에서 즉시 정의로 해소해주고(이탈 방지용 성의), 본문은 '간호조무사 하는일(1150)+업무범위(140)+태움'을 묶어 '라운딩 돌 때 실제로 뭘 하고 어디까지가 내 책임이며 현장 분위기는 어떤지'를 읽어야 풀리는 현장 가이드로 구성한다. 그리고 '이 일을 하려면 자격증은 어떻게'로 자연스럽게 '간호조무사 자격증(17050)'"
-      },
-      "measuredAt": "2026-12-01T21:30:13.701Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "크루온에이아이 협력",
-      "issue": "크루온에이아이",
-      "topic": "크루온에이아이",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 165,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 165",
-        "선점 후보 — 경쟁 문서 165건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "크루온에이아이가 모티프와 기업용 AI 사업화 협력",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "크루온에이아이 협력, 모티프와 기업용 AI 어디까지 넓히나",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "크루온에이아이 협력 상대로 모티프 고른 이유, 많이들 놓치더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-01T21:30:13.701Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
@@ -1461,313 +986,6 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "제주 퀵배달 침입",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "퀵배달이라 속여 여성 집에 침입·폭행한 30대가 마약 양성 반응을 보여서",
-      "headlines": [
-        {
-          "title": "\"퀵배달 왔다\" 여성 집 침입·폭행 30대, 마약 간이검사 양성",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-02T02:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016475857?sid=102"
-        },
-        {
-          "title": "\"퀵배달\"이라 속여 한밤중 혼자 있는 여성 집 침입·폭행한 30대",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T01:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009322005?sid=102"
-        },
-        {
-          "title": "[기획]3社\"M2M<모바일 對기계>시장 우리가 왕\"3色",
-          "press": null,
-          "publishedAt": "2005-09-28T06:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0000186539?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "오유진",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "바둑기사 오유진이 5년 만에 여자기성전에서 우승해 통산 7번째 타이틀을 차지해서",
-      "headlines": [
-        {
-          "title": "오유진, 5년 만에 여자기성전 우승…통산 7번째 타이틀",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-01T22:05:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/001/0016475187"
-        },
-        {
-          "title": "바둑 오유진, 5년 만에 여자기성전 정상…통산 7번째 우승",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-02T02:37:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/003/0014358496"
-        },
-        {
-          "title": "오유진 9단, 5년 만에 여자기성전 정상 탈환…통산 7번째 우승",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-02T01:15:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/421/0009321878"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "트로트가수 오유진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 바둑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 배우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "가수 오유진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "바둑 오유진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 출연료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "오유진 다음 대회",
-          "reason": "차기 일정 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오유진 랭킹",
-          "reason": "순위 변동 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오유진 인터뷰",
-          "reason": "우승 소감 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "렌즈 제로",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "샤오미가 픽셀 단위 공간을 인식하는 4B 모델 '렌즈 제로'를 공개해서",
-      "headlines": [
-        {
-          "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-01T08:42:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217991"
-        },
-        {
-          "title": "“세무사 수석 도와” “적발 제로”… 2만3000명 채널에 은밀한 광고",
-          "press": "segye.com",
-          "publishedAt": "2026-11-18T01:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004176110?sid=102"
-        },
-        {
-          "title": "\"수능 끝났다, 내년엔 AI 콘택트렌즈 나올 것\"... 안민석 \"인간 고유 역...",
-          "press": "hankookilbo.com",
-          "publishedAt": "2026-11-23T19:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/469/0000967326?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "렌즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "렌즈 제로 공개",
-          "reason": "출시 시점 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "렌즈 제로 탑재",
-          "reason": "적용 기기 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "렌즈 제로 활용",
-          "reason": "용도 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "간호조무사",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "병원장 간병 간호조무사가 억대 아내 유품 절도",
-      "headlines": [
-        {
-          "title": "아내 유품 사라졌다…병원장 집에서 간호조무사 한 일",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-11-30T05:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001406900?sid=102"
-        },
-        {
-          "title": "아픈 병원장 간병하던 간호조무사…침대 밑 아내의 유품 발견하자 '슬쩍...",
-          "press": "weekly.chosun.com",
-          "publishedAt": "2026-11-30T14:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/053/0000063476?sid=102"
-        },
-        {
-          "title": "\"가족처럼 믿었는데\"…병원장 간병하며 '1.5억 유품' 싹쓸이한 간호조무...",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2026-11-30T12:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000654367?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "간호조무사 자격증 조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 기간",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 라운딩 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 노트정리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 나이제한",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "간호조무사 시험정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "간호조무사 구속",
-          "reason": "처벌 수위 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "간호조무사 신상",
-          "reason": "피의자 정보 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "크루온에이아이",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "크루온에이아이가 모티프와 기업용 AI 사업화 협력",
-      "headlines": [
-        {
-          "title": "크루온에이아이-모티프 맞손…기업용 AI 사업 확대",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-01T20:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004688361?sid=105"
-        },
-        {
-          "title": "크루온에이아이, 모티프와 기업 내 안전한 'AI 동료' 구현 시동",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-01T07:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003492004?sid=105"
-        },
-        {
-          "title": "송호철 크루온에이아이 대표, 기업용 AI 시장 출사표",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-01T06:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002447716?sid=105"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0,
       "carried": true
