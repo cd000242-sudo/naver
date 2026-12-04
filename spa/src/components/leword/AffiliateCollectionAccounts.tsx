@@ -8,6 +8,7 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
     const [connection, setConnection] = useState('');
     const [notice, setNotice] = useState('');
     const [spaceId, setSpaceId] = useState('');
+    const [published, setPublished] = useState<Record<string, string>>({});
     const mounted = useRef(false);
     const fetchVersion = useRef(0);
     const refresh = useCallback(async () => {
@@ -34,6 +35,31 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
         const timer = window.setInterval(refresh, 5000);
         return () => window.clearInterval(timer);
     }, [refresh, status?.running]);
+
+    useEffect(() => {
+        const controller = new AbortController();
+        const options = { signal: controller.signal, credentials: 'omit', cache: 'no-store' } as const;
+        const show = (platform: string, value: string) => {
+            if (!controller.signal.aborted) setPublished(previous => ({ ...previous, [platform]: value }));
+        };
+        void fetch('/data/affiliate-campaigns.json', options).then(async response => {
+            if (!response.ok) return;
+            const data = await response.json();
+            for (const platform of ['toss', 'brandconnect']) {
+                const site = data?.sites?.[platform];
+                if (!Array.isArray(site?.items)) continue;
+                const condition = site.status === 'login-required' ? ' · 재로그인 필요' : site.status === 'collection-failed' ? ' · 최근 수집 실패' : '';
+                show(platform, `게시된 상품 ${site.items.length}개${condition}`);
+            }
+        }).catch(() => {});
+        void fetch('/data/coupang-affiliate-board.json', options).then(async response => {
+            if (response.status === 404) { show('coupang', '첫 상품 수집 대기'); return; }
+            if (!response.ok) return;
+            const data = await response.json();
+            if (Array.isArray(data?.products)) show('coupang', `게시된 상품 ${data.products.length}개`);
+        }).catch(() => {});
+        return () => controller.abort();
+    }, [status?.running, notice]);
 
     async function submit(action: 'coupang' | 'login', data: Record<string, string>) {
         if (!status || busy) return;
@@ -66,6 +92,7 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
             <legend>운영자 수집 계정</legend>
             <form onSubmit={saveKeys} style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
                 <strong>쿠팡 파트너스 {status?.coupangConfigured && '· 키 등록됨'}</strong>
+                {published.coupang && <small>{published.coupang}</small>}
                 <label>Access Key <input name="accessKey" type="password" autoComplete="off" required /></label>
                 <label>Secret Key <input name="secretKey" type="password" autoComplete="off" required /></label>
                 <button type="submit" className="lw-mini">쿠팡 수집 키 저장</button>
@@ -74,14 +101,16 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
                     if (current.coupangAccessKey && current.coupangSecretKey) void submit('coupang', { accessKey: current.coupangAccessKey, secretKey: current.coupangSecretKey });
                 }}>내 계정에 등록한 쿠팡 키 사용</button>}
             </form>
-            <div><button type="button" className="lw-mini" onClick={() => void submit('login', { platform: 'toss' })}>토스 수집 계정 로그인</button></div>
+            <div><button type="button" className="lw-mini" onClick={() => void submit('login', { platform: 'toss' })}>토스 수집 계정 로그인</button> <small>{published.toss}</small></div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                 <label>브랜드커넥트 스페이스 ID <input value={spaceId} inputMode="numeric" placeholder={status?.spaceId || '기존 스페이스 사용'} onChange={e => setSpaceId(e.target.value)} /></label>
                 <button type="button" className="lw-mini" disabled={!!spaceId.trim() && !/^\d+$/.test(spaceId.trim())} onClick={() => void submit('login', { platform: 'brandconnect', ...(spaceId.trim() ? { spaceId: spaceId.trim() } : {}) })}>브랜드커넥트 수집 계정 로그인</button>
+                <small>{published.brandconnect}</small>
             </div>
         </fieldset>
         {status?.running && <p role="status">상품 수집 중…</p>}
         {status?.lastRunAt && <small>최근 수집 실행 {new Date(status.lastRunAt).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}</small>}
+        {!status?.running && status?.message && <p>{status.message}</p>}
         {notice && <p role="status">{notice}</p>}
     </div>;
 }
