@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T12:04:30.016Z",
+ "builtAt": "2026-12-04T12:14:33.726Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
+   "articles90": 33,
    "recent20": 2,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T10:36:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-04T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법원장들, '曺 탄핵 규탄'에 만장일치…사법독립 위기감 반영",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481783?sid=102"
+    },
+    {
+     "title": "전국 법원장들 \"재판독립 침해 '부당한 탄핵' 단호히 반대\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-04T12:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787270"
+    },
     {
      "title": "\"부당한 탄핵, 단호히 반대\"…이 시각 대법원",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-04T11:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001408194?sid=102"
-    },
-    {
-     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837788?sid=100"
-    },
-    {
-     "title": "법원장들 \"부당한 탄핵 시도에 단호히 반대\" 공동입장",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933137?sid=161"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-12-04T10:47:00.000Z",
    "exclusive": false,
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-12-04T11:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 있는 상황 아냐\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524063?sid=100"
+    },
     {
      "title": "국정원 \"北 김주애 오빠 존재 확인중…있어도 후계자 될 상황 아냐\"",
      "press": "edaily.co.kr",
@@ -97,44 +103,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-04T11:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005852318?sid=100"
-    },
-    {
-     "title": "국정원 \"김주애 동생 있는듯, 오빠는 미확인·후계 가능성 X\"…사촌오빠...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-04T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044085?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "송영천 한라장사 등극",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T10:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "송영천, 영암천하장사 씨름대회서 생애 2번째 한라장사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T11:57:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014364918"
-    },
-    {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328215"
-    },
-    {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사 등극",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328214"
     }
    ]
   },
@@ -167,6 +135,70 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-04T10:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014364901?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "암스테르담",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T11:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이서진·한지민 암스테르담 여행 난관…제작발표회 발언 논란도",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-04T11:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629634"
+    },
+    {
+     "title": "‘그냥사람친구’, 암스테르담 ‘따로 또 같이’ 여행 시작",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-04T11:36:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306183"
+    },
+    {
+     "title": "\"교통카드 연속 분실에 박정수 폭발 직전\" 김용건, 암스테르담 대소동",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T11:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772741"
+    }
+   ]
+  },
+  {
+   "keyword": "송영천 한라장사 등극",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T11:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "송영천, 영암천하장사 씨름대회서 생애 2번째 한라장사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014364918"
+    },
+    {
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328216"
+    },
+    {
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328215"
     }
    ]
   },
@@ -205,9 +237,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 983,
-  "avgLeadMin": 684,
+  "flagged": 2028,
+  "matched": 982,
+  "avgLeadMin": 682,
   "recent": [
    {
     "keyword": "최준용, 일본 나가사키 입단",
