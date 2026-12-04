@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T15:25:41.057Z",
+ "builtAt": "2026-12-04T15:35:44.282Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "SK하이닉스 낸드 공장 철회",
+   "keyword": "SK하이닉스 낸드공장 철회",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
+   "articles90": 21,
    "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-04T14:01:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-04T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"SK하이닉스, 美뉴욕주 450억달러 낸드공장 철회\"<로이터>",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-04T15:28:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106950"
+    },
     {
      "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
      "press": "yna.co.kr",
@@ -33,12 +39,38 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-04T15:06:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=849973"
+    }
+   ]
+  },
+  {
+   "keyword": "이선민 금연 공약",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T14:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이선민 금연 공약에 판 커졌다…구성환, \"담배 피우면 1억 기부\" ('나혼...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-04T15:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410700"
     },
     {
-     "title": "SK하이닉스 솔리다임, 59조 규모 美 뉴욕 낸드 공장 건설 계획 철회",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614620?sid=101"
+     "title": "이선민, 흡연 장면 제보 땐 3000만원 기부…구성환은 1억 공약",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-04T15:22:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629672"
+    },
+    {
+     "title": "이선민, 흡연하다 걸리면 3천만 원…낮췄던 금연 공약 다시 올렸다 (나...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T15:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087154"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-04T13:59:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T14:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,20 +109,21 @@
   {
    "keyword": "젠슨 황, 반도체와 AI 산업의 핵심",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-04T14:00:00.000Z",
+   "firstArticleAt": "2026-12-04T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"젠슨 황 복귀가 곧 상승장은 아냐…핵심은 AI 투자금 회수 시점\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364979?sid=101"
+     "title": "[선데이 칼럼] 챗GPT 5년차, 한국의 소버린 AI는 세계 1강과 함께 세계로",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057495?sid=110"
     },
     {
      "title": "\"젠슨 황 없으면 AI 산업 무너진다?\"…흔들리는 '엔비디아 독주론'",
@@ -99,74 +132,10 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014364980?sid=104"
     },
     {
-     "title": "트럼프 “젠슨 황 물러나면 반도체도 없어… 그를 잃고 싶지 않다”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-04T14:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209567?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "재판 독립 침해 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T14:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법관 이어 법원장도 \"탄핵 시도에 단호히 반대\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933177?sid=102"
-    },
-    {
-     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307369?sid=102"
-    },
-    {
-     "title": "\"12·3 계엄의 밤, 판사들은 어디 있었나\"…'탄핵 반대' 앞서 자기 성찰...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-04T14:02:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612042254113f40"
-    }
-   ]
-  },
-  {
-   "keyword": "김용건",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T13:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박정수 \"왜 캐스팅했어 늙은이를\"…립밤 빌려달라는 김용건에 나영석 P...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-04T14:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/584930"
-    },
-    {
-     "title": "'그사친' 박정수, 손 많이 가는 김용건에 파격 제안 \"그냥 나랑 한방 쓸...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-04T14:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2034231"
-    },
-    {
-     "title": "\"한 방 쓸까?\" 박정수, '♥정을영'과 사실혼 중 김용건에 깜짝 발언",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T13:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649510"
+     "title": "\"젠슨 황 복귀가 곧 상승장은 아냐…핵심은 AI 투자금 회수 시점\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364979?sid=101"
     }
    ]
   }
