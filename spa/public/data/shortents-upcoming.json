@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T03:51:18.288Z",
+ "builtAt": "2026-12-04T04:01:21.606Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,64 @@
   {
    "keyword": "수출의 탑 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-12-04T02:22:00.000Z",
+   "articles90": 35,
+   "recent20": 9,
+   "press": 32,
+   "firstArticleAt": "2026-12-04T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "효성네오켐, 무역의 날 7000만불탑 수상",
-     "press": "gasnews.com",
-     "publishedAt": "2026-12-04T03:50:00.000Z",
-     "link": "https://www.gasnews.com/news/articleView.html?idxno=128045"
+     "title": "딥엑스, 국내 NPU 기업 최초 '200만불 수출의 탑'",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-04T04:00:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66371"
     },
     {
-     "title": "LS일렉트릭, '10억불 수출탑' 수상…북미 전력시장서 성과",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T03:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162869?sid=101"
+     "title": "남형기 LG이노텍 상무, '무역의 날' 산업포장 수상",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327375?sid=101"
     },
     {
-     "title": "딥엑스, 국산 AI 반도체 양산에서 수출로…‘200만불 수출의 탑’ 수상",
-     "press": "venturesquare.net",
-     "publishedAt": "2026-12-04T03:49:00.000Z",
-     "link": "https://www.venturesquare.net/1134163/"
+     "title": "\"K뷰티 수출 선도\"…에이피알, 7억달러 수출의 탑 수상",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-04T03:58:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120956"
+    }
+   ]
+  },
+  {
+   "keyword": "지방선거 사범 수사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 60,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2026-12-04T02:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전경찰, 지방선거사범 134명 수사…공소시효 만료 전 43명 송치",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T04:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772340"
+    },
+    {
+     "title": "울산경찰청, 지방선거 사범 47명 송치…'흑색선전' 최다",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327374?sid=102"
+    },
+    {
+     "title": "부산경찰, 지방선거사범 199명 송치",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-04T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889299?sid=100"
     }
    ]
   },
@@ -49,95 +80,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
+   "articles90": 21,
    "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T02:22:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-04T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, '통일교 집단 입당 의혹' 김건희·한학자에 징역 2년 구형",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T03:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969518?sid=102"
+    },
+    {
+     "title": "삼부토건 '369억 주가조작' 의혹...이일준 회장 징역 10년 구형",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-04T03:55:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324883"
+    },
     {
      "title": "특검, '통일교 집단 가입' 김건희 징역 2년 구형",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T03:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442138?sid=102"
-    },
-    {
-     "title": "특검, '통일교 집단 입당 의혹' 김건희에 징역 2년 구형…\"핵심인물\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-04T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143620?sid=102"
-    },
-    {
-     "title": "특검, ‘통일교 집단 입당 혐의’ 김건희 징역 2년 구형",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-04T03:34:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327409/?sc=Naver"
     }
    ]
   },
   {
-   "keyword": "서울버스 통상임금 판결",
+   "keyword": "이재명 대통령 무역의",
    "sources": [
-    "daum"
-   ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-04T02:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울버스 통상임금 판결, 요금 오르나?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T03:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293108"
-    },
-    {
-     "title": "서울 버스기사 2776만원 더 받는다…업계 최대 1조원",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-04T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166753?sid=102"
-    },
-    {
-     "title": "서울버스 통상임금 첫 판결‥버스 기사들 일부 승소",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540024?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "축사하는 이재명 대통령",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T02:22:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-04T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, ‘수출 1조 달러’ 달성 무역의 날 축사... \"대체불가 무역강...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-04T03:04:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612041202244752b3279dfb36_12"
+     "title": "이 대통령 \"수출 1조달러 성과 ,국민 삶으로 확산해야\"",
+     "press": "kdpress.co.kr",
+     "publishedAt": "2026-12-04T03:54:00.000Z",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210201"
     },
     {
-     "title": "이대통령 ‘수출 1조달러’ 성과 띄우며… “모두의 성장 대전환”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837726?sid=100"
+     "title": "62년 만에 1만 배 성장한 한국 수출…‘제63회 무역의 날’, 1조 달러 시...",
+     "press": "venturesquare.net",
+     "publishedAt": "2026-12-04T03:47:00.000Z",
+     "link": "https://www.venturesquare.net/1134161/"
     },
     {
-     "title": "李대통령 \"수출 1조 달러 넘어 세계 수출 4강 눈앞…모두의 성장으로 대...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162863?sid=100"
+     "title": "이 대통령 “무역 장벽 낮추고 기업 이익 수호…실용적 국익 외교 지속...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T03:44:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500446"
     }
    ]
   },
@@ -147,12 +145,18 @@
     "google"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-04T02:28:00.000Z",
+   "firstArticleAt": "2026-12-04T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "GTX-D·E·F에 경기남부광역철도…103조원 철도망 청사진 공개",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162870?sid=101"
+    },
     {
      "title": "용인 철도망 확충 청신호…경기남부광역철도·GTX-F 신규 제시",
      "press": "enewstoday.co.kr",
@@ -164,59 +168,27 @@
      "press": "kmaeil.com",
      "publishedAt": "2026-12-04T03:38:00.000Z",
      "link": "https://www.kmaeil.com/news/articleView.html?idxno=661051"
-    },
-    {
-     "title": "경기남부광역철도·수서~평택 복복선화, 국가철도망 계획안에",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327304?sid=102"
     }
    ]
   },
   {
-   "keyword": "마크 솔로 앨범",
+   "keyword": "유승민 FIFA·AFC 면담",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T02:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마크, 독립 후 첫 앨범 \"만족도는 100점 만점에 100점\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T03:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969517"
-    },
-    {
-     "title": "마크 \"신보 발매 앞두고 부담감도 컸지만…자유롭게 준비\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T03:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009327305"
-    },
-    {
-     "title": "마크 \"전작 성과 부담? 걱정 보단 자유로움 느껴\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-04T03:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642378"
-    }
-   ]
-  },
-  {
-   "keyword": "FIFA·AFC와 유승민 면담",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 37,
+   "articles90": 38,
    "recent20": 3,
    "press": 10,
    "firstArticleAt": "2026-12-04T02:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FIFA·AFC 대표단, 유승민 대한체육회장 면담…한국 축구 현안 논의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T03:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014363952"
+    },
     {
      "title": "박지성 혁신위원장 \"FIFA·AFC 실사단과 소통해 합의점 찾겠다\"",
      "press": "newsis.com",
@@ -228,12 +200,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-04T03:45:00.000Z",
      "link": "https://m.sports.naver.com/general/article/005/0001889294"
-    },
-    {
-     "title": "FIFA가 한국에 왔다...'회장 공백' 대한축구협회 실태 파악 위해 방문→...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-04T03:40:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000642388"
     }
    ]
   },
@@ -243,12 +209,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T02:22:00.000Z",
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T02:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 젠슨 황 지지 속 \"의회 조사는 가능\"…미 상원, 엔비디아에 자...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-04T03:56:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448205"
+    },
     {
      "title": "[이슈] '중국 스파이 스캔들' 젠슨 황 미 상원 공개 청문회 출석…여야...",
      "press": "polinews.co.kr",
@@ -260,12 +232,70 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-04T03:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012306964?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "국립고궁박물관 만국박람회 조선과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T02:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국립고궁박물관, '만국박람회 세계 앞에 선 조선과 대한제국' 특별전",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361982?sid=102"
     },
     {
-     "title": "젠슨 황, 엔비디아 칩 중국 밀반입 인정...\"외도했지만 사랑 아냐\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442128?sid=104"
+     "title": "[SHOT+] 국립고궁박물관, 만국박람회 특별전",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420267?sid=103"
+    },
+    {
+     "title": "국립고궁박물관 특별전, '만국박람회, 세계 앞에 선 조선과 대한제국'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363914?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "온천",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T02:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박상웅 의원, 창녕 30년 숙원 '부곡온천대교 건립' 예산 확보",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-04T03:52:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133520"
+    },
+    {
+     "title": "[부산소식]롯데백화점 동래점서 '웰컴 투 부산온천' 개최 등",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363923?sid=102"
+    },
+    {
+     "title": "“한·일 정상, 내달초 후쿠이현서 온천 회담 조율중”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837757?sid=104"
     }
    ]
   },
@@ -277,10 +307,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-04T02:28:00.000Z",
+   "firstArticleAt": "2026-12-04T02:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "우리은행·우리PE·나틱시스, 2억5000만달러 규모 글로벌 사모대출 2호 ...",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-04T03:52:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3169403"
+    },
     {
      "title": "[종합 환율] 12월 4일 장중 주요 통화 원화 대비 내림세",
      "press": "tournews21.com",
@@ -292,44 +328,6 @@
      "press": "christiantoday.co.kr",
      "publishedAt": "2026-12-04T03:30:00.000Z",
      "link": "https://www.christiantoday.co.kr/news/379071"
-    },
-    {
-     "title": "우리금융, 나틱시스와 2억5000만 달러 규모 글로벌 사모대출 펀드 2호 조...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-04T03:10:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448199"
-    }
-   ]
-  },
-  {
-   "keyword": "평화지대 상생발전 업무협약식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T02:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘5극3특1평’…강원-경기-인천 접경지 ‘평화지대 상생발전’ 손잡았다",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-04T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235535?sid=100"
-    },
-    {
-     "title": "인천광역시-경기도-강원특별자치도의 평화지대 상생발전 업무협약식",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363816?sid=100"
-    },
-    {
-     "title": "인천시-경기도-강원특별자치도, 평화지대 상생발전 업무협약식",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363806?sid=100"
     }
    ]
   },
@@ -367,139 +365,43 @@
    ]
   },
   {
-   "keyword": "엔화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T02:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔화, 4개월만에 최저 수준 기록",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480902?sid=101"
-    },
-    {
-     "title": "엔화 가격 확인하는 일본인",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480901?sid=101"
-    },
-    {
-     "title": "엔화 가치 약세",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T03:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016480898?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 원내대표 발언",
+   "keyword": "평화지대 상생발전 업무협약식",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 9,
    "recent20": 0,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-04T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식, 대통령에 ‘조희대 탄핵 3자회담’ 제안",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837720?sid=100"
+     "title": "‘5극3특1평’…강원-경기-인천 접경지 ‘평화지대 상생발전’ 손잡았다",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-04T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235535?sid=100"
     },
     {
-     "title": "발언하는 정점식 국민의힘 원내대표",
+     "title": "우상호-추미애-박찬대 '평화지대 상생발전 업무협약'",
      "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363834?sid=100"
+     "publishedAt": "2026-12-04T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363822?sid=100"
     },
     {
-     "title": "발언하는 정점식 대표",
+     "title": "평화지대 상생발전 업무협약식 발언하는 정동영 장관",
      "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363828?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표의 축사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T02:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 장동혁 'AI 데이터센터 투자 활성화 토론회 축사'",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-04T03:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001826"
-    },
-    {
-     "title": "축사하는 장동혁 대표",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004216997?sid=100"
-    },
-    {
-     "title": "장동혁 대표, 토론회 축사",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327166?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤호중 유시민 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T02:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤호중, 유시민에 \"진보적 지성의 몰락\"…추미애 '재정위기론'도 반박",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-04T03:16:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888124"
-    },
-    {
-     "title": "국회 복귀 앞둔 윤호중, 유시민에 \"진보적 지성의 몰락\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969513?sid=102"
-    },
-    {
-     "title": "유시민 40년 넘게 지켜봤다는 윤호중…\"진보적 지성의 몰락\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523959?sid=100"
+     "publishedAt": "2026-12-04T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363807?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2031,
-  "matched": 959,
-  "avgLeadMin": 722,
+  "flagged": 2033,
+  "matched": 958,
+  "avgLeadMin": 714,
   "recent": [
    {
     "keyword": "증권사 순익 60% 급감",
