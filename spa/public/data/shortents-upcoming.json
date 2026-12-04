@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T04:01:21.606Z",
+ "builtAt": "2026-12-04T04:11:25.380Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "수출의 탑 수상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-04T02:32:00.000Z",
+   "articles90": 31,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-04T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "딥엑스, 국내 NPU 기업 최초 '200만불 수출의 탑'",
-     "press": "thelec.kr",
-     "publishedAt": "2026-12-04T04:00:00.000Z",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66371"
+     "title": "무역의 날 ‘삼성전자 2천억불탑 수상’",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-04T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/611186?ref=naver"
     },
     {
-     "title": "남형기 LG이노텍 상무, '무역의 날' 산업포장 수상",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327375?sid=101"
+     "title": "에이피알, ‘7억불 수출의 탑’ 영예…글로벌 뷰티 시장 입지 확대",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-04T04:04:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065585788293866"
     },
     {
-     "title": "\"K뷰티 수출 선도\"…에이피알, 7억달러 수출의 탑 수상",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-04T03:58:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=120956"
+     "title": "남형기 LG이노텍 담당, 무역의 날 산업포장 수상…모빌리티 산업 발전 ...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-04T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689437?sid=101"
     }
    ]
   },
   {
-   "keyword": "지방선거 사범 수사",
+   "keyword": "젠슨 황 상원 청문회",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 60,
-   "recent20": 10,
-   "press": 29,
-   "firstArticleAt": "2026-12-04T02:32:00.000Z",
+   "articles90": 24,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T02:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전경찰, 지방선거사범 134명 수사…공소시효 만료 전 43명 송치",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T04:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772340"
+     "title": "젠슨 황 청문회 출석날 사라진 ‘큰손’들…엔비디아 옵션 500만달러 이...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732689?sid=104"
     },
     {
-     "title": "울산경찰청, 지방선거 사범 47명 송치…'흑색선전' 최다",
+     "title": "젠슨 황 스캔들 확산…트럼프도 태도 변화",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-04T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/611197?ref=naver"
+    },
+    {
+     "title": "반도체 中유출부터 트럼프 유착까지…젠슨 황 청문회 6개 장면",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T03:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363958?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "공소청 지방선거 사범 기소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T02:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'선거법 위반' 경기북부 기초단체장 10명 중 민경선 고양시장만 기소",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-04T04:02:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327407/?sc=Naver"
+    },
+    {
+     "title": "제주 선거사범 40명 송치…오영훈 전 지사 비서관 등 3명 기소",
      "press": "news1.kr",
-     "publishedAt": "2026-12-04T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327374?sid=102"
+     "publishedAt": "2026-12-04T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327357?sid=102"
     },
     {
-     "title": "부산경찰, 지방선거사범 199명 송치",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-04T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889299?sid=100"
+     "title": "도지사 3명 등 당선자 138명 '선거법 위반' 기소",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T03:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442135?sid=102"
     }
    ]
   },
@@ -80,30 +112,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T02:32:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘통일교인 국민의힘 집단 입당’ 김건희 징역 2년 구형",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-04T04:10:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612040084"
+    },
+    {
+     "title": "특검, '통일교 집단 입당 의혹' 김건희 여사 징역 2년 구형… \"정당 의사...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T04:02:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732339"
+    },
     {
      "title": "특검, '통일교 집단 입당 의혹' 김건희·한학자에 징역 2년 구형",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-04T03:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000969518?sid=102"
-    },
-    {
-     "title": "삼부토건 '369억 주가조작' 의혹...이일준 회장 징역 10년 구형",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-04T03:55:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324883"
-    },
-    {
-     "title": "특검, '통일교 집단 가입' 김건희 징역 2년 구형",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442138?sid=102"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-04T02:32:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 수출 4강 도약 위해 기업 지원 약속",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-04T04:06:00.000Z",
+     "link": "https://www.naeil.com/news/read/611229?ref=naver"
+    },
     {
      "title": "이 대통령 \"수출 1조달러 성과 ,국민 삶으로 확산해야\"",
      "press": "kdpress.co.kr",
@@ -130,56 +168,18 @@
      "press": "venturesquare.net",
      "publishedAt": "2026-12-04T03:47:00.000Z",
      "link": "https://www.venturesquare.net/1134161/"
-    },
-    {
-     "title": "이 대통령 “무역 장벽 낮추고 기업 이익 수호…실용적 국익 외교 지속...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T03:44:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500446"
     }
    ]
   },
   {
-   "keyword": "경기남부광역철도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T02:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GTX-D·E·F에 경기남부광역철도…103조원 철도망 청사진 공개",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162870?sid=101"
-    },
-    {
-     "title": "용인 철도망 확충 청신호…경기남부광역철도·GTX-F 신규 제시",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-04T03:47:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500797"
-    },
-    {
-     "title": "GTX부터 경기남부광역철도까지...수도권 철도망 재편 시동",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-04T03:38:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=661051"
-    }
-   ]
-  },
-  {
-   "keyword": "유승민 FIFA·AFC 면담",
+   "keyword": "FIFA·AFC와 유승민 면담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T02:35:00.000Z",
+   "articles90": 37,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T02:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -199,7 +199,39 @@
      "title": "FIFA·AFC 실사단, 유승민 체육회장 면담…축구협회 선거제도 점검 착수",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-04T03:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/005/0001889294"
+     "link": "https://m.sports.naver.com/kfootball/article/005/0001889294"
+    }
+   ]
+  },
+  {
+   "keyword": "달러 환율",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T03:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 원유 공급 확대에 국제유가 급락…WTI 84달러대로 밀려",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T04:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849825"
+    },
+    {
+     "title": "미일 재무장관 공조에도 엔저 지속...엔·달러 환율 161엔 육박",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-04T04:05:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324890"
+    },
+    {
+     "title": "원엔환율, 19년 만에 최저치로 하락…800원 밑돌 수도",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-04T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/611219?ref=naver"
     }
    ]
   },
@@ -208,11 +240,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T02:34:00.000Z",
-   "exclusive": true,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T02:57:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -270,6 +302,7 @@
   {
    "keyword": "온천",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 6,
@@ -300,79 +333,14 @@
    ]
   },
   {
-   "keyword": "달러 환율",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T02:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우리은행·우리PE·나틱시스, 2억5000만달러 규모 글로벌 사모대출 2호 ...",
-     "press": "ttlnews.com",
-     "publishedAt": "2026-12-04T03:52:00.000Z",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3169403"
-    },
-    {
-     "title": "[종합 환율] 12월 4일 장중 주요 통화 원화 대비 내림세",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-04T03:36:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149879"
-    },
-    {
-     "title": "오늘 달러 환율·엔화 환율 12월 4일 전망...원달러 1315원대·엔화 19년...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-04T03:30:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379071"
-    }
-   ]
-  },
-  {
-   "keyword": "소방관",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T02:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하이트진로, 순직 소방관 유가족에 9년째 '온정'",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-04T03:46:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=268942"
-    },
-    {
-     "title": "하이트진로, 순직 소방관 유가족 15가구에 지원금 전달",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-04T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689432?sid=101"
-    },
-    {
-     "title": "‘불 안 나면 꿀 빤다’ 조롱에…현직 소방관 “맞다, 소방공무원 준비...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732681?sid=103"
-    }
-   ]
-  },
-  {
    "keyword": "평화지대 상생발전 업무협약식",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T02:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-04T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -389,20 +357,50 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014363822?sid=100"
     },
     {
-     "title": "평화지대 상생발전 업무협약식 발언하는 정동영 장관",
+     "title": "인천시-경기도-강원특별자치도, 평화지대 상생발전 업무협약식",
      "press": "newsis.com",
      "publishedAt": "2026-12-04T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363807?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014363805?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2033,
-  "matched": 958,
-  "avgLeadMin": 714,
+  "flagged": 2029,
+  "matched": 962,
+  "avgLeadMin": 716,
   "recent": [
+   {
+    "keyword": "우승",
+    "hitKeyword": "이다빈 미인대회 준우승",
+    "hitAt": "2026-12-04T13:00:00+09:00",
+    "leadMin": 5594
+   },
+   {
+    "keyword": "서울버스 통상임금 209시간 인정",
+    "hitKeyword": "서울버스 임금 추가지급",
+    "hitAt": "2026-12-04T13:00:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "소방관",
+    "hitKeyword": "소방관 악플 응수",
+    "hitAt": "2026-12-04T13:00:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "국가철도망 반영 계획",
+    "hitKeyword": "국가철도망 5차 계획",
+    "hitAt": "2026-12-04T13:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "서울버스 통상임금 판결",
+    "hitKeyword": "서울버스 임금 추가지급",
+    "hitAt": "2026-12-04T13:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "증권사 순익 60% 급감",
     "hitKeyword": "증권사 3분기 순익 급감",
@@ -432,36 +430,6 @@
     "hitKeyword": "코스피 반등 역베팅",
     "hitAt": "2026-12-04T12:00:00+09:00",
     "leadMin": 84
-   },
-   {
-    "keyword": "코스피 5600선 회복",
-    "hitKeyword": "코스피 반등 역베팅",
-    "hitAt": "2026-12-04T12:00:00+09:00",
-    "leadMin": 74
-   },
-   {
-    "keyword": "젠슨 황 상원 청문회",
-    "hitKeyword": "젠슨 황 청문회",
-    "hitAt": "2026-12-04T12:00:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "KT 대니엘과 재계약",
-    "hitKeyword": "힐리어드 KT 재계약",
-    "hitAt": "2026-12-04T12:00:00+09:00",
-    "leadMin": 34
-   },
-   {
-    "keyword": "구자욱 대구 팬들",
-    "hitKeyword": "구자욱 SSG 이적",
-    "hitAt": "2026-12-04T12:00:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "육아",
-    "hitKeyword": "육아휴직 급여 부정수급",
-    "hitAt": "2026-12-04T11:30:00+09:00",
-    "leadMin": 1181
    }
   ]
  }
