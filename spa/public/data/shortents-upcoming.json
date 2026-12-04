@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T15:15:37.892Z",
+ "builtAt": "2026-12-04T15:25:41.057Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-04T13:52:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-04T14:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T15:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481833?sid=104"
+    },
     {
      "title": "SK하이닉스 자회사 솔리다임, 美 뉴욕 낸드공장 건설 구상 철회…450억달...",
      "press": "jemin.com",
@@ -33,12 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-04T15:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614620?sid=101"
-    },
-    {
-     "title": "\"SK하이닉스, 미 뉴욕 낸드공장 계획 철회\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-04T14:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275087?sid=101"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T13:46:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-04T13:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,66 +75,66 @@
    ]
   },
   {
-   "keyword": "내일 날씨",
+   "keyword": "젠슨 황, 반도체와 AI 산업의 핵심",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 9,
+   "articles90": 6,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-04T14:50:00.000Z",
+   "firstArticleAt": "2026-12-04T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주말-화요일까지 폭우? 겨울 장마 오나…날씨 급변",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T15:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293740"
-    },
-    {
-     "title": "전국 비… 강한 비바람 주의 [오늘날씨]",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T15:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040251"
-    },
-    {
-     "title": "[충북 오늘(5일) 날씨] 주말 30~80㎜ 겨울 호우 예보…오후 6시부터 밤까...",
-     "press": "thefairnews.co.kr",
+     "title": "\"젠슨 황 복귀가 곧 상승장은 아냐…핵심은 AI 투자금 회수 시점\"",
+     "press": "newsis.com",
      "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96574"
+     "link": "https://n.news.naver.com/mnews/article/003/0014364979?sid=101"
+    },
+    {
+     "title": "\"젠슨 황 없으면 AI 산업 무너진다?\"…흔들리는 '엔비디아 독주론'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364980?sid=104"
+    },
+    {
+     "title": "트럼프 “젠슨 황 물러나면 반도체도 없어… 그를 잃고 싶지 않다”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-04T14:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209567?sid=104"
     }
    ]
   },
   {
-   "keyword": "연세대 한준호 해명 논란",
+   "keyword": "재판 독립 침해 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T13:49:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 한준호 학력 누락 논란... 공직자 기본은 정직함",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969634?sid=110"
+     "title": "법관 이어 법원장도 \"탄핵 시도에 단호히 반대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T15:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933177?sid=102"
     },
     {
-     "title": "“한준호는 여의도 전청조·스펙냥이”…이력 논란에 野 사퇴 공세",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837796?sid=100"
+     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307369?sid=102"
     },
     {
-     "title": "실수였나, 고의였나…한준호 '학력 누락' 논란 일파만파",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-04T13:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143679?sid=100"
+     "title": "\"12·3 계엄의 밤, 판사들은 어디 있었나\"…'탄핵 반대' 앞서 자기 성찰...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-04T14:02:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612042254113f40"
     }
    ]
   },
@@ -173,8 +173,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 991,
+  "flagged": 2026,
+  "matched": 990,
   "avgLeadMin": 688,
   "recent": [
    {
