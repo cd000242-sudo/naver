@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T22:08:03.929Z",
+ "builtAt": "2026-12-04T22:18:07.694Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 3,
    "press": 9,
    "firstArticleAt": "2026-12-04T21:00:00.000Z",
    "exclusive": false,
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-04T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"무인기 침투는 계엄 명분\"‥윤 항소심도 중형",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540162?sid=102"
+    },
     {
      "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
      "press": "news.sbs.co.kr",
@@ -66,19 +72,13 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-04T21:02:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612030281"
-    },
-    {
-     "title": "계엄에 스스로 무너진 경찰 수뇌부...2년 만에 정상화 시동",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442426?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
+  "flagged": 2026,
   "matched": 1004,
   "avgLeadMin": 684,
   "recent": [
