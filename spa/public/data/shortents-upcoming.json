@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T12:24:36.755Z",
+ "builtAt": "2026-12-04T12:34:40.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,82 +15,116 @@
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T10:55:00.000Z",
+   "articles90": 25,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원장들, '曺 탄핵 규탄'에 만장일치…사법독립 위기감 반영",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481783?sid=102"
-    },
-    {
-     "title": "전국 법원장들 \"재판독립 침해 '부당한 탄핵' 단호히 반대\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-04T12:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787270"
-    },
-    {
-     "title": "[종합] 조희대 탄핵안에 오른 '재판 절차'…법원장들이 꺼낸 재판 독립",
+     "title": "[아주경제 오늘의 뉴스 종합] [종합] 조희대 탄핵안에 오른 '재판 절차'...",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-04T12:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204203130510"
+     "publishedAt": "2026-12-04T12:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204213029530"
+    },
+    {
+     "title": "전국법원장회의 \"재판 독립 침해하는 부당한 탄핵, 단호히 반대\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T12:28:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454837"
+    },
+    {
+     "title": "전국 법원장 46명 한목소리⋯조희대 탄핵 추진에 강력 반발",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-04T12:24:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=544623"
     }
    ]
   },
   {
-   "keyword": "김주애 후계자 국정원",
+   "keyword": "박관천 사의",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T11:08:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 있는 상황 아냐\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524063?sid=100"
+     "title": "'정윤회 문건' 박관천 경호천 정책관 사의",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969623?sid=100"
     },
     {
-     "title": "국정원 \"北 김주애 오빠 존재 확인중…있어도 후계자 될 상황 아냐\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420563?sid=104"
+     "title": "박관천 경호처 정책관 사직서 제출…\"경호처 개혁 등 할 일 끝났다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T12:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328235?sid=100"
     },
     {
-     "title": "국정원 “김주애 오빠, 있더라도 후계자 될 상황 아냐”",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-04T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852318?sid=100"
+     "title": "박관천 경호처 정책관 사의 표명…“일신상 이유”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T12:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706217?sid=100"
     }
    ]
   },
   {
-   "keyword": "내란 특수본 방문 강조",
+   "keyword": "OECD 한국 성장률 상향",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T11:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T12:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454824"
+    },
+    {
+     "title": "OECD \"올해 한국 경제성장률 3.8% 전망\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933143?sid=101"
+    },
+    {
+     "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852319?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "내란 특수본 방문 수사 철저히",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
    "firstArticleAt": "2026-12-04T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"내란 신고·제보 활성화 위한 포상 검토\"",
+     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T12:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933148?sid=100"
+     "publishedAt": "2026-12-04T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
     },
     {
      "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
@@ -99,89 +133,32 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
     },
     {
-     "title": "이 대통령, 내란 특수본 방문…“누구도 내란 꿈꿀 수 없도록 수사해야...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T11:34:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500909"
-    }
-   ]
-  },
-  {
-   "keyword": "러블리즈 진 깜짝 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T11:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러블리즈 진, 비연예인 연인과 깜짝 결혼 발표… 유지애 이어 팀 내 두 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-04T12:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495982"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표‥유지애 결혼 일주일만 팀 겹경사 “남편...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-04T12:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194460"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표..\"평생 함께하고 싶은 사람 만나\" [전문]",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649429"
-    }
-   ]
-  },
-  {
-   "keyword": "주사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T11:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'주사이모', 7개월 만에 전현무 또 저격⋯\"MBC는 대상 주더니 SBS까지?\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-04T12:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657186"
-    },
-    {
-     "title": "종로구, 북악산 소나무에 '예방 주사'···산림보호 강화",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-04T12:20:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500996"
-    },
-    {
-     "title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649401"
+     "title": "이 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T11:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408187?sid=100"
     }
    ]
   },
   {
    "keyword": "윤석열 무인기 징역 23년",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T10:57:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-04T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'평양 무인기 투입' 尹, 2심 징역 23년…7년 감형",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655418?sid=102"
+    },
     {
      "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
      "press": "news.kbs.co.kr",
@@ -193,44 +170,6 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-04T11:18:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546053"
-    },
-    {
-     "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408180?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조슈아 웡 항소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T11:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조슈아 웡, 징역 10년형 항소",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T12:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293620"
-    },
-    {
-     "title": "홍콩 민주활동가 조슈아 웡, 징역 10년에 항소",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-04T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487112?sid=104"
-    },
-    {
-     "title": "'징역 10년' 홍콩 민주화 운동가 조슈아 웡 항소…형량 유지 땐 40세 출...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T11:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420556?sid=104"
     }
    ]
   },
@@ -247,16 +186,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "이서진·한지민 암스테르담 여행 난관…제작발표회 발언 논란도",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-04T11:36:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629634"
-    },
-    {
      "title": "‘그냥사람친구’, 암스테르담 ‘따로 또 같이’ 여행 시작",
      "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-04T11:36:00.000Z",
      "link": "https://enter.etoday.co.kr/news/view/306183"
+    },
+    {
+     "title": "이서진·한지민 암스테르담 여행 난관…제작발표회 발언 논란도",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-04T11:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629634"
     },
     {
      "title": "\"교통카드 연속 분실에 박정수 폭발 직전\" 김용건, 암스테르담 대소동",
@@ -317,16 +256,16 @@
      "link": "https://m.sports.naver.com/general/article/003/0014364918"
     },
     {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사 등극",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328214"
-    },
-    {
      "title": "송영천, 영암천하장사 씨름대축제 한라장사",
      "press": "news1.kr",
      "publishedAt": "2026-12-04T11:17:00.000Z",
      "link": "https://m.sports.naver.com/general/article/421/0009328216"
+    },
+    {
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328215"
     }
    ]
   }
@@ -334,9 +273,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 2032,
-  "matched": 982,
-  "avgLeadMin": 682,
+  "matched": 986,
+  "avgLeadMin": 678,
   "recent": [
+   {
+    "keyword": "경기 남부 광역철도",
+    "hitKeyword": "전북권 광역철도 추진",
+    "hitAt": "2026-12-04T21:30:00+09:00",
+    "leadMin": 604
+   },
+   {
+    "keyword": "오픈ai 매출",
+    "hitKeyword": "오픈AI 충격 코스피 급락",
+    "hitAt": "2026-12-04T21:30:00+09:00",
+    "leadMin": 257
+   },
+   {
+    "keyword": "서인영 재혼 겹경사 100만",
+    "hitKeyword": "서인영 100만 돌파",
+    "hitAt": "2026-12-04T21:30:00+09:00",
+    "leadMin": 207
+   },
+   {
+    "keyword": "서인영 유튜브 100만 달성",
+    "hitKeyword": "서인영 100만 돌파",
+    "hitAt": "2026-12-04T21:30:00+09:00",
+    "leadMin": 166
+   },
+   {
+    "keyword": "러블리즈 진 깜짝 결혼",
+    "hitKeyword": "러블리즈 진 결혼 발표",
+    "hitAt": "2026-12-04T21:30:00+09:00",
+    "leadMin": 5
+   },
    {
     "keyword": "최준용, 일본 나가사키 입단",
     "hitKeyword": "최준용 나가사키 입단",
@@ -366,36 +335,6 @@
     "hitKeyword": "박기영 악플 법적 대응",
     "hitAt": "2026-12-04T20:30:00+09:00",
     "leadMin": 177
-   },
-   {
-    "keyword": "박기영 국민주권의 날 악플 대응",
-    "hitKeyword": "박기영 악플 법적 대응",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 167
-   },
-   {
-    "keyword": "OECD 한국 성장률 전망",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 46
-   },
-   {
-    "keyword": "OECD 내년 韓 성장률 3.1% 상향",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 36
-   },
-   {
-    "keyword": "OECD 내년 성장률 3.1%로 상향",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "OECD 내년 한국 성장률 3.1%",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 6
    }
   ]
  }
