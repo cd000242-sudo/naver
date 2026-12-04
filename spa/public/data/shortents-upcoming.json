@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T09:33:31.853Z",
+ "builtAt": "2026-12-04T09:43:35.309Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "평양 무인기 윤석열 징역 23년",
+   "keyword": "세종 중학교 피의자 신상 공개",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 2,
-   "press": 33,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
+   "articles90": 53,
+   "recent20": 17,
+   "press": 46,
+   "firstArticleAt": "2026-12-04T08:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "尹 ‘평양 무인기’ 항소심서 징역 23년…1심보다 7년 줄어",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-04T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062839?sid=102"
-    },
-    {
-     "title": "[이슈] '평양 무인기 투입·일반이적' 尹 항소심서 징역 23년으로 감형…...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-04T09:15:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750054"
-    },
-    {
-     "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것...",
+     "title": "세종 중학교 피습 피의자 35살 김건학 신상 공개",
      "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835458?sid=102"
+     "publishedAt": "2026-12-04T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835464?sid=102"
+    },
+    {
+     "title": "세종 중학교 칼부림 피의자, 35세 김건학",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T09:38:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612040260"
+    },
+    {
+     "title": "세종 중학교 흉기 살인 피의자 신상 공개…35세 김건학",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-04T09:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063587?sid=102"
     }
    ]
   },
   {
-   "keyword": "코스피 5% 하락",
+   "keyword": "산업은행 해킹 정황",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
+   "articles90": 31,
+   "recent20": 11,
+   "press": 26,
+   "firstArticleAt": "2026-12-04T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오픈AI 매출 둔화 우려에 코스피 5% 급락…양 시장 매도 사이드카",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-04T09:30:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5064067"
+     "title": "산업은행 \"비정상 외부 접근 확인···퇴직연금 등 정보 유출 가능성\"",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-04T09:42:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645025"
     },
     {
-     "title": "'검은 금요일' 코스피 5% 급락…7거래일 상승 행진 멈춰",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-04T09:16:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888198"
+     "title": "산업은행도 해킹 정황…퇴직연금 정보유출 가능성",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-04T09:42:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612041839372283a6e8311f64_1"
     },
     {
-     "title": "코스피·코스닥, 오픈AI 쇼크에 5%대 급락 마감",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933081?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "하나생명·하나저축은행 연임",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하나금융, 남궁원 하나생명·양동원 하나저축은행 사장 연임 추천",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-04T09:26:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174152"
-    },
-    {
-     "title": "하나금융, 하나생명 등 CEO 후보에 현 사장 연임 추천...11월 'CEO' 관심도...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-04T09:10:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754242215d0a8833aad_23"
-    },
-    {
-     "title": "하나생명 남궁원·하나저축은행 양동원 대표 연임",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-04T09:08:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759680"
+     "title": "산업은행도 털리고, NH투자증권은 해킹 추가 피해 확인...일상화하는 해...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-04T09:42:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207278"
     }
    ]
   },
@@ -112,62 +80,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
+   "articles90": 28,
+   "recent20": 10,
+   "press": 25,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박충권, 與 '탄핵 기각 땐 헌재 문 닫아야' 발언에 \"헌정패륜\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T09:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655394?sid=100"
+     "title": "[2보] 전국 법원장 \"재판 독립 침해하는 부당한 탄핵 반대\" 공동입장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481688?sid=102"
     },
     {
-     "title": "전국법원장회의도 사법권 독립 논의…범여권 탄핵 고수",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-04T09:16:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368506"
+     "title": "與 탄핵 압박 속 조희대가 다시 맨 넥타이엔…'자유·평등·정의'",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044072?sid=102"
     },
     {
-     "title": "전국 법원장들 '사법권 독립' 논의…曺탄핵 공동입장 주목",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-04T09:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888197"
+     "title": "[속보] 전국 법원장들, 조희대 탄핵 추진에 \"부당한 탄핵 단호히 반대\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969615?sid=102"
     }
    ]
   },
   {
-   "keyword": "산업은행 해킹 정황",
+   "keyword": "평양 무인기 윤석열 징역 23년",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T08:27:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-04T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "산업은행 ‘퇴직연금·뱅킹 시스템’ 해킹 정황…“신용정보 유출 가능...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307138?sid=101"
+     "title": "[뉴스룸 오프닝] '이적행위' 징역 23년 / '학력 의혹' 재차 해명 / '중국...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524037?sid=100"
     },
     {
-     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황‥유출 가능성 조사\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540095?sid=101"
+     "title": "‘평양 무인기 투입’ 尹, 2심서 징역 23년…“계엄 위해 北도발 유도”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837781?sid=100"
     },
     {
-     "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835463?sid=101"
+     "title": "'평양 무인기 작전' 윤석열·김용현 항소심 징역 23년",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-04T09:34:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230644"
     }
    ]
   },
@@ -176,45 +144,83 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 2,
+   "articles90": 22,
+   "recent20": 3,
    "press": 19,
    "firstArticleAt": "2026-12-04T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451031?sid=100"
+    },
+    {
+     "title": "강경화 \"북미대화 가능성 여전\"…한미 정상합의 후속 협의도 재개 기대",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432517"
+    },
+    {
      "title": "李대통령 \"북미대화 가능성 비롯 평화 불씨 살리고자 최선\"",
      "press": "newspim.com",
      "publishedAt": "2026-12-04T09:28:00.000Z",
      "link": "https://www.newspim.com/news/view/20261204001043"
-    },
-    {
-     "title": "李 \"북미 대화 가능성 등 평화 불씨 살리기 위해 최선\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-04T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081423?sid=100"
-    },
-    {
-     "title": "강경화 \"JFS 협의 재개 시점 미정…북미 대화 가능성 열려 있어\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T09:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204172329273"
     }
    ]
   },
   {
-   "keyword": "한준호 사과",
+   "keyword": "강경화 대사 간담회",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-04T08:06:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451031?sid=100"
+    },
+    {
+     "title": "강경화 \"북미대화 가능성 여전\"…한미 정상합의 후속 협의도 재개 기대",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432517"
+    },
+    {
+     "title": "강경화, \"북미대화 가능성 여전히 열려 있어\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-04T09:34:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467041"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호, 연세대에서 원광보건대 입학",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 학력·멘사 논란 급부상…野 \"사퇴\" vs 與 \"낙인찍기\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T09:34:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090142"
+    },
     {
      "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보...",
      "press": "yna.co.kr",
@@ -226,12 +232,6 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-04T09:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000524033?sid=100"
-    },
-    {
-     "title": "한준호 '학력 누락' 논란 확산…野 과거 소환해 \"스펙냥이\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933086?sid=100"
     }
    ]
   },
@@ -240,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T08:20:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -268,81 +268,143 @@
    ]
   },
   {
-   "keyword": "강경화 대사 간담회",
+   "keyword": "전국법원장 사법권 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T08:22:00.000Z",
+   "articles90": 13,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강경화 \"북미 대화 가능성 여전...미국과 긴밀 공조\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442293?sid=100"
+     "title": "[속보]전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835466?sid=102"
     },
     {
-     "title": "강경화 주미대사 \"외교안보라인 개편, 한·미 관계에 긍정적 영향\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T09:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001112"
+     "title": "[속보] 전국 법원장들, 조희대 탄핵 추진에 \"부당한 탄핵 단호히 반대\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969615?sid=102"
     },
     {
-     "title": "강경화 \"북·미 대화 가능성 여전히 열려있어\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-04T09:14:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323101&inflow=N"
+     "title": "전국 법원장들 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T09:36:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732355"
     }
    ]
   },
   {
-   "keyword": "전국법원장 사법권 논의",
+   "keyword": "김건희 징역 2년 구형",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T08:12:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T08:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 전국법원장 회의 종료...곧 공동 입장 낼 듯",
+     "title": "[이슈] '평양 무인기 투입·일반이적' 尹 항소심서 징역 23년으로 감형…...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-04T09:15:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750054"
+    },
+    {
+     "title": "특검, '통일교인 국힘 입당' 김건희 징역 2년 구형...내년 1월 선고",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442296?sid=102"
-    },
-    {
-     "title": "전국법원장회의도 사법권 독립 논의…범여권 탄핵 고수",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-04T09:16:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368506"
-    },
-    {
-     "title": "전국 법원장들 '사법권 독립' 논의…曺탄핵 공동입장 주목",
-     "press": "gokorea.kr",
      "publishedAt": "2026-12-04T09:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888197"
+     "link": "https://n.news.naver.com/mnews/article/052/0002442290?sid=102"
+    },
+    {
+     "title": "김건희 '통일교 집단입당' 징역 2년 구형…특검 \"정당 자율성 훼손\"",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-04T09:02:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432515"
+    }
+   ]
+  },
+  {
+   "keyword": "김용현",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T08:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'평양 무인기 작전' 윤석열·김용현 항소심 징역 23년",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-04T09:34:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230644"
+    },
+    {
+     "title": "[속보] '평양 무인기' 2심 징역 23년 尹·김용현 측 '상고 방침'",
+     "press": "busan.com",
+     "publishedAt": "2026-12-04T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410461?sid=102"
+    },
+    {
+     "title": "윤석열·김용현 '평양 무인기' 2심 징역 23년…일반이적죄 범위 제한",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-04T08:56:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123471"
+    }
+   ]
+  },
+  {
+   "keyword": "서인영 유튜브 100만 달성",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T08:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서인영, 유튜브 개설 9개월 만에 구독자 100만 돌파",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-04T08:54:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796374236532074007"
+    },
+    {
+     "title": "서인영, 재혼 이어 '100만 유튜버' 등극",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T08:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612040245"
+    },
+    {
+     "title": "서인영, 재혼 앞두고 유튜브 100만 돌파 '경사'…\"착하게 살게요\"",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-04T08:44:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110224920810"
     }
    ]
   },
   {
    "keyword": "사이드카",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T08:04:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -365,110 +427,13 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005773565?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "김용현",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T08:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] '평양 무인기' 2심 징역 23년 尹·김용현 측 '상고 방침'",
-     "press": "busan.com",
-     "publishedAt": "2026-12-04T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410461?sid=102"
-    },
-    {
-     "title": "윤석열·김용현 '평양 무인기' 2심 징역 23년…일반이적죄 범위 제한",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123471"
-    },
-    {
-     "title": "'평양 무인기' 윤석열·김용현, 2심서 징역 23년으로 줄어",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362115?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T08:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장발에 첫 승마 도전…안보현, '신의 구슬'로 고려 장수 변신",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T09:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524030"
-    },
-    {
-     "title": "안보현, 수현과 뜨거운 사랑→파격 장면 예고…첫방 D-1 ‘신의 구슬’",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-04T08:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545283"
-    },
-    {
-     "title": "노혜주, 개명 후 드라마·영화계 러브콜...‘신의 구슬’·‘국제시장2’...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-04T08:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472352"
-    }
-   ]
-  },
-  {
-   "keyword": "유수호 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T08:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유수호 별세, 은퇴 후에도 마이크 놓지 않았다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T08:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293480"
-    },
-    {
-     "title": "한국 스포츠 중계의 산증인 유수호 전 KBS 캐스터 별세…향년 79세",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T08:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849886"
-    },
-    {
-     "title": "'스포츠중계 레전드' 유수호 아나운서, 7월 별세…향년 79세",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T08:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524022"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2023,
-  "matched": 968,
-  "avgLeadMin": 690,
+  "matched": 966,
+  "avgLeadMin": 691,
   "recent": [
    {
     "keyword": "젠슨 황 엔비디아 논란",
