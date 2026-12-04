@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T17:06:17.433Z",
+ "builtAt": "2026-12-04T17:16:21.537Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T15:40:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-04T15:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +43,34 @@
    ]
   },
   {
-   "keyword": "미국 11월 고용 감소",
+   "keyword": "트럼프 북중회담 만날 것",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-04T15:37:00.000Z",
+   "firstArticleAt": "2026-12-04T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T17:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362253?sid=104"
+     "title": "트럼프, 북중 정상회담 질문에 짧게 \"우린 만날 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T17:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442405?sid=104"
     },
     {
-     "title": "미국 일자리 6천개 줄었다…예상 뒤엎은 고용 한파, 연준 금리 결정 주...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-04T17:00:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090175"
+     "title": "북중 정상회담 묻자 질문 자른 트럼프…\"우린 만날 것\" 짤막 대답",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T16:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451064?sid=104"
     },
     {
-     "title": "예상 밑돈 고용에 美 선물시장 12월 빅스텝 가능성 5%대로 ↓",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T16:44:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448151"
+     "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T16:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933186?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T15:40:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T15:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,14 +107,46 @@
    ]
   },
   {
+   "keyword": "미국 11월 고용 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T16:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T17:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362253?sid=104"
+    },
+    {
+     "title": "미국 일자리 6천개 줄었다…예상 뒤엎은 고용 한파, 연준 금리 결정 주...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T17:00:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090175"
+    },
+    {
+     "title": "예상 밑돈 고용에 美 선물시장 12월 빅스텝 가능성 5%대로 ↓",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T16:44:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448151"
+    }
+   ]
+  },
+  {
    "keyword": "업체 대표 구속영장 기각",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T15:40:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,70 +167,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-04T15:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837800?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 북중회담 만날 것",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T15:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북중 정상회담 묻자 질문 자른 트럼프…\"우린 만날 것\" 짤막 대답",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T16:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451064?sid=104"
-    },
-    {
-     "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T16:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933186?sid=104"
-    },
-    {
-     "title": "트럼프, 북중 정상회담 질문에 “우린 만날 것”… 상대는 언급 안 해",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-04T16:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209569?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "코드쿤스트 앨범 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T15:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"목소리 누구야?\" 스튜디오 발칵…코드쿤스트, BTS 정국과 한국 아티스...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T15:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649545"
-    },
-    {
-     "title": "코드쿤스트 깜짝 폭식, 짜장라면+피자+저스틴 비버 먹은 케이크 폭풍흡...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-04T15:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194559"
-    },
-    {
-     "title": "코드 쿤스트, \"한국 아티스트 최초로 BTS 정국과 피처링 성사\"... DPR 이안...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-04T15:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495996"
     }
    ]
   }
