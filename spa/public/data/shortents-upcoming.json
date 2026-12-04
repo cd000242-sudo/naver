@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T13:45:04.835Z",
+ "builtAt": "2026-12-04T13:55:07.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "재판 독립 침해 탄핵 반대",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T12:16:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 법원장 회의 \"부당한 탄핵 등 정치적 시도에 단호히 반대\"",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-04T13:50:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245185"
+    },
+    {
+     "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T13:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442367?sid=102"
+    },
     {
      "title": "\"조희대 아닌 재판 독립 문제\"…법원장들, 만장일치 강경 입장 도출(종...",
      "press": "newsis.com",
      "publishedAt": "2026-12-04T13:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014364952?sid=102"
-    },
-    {
-     "title": "탄핵소추 정국 속 '본연의 책무' 강조한 조희대",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-04T12:56:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108639"
-    },
-    {
-     "title": "법원장들 “부당한 탄핵 단호히 반대”…사법독립 위기감에 한목소리",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T12:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732835?sid=102"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-04T12:28:00.000Z",
    "exclusive": false,
@@ -76,44 +76,12 @@
    ]
   },
   {
-   "keyword": "내일 날씨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T12:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내일부터 사흘간 전국에 많은 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T13:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442359?sid=103"
-    },
-    {
-     "title": "내일~모레 전국 비…강한 비바람 주의",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-04T13:32:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546081"
-    },
-    {
-     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
-    }
-   ]
-  },
-  {
    "keyword": "OECD 내년 성장률 3.1% 상향",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-04T12:36:00.000Z",
    "exclusive": false,
@@ -140,15 +108,47 @@
    ]
   },
   {
+   "keyword": "내일 날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T12:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내일부터 사흘간 전국에 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442359?sid=103"
+    },
+    {
+     "title": "내일~모레 전국 비…강한 비바람 주의",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T13:32:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546081"
+    },
+    {
+     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "김용건",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T12:21:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +177,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T12:17:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,9 +207,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 989,
-  "avgLeadMin": 694,
+  "flagged": 2023,
+  "matched": 987,
+  "avgLeadMin": 695,
   "recent": [
    {
     "keyword": "삼성생명 신한은행 공동 1위",
