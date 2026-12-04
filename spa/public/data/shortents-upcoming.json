@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T04:11:25.380Z",
+ "builtAt": "2026-12-04T04:21:29.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 8,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T02:42:00.000Z",
+   "articles90": 30,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-04T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "무역의 날 ‘삼성전자 2천억불탑 수상’",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-04T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611186?ref=naver"
+     "title": "삼성금거래소, '10억불 수출의 탑' 수상",
+     "press": "bizwork.co.kr",
+     "publishedAt": "2026-12-04T04:16:00.000Z",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421454"
     },
     {
-     "title": "에이피알, ‘7억불 수출의 탑’ 영예…글로벌 뷰티 시장 입지 확대",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-04T04:04:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065585788293866"
+     "title": "LS일렉트릭, '10억불 수출탑' 수상…해외 매출 비중 51% 돌파",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-04T04:14:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141776"
     },
     {
-     "title": "남형기 LG이노텍 담당, 무역의 날 산업포장 수상…모빌리티 산업 발전 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-04T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689437?sid=101"
+     "title": "자화전자 등 충북 기업 71곳, 무역의 날 '수출의 탑' 수상",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327388?sid=102"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 23,
    "recent20": 4,
    "press": 22,
-   "firstArticleAt": "2026-12-04T02:43:00.000Z",
+   "firstArticleAt": "2026-12-04T02:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이번엔 ‘젠슨황 타코’?…트럼프, 반나절만에 “입장 바꿀 수 있다”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-04T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570177?sid=104"
+    },
+    {
+     "title": "젠슨 황, 사랑 없는 불륜의 전말",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T04:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293122"
+    },
     {
      "title": "젠슨 황 청문회 출석날 사라진 ‘큰손’들…엔비디아 옵션 500만달러 이...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-04T04:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002732689?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김건희 징역 2년 구형",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 6,
+   "press": 15,
+   "firstArticleAt": "2026-12-04T02:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘통일교인 국힘 집단입당’ 김건희·한학자 징역 2년 구형",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706077?sid=102"
     },
     {
-     "title": "젠슨 황 스캔들 확산…트럼프도 태도 변화",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-04T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611197?ref=naver"
+     "title": "김건희, '통일교 집단 입당' 의혹 징역 2년 구형...\"정치 공정성 훼손\"",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-04T04:20:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324898"
     },
     {
-     "title": "반도체 中유출부터 트럼프 유착까지…젠슨 황 청문회 6개 장면",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T03:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363958?sid=104"
+     "title": "특검, '삼부토건 주가조작' 이일준 전 회장에 징역 10년 구형…\"죄질 매...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-04T04:16:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173622"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 17,
    "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-04T02:42:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-04T02:53:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "6·3 지선 선거사범 1947명 기소·2583명 송치…당선자 138명 재판행",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-04T04:14:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323033&inflow=N"
+    },
     {
      "title": "'선거법 위반' 경기북부 기초단체장 10명 중 민경선 고양시장만 기소",
      "press": "jasm.co.kr",
@@ -97,77 +135,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-04T03:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009327357?sid=102"
-    },
-    {
-     "title": "도지사 3명 등 당선자 138명 '선거법 위반' 기소",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442135?sid=102"
     }
    ]
   },
   {
-   "keyword": "특검, 김건희 징역 2년 구형",
+   "keyword": "일본",
    "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T02:42:00.000Z",
+   "articles90": 11,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘통일교인 국민의힘 집단 입당’ 김건희 징역 2년 구형",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-04T04:10:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612040084"
+     "title": "[최유경의 알쏭달쏭 일본 270 ] 구단 리에는 묻는다…인공지능의 시대,...",
+     "press": "newswatch.kr",
+     "publishedAt": "2026-12-04T04:20:00.000Z",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82232"
     },
     {
-     "title": "특검, '통일교 집단 입당 의혹' 김건희 여사 징역 2년 구형… \"정당 의사...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T04:02:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732339"
+     "title": "일본 법원 “해외서 맺은 동성 결혼 일본서도 유효”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306984?sid=104"
     },
     {
-     "title": "특검, '통일교 집단 입당 의혹' 김건희·한학자에 징역 2년 구형",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T03:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969518?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 무역의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T02:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 수출 4강 도약 위해 기업 지원 약속",
-     "press": "naeil.com",
+     "title": "온라인 여행사 타이드스퀘어, 일본 기업에 매각...고려아연 출자지분 손...",
+     "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-04T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/611229?ref=naver"
-    },
-    {
-     "title": "이 대통령 \"수출 1조달러 성과 ,국민 삶으로 확산해야\"",
-     "press": "kdpress.co.kr",
-     "publishedAt": "2026-12-04T03:54:00.000Z",
-     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210201"
-    },
-    {
-     "title": "62년 만에 1만 배 성장한 한국 수출…‘제63회 무역의 날’, 1조 달러 시...",
-     "press": "venturesquare.net",
-     "publishedAt": "2026-12-04T03:47:00.000Z",
-     "link": "https://www.venturesquare.net/1134161/"
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511184"
     }
    ]
   },
@@ -176,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
+   "articles90": 35,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T02:45:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-04T02:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,44 +203,12 @@
    ]
   },
   {
-   "keyword": "달러 환율",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 원유 공급 확대에 국제유가 급락…WTI 84달러대로 밀려",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T04:08:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849825"
-    },
-    {
-     "title": "미일 재무장관 공조에도 엔저 지속...엔·달러 환율 161엔 육박",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-04T04:05:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=324890"
-    },
-    {
-     "title": "원엔환율, 19년 만에 최저치로 하락…800원 밑돌 수도",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-04T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611219?ref=naver"
-    }
-   ]
-  },
-  {
    "keyword": "엔비디아 칩 중국 밀반입 인정",
    "sources": [
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-04T02:57:00.000Z",
    "exclusive": false,
@@ -268,34 +235,34 @@
    ]
   },
   {
-   "keyword": "국립고궁박물관 만국박람회 조선과",
+   "keyword": "축사하는 이재명 대통령",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T02:46:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T02:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국립고궁박물관, '만국박람회 세계 앞에 선 조선과 대한제국' 특별전",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005361982?sid=102"
+     "title": "이 대통령, 수출 4강 도약 위해 기업 지원 약속",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-04T04:06:00.000Z",
+     "link": "https://www.naeil.com/news/read/611229?ref=naver"
     },
     {
-     "title": "[SHOT+] 국립고궁박물관, 만국박람회 특별전",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420267?sid=103"
+     "title": "이 대통령 \"수출 1조달러 성과 ,국민 삶으로 확산해야\"",
+     "press": "kdpress.co.kr",
+     "publishedAt": "2026-12-04T03:54:00.000Z",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210201"
     },
     {
-     "title": "국립고궁박물관 특별전, '만국박람회, 세계 앞에 선 조선과 대한제국'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363914?sid=103"
+     "title": "李대통령, ‘수출 1조 달러’ 달성 무역의 날 축사... \"대체불가 무역강...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-04T03:04:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612041202244752b3279dfb36_12"
     }
    ]
   },
@@ -306,7 +273,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-04T02:54:00.000Z",
    "exclusive": false,
@@ -333,41 +300,169 @@
    ]
   },
   {
-   "keyword": "평화지대 상생발전 업무협약식",
+   "keyword": "타이거 우즈",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T02:50:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘5극3특1평’…강원-경기-인천 접경지 ‘평화지대 상생발전’ 손잡았다",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-04T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235535?sid=100"
+     "title": "867일 만에 돌아온 우즈, 복귀전서 5오버파 부진…20명 중 최하위",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T04:16:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/448/0000655287"
     },
     {
-     "title": "우상호-추미애-박찬대 '평화지대 상생발전 업무협약'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363822?sid=100"
+     "title": "867일 만에 돌아온 ‘골프 황제’ 우즈, 복귀전 77타 최하위 “하루 종일...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-04T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487048?sid=102"
     },
     {
-     "title": "인천시-경기도-강원특별자치도, 평화지대 상생발전 업무협약식",
+     "title": "300야드 넘는 장타에도 쇼트게임·퍼트 흔들…타이거 우즈, 867일 만의 필...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T04:02:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/445/0000495843"
+    }
+   ]
+  },
+  {
+   "keyword": "국립고궁박물관 만국박람회 앞에 선",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T03:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국립고궁박물관, '만국박람회 세계 앞에 선 조선과 대한제국' 특별전",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005361982?sid=102"
+    },
+    {
+     "title": "[SHOT+] 국립고궁박물관, 만국박람회 특별전",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420267?sid=103"
+    },
+    {
+     "title": "국립고궁박물관 특별전, '만국박람회, 세계 앞에 선 조선과 대한제국'",
      "press": "newsis.com",
-     "publishedAt": "2026-12-04T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363805?sid=100"
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363909?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "윤호중 유시민 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T03:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤호중 유시민 비판 ,40년 인연 발언…동물농장 '논란'",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-04T04:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633349"
+    },
+    {
+     "title": "윤호중, 장관 퇴임 앞두고 유시민 직격…\"진보적 지성의 몰락\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T04:14:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732340"
+    },
+    {
+     "title": "윤호중, 유시민에 \"진보적 지성의 몰락\"…추미애 '재정위기론'도 반박",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-04T03:16:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888124"
+    }
+   ]
+  },
+  {
+   "keyword": "6·3 선거 송치 현황",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T02:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "6·3 지방선거 수사, 광주·전남 1,140명 중 369명 송치…울산은 47명",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T04:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849833"
+    },
+    {
+     "title": "충북경찰, 6.3 지방선거 관련 146건·289명 수사…76명 송치",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-04T03:08:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=946565"
+    },
+    {
+     "title": "경기북부경찰청, 6·3 지방선거 선거사범 310명 수사…70명 불구속 송치",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T02:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000573"
+    }
+   ]
+  },
+  {
+   "keyword": "과천시",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T03:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "과천시, 자살예방 활동 평가 4년 연속 우수 지자체 선정",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-04T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135133?sid=102"
+    },
+    {
+     "title": "과천시, 국회자살예방대상 우수 지방자치단체 4년 연속 선정",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-04T03:20:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500771"
+    },
+    {
+     "title": "과천시, 국회자살예방대상 4년 연속 우수 지자체 영예",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-04T03:12:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=97598"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
+  "flagged": 2034,
   "matched": 962,
   "avgLeadMin": 716,
   "recent": [
