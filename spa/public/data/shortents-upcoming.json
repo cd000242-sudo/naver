@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T10:44:00.824Z",
+ "builtAt": "2026-12-04T10:54:05.062Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 83,
-   "recent20": 10,
-   "press": 59,
-   "firstArticleAt": "2026-12-04T09:16:00.000Z",
+   "recent20": 7,
+   "press": 58,
+   "firstArticleAt": "2026-12-04T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원장 46명까지 조희대 탄핵 반대…민주당은 폭주 멈춰야 [사설]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773639?sid=110"
+     "title": "문구 띄운채 넣었다 뺐다…법원장들 '탄핵 반대' 입장문 열띤 토론",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328201?sid=102"
     },
     {
-     "title": "전국법원장회의 “사법 독립 위협…부당한 탄핵 반대”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-04T10:36:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261204022319149"
+     "title": "전국 법원장 “부당한 탄핵 정치적 시도 단호히 반대”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T10:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180587?sid=102"
     },
     {
-     "title": "조희대 탄핵 추진에 전국 법원장 공동 입장…재판 독립 침해에 반대",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T10:36:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849912"
+     "title": "전국법원장들도 \"조희대 탄핵 시도에 단호히 반대\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240155"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 78,
-   "recent20": 11,
-   "press": 53,
-   "firstArticleAt": "2026-12-04T09:16:00.000Z",
+   "articles90": 76,
+   "recent20": 6,
+   "press": 52,
+   "firstArticleAt": "2026-12-04T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 법원장 “부당한 탄핵 정치적 시도 단호히 반대”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-04T10:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180587?sid=102"
+    },
+    {
+     "title": "전국법원장들도 \"조희대 탄핵 시도에 단호히 반대\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240155"
+    },
     {
      "title": "법원장 46명까지 조희대 탄핵 반대…민주당은 폭주 멈춰야 [사설]",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-04T10:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005773639?sid=110"
-    },
-    {
-     "title": "與 '조희대 탄핵' 고삐…野 \"3자 회담하자\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933124?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 추진에 전국 법원장 공동 입장…재판 독립 침해에 반대",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T10:36:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849912"
-    }
-   ]
-  },
-  {
-   "keyword": "OECD 한국 성장률 전망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 48,
-   "recent20": 5,
-   "press": 42,
-   "firstArticleAt": "2026-12-04T10:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OECD, 한국 내년 성장률 3.1%로 올려…9월 전망보다 0.5%p 상향",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T10:40:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849914"
-    },
-    {
-     "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 전망",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T10:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408176?sid=104"
-    },
-    {
-     "title": "OECD, 韓 성장률 전망 올해 3.8%·내년 3.1%로 상향 … \"재정지원 줄여야...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-04T10:36:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450317.html"
     }
    ]
   },
@@ -111,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 5,
-   "press": 37,
+   "articles90": 42,
+   "recent20": 2,
+   "press": 38,
    "firstArticleAt": "2026-12-04T09:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李, 내란 특수본 깜짝 방문 “감히 꿈도 못 꾸게 수사하라”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013516?sid=100"
+    },
+    {
+     "title": "李 내란 특수본 방문… “내란 꿈꿀 수 없도록 철저히 수사해달라”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-04T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767539?sid=100"
+    },
+    {
      "title": "내란특수본 방문한 이 대통령 “다신 감히 내란 꿈 못 꾸게 수사”",
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-04T10:34:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327480/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "OECD 내년 韓 성장률 3.1% 상향",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T10:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OECD, 韓 성장률 전망 올해 2.6%→3.8%…내년 3.1%로 상향",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-04T10:50:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612041947311510a6e8311f64_1"
     },
     {
-     "title": "내란 특수본 찾은 李대통령 “누구도 내란 꿈꿀 수 없도록 철저히 수사...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T10:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570252?sid=100"
+     "title": "OECD, 韓 성장률 전망 올해 3.8%·내년 3.1%로 상향 … \"재정지원 줄여야...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-04T10:36:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450317.html"
     },
     {
-     "title": "李대통령 \"다시는 내란 꿈꿀 수 없게 수사하라\"…'내란 특수본' 방문",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T10:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001143"
+     "title": "OECD, 韓 성장률 올해 3.8%·내년 3.1%로 상향",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-04T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194558?sid=101"
     }
    ]
   },
@@ -143,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 1,
    "press": 20,
-   "firstArticleAt": "2026-12-04T09:21:00.000Z",
+   "firstArticleAt": "2026-12-04T09:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "산업은행 해킹…\"퇴직연금 가입정보 유출 가능성\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-04T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166822?sid=101"
+    },
+    {
+     "title": "산업은행 “‘퇴직연금·뱅킹 시스템’ 해킹 정황”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307177?sid=101"
+    },
     {
      "title": "산업은행, 퇴직연금 고객정보 유출 가능성…당국 5일 현장점검",
      "press": "joongangenews.com",
      "publishedAt": "2026-12-04T10:28:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569024"
-    },
-    {
-     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767536?sid=101"
-    },
-    {
-     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933113?sid=101"
     }
    ]
   },
@@ -175,30 +175,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 1,
    "press": 17,
-   "firstArticleAt": "2026-12-04T09:21:00.000Z",
+   "firstArticleAt": "2026-12-04T09:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "산업은행 해킹…\"퇴직연금 가입정보 유출 가능성\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-04T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166822?sid=101"
+    },
+    {
+     "title": "산업은행 “‘퇴직연금·뱅킹 시스템’ 해킹 정황”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307177?sid=101"
+    },
     {
      "title": "산업은행, 퇴직연금 고객정보 유출 가능성…당국 5일 현장점검",
      "press": "joongangenews.com",
      "publishedAt": "2026-12-04T10:28:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569024"
-    },
-    {
-     "title": "산업은행 고객정보 유출 정황..금융당국 현장점검 예정",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-04T10:24:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734004"
-    },
-    {
-     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "press": "donga.com",
-     "publishedAt": "2026-12-04T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767536?sid=101"
     }
    ]
   },
@@ -207,11 +207,11 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T09:18:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T09:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -235,44 +235,12 @@
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T09:16:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “태권도, 남북 공동 문화유산으로 등재 노력”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-04T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135193?sid=100"
-    },
-    {
-     "title": "李 \"태권도, 남북 공동 문화유산 등재 방법 찾을 것\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-04T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081425?sid=100"
-    },
-    {
-     "title": "이 대통령, 北 태권도 유네스코 단독 등재에 “남북 공동 등재 추진할 ...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T09:24:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500894"
-    }
-   ]
-  },
-  {
    "keyword": "최준용, 일본 나가사키 입단",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T09:33:00.000Z",
    "exclusive": true,
@@ -303,10 +271,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T09:15:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-04T09:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -361,11 +329,43 @@
      "link": "https://m.entertain.naver.com/article/408/0000330173"
     }
    ]
+  },
+  {
+   "keyword": "번트 볼링 타자게임 황재균, 이대호, 박용택",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T10:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진]박용택, 번트 볼링 문제없어",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T10:49:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649380"
+    },
+    {
+     "title": "[사진]이대호-황재균-박용택-정근우, 오~",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649379"
+    },
+    {
+     "title": "[사진]이대호-정근우-박용택-황재균, 타자게임 '번트 볼링' 승리",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T10:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649373"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
+  "flagged": 2029,
   "matched": 977,
   "avgLeadMin": 688,
   "recent": [
