@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T07:12:36.650Z",
+ "builtAt": "2026-12-04T07:22:39.826Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "수출의 탑 수상",
@@ -17,61 +17,61 @@
     "nate"
    ],
    "articles90": 77,
-   "recent20": 33,
-   "press": 64,
-   "firstArticleAt": "2026-12-04T06:07:00.000Z",
+   "recent20": 28,
+   "press": 63,
+   "firstArticleAt": "2026-12-04T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'고흥 수산기업' 해신, '700만 달러 수출의 탑' 수상…새만금서 가공·바...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-04T07:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122900?sid=101"
+     "title": "세계에 통한 불닭…삼양식품, 식품업계 첫 '10억불 수출의 탑'",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-04T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162910?sid=101"
     },
     {
-     "title": "삼성전자, 사상 첫 2천억불탑 수상…SK하이닉스 금탑훈장·한화오션 동...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-04T07:10:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305072"
+     "title": "한국의 차 세계로…녹차원, '500만달러 수출의 탑' 수상",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367106"
     },
     {
-     "title": "K-푸드 세계화 앞장…목포 대창식품 '1억 달러 수출탑' 수상",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T07:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327945?sid=102"
+     "title": "효성티앤씨·효성重, 글로벌 수출 결실...무역의 날 나란히 수상",
+     "press": "financialreview.co.kr",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46887"
     }
    ]
   },
   {
-   "keyword": "조희대 사명",
+   "keyword": "평양 무인기 징역 23년 감형",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 64,
-   "recent20": 5,
-   "press": 52,
-   "firstArticleAt": "2026-12-04T05:45:00.000Z",
-   "exclusive": true,
+   "articles90": 56,
+   "recent20": 25,
+   "press": 51,
+   "firstArticleAt": "2026-12-04T06:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원장들 \"조희대 탄핵 대응 논의하자\"…'사법권 독립' 토론 돌입(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T07:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327944?sid=102"
+     "title": "'평양 무인기' 윤석열, 항소심서 징역 23년…1심보다 7년 감형",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-04T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063582?sid=102"
     },
     {
-     "title": "대법원장 탄핵 압박 속 전국법원장회의…조희대 \"법원 흔들림 없어야\"",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-04T07:02:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403713"
+     "title": "[속보] ‘평양 무인기 작전’ 윤석열, 2심서 징역 23년으로 감형",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110094?sid=102"
     },
     {
-     "title": "與전용기 \"조희대 탄핵 느낌 온다...헌재, 기각시 문 닫아야\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395504?sid=100"
+     "title": "'평양 무인기 의혹' 尹, 징역 23년… 1심보다 7년 감형",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194547?sid=102"
     }
    ]
   },
@@ -81,77 +81,116 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 51,
-   "recent20": 15,
-   "press": 44,
-   "firstArticleAt": "2026-12-04T05:46:00.000Z",
+   "articles90": 54,
+   "recent20": 22,
+   "press": 47,
+   "firstArticleAt": "2026-12-04T06:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "오픈AI, 매출 목표치 20% 밑돌아…내년 상장에 악재",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-04T07:10:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126246"
+     "title": "코스피 '오픈AI 쇼크'에 5% 급락…5200선으로 추락",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-04T07:22:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905675"
     },
     {
-     "title": "7거래일 연속 반등은 무리였나...오픈AI 매출이슈에 5600선 반등 실패",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T07:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180549?sid=101"
+     "title": "10거래일 만에 양대 시장 매도 사이드카… 오픈AI·젠슨황 쇼크에 '뚝'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450957?sid=101"
     },
     {
-     "title": "코스피, 오픈AI 악재에 5% 급락…5240선 후퇴",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-04T07:08:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040202"
+     "title": "오픈AI發 투매에 亞증시 털썩…코스피 5%·닛케이 2.7%·가권 2.6% ↓",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327965?sid=101"
     }
    ]
   },
   {
-   "keyword": "코스닥",
+   "keyword": "윤석열 선고",
    "sources": [
     "daum"
    ],
-   "articles90": 17,
-   "recent20": 16,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T06:52:00.000Z",
+   "articles90": 46,
+   "recent20": 22,
+   "press": 41,
+   "firstArticleAt": "2026-12-04T06:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“5700선 눈앞에서 5% 급락”…AI 악재에 코스피·코스닥 사이드카 발동",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-04T07:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251064?sid=101"
+     "title": "'평양 무인기' 윤석열, 항소심서 징역 23년…1심보다 7년 감형",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-04T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063582?sid=102"
     },
     {
-     "title": "[HIF 2026] 최지우 한국거래소 본부장보 “코스닥, 바이오 성장 발판”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-04T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209510?sid=105"
+     "title": "'평양 무인기' 윤석열, 2심서 징역 23년…1심보다 7년 줄어",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95471"
     },
     {
-     "title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T07:01:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000949"
+     "title": "'평양 무인기 작전' 윤석열, 2심서 징역 23년…7년형 감형",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-04T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981208?sid=100"
     }
    ]
   },
   {
-   "keyword": "유수호 별세",
+   "keyword": "조희대 대법원장 전국법원장회의 참석",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 65,
+   "recent20": 4,
+   "press": 37,
+   "firstArticleAt": "2026-12-04T05:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법원장회의, '사법권 독립' 집중 논의…탄핵규탄 대응수위 관심",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217147?sid=102"
+    },
+    {
+     "title": "전국 법원장들, 사법권 독립 집중 논의…조희대 \"흔들림 없이 사명 다해...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-04T07:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852243?sid=102"
+    },
+    {
+     "title": "탄핵 추진 속 전국법원장회의...조희대 “시련에도 사명 다해야” [종합...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-04T07:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657113"
+    }
+   ]
+  },
+  {
+   "keyword": "유수호 스포츠캐스터 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 5,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-04T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'80·90년대 풍미' 유명 스포츠캐스터 유수호, 7월 별세…하일성·오관영...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T07:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327957?sid=102"
+    },
     {
      "title": "'스포츠 중계 전설' 유수호 前 KBS 캐스터, 지난 7월 별세…향년 79세",
      "press": "stoo.com",
@@ -163,28 +202,27 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-04T07:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014364545"
-    },
-    {
-     "title": "'스포츠 중계 한 획' 유수호 전 KBS 캐스터 별세…고 하일성·오관영과 ...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-04T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215197?sid=102"
     }
    ]
   },
   {
    "keyword": "이명박 초청 간담회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-04T05:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이명박 앞에서 \"이재명 대통령\" 소개…MB \"예의 갖추라\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217145?sid=100"
+    },
     {
      "title": "이명박 \"정 안 되는 사람 떼놓고 가야\" 묘한 메시지",
      "press": "ohmynews.com",
@@ -196,12 +234,70 @@
      "press": "segye.com",
      "publishedAt": "2026-12-04T07:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180547?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박기영, 국민주권의 날 악플에 애통",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T06:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박기영, '국민주권의 날' 축하무대 섰다 \"빨갱이\" 악플 몸살…\"애통하기...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-04T07:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642411"
     },
     {
-     "title": "이명박, 당내 갈등에 \"통합 안되면 떼놓고 가야\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655345?sid=100"
+     "title": "‘국민주권의 날’ 기념식 무대 섰다가 “빨갱이냐” 악플…박기영 “...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-04T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706143?sid=103"
+    },
+    {
+     "title": "박기영, '국민주권의 날' 무대 후 억울한 악플에 애통…\"선 넘었다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T06:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014364491"
+    }
+   ]
+  },
+  {
+   "keyword": "판결",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T06:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 버스 통상임금 첫 판결… 5200억 부담 전망·준공영제 시험대",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T07:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969575?sid=102"
+    },
+    {
+     "title": "서울버스 2곳에 기사 1인당 평균 2776만원 임금 지급 판결…준공영제 시...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261204500166"
+    },
+    {
+     "title": "최초다… 프랑스서 결혼한 '동성 커플'에 대해 일본 법원이 내린 판결",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-04T06:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180451"
     }
    ]
   },
@@ -211,10 +307,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T05:44:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,47 +335,14 @@
    ]
   },
   {
-   "keyword": "판결",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T05:55:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울버스 2곳에 기사 1인당 평균 2776만원 임금 지급 판결…준공영제 시...",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-04T07:00:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261204500166"
-    },
-    {
-     "title": "최초다… 프랑스서 결혼한 '동성 커플'에 대해 일본 법원이 내린 판결",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-04T06:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180451"
-    },
-    {
-     "title": "[서울] 서울 버스업계 \"통상임금 판결로 5,200억 원대 소급 부담\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442214?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "한성숙 총리 사랑의 열매 전달",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T05:43:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T06:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,77 +365,13 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009327823?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "인도네시아 대통령",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T05:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "큐렉소, ‘2000만불 수출의 탑’·대통령 표창 수상",
-     "press": "medigatenews.com",
-     "publishedAt": "2026-12-04T06:58:00.000Z",
-     "link": "https://www.medigatenews.com/news/3551583594"
-    },
-    {
-     "title": "큐렉소, '2000만불 수출의 탑' 및 대통령 표창 수상",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T06:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000750"
-    },
-    {
-     "title": "큐렉소, 의료로봇 수출 2000만 달러…대통령 표창 수상",
-     "press": "pharmnews.com",
-     "publishedAt": "2026-12-04T05:52:00.000Z",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308638"
-    }
-   ]
-  },
-  {
-   "keyword": "이기인 기념식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T06:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대법원장 탄핵 반대' 단식 농성 닷새째 이어가는 이기인 개혁신당 비대...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558573?sid=100"
-    },
-    {
-     "title": "이기인 \"조희대 탄핵 반대 건의하자 이 대통령, 반말로 '이런 데서 그런...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523999?sid=100"
-    },
-    {
-     "title": "정점식·이기인 \"대법원장 탄핵 막고 함께 싸우자\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T06:34:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772639"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2023,
-  "matched": 960,
-  "avgLeadMin": 689,
+  "flagged": 2025,
+  "matched": 959,
+  "avgLeadMin": 690,
   "recent": [
    {
     "keyword": "유승민 FIFA·AFC 면담",
