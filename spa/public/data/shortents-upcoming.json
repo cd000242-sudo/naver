@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T15:05:33.940Z",
+ "builtAt": "2026-12-04T15:15:37.892Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "미국 11월 고용 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T13:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, AI 기술주 매도세에 혼조…美 고용 감소에 연준 금리 결정 주...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849970"
-    },
-    {
-     "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448146"
-    },
-    {
-     "title": "美 11월 고용 6000명 감소에도…시장 \"12월 금리 인상 그대로\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328256?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "SK하이닉스 낸드 공장 철회",
    "sources": [
     "daum"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T13:36:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SK하이닉스 자회사 솔리다임, 美 뉴욕 낸드공장 건설 구상 철회…450억달...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T15:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849973"
+    },
     {
      "title": "SK하이닉스 솔리다임, 59조 규모 美 뉴욕 낸드 공장 건설 계획 철회",
      "press": "fnnews.com",
@@ -65,12 +39,38 @@
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-04T14:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001275087?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 11월 고용 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-04T13:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 11월 고용 6천명 감소…\"공격적 금리인상 우려는 완화\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-04T15:08:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106949"
     },
     {
-     "title": "\"솔리다임, 미국 공장 신설 철회\"…中 공장·낸드 업황 영향",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-04T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275085?sid=101"
+     "title": "뉴욕증시, AI 기술주 매도세에 혼조…美 고용 감소에 연준 금리 결정 주...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T15:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849970"
+    },
+    {
+     "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T15:00:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448146"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 8,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T14:07:00.000Z",
+   "articles90": 10,
+   "recent20": 9,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T14:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주말-화요일까지 폭우? 겨울 장마 오나…날씨 급변",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T15:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293740"
+    },
     {
      "title": "전국 비… 강한 비바람 주의 [오늘날씨]",
      "press": "bntnews.co.kr",
@@ -97,44 +103,38 @@
      "press": "thefairnews.co.kr",
      "publishedAt": "2026-12-04T15:00:00.000Z",
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96574"
-    },
-    {
-     "title": "[제주 오늘(5일) 날씨] 오전부터 비 시작…산지 주말 최대 120㎜ 이상 큰...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96577"
     }
    ]
   },
   {
-   "keyword": "무인기 윤석열 징역 23년 감형",
+   "keyword": "연세대 한준호 해명 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-04T13:41:00.000Z",
+   "firstArticleAt": "2026-12-04T13:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307368?sid=102"
+     "title": "[사설] 한준호 학력 누락 논란... 공직자 기본은 정직함",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-04T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969634?sid=110"
     },
     {
-     "title": "'평양 무인기' 尹 2심 징역23년....변호인단 \"사법부가 대한민국 안보와...",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-04T13:58:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363834"
+     "title": "“한준호는 여의도 전청조·스펙냥이”…이력 논란에 野 사퇴 공세",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837796?sid=100"
     },
     {
-     "title": "'무인기' 윤석열 2심 징역 23년...1심보다 7년 감형",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442363?sid=102"
+     "title": "실수였나, 고의였나…한준호 '학력 누락' 논란 일파만파",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-04T13:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143679?sid=100"
     }
    ]
   },
@@ -173,8 +173,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 992,
+  "flagged": 2027,
+  "matched": 991,
   "avgLeadMin": 688,
   "recent": [
    {
