@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T12:54:46.770Z",
+ "builtAt": "2026-12-04T13:04:49.850Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "탄핵 단호히 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-04T11:32:00.000Z",
+   "firstArticleAt": "2026-12-04T11:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법원장들 “부당한 탄핵 단호히 반대”…사법독립 위기감에 한목소리",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T12:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732835?sid=102"
+    },
+    {
+     "title": "탄핵소추 정국 속 '본연의 책무' 강조한 조희대",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-04T12:56:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108639"
+    },
     {
      "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T12:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442341?sid=102"
-    },
-    {
-     "title": "[아주경제 오늘의 뉴스 종합] [종합] 조희대 탄핵안에 오른 '재판 절차'...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T12:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204213029530"
-    },
-    {
-     "title": "전국법원장회의 \"재판 독립 침해하는 부당한 탄핵, 단호히 반대\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T12:28:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454837"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-04T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'정윤회 문건' 작성자 박관천 경호처 정책관 사의",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T12:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420569?sid=100"
+    },
     {
      "title": "박관천 경호처 정책관 사의…\"일신상의 이유\"",
      "press": "yonhapnewstv.co.kr",
@@ -65,150 +72,219 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-04T12:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000969623?sid=100"
-    },
-    {
-     "title": "박관천 경호처 정책관 사직서 제출…\"경호처 개혁 등 할 일 끝났다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T12:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328235?sid=100"
     }
    ]
   },
   {
    "keyword": "내일 날씨",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-04T11:32:00.000Z",
+   "firstArticleAt": "2026-12-04T11:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[내일 날씨] 전국 돌풍·천둥 동반한 120mm 이상 폭우…강풍·풍랑 주의",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-04T13:02:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63442"
+    },
+    {
+     "title": "[날씨] 주말부터 전국 많은 비…최대 120㎜ 이상",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655430?sid=004"
+    },
     {
      "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T12:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442345?sid=103"
-    },
-    {
-     "title": "내일부터 사흘간 전국에 많은 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T12:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442340?sid=103"
-    },
-    {
-     "title": "때아닌 봄 날씨…주말엔 여름 같은 호우",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307243?sid=102"
     }
    ]
   },
   {
-   "keyword": "OECD 한국 성장률 상향",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T11:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OECD, 내년 韓 성장률 3.1%로 0.5%p 상향",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-04T12:36:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305137"
-    },
-    {
-     "title": "OECD \"올해 한국 경제성장률 3.8% 전망\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933143?sid=101"
-    },
-    {
-     "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T12:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454824"
-    }
-   ]
-  },
-  {
-   "keyword": "내란 특수본 방문 수사 철저히",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T11:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-04T12:52:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321591"
-    },
-    {
-     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
-    },
-    {
-     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T11:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
-    }
-   ]
-  },
-  {
-   "keyword": "그냥 사람 친구",
+   "keyword": "김주애 오빠 후계자 상황 아냐",
    "sources": [
     "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T11:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국정원 “김주애 오빠 있어도 김정은 후계자 될 상황 아냐”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773655?sid=100"
+    },
+    {
+     "title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442339?sid=100"
+    },
+    {
+     "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 있는 상황 아냐\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524063?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박병호 레전드 홈런더비",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T11:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "역시 국민 거포였다! 박병호, '이대호 前 동료' 마쓰다 꺾고 '한일레전...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-04T12:30:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/108/0003492061"
+    },
+    {
+     "title": "[사진]박병호, 레전드 홈런더비 우승이다",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649466"
+    },
+    {
+     "title": "박병호 코치, 선수 복귀해도 되는 거 아냐? '韓日 레전드 매치' 드림 플...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T12:25:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649460"
+    }
+   ]
+  },
+  {
+   "keyword": "산업은행 해킹 개인정보 유출",
+   "sources": [
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-04T11:36:00.000Z",
+   "firstArticleAt": "2026-12-04T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'그냥사람친구' 한지민 \"말만 하는 이서진 꼴 보기 싫은데 어떡하죠\"......",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-04T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000495984"
+     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307246?sid=101"
     },
     {
-     "title": "'정을영♥' 박정수, 김용건에 파격 '합방' 제안 \"그냥 나랑 한방 쓸래?\"...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-04T12:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472459"
+     "title": "산업은행, 퇴직연금 시스템 해킹 정황…개인정보 유출 가능성",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-04T12:02:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288709"
     },
     {
-     "title": "'55'세 이서진, 한지민 잡도리 \"내가 늙크크야?\" ('그냥사람친구')",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649438"
+     "title": "산업은행 해킹 정황, 개인정보 유출 조사",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T11:46:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293603"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T12:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 김혜윤, 불편한 의뢰인 이항나 등장에 경악",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-04T12:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330181"
+    },
+    {
+     "title": "‘굿파트너2’ 지승현·김소은 냉랭 기류 눈치 살피는 유나",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-04T12:50:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306184"
+    },
+    {
+     "title": "\"딸 울린 지승현에 장나라 분노 폭발\"…'굿파트너2' 5회 일촉즉발 대치",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T12:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772762"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 983,
-  "avgLeadMin": 675,
+  "flagged": 2032,
+  "matched": 990,
+  "avgLeadMin": 694,
   "recent": [
+   {
+    "keyword": "러시아 캄차카 지진",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 8546
+   },
+   {
+    "keyword": "러시아 우크라이나 공습",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 4313
+   },
+   {
+    "keyword": "나토 러시아 경고",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 4131
+   },
+   {
+    "keyword": "북한 러시아 군사지원 중단",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 2838
+   },
+   {
+    "keyword": "러시아 키이우 외교관 철수 촉구",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 2636
+   },
+   {
+    "keyword": "러시아 폴란드 미사일 격추 경고",
+    "hitKeyword": "러시아 핵연구소 화재",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 1197
+   },
+   {
+    "keyword": "한소희와 카리나 비주얼",
+    "hitKeyword": "카리나 산타걸 패러디",
+    "hitAt": "2026-12-04T22:00:00+09:00",
+    "leadMin": 176
+   },
    {
     "keyword": "경기 남부 광역철도",
     "hitKeyword": "전북권 광역철도 추진",
@@ -226,48 +302,6 @@
     "hitKeyword": "서인영 100만 돌파",
     "hitAt": "2026-12-04T21:30:00+09:00",
     "leadMin": 207
-   },
-   {
-    "keyword": "서인영 유튜브 100만 달성",
-    "hitKeyword": "서인영 100만 돌파",
-    "hitAt": "2026-12-04T21:30:00+09:00",
-    "leadMin": 166
-   },
-   {
-    "keyword": "러블리즈 진 깜짝 결혼",
-    "hitKeyword": "러블리즈 진 결혼 발표",
-    "hitAt": "2026-12-04T21:30:00+09:00",
-    "leadMin": 5
-   },
-   {
-    "keyword": "최준용, 일본 나가사키 입단",
-    "hitKeyword": "최준용 나가사키 입단",
-    "hitAt": "2026-12-04T21:00:00+09:00",
-    "leadMin": 86
-   },
-   {
-    "keyword": "유준상·송승환, 성폭행 탄원 철회",
-    "hitKeyword": "남경주 성폭행 2심",
-    "hitAt": "2026-12-04T21:00:00+09:00",
-    "leadMin": 16
-   },
-   {
-    "keyword": "박기영, 국민주권의 날 악플에 애통",
-    "hitKeyword": "박기영 악플 법적 대응",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 247
-   },
-   {
-    "keyword": "박기영, 국민주권의 날 악플에 애통하다",
-    "hitKeyword": "박기영 악플 법적 대응",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 227
-   },
-   {
-    "keyword": "박기영, 악플에 애통하다",
-    "hitKeyword": "박기영 악플 법적 대응",
-    "hitAt": "2026-12-04T20:30:00+09:00",
-    "leadMin": 177
    }
   ]
  }
