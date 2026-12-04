@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T12:44:43.704Z",
+ "builtAt": "2026-12-04T12:54:46.770Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T11:16:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-04T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T12:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442341?sid=102"
+    },
     {
      "title": "[아주경제 오늘의 뉴스 종합] [종합] 조희대 탄핵안에 오른 '재판 절차'...",
      "press": "ajunews.com",
@@ -33,12 +39,70 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-04T12:28:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454837"
+    }
+   ]
+  },
+  {
+   "keyword": "박관천 정책관 사의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박관천 경호처 정책관 사의…\"일신상의 이유\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933155?sid=100"
     },
     {
-     "title": "전국 법원장 46명 한목소리⋯조희대 탄핵 추진에 강력 반발",
-     "press": "kbsm.net",
+     "title": "'정윤회 문건' 박관천 경호천 정책관 사의",
+     "press": "hankookilbo.com",
      "publishedAt": "2026-12-04T12:24:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=544623"
+     "link": "https://n.news.naver.com/mnews/article/469/0000969623?sid=100"
+    },
+    {
+     "title": "박관천 경호처 정책관 사직서 제출…\"경호처 개혁 등 할 일 끝났다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T12:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328235?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "내일 날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T11:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T12:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442345?sid=103"
+    },
+    {
+     "title": "내일부터 사흘간 전국에 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T12:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442340?sid=103"
+    },
+    {
+     "title": "때아닌 봄 날씨…주말엔 여름 같은 호우",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307243?sid=102"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T11:18:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-04T11:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,12 +139,44 @@
    ]
   },
   {
+   "keyword": "내란 특수본 방문 수사 철저히",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T11:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-04T12:52:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321591"
+    },
+    {
+     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
+    },
+    {
+     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T11:44:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
+    }
+   ]
+  },
+  {
    "keyword": "그냥 사람 친구",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-04T11:36:00.000Z",
    "exclusive": false,
@@ -105,109 +201,13 @@
      "link": "https://m.entertain.naver.com/article/109/0005649438"
     }
    ]
-  },
-  {
-   "keyword": "내란 특수본 방문 수사 철저히",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
-    },
-    {
-     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T11:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
-    },
-    {
-     "title": "이 대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408187?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤석열 무인기 징역 23년",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'평양 무인기 투입' 尹, 2심 징역 23년…7년 감형",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655418?sid=102"
-    },
-    {
-     "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307232?sid=102"
-    },
-    {
-     "title": "'평양 무인기' 윤석열 2심 징역 23년…\"사적 이익 위해 군 동원\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-04T11:18:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546053"
-    }
-   ]
-  },
-  {
-   "keyword": "송영천 영암천하장사 한라장사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "송영천, 영암천하장사 씨름대회서 생애 2번째 한라장사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T11:57:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014364918"
-    },
-    {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사 등극",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328214"
-    },
-    {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328215"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2032,
-  "matched": 985,
-  "avgLeadMin": 676,
+  "flagged": 2030,
+  "matched": 983,
+  "avgLeadMin": 675,
   "recent": [
    {
     "keyword": "경기 남부 광역철도",
