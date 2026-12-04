@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T14:25:20.267Z",
+ "builtAt": "2026-12-04T14:35:23.481Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,166 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "미국 11월 고용 감소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 21,
+   "articles90": 26,
+   "recent20": 5,
+   "press": 24,
    "firstArticleAt": "2026-12-04T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773668?sid=101"
+     "title": "미국 11월 고용 제자리…비농업 일자리 6000개 줄고 실업률 4.0%",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T14:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849959"
     },
     {
-     "title": "美 11월 고용, 예상 밖 6천명 감소…실업률은 4.0%로 하락(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481820?sid=104"
+     "title": "8.6만개 늘어난다더니 되레 6000개 감소…美 고용쇼크에 FOMC 촉각",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-04T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395528?sid=104"
     },
     {
-     "title": "美 11월 '고용 충격'…예상 밖 전월 대비 6천명 감소",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-04T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044088?sid=104"
+     "title": "미 11월 일자리 6000명 줄었다…고용 둔화에도 금리인상 전망 유지",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-04T14:24:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026120423221375024"
     }
    ]
   },
   {
-   "keyword": "재판 독립 침해 탄핵 반대",
+   "keyword": "SK하이닉스 공장 계획 철회",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T12:56:00.000Z",
+   "articles90": 23,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
+     "title": "“SK하이닉스 솔리다임, 59조 美낸드 공장 건설 계획 철회”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-04T14:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837795?sid=101"
+    },
+    {
+     "title": "\"SK하이닉스 솔리다임, 450억 달러 美 낸드 공장 건설 철회\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T14:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454854"
+    },
+    {
+     "title": "[속보] SK하이닉스, 450억달러 뉴욕 낸드 반도체 공장 계획 철회…中 다...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-04T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062845?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T13:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 김혜윤, 엄마 불륜 숨기려 거짓말까지…\"아빠가 상처받는 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T14:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087145"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤, 유나 위해 지승현 '두 번째' 이혼 사건 맡...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-04T14:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055331"
+    },
+    {
+     "title": "장나라, 딸 유나 속마음 뒤늦게 알고 무너졌다…모녀 오열('굿파트너2')...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-04T14:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796392769532111006"
+    }
+   ]
+  },
+  {
+   "keyword": "김용건",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T13:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박정수 \"왜 캐스팅했어 늙은이를\"…립밤 빌려달라는 김용건에 나영석 P...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-04T14:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/584930"
+    },
+    {
+     "title": "'그사친' 박정수, 손 많이 가는 김용건에 파격 제안 \"그냥 나랑 한방 쓸...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-04T14:26:00.000Z",
+     "link": "http://www.joynews24.com/view/2034231"
+    },
+    {
+     "title": "\"한 방 쓸까?\" 박정수, '♥정을영'과 사실혼 중 김용건에 깜짝 발언",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T13:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649510"
+    }
+   ]
+  },
+  {
+   "keyword": "주말 전국 많은 비",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T13:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "때아닌 봄 날씨…주말엔 여름 같은 호우",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-04T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307369?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/056/0012307367?sid=102"
     },
     {
-     "title": "\"12·3 계엄의 밤, 판사들은 어디 있었나\"…'탄핵 반대' 앞서 자기 성찰...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-04T14:02:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612042254113f40"
+     "title": "들어는 봤나, '겨울 장마'…주말 천둥·번개에 최고 120㎜ 넘는 폭우",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-04T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063590?sid=103"
     },
     {
-     "title": "전국법원장회의 \"재판 독립 침해하는 부당한 탄핵, 단호히 반대\"(종합)",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T14:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454840"
+     "title": "내일부터 사흘간 전국에 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442359?sid=103"
     }
    ]
   },
@@ -79,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T12:57:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,110 +202,32 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546081"
     }
    ]
-  },
-  {
-   "keyword": "러블리즈 진 깜짝 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T13:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러블리즈 진, 유지애에 이어 두번째 품절녀 된다...깜짝 결혼 발표 \"남편...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-04T14:24:00.000Z",
-     "link": "http://www.joynews24.com/view/2034223"
-    },
-    {
-     "title": "러블리즈 진, 결혼 발표 4일 전 대놓고 럽스타…♥비연예인과 \"1년 넘게...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T13:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087120"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T13:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451056"
-    }
-   ]
-  },
-  {
-   "keyword": "OECD 내년 성장률 3.1% 상향",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T13:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OECD, 韓 성장률 올해 3.8%·내년 3.1%로 상향… 잠재성장률도 2%대 반등",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-04T13:40:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68965"
-    },
-    {
-     "title": "OECD 내년 한국 경제성장률 3.1%…0.5%p 상향",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-04T13:30:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546083"
-    },
-    {
-     "title": "OECD 내년 한국 성장 전망 2.6→3.1% 올려",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T13:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558661?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "윤석열 무인기 7년 감형",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T12:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307368?sid=102"
-    },
-    {
-     "title": "'무인기' 윤석열 2심 징역 23년...1심보다 7년 감형",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442363?sid=102"
-    },
-    {
-     "title": "윤석열 '무인기 사태' 7년 감형에…민주당 \"대단히 유감\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-04T12:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469068?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 989,
-  "avgLeadMin": 691,
+  "flagged": 2028,
+  "matched": 991,
+  "avgLeadMin": 688,
   "recent": [
+   {
+    "keyword": "쌍둥이 개그맨 고깃집 운영 중",
+    "hitKeyword": "박은영 쌍둥이 언니 결혼",
+    "hitAt": "2026-12-04T23:30:00+09:00",
+    "leadMin": 966
+   },
+   {
+    "keyword": "러블리즈 진 깜짝 결혼",
+    "hitKeyword": "러블리즈 진 결혼 발표",
+    "hitAt": "2026-12-04T23:30:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "우리은행 삼성생명 완파",
+    "hitKeyword": "우리은행 삼성생명 완파",
+    "hitAt": "2026-12-04T23:30:00+09:00",
+    "leadMin": 25
+   },
    {
     "keyword": "굿파트너 2",
     "hitKeyword": "굿파트너2 외도 목격",
@@ -250,24 +269,6 @@
     "hitKeyword": "삼성화재 KB전 패배",
     "hitAt": "2026-12-04T22:30:00+09:00",
     "leadMin": 3169
-   },
-   {
-    "keyword": "박병호 레전드 홈런더비",
-    "hitKeyword": "박병호 홈런더비 우승",
-    "hitAt": "2026-12-04T22:30:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "러시아 캄차카 지진",
-    "hitKeyword": "러시아 핵연구소 화재",
-    "hitAt": "2026-12-04T22:00:00+09:00",
-    "leadMin": 8546
-   },
-   {
-    "keyword": "러시아 우크라이나 공습",
-    "hitKeyword": "러시아 핵연구소 화재",
-    "hitAt": "2026-12-04T22:00:00+09:00",
-    "leadMin": 4313
    }
   ]
  }
