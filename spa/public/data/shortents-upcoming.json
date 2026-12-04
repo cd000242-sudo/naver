@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T15:55:51.494Z",
+ "builtAt": "2026-12-04T16:05:55.493Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 21,
-   "recent20": 4,
+   "recent20": 2,
    "press": 19,
    "firstArticleAt": "2026-12-04T14:58:00.000Z",
    "exclusive": false,
@@ -47,13 +47,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 17,
+   "articles90": 13,
    "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-04T14:30:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-04T14:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SK하이닉스, 60조 규모 미국 낸드플래시 공장 건설 계획 철회",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-04T15:56:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327487/?sc=Naver"
+    },
     {
      "title": "SK하이닉스, 美 뉴욕 59조원 규모 낸드공장 건설 철회",
      "press": "fnnews.com",
@@ -65,24 +71,51 @@
      "press": "financialpost.co.kr",
      "publishedAt": "2026-12-04T15:40:00.000Z",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305152"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 11월 고용 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T14:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 ...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-04T16:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362250?sid=104"
     },
     {
-     "title": "\"SK하이닉스, 美뉴욕주 450억달러 낸드공장 철회\"<로이터>",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-04T15:28:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106950"
+     "title": "美 11월 고용 사실상 제자리…비농업 고용 6천명 줄어(상보)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T15:46:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448147"
+    },
+    {
+     "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T15:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614621?sid=101"
     }
    ]
   },
   {
    "keyword": "이선민",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 14,
+   "articles90": 11,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T14:31:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-04T14:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +140,34 @@
    ]
   },
   {
-   "keyword": "미국 11월 고용 감소",
+   "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T14:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 11월 고용 사실상 제자리…비농업 고용 6천명 줄어(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T15:46:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448147"
-    },
-    {
-     "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-04T15:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614621?sid=101"
-    },
-    {
-     "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442392?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, 반도체와 AI 산업의 핵심",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-04T14:51:00.000Z",
+   "firstArticleAt": "2026-12-04T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[선데이 칼럼] 챗GPT 5년차, 한국의 소버린 AI는 세계 1강과 함께 세계로",
+     "title": "전국 법원장 “부당 탄핵 단호히 반대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T15:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013612?sid=102"
+    },
+    {
+     "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057495?sid=110"
+     "publishedAt": "2026-12-04T15:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057496?sid=110"
     },
     {
-     "title": "\"젠슨 황 없으면 AI 산업 무너진다?\"…흔들리는 '엔비디아 독주론'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364980?sid=104"
-    },
-    {
-     "title": "\"젠슨 황 복귀가 곧 상승장은 아냐…핵심은 AI 투자금 회수 시점\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364979?sid=101"
+     "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013533?sid=110"
     }
    ]
   }
