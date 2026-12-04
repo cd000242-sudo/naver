@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T19:07:01.112Z",
+ "builtAt": "2026-12-04T19:17:05.034Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,40 +9,7 @@
   "minPress": 2
  },
  "measured": 27,
- "candidates": [
-  {
-   "keyword": "미국 11월 고용 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T17:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴욕 금가격] 美 고용쇼크에 상승세로 전환…0.3%↑",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T18:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448156"
-    },
-    {
-     "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T18:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000012"
-    },
-    {
-     "title": "백악관 \"美 완전고용 모습…낮은 증가 규모에 익숙해져야\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T17:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448155"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 2028,
