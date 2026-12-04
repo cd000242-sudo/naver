@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T05:11:49.659Z",
+ "builtAt": "2026-12-04T05:21:53.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "젠슨 황 상원 청문회",
+   "keyword": "LG이노텍 무역의 산업포장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-04T03:45:00.000Z",
+   "articles90": 33,
+   "recent20": 1,
+   "press": 33,
+   "firstArticleAt": "2026-12-04T03:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황, 청문회 질타에도 후계자 지명·사임 ‘거부’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307005?sid=104"
+     "title": "LG이노텍, '무역의 날' 산업포장 수상…미래차 부품 개발 공로",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558497?sid=101"
     },
     {
-     "title": "젠슨 황, 청문회서 후계자 사전 지명 일축…사임 요구에도 잔류 의지",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T05:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261204135516541"
+     "title": "LG이노텍 남형기 사업담당, '무역의 날' 산업포장 수상",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-04T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217040?sid=101"
     },
     {
-     "title": "젠슨 황, 청문회 질타에도 \"후계자 지명 못해\"…사임 요구 거부",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408097?sid=104"
+     "title": "[무역의 날] 세계 최초 '차량용 5G 통신 모듈' 남형기 LG이노텍 '산업포...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-04T04:50:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305021"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 상원 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-04T03:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황이 입술 깨문 이유…'6가지 의회 모먼트'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420318?sid=104"
+    },
+    {
+     "title": "젠슨 황, 지난해 초부터 中 반도체 우회 반출 가능성 인지",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-04T05:14:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95457"
+    },
+    {
+     "title": "\"젠슨황 거취 입장 바꿀 수 있다\"...트럼프, 상원 청문회 후 '거리두기'",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-04T05:14:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327415/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "기상",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 8,
+   "press": 15,
+   "firstArticleAt": "2026-12-04T04:23:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "기후위기에 금융권 31조 손실 우려…금감원·한은·기상청 기후리스크 ...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-04T05:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041322124750013"
+    },
+    {
+     "title": "한은·금감원·기상청, 기후금융 공동회의…2030년까지 금융 위험 점검",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849857"
+    },
+    {
+     "title": "\"폭염·호우 덮치면 성장률 1.2% 하락\"…한은·금감원·기상청, 기후 스...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-04T05:16:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88907"
     }
    ]
   },
@@ -47,45 +111,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T03:43:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-04T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 시내버스 통상임금 1심 첫 판결… '기준 209시간' 인정에 1인당 평...",
-     "press": "hanyangeconomy.com",
-     "publishedAt": "2026-12-04T05:10:00.000Z",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80106"
+     "title": "서울버스 통상임금 '209시간' 인정…서울시 재정 부담·노사 갈등 불씨",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005450881?sid=102"
     },
     {
-     "title": "서울버스 통상임금 첫 판결…'월 209시간' 인정·1인당 2776만원 추가 지...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009327460?sid=102"
+     "title": "법원, 서울 버스기사 통상임금 月 209시간…1인당 2776만원 추가 지급",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-04T05:18:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90847"
     },
     {
-     "title": "\"1명당 2776만 더 지급\"...서울 시내버스 '통상임금 소송' 일부 승소",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000106712?sid=101"
+     "title": "서울 시내버스 통상임금 소송 첫 판결…기사 439명 일부 승소, 121억원 지...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-04T05:16:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102635"
     }
    ]
   },
   {
-   "keyword": "김건희 징역 2년 구형",
+   "keyword": "김건희 징역 2년",
    "sources": [
     "nate"
    ],
    "articles90": 13,
    "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-04T03:45:00.000Z",
+   "firstArticleAt": "2026-12-04T03:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건희 '통일교 당원가입' 징역 2년 구형…특검 \"정치 공정성 훼손\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-04T05:20:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888143"
+    },
     {
      "title": "특검, '통일교 집단 입당' 김건희·한학자 징역 2년 구형",
      "press": "news.tf.co.kr",
@@ -93,28 +163,22 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000558499?sid=102"
     },
     {
-     "title": "'주가조작 패가망신' 시험대...삼부토건 회장 880억 벌금 구형",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108629"
-    },
-    {
-     "title": "특검, 김건희 '통일교 집단 입당' 혐의 징역 2년 구형",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-04T04:44:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173627"
+     "title": "尹·김건희 이어 김용현도 옥중 메시지.. \"기독교가 자유대한민국 수호...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-04T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087516?sid=102"
     }
    ]
   },
   {
-   "keyword": "이명박 초청 간담회",
+   "keyword": "이명박 전 대통령 초청",
    "sources": [
     "nate"
    ],
-   "articles90": 57,
-   "recent20": 16,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T04:15:00.000Z",
+   "articles90": 55,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,80 +189,16 @@
      "link": "https://www.newspim.com/news/view/20261204000737"
     },
     {
-     "title": "MB, 국힘 의원 40여명과 오찬 간담회서 정책 중요성 강조…\"여의도 잘 안...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364114?sid=100"
-    },
-    {
      "title": "국힘 의원들 만난 이명박 전 대통령",
      "press": "newspim.com",
      "publishedAt": "2026-12-04T05:01:00.000Z",
      "link": "https://www.newspim.com/news/view/20261204000732"
-    }
-   ]
-  },
-  {
-   "keyword": "온천",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T03:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"내년 1월 한·일 정상회담 개최지 '온천 명소' 후쿠이현으로 조율\"",
-     "press": "segye.com",
-     "publishedAt": "2026-12-04T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180509?sid=100"
     },
     {
-     "title": "제천은 미식, 예산은 온천, 태안은 바다…리솜이 제안하는 3色 연말",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-04T04:56:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733957"
-    },
-    {
-     "title": "일 언론 \"한일, 1월초 후쿠이 온천마을서 정상회담 조율 중\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442154?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "타이거 우즈",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T04:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘돌아온 황제’ 우즈, 2년 5개월 만의 복귀전 첫날 ‘5오버파→전체 꼴...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-04T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/382/0001308503"
-    },
-    {
-     "title": "우즈, 867일 만의 복귀전 5오버파 최하위… 17번 홀 티잉 구역 뱀 출몰",
-     "press": "thegolftimes.co.kr",
-     "publishedAt": "2026-12-04T04:38:00.000Z",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82415"
-    },
-    {
-     "title": "867일 만에 돌아온 우즈, 복귀전서 5오버파 부진…20명 중 최하위",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/448/0000655287"
+     "title": "이명박, 국민의힘 의원들 만나 “대한민국 바뀌는데 여의도는 안 바뀌어...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012306999?sid=100"
     }
    ]
   },
@@ -208,35 +208,100 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T03:45:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T04:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "FIFA-대한체육회, 축구협회장 선거 관련 공동 TF 구성하기로",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T04:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/214/0001540037"
+     "title": "“통제 아닌 상생” 유승민 회장, FIFA·AFC 실사단과 공동 TF 구성 합의",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-04T05:17:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153302"
     },
     {
-     "title": "무거운 공기 속 FIFA·AFC 실사 착수...유승민 체육회장 접견",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-04T04:53:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003570183"
+     "title": "박지성 \"FIFA·AFC와 합의점 찾을 것…선거 방식·선거인단 규모가 쟁점...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009327519?sid=102"
     },
     {
-     "title": "박지성 혁신위원장 \"FIFA·AFC 실사단과 소통해 합의점 찾겠다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T03:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014363938"
+     "title": "FIFA·AFC 만난 유승민 \"조속한 KFA 회장 선거 합의…공동 TF 구성\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T05:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000745"
     }
    ]
   },
   {
-   "keyword": "윤호중 유시민 비판",
+   "keyword": "스마트폰",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T04:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "순창군, 지방세·세외수입 체납 안내 스마트폰으로 받는다",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-04T05:14:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818805"
+    },
+    {
+     "title": "[분석] 스마트폰은 이미 이종 연산 시대···대형 AI칩 회로 재배치에 ...",
+     "press": "womaneconomy.co.kr",
+     "publishedAt": "2026-12-04T04:46:00.000Z",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261924"
+    },
+    {
+     "title": "메타, 스마트폰 형태 AI 단말기 개발 검토…차세대 모바일 시장 겨냥",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T04:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849842"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤정",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T03:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“갑자기 임영웅은 왜?” 장윤정, 트로트 후배들 향한 일침에 커뮤니티...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T05:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285547"
+    },
+    {
+     "title": "장윤정, 선배 곡 자기 노래처럼 부르는 후배들에 일침…\"네 노래야?\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-04T04:38:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657006"
+    },
+    {
+     "title": "\"네 노래야? 이XX들\"…트로트 후배들에 버럭한 장윤정, 무슨일?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655286?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "윤호중 유시민",
    "sources": [
     "daum"
    ],
@@ -266,11 +331,43 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=732340"
     }
    ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T04:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘신의 구슬’ 첫방 D-1…안보현부터 이성민까지 막강 배우 총출동",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T04:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649146"
+    },
+    {
+     "title": "심우성, ‘신의 구슬’ 합류…충직한 심복 강치 변신",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-04T04:42:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306174"
+    },
+    {
+     "title": "노행하→노혜주, 개명 후 '신의 구슬' 출연",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-04T04:32:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612040211"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
+  "flagged": 2035,
   "matched": 960,
   "avgLeadMin": 706,
   "recent": [
