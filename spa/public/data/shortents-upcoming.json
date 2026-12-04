@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T12:14:33.726Z",
+ "builtAt": "2026-12-04T12:24:36.755Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "재판 독립 침해 탄핵 반대",
+   "keyword": "전국 법원장 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 33,
+   "articles90": 30,
    "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T10:46:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-04T10:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,42 +35,10 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=787270"
     },
     {
-     "title": "\"부당한 탄핵, 단호히 반대\"…이 시각 대법원",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408194?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "내란 특수본 방문",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T10:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933140?sid=100"
-    },
-    {
-     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-04T11:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
-    },
-    {
-     "title": "이 대통령, 내란 특수본 방문…“누구도 내란 꿈꿀 수 없도록 수사해야...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T11:34:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500909"
+     "title": "[종합] 조희대 탄핵안에 오른 '재판 절차'…법원장들이 꺼낸 재판 독립",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T12:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204203130510"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-04T11:08:00.000Z",
    "exclusive": false,
@@ -107,17 +75,151 @@
    ]
   },
   {
+   "keyword": "내란 특수본 방문 강조",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T11:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"내란 신고·제보 활성화 위한 포상 검토\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933148?sid=100"
+    },
+    {
+     "title": "李, 내란 특수본 깜짝 방문… \"다신 내란 꿈꿀 수 없게 수사 철저\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-04T11:44:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732362"
+    },
+    {
+     "title": "이 대통령, 내란 특수본 방문…“누구도 내란 꿈꿀 수 없도록 수사해야...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T11:34:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500909"
+    }
+   ]
+  },
+  {
+   "keyword": "러블리즈 진 깜짝 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T11:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러블리즈 진, 비연예인 연인과 깜짝 결혼 발표… 유지애 이어 팀 내 두 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T12:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495982"
+    },
+    {
+     "title": "러블리즈 진, 깜짝 결혼 발표‥유지애 결혼 일주일만 팀 겹경사 “남편...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-04T12:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194460"
+    },
+    {
+     "title": "러블리즈 진, 깜짝 결혼 발표..\"평생 함께하고 싶은 사람 만나\" [전문]",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T11:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649429"
+    }
+   ]
+  },
+  {
+   "keyword": "주사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T11:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'주사이모', 7개월 만에 전현무 또 저격⋯\"MBC는 대상 주더니 SBS까지?\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-04T12:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657186"
+    },
+    {
+     "title": "종로구, 북악산 소나무에 '예방 주사'···산림보호 강화",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-04T12:20:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500996"
+    },
+    {
+     "title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T11:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649401"
+    }
+   ]
+  },
+  {
+   "keyword": "윤석열 무인기 징역 23년",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T10:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307232?sid=102"
+    },
+    {
+     "title": "'평양 무인기' 윤석열 2심 징역 23년…\"사적 이익 위해 군 동원\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T11:18:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546053"
+    },
+    {
+     "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408180?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "조슈아 웡 항소",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-04T10:45:00.000Z",
+   "firstArticleAt": "2026-12-04T11:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조슈아 웡, 징역 10년형 항소",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T12:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293620"
+    },
     {
      "title": "홍콩 민주활동가 조슈아 웡, 징역 10년에 항소",
      "press": "khan.co.kr",
@@ -129,12 +231,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-04T11:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006420556?sid=104"
-    },
-    {
-     "title": "석방 앞두고 국보법 위반 10년형 추가된 홍콩 조슈아 웡 항소(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364901?sid=104"
     }
    ]
   },
@@ -171,12 +267,44 @@
    ]
   },
   {
-   "keyword": "송영천 한라장사 등극",
+   "keyword": "젠슨 황에 대한 논란들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-04T11:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황 돌아온 엔비디아, 후계 구도 여전히 안갯속…이사회 독립성 시...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T12:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849934"
+    },
+    {
+     "title": "트럼프, 젠슨 황 지지 철회 가능성 시사…의회 조사 결과 주목",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558657?sid=104"
+    },
+    {
+     "title": "트럼프, 젠슨 황 엄호 기조에 변화…엔비디아 의회 조사 허용",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T11:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849923"
+    }
+   ]
+  },
+  {
+   "keyword": "영암천하장사 씨름대축제 한라장사",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-04T11:16:00.000Z",
    "exclusive": false,
@@ -189,55 +317,23 @@
      "link": "https://m.sports.naver.com/general/article/003/0014364918"
     },
     {
+     "title": "송영천, 영암천하장사 씨름대축제 한라장사 등극",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T11:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328214"
+    },
+    {
      "title": "송영천, 영암천하장사 씨름대축제 한라장사",
      "press": "news1.kr",
      "publishedAt": "2026-12-04T11:17:00.000Z",
      "link": "https://m.sports.naver.com/general/article/421/0009328216"
-    },
-    {
-     "title": "송영천, 영암천하장사 씨름대축제 한라장사…개인 2번째",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T11:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009328215"
-    }
-   ]
-  },
-  {
-   "keyword": "그냥 사람 친구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'55'세 이서진, 한지민 잡도리 \"내가 늙크크야?\" ('그냥사람친구')",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649438"
-    },
-    {
-     "title": "‘그냥사람친구’, 암스테르담 ‘따로 또 같이’ 여행 시작",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-04T11:36:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306183"
-    },
-    {
-     "title": "\"아빠한테 말하고 사귀어\" '한혜진♥' 기성용, 11살 딸 남자친구 단속",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T11:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649397"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
+  "flagged": 2032,
   "matched": 982,
   "avgLeadMin": 682,
   "recent": [
