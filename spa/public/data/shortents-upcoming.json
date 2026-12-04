@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T06:52:29.329Z",
+ "builtAt": "2026-12-04T07:02:32.776Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,207 +15,182 @@
    "sources": [
     "daum"
    ],
-   "articles90": 86,
-   "recent20": 23,
-   "press": 73,
-   "firstArticleAt": "2026-12-04T05:46:00.000Z",
+   "articles90": 89,
+   "recent20": 31,
+   "press": 71,
+   "firstArticleAt": "2026-12-04T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'검은 금요일' 코스피 5%대 급락...양 시장 매도 사이드카",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395501?sid=101"
+     "title": "오픈AI발 악재에 멈춰선 코스피…7일만에 랠리 종료(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481444?sid=101"
     },
     {
-     "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362061?sid=101"
+     "title": "코스피, 엿새 랠리 끝에 5% 급락 마감..오픈AI 쇼크",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114348"
     },
     {
-     "title": "코스피, 오픈AI 쇼크에 5% 급락…외국인마저 '팔자' 돌아섰다",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-04T06:50:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733986"
+     "title": "코스피·코스닥 '매도 사이드가'…나란히 5%대 급락 마감",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261204511501?OutUrl=naver"
     }
    ]
   },
   {
    "keyword": "수출의 탑 수상",
    "sources": [
-    "nate"
-   ],
-   "articles90": 74,
-   "recent20": 20,
-   "press": 56,
-   "firstArticleAt": "2026-12-04T05:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "플리토, '1000만불 수출의 탑' 수상…AI 데이터·통번역 수출 확산",
-     "press": "epnc.co.kr",
-     "publishedAt": "2026-12-04T06:50:00.000Z",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410759"
-    },
-    {
-     "title": "현대무벡스, '7천만불 수출의 탑' 수상..美 수출 1년 새 85배",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-04T06:48:00.000Z",
-     "link": "http://www.breaknews.com/1256876"
-    },
-    {
-     "title": "삼양식품 '10억불 수출의 탑' 업계최초 기록 세웠다",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-04T06:48:00.000Z",
-     "link": "http://www.breaknews.com/1256875"
-    }
-   ]
-  },
-  {
-   "keyword": "오픈 ai",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 57,
-   "recent20": 20,
-   "press": 47,
-   "firstArticleAt": "2026-12-04T05:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362061?sid=101"
-    },
-    {
-     "title": "노타, 아마존 초거대 AI 모델 ‘에르고’ 최적화…구동 GPU 8장서 4장으로",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000106720?sid=105"
-    },
-    {
-     "title": "나르왈, 네이버 브랜드스토어 열고 10일까지 오픈 이벤트",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-04T06:50:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657106"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 김민석 계엄 예측",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 34,
-   "recent20": 5,
-   "press": 34,
-   "firstArticleAt": "2026-12-04T05:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 김민석·박선원 계엄 예측 재조명…\"경고·대비 유효했다\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-04T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852219?sid=100"
-    },
-    {
-     "title": "이 대통령, 내란 옹호론에 “현 대통령이 사유 없이 계엄해도 되나”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-04T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835432?sid=100"
-    },
-    {
-     "title": "이 대통령 “김민석·박선원, 계엄 예측과 신속한 대응에 큰 도움”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-04T06:38:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500705"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 전국법원장회의 참석",
-   "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 61,
-   "recent20": 9,
-   "press": 33,
-   "firstArticleAt": "2026-12-04T05:56:00.000Z",
+   "articles90": 77,
+   "recent20": 27,
+   "press": 59,
+   "firstArticleAt": "2026-12-04T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌법 11조 넥타이 맨 조희대 \"법원 중심 잃으면 법치 흔들려\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215191?sid=102"
+     "title": "휴젤, '아크로스, '5천만불 수출의 탑' 수상해… K-에스테틱 해외 경쟁력...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467437"
     },
     {
-     "title": "전국 법원장 회의 참석하는 조희대 대법원장",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362060?sid=102"
+     "title": "삼성전자, 국내 첫 '2000억 달러 수출의 탑' 수상…한국 수출 1조 달러 ...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467439"
     },
     {
-     "title": "법원장들 만난 조희대 \"사법부 전례없는 변화 직면\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-04T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166801?sid=102"
+     "title": "엔클로니, '500만불 수출의 탑' 수상…\"제약 자동화 장비 경쟁력 입증\"",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-04T06:58:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243298"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 사명",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 75,
+   "recent20": 8,
+   "press": 59,
+   "firstArticleAt": "2026-12-04T05:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與 사법부 압박·野 탄핵 중단 촉구…조희대 “시련에도 사명 다해야”",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-04T06:58:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261204500308"
+    },
+    {
+     "title": "탄핵 압박 속 조희대 “어떠한 시련 속에서도 흔들림 없이”… 전국 법...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-04T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087525?sid=102"
+    },
+    {
+     "title": "'헌법 넥타이' 맨 조희대 \"어떠한 시련에도 사명 다해야\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T06:52:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090061"
+    }
+   ]
+  },
+  {
+   "keyword": "오픈ai 매출",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 54,
+   "recent20": 15,
+   "press": 46,
+   "firstArticleAt": "2026-12-04T05:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'오픈AI발 쇼크'에 삼전닉스 '초토화'...5200선 털썩",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-04T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000106721?sid=101"
+    },
+    {
+     "title": "코스피, 엿새 랠리 끝에 5% 급락 마감..오픈AI 쇼크",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114348"
+    },
+    {
+     "title": "오픈AI발 악재에 멈춰선 코스피…7일만에 랠리 종료(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481444?sid=101"
     }
    ]
   },
   {
    "keyword": "제5차 국가철도망 구축계획",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
    "articles90": 42,
-   "recent20": 21,
-   "press": 30,
-   "firstArticleAt": "2026-12-04T06:22:00.000Z",
+   "recent20": 24,
+   "press": 28,
+   "firstArticleAt": "2026-12-04T06:28:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "대구·경북, 국가철도망에 11개 노선 반영…사업비 21조 236억 원",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217134?sid=102"
+     "title": "의왕시, 위례~과천선 연장 국가철도망 계획안에 반영",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500753"
     },
     {
-     "title": "서울시 \"고양신사선 등 5차 국가철도망 반영…서북부 교통 개선\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481413?sid=102"
+     "title": "울산 태화강역~가덕도신공항 철도, 국가철도망 계획안 반영",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500757"
     },
     {
-     "title": "경북 철도망 확 바뀐다⋯국가철도망 계획안에 11개 노선 21조원 반영",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-04T06:50:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=544609"
+     "title": "사천시 진주~삼천포 철도, 국가철도망 계획안 반영",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750041"
     }
    ]
   },
   {
    "keyword": "판결",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-04T05:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "서울버스 2곳에 기사 1인당 평균 2776만원 임금 지급 판결…준공영제 시...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261204500166"
+    },
     {
      "title": "최초다… 프랑스서 결혼한 '동성 커플'에 대해 일본 법원이 내린 판결",
      "press": "wikitree.co.kr",
@@ -227,27 +202,28 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-04T06:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442214?sid=102"
-    },
-    {
-     "title": "서울버스 통상임금 첫 판결‥버스 기사들 일부 승소",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540061?sid=102"
     }
    ]
   },
   {
    "keyword": "lg전자",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 2,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-04T05:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LG전자 TV사업 재편설로 돌아본 삼성·LG의 생존전략",
+     "press": "newsdream.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123727"
+    },
     {
      "title": "LG전자 베스트샵 동래본점, 새단장 GRAND OPEN…가전 구매부터 A/S까지 상...",
      "press": "gokorea.kr",
@@ -259,27 +235,28 @@
      "press": "1conomynews.co.kr",
      "publishedAt": "2026-12-04T06:38:00.000Z",
      "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51852"
-    },
-    {
-     "title": "컵 씻는 기기가 광고 매체로··· LG전자, '마이컵' 수익 모델 확대",
-     "press": "greenpostkorea.co.kr",
-     "publishedAt": "2026-12-04T06:04:00.000Z",
-     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308261"
     }
    ]
   },
   {
-   "keyword": "사랑의 열매 한성숙 총리",
+   "keyword": "한성숙 총리 사랑의 열매 전달",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-04T05:30:00.000Z",
+   "firstArticleAt": "2026-12-04T05:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연말연시 이웃돕기 동참…韓총리, 사랑의열매에 성금 전달",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481445?sid=100"
+    },
     {
      "title": "韓총리, 사랑의열매에 성금 기부…\"꼭 필요한 이웃에게 전해지길\"",
      "press": "news1.kr",
@@ -291,44 +268,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-04T06:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614523?sid=103"
-    },
-    {
-     "title": "한 총리, 사랑의 열매 성금 기부…\"나눔 캠페인에 많은 국민 함께 해주...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T06:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364432?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "기상",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T05:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 이미선 기상청장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014364484?sid=101"
-    },
-    {
-     "title": "한국은행-금감원-기상청 공동 기후 금융 컨퍼런스",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T06:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000912"
-    },
-    {
-     "title": "주먹 불끈 쥔 이찬진 금감원장-신현송 한은 총재-이미선 기상청장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T06:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204000913"
     }
    ]
   },
@@ -337,13 +276,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-04T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'하일성 콤비' 유수호 전 아나운서 별세...'향년 79세' 뒤늦게 알려진 비...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-04T06:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472333"
+    },
     {
      "title": "반세기 넘게 스포츠 중계석 지킨 유수호 前 KBS 캐스터 별세… 향년 79세",
      "press": "biz.chosun.com",
@@ -355,27 +300,28 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-04T06:40:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000642406"
-    },
-    {
-     "title": "'세컨 오바' 외치던 유수호 前 KBS 캐스터, 뒤늦게 알려진 별세…향년 7...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T06:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086988"
     }
    ]
   },
   {
    "keyword": "이명박 초청 간담회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T05:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T05:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이명박 \"요즘 입법기관이 삼권분립 최고 우위\"…與 우회 비판",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T06:54:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448122"
+    },
     {
      "title": "[포토] 초창 간담회서 인사말하는 이명박 전 대통령",
      "press": "sisafocus.co.kr",
@@ -387,19 +333,77 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-04T06:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009327801?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "인도네시아 대통령",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T05:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "큐렉소, ‘2000만불 수출의 탑’·대통령 표창 수상",
+     "press": "medigatenews.com",
+     "publishedAt": "2026-12-04T06:58:00.000Z",
+     "link": "https://www.medigatenews.com/news/3551583594"
     },
     {
-     "title": "\"나를 가장 존경한다고\"...이명박 \"젊은 사람들 보니 한국 미래 밝다\"",
+     "title": "큐렉소, '2000만불 수출의 탑' 및 대통령 표창 수상",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T06:03:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204000750"
+    },
+    {
+     "title": "큐렉소, 의료로봇 수출 2000만 달러…대통령 표창 수상",
+     "press": "pharmnews.com",
+     "publishedAt": "2026-12-04T05:52:00.000Z",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=308638"
+    }
+   ]
+  },
+  {
+   "keyword": "이기인 기념식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T06:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대법원장 탄핵 반대' 단식 농성 닷새째 이어가는 이기인 개혁신당 비대...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558573?sid=100"
+    },
+    {
+     "title": "이기인 \"조희대 탄핵 반대 건의하자 이 대통령, 반말로 '이런 데서 그런...",
      "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000523983?sid=100"
+     "publishedAt": "2026-12-04T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000523999?sid=100"
+    },
+    {
+     "title": "정점식·이기인 \"대법원장 탄핵 막고 함께 싸우자\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T06:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772639"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2022,
+  "flagged": 2027,
   "matched": 953,
   "avgLeadMin": 693,
   "recent": [
