@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T13:34:59.754Z",
+ "builtAt": "2026-12-04T13:45:04.835Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "재판 독립 침해 탄핵 반대",
@@ -16,18 +16,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T12:06:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원장들 “부당한 탄핵 단호히 반대”…사법독립 위기감에 한목소리",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-04T12:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732835?sid=102"
+     "title": "\"조희대 아닌 재판 독립 문제\"…법원장들, 만장일치 강경 입장 도출(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T13:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364952?sid=102"
     },
     {
      "title": "탄핵소추 정국 속 '본연의 책무' 강조한 조희대",
@@ -36,10 +36,42 @@
      "link": "http://www.00news.co.kr/news/articleView.html?idxno=108639"
     },
     {
-     "title": "전국 법원장들 \"재판 독립 침해 부당한 탄핵 반대\"…'조희대' 빼고 원칙...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-04T12:44:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612042138307d1a"
+     "title": "법원장들 “부당한 탄핵 단호히 반대”…사법독립 위기감에 한목소리",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-04T12:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732835?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "주말 전국 많은 비",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T12:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "들어는 봤나, '겨울 장마'…주말 천둥·번개에 최고 120㎜ 넘는 폭우",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-04T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063590?sid=103"
+    },
+    {
+     "title": "내일부터 사흘간 전국에 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442359?sid=103"
+    },
+    {
+     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
     }
    ]
   },
@@ -48,13 +80,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T12:06:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내일부터 사흘간 전국에 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442359?sid=103"
+    },
     {
      "title": "내일~모레 전국 비…강한 비바람 주의",
      "press": "obsnews.co.kr",
@@ -66,44 +104,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-04T13:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
-    },
-    {
-     "title": "[내일 날씨] 전국 돌풍·천둥 동반한 120mm 이상 폭우…강풍·풍랑 주의",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-04T13:02:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63442"
     }
    ]
   },
   {
-   "keyword": "주말 전국 많은 비",
+   "keyword": "OECD 내년 성장률 3.1% 상향",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T12:28:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T12:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
+     "title": "OECD, 韓 성장률 올해 3.8%·내년 3.1%로 상향… 잠재성장률도 2%대 반등",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-04T13:40:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68965"
     },
     {
-     "title": "[날씨] 주말부터 전국 많은 비…최대 120㎜ 이상",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-04T12:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655430?sid=103"
+     "title": "OECD 내년 한국 경제성장률 3.1%…0.5%p 상향",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-04T13:30:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546083"
     },
     {
-     "title": "[날씨] 토요일·일요일 전국에 큰비...강풍과 벼락도 주의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T12:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442345?sid=103"
+     "title": "OECD 내년 한국 성장 전망 2.6→3.1% 올려",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-04T13:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558661?sid=101"
     }
    ]
   },
@@ -113,10 +145,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T12:06:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-04T12:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,34 +173,34 @@
    ]
   },
   {
-   "keyword": "박관천 경호처 정책관 사의",
+   "keyword": "한지민",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T12:10:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T12:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'정윤회 문건' 작성자 박관천 경호처 정책관 사의",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T12:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420569?sid=100"
+     "title": "\"나는 손 많이 가는 스타일\" '최정훈♥' 한지민, 여행 중 속내 고백",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T13:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649495"
     },
     {
-     "title": "박관천 경호처 정책관 사의…\"일신상의 이유\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933155?sid=100"
+     "title": "\"떨어져 있고 싶어\" 한지민, '갱년기' 발언한 이서진에 거리두기",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-04T12:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649469"
     },
     {
-     "title": "'정윤회 문건' 박관천 경호천 정책관 사의",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-04T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969623?sid=100"
+     "title": "'그냥사람친구' 한지민 \"말만 하는 이서진 꼴 보기 싫은데 어떡하죠\"......",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-04T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000495984"
     }
    ]
   }
@@ -176,8 +208,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2026,
-  "matched": 991,
-  "avgLeadMin": 702,
+  "matched": 989,
+  "avgLeadMin": 694,
   "recent": [
    {
     "keyword": "삼성생명 신한은행 공동 1위",
