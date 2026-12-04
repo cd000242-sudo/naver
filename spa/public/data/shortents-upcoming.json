@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T13:14:53.345Z",
+ "builtAt": "2026-12-04T13:24:56.550Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,14 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "탄핵 단호히 반대",
+   "keyword": "재판 독립 침해 탄핵 반대",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T11:51:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -36,10 +35,10 @@
      "link": "http://www.00news.co.kr/news/articleView.html?idxno=108639"
     },
     {
-     "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
-     "press": "ytn.co.kr",
+     "title": "전국 법원장들 \"재판 독립 침해 부당한 탄핵 반대\"…'조희대' 빼고 원칙...",
+     "press": "news-s.kr",
      "publishedAt": "2026-12-04T12:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442341?sid=102"
+     "link": "https://news-s.kr/view.html?id=L2612042138307d1a"
     }
    ]
   },
@@ -49,10 +48,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T11:53:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T12:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-04T11:47:00.000Z",
+   "firstArticleAt": "2026-12-04T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,141 +106,13 @@
      "link": "https://m.sports.naver.com/kbaseball/article/109/0005649460"
     }
    ]
-  },
-  {
-   "keyword": "김주애 오빠 후계자 상황 아냐",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T11:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국정원 “김주애 오빠 있어도 김정은 후계자 될 상황 아냐”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773655?sid=100"
-    },
-    {
-     "title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-04T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442339?sid=100"
-    },
-    {
-     "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 있는 상황 아냐\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-04T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524063?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 이력 누락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T11:49:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘, 한준호 겨냥 \"여의도 전청조냐\"…학력 의혹 등 전방위 공세",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-04T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362223?sid=100"
-    },
-    {
-     "title": "한준호 '지인 법인카드 사용' 의혹에…국힘 \"거취 결단해야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-04T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558660?sid=100"
-    },
-    {
-     "title": "한준호 ‘학력 누락’ 잇단 의혹…야 “허언증, 사퇴해야” 여 “문제 ...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307241?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T12:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 김혜윤, 불편한 의뢰인 이항나 등장에 경악",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-04T12:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330181"
-    },
-    {
-     "title": "‘굿파트너2’ 지승현·김소은 냉랭 기류 눈치 살피는 유나",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-04T12:50:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306184"
-    },
-    {
-     "title": "\"딸 울린 지승현에 장나라 분노 폭발\"…'굿파트너2' 5회 일촉즉발 대치",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-04T12:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772762"
-    }
-   ]
-  },
-  {
-   "keyword": "산업은행 해킹 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T11:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307246?sid=101"
-    },
-    {
-     "title": "산업은행, 퇴직연금 시스템 해킹 정황…개인정보 유출 가능성",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-04T12:02:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288709"
-    },
-    {
-     "title": "산업은행 해킹 정황, 개인정보 유출 조사",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T11:46:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293603"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2031,
-  "matched": 988,
-  "avgLeadMin": 693,
+  "flagged": 2028,
+  "matched": 987,
+  "avgLeadMin": 685,
   "recent": [
    {
     "keyword": "러시아 캄차카 지진",
