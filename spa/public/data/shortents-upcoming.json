@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T22:28:11.080Z",
+ "builtAt": "2026-12-04T22:38:13.934Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,115 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "전국 강한 비 예보",
+   "keyword": "엔비디아 분기보고서 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T21:00:00.000Z",
+   "articles90": 27,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-04T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주말 나들이 어쩌나…전국 강한 비에 돌풍, 많은 곳 120㎜ 이상",
-     "press": "hankyung.com",
+     "title": "엔비디아, 분기보고서 기한 내 제출 못해…\"내부통제에 중대한 취약점\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420612?sid=101"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락 마감…나스닥 2.4%↓",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-04T22:28:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889635"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481920?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "반도체 산업",
+   "sources": [
+    "google"
+   ],
+   "articles90": 22,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-04T21:15:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, TSMC 미국 공장 기공식서 “반도체 지배해야 미래 지배”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307444?sid=104"
+    },
+    {
+     "title": "재경부-산업부 넉 달 줄다리기…국회가 '세액공제' 카드 꺼냈다[전기차...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365079?sid=101"
+    },
+    {
+     "title": "효성티앤씨 '10억불 수출의 탑'..효성중공업 김정현 전무 석탑산업훈장",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-04T22:24:00.000Z",
+     "link": "http://www.breaknews.com/1257044"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[스브스夜] '굿파트너2' 장나라, 김혜윤에 \"누군가를 지키는 이혼, 제대...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-04T22:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328505"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 도 넘은 김소은에 분노 폭발...자체 최고 10.5% [종합...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-04T22:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021517"
+    },
+    {
+     "title": "지승현, 불륜으로 가정 깨더니 외도 당했다…시청률 10.5% (굿파트너2)",
+     "press": "sports.donga.com",
      "publishedAt": "2026-12-04T22:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362262?sid=103"
-    },
-    {
-     "title": "주말 나들이 어쩌나…전국에 비바람, 일부 지역 120㎜ 이상",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773680?sid=103"
-    },
-    {
-     "title": "전국 천둥·번개 동반 강한 비… 많은 곳 120㎜ 이상",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-04T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209589?sid=102"
+     "link": "https://m.entertain.naver.com/article/382/0001308550"
     }
    ]
   },
   {
    "keyword": "이선민 금연 기부",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T21:02:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,50 +141,56 @@
    ]
   },
   {
-   "keyword": "계엄",
+   "keyword": "전국법원장회의 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-04T21:02:00.000Z",
+   "firstArticleAt": "2026-12-04T21:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"무인기 침투는 계엄 명분\"‥윤 항소심도 중형",
+     "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
      "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540162?sid=102"
+     "publishedAt": "2026-12-04T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540163?sid=102"
     },
     {
-     "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T21:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408231?sid=102"
+     "title": "[천지일보 이슈종합] 조희대 대법원장 탄핵·전국 법원장 반발·한국 성...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454860"
     },
     {
-     "title": "계엄 이후에도 여전한 정치 불신…2030은 무엇에 실망했나 [계엄 2년, 청...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-04T21:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612030281"
+     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T21:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307416?sid=102"
     }
    ]
   },
   {
    "keyword": "드라마",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-04T21:00:00.000Z",
+   "firstArticleAt": "2026-12-04T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'문무'가 보여준 대하사극의 가치 [드라마 쪼개보기]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-04T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021518"
+    },
     {
      "title": "BL 드라마 ‘동절기’ 이동건X임영민, 아슬아슬한 공조 끝 하룻밤!",
      "press": "sports.khan.co.kr",
@@ -130,12 +202,38 @@
      "press": "thesportstimes.co.kr",
      "publishedAt": "2026-12-04T21:30:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/472/0000042738"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 학력 누락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T21:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전문대 숨기고 '고졸' 강조‥논란 커진 한준호",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540165?sid=102"
     },
     {
-     "title": "시청률 13.6% 터지더니…'주연' 바꿔서 시즌2로 돌아오는 SBS 한국 드라마",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-04T21:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1179738"
+     "title": "학력 논란에 적극 해명 나선 한준호 후보자…청문회 쟁점은",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328333?sid=100"
+    },
+    {
+     "title": "한준호 ‘학력 누락’ 잇단 의혹…야 “허언증, 사퇴해야” 여 “문제 ...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307417?sid=100"
     }
    ]
   },
@@ -174,10 +272,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 1003,
-  "avgLeadMin": 684,
+  "flagged": 2030,
+  "matched": 1004,
+  "avgLeadMin": 690,
   "recent": [
+   {
+    "keyword": "나스닥 지수",
+    "hitKeyword": "나스닥 AI 악재",
+    "hitAt": "2026-12-05T07:30:00+09:00",
+    "leadMin": 3297
+   },
+   {
+    "keyword": "뉴욕증시 혼조",
+    "hitKeyword": "뉴욕증시 하락",
+    "hitAt": "2026-12-05T07:30:00+09:00",
+    "leadMin": 1415
+   },
+   {
+    "keyword": "100 일 의 거짓말",
+    "hitKeyword": "박진영 100일 거짓말",
+    "hitAt": "2026-12-05T07:30:00+09:00",
+    "leadMin": 1254
+   },
+   {
+    "keyword": "세종 중학교 흉기 난동",
+    "hitKeyword": "세종 흉기 살인 피의자",
+    "hitAt": "2026-12-05T07:30:00+09:00",
+    "leadMin": 867
+   },
    {
     "keyword": "번개",
     "hitKeyword": "전국 천둥 번개 폭우",
@@ -213,30 +335,6 @@
     "hitKeyword": "미국 11월 고용 감소",
     "hitAt": "2026-12-05T06:30:00+09:00",
     "leadMin": 445
-   },
-   {
-    "keyword": "이선민 금연 공약",
-    "hitKeyword": "이선민 금연 공약",
-    "hitAt": "2026-12-05T06:30:00+09:00",
-    "leadMin": 354
-   },
-   {
-    "keyword": "이선민",
-    "hitKeyword": "이선민 금연 공약",
-    "hitAt": "2026-12-05T06:30:00+09:00",
-    "leadMin": 334
-   },
-   {
-    "keyword": "퇴직연금 유출 가능성",
-    "hitKeyword": "홍창기 이적 가능성",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 656
-   },
-   {
-    "keyword": "OECD 한국 성장률 상향",
-    "hitKeyword": "OECD 한국 성장률 상향",
-    "hitAt": "2026-12-05T06:00:00+09:00",
-    "leadMin": 505
    }
   ]
  }
