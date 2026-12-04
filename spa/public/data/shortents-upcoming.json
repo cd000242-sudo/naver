@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T15:35:44.282Z",
+ "builtAt": "2026-12-04T15:45:48.022Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "SK하이닉스 낸드공장 철회",
+   "keyword": "SK하이닉스 공장 계획 철회",
    "sources": [
     "daum"
    ],
-   "articles90": 21,
+   "articles90": 19,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-04T14:07:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-04T14:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SK하이닉스, 美 60조 낸드공장 접나…로이터 \"철회\"",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-04T15:40:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305152"
+    },
     {
      "title": "\"SK하이닉스, 美뉴욕주 450억달러 낸드공장 철회\"<로이터>",
      "press": "tjb.co.kr",
@@ -33,12 +39,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-04T15:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016481833?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 11월 고용 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T14:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-04T15:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614621?sid=101"
     },
     {
-     "title": "SK하이닉스 자회사 솔리다임, 美 뉴욕 낸드공장 건설 구상 철회…450억달...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T15:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849973"
+     "title": "뉴욕 증시, 오픈AI 매출 부진 우려·기대 이하 고용 지표에 혼조 출발",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442394?sid=104"
+    },
+    {
+     "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442392?sid=104"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-04T14:20:00.000Z",
    "exclusive": false,
@@ -75,47 +107,14 @@
    ]
   },
   {
-   "keyword": "미국 11월 고용 감소",
+   "keyword": "젠슨 황, 반도체와 AI 산업의 핵심",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T14:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 11월 고용 6천명 감소…\"공격적 금리인상 우려는 완화\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-04T15:08:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106949"
-    },
-    {
-     "title": "뉴욕증시, AI 기술주 매도세에 혼조…美 고용 감소에 연준 금리 결정 주...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849970"
-    },
-    {
-     "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T15:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448146"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, 반도체와 AI 산업의 핵심",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T14:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T14:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,8 +141,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 990,
+  "flagged": 2024,
+  "matched": 989,
   "avgLeadMin": 688,
   "recent": [
    {
