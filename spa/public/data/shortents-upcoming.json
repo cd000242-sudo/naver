@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T16:36:05.471Z",
+ "builtAt": "2026-12-04T16:46:10.239Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "업체 대표 구속영장 기각",
    "sources": [
     "daum"
    ],
-   "articles90": 18,
+   "articles90": 12,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T15:07:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-04T15:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,11 +49,17 @@
    ],
    "articles90": 9,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T15:08:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-04T15:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "예상 밑돈 고용에 美 선물시장 12월 빅스텝 가능성 5%대로 ↓",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-04T16:44:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448151"
+    },
     {
      "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
      "press": "news1.kr",
@@ -65,12 +71,6 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-04T16:24:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448149"
-    },
-    {
-     "title": "美 11월 비농업 고용 6천명 감소 '쇼크'…9·10월도 7.8만명 하향(종합)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T16:12:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448148"
     }
    ]
   },
@@ -80,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-04T15:14:00.000Z",
+   "firstArticleAt": "2026-12-04T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북중 정상회담 묻자 질문 자른 트럼프…\"우린 만날 것\" 짤막 대답",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T16:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451064?sid=104"
+    },
     {
      "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
      "press": "yonhapnewstv.co.kr",
@@ -97,12 +103,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-04T16:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209569?sid=104"
-    },
-    {
-     "title": "트럼프, '북중회담' 물음에 대뜸 \"우린 만날 것이다\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408217?sid=104"
     }
    ]
   },
