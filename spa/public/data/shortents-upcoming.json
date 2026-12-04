@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T14:15:17.043Z",
+ "builtAt": "2026-12-04T14:25:20.267Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "미국 11월 고용 감소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 20,
+   "articles90": 23,
+   "recent20": 3,
+   "press": 21,
    "firstArticleAt": "2026-12-04T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773668?sid=101"
+    },
+    {
+     "title": "美 11월 고용, 예상 밖 6천명 감소…실업률은 4.0%로 하락(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-04T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016481820?sid=104"
+    },
+    {
      "title": "美 11월 '고용 충격'…예상 밖 전월 대비 6천명 감소",
      "press": "imaeil.com",
      "publishedAt": "2026-12-04T14:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001044088?sid=104"
-    },
-    {
-     "title": "미국 11월 고용 6천명 줄어…예상치 밑돌아",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933164?sid=104"
-    },
-    {
-     "title": "[종합] 美 11월 비농업 고용 6000명 감소 '깜짝 쇼크'…실업률은 4.0%로 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-04T14:02:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261204001179"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-04T12:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307369?sid=102"
+    },
     {
      "title": "\"12·3 계엄의 밤, 판사들은 어디 있었나\"…'탄핵 반대' 앞서 자기 성찰...",
      "press": "news-s.kr",
@@ -65,12 +71,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-04T14:00:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454840"
-    },
-    {
-     "title": "전국 법원장 회의 \"부당한 탄핵 등 정치적 시도에 단호히 반대\"",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-04T13:50:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245185"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T12:50:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T12:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "때아닌 봄 날씨…주말엔 여름 같은 호우",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307367?sid=102"
+    },
     {
      "title": "내일부터 사흘간 전국에 많은 비",
      "press": "ytn.co.kr",
@@ -97,12 +103,38 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-04T13:32:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546081"
+    }
+   ]
+  },
+  {
+   "keyword": "러블리즈 진 깜짝 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-04T13:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러블리즈 진, 유지애에 이어 두번째 품절녀 된다...깜짝 결혼 발표 \"남편...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-04T14:24:00.000Z",
+     "link": "http://www.joynews24.com/view/2034223"
     },
     {
-     "title": "[뉴스9 날씨] 주말, 전국에 강한 비바람…최대 120mm↑",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307334?sid=103"
+     "title": "러블리즈 진, 결혼 발표 4일 전 대놓고 럽스타…♥비연예인과 \"1년 넘게...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-04T13:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087120"
+    },
+    {
+     "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T13:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005451056"
     }
    ]
   },
@@ -139,22 +171,22 @@
    ]
   },
   {
-   "keyword": "윤석열 징역 23년 감형",
+   "keyword": "윤석열 무인기 7년 감형",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-04T12:51:00.000Z",
+   "firstArticleAt": "2026-12-04T12:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'평양 무인기' 尹 2심 징역23년....변호인단 \"사법부가 대한민국 안보와...",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-04T13:58:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363834"
+     "title": "‘평양 무인기’ 尹 2심 징역 23년…“정치적 이익 위해 北 도발”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-04T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307368?sid=102"
     },
     {
      "title": "'무인기' 윤석열 2심 징역 23년...1심보다 7년 감형",
@@ -169,43 +201,11 @@
      "link": "https://n.news.naver.com/mnews/article/002/0002469068?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "러블리즈 진 깜짝 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T13:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러블리즈 진, 결혼 발표 4일 전 대놓고 럽스타…♥비연예인과 \"1년 넘게...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T13:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087120"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표…\"남편은 비연예인\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-04T13:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451056"
-    },
-    {
-     "title": "“19살에 데뷔해 어느덧 결혼” 러블리즈 진, 깜짝 발표… 유지애♥곽시...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-04T13:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706222?sid=103"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
+  "flagged": 2026,
   "matched": 989,
   "avgLeadMin": 691,
   "recent": [
