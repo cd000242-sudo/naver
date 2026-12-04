@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T08:12:59.445Z",
+ "builtAt": "2026-12-04T08:23:02.852Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "평양 무인기 윤석열 징역 23년",
+   "keyword": "평양 무인기 징역 23년 감형",
    "sources": [
     "nate"
    ],
-   "articles90": 93,
-   "recent20": 15,
-   "press": 77,
-   "firstArticleAt": "2026-12-04T06:55:00.000Z",
+   "articles90": 94,
+   "recent20": 10,
+   "press": 76,
+   "firstArticleAt": "2026-12-04T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'평양 무인기' 尹 항소심서 징역 23년... \"계엄 위해 北도발 유도\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-04T08:10:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889614"
+     "title": "尹 '평양 무인기' 2심 징역 23년…7년 감형",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933067?sid=102"
     },
     {
-     "title": "윤석열 평양 무인기, 전쟁 일으키려 했나?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T08:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293434"
+     "title": "[종합] '평양 무인기' 윤석열 2심서 징역 30년→23년 감형... \"北 도발 유...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261204001037"
     },
     {
-     "title": "'평양 무인기' 2심서 징역 30년→23년 감형",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-04T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408150?sid=102"
+     "title": "尹 '평양 무인기' 2심서 징역 23년…\"계엄 위해 北도발 유도\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888193"
     }
    ]
   },
@@ -48,30 +48,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 20,
-   "press": 57,
-   "firstArticleAt": "2026-12-04T07:07:00.000Z",
+   "articles90": 74,
+   "recent20": 22,
+   "press": 59,
+   "firstArticleAt": "2026-12-04T07:11:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "휴젤 관계사 아크로스, ‘5천만불 수출의 탑’ 수상",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041713290460059"
+    },
+    {
+     "title": "현대무벡스 '7000만불 수출의 탑' 수상…해외시장 개척 결실",
+     "press": "newspost.kr",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228126"
+    },
+    {
+     "title": "KBI동국실업, '2억달러 수출의 탑' 수상…수출액 23% 증가",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242530"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성증권 고객 보상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 45,
+   "recent20": 5,
+   "press": 45,
+   "firstArticleAt": "2026-12-04T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "석경에이티, ‘700만불 수출의 탑’ 수상…지난해 수출 41%↑",
-     "press": "thevaluenews.co.kr",
-     "publishedAt": "2026-12-04T08:10:00.000Z",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204060"
-    },
-    {
-     "title": "사피엔반도체, 제63회 무역의 날 '1,000만불 수출의 탑' 수상",
-     "press": "datanet.co.kr",
-     "publishedAt": "2026-12-04T08:10:00.000Z",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300915"
-    },
-    {
-     "title": "파이오링크, '700만불 수출의 탑' 수상…日 매출 2년 새 50%↑",
+     "title": "삼성증권, 정보유출 고객에 3만원 지급…유출 규모 1727명 추가 확인",
      "press": "etnews.com",
-     "publishedAt": "2026-12-04T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493437?sid=105"
+     "publishedAt": "2026-12-04T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493439?sid=101"
+    },
+    {
+     "title": "[증권소식] NH투자증권·삼성증권·삼성자산운용·키움증권·교보증권·...",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065598191274618"
+    },
+    {
+     "title": "삼성증권, 정보유출 고객에 지원책 마련",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-04T08:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633461"
     }
    ]
   },
@@ -80,15 +112,15 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 10,
-   "press": 51,
-   "firstArticleAt": "2026-12-04T06:44:00.000Z",
+   "articles90": 51,
+   "recent20": 4,
+   "press": 45,
+   "firstArticleAt": "2026-12-04T06:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전국 법원장 '조희대 탄핵' 논의 돌입…'사법권 독립' 집중 토론",
+     "title": "전국 법원장 '조희대 탄핵' 논의 돌입…曺 \"어떤 시련에도 흔들림 없이...",
      "press": "sisajournal.com",
      "publishedAt": "2026-12-04T08:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000143669?sid=102"
@@ -108,55 +140,17 @@
    ]
   },
   {
-   "keyword": "오픈ai 매출",
-   "sources": [
-    "google"
-   ],
-   "articles90": 59,
-   "recent20": 8,
-   "press": 50,
-   "firstArticleAt": "2026-12-04T07:11:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "오픈AI發 충격에 코스피·코스닥 급락…매도 사이드카 동반 발동(종합)",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-04T08:04:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261204500309"
-    },
-    {
-     "title": "코스피 5% 급락해 5200선 마감…\"오픈AI 성장 둔화 우려\"",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-04T08:04:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90880"
-    },
-    {
-     "title": "\"오픈 AI 성장 정체\" 보도‥약세로 돌아서",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540075?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "사법권 독립 논의키로",
    "sources": [
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 2,
-   "press": 31,
+   "articles90": 37,
+   "recent20": 0,
+   "press": 30,
    "firstArticleAt": "2026-12-04T06:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
-    {
-     "title": "전국 법원장 '조희대 탄핵' 논의 돌입…'사법권 독립' 집중 토론",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-04T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143669?sid=102"
-    },
     {
      "title": "법원장들 요청에‥'사법권 독립' 논의 시작",
      "press": "imnews.imbc.com",
@@ -168,6 +162,12 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-04T07:48:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=732349"
+    },
+    {
+     "title": "전국 법원장들 ‘사법권 독립’ 논의…조희대 탄핵 추진에 공동대응하...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-04T07:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261204500184"
     }
    ]
   },
@@ -176,13 +176,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-04T06:44:00.000Z",
+   "articles90": 28,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-04T06:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주, '한준호 이력 논란' 제기되자 \"국힘, 선동 멈춰야\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540080?sid=100"
+    },
     {
      "title": "한준호, 잇따른 허위 이력 의혹 파문...野, 즉각 사퇴·선거법 위반 수사...",
      "press": "wikileaks-kr.org",
@@ -190,16 +196,10 @@
      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195810"
     },
     {
-     "title": "與 “한준호, 학위 부풀리기 아닌 누락·오기... 경력 부풀린 건 김건희...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-04T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420493?sid=100"
-    },
-    {
-     "title": "국민의힘, 한준호에 \"여의도 전청조\" \"스펙냥이\"…후보직 사퇴 압박",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-04T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044064?sid=100"
+     "title": "野 박정훈 \"한준호, 학력 콤플렉스에 입학 시점 속였나\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-04T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655372?sid=100"
     }
    ]
   },
@@ -208,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-04T07:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]중학교 흉기난동 살인 피의자 신상공개 결정",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-04T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122904?sid=102"
+    },
     {
      "title": "[속보] 세종시 중학교 무단침입 후 흉기난동 30대男, 신상 공개 결정",
      "press": "dailian.co.kr",
@@ -226,12 +232,6 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-04T08:10:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546000"
-    },
-    {
-     "title": "세종 중학교 흉기난동 30대, 신상 공개된다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-04T08:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143668?sid=102"
     }
    ]
   },
@@ -241,45 +241,51 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T06:44:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국 스포츠 중계의 산증인 유수호 전 KBS 캐스터 별세…향년 79세",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T08:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849886"
+    },
+    {
+     "title": "'스포츠중계 레전드' 유수호 아나운서, 7월 별세…향년 79세",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-04T08:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524022"
+    },
     {
      "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크...",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-04T08:07:00.000Z",
      "link": "https://m.sports.naver.com/general/article/056/0012307100"
-    },
-    {
-     "title": "유수호 전 KBS 스포츠 캐스터 별세…향년 79세",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-04T07:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762801"
-    },
-    {
-     "title": "故 하일성과 야구 중계 유수호 前 KBS 스포츠캐스터 별세 뒤늦게 알려져",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-04T07:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194384"
     }
    ]
   },
   {
-   "keyword": "FIFA AFC TF 구성",
+   "keyword": "FIFA·AFC 공동 TF 구성",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T06:47:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FIFA·AFC·대한체육회, 축구협회장 선거 공동 TF 꾸린다…새 회장 조속...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-04T08:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261204170853232"
+    },
     {
      "title": "\"축구협회장 선거 조속 실시\"... 대한체육회·FIFA·AFC, 공동 TF 만든다",
      "press": "hidomin.com",
@@ -291,12 +297,38 @@
      "press": "sports.hankooki.com",
      "publishedAt": "2026-12-04T07:46:00.000Z",
      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944781"
+    }
+   ]
+  },
+  {
+   "keyword": "강경화 대사 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-04T07:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장연결] '자주파' 퇴장 美 반응은?…강경화 주미대사 간담회",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933068?sid=100"
     },
     {
-     "title": "충돌 우려했던 FIFA와 대한체육회, 일단 손잡았다 축구협회 정상화 위한...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-04T07:46:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005649275"
+     "title": "기자간담회하는 강경화 주미대사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T07:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364660?sid=100"
+    },
+    {
+     "title": "기자간담회하는 강경화 주미국대사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-04T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014364650?sid=100"
     }
    ]
   },
@@ -305,10 +337,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T06:44:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T07:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -335,7 +367,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2021,
+  "flagged": 2022,
   "matched": 961,
   "avgLeadMin": 695,
   "recent": [
