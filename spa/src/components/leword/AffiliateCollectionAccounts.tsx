@@ -21,7 +21,7 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
         } catch {
             if (!mounted.current || version !== fetchVersion.current) return;
             setStatus(null);
-            setConnection('수집용 LEWORD 앱에 연결할 수 없습니다. 운영 PC에서 최신 앱을 열고 다시 연결해 주세요.');
+            setConnection('운영 PC에서 LEWORD에 로그인한 뒤 다시 연결해 주세요. Chrome에서 로컬 네트워크 접근을 물으면 허용해 주세요. 이미 차단했다면 주소창 왼쪽의 사이트 설정에서 변경할 수 있습니다.');
         }
     }, [user]);
     useEffect(() => {
