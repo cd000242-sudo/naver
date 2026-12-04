@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T00:05:02.951Z",
+ "builtAt": "2026-12-04T00:15:06.738Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "젠슨 황 엔비디아 밀반입 인정",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-03T22:39:00.000Z",
+   "articles90": 27,
+   "recent20": 6,
+   "press": 23,
+   "firstArticleAt": "2026-12-03T22:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[월드앤이슈] 젠슨 황, 中 밀반입 공개 인정…트럼프 또 두둔",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-04T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000932865?sid=104"
+    },
     {
      "title": "젠슨 황, 청문회서 3시간 넘게 '진땀'…\"앨리스 황과 사랑하는 사이 아...",
      "press": "ngonews.kr",
@@ -34,12 +40,6 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-04T00:00:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545958"
-    },
-    {
-     "title": "젠슨 황, 칩 중국 우회 반출 인정…고의 위반 부인",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-03T23:58:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001720"
     }
    ]
   },
@@ -48,30 +48,126 @@
    "sources": [
     "daum"
    ],
-   "articles90": 67,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-03T23:14:00.000Z",
+   "articles90": 71,
+   "recent20": 14,
+   "press": 19,
+   "firstArticleAt": "2026-12-03T23:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정, 정년 65세 연장 추진에 청년고용 대책 마련...“세대 간 상생 해법...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-04T00:00:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=73974"
+     "title": "청년고용 확대 정책 당정, 발언하는 이형일 부총리",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773256?sid=100"
     },
     {
-     "title": "정년 65세 연장 추진에 청년 채용 우려...당정, 고용 확대 대책 논의",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-03T23:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568799"
+     "title": "청년고용 확대 정책 당정협의회서 발언하는 김민석 대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T00:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772100"
     },
     {
-     "title": "당정, 청년 일자리 확대 총력…김민석 \"정년연장에 청년 배려 필요\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-03T23:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091260"
+     "title": "당정에서 발언하는 이형일 부총리",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-04T00:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772095"
+    }
+   ]
+  },
+  {
+   "keyword": "이선민 금연 후 101KG",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-03T23:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이선민, '금연'은 성공했는데..\"몸무게 101kg 찍었다\" 고백 [나혼산]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-04T00:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003491922"
+    },
+    {
+     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-03T23:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308421"
+    },
+    {
+     "title": "이선민, 한껏 덩어리진 근황 “최근 101㎏ 찍어”(‘나 혼자 산다’)",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-03T23:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285452"
+    }
+   ]
+  },
+  {
+   "keyword": "2년5개월 만의 최하위 우즈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-03T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2년 5개월만에 돌아온 타이거 우즈, '골프 황제'였어요?",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-04T00:10:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001728"
+    },
+    {
+     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-04T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013439?sid=104"
+    },
+    {
+     "title": "867일 만에 돌아온 '골프 황제' 우즈…330m 장타 날렸지만 최하위",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-03T23:50:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/018/0006420088"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이 예매 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'둠스데이' 39.1% vs '듄3' 27.4%…사전 예매율 70프로 장악",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-04T00:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132933"
+    },
+    {
+     "title": "'어벤져스: 둠스데이', 15시간 만에 예매량 25만 육박…올해 최단 기록 ...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-04T00:12:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110211999500"
+    },
+    {
+     "title": "'어벤져스: 둠스데이', 예매 오픈 동시 예매율 1위…25만명 찜했다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420109"
     }
    ]
   },
@@ -80,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T22:41:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-03T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,66 +204,34 @@
    ]
   },
   {
-   "keyword": "2년5개월 만의 최하위 우즈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T22:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-04T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013439?sid=104"
-    },
-    {
-     "title": "867일 만에 돌아온 '골프 황제' 우즈…330m 장타 날렸지만 최하위",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-03T23:50:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/018/0006420088"
-    },
-    {
-     "title": "타이거 우즈, 867일 만의 복귀전서 77타…장타 여전했지만 쇼트게임 난...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-03T23:44:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629415"
-    }
-   ]
-  },
-  {
-   "keyword": "이선민 금연 후 101KG",
+   "keyword": "장윤정 총대 네 노래야",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-03T23:04:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-03T23:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-03T23:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308421"
+     "title": "\"네 노래야? 이 OO들\"…장윤정, 트로트계 '상도덕' 꼬집었다→후배들에...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-04T00:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410575"
     },
     {
-     "title": "이선민, 한껏 덩어리진 근황 “최근 101㎏ 찍어”(‘나 혼자 산다’)",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-03T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285452"
+     "title": "\"선배 곡이 네 노래야?\" 장윤정, 트로트 후배들에 일침",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-03T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000969479"
     },
     {
-     "title": "이선민, 담배 하나 끊었을 뿐인데…터져버린 식욕에 기어이 '100kg 돌파'...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-03T23:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002086764"
+     "title": "“이게 네 노래야? 이 XX들”…작심하고 총대 멘 장윤정, 무슨 일이",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-03T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773238?sid=103"
     }
    ]
   },
@@ -176,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-03T22:45:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-03T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -200,70 +264,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-03T23:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180433?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "장윤정 총대 네 노래야",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-03T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"선배 곡이 네 노래야?\" 장윤정, 트로트 후배들에 일침",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-03T23:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969479"
-    },
-    {
-     "title": "“이게 네 노래야? 이 XX들”…작심하고 총대 멘 장윤정, 무슨 일이",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773238?sid=103"
-    },
-    {
-     "title": "장윤정, 후배 커버곡에 \"네 노래야? 이 XX들\" 작심 발언",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-03T23:32:00.000Z",
-     "link": "https://www.insight.co.kr/news/584747"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스 둠스데이 예매 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-03T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'어벤져스: 둠스데이', 예매 15시간 만에 24만장 돌파…극장가 들썩",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-04T00:02:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629434"
-    },
-    {
-     "title": "'어벤져스:둠스데이' 예매 하루에 25만명…또 1000만 넘나",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014363144"
-    },
-    {
-     "title": "'어벤져스: 둠스데이' 예매 25만 명 돌파…'듄: 파트3'는 17만 명 넘어",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-03T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000558326"
     }
    ]
   },
