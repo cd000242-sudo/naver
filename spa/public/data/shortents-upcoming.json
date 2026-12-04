@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T22:58:21.404Z",
+ "builtAt": "2026-12-04T23:08:24.968Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,81 +11,56 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "엔비디아 분기보고서 지연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 30,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T21:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔비디아·오픈AI 악재 직격탄 맞은 뉴욕증시 나스닥 2.37% 급락",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-04T22:54:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42056"
-    },
-    {
-     "title": "\"엔비디아, 분기보고서 마감시한 넘길 듯\"…주가 7%대 급락",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-04T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275092?sid=105"
-    },
-    {
-     "title": "엔비디아 7%대 급락·비트코인 5만달러 붕괴…AI 악재에 위험자산 흔들...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-04T22:42:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566293887918"
-    }
-   ]
-  },
-  {
    "keyword": "반도체 산업",
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-04T21:34:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-04T21:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 젠슨 황에 변심했나…반도체 행사서 제외",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-04T22:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050034"
+     "title": "[글로벌 4대 테크 패권 논쟁, 팩트체크] 中 반도체 굴기, 턱밑 추격인가...",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-04T23:02:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110571"
     },
     {
-     "title": "트럼프, TSMC 미국 공장 기공식서 “반도체 지배해야 미래 지배”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-04T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307444?sid=104"
+     "title": "반도체 업고 수출 '1조달러' 시대 개막…내년 우상향 '청신호'",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-04T23:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905432"
     },
     {
-     "title": "재경부-산업부 넉 달 줄다리기…국회가 '세액공제' 카드 꺼냈다[전기차...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-04T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365079?sid=101"
+     "title": "익산시, 국비 1.1조원 달성...인공지능·반도체로 산업 대전환",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-04T23:00:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500739"
     }
    ]
   },
   {
    "keyword": "날씨",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T21:32:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-04T21:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "12월 05일 토요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-04T23:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251084"
+    },
     {
      "title": "[오늘날씨] 서울 낮부터 시간당 20mm 강한 비…주말 곳곳 120mm 이상",
      "press": "topstarnews.net",
@@ -97,45 +72,38 @@
      "press": "kbsm.net",
      "publishedAt": "2026-12-04T22:46:00.000Z",
      "link": "https://www.kbsm.net/news/view.php?idx=544625"
-    },
-    {
-     "title": "[제주날씨] 주말 태풍급 강풍에 최대 120㎜ 많은 비.. 하늘·바닷길 차질...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-04T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087550?sid=103"
     }
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "중국 해커 CIA FBI 해킹",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T22:02:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-04T21:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라·김혜윤, 가족 지키려 손잡았다",
-     "press": "nc.press",
-     "publishedAt": "2026-12-04T22:43:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632666"
+     "title": "중국 해커에 美 CIA·FBI 뚫렸다…\"AI로 방어망 무력화\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-04T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451090?sid=104"
     },
     {
-     "title": "[스브스夜] '굿파트너2' 장나라, 김혜윤에 \"누군가를 지키는 이혼, 제대...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-04T22:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328505"
+     "title": "\"중국 연계 해커들, AI 활용해 CIA·FBI 등 해킹\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-04T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442439?sid=104"
     },
     {
-     "title": "'굿파트너2' 장나라, 도 넘은 김소은에 분노 폭발...자체 최고 10.5% [종합...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-04T22:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021517"
+     "title": "\"中 연계 해커들, AI 활용해 美CIA·FBI 등 전산망 잇따라 침입\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328334?sid=104"
     }
    ]
   },
@@ -147,10 +115,16 @@
    "articles90": 5,
    "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-04T21:36:00.000Z",
+   "firstArticleAt": "2026-12-04T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 고용시장 예상 밖 역성장…11월 일자리 6,000개 감소, 연준 금리 결...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-04T23:02:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850076"
+    },
     {
      "title": "미국증시 급락, AI 수익성 위기 부각",
      "press": "topstarnews.net",
@@ -162,44 +136,70 @@
      "press": "opinionnews.co.kr",
      "publishedAt": "2026-12-04T22:46:00.000Z",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147970"
-    },
-    {
-     "title": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T22:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448165"
     }
    ]
   },
   {
-   "keyword": "드라마",
+   "keyword": "한준호, 학력 논란 해명",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T21:30:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-04T22:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448165"
+     "title": "[미리보는 인청] 한준호 주소지·학력·재산 ‘허들’ 넘을까",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-04T23:00:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261204027509016"
     },
     {
-     "title": "'문무'가 보여준 대하사극의 가치 [드라마 쪼개보기]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-04T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021518"
+     "title": "'오락가락' 해명에 인종혐오 논란도‥\"사퇴하라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540166?sid=100"
     },
     {
-     "title": "BL 드라마 ‘동절기’ 이동건X임영민, 아슬아슬한 공조 끝 하룻밤!",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-04T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153383"
+     "title": "전문대 숨기고 '고졸' 강조‥논란 커진 한준호",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540165?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전국법원장회의 탄핵 반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법원장 조희대 탄핵 반대에 민주당 \"명백한 헌법재판 관여\"",
+     "press": "gobalnews.com",
+     "publishedAt": "2026-12-04T23:06:00.000Z",
+     "link": "https://www.gobalnews.com/news/articleView.html?idxno=203224"
+    },
+    {
+     "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-04T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540163?sid=102"
+    },
+    {
+     "title": "[천지일보 이슈종합] 조희대 대법원장 탄핵·전국 법원장 반발·한국 성...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454860"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-04T22:07:00.000Z",
    "exclusive": false,
@@ -234,78 +234,32 @@
      "link": "https://m.entertain.naver.com/article/003/0014365075"
     }
    ]
-  },
-  {
-   "keyword": "이선민 금연 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T21:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "구성환, 20년 가까이 금연 중인데…담배 피우면 '1억 기부' 파격 공약 (...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-04T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087189"
-    },
-    {
-     "title": "도합 1억 3천만 원 걸렸다…구성환·이선민, 초유의 '금연 공약' 선언",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-04T22:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472492"
-    },
-    {
-     "title": "도합 1억 3천만원..구성환·이선민, 파격 금연 공약 \"적발 시 기부\" [나혼...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-04T21:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492085"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 학력 논란 해명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-04T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'오락가락' 해명에 인종혐오 논란도‥\"사퇴하라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540166?sid=100"
-    },
-    {
-     "title": "전문대 숨기고 '고졸' 강조‥논란 커진 한준호",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-04T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540165?sid=102"
-    },
-    {
-     "title": "학력 논란에 적극 해명 나선 한준호 후보자…청문회 쟁점은",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328333?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 1001,
-  "avgLeadMin": 692,
+  "flagged": 2029,
+  "matched": 1002,
+  "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "항소",
+    "hitKeyword": "남경주 1심 항소",
+    "hitAt": "2026-12-05T08:00:00+09:00",
+    "leadMin": 2301
+   },
+   {
+    "keyword": "이현중 위닝 3점!",
+    "hitKeyword": "이현중 3점슛",
+    "hitAt": "2026-12-05T08:00:00+09:00",
+    "leadMin": 32
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 전개",
+    "hitAt": "2026-12-05T08:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "나스닥 지수",
     "hitKeyword": "나스닥 AI 악재",
@@ -347,24 +301,6 @@
     "hitKeyword": "이선민 금연 공약",
     "hitAt": "2026-12-05T06:30:00+09:00",
     "leadMin": 1285
-   },
-   {
-    "keyword": "이선민 금연 후 101KG 됐다",
-    "hitKeyword": "이선민 금연 공약",
-    "hitAt": "2026-12-05T06:30:00+09:00",
-    "leadMin": 1225
-   },
-   {
-    "keyword": "산업은행 해킹 개인정보 유출",
-    "hitKeyword": "산업은행 정보유출 정황",
-    "hitAt": "2026-12-05T06:30:00+09:00",
-    "leadMin": 505
-   },
-   {
-    "keyword": "미국 11월 고용 감소",
-    "hitKeyword": "미국 11월 고용 감소",
-    "hitAt": "2026-12-05T06:30:00+09:00",
-    "leadMin": 445
    }
   ]
  }
