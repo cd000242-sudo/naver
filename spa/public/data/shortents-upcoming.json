@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:51:54.646Z",
+ "builtAt": "2026-12-05T09:01:58.131Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 2,
    "press": 12,
    "firstArticleAt": "2026-12-05T07:36:00.000Z",
    "exclusive": false,
@@ -43,42 +43,9 @@
    ]
   },
   {
-   "keyword": "뉴욕 지하철 폭행 사망",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T07:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
-    },
-    {
-     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
-    },
-    {
-     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T08:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767642?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "폭설 100만 관객 돌파",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 9,
    "recent20": 1,
@@ -113,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-05T07:38:00.000Z",
    "exclusive": false,
@@ -136,6 +103,70 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-05T08:14:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090262"
+    }
+   ]
+  },
+  {
+   "keyword": "파키스탄 무장단체 인질극",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T07:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파키스탄 광산에 무장단체 습격…외국인 등 30명 인질극",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217281?sid=104"
+    },
+    {
+     "title": "파키스탄 금광서 인질극…외국인 등 30명 억류",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773761?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-05T07:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261205165437864"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 42,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김수현, 가오슝 떴다.. 여유 가득한 애티튜드로 건재 알려 ('AAA 2026')",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-05T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410748"
+    },
+    {
+     "title": "연준 'AAA 2026, 기대하세요'[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492246"
+    },
+    {
+     "title": "김선호 'AAA 2026 참석했어요'[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492245"
     }
    ]
   },
@@ -205,38 +236,6 @@
    ]
   },
   {
-   "keyword": "aaa 2026",
-   "sources": [
-    "google"
-   ],
-   "articles90": 43,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T07:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'AAA 2026' 고윤정 \"긴장해서 뚝딱거리던 신인은 이제 없다\"... 여유 만만...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T08:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496119"
-    },
-    {
-     "title": "'AAA 2026' 트와이스 쯔위·제로베이스원 성한빈, 비주얼 끝판왕 MC 조합...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T08:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496118"
-    },
-    {
-     "title": "이다희·혜리·다현·김유정·배종옥·다영·키키, ‘AAA 2026’ 아름다운...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T08:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194719"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 엄호 논란",
    "sources": [
     "signal.bz"
@@ -269,41 +268,41 @@
    ]
   },
   {
-   "keyword": "머니그라피",
+   "keyword": "전국 겨울 호우",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-05T08:08:00.000Z",
+   "firstArticleAt": "2026-12-05T08:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "머니그라피 '무아지경' 취소…김간지 \"어른들의 사정 있는 듯\"",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T08:46:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294407"
+     "title": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442570?sid=102"
     },
     {
-     "title": "민희진 출연 방송 찍어놓고 폐지한 머니그라피 논란",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-05T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139126?sid=103"
+     "title": "충청권 겨울 호우...서산·천안 12월 일 강우량 최대",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442568?sid=102"
     },
     {
-     "title": "'머니그라피' 민희진 출연 콘텐츠, 돌연 공개 취소…\"사업적 관계 고려...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762866"
+     "title": "[뉴스5 날씨] 주말, 때아닌 겨울 호우…시간당 20mm 안팎 강한 비",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307521?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
+  "flagged": 2027,
   "matched": 1011,
   "avgLeadMin": 679,
   "recent": [
