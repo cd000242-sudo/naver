@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T03:40:05.475Z",
+ "builtAt": "2026-12-05T03:50:09.226Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "극좌극우 사익연합 문제",
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-05T02:15:00.000Z",
+   "articles90": 25,
+   "recent20": 1,
+   "press": 24,
+   "firstArticleAt": "2026-12-05T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -30,10 +30,10 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
     },
     {
-     "title": "이재명 대통령 “극좌·극우 선동 만나 사익 연합 시도…민주공화정 지...",
+     "title": "[공존칼럼] ‘사익 연합’ 경계한 대통령의 경고, 민주공화정을 지키는...",
      "press": "news-s.kr",
      "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261205121802bdd2"
+     "link": "https://news-s.kr/view.html?id=L26120512194953ea"
     },
     {
      "title": "李대통령 \"극좌·극우 선동 사익 연합 경계··· 민주 공화정 지켜내야...",
@@ -44,47 +44,15 @@
    ]
   },
   {
-   "keyword": "李대통령 사익 연합",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
-    },
-    {
-     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-05T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
-    },
-    {
-     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
-    }
-   ]
-  },
-  {
    "keyword": "누락 한준호 중수청에",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T02:16:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,98 +77,34 @@
    ]
   },
   {
-   "keyword": "호르무즈서 F-16 추락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미군 F-16, 이란에 격추 가능성\"…트럼프 \"알 수 없다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524101?sid=104"
-    },
-    {
-     "title": "호르무즈서 F-16 추락…미언론 \"이란 격추 가능성\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T03:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888222"
-    },
-    {
-     "title": "美 F-16, 호르무즈서 추락…트럼프 \"아마 맞았을 것\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-05T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143695?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이란",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미군 F-16, 이란에 격추 가능성\"…트럼프 \"알 수 없다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524101?sid=104"
-    },
-    {
-     "title": "호르무즈서 F-16 추락…미언론 \"이란 격추 가능성\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T03:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888222"
-    },
-    {
-     "title": "트럼프 \"이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365249?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "게이츠재단 서울사무소 개소",
+   "keyword": "李대통령 사익 연합",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T03:00:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국산 백신 키운 게이츠재단, 서울에 둥지 … \"K바이오에도 기회될 것\"",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-05T03:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450323.html"
+     "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
     },
     {
-     "title": "한국에 거점 마련한 게이츠재단…국내 기술과 글로벌 보건 잇는다",
-     "press": "futurechosun.com",
-     "publishedAt": "2026-12-05T03:02:00.000Z",
-     "link": "https://futurechosun.com/?p=168812"
+     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-05T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
     },
     {
-     "title": "게이츠재단, 서울사무소 개소…한국 백신·진단기기 국제조달 돕는다",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-05T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493528?sid=105"
+     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
     }
    ]
   },
@@ -209,13 +113,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-05T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442497?sid=104"
+    },
     {
      "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
      "press": "news.jtbc.co.kr",
@@ -227,44 +137,38 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-05T03:26:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
-    },
-    {
-     "title": "분기보고서 제출 시한 못 지킨 엔비디아 … '젠슨황 쇼크' 또 터지나",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550021.html"
     }
    ]
   },
   {
-   "keyword": "보이스 피싱",
+   "keyword": "박준용 UFC 10승 도전",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-05T02:15:00.000Z",
+   "firstArticleAt": "2026-12-05T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 보이스피싱 탐지 기준 생긴다",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-05T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448404?sid=105"
+     "title": "'아이언 터틀' 박준용, 한국인 두 번째 'UFC 10승' 도전",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T02:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000933279"
     },
     {
-     "title": "하루 16만원 받고 보이스피싱 수거책 중국 유학생 구속 송치",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-05T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142389?sid=102"
+     "title": "'정찬성도 못한 기록' 박준용, 김동현 이어 UFC 10승 도전... 사우디서 마...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T02:50:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/108/0003492107"
     },
     {
-     "title": "중국인 유학생이 일당 16만원 받고 보이스피싱 수거책… 경찰, 구속 송치",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-05T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013636?sid=102"
+     "title": "'아이언 터틀' 박준용, 1년 2개월 만의 복귀전…UFC 한국인 두 번째 10승...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:31:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009328432"
     }
    ]
   },
@@ -274,7 +178,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T02:23:00.000Z",
    "exclusive": false,
@@ -299,78 +203,13 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002442482?sid=103"
     }
    ]
-  },
-  {
-   "keyword": "언차일드 히키, 6개월 만에 활동 재개",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘활동 중단’ 언차일드 히키, 6개월 만에 돌아온다 “건강 회복”",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T02:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330218"
-    },
-    {
-     "title": "'언차일드' 히키, 활동 재개…\"컨디션 회복, 연습 복귀\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-05T02:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000132982"
-    },
-    {
-     "title": "‘건강 이상’ 언차일드 히키, 6개월 만에 복귀 “순차적 활동 재개” ...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-05T02:14:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796436765532120007"
-    }
-   ]
-  },
-  {
-   "keyword": "스트레이 키즈 17일 앨범 발매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T02:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스트레이 키즈, 17일 디지털 앨범 ‘스키즈-리플레이Y 2026 파트 2’ 발매",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T02:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545346"
-    },
-    {
-     "title": "스트레이 키즈, 연말엔 신보·새해엔 콘서트… 팬들과 함께 연말연시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420669"
-    },
-    {
-     "title": "스트레이 키즈, ‘스키즈 리플레이 파트2’ 17일 발매…팬들과 함께할 ...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T02:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762838"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2048,
-  "matched": 1005,
-  "avgLeadMin": 668,
+  "flagged": 2046,
+  "matched": 1003,
+  "avgLeadMin": 669,
   "recent": [
    {
     "keyword": "젠슨 황 청문회 무너진 이미지",
