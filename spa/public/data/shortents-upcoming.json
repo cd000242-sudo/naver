@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T23:37:06.759Z",
+ "builtAt": "2026-12-05T23:47:10.562Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "하산 총살형 집행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T22:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美육군, 군기지 총기난사범 사형 집행",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T23:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773468"
-    },
-    {
-     "title": "미군, 총기난사범 총살형…2차 대전 이후 81년만",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420746?sid=104"
-    },
-    {
-     "title": "미군, 2009년 포트후드 총기 난사범 하산 총살형 집행…1961년 이후 처음",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-05T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033835?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T22:12:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T22:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,24 +49,24 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T22:10:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T22:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 오늘 남부지방 중심으로 많은 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442672?sid=103"
+    },
     {
      "title": "[전국 지역별 오늘의 날씨 및 내일날씨]전국 비, 남부지방 중심 돌풍.천...",
      "press": "economytalk.kr",
      "publishedAt": "2026-12-05T23:24:00.000Z",
      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425732"
-    },
-    {
-     "title": "[오늘날씨] 전국 비, 서울 낮 14도…제주 최대 60mm·남부 돌풍과 낙뢰",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T23:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294649"
     },
     {
      "title": "[사찰 날씨] 12월 6일(음 10.28) 전국 흐리고 비, 남부 돌풍·천둥번개…...",
@@ -115,30 +83,94 @@
     "nate",
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T22:10:00.000Z",
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T22:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[TV핫스팟] 안보현·이성민, 첫 만남부터 칼날 대치…‘신의 구슬’ 3.1...",
-     "press": "sportsworldi.com",
+     "title": "안보현·이성민, 전쟁터로 뛰어들었다…‘신의 구슬’ 3.1% 출발 [IS차트...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T23:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545393"
+    },
+    {
+     "title": "'신의 구슬' 견룡군 안보현 vs 별초장 이성민, 강렬한 전개로 눈길",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T23:40:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787475"
+    },
+    {
+     "title": "‘신의 구슬’ 배정남, 살을 좀 찌운 건가? 몰라보겠네",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T23:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130908"
+    }
+   ]
+  },
+  {
+   "keyword": "니달 하산 총살형",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T22:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미군, 총기난사범 니달 하산 총살형…2차 대전 이후 81년 만",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-05T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166859?sid=104"
+    },
+    {
+     "title": "미군, 총기난사범 총살형…2차 대전 이후 81년만",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-05T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762893"
+     "link": "https://n.news.naver.com/mnews/article/018/0006420746?sid=104"
     },
     {
-     "title": "안보현·이성민 드라마 '신의 구슬', 첫 방송 시청률 3.1% 기록",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T23:22:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773463"
+     "title": "미군, 2009년 포트후드 총기 난사범 하산 총살형 집행…1961년 이후 처음",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-05T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033835?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재성, 4분 만에 결승골!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T22:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "34세 베테랑의 존재감이란 이런 것…교체 투입 4분 만에 결승골 시즌 2호...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-05T23:44:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/021/0002837908"
     },
     {
-     "title": "['신의 구슬' 첫방] 안보현, 고려 운명 짊어졌다",
-     "press": "nc.press",
-     "publishedAt": "2026-12-05T23:22:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632719"
+     "title": "이재성, 교체 투입 4분 만에 ‘결승골’+리그 2호골…마인츠도 라이프치...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-05T23:42:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/468/0001285675"
+    },
+    {
+     "title": "교체 투입 ‘4분’ 만에 결승골 터뜨린 이재성, ‘시즌 2호 골’로 마인...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T23:07:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153465"
     }
    ]
   },
@@ -175,43 +207,43 @@
    ]
   },
   {
-   "keyword": "한준호 학력 공방",
+   "keyword": "김남일 김보민 19금 스킨십",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-05T22:14:00.000Z",
+   "firstArticleAt": "2026-12-05T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호발언 외신 보도 주목…與 연세대 동문 의원은 학력 논란 반박",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T23:24:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633854"
+     "title": "김남일, ♥김보민 향한 ‘나쁜 손’ 포착…‘살림남’ 최초 ‘19금 부부...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-05T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308612"
     },
     {
-     "title": "[동그라미 만평] 민주당의 한준호 일병 구하기",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-05T23:00:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457179"
+     "title": "김남일♥김보민, 꽁냥꽁냥 '19금 스킨십'…민망한 아들 \"어휴, 더러워\" ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T23:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130905"
     },
     {
-     "title": "외신까지 번진 한준호 발언…野 \"인생 날조\" 與 \"정치공세\"[오늘아침]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
+     "title": "김남일·김보민, 아침부터 '19금 스킨십'…191㎝ 아들 \"에휴 더러워\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T23:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365676"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
-  "matched": 1034,
-  "avgLeadMin": 701,
+  "flagged": 2038,
+  "matched": 1030,
+  "avgLeadMin": 696,
   "recent": [
    {
     "keyword": "엔비디아 분기보고서 지연",
