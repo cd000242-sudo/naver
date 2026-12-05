@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T17:34:52.720Z",
+ "builtAt": "2026-12-05T17:44:56.444Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이호재",
+   "keyword": "이호재 배우 별세",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 0,
    "press": 12,
    "firstArticleAt": "2026-12-05T16:18:00.000Z",
    "exclusive": false,
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T16:06:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T16:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
+  "flagged": 2041,
   "matched": 1014,
   "avgLeadMin": 683,
   "recent": [
