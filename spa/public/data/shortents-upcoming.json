@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T23:27:03.547Z",
+ "builtAt": "2026-12-05T23:37:06.759Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,10 +18,16 @@
    "articles90": 11,
    "recent20": 5,
    "press": 10,
-   "firstArticleAt": "2026-12-05T22:00:00.000Z",
+   "firstArticleAt": "2026-12-05T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美육군, 군기지 총기난사범 사형 집행",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T23:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773468"
+    },
     {
      "title": "미군, 총기난사범 총살형…2차 대전 이후 81년만",
      "press": "edaily.co.kr",
@@ -33,12 +39,6 @@
      "press": "cjb.co.kr",
      "publishedAt": "2026-12-05T23:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/655/0000033835?sid=104"
-    },
-    {
-     "title": "2차 세계대전 이후 처음…두건 씌우고 총살형",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408382?sid=104"
     }
    ]
   },
@@ -51,10 +51,16 @@
    "articles90": 10,
    "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-05T22:00:00.000Z",
+   "firstArticleAt": "2026-12-05T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘장나라 前남편’ 지승현 인과응보…‘굿파트너2’ 14.6% 자체 최고 [IS...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545389"
+    },
     {
      "title": "장나라, 아이 위한 이혼 전쟁…‘굿파트너2’, 최고 16.4% 돌파",
      "press": "sports.donga.com",
@@ -66,76 +72,39 @@
      "press": "ize.co.kr",
      "publishedAt": "2026-12-05T23:19:00.000Z",
      "link": "https://m.entertain.naver.com/article/465/0000021539"
-    },
-    {
-     "title": "굿파트너2 시청률… 장나라, 이혼 전쟁",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-05T23:10:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060014"
     }
    ]
   },
   {
-   "keyword": "한준호 발언 논란 확산 중",
+   "keyword": "날씨",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "싱가포르 간 이준석 \"한준호 '인종혐오 발언' 현지서 확산\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T23:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787473"
-    },
-    {
-     "title": "한준호발언 외신 보도 주목…與 연세대 동문 의원은 학력 논란 반박",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T23:24:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633854"
-    },
-    {
-     "title": "외신까지 번진 한준호 발언…野 \"인생 날조\" 與 \"정치공세\"[오늘아침]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "지도",
-   "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 10,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T22:06:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-05T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "구글 지도 타임라인, 백업 후 새 기기에서 복원",
-     "press": "vegannews.co.kr",
+     "title": "[전국 지역별 오늘의 날씨 및 내일날씨]전국 비, 남부지방 중심 돌풍.천...",
+     "press": "economytalk.kr",
+     "publishedAt": "2026-12-05T23:24:00.000Z",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425732"
+    },
+    {
+     "title": "[오늘날씨] 전국 비, 서울 낮 14도…제주 최대 60mm·남부 돌풍과 낙뢰",
+     "press": "topstarnews.net",
      "publishedAt": "2026-12-05T23:12:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=417154"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294649"
     },
     {
-     "title": "지도부 갈등에 스피커까지 가세…끝나지 않는 민주당 내홍",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163017?sid=100"
-    },
-    {
-     "title": "김원종이 바꾼 '고객 지도'…DN솔루션즈, 수주잔고 1.6조 쌓았다",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-05T23:00:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053865"
+     "title": "[사찰 날씨] 12월 6일(음 10.28) 전국 흐리고 비, 남부 돌풍·천둥번개…...",
+     "press": "bulkyo21.com",
+     "publishedAt": "2026-12-05T23:12:00.000Z",
+     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65733"
     }
    ]
   },
@@ -146,18 +115,18 @@
     "nate",
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-05T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "['신의 구슬' 첫방] 안보현, 고려 운명 짊어졌다",
-     "press": "nc.press",
-     "publishedAt": "2026-12-05T23:22:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632719"
+     "title": "[TV핫스팟] 안보현·이성민, 첫 만남부터 칼날 대치…‘신의 구슬’ 3.1...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T23:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762893"
     },
     {
      "title": "안보현·이성민 드라마 '신의 구슬', 첫 방송 시청률 3.1% 기록",
@@ -166,10 +135,74 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773463"
     },
     {
-     "title": "안보현·이성민 ‘신의 구슬’, 전작 1.6% 굴욕 씻고 3.1% 출발 [돌파구...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T22:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773802"
+     "title": "['신의 구슬' 첫방] 안보현, 고려 운명 짊어졌다",
+     "press": "nc.press",
+     "publishedAt": "2026-12-05T23:22:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632719"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁·한동훈, 같은 날 영주행…보수 진영 주도권 경쟁 본격화",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-05T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163020?sid=100"
+    },
+    {
+     "title": "한동훈 “한준호, 국회의원도 하면 안 돼…거짓·진실 기준 망가뜨려”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889437?sid=100"
+    },
+    {
+     "title": "한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-05T23:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633852"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 학력 공방",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호발언 외신 보도 주목…與 연세대 동문 의원은 학력 논란 반박",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-05T23:24:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633854"
+    },
+    {
+     "title": "[동그라미 만평] 민주당의 한준호 일병 구하기",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-05T23:00:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457179"
+    },
+    {
+     "title": "외신까지 번진 한준호 발언…野 \"인생 날조\" 與 \"정치공세\"[오늘아침]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
     }
    ]
   }
@@ -177,9 +210,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 2040,
-  "matched": 1030,
+  "matched": 1034,
   "avgLeadMin": 701,
   "recent": [
+   {
+    "keyword": "엔비디아 분기보고서 지연",
+    "hitKeyword": "엔비디아 CEO 리스크",
+    "hitAt": "2026-12-06T08:30:00+09:00",
+    "leadMin": 1341
+   },
+   {
+    "keyword": "FIFA·AFC 협회장 선거 예정",
+    "hitKeyword": "FIFA 축구협회 선거",
+    "hitAt": "2026-12-06T08:30:00+09:00",
+    "leadMin": 1099
+   },
+   {
+    "keyword": "FIFA AFC 회의",
+    "hitKeyword": "FIFA 축구협회 선거",
+    "hitAt": "2026-12-06T08:30:00+09:00",
+    "leadMin": 949
+   },
+   {
+    "keyword": "이적",
+    "hitKeyword": "구자욱 이적 반응",
+    "hitAt": "2026-12-06T08:30:00+09:00",
+    "leadMin": 53
+   },
    {
     "keyword": "대구 K리그1 승격 확정",
     "hitKeyword": "세징야 K리그1 목표",
@@ -215,30 +272,6 @@
     "hitKeyword": "김우빈 기프트 원맨쇼",
     "hitAt": "2026-12-06T07:00:00+09:00",
     "leadMin": 5253
-   },
-   {
-    "keyword": "김우빈 기프트가 기대돼!",
-    "hitKeyword": "김우빈 기프트 원맨쇼",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 5140
-   },
-   {
-    "keyword": "반도체 산업",
-    "hitKeyword": "반도체 전력기기 주목",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 1402
-   },
-   {
-    "keyword": "왈츠 백악관 대변인 지명",
-    "hitKeyword": "백악관 젠슨 황 지침",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 919
-   },
-   {
-    "keyword": "신세계 VIP 기프트 출시",
-    "hitKeyword": "김우빈 기프트 원맨쇼",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 34
    }
   ]
  }
