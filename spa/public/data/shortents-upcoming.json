@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T07:21:22.049Z",
+ "builtAt": "2026-12-05T07:31:25.383Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 2,
+   "recent20": 1,
    "press": 17,
    "firstArticleAt": "2026-12-05T06:06:00.000Z",
    "exclusive": true,
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
+   "articles90": 10,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-05T05:52:00.000Z",
+   "firstArticleAt": "2026-12-05T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "증평 다가구주택서 가스 폭발 추정 화재…1명 전신화상",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328583?sid=102"
+    },
     {
      "title": "증평 주택서 가스 폭발…2명 부상",
      "press": "dt.co.kr",
@@ -65,12 +71,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-05T07:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442550?sid=102"
-    },
-    {
-     "title": "증평 다가구주택서 가스 폭발…2명 부상",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-05T06:56:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517669"
     }
    ]
   },
@@ -80,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-05T05:56:00.000Z",
+   "firstArticleAt": "2026-12-05T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[자막뉴스] '싱가포르인 비하 논란' 한준호 과거 발언…해외 언론도 주...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408318?sid=104"
+    },
     {
      "title": "전세계에 알려진 한준호 발언...\"싱가포르, 세상 가장 더러운 인종들 모...",
      "press": "pennmike.com",
@@ -97,12 +103,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-05T06:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005852400?sid=104"
-    },
-    {
-     "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T06:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205151734828"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-05T06:06:00.000Z",
    "exclusive": false,
@@ -139,34 +139,34 @@
    ]
   },
   {
-   "keyword": "기프트",
+   "keyword": "백수련 100억 빚",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T06:12:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘기프트’ 김우빈X서은수, 장례식장에서 만났다…살얼음판 분위기에 ‘...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-05T07:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815319"
+     "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773748?sid=102"
     },
     {
-     "title": "'100일의 거짓말' 후속 '기프트' 오늘(5일) 첫방...장례식장서 마주한 김...",
-     "press": "nc.press",
-     "publishedAt": "2026-12-05T06:53:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632696"
+     "title": "백수련, 100억 빚 고백 \"동료들에 돈 못 갚아 슬퍼..사기 많이 당했다\" ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-05T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410736"
     },
     {
-     "title": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-05T06:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021534"
+     "title": "90세 백수련, 빚만 100억?…\"사기 당하니 순식간에 불어나\"",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T06:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762860"
     }
    ]
   },
@@ -205,7 +205,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2035,
+  "flagged": 2034,
   "matched": 1008,
   "avgLeadMin": 663,
   "recent": [
