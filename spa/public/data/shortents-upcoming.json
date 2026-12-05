@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T01:19:17.019Z",
+ "builtAt": "2026-12-05T01:29:20.500Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "엔비디아 분기보고서 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-04T23:50:00.000Z",
+   "articles90": 24,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-05T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451122?sid=104"
+     "title": "\"엔비디아 보고서 지연에 오픈AI 실적 난항 겹쳤다\"…뉴욕증시 3대 지수...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T01:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773119"
     },
     {
-     "title": "[마켓펄스] AI 불안 다시 덮친 월가...엔비디아 7.8% 급락에 나스닥 2%대...",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-05T01:06:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131405"
+     "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"중대한 결함 발견\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-05T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547777?sid=104"
     },
     {
-     "title": "엔비디아, 젠슨황 논란에 분기보고서 제출 미뤘다…주가 7.8% 급락 [투자...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732913?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 학력",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 10,
-   "press": 21,
-   "firstArticleAt": "2026-12-05T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'학력 누락' 한준호, 중수청에 고발 당해",
-     "press": "wolyo.co.kr",
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-05T01:16:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321598"
-    },
-    {
-     "title": "‘원광보건대 졸업 이력 누락’ 한준호 행안부 장관 후보자...중수청에...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T01:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657220"
-    },
-    {
-     "title": "'원광보건대 졸업 누락' 한준호, 중수청에 고발돼",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-05T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614679?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/052/0002442465?sid=104"
     }
    ]
   },
@@ -79,75 +47,74 @@
    "sources": [
     "daum"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 3,
-   "press": 18,
+   "press": 19,
    "firstArticleAt": "2026-12-05T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "북미서 코로나19 변이 바이러스 페리조브 확산‥\"전염력 높아\"",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-05T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058178?sid=102"
+    },
+    {
+     "title": "북미서 새 코로나 변이 ‘페리조브’ 확산…전염력 높지만 중증도는 아...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487148?sid=104"
+    },
+    {
      "title": "코로나 19 변이 페리조브…한국 영향?",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-05T01:10:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612050101"
-    },
-    {
-     "title": "북미서 코로나19 변이 '페리조브' 확산…전염력 높아",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217248?sid=104"
-    },
-    {
-     "title": "북미서 코로나19 변이 '페리조브' 확산…\"주의 놓아선 안돼\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981290?sid=104"
     }
    ]
   },
   {
-   "keyword": "전도연, 여우주연상 후보",
+   "keyword": "호르무즈 추락 조종사 구조",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-04T23:50:00.000Z",
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-05T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'가능한 사랑' 크리틱스초이스 작품상·여우주연상 후보",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T01:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/047/0002538435"
+     "title": "호르무즈 근처서 美 F-16 추락.. “이란 미사일에 격추됐을 수도”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013631?sid=104"
     },
     {
-     "title": "전도연 여우주연상 도전…'가능한 사랑' 美 크리틱스 초이스 3개 부문 후...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217249?sid=103"
+     "title": "‘이란이 격추?’ 미군 F-16 전투기 호르무즈해협 인근서 추락",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-05T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163131?sid=104"
     },
     {
-     "title": "아시아 배우 첫 뉴욕비평가협회상 이어…전도연, 크리틱스초이스 후보",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149257"
+     "title": "美 F-16, 호르무즈 해협 인근서 추락…무인수상정이 조종사 구조",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852359?sid=104"
     }
    ]
   },
   {
    "keyword": "김민재 뮌헨 1-0 승리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-04T23:55:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,34 +139,66 @@
    ]
   },
   {
+   "keyword": "전도연, 여우주연상 후보",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T00:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'가능한 사랑' 크리틱스초이스 작품상·여우주연상 후보",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-05T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/047/0002538435"
+    },
+    {
+     "title": "전도연 여우주연상 도전…'가능한 사랑' 美 크리틱스 초이스 3개 부문 후...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217249?sid=103"
+    },
+    {
+     "title": "아시아 배우 첫 뉴욕비평가협회상 이어…전도연, 크리틱스초이스 후보",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149257"
+    }
+   ]
+  },
+  {
    "keyword": "우승",
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T23:54:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-05T00:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[오피셜]LA FC 초대박 '공식발표', 손흥민 진짜 우승하나…'MLS컵 우승' ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T01:27:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004472517"
+    },
+    {
+     "title": "\"발기술로 밀리지 않아, 2050년 월드컵 우승 가능\" 한국 3-0 완파→콜롬...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T01:24:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005649602"
+    },
     {
      "title": "손흥민 새 사령탑은 LAFC 두 번 꺾고 우승한 감독",
      "press": "koreadaily.com",
      "publishedAt": "2026-12-05T01:10:00.000Z",
      "link": "https://www.koreadaily.com/article/20261204170921082"
-    },
-    {
-     "title": "LAFC, 셀틱서 8경기 만에 경질된 낭시 감독 선임…MLS컵 우승 이력 앞세...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T01:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180593"
-    },
-    {
-     "title": "'손흥민 소속팀' LAFC, 새 사령탑으로 MLS컵 우승 경험 있는 낭시 감독 ...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T01:06:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110228691355"
     }
    ]
   },
@@ -208,9 +207,9 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 9,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-05T00:23:00.000Z",
    "exclusive": false,
    "capped": true,
@@ -240,62 +239,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-05T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"삼성전자, '20조 규모' 美 냉각업체 모덱서스 인수 막바지\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-05T01:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547778?sid=101"
+    },
+    {
+     "title": "삼성전자, 美 냉각시스템 업체 ‘모덱서스’ 인수 임박… 블룸버그 보도",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-05T01:24:00.000Z",
+     "link": "https://www.viva100.com/article/20261205500124"
+    },
+    {
      "title": "삼성전자, 모덱서스 인수에 왜 20조원?",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-05T01:02:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294207"
-    },
-    {
-     "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 인수 막바지",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-05T00:48:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890734"
-    },
-    {
-     "title": "블룸버그 \"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-05T00:14:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209495"
     }
    ]
   },
   {
-   "keyword": "개",
+   "keyword": "젠슨 황 청문회 무너진 이미지",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T00:16:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-05T00:46:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209496"
+     "title": "청문회서 무너진 'AI 황제'…젠슨 황, 무한조사 늪으로",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T01:18:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888217"
     },
     {
-     "title": "[속보] 2년 4개월 만 비트코인 5만달러 깨졌다…AI 암호위협 영향",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062852?sid=101"
+     "title": "\"모른다\" \"기억 안 난다\" 260번… 흔들리는 'AI 황제' 젠슨 황",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-05T01:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261205094155650"
     },
     {
-     "title": "[속보] '반토막' 비트코인 5만 달러 깨졌다…2년4개월 만에 처음",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655438?sid=101"
+     "title": "청문회서 무너진 젠슨 황 ‘AI 황제’ 이미지…‘모르쇠’ 일관에 질타",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570303?sid=104"
     }
    ]
   },
@@ -330,13 +329,45 @@
      "link": "https://m.entertain.naver.com/article/108/0003492095"
     }
    ]
+  },
+  {
+   "keyword": "김시우, 히어로 챌린지 공동 5위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김시우, 히어로 월드 챌린지 2R서 4타 줄여 공동 5위로 약진",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T00:49:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/055/0001408262"
+    },
+    {
+     "title": "김시우, 히어로 월드챌리지 2R 공동 5위…우즈는 최하위",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T00:48:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/003/0014365153"
+    },
+    {
+     "title": "김시우, 히어로 월드 챌린지 2라운드 공동 5위",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T00:40:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/003/0014365144"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2021,
-  "matched": 990,
-  "avgLeadMin": 682,
+  "flagged": 2020,
+  "matched": 988,
+  "avgLeadMin": 683,
   "recent": [
    {
     "keyword": "조세호, 연예인 할인 요구 사과",
