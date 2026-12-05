@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T05:40:46.652Z",
+ "builtAt": "2026-12-05T05:50:50.349Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "한준호 고발",
+   "keyword": "한준호 싱가포르 발언 논란",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T04:15:00.000Z",
-   "exclusive": false,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-05T04:25:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'원광보건대 졸업 누락' 한준호, 공무집행방해 혐의 고발 당해",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-05T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166845?sid=100"
+     "title": "홍콩 매체, 한준호 '싱가포르인 비하 논란' 보도",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-05T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122954?sid=100"
     },
     {
-     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933313?sid=102"
+     "title": "한준호 ‘싱가포르인 비하 논란’ 발언...홍콩 SCMP도 보도",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-05T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689721?sid=104"
     },
     {
-     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발돼(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365305?sid=102"
+     "title": "한준호 '싱가포르인 비하' 발언 논란, 홍콩매체에도 소개돼",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-05T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362310?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T04:20:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T04:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,98 +75,34 @@
    ]
   },
   {
-   "keyword": "법원장들 탄핵 반대",
+   "keyword": "한일 드림 플레이어즈 게임",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T04:12:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 후보자 논란 확산...'조희대 탄핵' 공방 가열",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442515?sid=100"
+     "title": "한일전 첫 안타는 역시 이대호[포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T05:38:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002087281"
     },
     {
-     "title": "전국 법원장 46명…\"재판 독립 침해하는 부당한 탄핵 반대\"",
-     "press": "newswhoplus.com",
-     "publishedAt": "2026-12-05T05:00:00.000Z",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76246"
+     "title": "[포토] 한일 레전드 2세의 눈부신 시구",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T05:30:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/108/0003492132"
     },
     {
-     "title": "전국 법원장들 '부당한 탄핵 반대'…여야 공방 격화",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-05T05:00:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931369"
-    }
-   ]
-  },
-  {
-   "keyword": "오픈ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T04:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비트코인 결국 4만 2,000달러 붕괴…오픈AI발 암호 해독 소문, 대체 무슨...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-05T05:14:00.000Z",
-     "link": "http://coinreaders.com/276183"
-    },
-    {
-     "title": "앤트로픽·오픈AI 최신 AI도 국가급 해킹에 취약…보안 수준 3단계 이하",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T04:34:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090236"
-    },
-    {
-     "title": "'오픈AI 암호 해독설' 확산 속 비트코인·양자컴퓨팅주 급락…오픈AI 연...",
-     "press": "platum.kr",
-     "publishedAt": "2026-12-05T04:14:00.000Z",
-     "link": "https://platum.kr/archives/300302"
-    }
-   ]
-  },
-  {
-   "keyword": "백수련 빚 100억",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T04:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "90세 백수련, 100억 빚 고백…\"돈 꿔준 배우들 명단\" 눈물",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T05:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005451135"
-    },
-    {
-     "title": "백수련, 빚 100억 \"나문희·김영옥 돈 못 갚아\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-05T04:52:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96435"
-    },
-    {
-     "title": "“빚 갚아야 저승가지” 90세 배우 백수련, 100억 빚더미 원래는 6억..눈...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T04:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194627"
+     "title": "[사진]윤석민 '한일전은 무조건 승리뿐'",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T05:28:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649674"
     }
    ]
   },
@@ -205,8 +141,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2044,
-  "matched": 1010,
+  "flagged": 2043,
+  "matched": 1009,
   "avgLeadMin": 664,
   "recent": [
    {
