@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T03:09:53.700Z",
+ "builtAt": "2026-12-05T03:19:57.546Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "거제 캠핑장 SUV 사고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-05T01:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "거제 캠핑장서 SUV가 어린이들 치어…1명 사망·2명 부상",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732946?sid=102"
+    },
+    {
+     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨져",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T03:04:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090229"
+    },
+    {
+     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…6세 여아 심정지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328444?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "누락 한준호 중수청에",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-05T01:42:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-05T01:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,34 +76,34 @@
    ]
   },
   {
-   "keyword": "거제 캠핑장 SUV 사고",
+   "keyword": "李대통령 사익 연합",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-05T01:57:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨져",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T03:04:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090229"
+     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-05T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
     },
     {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…6세 여아 심정지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328444?sid=102"
+     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
     },
     {
-     "title": "[속보] 거제 캠핑장에서 SUV 차량이 '쾅'…6세 여아 심정지",
-     "press": "busan.com",
-     "publishedAt": "2026-12-05T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410474?sid=102"
+     "title": "李대통령 “극좌·극우선동 사익 연합 심각”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062860?sid=100"
     }
    ]
   },
@@ -81,13 +113,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 17,
+   "articles90": 13,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T01:40:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-05T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365249?sid=104"
+    },
     {
      "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
      "press": "imnews.imbc.com",
@@ -99,12 +137,6 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-05T02:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369733?sid=104"
-    },
-    {
-     "title": "미·이란 협상 교착…밴스, 카타르·UAE 고위 당국자 만나 소통 조율",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328435?sid=104"
     }
    ]
   },
@@ -114,29 +146,29 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-05T01:40:00.000Z",
+   "firstArticleAt": "2026-12-05T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 F-16, 호르무즈서 추락…트럼프 \"아마 맞았을 것\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143695?sid=104"
+    },
+    {
+     "title": "트럼프 “F-16 추락 원인 아직 파악 안 돼”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307481?sid=104"
+    },
     {
      "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-05T02:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540195?sid=104"
-    },
-    {
-     "title": "미군 F-16 전투기 호르무즈서 추락…이란군 격추 가능성 무게",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369733?sid=104"
-    },
-    {
-     "title": "미 F-16, 호르무즈 인근서 추락…\"미사일에 격추 추정\"",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-05T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142388?sid=104"
     }
    ]
   },
@@ -145,10 +177,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T01:48:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T01:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -178,7 +210,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T01:58:00.000Z",
    "exclusive": true,
@@ -210,10 +242,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T01:48:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,13 +268,45 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001540179?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "기프트 첫 방송",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김우빈, 꼴찌 야구부 감독으로 등판… ‘기프트’ 오늘 첫방",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T02:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420673"
+    },
+    {
+     "title": "박진영 가니 김우빈 왔다…‘기프트’ 오늘(5일) 첫방 앞두고 살벌한 대...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-05T02:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815301"
+    },
+    {
+     "title": "'기프트' 김우빈, 꼴찌 야구부 감독으로 변신…특별한 능력으로 그려낼...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T02:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850087"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2045,
-  "matched": 1004,
-  "avgLeadMin": 679,
+  "flagged": 2044,
+  "matched": 1001,
+  "avgLeadMin": 672,
   "recent": [
    {
     "keyword": "그냥 사람 친구",
