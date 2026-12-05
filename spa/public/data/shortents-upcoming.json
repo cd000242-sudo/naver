@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T17:44:56.444Z",
+ "builtAt": "2026-12-05T17:55:00.265Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T16:18:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T16:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +43,14 @@
    ]
   },
   {
-   "keyword": "맨유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T16:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[PL REVIEW] 맨유 가슴 쓸어내렸다…크리스탈 팰리스, 3골 차 리드에도 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-05T17:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227696"
-    },
-    {
-     "title": "맨유, 이제 이기기만 하면 초고속 상승 가능! '버스막기'로 경기 지연된...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-05T16:59:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115589"
-    },
-    {
-     "title": "성난 맨유 팬들 뚜껑 열렸다! 선수단 버스 가로막고 '즉석 청문회'에 경...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-05T16:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/529/0000079469"
-    }
-   ]
-  },
-  {
    "keyword": "사업",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T16:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T16:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,45 +73,12 @@
      "link": "https://www.tournews21.com/news/articleView.html?idxno=149937"
     }
    ]
-  },
-  {
-   "keyword": "ufc",
-   "sources": [
-    "google",
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T16:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박준용, 김동현 이어 한국인 역대 두 번째 UFC 10승 달성",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T17:05:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/018/0006420726"
-    },
-    {
-     "title": "‘UFC' 아데산야 대 코필로프, 맞대결 중계 티빙",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-05T16:50:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306238"
-    },
-    {
-     "title": "'17세부터 스토킹 피해' UFC 女 파이터 충격 고백…징역 19년→내년 1월...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T16:16:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000642525"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2041,
-  "matched": 1014,
+  "flagged": 2040,
+  "matched": 1013,
   "avgLeadMin": 683,
   "recent": [
    {
