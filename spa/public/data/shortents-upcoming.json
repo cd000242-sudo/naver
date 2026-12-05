@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T21:46:27.568Z",
+ "builtAt": "2026-12-05T21:56:31.187Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -23,22 +23,22 @@
    "capped": false,
    "samples": [
     {
-     "title": "이마트 에브리데이, 통합 자체브랜드 매출 117% 증가…이마트와 시너지...",
-     "press": "digitalchosun.dizzo.com",
+     "title": "이마트와 통합 3년차 에브리데이…PL 매출 117% 늘어",
+     "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448187"
+    },
+    {
+     "title": "이마트·에브리데이 통합 시너지 가시화… PL 매출 117% 급증",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://www.viva100.com/article/20261204500823"
     },
     {
      "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
-    },
-    {
-     "title": "이마트와 통합 3년차 에브리데이…PL 매출 117% 늘어",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448187"
     }
    ]
   },
@@ -61,16 +61,16 @@
      "link": "https://www.viva100.com/article/20261204500820"
     },
     {
-     "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
-    },
-    {
      "title": "신세계백화점, VIP 서비스 결합 ‘기프트카드’ 선봬...11월 '선물' 관심...",
      "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754018559d0a8833aad_23"
+    },
+    {
+     "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 3,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-05T20:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美, 군기지 총기 난사범 니달 하산 총살형 집행",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209645?sid=104"
+    },
     {
      "title": "미군, ‘군 기지 난사’ 총격범 총살형…2차 대전 이후 최초 집행",
      "press": "kmib.co.kr",
@@ -97,20 +103,14 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-05T21:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003706267?sid=104"
-    },
-    {
-     "title": "미군, 총기 난사범에 81년 만의 총살형…생중계는 무산(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T21:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328760?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 1026,
+  "flagged": 2036,
+  "matched": 1025,
   "avgLeadMin": 679,
   "recent": [
    {
