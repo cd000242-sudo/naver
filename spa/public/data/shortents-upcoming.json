@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T15:34:09.733Z",
+ "builtAt": "2026-12-05T15:44:13.152Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "이호재 별세",
+   "keyword": "이호재 배우 별세 85세",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 7,
-   "press": 10,
+   "articles90": 14,
+   "recent20": 6,
+   "press": 12,
    "firstArticleAt": "2026-12-05T14:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…향년 85세",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T15:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330277"
+    },
+    {
+     "title": "배우 이호재 별세…향년 85세, 1963년 '생쥐와 인간' 데뷔",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-05T15:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629753"
+    },
+    {
      "title": "'미스터 선샤인' 배우 이호재 별세…향년 85세",
      "press": "mhnse.com",
      "publishedAt": "2026-12-05T15:33:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000496140"
-    },
-    {
-     "title": "연극계 60년 지켰다…원로배우 故 이호재 별세, 향년 85세",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-05T15:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055369"
-    },
-    {
-     "title": "국립극단, 故 이호재 애도…'안티고네/에필로그' 잔여 회차 잠정 중단",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T15:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787442"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T14:33:00.000Z",
    "exclusive": false,
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-05T15:06:00.000Z",
    "exclusive": false,
@@ -109,13 +109,12 @@
   {
    "keyword": "맨유 경기",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T14:14:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T14:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -142,9 +141,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1021,
-  "avgLeadMin": 680,
+  "flagged": 2036,
+  "matched": 1018,
+  "avgLeadMin": 681,
   "recent": [
    {
     "keyword": "굿파트너 2",
