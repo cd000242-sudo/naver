@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T02:39:43.578Z",
+ "builtAt": "2026-12-05T02:49:47.168Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호 고발",
+   "keyword": "이 대통령 사익연합",
    "sources": [
     "daum"
    ],
-   "articles90": 33,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-05T01:12:00.000Z",
+   "articles90": 36,
+   "recent20": 11,
+   "press": 36,
+   "firstArticleAt": "2026-12-05T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"극좌적 선동·극우 손잡은 사익연합 심각한 문제\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-05T02:48:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732369"
+    },
+    {
+     "title": "이 대통령 \"극좌·극우 선동 '사익 연합' 시도...심각한 문제\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442486?sid=100"
+    },
+    {
+     "title": "李대통령 \"극좌·극우 선동의 '사익 연합' 심각…민주 공화정 지켜내야...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143690?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 학력 누락 고발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 1,
+   "press": 26,
+   "firstArticleAt": "2026-12-05T01:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘원광보건대 학력 누락’ 한준호, 중수청에 고발당해…공무집행방해 ...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013641?sid=102"
+    },
     {
      "title": "[속보] '원광보건대 학력 누락' 한준호, 중수청에 고발",
      "press": "busan.com",
@@ -33,44 +71,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-05T02:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000558685?sid=102"
-    },
-    {
-     "title": "국힘 \"'인생 날조' 한준호는 수사 대상\"‥중수청에 고발",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540184?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 청문회 답변",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-05T01:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 젠슨 황 공개 옹호…\"엔비디아 CEO 자리 지켜야\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T02:33:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090218"
-    },
-    {
-     "title": "젠슨 황, '미국 핵 기밀 접근' 인가 수년간 유지…최근 박탈",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981304?sid=104"
-    },
-    {
-     "title": "젠슨 황, 청문회서 “모른다·기억 안난다” 답변만 260회",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767626?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-05T01:12:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-05T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +107,110 @@
    ]
   },
   {
-   "keyword": "음주운전 646건 적발",
+   "keyword": "30대 여성 자수",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T01:14:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-05T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연말 술자리에 음주 특별단속…경찰 646건 적발",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217253?sid=102"
+     "title": "제천서 결혼 앞둔 동거 남친 흉기 살해…30대 여성 서울 도주 후 자수",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180672?sid=102"
     },
     {
-     "title": "경찰, 연말 음주운전 특별 단속‥금요일 밤 600명 넘게 적발",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540187?sid=102"
+     "title": "결혼 약속한 남자친구 흉기로 살해한 30대 여성…서울서 자수",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T02:28:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090214"
     },
     {
-     "title": "금요일밤 음주운전 646건 적발…다음 달까지 연말연시 단속",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307473?sid=102"
+     "title": "결혼 약속하고 동거하던 남자 친구 살해…30대 여성, 도주 후 자수",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981301?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "언차일드 히키, 6개월 만에 활동 재개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T01:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'언차일드' 히키, 활동 재개…\"컨디션 회복, 연습 복귀\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-05T02:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132982"
+    },
+    {
+     "title": "‘건강 이상’ 언차일드 히키, 6개월 만에 복귀 “순차적 활동 재개” ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-05T02:14:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796436765532120007"
+    },
+    {
+     "title": "언차일드 히키, 6개월 만에 복귀 시동…“컨디션 회복” [공식]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T02:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773715"
+    }
+   ]
+  },
+  {
+   "keyword": "마운자로",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T01:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마운자로 없이 10㎏ 뺀 황혜영, 성형 오해에 분노 “코 수술 했다고 지...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T02:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194617"
+    },
+    {
+     "title": "마운자로 제작사, '스시자로' 열풍에 \"현지 당뇨환자 공급 부담\" 우려",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981298?sid=104"
+    },
+    {
+     "title": "韓日 마운자로 가격 5배 차이…일라이 릴리 “日 당뇨 환자 공급 차질 ...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-05T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493522?sid=105"
     }
    ]
   },
   {
    "keyword": "북미서 코로나 변이 확산",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T01:10:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T01:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T01:14:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T01:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,13 +269,12 @@
   {
    "keyword": "김민재 뮌헨 풀타임 승리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T01:18:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-05T01:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,75 +297,11 @@
      "link": "https://m.sports.naver.com/wfootball/article/003/0014365183"
     }
    ]
-  },
-  {
-   "keyword": "100 일 의 거짓말",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T01:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘꿀알바’→‘100일의 거짓말’까지…기자들이 선정한 하반기 최고의 ...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-05T01:50:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796435237532119006"
-    },
-    {
-     "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538442?sid=103"
-    },
-    {
-     "title": "[단독] '외신기자 유필립' 실존 모델 손녀가 '100일의 거짓말'에 한 말",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538437?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "킨텍스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T01:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
-    },
-    {
-     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
-    },
-    {
-     "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-05T01:14:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368493"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
+  "flagged": 2043,
   "matched": 1002,
   "avgLeadMin": 680,
   "recent": [
