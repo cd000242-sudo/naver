@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:09:23.457Z",
+  "generatedAt": "2026-12-05T08:50:43.490Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -188,70 +188,6 @@
           "views": 204,
           "answers": 6,
           "askedAt": "2026.11.22"
-        }
-      ]
-    },
-    {
-      "id": "6ab18590cd8f9768",
-      "urls": [
-        "https://niscity.com/check-eligibility-criteria-living/",
-        "https://hangain.tistory.com/entry/%EC%83%9D%EA%B3%84%EA%B8%89%EC%97%AC-%EC%8B%A0%EC%B2%AD-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-%EB%B0%A9%EB%B2%95-%EA%B8%B0%EA%B0%84-%EC%84%9C%EB%A5%98-%EC%A7%80%EA%B8%89%EC%9D%BC",
-        "https://ssoyoung1.com/entry/%EC%83%9D%EA%B3%84%EA%B8%89%EC%97%AC-%EA%B8%B0%EC%A4%80-%EC%A4%91%EC%9C%84%EC%86%8C%EB%93%9D-35-%EC%83%81%ED%96%A5-2028%EB%85%84-33%EB%B6%80%ED%84%B0-%EC%97%B0%EB%8F%84%EB%B3%84-%EA%B8%B0%EC%A4%80%EA%B3%BC-2027%EB%85%84-%EC%A7%80%EA%B8%89%EC%95%A1"
-      ],
-      "guide": {
-        "direction": "검색자는 생계급여가 줄었거나 끊겼을 때 소득인정액이 왜, 어떻게 반영됐는지 몰라 막혀 있고 기초연금 등 다른 소득과 중복될 때 얼마나 차감되는지도 헷갈린다. 고수 블로그들은 중위소득 32% 기준과 신청방법은 다뤘지만 소득인정액 변동이 급여 차감으로 이어지는 구조, 조건부수급자 소득기준 초과시 절차는 구체적으로 안 풀었다. 이 글은 소득인정액-급여 차감 관계와 중복수급 차감 구조를 정리해 독자가 자기 상황을 바로 판정하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "2026년 중위소득 32% 생계급여 대상 판정 기준",
-          "소득인정액 증가와 생계급여 차감의 관계 설명",
-          "생계급여수급자의 기초연금 중복수급 시 차감 여부",
-          "조건부수급자 월 소득기준 초과시 절차(확인 필요: 복지로 공식 안내)",
-          "소득 변동 미신고 시 환수·부정수급 위험 안내"
-        ],
-        "mustAvoid": [
-          "소득인정액 계산 방식을 특정 사례처럼 단순화해 일반화",
-          "기초연금 차감 여부를 법 개정 가능성 없이 확정된 것처럼 서술",
-          "2027·2028년 상향 지급액을 현재 확정된 것처럼 서술"
-        ],
-        "checkBefore": [
-          "2026년 중위소득 32% 구체 금액과 가구원수별 기준 - 보건복지부 공식 고시",
-          "조건부수급자 소득기준 초과 시 절차 - 복지로 공식 안내"
-        ],
-        "solves": [
-          "소득인정액이 늘어 생계급여가 줄었는데 이유를 모름 → 소득인정액-급여 차감 관계 설명",
-          "생계급여수급자가 기초연금 받으면 어떻게 되는지 헷갈림 → 중복수급 차감 구조 안내",
-          "조건부수급자 소득기준 초과시 어떻게 되는지 모름 → 기준과 이후 절차 정리"
-        ],
-        "actionTitles": [
-          "생계급여 수급자격 기준 확인하고 2026년 대상 판정하는 법",
-          "2026년 생계급여 신청 바로가기 방법과 지급일 확인법",
-          "생계급여 중위소득 32% 기준 내 대상 여부 계산하는 법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "기초수급자 생계급여",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=495797229&answerNo=5&qb=7IOd6rOE6riJ7JesIOyImOq4ieyekOqyqSDspJHsnITshozrk50g7YyQ7KCV67KV",
-          "views": 241,
-          "answers": 6,
-          "askedAt": "2026.11.03"
-        },
-        {
-          "title": "생계급여 조건부 수급자가 월 90만원 초과 소....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=495830147&answerNo=5&qb=7IOd6rOE6riJ7JesIOyImOq4ieyekOqyqSDspJHsnITshozrk50g7YyQ7KCV67KV",
-          "views": 241,
-          "answers": 6,
-          "askedAt": "2026.11.05"
-        },
-        {
-          "title": "생계급여수급자도 기초연금을 받나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=495870180&answerNo=3&qb=7IOd6rOE6riJ7JesIOyImOq4ieyekOqyqSDspJHsnITshozrk50g7YyQ7KCV67KV",
-          "views": 215,
-          "answers": 7,
-          "askedAt": "2026.11.08"
         }
       ]
     },
@@ -606,58 +542,6 @@
           "views": 4205,
           "answers": 5,
           "askedAt": "2021.08.25"
-        }
-      ]
-    },
-    {
-      "id": "cb416fde13fe0a52",
-      "urls": [
-        "https://mindocean.tistory.com/2388",
-        "https://www.activitycamp.kr/feeds/5860720460389073478/comments/default"
-      ],
-      "guide": {
-        "direction": "해운대 빛축제를 검색하는 사람은 점등시간, 주차, 가는 법처럼 당장 계획에 필요한 정보를 찾는다. '핵심뉴스'형 글은 경남 우주항공 투자 소식과 섞여 있어 축제 실용정보가 명확히 안 보이고, 고수 제목의 11/28·무료 정보도 확정된 공지인지 불분명하다. 점등 시작일·무료 여부·주차·대중교통 접근법을 표로 정리해주면 계획이 한 번에 끝난다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "점등 시작일 및 운영 기간(확인 필요: 해운대구청·부산시 공식 공지, 고수 제목엔 11/28~로 표기)",
-          "무료 입장 여부(확인 필요: 공식 공지)",
-          "주변 주차장 위치 및 요금 정보(확인 필요: 해운대 주차장 공식 안내)",
-          "경남 1조5천억 우주항공 투자 뉴스는 별도 섹션으로 간단 요약"
-        ],
-        "mustAvoid": [
-          "해운대 빛축제를 다른 지역 유사 빛축제 행사와 혼동해서 서술",
-          "경남 우주항공 투자 뉴스와 해운대 빛축제를 하나의 사건처럼 섞어 서술",
-          "확인되지 않은 점등 날짜·무료 여부를 단정적으로 서술"
-        ],
-        "checkBefore": [
-          "해운대구청·부산시 공식 홈페이지나 SNS에서 점등일, 운영기간, 무료 여부 확인",
-          "경남도청 공식 발표에서 1조5천억 우주항공 투자 세부 내용(기업명·지역) 확인"
-        ],
-        "solves": [
-          "해운대 빛축제 언제 점등하는지 모름 → 점등 시작일과 운영 기간 정리(확인 필요 표기)",
-          "주차는 어디서 하면 되는지 모름 → 주차장 위치와 요금 정보 정리"
-        ],
-        "actionTitles": [
-          "해운대 빛축제 점등시간·주차·가는 법 한번에 확인하기"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "0불놀이",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=10104&docId=70369554&answerNo=0&qb=6rK97IOBIO2VteyLrCDtlbTsmrTrjIAg67mb7LaV7KCcIOygkOuTsQ==",
-          "views": 197,
-          "answers": 0,
-          "askedAt": "2007.11.22"
-        },
-        {
-          "title": "0불놀이",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=62296364&answerNo=0&qb=6rK97IOBIO2VteyLrCDtlbTsmrTrjIAg67mb7LaV7KCcIOygkOuTsQ==",
-          "views": 164,
-          "answers": 0,
-          "askedAt": "2007.11.22"
         }
       ]
     },
@@ -1277,136 +1161,6 @@
       ]
     },
     {
-      "id": "6315cd847177c9d0",
-      "urls": [
-        "https://niscity.com/household-food-waste-disposer/",
-        "https://living-master.tistory.com/entry/food-waste-processor-microbe-vs-dry-2026"
-      ],
-      "guide": {
-        "direction": "지식인 답변은 체험단·집들이 선물 추천 같은 홍보성이 대부분이라 실제 자동완성 수요인 보조금·렌탈·버리는법·용량 비교 정보가 비어 있다. 고수 글은 '미생물 분해 vs 건조 분쇄' 방식 비교만 다뤄 분쇄 후 잔여물을 어떻게 배출하는지, 지자체 보조금 신청이 되는지는 못 짚었다. 방식별 비교표와 잔여물 배출 방법, 보조금·렌탈 조건을 함께 주면 구매 전 고민이 이 글로 끝난다.",
-        "searchTargets": [
-          "가정용 음식물 처리기 보조금",
-          "가정용음식물처리기 버리는법",
-          "가정용 음식물처리기 비교",
-          "가정용 음식물처리기 렌탈"
-        ],
-        "mustInclude": [
-          "미생물 분해 방식 vs 건조 분쇄 방식 비교표",
-          "분쇄 후 잔여물 배출 방법(일반쓰레기/음식물쓰레기 구분)",
-          "지자체 음식물처리기 보조금 지원 여부 (확인 필요: 거주 지자체 공고)",
-          "렌탈과 구매 조건 비교 (확인 필요: 제품별 렌탈 안내)"
-        ],
-        "mustAvoid": [
-          "특정 브랜드를 '판매1위'로 근거 없이 단정",
-          "체험단·협찬 후기처럼 1인칭 사용 경험을 지어서 서술"
-        ],
-        "checkBefore": [
-          "거주 지자체 음식물처리기 보조금 공고(지자체 홈페이지)",
-          "제품별 분쇄 후 잔여물 배출 안내(제조사 공지)"
-        ],
-        "solves": [
-          "분쇄 후 잔여물을 어떻게 버려야 하는지 모르겠다 → 방식별 배출법을 정리해 준다",
-          "미생물 방식과 건조 분쇄 방식 중 뭐가 맞는지 모르겠다 → 비교표로 보여준다"
-        ],
-        "actionTitles": [
-          "가정용 음식물처리기 보조금 신청 전 확인할 것들",
-          "음식물처리기 미생물·건조분쇄 비교와 렌탈 조건까지"
-        ]
-      },
-      "at": "2026-12-01T17:46:40.038Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "가정용음식물처리기 집들이선물 주면 좋아할....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50502&docId=256875594&answerNo=13&qb=6rCA7KCV7Jqp7J2M7Iud66y87LKY66as6riw",
-          "views": 7053,
-          "answers": 14,
-          "askedAt": "2026.10.22"
-        },
-        {
-          "title": "가정용음식물처리기 사용해보고 살수 있는곳....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130103&docId=261802122&answerNo=2&qb=6rCA7KCV7Jqp7J2M7Iud66y87LKY66as6riw",
-          "views": 4106,
-          "answers": 2,
-          "askedAt": "2026.10.22"
-        },
-        {
-          "title": "가정용음식물처리기 궁금해요~",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80801&docId=275964429&answerNo=1&qb=6rCA7KCV7Jqp7J2M7Iud66y87LKY66as6riw",
-          "views": 3170,
-          "answers": 1,
-          "askedAt": "2017.05.04"
-        }
-      ]
-    },
-    {
-      "id": "493e6af2c7ace39c",
-      "urls": [
-        "https://coolmool-economy.tistory.com/entry/2026-kbs-sbs-gayo-lineup-broadcast-schedule",
-        "https://annas.co.kr/%ea%b0%80%ec%9a%94%eb%8c%80%ec%a0%84/"
-      ],
-      "guide": {
-        "direction": "검색자는 2026년 라인업이 아직 안 나온 시점에 '방청신청이 언제 열리는지'를 가장 궁금해한다(지식인: 날짜 미정·신청기간 체크 답변 다수). 고수 글은 '비교' 제목을 달았지만 무료 방청신청과 유료 티켓팅을 섞어 쓰고 신청 오픈·마감일 같은 실행 정보가 빠져 있다. 방송사별 신청 기간, 방청신청 vs 티켓팅 구분표, 신청 순서 체크리스트로 바로 행동하게 한다.",
-        "searchTargets": [
-          "kbs 가요대축제 방청신청",
-          "kbs 가요대축제 티켓팅",
-          "2026 kbs 가요대축제",
-          "kbs 가요대축제 2026 라인업"
-        ],
-        "mustInclude": [
-          "SBS 가요대전 방청신청 마감일 (확인 필요: SBS 공식 공지)",
-          "KBS 가요대축제 방청신청 오픈·마감일 (확인 필요: KBS 공식 공지)",
-          "방청신청(무료 추첨)과 유료 티켓팅 구분표",
-          "방송사별 신청 순서·채널·방송시간 비교표",
-          "추첨제 신청 체크리스트(신청기간·접속환경 등)"
-        ],
-        "mustAvoid": [
-          "전년도(2025) 라인업·신청 정보를 2026년 것과 혼동",
-          "무료 방청신청과 유료 티켓팅을 같은 절차처럼 섞어 설명"
-        ],
-        "checkBefore": [
-          "KBS·SBS 공식 홈페이지·공식 SNS에서 방청신청 기간·라인업 발표 여부 확인"
-        ],
-        "solves": [
-          "라인업 발표 전인데 신청 기간이 언제인지 몰라 막힌다 → 신청 오픈·마감일을 표로 정리",
-          "방청신청과 티켓팅이 뭐가 다른지 헷갈린다 → 무료 추첨 신청 vs 유료 티켓팅 구분표 제공",
-          "두 방송사 중 뭘 먼저 신청해야 할지 모르겠다 → 방송사별 신청 순서 비교표"
-        ],
-        "actionTitles": [
-          "2026 KBS 가요대축제 방청신청 날짜·방법 정리",
-          "2026 SBS 가요대전 KBS 가요대축제 신청 비교",
-          "KBS 가요대축제 티켓팅 전 방청신청 순서 확인"
-        ]
-      },
-      "at": "2026-12-01T17:46:40.038Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "2016 kbs 가요대축제 가는방법",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=266432707&answerNo=1&qb=a2Jz6rCA7JqU64yA7LaV7KCc",
-          "views": 3025,
-          "answers": 1,
-          "askedAt": "2016.12.18"
-        },
-        {
-          "title": "kbs가요대축제B1A4순서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30215&docId=241730521&answerNo=1&qb=a2Jz6rCA7JqU64yA7LaV7KCc",
-          "views": 1361,
-          "answers": 1,
-          "askedAt": "2015.12.30"
-        },
-        {
-          "title": "KBS 가요대축제",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30215&docId=241259036&answerNo=1&qb=a2Jz6rCA7JqU64yA7LaV7KCc",
-          "views": 621,
-          "answers": 1,
-          "askedAt": "2015.12.24"
-        }
-      ]
-    },
-    {
       "id": "13d4586103fda2b6",
       "urls": [
         "https://kyunalid.tankyuro.com/entry/%EB%87%8C%EC%A1%B8%EC%A4%91-%EC%A0%84%EC%A1%B0%EC%A6%9D%EC%83%81-%EC%9E%90%EC%84%B8%ED%9E%88-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0",
@@ -1536,69 +1290,6 @@
           "views": 1352,
           "answers": 8,
           "askedAt": "2026.11.10"
-        }
-      ]
-    },
-    {
-      "id": "651a95da0e4bfd02",
-      "urls": [
-        "https://hohoblog.co.kr/semiconductor-citizen-dividend-k-bonus/",
-        "https://kimboarm92.tistory.com/160"
-      ],
-      "guide": {
-        "direction": "지식인 질문들은 'K-보너스'가 삼성전자 주식 보유와 무관하게 받는 돈인지, 신청해야 받는지, 국민성장펀드·AI국민배당금 발언과 같은 건지 헷갈려 한다. 고수 글은 지급대상·신청여부를 제목에 걸었지만 이 제도가 확정 시행인지 제안 단계인지, 173만원 산출 근거를 명확히 안 밝혔다. 지급대상 조건표와 신청 필요 여부, 유사 제도 비교표로 혼동을 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "K-보너스가 정부 확정 정책인지 제안·논의 단계인지 명시(확인 필요: 공식 발표 출처)",
-          "1인당 173만원·반도체 초과세수 88조원 수치의 산출 근거(확인 필요: 기재부 등)",
-          "삼성전자 주식 보유 여부와 지급 대상 자격이 무관한지 여부",
-          "신청 필요 여부 및 신청 방법(또는 신청 불필요라는 점)",
-          "국민성장펀드·AI국민배당금 발언과 K-보너스의 차이 비교표"
-        ],
-        "mustAvoid": [
-          "청와대 발표와 특정 인물(정책실장 등) 발언을 섞어 사실처럼 단정",
-          "국민성장펀드를 K-보너스와 같은 제도로 혼동"
-        ],
-        "checkBefore": [
-          "'K-보너스'가 정부 공식 명칭·발표인지 보도자료 또는 공식 계정 확인",
-          "1인당 173만원/88조원 수치의 출처(기재부·관련 부처 공지) 확인",
-          "신청 절차가 실제로 존재하는지 관련 기관 공지 확인"
-        ],
-        "solves": [
-          "삼성전자 주식 없어도 받는 돈인지 → 지급대상 조건표로 명확히 정리",
-          "신청해야 받는 건지 → 신청 여부·방법을 바로 확인",
-          "국민성장펀드랑 다른 거냐 → 유사 제도 비교표로 혼동 해소"
-        ],
-        "actionTitles": [
-          "K-보너스 지급대상 조회, 삼성전자 주식 있어야 받나",
-          "반도체 국민배당 신청 여부, 안 하면 못 받는지 확인",
-          "K-보너스 173만원, 국민성장펀드와 뭐가 다른지 비교"
-        ]
-      },
-      "at": "2026-12-01T17:46:40.038Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "배당금주는 주식이 뭐 있나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=403338238&answerNo=5&qb=67CY64+E7LK06rWt66+867Cw64u5",
-          "views": 44577,
-          "answers": 6,
-          "askedAt": "2026.07.18"
-        },
-        {
-          "title": "26년 5월 22일 국민성장펀드랑 기업 성과금과 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=493491689&answerNo=16&qb=67CY64+E7LK06rWt66+867Cw64u5",
-          "views": 1139,
-          "answers": 25,
-          "askedAt": "2026.05.22"
-        },
-        {
-          "title": "주식 추천 해주세요. 분기별 배당하는 것으로",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=412961139&answerNo=12&qb=67CY64+E7LK06rWt66+867Cw64u5",
-          "views": 1024,
-          "answers": 13,
-          "askedAt": "2026.07.18"
         }
       ]
     },
@@ -2022,54 +1713,6 @@
           "views": 1394,
           "answers": 3,
           "askedAt": "2025.08.18"
-        }
-      ]
-    },
-    {
-      "id": "c273df299c7132f6",
-      "urls": [
-        "https://info.mhb-blog.com/pertussis-mycoplasma-pneumonia-guide-202611/"
-      ],
-      "guide": {
-        "direction": "검색자는 백일해와 마이코플라즈마 폐렴 증상이 비슷해 구분이 안 되고, Tdap 접종 비용과 PCR 검사비를 실비로 받을 수 있는지 궁금해한다. 기존 글은 두 질환명을 나열만 하고 증상 구분 기준, 접종 비용대, 실비 청구 서류는 비워둔다. 증상 비교표, 접종 비용·주기, 실비 청구 조건·서류를 한 번에 정리해 검사·접종·청구까지 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "백일해 vs 마이코플라즈마 폐렴 증상 비교표(기침 양상·발열·전염성)",
-          "Tdap 예방접종 가격대(확인 필요: 보건소·병원 비용 고시)",
-          "PCR 검사비 실비보험 청구 가능 여부와 필요서류(확인 필요: 보험사 약관)",
-          "성인 접종 대상·주기(확인 필요: 질병관리청 예방접종지침)"
-        ],
-        "mustAvoid": [
-          "폐렴균 마이코플라즈마(Mycoplasma pneumoniae)와 성병균 마이코플라즈마 호미니스를 혼동",
-          "백일해를 일반 감기·독감 증상과 동일시해 자가진단 조장",
-          "특정 병원·백신 브랜드를 광고처럼 서술"
-        ],
-        "checkBefore": [
-          "최신 백일해 유행 시기·지역 통계 - 질병관리청 발표",
-          "Tdap 접종 비용 - 보건소·병원 공식 고시",
-          "PCR 검사비 실비 청구 가능 여부 - 보험사 약관·금융감독원 공지"
-        ],
-        "solves": [
-          "백일해인지 마이코플라즈마 폐렴인지 증상만으로 구분이 안 된다 → 기침·발열·전염 경로 비교표 제공",
-          "Tdap 접종 비용이 병원마다 다른 이유를 모른다 → 가격대와 접종 주기 기준 정리",
-          "PCR 검사비를 실비로 받을 수 있는지 모른다 → 청구 가능 조건과 필요서류 정리"
-        ],
-        "actionTitles": [
-          "백일해 마이코플라즈마 폐렴 증상 차이, 표로 확인하기",
-          "Tdap 예방접종 가격 비교, 접종 전 꼭 확인할 것",
-          "PCR 검사비 실비 청구 방법, 서류까지 한번에 확인"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "성병 검사 했는데",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7011404&docId=445468813&answerNo=1&qb=67Cx7J287ZW0IOuniOydtOy9lO2UjOudvOymiOuniCDtj5DroLQgdGRhcCDsmIjrsKnsoJHsooU=",
-          "views": 7041,
-          "answers": 1,
-          "askedAt": "2023.05.12"
         }
       ]
     },
