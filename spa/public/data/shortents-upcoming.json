@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T09:32:08.903Z",
+ "builtAt": "2026-12-05T09:42:12.222Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "이란군 오인 사격 주장",
+   "keyword": "11번가 개인정보 유출",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 34,
+   "recent20": 11,
+   "press": 34,
+   "firstArticleAt": "2026-12-05T08:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-05T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448412?sid=103"
+    },
+    {
+     "title": "11번가도 개인정보 유출...권태섭 신임 대표 취임 전부터 '보안 시험대'",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-05T09:38:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321612"
+    },
+    {
+     "title": "[속보] 11번가서도 개인정보 유출 사고 발생…7485명 정보 유출",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-05T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469116?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이란군 F-16 미국 격추",
    "sources": [
     "nate"
    ],
    "articles90": 12,
    "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-05T08:09:00.000Z",
+   "firstArticleAt": "2026-12-05T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈서 미 전투기 추락…\"격추\" \"오인사격\" 엇갈려",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408326?sid=104"
+    },
+    {
+     "title": "호르무즈서 美 F-16 추락에…오인 사격·격추 엇갈려",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-05T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689747?sid=104"
+    },
     {
      "title": "호르무즈서 美F-16 추락…이란군 \"미군 오인사격\"·메흐르는 \"격추\"",
      "press": "gokorea.kr",
      "publishedAt": "2026-12-05T09:14:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888238"
-    },
-    {
-     "title": "호르무즈서 美 F-16 전투기 추락…격추·오인사격 주장 엇갈려",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852415?sid=104"
-    },
-    {
-     "title": "美 F-16 추락에 이란 “미군끼리 오인 사격”…격추 원인 놓고 엇갈린 주...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732992?sid=104"
     }
    ]
   },
   {
-   "keyword": "뉴욕 지하철 폭행 사망",
+   "keyword": "뉴욕 지하철 폭행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T08:05:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T08:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美뉴욕 지하철서 10대 3명에 집단 폭행 40대 중국계 남성 사망",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328621?sid=104"
+    },
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단폭행당한 중국계 남성 숨져",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570326?sid=104"
+    },
     {
      "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-05T09:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487170?sid=104"
-    },
-    {
-     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
-    },
-    {
-     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
     }
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "한준호 외신 비하 발언 논란",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-05T08:04:00.000Z",
+   "firstArticleAt": "2026-12-05T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산 도시철도 무인 전동차 방화 시도에도 현장서 놓쳐… 안전관리 과제",
-     "press": "busan.com",
-     "publishedAt": "2026-12-05T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410489?sid=102"
+     "title": "“더러운 인종” 한준호 발언…인종 비하 논란 외신 번졌다",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-05T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369750?sid=115"
     },
     {
-     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
+     "title": "'학력·이력세탁·인종비하' 의혹 한준호, 고발에 '외교 문제' 우려",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327500/?sc=Naver"
     },
     {
-     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "폭설 100만 관객 돌파",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T08:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김윤석X구교환 케미 또다시 통했다...'폭설' 100만 관객 돌파",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-05T08:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410746"
-    },
-    {
-     "title": "극장가 한파 뚫은 ‘폭설’…18일 만에 100만 관객 돌파",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T08:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773762"
-    },
-    {
-     "title": "현실은 폭우, 극장은 '폭설'⋯개봉 18일만 100만 돌파",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-05T08:14:00.000Z",
-     "link": "http://www.joynews24.com/view/2034261"
+     "title": "한준호 ‘싱가포르인 비하’ 외신도 보도…야권 “사퇴하라”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-05T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835527?sid=100"
     }
    ]
   },
@@ -144,7 +145,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-05T08:21:00.000Z",
    "exclusive": true,
@@ -171,60 +172,93 @@
    ]
   },
   {
-   "keyword": "중국 터널 화재",
+   "keyword": "폭설 100만 관객 돌파",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T08:03:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T08:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "26명 참변, 中 고속도로 터널에서 트럭 화재 발생",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261205010002013"
+     "title": "'폭설', 개봉 18일 만에 100만 돌파⋯손익분기점까지 60만",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T09:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657244"
     },
     {
-     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
+     "title": "김윤석X구교환 케미 또다시 통했다...'폭설' 100만 관객 돌파",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-05T08:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410746"
     },
     {
-     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
+     "title": "극장가 한파 뚫은 ‘폭설’…18일 만에 100만 관객 돌파",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T08:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773762"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 도시철도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T08:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 도시철도 무인 전동차 방화 시도에도 현장서 놓쳐… 안전관리 과제",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410489?sid=102"
+    },
+    {
+     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
+    },
+    {
+     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
     }
    ]
   },
   {
    "keyword": "청년",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:06:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"청년들과 함께 만드는 성평등사회\"...성평등부, 청공위 최종 보고회",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122974"
+    },
     {
      "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
      "press": "jemin.com",
      "publishedAt": "2026-12-05T09:30:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850176"
-    },
-    {
-     "title": "\"청년들과 함께 성평등\"...성평등부, 청공위 최종 보고회",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-05T09:30:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122974"
     },
     {
      "title": "원주 백운아트홀서 국립청년극단 '햄릿'…6일까지 공연",
@@ -233,110 +267,56 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=850158"
     }
    ]
-  },
-  {
-   "keyword": "젠슨 황 먼저 접근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 젠슨황 \"내가 먼저 불륜녀에 접근…성관계 3년간 4번\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T09:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044126?sid=102"
-    },
-    {
-     "title": "\"내가 먼저 접근\"...젠슨황, 청문회서 앨리스황과 관계 전말 증언",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442572?sid=104"
-    },
-    {
-     "title": "젠슨 황, 앨리스 황 남편 있는 줄 알면서 먼저 접근…불륜 이후 취업 요...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T09:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
-    }
-   ]
-  },
-  {
-   "keyword": "여야, 한준호 학력 공방 격화",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T08:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 야 \"한준호 학력세탁 고발\"…'연대 출신' 여당의원 \"동문 자랑스...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275122?sid=100"
-    },
-    {
-     "title": "여야, 한준호 '학력 기재' 공방 격화…野 \"고발 준비\" 與 \"악의적 왜곡\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657242"
-    },
-    {
-     "title": "한준호 논란에 여야 공방…“인생 날조” VS “저열한 정치공세” [이런...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732985?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울 호우",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T08:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442570?sid=102"
-    },
-    {
-     "title": "충청권 겨울 호우...서산·천안 12월 일 강우량 최대",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442568?sid=102"
-    },
-    {
-     "title": "\"겨울인데 눈 대신 호우?\"...마치 장마처럼 길게",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T08:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442578?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
-  "matched": 1013,
-  "avgLeadMin": 676,
+  "flagged": 2033,
+  "matched": 1020,
+  "avgLeadMin": 678,
   "recent": [
+   {
+    "keyword": "태연 서울 콘서트 매진",
+    "hitKeyword": "비 콘서트 당일 수액",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 3323
+   },
+   {
+    "keyword": "태연 콘서트 매진",
+    "hitKeyword": "비 콘서트 당일 수액",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 3303
+   },
+   {
+    "keyword": "백수련 빚 100억",
+    "hitKeyword": "백수련 100억 빚 고백",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 229
+   },
+   {
+    "keyword": "90세 백수련 100억 빚",
+    "hitKeyword": "백수련 100억 빚 고백",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 139
+   },
+   {
+    "keyword": "백수련 100억 빚",
+    "hitKeyword": "백수련 100억 빚 고백",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 119
+   },
+   {
+    "keyword": "전국 겨울 호우",
+    "hitKeyword": "전국 겨울 호우",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "F-16, 호르무즈 추락",
+    "hitKeyword": "호르무즈 F-16 추락",
+    "hitAt": "2026-12-05T18:30:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "거제 캠핑장에서 SUV가 어린이 치어 사상",
     "hitKeyword": "거제 캠핑장 어린이 사망",
@@ -354,48 +334,6 @@
     "hitKeyword": "AAA 시상식 입성",
     "hitAt": "2026-12-05T18:00:00+09:00",
     "leadMin": 109
-   },
-   {
-    "keyword": "aaa 2026",
-    "hitKeyword": "AAA 시상식 입성",
-    "hitAt": "2026-12-05T18:00:00+09:00",
-    "leadMin": 38
-   },
-   {
-    "keyword": "빌보드",
-    "hitKeyword": "베스티 빌보드 인터뷰",
-    "hitAt": "2026-12-05T17:30:00+09:00",
-    "leadMin": 5966
-   },
-   {
-    "keyword": "K팝 아티스트, 美 빌보드 톱 1위",
-    "hitKeyword": "베스티 빌보드 인터뷰",
-    "hitAt": "2026-12-05T17:30:00+09:00",
-    "leadMin": 5876
-   },
-   {
-    "keyword": "한국 일본 축구",
-    "hitKeyword": "한국 일본 무승부",
-    "hitAt": "2026-12-05T17:30:00+09:00",
-    "leadMin": 5332
-   },
-   {
-    "keyword": "빌보드 재팬 연간 1위 아리랑",
-    "hitKeyword": "베스티 빌보드 인터뷰",
-    "hitAt": "2026-12-05T17:30:00+09:00",
-    "leadMin": 1925
-   },
-   {
-    "keyword": "빌보드 재팬 연간 1위",
-    "hitKeyword": "베스티 빌보드 인터뷰",
-    "hitAt": "2026-12-05T17:30:00+09:00",
-    "leadMin": 1905
-   },
-   {
-    "keyword": "베스티 연애의 조건",
-    "hitKeyword": "베스티 13년 만에 역주행",
-    "hitAt": "2026-12-05T17:00:00+09:00",
-    "leadMin": 1764
    }
   ]
  }
