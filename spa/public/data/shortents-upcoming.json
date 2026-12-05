@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T21:36:23.992Z",
+ "builtAt": "2026-12-05T21:46:27.568Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,10 +11,41 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "이마트 에브리데이 PL 매출 ↑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 0,
+   "press": 22,
+   "firstArticleAt": "2026-12-05T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이마트 에브리데이, 통합 자체브랜드 매출 117% 증가…이마트와 시너지...",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
+    },
+    {
+     "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
+    },
+    {
+     "title": "이마트와 통합 3년차 에브리데이…PL 매출 117% 늘어",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448187"
+    }
+   ]
+  },
+  {
    "keyword": "신세계 VIP 기프트 출시",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 13,
    "recent20": 0,
@@ -24,10 +55,10 @@
    "capped": false,
    "samples": [
     {
-     "title": "신세계백화점, VIP 서비스 결합 ‘기프트카드’ 선봬...11월 '선물' 관심...",
-     "press": "thebigdata.co.kr",
+     "title": "신세계百, 기프트카드에 VIP 서비스 담았다… 선물도 프리미엄 경쟁",
+     "press": "viva100.com",
      "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754018559d0a8833aad_23"
+     "link": "https://www.viva100.com/article/20261204500820"
     },
     {
      "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
@@ -36,10 +67,10 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
     },
     {
-     "title": "신세계百, 기프트카드에 VIP 서비스 담았다… 선물도 프리미엄 경쟁",
-     "press": "viva100.com",
+     "title": "신세계백화점, VIP 서비스 결합 ‘기프트카드’ 선봬...11월 '선물' 관심...",
+     "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500820"
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754018559d0a8833aad_23"
     }
    ]
   },
@@ -48,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-05T20:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미군, ‘군기지 총기 난사’ 니달 하산 총살형 집행…81년 만에 처음",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T21:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307630?sid=104"
+     "title": "미군, ‘군 기지 난사’ 총격범 총살형…2차 대전 이후 최초 집행",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889427?sid=104"
     },
     {
-     "title": "미군, 81년 만에 총살형 집행…생중계는 트럼프가 접어",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451187?sid=104"
+     "title": "美, 총기 난사범에 총살형 집행...2차 대전 이후 81년 만",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-05T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706267?sid=104"
     },
     {
-     "title": "미군, '군기지 난사' 니달 하산 총살형…2차대전 이후 처음(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-05T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482318?sid=104"
+     "title": "미군, 총기 난사범에 81년 만의 총살형…생중계는 무산(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T21:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328760?sid=104"
     }
    ]
   }
@@ -79,7 +110,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2037,
-  "matched": 1027,
+  "matched": 1026,
   "avgLeadMin": 679,
   "recent": [
    {
