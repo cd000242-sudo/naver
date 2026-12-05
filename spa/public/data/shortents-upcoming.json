@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T12:13:04.270Z",
+ "builtAt": "2026-12-05T12:23:07.750Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,42 +15,74 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 18,
-   "press": 19,
+   "articles90": 30,
+   "recent20": 19,
+   "press": 25,
    "firstArticleAt": "2026-12-05T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1253회 로또 1등 16명…각 16.8억원씩·서울 4곳 최다 당첨 지역",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-05T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395542?sid=101"
+     "title": "로또 1253회 당첨번호 공개⋯1등 16명, 각각 16억8143만원",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T12:18:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657253"
     },
     {
-     "title": "제1253회 로또 1등 16명…당첨금 각 16억8143만원",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-05T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487177?sid=101"
+     "title": "1253회 로또 1등 각 16억씩…자동 9명·수동 6명·반자동 1명(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365510?sid=102"
     },
     {
-     "title": "로또 1등 '16억'씩 16명…자동 선택 9곳, 수동 선택 6곳, 반자동 1곳",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328683?sid=102"
+     "title": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773785?sid=102"
     }
    ]
   },
   {
-   "keyword": "웅진씽크빅 212건 유출",
+   "keyword": "김영진 유시민 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T10:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "친명 김영진, '李 비판' 유시민에 \"이월상품은 수명이 끝나\"",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-05T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033834?sid=100"
+    },
+    {
+     "title": "김영진 “유시민 비판 약효 다했다…그만할 때”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-05T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689758?sid=100"
+    },
+    {
+     "title": "李대통령 '독재자 돼지' 비유한 유시민…김영진 \"이제 그만\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044131?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "웅진씽크빅, 개인정보 212건 유출",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T10:46:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T10:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,55 +107,17 @@
    ]
   },
   {
-   "keyword": "11번가, 7485명 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T10:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11번가, 7485명 개인정보 유출 사고…외부 시스템 침입 정황",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-05T12:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969698?sid=102"
-    },
-    {
-     "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835530?sid=101"
-    },
-    {
-     "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365499?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "황 내가 앨리스",
+   "keyword": "젠슨 황 먼저 접근했다",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
    "firstArticleAt": "2026-12-05T10:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "젠슨 황, 몇 달 전까지 앨리스 황과 연락…\"내가 먼저 다가가\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328681?sid=104"
-    },
     {
      "title": "젠슨황 “앨리스황에 내가 먼저 접근”…관계 전말 증언",
      "press": "news.kbs.co.kr",
@@ -135,6 +129,76 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-05T11:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933384?sid=161"
+    },
+    {
+     "title": "젠슨 황 “앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013663?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "어린이",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T11:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[문화기획]고양시, 어린이 문화체험부터 청년작가 실험예술까지…문화...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-05T12:22:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149934"
+    },
+    {
+     "title": "바운스·씨제이프레시웨이, 식음료 메뉴·어린이 요리 체험 공동 개발",
+     "press": "youngnong.co.kr",
+     "publishedAt": "2026-12-05T12:18:00.000Z",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72400"
+    },
+    {
+     "title": "어린이 농장 체험에 '저탄소' 접목…미래 소비자 인식 높인다",
+     "press": "youngnong.co.kr",
+     "publishedAt": "2026-12-05T12:12:00.000Z",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72403"
+    }
+   ]
+  },
+  {
+   "keyword": "파키스탄 광산 인질극",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T10:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파키스탄 무장세력 광산 공격, 5명 사망·수십명 붙잡고 인질극",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570333?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망...20여명 붙잡고 인질극",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442595?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 남서부 광산 습격…외국인 등 30여명 붙잡고 ‘인질...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307536?sid=104"
     }
    ]
   },
@@ -171,107 +235,42 @@
    ]
   },
   {
-   "keyword": "어린이",
+   "keyword": "대구시의사회 창립 80주년",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 9,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:03:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-05T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "어린이 농장 체험에 '저탄소' 접목…미래 소비자 인식 높인다",
-     "press": "youngnong.co.kr",
-     "publishedAt": "2026-12-05T12:12:00.000Z",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72403"
+     "title": "대구의사회 창립 80주년 기념 기획전시회 개막",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-12-05T12:14:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261205150615AE09657&id=214197"
     },
     {
-     "title": "거제 캠핑장 SUV 사고…어린이 3명 사상",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-05T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981362?sid=102"
+     "title": "김승수 국힘 대구시당위원장, 대구시의사회 창립 80주년 기획전 축하",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T11:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328669?sid=102"
     },
     {
-     "title": "\"자갈밭 바닥 아이들 못 봤다\"‥캠핑장 어린이 3명 덮친 SUV",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540222?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "마이진",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T10:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마이진 \"홍경민은 내 우상…처음으로 테이프 사기도\"(불후의 명곡)",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T10:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762873"
-    },
-    {
-     "title": "마이진, 홍경민 '흔들린 우정' 선곡 \"나의 우상...처음으로 테이프 산 가...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T10:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787415"
-    },
-    {
-     "title": "마이진, '불후의 명곡' 첫 출연서 눈물…우상 홍경민 앞에서 펼친 '흔들...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T10:45:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090282"
-    }
-   ]
-  },
-  {
-   "keyword": "김태균 6-6 홈런",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'김태균·황재균 홈런'…3번째 만남은 무승부",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T11:29:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/055/0001408347"
-    },
-    {
-     "title": "'링거 맞고 홈런!' 김태균, 오랜 만에 짜릿함 느꼈다…\"태극마크 달면 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T11:23:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002087368"
-    },
-    {
-     "title": "'김태균·황재균 홈런' 한국, 일본과 야구 레전드 매치서 6-6 무승부",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T11:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000115"
+     "title": "대구시의사회 창립 80주년 기념 기획전 개막",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T11:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328667?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 1027,
+  "flagged": 2040,
+  "matched": 1026,
   "avgLeadMin": 679,
   "recent": [
    {
