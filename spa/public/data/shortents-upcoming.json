@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T01:59:30.672Z",
+ "builtAt": "2026-12-05T02:09:33.631Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호 학력 누락 고발",
+   "keyword": "젠슨 황 청문회",
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 12,
-   "press": 28,
-   "firstArticleAt": "2026-12-05T00:34:00.000Z",
+   "articles90": 42,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-05T00:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전 국힘 시의원, ‘학력 누락’ 한준호 후보자 중수청에 고발",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835507?sid=100"
+     "title": "엔비디아 이사회, 젠슨 황 조사 '수출통제 위반'으로 확대",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420665?sid=101"
     },
     {
-     "title": "한준호 '학력 누락' 고발장…장관 임명 뒤 지휘할 중수청으로 갔다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-05T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143686?sid=102"
+     "title": "엔비디아 분기보고서 제출 연기… 젠슨 황 조사에 내부통제 결함까지",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T02:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454899"
     },
     {
-     "title": "[속보] 한준호, 청문회 열리기도 전 고발당해…\"허위 학력 자료, 중대 범...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044104?sid=102"
+     "title": "청문회마다 달라진 답변...젠슨 황, 상원서 새로 꺼낸 고백 [자막뉴스]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442475?sid=104"
     }
    ]
   },
   {
-   "keyword": "변이 페리조브 확산",
+   "keyword": "한준호 중수청 고발",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-05T00:30:00.000Z",
+   "articles90": 29,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2026-12-05T00:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'전문대 학력 누락' 한준호 행안장관 후보자 중수청에 고발당해",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328420?sid=102"
+    },
+    {
+     "title": "'원광보건대 학력 누락' 한준호 행안부 장관 후보자, 중수청에 고발당해",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540178?sid=102"
+    },
+    {
+     "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-05T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835507?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "코로나19 페리조브 변이 확산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-12-05T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,111 +107,110 @@
    ]
   },
   {
-   "keyword": "이이무라 쇼타 재계약",
+   "keyword": "전도연, 최초 여우주연상 후보",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T01:02:00.000Z",
-   "exclusive": true,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-05T00:44:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "롯데, 아시아쿼터 투수 이이무라 쇼타와 재계약 체결…총액 20만 달러",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T01:52:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110228960370"
+     "title": "전도연, 亞 최초 뉴욕비평가협회 여우주연상…‘가능한 사랑’ 2관왕",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-05T02:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308571"
     },
     {
-     "title": "롯데 자이언츠, 아시아 쿼터 투수 이이무라 쇼타와 총액 20만달러 재계약",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T01:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294229"
+     "title": "전도연, 韓최초 여우주연상 도전‥'가능한사랑', 크리틱스 3개부문 후보",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540179?sid=101"
     },
     {
-     "title": "롯데, 아시아쿼터 투수 이이무라와 20만 달러 재계약",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T01:47:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/018/0006420656"
+     "title": "韓 배우 최초…전도연, 美 크리틱스초이스 여우주연상 후보 올랐다",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-05T01:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055344"
     }
    ]
   },
   {
-   "keyword": "호르무즈 추락 조종사 구조",
+   "keyword": "호르무즈 F-16 추락 구조",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-05T00:35:00.000Z",
+   "firstArticleAt": "2026-12-05T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-05T01:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058181?sid=104"
+    },
+    {
+     "title": "美 F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-05T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482010?sid=104"
+    },
     {
      "title": "미군 F-16 호르무즈 해협서 추락…이란 피격설에 美 대응 주목",
      "press": "ftoday.co.kr",
      "publishedAt": "2026-12-05T01:44:00.000Z",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371335"
-    },
-    {
-     "title": "미 F-16 호르무즈 해협 인근 추락…이란 격추 가능성",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-05T01:40:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123494"
-    },
-    {
-     "title": "호르무즈 해협 미군 F-16 추락…무인수상정이 조종사 구조",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633691"
     }
    ]
   },
   {
-   "keyword": "워런 버핏 영면",
+   "keyword": "트럼프 북중회담 만날 것",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T00:35:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T01:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘투자의 신’ 버핏, 마지막도 소박했다…가족들끼리 가족장 지내",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767624?sid=104"
+     "title": "달라진 트럼프?…'북중회담' 질문에 대뜸 \"우린 만날 것\" 한 마디",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655460?sid=104"
     },
     {
-     "title": "‘오마하의 현인’ 버핏…가족 배웅 속 영면",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889412?sid=104"
-    },
-    {
-     "title": "워런 버핏, 가족장으로 영면…남은 주식도 전액 기부",
+     "title": "트럼프, 북·중 정상회담 질문에 \"우리는 만날 것\"…누구와?",
      "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981291?sid=104"
+     "publishedAt": "2026-12-05T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981295?sid=104"
+    },
+    {
+     "title": "\"엔비디아, 젠슨 황 없인 안 돼\"...하루 만에 태도 바꾼 트럼프 [자막뉴...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442467?sid=104"
     }
    ]
   },
   {
    "keyword": "김민재 풀타임 뮌헨 12경기 무패",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T00:32:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-05T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,131 +235,66 @@
    ]
   },
   {
-   "keyword": "일본",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T00:56:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "한국인 몰리자 일본 마운자로 공급 비상…대마도 냉장배송까지 중단",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T01:38:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090197"
-    },
-    {
-     "title": "마운자로 사러 일본행…일라이 릴리 \"日당뇨환자 공급부담 우려\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-05T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547775?sid=101"
-    },
-    {
-     "title": "렉서스 ES·NX 동반 질주…일본차, 한국 시장 반등하나",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-05T01:04:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411082059948"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황 청문회 무너진 이미지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"모른다\" \"기억 안 난다\" 260번… 흔들리는 'AI 황제' 젠슨 황",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T01:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205094155650"
-    },
-    {
-     "title": "청문회서 무너진 'AI 황제'…젠슨 황, 무한조사 늪으로",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T01:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888217"
-    },
-    {
-     "title": "청문회서 무너진 젠슨 황 ‘AI 황제’ 이미지…‘모르쇠’ 일관에 질타",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-05T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570303?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "100 일 의 거짓말",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T01:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘꿀알바’→‘100일의 거짓말’까지…기자들이 선정한 하반기 최고의 ...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-05T01:50:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796435237532119006"
-    },
-    {
-     "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538442?sid=103"
-    },
-    {
-     "title": "[단독] '외신기자 유필립' 실존 모델 손녀가 '100일의 거짓말'에 한 말",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538437?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김시우, 히어로 공동 5위",
+   "keyword": "반효진, ISSF 월드컵 은메달",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T00:40:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김시우, 히어로 월드 챌린지 2R서 4타 줄여 공동 5위로 약진",
+     "title": "반효진, 0.7점 차 석패…ISSF 월드컵 파이널 2년 연속 은메달",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-05T01:56:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732366"
+    },
+    {
+     "title": "사격 반효진, ISSF 월드컵 파이널 여자 공기소총 은메달",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T01:16:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000762831"
+    },
+    {
+     "title": "사격 반효진, ISSF 월드컵 파이널 여자 공기소총 2년 연속 은",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T00:49:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/055/0001408262"
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001408267"
+    }
+   ]
+  },
+  {
+   "keyword": "남자친구 살해 후 자수한 30대 여성",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T00:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제천 동거 남자친구 살해 범인…자수",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T02:06:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050108"
     },
     {
-     "title": "김시우, 히어로 월드챌리지 2R 공동 5위…우즈는 최하위",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T00:48:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/003/0014365153"
+     "title": "30대 여성, 제천서 결혼 약속한 남자친구 살해…범행 후 서울로 도주했...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180590"
     },
     {
-     "title": "김시우, 히어로 월드 챌린지 2라운드 공동 5위",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T00:40:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/003/0014365144"
+     "title": "결혼 약속한 남친 흉기 살해…30대 여성 도주했다 자수",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-05T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135223?sid=102"
     }
    ]
   },
@@ -345,16 +311,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
-    },
-    {
      "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
      "press": "techm.kr",
      "publishedAt": "2026-12-05T01:32:00.000Z",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
+    },
+    {
+     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-05T01:32:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
     },
     {
      "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
@@ -367,10 +333,40 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
-  "matched": 990,
-  "avgLeadMin": 682,
+  "flagged": 2033,
+  "matched": 995,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "코드쿤스트 앨범 공개",
+    "hitKeyword": "코드쿤스트 정국 협업",
+    "hitAt": "2026-12-05T11:00:00+09:00",
+    "leadMin": 564
+   },
+   {
+    "keyword": "일본",
+    "hitKeyword": "일본 U17 8강 진출",
+    "hitAt": "2026-12-05T11:00:00+09:00",
+    "leadMin": 101
+   },
+   {
+    "keyword": "100 일 의 거짓말",
+    "hitKeyword": "박진영 100일 거짓말",
+    "hitAt": "2026-12-05T11:00:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "롯데 이이무라 재계약",
+    "hitKeyword": "롯데 이이무라 재계약",
+    "hitAt": "2026-12-05T11:00:00+09:00",
+    "leadMin": 11
+   },
+   {
+    "keyword": "이이무라 쇼타 재계약",
+    "hitKeyword": "롯데 이이무라 재계약",
+    "hitAt": "2026-12-05T11:00:00+09:00",
+    "leadMin": 0
+   },
    {
     "keyword": "전도연, 여우주연상 후보",
     "hitKeyword": "전도연 여우주연상 후보",
@@ -400,36 +396,6 @@
     "hitKeyword": "뮌헨 파더보른 승리",
     "hitAt": "2026-12-05T10:30:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "모덱서스 인수 막바지",
-    "hitKeyword": "삼성 모덱서스 인수 추진",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "조세호, 연예인 할인 요구 사과",
-    "hitKeyword": "박명수 연예인 커닝 폭로",
-    "hitAt": "2026-12-05T10:00:00+09:00",
-    "leadMin": 1555
-   },
-   {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 첫 방송",
-    "hitAt": "2026-12-05T10:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "러블리즈 진, 깜짝 결혼 발표",
-    "hitKeyword": "러블리즈 진 결혼 발표",
-    "hitAt": "2026-12-05T10:00:00+09:00",
-    "leadMin": 11
-   },
-   {
-    "keyword": "정을영",
-    "hitKeyword": "박정수 정을영",
-    "hitAt": "2026-12-05T09:30:00+09:00",
-    "leadMin": 3538
    }
   ]
  }
