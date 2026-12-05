@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T13:43:32.840Z",
+ "builtAt": "2026-12-05T13:53:36.320Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "굿파트너2",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-05T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 김소은, 장나라와 손 잡은 지승현에 \"이 XXX이!\" 흥분",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T13:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087388"
+    },
     {
      "title": "'굿파트너2' 지승현, 전처 장나라 찾아 이혼 소송 부탁...\"이번엔 피해자...",
      "press": "xportsnews.com",
@@ -34,12 +40,6 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-05T13:26:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001153444"
-    },
-    {
-     "title": "'굿파트너2' 김소은 \"장나라, 결혼 생활 걸림돌...불륜녀 된 기분이었다...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T13:10:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787426"
     }
    ]
   },
@@ -49,12 +49,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-05T12:23:00.000Z",
+   "firstArticleAt": "2026-12-05T12:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[SPO 현장] '대구의 왕' 동상 후보, 1년 전과 다른 승격 눈물…강등에도...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T13:51:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000642514"
+    },
     {
      "title": "대구FC, 서울 이랜드 2-0 꺾고 1년 만에 K리그1 복귀",
      "press": "jbnews.com",
@@ -66,52 +72,14 @@
      "press": "kyongbuk.co.kr",
      "publishedAt": "2026-12-05T13:08:00.000Z",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093177"
-    },
-    {
-     "title": "대구FC, 서울 이랜드 꺾고 1부 리그 승격",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T12:39:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/056/0012307580"
-    }
-   ]
-  },
-  {
-   "keyword": "친명 김영진, 유시민 비판 끝났다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T12:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'친명' 김영진, 유시민 향해 \"이제 절제하고 그만하실 때\" 일침",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-05T12:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969700?sid=100"
-    },
-    {
-     "title": "與김영진 \"유시민, 이제 절제하고 그만할 때…수명 끝난 이월상품\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-05T12:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410494?sid=100"
-    },
-    {
-     "title": "친명 김영진, '李 비판' 유시민에 \"이월상품은 수명이 끝나\"",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-05T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033834?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2035,
-  "matched": 1023,
+  "flagged": 2033,
+  "matched": 1021,
   "avgLeadMin": 691,
   "recent": [
    {
