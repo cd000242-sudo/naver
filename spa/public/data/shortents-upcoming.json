@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T20:25:59.667Z",
+ "builtAt": "2026-12-05T20:36:02.995Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,12 +9,45 @@
   "minPress": 2
  },
  "measured": 25,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "이호재 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T19:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "문희경, 故 이호재 비보에 황망..\"아직 드라마 여운도 안 가셨는데\"[스타...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T20:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492787"
+    },
+    {
+     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T19:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408369?sid=103"
+    },
+    {
+     "title": "'미스터 션샤인' 이호재, 85세 일기로 별세…나흘전까지도 무대 올랐다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T19:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180710"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1012,
-  "avgLeadMin": 683,
+  "flagged": 2037,
+  "matched": 1010,
+  "avgLeadMin": 681,
   "recent": [
    {
     "keyword": "굿파트너 2",
