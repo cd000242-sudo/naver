@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T00:28:54.482Z",
+ "builtAt": "2026-12-05T00:38:59.669Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 21,
  "candidates": [
-  {
-   "keyword": "미 F-16 추락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 33,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T23:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 언론 “F-16, 이란에 격추 가능성”…트럼프 “격추 여부 몰라”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732903?sid=104"
-    },
-    {
-     "title": "미 F-16, 호르무즈 해협 인근 추락…조종사 무인수상정으로 구조",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981285?sid=104"
-    },
-    {
-     "title": "미 F-16, 호르무즈 인근서 추락...무인수상정이 조종사 구조",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442458?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "F-16 조종사 구조",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 32,
-   "recent20": 12,
-   "press": 27,
-   "firstArticleAt": "2026-12-04T23:07:00.000Z",
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-04T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈 해협서 미군 F-16 추락…무인수상정 '코르세어'가 조종사 구조",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T00:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090199"
+    },
     {
      "title": "美 언론 “F-16, 이란에 격추 가능성”…트럼프 “격추 여부 몰라”",
      "press": "biz.heraldcorp.com",
@@ -65,24 +40,18 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-05T00:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001981285?sid=104"
-    },
-    {
-     "title": "미 F-16, 호르무즈 인근서 추락...무인수상정이 조종사 구조",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442458?sid=104"
     }
    ]
   },
   {
-   "keyword": "전도연, 여우주연상 후보",
+   "keyword": "전도연 여우주연상 후보",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T23:00:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-04T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,50 +76,23 @@
    ]
   },
   {
-   "keyword": "삼성전자 모덱서스 인수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-04T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재용의 통 큰 베팅…삼성전자, 초대형 승부수 띄운다",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114175?sid=101"
-    },
-    {
-     "title": "블룸버그 \"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-05T00:14:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209495"
-    },
-    {
-     "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 인수 막바지 협상",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852344?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "우승",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T23:00:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-04T23:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"갈 땐 가더라도 할 건 하고 가야\"…임창용, 구자욱 우승 퍼레이드 불참...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T00:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014365142"
+    },
     {
      "title": "LAFC, 새 사령탑에 낭시 감독 선임, MLS컵 우승 이끈 프랑스 출신 지도자",
      "press": "dailysportshankook.co.kr",
@@ -162,12 +104,6 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-05T00:01:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/117/0004130752"
-    },
-    {
-     "title": "'손흥민 스승 바뀌었다' … LA, 'MLS컵 우승 경험' 낭시 감독 선임",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-04T23:54:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550008.html"
     }
    ]
   },
@@ -176,24 +112,24 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T23:44:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T00:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
-    {
-     "title": "\"한국인 마운자로 원정구매로 일본 당뇨환자 공급부담 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442457?sid=104"
-    },
     {
      "title": "한국인들 ‘스시자로’ 일본 원정 싹쓸이에 제조사 “공급난 우려”",
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-05T00:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000135222?sid=104"
+    },
+    {
+     "title": "\"한국인 마운자로 원정구매로 일본 당뇨환자 공급부담 우려\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442457?sid=104"
     },
     {
      "title": "할아버지 소송 맡은 현직 판사…일본제철 2심도 '1억 배상'",
@@ -204,34 +140,34 @@
    ]
   },
   {
-   "keyword": "LAFC 감독 낭시 선임",
+   "keyword": "신의 구슬",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-04T23:14:00.000Z",
+   "firstArticleAt": "2026-12-04T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LAFC, 새 사령탑에 낭시 감독 선임, MLS컵 우승 이끈 프랑스 출신 지도자",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-05T00:12:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436333"
+     "title": "'신의 구슬' D-day, 안보현VS이성민 첫 만남부터 신경전",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-05T00:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021526"
     },
     {
-     "title": "[MLS] 손흥민 뛰는 LAFC, '올해의 감독상' 출신 낭시 新 사령탑 선임",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T00:03:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000029"
+     "title": "'신의 구슬' 안보현·이성민, 첫 만남부터 충돌… 수현과 비밀 로맨스도...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-04T23:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454875"
     },
     {
-     "title": "2023 MLS컵·2024 리그스컵 결승서 LAFC 꺾었던 명장, 이제는 한배 탔다…...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T00:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003545332"
+     "title": "'신의 구슬' 오늘 첫 방송, 안보현 운명 바뀐다",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-04T23:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294153"
     }
    ]
   },
@@ -240,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T23:08:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-04T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -266,14 +202,82 @@
      "link": "https://www.ajunews.com/view/20261205081826606"
     }
    ]
+  },
+  {
+   "keyword": "법원장들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-04T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵 추진에 전국 법원장도 반대…\"재판 이유로 사법 독립 위협...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-05T00:12:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330045"
+    },
+    {
+     "title": "전국 법원장들 공동 입장 발표 합의…\"외부 압력 없는 공정 재판\"",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-05T00:12:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403899"
+    },
+    {
+     "title": "전국 법원장들 \"부당한 탄핵 단호히 반대\"... 사법부 수뇌부도 한 목소...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-04T23:50:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61620"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2021,
-  "matched": 992,
-  "avgLeadMin": 700,
+  "matched": 996,
+  "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "정을영",
+    "hitKeyword": "박정수 정을영",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 3538
+   },
+   {
+    "keyword": "엔비디아 분기보고서 지연",
+    "hitKeyword": "엔비디아 보고서 지연",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "엔비디아 나스닥 하락 2.4%",
+    "hitKeyword": "엔비디아 보고서 지연",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 61
+   },
+   {
+    "keyword": "삼성전자 모덱서스 인수",
+    "hitKeyword": "삼성 모덱서스 인수 추진",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "미 F-16 추락",
+    "hitKeyword": "이란 인근 F-16 추락",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "LAFC 감독 낭시 선임",
+    "hitKeyword": "LAFC 낭시 감독 선임",
+    "hitAt": "2026-12-05T09:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "신발",
     "hitKeyword": "이강인 소신 발언",
@@ -297,42 +301,6 @@
     "hitKeyword": "오픈AI 매출 성장 둔화",
     "hitAt": "2026-12-05T09:00:00+09:00",
     "leadMin": 11
-   },
-   {
-    "keyword": "김민재 결장 뮌헨 8강행",
-    "hitKeyword": "김민재 풀타임 승리",
-    "hitAt": "2026-12-05T08:30:00+09:00",
-    "leadMin": 4288
-   },
-   {
-    "keyword": "이선민 금연 기부",
-    "hitKeyword": "구성환 이선민 금연 공약",
-    "hitAt": "2026-12-05T08:30:00+09:00",
-    "leadMin": 62
-   },
-   {
-    "keyword": "하정우 차정원 결혼식",
-    "hitKeyword": "하정우 결혼식 라인업",
-    "hitAt": "2026-12-05T08:30:00+09:00",
-    "leadMin": 32
-   },
-   {
-    "keyword": "항소",
-    "hitKeyword": "남경주 1심 항소",
-    "hitAt": "2026-12-05T08:00:00+09:00",
-    "leadMin": 2301
-   },
-   {
-    "keyword": "이현중 위닝 3점!",
-    "hitKeyword": "이현중 3점슛",
-    "hitAt": "2026-12-05T08:00:00+09:00",
-    "leadMin": 32
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 전개",
-    "hitAt": "2026-12-05T08:00:00+09:00",
-    "leadMin": 22
    }
   ]
  }
