@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T23:47:10.562Z",
+ "builtAt": "2026-12-05T23:57:14.440Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,13 +11,47 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T22:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위기의 JTBC 꺼낸 사극 카드‥‘신의 구슬’ 첫방 3.1%, 전작 굴욕 씻고...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T23:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194860"
+    },
+    {
+     "title": "안보현·수현, 첫 회부터 밀애 틀통…'신의 구슬' 3.1% 출발",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T23:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130913"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-05T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021541"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-05T22:36:00.000Z",
    "exclusive": false,
@@ -49,10 +83,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T22:23:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-05T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,48 +111,14 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T22:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현·이성민, 전쟁터로 뛰어들었다…‘신의 구슬’ 3.1% 출발 [IS차트...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T23:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545393"
-    },
-    {
-     "title": "'신의 구슬' 견룡군 안보현 vs 별초장 이성민, 강렬한 전개로 눈길",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T23:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787475"
-    },
-    {
-     "title": "‘신의 구슬’ 배정남, 살을 좀 찌운 건가? 몰라보겠네",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T23:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130908"
-    }
-   ]
-  },
-  {
    "keyword": "니달 하산 총살형",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T22:22:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T22:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,38 +175,6 @@
    ]
   },
   {
-   "keyword": "한동훈 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T22:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁·한동훈, 같은 날 영주행…보수 진영 주도권 경쟁 본격화",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163020?sid=100"
-    },
-    {
-     "title": "한동훈 “한준호, 국회의원도 하면 안 돼…거짓·진실 기준 망가뜨려”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889437?sid=100"
-    },
-    {
-     "title": "한동훈 비판과 반박 이어져…수사기록 공개·복당 논란의 쟁점은",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T23:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633852"
-    }
-   ]
-  },
-  {
    "keyword": "김남일 김보민 19금 스킨십",
    "sources": [
     "nate"
@@ -241,9 +209,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 1030,
-  "avgLeadMin": 696,
+  "flagged": 2034,
+  "matched": 1027,
+  "avgLeadMin": 691,
   "recent": [
    {
     "keyword": "엔비디아 분기보고서 지연",
