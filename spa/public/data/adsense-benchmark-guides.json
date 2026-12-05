@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:50:54.424Z",
+  "generatedAt": "2026-12-05T23:07:03.112Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -118,76 +118,6 @@
           "views": 125,
           "answers": 4,
           "askedAt": "2026.02.23"
-        }
-      ]
-    },
-    {
-      "id": "ed9df68bed03ddc8",
-      "urls": [
-        "https://money-magazine.co.kr/%ec%9e%90%eb%8f%99%ec%b0%a8%eb%b3%b4%ed%97%98-%ec%a1%b0%ed%9a%8c/",
-        "https://flameleaf.tistory.com/entry/%EC%82%BC%EC%84%B1-%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98-%EC%97%B0%EB%A0%B9%EB%B3%84-%EA%B0%80%EC%9E%85-%EC%A1%B0%EA%B1%B4-%ED%95%A0%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%B3%B4%ED%97%98%EB%A3%8C-%EB%B9%84%EA%B5%90",
-        "https://flameleaf.tistory.com/entry/%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC-%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98-%EA%B3%A0%EA%B0%9D%EC%84%BC%ED%84%B0-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EC%97%B0%EB%9D%BD%EC%B2%98-%EB%B3%B4%ED%97%98%EB%A3%8C-%ED%95%A0%EC%9D%B8-%EA%B0%80%EC%9D%B4%EB%93%9C",
-        "https://insurancekr.com/%eb%84%a4%ec%9d%b4%eb%b2%84%ed%8e%98%ec%9d%b4-%ec%9e%90%eb%8f%99%ec%b0%a8%eb%b3%b4%ed%97%98-%ec%a1%b0%ed%9a%8c/"
-      ],
-      "guide": {
-        "direction": "검색자는 내 보험사·만기를 몰라 조회부터 막히고, 조회 후 갱신 보험료 비교·해지·할부 가능 여부까지 한 번에 알고 싶어한다. 고수 글들은 가입조건·할인·고객센터 번호만 다루고 조회에서 비교·해지까지 이어주지 않는다. 조회처→만기 확인→갱신 비교→해지 시 주의점을 순서대로 정리하면 끝난다.",
-        "searchTargets": [
-          "삼성자동차보험 조회",
-          "삼성 자동차보험 해지",
-          "삼성 자동차보험 다이렉트",
-          "삼성자동차보험 고객센터"
-        ],
-        "mustInclude": [
-          "내 보험사·만기 조회처(확인 필요: 보험개발원 카히스토리 또는 정부24)",
-          "삼성 다이렉트 갱신 견적 비교 절차",
-          "보험 중도 해지 시 1년 미만이면 경력 인정 안 됨(지식인 사례)",
-          "분할납부 카드사별 무이자 할부 가능 여부(확인 필요: 삼성화재 적용 여부)",
-          "원데이보험 중복 가입 가능 여부와 주의점"
-        ],
-        "mustAvoid": [
-          "특정 보험사가 무조건 유리하다는 식의 비교 우위 단정",
-          "해지 시 환급금액을 확정 숫자로 제시(보험사·시점마다 다름)",
-          "사고접수(긴급출동) 서비스와 일반 가입·조회를 혼동해 서술"
-        ],
-        "checkBefore": [
-          "삼성화재 다이렉트 공식 사이트에서 현재 원데이보험 가입조건·금액 확인",
-          "보험개발원(카히스토리) 또는 손해보험협회에서 본인 보험사 조회 경로 확인",
-          "해지 시 경력 인정 기준은 삼성화재 고객센터로 재확인"
-        ],
-        "solves": [
-          "\"원데이 자동차보험 2개 가입해도 되나요\" → 원데이보험 중복가입 가능 여부와 주의점 정리",
-          "\"자동차 보험 중도 변경\" → 1년 미만 해지 시 경력 미인정 조건 정리",
-          "내 보험사·만기를 모를 때 → 조회처와 갱신 비교까지 가는 순서 안내"
-        ],
-        "actionTitles": [
-          "삼성자동차보험 조회, 만기 확인하고 갱신 보험료 비교하는 법",
-          "삼성 자동차보험 다이렉트 가입, 고객센터 전화번호와 해지 방법"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "삼성화재 다이렉트 상해보험 들어가. 있는데 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=495827253&answerNo=3&qb=7IK87ISx7J6Q64+Z7LCo67O07ZeY",
-          "views": 223,
-          "answers": 6,
-          "askedAt": "2026.11.04"
-        },
-        {
-          "title": "DB 자동차 보험",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030202&docId=495809043&answerNo=1&qb=7IK87ISx7J6Q64+Z7LCo67O07ZeY",
-          "views": 213,
-          "answers": 4,
-          "askedAt": "2026.11.03"
-        },
-        {
-          "title": "자동차 보험 중도 변경",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030202&docId=496057591&answerNo=3&qb=7IK87ISx7J6Q64+Z7LCo67O07ZeY",
-          "views": 204,
-          "answers": 6,
-          "askedAt": "2026.11.22"
         }
       ]
     },
@@ -747,69 +677,6 @@
       ]
     },
     {
-      "id": "3139ec54ea884e4b",
-      "urls": [
-        "https://memogipost.tistory.com/entry/261205-%ED%83%80%EC%9E%84%EC%BA%A1%EC%8A%90-%EC%8A%88%ED%8D%BC%EC%BD%98%EC%84%9C%ED%8A%B8-in-%EC%9D%BC%EC%82%B0",
-        "https://www.primusy.com/feeds/8618264600237949484/comments/default"
-      ],
-      "guide": {
-        "direction": "지식인 질문은 라인업보다 입장 시간, 지각 시 입장 가능 여부, 예매처를 더 궁금해하지만 고수 제목은 라인업 나열에 그친다. 또 2023년 인천·대구 등 다른 회차와 혼동하는 질문도 많다. 이 글은 12월5일 일산 공연의 예매 순서·입장 시간·지역별 구분표로 헷갈림을 정리한다.",
-        "searchTargets": [
-          "타임캡슐 슈퍼콘서트 일산 예매",
-          "2026 타임캡슐 슈퍼콘서트",
-          "타임캡슐 슈퍼콘서트 티켓"
-        ],
-        "mustInclude": [
-          "공연일 12월5일, 장소 일산 킨텍스 제2전시장 9홀",
-          "초대가수 전체 라인업 명단(리치·에스더·거북이·영턱스클럽 등)",
-          "예매처 및 예매 순서 (확인 필요: 공식 예매 페이지)"
-        ],
-        "mustAvoid": [
-          "2023년 인천·대구·부산 등 다른 연도·지역 공연과 라인업·일정을 혼동해서 쓰기",
-          "특정 가수의 완전체 참석 여부를 공식 확인 없이 기정사실로 쓰기"
-        ],
-        "checkBefore": [
-          "공연 시작·종료 시간 및 지각 입장 허용 여부(주최 측 공식 공지/예매처 안내)",
-          "라인업 변동 여부(공식 인스타그램/예매 페이지 최신 공지)"
-        ],
-        "solves": [
-          "몇 시부터 입장 가능하고 늦게 가도 되는지 모름 → 공식 공지 기준 입장·공연 시간 안내",
-          "일산 공연이 대구·부산·인천 공연과 뭐가 다른지 헷갈림 → 지역별 회차 비교표로 구분",
-          "예매는 어디서 어떻게 하는지 모름 → 예매처·예매 순서 정리"
-        ],
-        "actionTitles": [
-          "타임캡슐 슈퍼콘서트 일산 예매 방법과 입장 시간 확인",
-          "타임캡슐 슈퍼콘서트 일산 vs 대구·부산 공연 비교 확인"
-        ]
-      },
-      "at": "2026-12-01T06:34:07.501Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "남산골 한옥마을 타임캡슐에 잇는것",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=613&docId=61893782&answerNo=1&qb=7YOA7J6E7Lqh7IqQ7IqI7Y287L2Y7ISc7Yq4",
-          "views": 10894,
-          "answers": 1,
-          "askedAt": "2005.04.06"
-        },
-        {
-          "title": "현대카드 체크카드로 슈퍼콘서트",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=51001&docId=443241419&answerNo=1&qb=7YOA7J6E7Lqh7IqQ7IqI7Y287L2Y7ISc7Yq4",
-          "views": 2696,
-          "answers": 1,
-          "askedAt": "2023.04.07"
-        },
-        {
-          "title": "2023 타임캡슐 슈퍼콘서트 인천 의상페스티벌....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=10904&docId=449393454&answerNo=1&qb=7YOA7J6E7Lqh7IqQ7IqI7Y287L2Y7ISc7Yq4",
-          "views": 124,
-          "answers": 1,
-          "askedAt": "2023.07.04"
-        }
-      ]
-    },
-    {
       "id": "478ff531211b7ce8",
       "urls": [
         "https://blanc888.tistory.com/227",
@@ -931,67 +798,6 @@
           "views": 35195,
           "answers": 3,
           "askedAt": "2008.04.21"
-        }
-      ]
-    },
-    {
-      "id": "7688b5a483101062",
-      "urls": [
-        "https://fds2104.tistory.com/166",
-        "https://assetnote.co.kr/krx-gold-spot-broker-fees-account-guide/"
-      ],
-      "guide": {
-        "direction": "검색자는 안심차단을 신청하면 대출과 비대면 계좌개설이 동시에, 영구적으로 막히는지 몰라 신청을 미룬다. 기존 글들은 안심차단과 전혀 다른 소재(KRX 금현물 비대면개설)를 한 글에 섞어 정작 신청 범위·해제 즉시반영 여부를 명확히 안 풀었다. 은행별 적용범위·해제 시점·대면개설 가능 여부를 표로 정리해 신청 전 궁금증을 한 번에 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "안심차단은 신청한 은행에서만 적용·해제됨(A은행 신청 시 A은행에서만 적용)",
-          "해지 신청 시 즉시 반영되나 IRP 등 일부 계좌는 예외 가능 (확인 필요: 은행별 안내)",
-          "전금법 위반 등으로 비대면이 막혀도 영업점 대면 개설은 별도로 가능",
-          "안심차단이 대출·계좌개설 중 어디까지 막는지 신청 항목별 범위 확인표 (확인 필요: 각 은행 신청 화면)"
-        ],
-        "mustAvoid": [
-          "안심차단과 KRX 금현물 비대면 계좌개설처럼 전혀 다른 소재를 한 글에서 혼동시키는 것",
-          "보이스피싱·명의도용 수법을 구체적으로 설명해 악용 소지를 만드는 것",
-          "은행마다 다른 정책을 하나의 사례로 일반화해 단정하는 것"
-        ],
-        "checkBefore": [
-          "본인이 이용하는 은행 앱/고객센터의 안심차단(명의도용방지서비스) 신청·해제 범위 공식 안내",
-          "각 은행의 비대면 계좌개설 제한 예외 계좌(IRP 등) 공식 공지"
-        ],
-        "solves": [
-          "대출과 계좌개설 둘 다 막히는지 헷갈림 → 안심차단 신청 범위가 은행별로 어떻게 나뉘는지 표로 정리",
-          "해지 당일 바로 개설되는지 모름 → 즉시반영 여부와 예외계좌(IRP 등) 구분해서 안내",
-          "전금법 위반자도 계좌개설이 영구히 안 되는 줄 앎 → 대면 개설 가능 여부와 절차 제공"
-        ],
-        "actionTitles": [
-          "비대면 계좌개설 안심차단 신청 전 대출 범위 확인법",
-          "비대면 계좌개설 안심차단 해제 당일 개설 가능한지 확인"
-        ]
-      },
-      "at": "2026-12-01T06:34:07.501Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "KB증권 비과세종합저축 계좌 비대면 개설하고....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=491382020&answerNo=3&qb=67mE64yA66m06rOE7KKM6rCc7ISk",
-          "views": 726,
-          "answers": 3,
-          "askedAt": "2026.07.09"
-        },
-        {
-          "title": "비대면 안심차단 서비스 해지 후 계좌 개설 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40107&docId=496031861&answerNo=2&qb=67mE64yA66m06rOE7KKM6rCc7ISk",
-          "views": 333,
-          "answers": 3,
-          "askedAt": "2026.11.20"
-        },
-        {
-          "title": "전금법 위반으로 비대면 계좌개설 안되는데 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=495924680&answerNo=3&qb=67mE64yA66m06rOE7KKM6rCc7ISk",
-          "views": 198,
-          "answers": 5,
-          "askedAt": "2026.11.12"
         }
       ]
     },
