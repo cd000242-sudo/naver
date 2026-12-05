@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T15:24:06.705Z",
+ "builtAt": "2026-12-05T15:34:09.733Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "뉴욕",
+   "keyword": "이호재 별세",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T14:10:00.000Z",
-   "exclusive": false,
+   "articles90": 12,
+   "recent20": 7,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T14:29:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕 지하철서 ‘10대들에 집단폭행’ 중국계 40대 남성 숨져",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062880?sid=104"
+     "title": "'미스터 선샤인' 배우 이호재 별세…향년 85세",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T15:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496140"
     },
     {
-     "title": "뉴욕 지하철서 12살 소년 집단폭행에 숨진 40대 중국인…21억 성금 쏟아...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-05T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063618?sid=104"
+     "title": "연극계 60년 지켰다…원로배우 故 이호재 별세, 향년 85세",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-05T15:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055369"
     },
     {
-     "title": "뉴욕 지하철 집단폭행 피해자 사망…17세 용의자 2급 살인 기소 추진",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T15:10:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
+     "title": "국립극단, 故 이호재 애도…'안티고네/에필로그' 잔여 회차 잠정 중단",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T15:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787442"
     }
    ]
   },
@@ -75,74 +75,75 @@
    ]
   },
   {
-   "keyword": "이찬원 고모 숯가마",
+   "keyword": "뉴욕 지하철 폭행",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-05T14:12:00.000Z",
+   "firstArticleAt": "2026-12-05T15:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이찬원, 막창집 운영 힘든 부모님에 카페 선물‥고모들에도 용돈 주는 ...",
-     "press": "newsen.com",
+     "title": "뉴욕 지하철서 ‘10대들에 집단폭행’ 중국계 40대 남성 숨져",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062880?sid=104"
+    },
+    {
+     "title": "뉴욕 지하철서 12살 소년 집단폭행에 숨진 40대 중국인…21억 성금 쏟아...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-05T15:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063618?sid=104"
+    },
+    {
+     "title": "뉴욕 지하철 집단폭행 피해자 사망…17세 용의자 2급 살인 기소 추진",
+     "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-05T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194794"
-    },
-    {
-     "title": "이찬원, 고모 숯가마 방문...매니저 \"삼겹살 진짜 맛있어\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T15:00:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787434"
-    },
-    {
-     "title": "전참시 이찬원, 대구 집→고모 숯가마 방문",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-05T14:20:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050164"
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
     }
    ]
   },
   {
-   "keyword": "한준호 학력 누락 고발",
+   "keyword": "맨유 경기",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T13:55:00.000Z",
-   "exclusive": false,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T14:14:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442619?sid=100"
+     "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T15:21:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153447"
     },
     {
-     "title": "'한준호 학력 누락' 두고 맞붙은 여야… \"고발 준비\" vs \"무리한 정치 공...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-05T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969702?sid=100"
+     "title": "[오피셜] 포체티노 부임에도 달라진 건 없었다…참다못한 맨유 팬들 복...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-05T15:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227693"
     },
     {
-     "title": "국힘 “한준호 허위 학력 고발 검토”… 與 “해명·정정한 사안”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
+     "title": "[속보] 맨유, 킥오프 연기 공식 발표! 팬들 훈련장서 선수단 버스 막기...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-05T14:24:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000090965"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 1022,
+  "flagged": 2039,
+  "matched": 1021,
   "avgLeadMin": 680,
   "recent": [
    {
