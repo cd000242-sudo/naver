@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:41:50.751Z",
+ "builtAt": "2026-12-05T08:51:54.646Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "우리카드 2연승",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
+   "articles90": 14,
+   "recent20": 3,
    "press": 12,
    "firstArticleAt": "2026-12-05T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-05T08:46:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016482194"
+    },
+    {
+     "title": "'비예나 39점' 우리카드, OK저축은행에 3-2 꺾고 4위로(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T08:45:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/003/0014365439"
+    },
+    {
      "title": "'비예나 39점' 우리카드, OK저축은행 꺾고 2연승…4위 도약",
      "press": "news1.kr",
      "publishedAt": "2026-12-05T08:36:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/421/0009328608"
-    },
-    {
-     "title": "우리카드 1,2세트 따내고도 3,4세트 내준 끝에 '진땀승'",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-05T08:18:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/450/0000155826"
-    },
-    {
-     "title": "'비예나 39득점' 우리카드, OK저축은행에 풀세트 역전승…2연승 질주",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-05T08:10:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436338"
     }
    ]
   },
@@ -55,16 +55,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
-    },
-    {
      "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-05T08:32:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
+    },
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
     },
     {
      "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
@@ -83,10 +83,16 @@
    "articles90": 9,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-05T07:20:00.000Z",
+   "firstArticleAt": "2026-12-05T07:38:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김윤석X구교환 케미 또다시 통했다...'폭설' 100만 관객 돌파",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-05T08:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410746"
+    },
     {
      "title": "극장가 한파 뚫은 ‘폭설’…18일 만에 100만 관객 돌파",
      "press": "mk.co.kr",
@@ -98,12 +104,6 @@
      "press": "joynews24.com",
      "publishedAt": "2026-12-05T08:14:00.000Z",
      "link": "http://www.joynews24.com/view/2034261"
-    },
-    {
-     "title": "손익분기점 못 넘었지만..'폭설', 극장가 침체에도 100만 돌파 [공식]",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649812"
     }
    ]
   },
@@ -113,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-05T07:14:00.000Z",
+   "firstArticleAt": "2026-12-05T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
+    },
     {
      "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
      "press": "mbn.mk.co.kr",
@@ -130,44 +136,6 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-05T08:14:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090262"
-    },
-    {
-     "title": "중국 고속도로 터널서 트럭 화재‥26명 사망",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540214?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "aaa 2026",
-   "sources": [
-    "google"
-   ],
-   "articles90": 47,
-   "recent20": 8,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'AAA 2026' 트와이스 쯔위·제로베이스원 성한빈, 비주얼 끝판왕 MC 조합...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T08:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496118"
-    },
-    {
-     "title": "이다희·혜리·다현·김유정·배종옥·다영·키키, ‘AAA 2026’ 아름다운...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T08:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194719"
-    },
-    {
-     "title": "'AAA 2026' 천만 배우 박지훈, 피곤한 기색 역력한 레드카펫 등장... \"스...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496117"
     }
    ]
   },
@@ -177,13 +145,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-05T07:54:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'1600년 역사' 한지, 유네스코 무형유산에…북한은 태권도 단독 등재",
+     "press": "kado.net",
+     "publishedAt": "2026-12-05T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215245?sid=103"
+    },
     {
      "title": "한지, 유네스코 인류무형유산 등재… 북한은 태권도",
      "press": "biz.chosun.com",
@@ -195,12 +169,70 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-05T08:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001981337?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 도시철도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
     },
     {
-     "title": "한지, 유네스코 인류무형유산 됐다…北 태권도도 이름 올려",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T08:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657237"
+     "title": "부산도시철도 4호선 전동차 방화범 검거",
+     "press": "busanmbc.co.kr",
+     "publishedAt": "2026-12-05T08:22:00.000Z",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291678"
+    },
+    {
+     "title": "부산 도시철도서 방화 시도…20대 긴급체포",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-05T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003162995?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 43,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T07:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'AAA 2026' 고윤정 \"긴장해서 뚝딱거리던 신인은 이제 없다\"... 여유 만만...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T08:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496119"
+    },
+    {
+     "title": "'AAA 2026' 트와이스 쯔위·제로베이스원 성한빈, 비주얼 끝판왕 MC 조합...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T08:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496118"
+    },
+    {
+     "title": "이다희·혜리·다현·김유정·배종옥·다영·키키, ‘AAA 2026’ 아름다운...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T08:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194719"
     }
    ]
   },
@@ -210,7 +242,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-05T07:57:00.000Z",
    "exclusive": false,
@@ -237,42 +269,42 @@
    ]
   },
   {
-   "keyword": "백수련 100억 빚",
+   "keyword": "머니그라피",
    "sources": [
     "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T07:30:00.000Z",
+   "firstArticleAt": "2026-12-05T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'100억대 빚' 백수련, 90세에도 김미숙·나문희에게 돈 못 갚았다…\"갚아...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-05T08:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787644"
+     "title": "머니그라피 '무아지경' 취소…김간지 \"어른들의 사정 있는 듯\"",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T08:46:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294407"
     },
     {
-     "title": "‘90세 배우’ 백수련 “100억 빚 갚아야 하는데…땅 안 팔려”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T08:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773757"
+     "title": "민희진 출연 방송 찍어놓고 폐지한 머니그라피 논란",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-05T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139126?sid=103"
     },
     {
-     "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T07:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365408"
+     "title": "'머니그라피' 민희진 출연 콘텐츠, 돌연 공개 취소…\"사업적 관계 고려...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762866"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
-  "matched": 1012,
+  "flagged": 2025,
+  "matched": 1011,
   "avgLeadMin": 679,
   "recent": [
    {
