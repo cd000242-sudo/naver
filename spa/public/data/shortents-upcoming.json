@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T11:42:54.517Z",
+ "builtAt": "2026-12-05T11:52:57.956Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "대구, 1년 만에 승격!",
+   "keyword": "고재현 대구 승격",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-05T10:14:00.000Z",
+   "articles90": 39,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-05T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'1년만 K리그1 복귀' 대구FC…빗속 혈투 PO, 2-0 승리 거뒀다",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-05T11:33:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/657/0000058190"
+     "title": "K리그2 대구, 내년엔 K리그1로 돌아온다! '승격' 성공",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-05T11:52:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/450/0000155832"
     },
     {
-     "title": "‘강등 1년 만에’ 대구FC K리그1 승격…서울 이랜드 2-0 제압",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T11:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/119/0003163003"
-    },
-    {
-     "title": "대구FC 온 지 1년 만에…승격 이룬 최성용 감독이 떠올린 얼굴 “선수단...",
+     "title": "‘1골 1도움’ 대구 승격 이끈 고재현의 원동력 “세징야의 2부 은퇴, 용...",
      "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T11:27:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000762874"
+     "publishedAt": "2026-12-05T11:47:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762875"
+    },
+    {
+     "title": "'승격 이끈 대구의 왕' 세징야 \"이 팀에서 K리그1 우승하고파\"[K리그2 PO...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-05T11:34:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944826"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "daum"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-05T10:13:00.000Z",
+   "firstArticleAt": "2026-12-05T10:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "웅진씽크빅 개인정보 유출…내 정보 확인하려면",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-05T11:50:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633786"
+    },
     {
      "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출",
      "press": "ekn.kr",
@@ -65,44 +71,6 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-05T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122961?sid=102"
-    },
-    {
-     "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-05T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487175?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "기프트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T10:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘기프트’ 김우빈, 180도 달라졌다…스포츠 장르 첫 도전",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T11:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330258"
-    },
-    {
-     "title": "김우빈, 장례식장서 뜻밖의 만남…해체 위기 야구부 구할까 (기프트)",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T11:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330257"
-    },
-    {
-     "title": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T11:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492375"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-05T10:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'아, 아쉽다'... 쇼트트랙 최민정, 월드투어 5연속 금메달 불발",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-05T11:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/450/0000155833"
+    },
     {
      "title": "최민정, 월드투어 1000m 5연속 우승 무산…女 계주는 은메달",
      "press": "stoo.com",
@@ -129,12 +103,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-05T11:35:00.000Z",
      "link": "https://m.sports.naver.com/general/article/055/0001408352"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 김정은 회동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T10:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 “김정은과 조만간 만날 것”…북미 정상회동 재추진 시사",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-05T11:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612050023"
     },
     {
-     "title": "최민정 주춤하니 '韓 쇼트트랙 노골드'…女 1000m 5연속 우승 무산→여...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T11:30:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002087369"
+     "title": "G20 앞둔 트럼프 \"김정은 좋은 관계…조만간 만날 것\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-05T10:58:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546108"
+    },
+    {
+     "title": "트럼프 \"김정은 만날 것\"…靑, 북미대화 주시",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933379?sid=161"
     }
    ]
   },
@@ -143,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T10:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T10:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T10:22:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -199,38 +199,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-05T10:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000655541?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 김정은 회동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T10:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 “김정은과 조만간 만날 것”…북미 정상회동 재추진 시사",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-05T11:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612050023"
-    },
-    {
-     "title": "G20 앞둔 트럼프 \"김정은 좋은 관계…조만간 만날 것\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-05T10:58:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546108"
-    },
-    {
-     "title": "트럼프 \"김정은 만날 것\"…靑, 북미대화 주시",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T10:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933379?sid=161"
     }
    ]
   },
@@ -270,9 +238,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 1031,
-  "avgLeadMin": 677,
+  "flagged": 2034,
+  "matched": 1029,
+  "avgLeadMin": 678,
   "recent": [
    {
     "keyword": "있지, 日 5주년 베스트 앨범 발매",
