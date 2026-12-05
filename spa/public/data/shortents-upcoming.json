@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T04:10:15.911Z",
+ "builtAt": "2026-12-05T04:20:19.852Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "트럼프 300% 관세 경고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T03:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-05T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362300?sid=104"
+    },
+    {
+     "title": "트럼프 “美에 공장 안지으면 300% 관세”.. SK 하이닉스 겨냥했나",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013643?sid=104"
+    },
+    {
+     "title": "트럼프, 美 현지공장 압박 재점화…\"최대 300% 관세\"",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-05T04:16:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371336"
+    }
+   ]
+  },
   {
    "keyword": "극좌극우 사익 연합 문제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-05T02:41:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,66 +75,34 @@
    ]
   },
   {
-   "keyword": "트럼프 300% 관세 경고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T03:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"미국에 공장 안 지으면 최대 300% 관세\"...한국도 거론",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-05T04:08:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569111"
-    },
-    {
-     "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 재차 ...",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-05T04:08:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977583"
-    },
-    {
-     "title": "한국 콕 집은 트럼프 \"美에 공장 안 지으면 최대 300% 관세\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044113?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "누락 한준호 중수청에",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T02:41:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "野 \"'스펙냥이' 한준호 사퇴해야\"… 與 \"저열한 정치공세 중단하라\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T03:50:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732374"
+     "title": "'원광보건대 학력 누락' 한준호 행안부 장관 후보자, 중수청에 고발",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981307?sid=100"
     },
     {
-     "title": "한준호 행안부 장관 후보자 중수청에 고발... 청문회 앞두고 논란 확산",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-05T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058182?sid=100"
+     "title": "한준호 학력 누락에 언론도 비판 \"문제는 학벌 아닌 정직성\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-05T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139125?sid=102"
     },
     {
-     "title": "[속보] ‘학력 누락 논란’ 한준호 행안부 장관 후보자 고발…중수청에...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235596?sid=100"
+     "title": "한준호 '학력 누락' 논란 결국 중수청 고발…여야 공방 격화",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-05T04:06:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905692"
     }
    ]
   },
@@ -139,42 +139,42 @@
    ]
   },
   {
-   "keyword": "박준용 UFC 10승 도전",
+   "keyword": "전도연, 韓 최초 여우주연상 후보",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-05T02:50:00.000Z",
+   "firstArticleAt": "2026-12-05T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박준용 UFC 경기 중계 일정",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-05T04:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050119"
+     "title": "전도연, 韓 최초 크리틱스 초이스 여우주연상 새역사 쓰나",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-05T04:14:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732376"
     },
     {
-     "title": "'아이언 터틀' 박준용, 한국인 두 번째 'UFC 10승' 도전",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T02:51:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000933279"
+     "title": "전도연,韓배우 최초 크리틱스초이스 여우주연상 후보…‘가능한 사랑’...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-05T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969680?sid=103"
     },
     {
-     "title": "'정찬성도 못한 기록' 박준용, 김동현 이어 UFC 10승 도전... 사우디서 마...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T02:50:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/108/0003492107"
+     "title": "'가능한사랑' 美크리틱스 3개 후보…전도연, 韓최초 여우주연상 지명",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T03:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2045,
+  "flagged": 2044,
   "matched": 1006,
   "avgLeadMin": 668,
   "recent": [
