@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T07:31:25.383Z",
+ "builtAt": "2026-12-05T07:41:28.515Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "폭설 100만 관객 돌파",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-05T06:06:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-05T06:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김윤석·구교환 '폭설', 개봉 18일만 100만명 돌파",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T07:38:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787395"
+    },
     {
      "title": "김윤석·구교환 '폭설', 개봉 18일만 100만 관객 돌파",
      "press": "tvdaily.co.kr",
@@ -33,12 +40,6 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-05T07:10:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612051603093706139bf6e4b2_1"
-    },
-    {
-     "title": "'폭설', 100만 관객 돌파…개봉 18일 만",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T06:58:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110234737673"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-05T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충북 증평 다가구주택서 폭발 사고…50대 주민 전신 화상·가스업체 직...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T07:32:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850106"
+    },
     {
      "title": "증평 다가구주택서 가스 폭발 추정 화재…1명 전신화상",
      "press": "news1.kr",
@@ -65,76 +72,70 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-05T07:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003062870?sid=102"
-    },
-    {
-     "title": "증평 다가구주택서 가스 폭발 화재...2명 부상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T07:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442550?sid=102"
     }
    ]
   },
   {
-   "keyword": "한준호 비하 발언 논란",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T06:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[자막뉴스] '싱가포르인 비하 논란' 한준호 과거 발언…해외 언론도 주...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408318?sid=104"
-    },
-    {
-     "title": "전세계에 알려진 한준호 발언...\"싱가포르, 세상 가장 더러운 인종들 모...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-05T06:48:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133601"
-    },
-    {
-     "title": "한준호 '싱가포르인 비하' 발언 논란…SCMP도 보도",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852400?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "코르티스 글로벌 1위",
+   "keyword": "FIFA AFC 회의",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-05T06:06:00.000Z",
+   "firstArticleAt": "2026-12-05T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "방탄소년단 이끌고, 코르티스·아일릿 받쳤다…하이브 글로벌 성과 눈길",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T07:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762865"
+     "title": "FIFA 실사단 \"내년 2분기 내에 협회장 선거…모든 결정의 주최는 축구협...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T07:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110235958523"
     },
     {
-     "title": "저스틴 비버도 제쳤다…'톱 글로벌 아티스트' 1위 찍은 한국 아이돌",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T07:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180632"
+     "title": "FIFA·AFC가 제시한 한국 축구 정상화의 길, \"내년 1분기 정관 개정→2분...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T07:23:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005649800"
     },
     {
-     "title": "코르티스, 틱톡 연말 결산 ‘톱 글로벌 아티스트’ 1위…전 세계 숏폼 ...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T06:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330240"
+     "title": "FIFA-AFC \"내년 2분기 이내 회장선거‥중심은 축구협회\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T06:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/214/0001540212"
+    }
+   ]
+  },
+  {
+   "keyword": "전작권 환수 국민대회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T06:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "빗속에도 도심 곳곳 집회…'전작권 환수'·'대통령 퇴진' 목소리",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-05T07:38:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612051634502807139bf6e4b2_1"
+    },
+    {
+     "title": "빗속 도심 집회 이어져… 종로 전작권 환수·광화문 국민대회",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209611?sid=102"
+    },
+    {
+     "title": "빗줄기에도 도심 곳곳 집회…‘전작권 즉각 환수’ 촉구 등",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732978?sid=102"
     }
    ]
   },
@@ -143,13 +144,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-05T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T07:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365408"
+    },
     {
      "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
      "press": "mk.co.kr",
@@ -161,44 +168,38 @@
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-05T06:31:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001410736"
-    },
-    {
-     "title": "90세 백수련, 빚만 100억?…\"사기 당하니 순식간에 불어나\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T06:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762860"
     }
    ]
   },
   {
-   "keyword": "2026 행복나눔 플리마켓",
+   "keyword": "황재균 솔로 홈런",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
+   "articles90": 8,
+   "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-05T06:15:00.000Z",
+   "firstArticleAt": "2026-12-05T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'2026 행복나눔 플리마켓'",
+     "title": "김태균·황재균 홈런에도…한국 레전드, 5점 리드 못 지키고 일본과 무...",
      "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365357?sid=102"
+     "publishedAt": "2026-12-05T07:29:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365406"
     },
     {
-     "title": "행복나눔 플리마켓 둘러보는 시민들",
+     "title": "황재균, 솔로 홈런",
      "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365353?sid=102"
+     "publishedAt": "2026-12-05T06:57:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365380"
     },
     {
-     "title": "2026 행복나눔 플리마켓",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328561?sid=102"
+     "title": "[포토] 황재균, 김재호와 솔로포 세리머니",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T06:42:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004472599"
     }
    ]
   }
@@ -207,8 +208,20 @@
   "days": 7,
   "flagged": 2034,
   "matched": 1008,
-  "avgLeadMin": 663,
+  "avgLeadMin": 662,
   "recent": [
+   {
+    "keyword": "이선영 가슴 붕대 고백",
+    "hitKeyword": "이선영 임신 중 뉴스 진행",
+    "hitAt": "2026-12-05T16:30:00+09:00",
+    "leadMin": 1176
+   },
+   {
+    "keyword": "페덱도 롯데 이적",
+    "hitKeyword": "페덱 지바 롯데 이적",
+    "hitAt": "2026-12-05T16:30:00+09:00",
+    "leadMin": 129
+   },
    {
     "keyword": "2026년 12월 3일 운세",
     "hitKeyword": "12월 초 이례적 폭우",
@@ -256,18 +269,6 @@
     "hitKeyword": "기프트 첫 방송",
     "hitAt": "2026-12-05T14:30:00+09:00",
     "leadMin": 4243
-   },
-   {
-    "keyword": "김우빈의 기프트 기대해!",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 4192
-   },
-   {
-    "keyword": "기프트",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 221
    }
   ]
  }
