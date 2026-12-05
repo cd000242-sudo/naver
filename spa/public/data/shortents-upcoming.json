@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T14:33:50.155Z",
+ "builtAt": "2026-12-05T14:43:53.192Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 21,
  "candidates": [
   {
-   "keyword": "김보민 아나운서",
+   "keyword": "엄지원",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T13:26:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-05T13:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김남일♥김보민, 신혼보다 뜨거운 스킨십..\"웬만하면 붙어 있어\"[살림남...",
+     "title": "엄지원, 日서 낙상 사고로 철심까지..\"발목·정강이 동시 골절\"[아는형님...",
      "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T14:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492553"
+     "publishedAt": "2026-12-05T14:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492562"
     },
     {
-     "title": "김남일♥김보민, 소파 위 스킨쉽에 아들도 손절..\"더러워\" ('살림남')",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T14:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649879"
+     "title": "엄지원, 일본 빙판길서 골절 사고…\"발목·정강이 180도 꺾였다\" ('아형...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-05T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787667"
     },
     {
-     "title": "'살림남' 김보민, 결혼 20년 차에도 김남일 바라기⋯\"얼굴 뜯어 먹고 산...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T14:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657255"
+     "title": "엄지원 \"'왕사남' 엄흥도 후손…장항준, 왜 나를 캐스팅 안 했는지\"(아형...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T13:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762883"
     }
    ]
   },
@@ -78,13 +78,12 @@
    "keyword": "굿파트너 2",
    "sources": [
     "nate",
-    "google",
-    "daum"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-05T13:10:00.000Z",
+   "firstArticleAt": "2026-12-05T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,9 +110,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 1025,
-  "avgLeadMin": 688,
+  "flagged": 2037,
+  "matched": 1023,
+  "avgLeadMin": 680,
   "recent": [
    {
     "keyword": "신의 구슬",
