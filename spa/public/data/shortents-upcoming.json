@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T09:01:58.131Z",
+ "builtAt": "2026-12-05T09:12:01.325Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "우리카드 2연승",
+   "keyword": "F-16, 호르무즈 추락",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 14,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T07:36:00.000Z",
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T07:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-05T08:46:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016482194"
+     "title": "美 전투기 호르무즈 추락 왜?…“오인사격”·“피격” 엇갈린 분석",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062876?sid=104"
     },
     {
-     "title": "'비예나 39점' 우리카드, OK저축은행에 3-2 꺾고 4위로(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T08:45:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/003/0014365439"
+     "title": "美 F-16 추락에 이란 “미군끼리 오인 사격”…격추 원인 놓고 엇갈린 주...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732992?sid=104"
     },
     {
-     "title": "'비예나 39점' 우리카드, OK저축은행 꺾고 2연승…4위 도약",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T08:36:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/421/0009328608"
+     "title": "호르무즈서 美 F-16 추락...이란 \"미군 오인사격\" 미국은 격추에 무게",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-05T09:06:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732391"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕 지하철 폭행 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T07:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
+    },
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
+    },
+    {
+     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 터널 화재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T07:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "26명 참변, 中 고속도로 터널에서 트럭 화재 발생",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261205010002013"
+    },
+    {
+     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
+    },
+    {
+     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T07:38:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T07:53:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,109 +139,44 @@
    ]
   },
   {
-   "keyword": "중국 터널 화재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T07:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
-    },
-    {
-     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
-    },
-    {
-     "title": "중국 터널서 트럭 화재로 26명 사망…뒤따르던 버스 탑승자들 연기 흡입",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T08:14:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090262"
-    }
-   ]
-  },
-  {
-   "keyword": "파키스탄 무장단체 인질극",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T07:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파키스탄 광산에 무장단체 습격…외국인 등 30명 인질극",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217281?sid=104"
-    },
-    {
-     "title": "파키스탄 금광서 인질극…외국인 등 30명 억류",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T08:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773761?sid=104"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T07:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205165437864"
-    }
-   ]
-  },
-  {
-   "keyword": "aaa 2026",
+   "keyword": "부산 도시철도",
    "sources": [
     "google"
    ],
-   "articles90": 42,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:33:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T07:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김수현, 가오슝 떴다.. 여유 가득한 애티튜드로 건재 알려 ('AAA 2026')",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-05T08:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410748"
+     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
     },
     {
-     "title": "연준 'AAA 2026, 기대하세요'[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492246"
+     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
     },
     {
-     "title": "김선호 'AAA 2026 참석했어요'[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492245"
+     "title": "부산도시철도 4호선 전동차 방화범 검거",
+     "press": "busanmbc.co.kr",
+     "publishedAt": "2026-12-05T08:22:00.000Z",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291678"
     }
    ]
   },
   {
    "keyword": "태권도",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T07:54:00.000Z",
    "exclusive": true,
@@ -204,66 +203,66 @@
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "젠슨 황, 앨리스와 접근했다.",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:44:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
+     "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-05T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493585?sid=104"
     },
     {
-     "title": "부산도시철도 4호선 전동차 방화범 검거",
-     "press": "busanmbc.co.kr",
-     "publishedAt": "2026-12-05T08:22:00.000Z",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291678"
+     "title": "\"내가 먼저 접근\"...젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442572?sid=104"
     },
     {
-     "title": "부산 도시철도서 방화 시도…20대 긴급체포",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T08:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162995?sid=102"
+     "title": "젠슨 황, 앨리스 황 남편 있는 줄 알면서 먼저 접근…불륜 이후 취업 요...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T09:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
     }
    ]
   },
   {
-   "keyword": "한준호 엄호 논란",
+   "keyword": "젠슨 황 먼저 접근",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T07:57:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 의혹 일파만파…\"인생 날조\"·\"억지공세\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933359?sid=100"
+     "title": "\"내가 먼저 접근\"...젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442572?sid=104"
     },
     {
-     "title": "민주당, 한준호 후보자 논란 엄호…\"인사청문회서 밝혀질 것\"",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T08:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180703?sid=100"
+     "title": "젠슨 황, 앨리스 황 남편 있는 줄 알면서 먼저 접근…불륜 이후 취업 요...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T09:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
     },
     {
-     "title": "'한준호 엄호' 나선 與, '학력 의혹' 제기한 나경원·주진우에 \"정치공세...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328600?sid=100"
+     "title": "“내가 먼저 접근했다”…젠슨황, 앨리스황과 ‘中호텔 밀회’ 시인",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570325?sid=104"
     }
    ]
   },
@@ -273,7 +272,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-05T08:04:00.000Z",
    "exclusive": false,
@@ -298,14 +297,70 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012307521?sid=103"
     }
    ]
+  },
+  {
+   "keyword": "파키스탄 무장단체 인질극",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T07:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파키스탄 광산에 무장단체 습격…외국인 등 30명 인질극",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217281?sid=104"
+    },
+    {
+     "title": "파키스탄 금광서 인질극…외국인 등 30명 억류",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773761?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-05T07:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261205165437864"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2027,
-  "matched": 1011,
-  "avgLeadMin": 679,
+  "matched": 1013,
+  "avgLeadMin": 676,
   "recent": [
+   {
+    "keyword": "거제 캠핑장에서 SUV가 어린이 치어 사상",
+    "hitKeyword": "거제 캠핑장 어린이 사망",
+    "hitAt": "2026-12-05T18:00:00+09:00",
+    "leadMin": 250
+   },
+   {
+    "keyword": "거제 캠핑장에서 SUV가 어린이 치어",
+    "hitKeyword": "거제 캠핑장 어린이 사망",
+    "hitAt": "2026-12-05T18:00:00+09:00",
+    "leadMin": 229
+   },
+   {
+    "keyword": "aaa 시상식",
+    "hitKeyword": "AAA 시상식 입성",
+    "hitAt": "2026-12-05T18:00:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "aaa 2026",
+    "hitKeyword": "AAA 시상식 입성",
+    "hitAt": "2026-12-05T18:00:00+09:00",
+    "leadMin": 38
+   },
    {
     "keyword": "빌보드",
     "hitKeyword": "베스티 빌보드 인터뷰",
@@ -341,30 +396,6 @@
     "hitKeyword": "베스티 13년 만에 역주행",
     "hitAt": "2026-12-05T17:00:00+09:00",
     "leadMin": 1764
-   },
-   {
-    "keyword": "FIFA 실사단 축구협회장 선거 방식 결정",
-    "hitKeyword": "축구협회장 선거 추진",
-    "hitAt": "2026-12-05T17:00:00+09:00",
-    "leadMin": 119
-   },
-   {
-    "keyword": "FIFA 실사단 축구협회장 선거",
-    "hitKeyword": "축구협회장 선거 추진",
-    "hitAt": "2026-12-05T17:00:00+09:00",
-    "leadMin": 89
-   },
-   {
-    "keyword": "FIFA 실사단 내년 축구협회장 선거",
-    "hitKeyword": "축구협회장 선거 추진",
-    "hitAt": "2026-12-05T17:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "이선영 가슴 붕대 고백",
-    "hitKeyword": "이선영 임신 중 뉴스 진행",
-    "hitAt": "2026-12-05T16:30:00+09:00",
-    "leadMin": 1176
    }
   ]
  }
