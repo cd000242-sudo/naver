@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:21:43.951Z",
+ "builtAt": "2026-12-05T08:31:47.456Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,45 +11,12 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "폭설 100만 관객 돌파",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T06:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현실은 폭우, 극장은 '폭설'⋯개봉 18일만 100만 돌파",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-05T08:14:00.000Z",
-     "link": "http://www.joynews24.com/view/2034261"
-    },
-    {
-     "title": "손익분기점 못 넘었지만..'폭설', 극장가 침체에도 100만 돌파 [공식]",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649812"
-    },
-    {
-     "title": "제대로 통했다…극장가 1위 차지하더니 마침내 100만 관객 돌파한 '한국...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T08:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180634"
-    }
-   ]
-  },
-  {
    "keyword": "우리카드 2연승",
    "sources": [
     "daum"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 1,
    "press": 11,
    "firstArticleAt": "2026-12-05T07:36:00.000Z",
    "exclusive": false,
@@ -76,14 +43,111 @@
    ]
   },
   {
+   "keyword": "폭설 100만 관객 돌파",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T07:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "극장가 한파 뚫은 ‘폭설’…18일 만에 100만 관객 돌파",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T08:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773762"
+    },
+    {
+     "title": "현실은 폭우, 극장은 '폭설'⋯개봉 18일만 100만 돌파",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-05T08:14:00.000Z",
+     "link": "http://www.joynews24.com/view/2034261"
+    },
+    {
+     "title": "손익분기점 못 넘었지만..'폭설', 극장가 침체에도 100만 돌파 [공식]",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649812"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 48,
+   "recent20": 10,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "슈퍼주니어 D&E로 'AAA 2026' 참석합니다[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492241"
+    },
+    {
+     "title": "'AAA 2026' 천만 배우 박지훈, 피곤한 기색 역력한 레드카펫 등장... \"스...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496117"
+    },
+    {
+     "title": "배종옥, 퀸의 'AAA 2026'[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492239"
+    }
+   ]
+  },
+  {
+   "keyword": "황재균의 솔로 홈런",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한일 야구 레전드 매치 6-6 무승부…김태균·황재균 홈런포",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657240"
+    },
+    {
+     "title": "김태균·황재균 홈런포...한일 드림 플레이어즈 게임 무승부",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T08:27:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/052/0002442563"
+    },
+    {
+     "title": "김태균·황재균 빛바랜 홈런포…한일 레전드 맞대결 6-6 무승부",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T07:51:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328598"
+    }
+   ]
+  },
+  {
    "keyword": "증평 가스 폭발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T06:55:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,66 +172,66 @@
    ]
   },
   {
-   "keyword": "aaa 2026",
+   "keyword": "태권도",
    "sources": [
     "google"
    ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T06:56:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쯔위-성한빈, 'AAA 2026' 오늘의 MC[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492235"
+     "title": "한지, 유네스코 인류무형유산 등재… 북한은 태권도",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T08:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209613?sid=102"
     },
     {
-     "title": "'AAA 2026' 에이티즈, 이번엔 가슴으로 대만을 일으켰다",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496115"
+     "title": "한국 한지 문화, 올해 인류 무형유산 등재…북한은 '태권도' 등재",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981337?sid=103"
     },
     {
-     "title": "우즈, 'AAA 2026' 출격[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492234"
+     "title": "한지, 유네스코 인류무형유산 됐다…北 태권도도 이름 올려",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T08:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657237"
     }
    ]
   },
   {
-   "keyword": "정관장 소노 완파",
+   "keyword": "한준호 엄호 논란",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T07:10:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T07:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'변준형 21점' 프로농구 정관장, 소노 완파…선두 삼성에 1경기 차 추격",
+     "title": "한준호 의혹 일파만파…\"인생 날조\"·\"억지공세\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T08:19:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000933358"
+     "publishedAt": "2026-12-05T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933359?sid=100"
     },
     {
-     "title": "'변준형 21점' 정관장, 소노에 23점 차 완승…LG는 KOGAS에 덜미",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T07:49:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003545364"
+     "title": "민주당, 한준호 엄호… \"인사청문회서 밝혀질 것\"",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180703?sid=100"
     },
     {
-     "title": "[AI상보] '변준형 야투 성공률 90%' 정관장, 소노 23점 차 완파…선두 추...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T07:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000092"
+     "title": "'한준호 엄호' 나선 與, '학력 의혹' 제기한 나경원·주진우에 \"정치공세...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328600?sid=100"
     }
    ]
   },
@@ -204,108 +268,12 @@
    ]
   },
   {
-   "keyword": "머니그라피",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T06:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민희진 출연 방송 찍어놓고 폐지한 머니그라피 논란",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-05T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139126?sid=103"
-    },
-    {
-     "title": "'머니그라피' 민희진 출연 콘텐츠, 돌연 공개 취소…\"사업적 관계 고려...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762866"
-    },
-    {
-     "title": "어른들의 사정?···머니그라피, 민희진 출연 방송 통째 폐지",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-05T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487162?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 엄호 논란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T07:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"졸업하지 않은 대학인 듯 오도\"… 한준호 엄호에 나선 민주당",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T08:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180703?sid=100"
-    },
-    {
-     "title": "'한준호 엄호' 나선 與, '학력 의혹' 제기한 나경원·주진우에 \"정치공세...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T08:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328600?sid=100"
-    },
-    {
-     "title": "與, 한준호 엄호…\"野 저열한 정치공세, 선거법 위반 단정 사과하라\"(종...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365423?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "황재균의 솔로 홈런",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T06:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김태균·황재균 빛바랜 홈런포…한일 레전드 맞대결 6-6 무승부",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T07:51:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328598"
-    },
-    {
-     "title": "김태균 스리런→황재균 솔로포까진 좋았는데…한국, 한일 드림 플레이어...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T07:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004130827"
-    },
-    {
-     "title": "김태균·황재균 홈런에도…한국 레전드, 5점 리드 못 지키고 일본과 무...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T07:29:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365406"
-    }
-   ]
-  },
-  {
    "keyword": "백수련 100억 빚",
    "sources": [
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-05T07:04:00.000Z",
    "exclusive": false,
@@ -334,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2035,
-  "matched": 1009,
-  "avgLeadMin": 663,
+  "flagged": 2030,
+  "matched": 1008,
+  "avgLeadMin": 661,
   "recent": [
    {
     "keyword": "베스티 연애의 조건",
