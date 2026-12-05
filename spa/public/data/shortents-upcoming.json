@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T16:14:23.566Z",
+ "builtAt": "2026-12-05T16:24:27.357Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 13,
+   "articles90": 18,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-05T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'연극계 거목' 원로배우 故이호재 별세…향년 85세",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T16:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087414"
+    },
+    {
+     "title": "'한국 연극계 거목' 이호재 별세…향년 85세",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-05T16:18:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371346"
+    },
+    {
      "title": "'미스터 션샤인' 이호재 별세.. 사망 사흘 전까지 무대 오른 연극계 거...",
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-05T16:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001410777"
-    },
-    {
-     "title": "'안티고네', 잔여 회차 잠정 중단…故 이호재 8일 발인",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T16:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238070896"
-    },
-    {
-     "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T15:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365578"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-05T14:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장흥군, 농어촌기본소득 시범사업 선정…월 17만원 지급",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T16:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089722"
+    },
     {
      "title": "창원특례시, 5조원대 철도사업 3건 국가철도망 계획안 반영",
      "press": "newstnt.com",
@@ -66,44 +72,6 @@
      "press": "ccdailynews.com",
      "publishedAt": "2026-12-05T15:54:00.000Z",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2455006"
-    },
-    {
-     "title": "안전보건공단, 전국 각 사업장 '산업디자인 활용 안전 실천 작업 환경 ...",
-     "press": "todayenergy.kr",
-     "publishedAt": "2026-12-05T15:28:00.000Z",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306559"
-    }
-   ]
-  },
-  {
-   "keyword": "이찬원 본가 리모델링",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T14:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이찬원, 집 선물 거부한 부모님 위해 본가 리모델링…\"카페 차려드렸다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T15:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087405"
-    },
-    {
-     "title": "이찬원, 6년 전 슈퍼스타와 이미 절친…\"이젠 내가 좀 더?\" ('전참시')",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-05T14:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787668"
-    },
-    {
-     "title": "\"부모님 집 선물하려 했지만\"…이찬원, 결국 본가 리모델링 택한 이유(...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T14:56:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110237684619"
     }
    ]
   },
@@ -113,7 +81,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-05T15:00:00.000Z",
    "exclusive": true,
@@ -172,17 +140,23 @@
    ]
   },
   {
-   "keyword": "차민지 결혼 발표",
+   "keyword": "차민지, 다음 주 결혼 발표",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T14:46:00.000Z",
+   "firstArticleAt": "2026-12-05T15:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "차민지, 깜짝 결혼 발표 \"다음 주에 합니다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T16:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365583"
+    },
     {
      "title": "'고백부부' 차민지, 깜짝 결혼 발표…\"다음 주에 결혼합니다\"",
      "press": "slist.kr",
@@ -194,12 +168,38 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-05T15:20:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629747"
+    }
+   ]
+  },
+  {
+   "keyword": "이찬원 본가 리모델링",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T14:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이찬원, 집 선물 거부한 부모님 위해 본가 리모델링…\"카페 차려드렸다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T15:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087405"
     },
     {
-     "title": "배우 차민지, 깜짝 결혼 발표 \"다음주에 식 올립니다\"..이상엽·이미도...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T14:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642519"
+     "title": "이찬원, 6년 전 슈퍼스타와 이미 절친…\"이젠 내가 좀 더?\" ('전참시')",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-05T14:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787668"
+    },
+    {
+     "title": "\"부모님 집 선물하려 했지만\"…이찬원, 결국 본가 리모델링 택한 이유(...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T14:56:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110237684619"
     }
    ]
   }
@@ -207,7 +207,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2038,
-  "matched": 1016,
+  "matched": 1015,
   "avgLeadMin": 682,
   "recent": [
    {
