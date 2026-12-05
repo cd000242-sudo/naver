@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T00:49:05.591Z",
+ "builtAt": "2026-12-05T00:59:08.968Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,73 +16,105 @@
     "signal.bz"
    ],
    "articles90": 32,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-04T23:20:00.000Z",
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-04T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540175?sid=104"
+     "title": "미 F-16 추락, 이란전쟁 격화되나?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T00:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294201"
     },
     {
-     "title": "美 F-16 전투기 호르무즈서 추락…트럼프 “격추 여부 불확실”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-05T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570300?sid=104"
+     "title": "美 F-16, 호르무즈 해협 인근서 추락…무인수상정이 조종사 구조",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852359?sid=104"
     },
     {
-     "title": "호르무즈 해협서 미군 F-16 추락…무인수상정 '코르세어'가 조종사 구조",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T00:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090199"
+     "title": "美 F-16, 호르무즈 인근서 추락…트럼프 \"조종사 상태 양호\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365154?sid=104"
     }
    ]
   },
   {
-   "keyword": "전도연, 여우주연상 후보",
+   "keyword": "크리틱스초이스 여우주연상 후보",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 15,
+   "recent20": 5,
    "press": 15,
-   "firstArticleAt": "2026-12-04T23:21:00.000Z",
+   "firstArticleAt": "2026-12-04T23:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전도연 주연 영화 '가능한 사랑', 크리틱스 초이스 3개 부문 후보…한국...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-05T00:46:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214966"
+     "title": "‘가능한 사랑’, 오스카 청신호… 크리틱스 초이스 3개 부문 후보",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T00:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420645"
     },
     {
-     "title": "전도연, '한국 배우 최초' 또 일냈다…크리틱스 초이스 여우주연상 후보",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T00:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087206"
+     "title": "전도연, 또 일냈다…한국 배우 최초 '이 후보' 올랐다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T00:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180587"
     },
     {
-     "title": "‘가능한 사랑’, 크리틱스 3개 부문 후보…전도연,여우주연상 도전",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307465?sid=104"
+     "title": "전도연, 크리틱스 초이스 후보…韓 최초 여우주연상 도전",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-05T00:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132975"
     }
    ]
   },
   {
-   "keyword": "뮌헨 12경기 무패",
+   "keyword": "우승",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-04T23:30:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "계명문화대 경찰행정과 유도 동아리, 달서구청장기 대회 종합 우승 차지",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732911?sid=102"
+    },
+    {
+     "title": "[오피셜] 라이벌 팀으로 깜짝 이적…'다저스 2회 우승 멤버' 방출→깜짝...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T00:56:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/477/0000642464"
+    },
+    {
+     "title": "손흥민 뛰는 LAFC, 새 사령탑에 'MLS컵 우승' 낭시 감독 선임",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T00:55:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001408263"
+    }
+   ]
+  },
+  {
+   "keyword": "뮌헨 파더보른 제압",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T23:22:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-04T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,10 +131,42 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=787367"
     },
     {
-     "title": "'김민재 선발 풀타임' 뮌헨, 파더보른 1-0 진땀승…12경기 무패 행진 선...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T00:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000030"
+     "title": "‘김민재 풀타임’ 뮌헨, 파더보른 1-0 제압…개막 12경기 무패, 선두 복...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T00:26:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000762824"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 해커 CIA FBI 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-04T23:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中 연계 해커들, AI로 CIA·FBI 뚫었다…미국 ‘비상’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732912?sid=104"
+    },
+    {
+     "title": "중국 연계 해커들, 미 CIA·FBI 해킹 정황… AI 보안 도구 악용",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981289?sid=104"
+    },
+    {
+     "title": "中 연계 해커, AI 도구로 美 CIA·FBI 전산망 공격…사이버 위협 확산",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852358?sid=104"
     }
    ]
   },
@@ -111,18 +175,18 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T00:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T00:04:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[속보]한국인, '마운자로' 일본 원정구매 열풍에 제조사도 '우려'",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-05T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114177?sid=101"
+     "title": "마운자로 제조사, '한국인 원정구매'에 \"일본 당뇨환자 공급부담 우려\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540176?sid=104"
     },
     {
      "title": "‘시그널2’ 한국선 지운 조진웅, 일본선 ‘이재한’ 버젓이 등장",
@@ -139,44 +203,12 @@
    ]
   },
   {
-   "keyword": "우승",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-04T23:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"갈 땐 가더라도 할 건 하고 가야\"…임창용, 구자욱 우승 퍼레이드 불참...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T00:35:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365142"
-    },
-    {
-     "title": "LAFC, 새 사령탑에 낭시 감독 선임, MLS컵 우승 이끈 프랑스 출신 지도자",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-05T00:12:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436333"
-    },
-    {
-     "title": "[오피셜] 손흥민 대형 호재! LA FC '공식 발표'...'MLS 우승 경험' 낭시 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T00:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004130752"
-    }
-   ]
-  },
-  {
    "keyword": "개",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-04T23:33:00.000Z",
    "exclusive": false,
@@ -203,60 +235,28 @@
    ]
   },
   {
-   "keyword": "중국 해커 CIA FBI 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-04T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 CIA·FBI 해킹, 中 연계 해커 소행 정황...\"AI 활용해 침투\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275097?sid=104"
-    },
-    {
-     "title": "중국 연계 AI 해커, 美 CIA·FBI 전산망 잇단 침투",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-04T23:52:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123491"
-    },
-    {
-     "title": "AI로 美 CIA·FBI까지 뚫었다… 中 연계 해커 소행 추정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-04T23:34:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205081826606"
-    }
-   ]
-  },
-  {
    "keyword": "러블리즈 진, 깜짝 결혼 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-04T23:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "러블리즈 진, 깜짝 결혼 발표… “평생 함께하고 싶은 사람 만나”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T00:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420642"
+    },
+    {
      "title": "러블리즈 진, 일반인 연인과 깜짝 결혼 발표 \"평생 함께하고픈 사람\"",
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-04T23:59:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000642458"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표 \"남편은 비연예인, 한 가정 이뤘다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009328359"
     },
     {
      "title": "러블리즈 진, 깜짝 결혼 발표 “평생 함께 하고 싶은 사람”",
@@ -269,7 +269,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2020,
+  "flagged": 2021,
   "matched": 992,
   "avgLeadMin": 689,
   "recent": [
