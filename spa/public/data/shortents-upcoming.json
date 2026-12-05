@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T09:12:01.325Z",
+ "builtAt": "2026-12-05T09:22:05.639Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "F-16, 호르무즈 추락",
+   "keyword": "이란군 오인 사격 주장",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T07:45:00.000Z",
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-05T08:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 전투기 호르무즈 추락 왜?…“오인사격”·“피격” 엇갈린 분석",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062876?sid=104"
+     "title": "호르무즈서 美F-16 추락…이란군 \"미군 오인사격\"·메흐르는 \"격추\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T09:14:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888238"
     },
     {
-     "title": "美 F-16 추락에 이란 “미군끼리 오인 사격”…격추 원인 놓고 엇갈린 주...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732992?sid=104"
+     "title": "호르무즈서 美 F-16 전투기 추락…격추·오인사격 주장 엇갈려",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852415?sid=104"
     },
     {
-     "title": "호르무즈서 美 F-16 추락...이란 \"미군 오인사격\" 미국은 격추에 무게",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T09:06:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732391"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕 지하철 폭행 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T07:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
-    },
-    {
-     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
-    },
-    {
-     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 터널 화재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T07:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "26명 참변, 中 고속도로 터널에서 트럭 화재 발생",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261205010002013"
-    },
-    {
-     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
-    },
-    {
-     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
+     "title": "이란군 \"미 F-16, 미군 오인 사격으로 추락\" 주장…트럼프는 \"격추 또는...",
      "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
+     "publishedAt": "2026-12-05T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981349?sid=104"
     }
    ]
   },
@@ -139,14 +75,110 @@
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "뉴욕 지하철 폭행 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T08:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
+    },
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
+    },
+    {
+     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
+    }
+   ]
+  },
+  {
+   "keyword": "태권도",
    "sources": [
     "google"
    ],
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-05T07:44:00.000Z",
+   "firstArticleAt": "2026-12-05T07:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유네스코 무형유산위원회 폐막…한국 한지·북한 태권도 등재, 차기 회...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850165"
+    },
+    {
+     "title": "'1600년 역사' 한지, 유네스코 무형유산에…북한은 태권도 단독 등재",
+     "press": "kado.net",
+     "publishedAt": "2026-12-05T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215245?sid=103"
+    },
+    {
+     "title": "한지, 유네스코 인류무형유산 등재… 북한은 태권도",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T08:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209613?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 터널 화재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T08:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "26명 참변, 中 고속도로 터널에서 트럭 화재 발생",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261205010002013"
+    },
+    {
+     "title": "2㎞ 터널서 꼼짝없이 갇혀…트럭 화재로 26명 참변 [글로벌 pick]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275120?sid=104"
+    },
+    {
+     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 도시철도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T08:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,66 +203,34 @@
    ]
   },
   {
-   "keyword": "태권도",
+   "keyword": "청년",
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'1600년 역사' 한지, 유네스코 무형유산에…북한은 태권도 단독 등재",
-     "press": "kado.net",
-     "publishedAt": "2026-12-05T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215245?sid=103"
-    },
-    {
-     "title": "한지, 유네스코 인류무형유산 등재… 북한은 태권도",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T08:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209613?sid=102"
-    },
-    {
-     "title": "한국 한지 문화, 올해 인류 무형유산 등재…북한은 '태권도' 등재",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T08:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981337?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, 앨리스와 접근했다.",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 3,
+   "articles90": 6,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-05T08:46:00.000Z",
+   "firstArticleAt": "2026-12-05T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-05T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493585?sid=104"
+     "title": "원주 백운아트홀서 국립청년극단 '햄릿'…6일까지 공연",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850158"
     },
     {
-     "title": "\"내가 먼저 접근\"...젠슨황, 청문회서 앨리스황과 관계 전말 증언",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442572?sid=104"
+     "title": "2027년 공적주택 21만 8,000호 공급 계획…청년 월세 월 최대 20만원",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850149"
     },
     {
-     "title": "젠슨 황, 앨리스 황 남편 있는 줄 알면서 먼저 접근…불륜 이후 취업 요...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T09:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
+     "title": "청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T08:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850137"
     }
    ]
   },
@@ -239,13 +239,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-05T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 젠슨황 \"내가 먼저 불륜녀에 접근…성관계 3년간 4번\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T09:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044126?sid=102"
+    },
     {
      "title": "\"내가 먼저 접근\"...젠슨황, 청문회서 앨리스황과 관계 전말 증언",
      "press": "ytn.co.kr",
@@ -257,12 +263,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-05T09:00:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
-    },
-    {
-     "title": "“내가 먼저 접근했다”…젠슨황, 앨리스황과 ‘中호텔 밀회’ 시인",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-05T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570325?sid=104"
     }
    ]
   },
@@ -271,8 +271,8 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T08:04:00.000Z",
    "exclusive": false,
@@ -291,10 +291,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002442568?sid=102"
     },
     {
-     "title": "[뉴스5 날씨] 주말, 때아닌 겨울 호우…시간당 20mm 안팎 강한 비",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307521?sid=103"
+     "title": "\"겨울인데 눈 대신 호우?\"...마치 장마처럼 길게",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442578?sid=102"
     }
    ]
   },
@@ -333,7 +333,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
+  "flagged": 2029,
   "matched": 1013,
   "avgLeadMin": 676,
   "recent": [
