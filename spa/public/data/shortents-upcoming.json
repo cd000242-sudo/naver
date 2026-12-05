@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T01:49:27.759Z",
+ "builtAt": "2026-12-05T01:59:30.672Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "한준호 학력 누락 고발",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 12,
+   "press": 28,
+   "firstArticleAt": "2026-12-05T00:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전 국힘 시의원, ‘학력 누락’ 한준호 후보자 중수청에 고발",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-05T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835507?sid=100"
+    },
+    {
+     "title": "한준호 '학력 누락' 고발장…장관 임명 뒤 지휘할 중수청으로 갔다",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143686?sid=102"
+    },
+    {
+     "title": "[속보] 한준호, 청문회 열리기도 전 고발당해…\"허위 학력 자료, 중대 범...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044104?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "변이 페리조브 확산",
    "sources": [
     "nate"
    ],
    "articles90": 21,
-   "recent20": 4,
+   "recent20": 3,
    "press": 20,
    "firstArticleAt": "2026-12-05T00:30:00.000Z",
    "exclusive": false,
@@ -29,48 +61,48 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001209598?sid=104"
     },
     {
-     "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835505?sid=105"
-    },
-    {
      "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
      "press": "cbci.co.kr",
      "publishedAt": "2026-12-05T01:40:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699"
+    },
+    {
+     "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-05T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835505?sid=105"
     }
    ]
   },
   {
-   "keyword": "미 F-16 추락",
+   "keyword": "이이무라 쇼타 재계약",
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-05T00:21:00.000Z",
-   "exclusive": false,
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T01:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "미군 F-16 호르무즈 해협서 추락…이란 피격설에 美 대응 주목",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-05T01:44:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371335"
+     "title": "롯데, 아시아쿼터 투수 이이무라 쇼타와 재계약 체결…총액 20만 달러",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T01:52:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110228960370"
     },
     {
-     "title": "미 F-16 호르무즈 해협 인근 추락…이란 격추 가능성",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-05T01:40:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123494"
+     "title": "롯데 자이언츠, 아시아 쿼터 투수 이이무라 쇼타와 총액 20만달러 재계약",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T01:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294229"
     },
     {
-     "title": "호르무즈 해협 미군 F-16 추락…무인수상정이 조종사 구조",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633691"
+     "title": "롯데, 아시아쿼터 투수 이이무라와 20만 달러 재계약",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T01:47:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/018/0006420656"
     }
    ]
   },
@@ -80,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T00:21:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +140,34 @@
    ]
   },
   {
-   "keyword": "롯데 이이무라 재계약",
+   "keyword": "워런 버핏 영면",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T01:02:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T00:35:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "롯데, 아시아쿼터 투수 이이무라와 20만 달러 재계약",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T01:47:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/018/0006420656"
+     "title": "‘투자의 신’ 버핏, 마지막도 소박했다…가족들끼리 가족장 지내",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767624?sid=104"
     },
     {
-     "title": "롯데, 아시아 쿼터 투수 이이무라와 재계약…총액 20만 달러",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T01:42:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365196"
+     "title": "‘오마하의 현인’ 버핏…가족 배웅 속 영면",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889412?sid=104"
     },
     {
-     "title": "롯데, 아시아쿼터 이이무라와 총액 20만 달러에 재계약",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T01:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001153404"
+     "title": "워런 버핏, 가족장으로 영면…남은 주식도 전액 기부",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981291?sid=104"
     }
    ]
   },
@@ -144,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T00:26:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,76 +204,12 @@
    ]
   },
   {
-   "keyword": "기프트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'기프트' 김우빈, 참지 않는다...서현우와 살벌 맞대면",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-05T01:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021529"
-    },
-    {
-     "title": "김우빈 안방 복귀 '기프트' 오늘 첫방",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T01:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365174"
-    },
-    {
-     "title": "'기프트' 김우빈, 스포츠 장르 첫 도전",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-05T01:06:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050100"
-    }
-   ]
-  },
-  {
-   "keyword": "워런 버핏 영면",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T00:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘오마하의 현인’ 버핏…가족 배웅 속 영면",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889412?sid=104"
-    },
-    {
-     "title": "워런 버핏, 가족장으로 영면…남은 주식도 전액 기부",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981291?sid=104"
-    },
-    {
-     "title": "'200조 기부천사' 버핏, 가족장으로 영면",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-05T01:00:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889646"
-    }
-   ]
-  },
-  {
    "keyword": "일본",
    "sources": [
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-05T00:56:00.000Z",
    "exclusive": false,
@@ -305,13 +273,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-05T01:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘꿀알바’→‘100일의 거짓말’까지…기자들이 선정한 하반기 최고의 ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-05T01:50:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796435237532119006"
+    },
     {
      "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니",
      "press": "ohmynews.com",
@@ -323,44 +297,6 @@
      "press": "ohmynews.com",
      "publishedAt": "2026-12-05T01:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002538437?sid=102"
-    },
-    {
-     "title": "[ⓓ인터뷰] \"진짜 영복이로 살았다\"…이선, '100일의'의 일기",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-05T01:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000132978"
-    }
-   ]
-  },
-  {
-   "keyword": "킨텍스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T01:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
-    },
-    {
-     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
-    },
-    {
-     "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-05T01:14:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368493"
     }
    ]
   },
@@ -389,17 +325,49 @@
      "link": "https://m.sports.naver.com/golf/article/003/0014365153"
     },
     {
-     "title": "김시우, 히어로 월드 챌린지 2R 공동 5위로",
+     "title": "김시우, 히어로 월드 챌린지 2라운드 공동 5위",
      "press": "newsis.com",
      "publishedAt": "2026-12-05T00:40:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/003/0014365143"
+     "link": "https://m.sports.naver.com/golf/article/003/0014365144"
+    }
+   ]
+  },
+  {
+   "keyword": "킨텍스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-05T01:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-05T01:32:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
+    },
+    {
+     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-05T01:32:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
+    },
+    {
+     "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-05T01:14:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368493"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
+  "flagged": 2027,
   "matched": 990,
   "avgLeadMin": 682,
   "recent": [
