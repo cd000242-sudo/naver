@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T03:30:01.170Z",
+ "builtAt": "2026-12-05T03:40:05.475Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "극좌극우 사익연합 문제",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 32,
+   "articles90": 29,
    "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-05T02:03:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-05T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"극좌·극우 선동 사익 연합 경계··· 민주 공화정 지켜내야...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563278"
+     "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
     },
     {
      "title": "이재명 대통령 “극좌·극우 선동 만나 사익 연합 시도…민주공화정 지...",
@@ -35,42 +36,75 @@
      "link": "https://news-s.kr/view.html?id=L261205121802bdd2"
     },
     {
-     "title": "[공존칼럼] ‘사익 연합’ 경계한 대통령의 경고, 민주공화정을 지키는...",
-     "press": "news-s.kr",
+     "title": "李대통령 \"극좌·극우 선동 사익 연합 경계··· 민주 공화정 지켜내야...",
+     "press": "dkilbo.com",
      "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L26120512194953ea"
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563278"
     }
    ]
   },
   {
-   "keyword": "거제 캠핑장 SUV 사고",
+   "keyword": "李대통령 사익 연합",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 17,
+   "articles90": 11,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-05T02:07:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-05T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "거제 캠핑장서 SUV가 어린이들 치어…1명 사망·2명 부상",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732946?sid=102"
+     "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
     },
     {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨져",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T03:04:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090229"
+     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-05T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
     },
     {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…6세 여아 심정지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328444?sid=102"
+     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
+    }
+   ]
+  },
+  {
+   "keyword": "누락 한준호 중수청에",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T02:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안부 장관 후보자 중수청에 고발... 청문회 앞두고 논란 확산",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-05T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058182?sid=100"
+    },
+    {
+     "title": "[속보] ‘학력 누락 논란’ 한준호 행안부 장관 후보자 고발…중수청에...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235596?sid=100"
+    },
+    {
+     "title": "‘원광보건대 졸업’ 누락 한준호, 공무집행방해 혐의 고발 당해",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
     }
    ]
   },
@@ -79,10 +113,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T02:05:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +141,14 @@
    ]
   },
   {
-   "keyword": "李대통령 사익 연합",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-05T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
-    },
-    {
-     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
-    },
-    {
-     "title": "李대통령 “극좌·극우선동 사익 연합 심각”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062860?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이란",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T02:05:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,163 +173,66 @@
    ]
   },
   {
-   "keyword": "누락 한준호 중수청에",
+   "keyword": "게이츠재단 서울사무소 개소",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T02:02:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] ‘학력 누락 논란’ 한준호 행안부 장관 후보자 고발…중수청에...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235596?sid=100"
+     "title": "국산 백신 키운 게이츠재단, 서울에 둥지 … \"K바이오에도 기회될 것\"",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-05T03:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450323.html"
     },
     {
-     "title": "‘학력 누락 논란’ 한준호, 중수청에 고발당해",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
+     "title": "한국에 거점 마련한 게이츠재단…국내 기술과 글로벌 보건 잇는다",
+     "press": "futurechosun.com",
+     "publishedAt": "2026-12-05T03:02:00.000Z",
+     "link": "https://futurechosun.com/?p=168812"
     },
     {
-     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933280?sid=102"
+     "title": "게이츠재단, 서울사무소 개소…한국 백신·진단기기 국제조달 돕는다",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-05T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493528?sid=105"
     }
    ]
   },
   {
-   "keyword": "부산 날씨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[부울경 오늘날씨] 6일까지 강한 비…돌풍·천둥·번개",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-05T03:16:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96656"
-    },
-    {
-     "title": "[날씨] 주말 내내 전국 '겨울 호우'...최대 120mm 이상 강한 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442482?sid=103"
-    },
-    {
-     "title": "[내일날씨] 전국 흐리고 많은 비…돌풍·천둥·번개 주의",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-05T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547785?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "30대 여성 자수",
+   "keyword": "엔비디아 분기보고서 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T02:06:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제천서 결혼 앞둔 동거 남친 흉기 살해…30대 여성 서울 도주 후 자수",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180672?sid=102"
+     "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524102?sid=104"
     },
     {
-     "title": "결혼 약속한 남자친구 흉기로 살해한 30대 여성…서울서 자수",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090214"
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T03:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
     },
     {
-     "title": "결혼 약속하고 동거하던 남자 친구 살해…30대 여성, 도주 후 자수",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981301?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "언차일드 히키, 6개월 만에 활동 재개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T02:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘활동 중단’ 언차일드 히키, 6개월 만에 돌아온다 “건강 회복”",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T02:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330218"
-    },
-    {
-     "title": "'언차일드' 히키, 활동 재개…\"컨디션 회복, 연습 복귀\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-05T02:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000132982"
-    },
-    {
-     "title": "‘건강 이상’ 언차일드 히키, 6개월 만에 복귀 “순차적 활동 재개” ...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-05T02:14:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796436765532120007"
-    }
-   ]
-  },
-  {
-   "keyword": "스트레이 키즈 17일 앨범 발매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T02:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스트레이 키즈, 17일 디지털 앨범 ‘스키즈-리플레이Y 2026 파트 2’ 발매",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T02:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545346"
-    },
-    {
-     "title": "스트레이 키즈, 연말엔 신보·새해엔 콘서트… 팬들과 함께 연말연시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420669"
-    },
-    {
-     "title": "스트레이 키즈, ‘스키즈 리플레이 파트2’ 17일 발매…팬들과 함께할 ...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T02:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762838"
+     "title": "분기보고서 제출 시한 못 지킨 엔비디아 … '젠슨황 쇼크' 또 터지나",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550021.html"
     }
    ]
   },
@@ -363,14 +267,141 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004013636?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "부산 날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T02:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“수도권 최대 100㎜ 요란하게 쏟아진다”…주말 내내 날씨 심상치 않다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T03:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180607"
+    },
+    {
+     "title": "[부울경 오늘날씨] 6일까지 강한 비…돌풍·천둥·번개",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-05T03:16:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96656"
+    },
+    {
+     "title": "[날씨] 주말 내내 전국 '겨울 호우'...최대 120mm 이상 강한 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442482?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "언차일드 히키, 6개월 만에 활동 재개",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T02:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘활동 중단’ 언차일드 히키, 6개월 만에 돌아온다 “건강 회복”",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T02:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330218"
+    },
+    {
+     "title": "'언차일드' 히키, 활동 재개…\"컨디션 회복, 연습 복귀\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-05T02:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000132982"
+    },
+    {
+     "title": "‘건강 이상’ 언차일드 히키, 6개월 만에 복귀 “순차적 활동 재개” ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-05T02:14:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796436765532120007"
+    }
+   ]
+  },
+  {
+   "keyword": "스트레이 키즈 17일 앨범 발매",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T02:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스트레이 키즈, 17일 디지털 앨범 ‘스키즈-리플레이Y 2026 파트 2’ 발매",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T02:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545346"
+    },
+    {
+     "title": "스트레이 키즈, 연말엔 신보·새해엔 콘서트… 팬들과 함께 연말연시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420669"
+    },
+    {
+     "title": "스트레이 키즈, ‘스키즈 리플레이 파트2’ 17일 발매…팬들과 함께할 ...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T02:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762838"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2048,
-  "matched": 1001,
-  "avgLeadMin": 672,
+  "matched": 1005,
+  "avgLeadMin": 668,
   "recent": [
+   {
+    "keyword": "젠슨 황 청문회 무너진 이미지",
+    "hitKeyword": "젠슨 황 의혹 청문회",
+    "hitAt": "2026-12-05T12:30:00+09:00",
+    "leadMin": 121
+   },
+   {
+    "keyword": "젠슨 황 청문회",
+    "hitKeyword": "젠슨 황 의혹 청문회",
+    "hitAt": "2026-12-05T12:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "마운자로",
+    "hitKeyword": "마운자로 원정구매 우려",
+    "hitAt": "2026-12-05T12:30:00+09:00",
+    "leadMin": 70
+   },
+   {
+    "keyword": "젠슨 황 청문회 답변",
+    "hitKeyword": "젠슨 황 의혹 청문회",
+    "hitAt": "2026-12-05T12:30:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "거제 캠핑장 SUV 사고",
+    "hitKeyword": "거제 SUV 어린이 사망",
+    "hitAt": "2026-12-05T12:30:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "그냥 사람 친구",
     "hitKeyword": "그냥사람친구 박정수",
@@ -400,36 +431,6 @@
     "hitKeyword": "미군 F-16 호르무즈 추락",
     "hitAt": "2026-12-05T11:30:00+09:00",
     "leadMin": 4579
-   },
-   {
-    "keyword": "국제유가 호르무즈 상승",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 3145
-   },
-   {
-    "keyword": "미군",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 1494
-   },
-   {
-    "keyword": "이서진 화사 실물",
-    "hitKeyword": "이서진 화사 칭찬",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 171
-   },
-   {
-    "keyword": "호르무즈 추락 조종사 구조",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 61
-   },
-   {
-    "keyword": "미 F-16 추락",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 41
    }
   ]
  }
