@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T06:51:11.255Z",
+ "builtAt": "2026-12-05T07:01:14.716Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "한준호 비하 발언 논란",
+   "keyword": "한준호 고발",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 23,
+   "articles90": 10,
    "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-05T05:23:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-05T05:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전세계에 알려진 한준호 발언...\"싱가포르, 세상 가장 더러운 인종들 모...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-05T06:48:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133601"
+     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-05T06:46:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546093"
     },
     {
-     "title": "한준호 '싱가포르인 비하' 발언 논란…SCMP도 보도",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852400?sid=104"
+     "title": "한준호 행안부 장관 후보자 '학력 누락 논란'…중수청에 고발장 접수",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-05T06:38:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122959"
     },
     {
-     "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T06:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205151734828"
-    }
-   ]
-  },
-  {
-   "keyword": "왈츠 백악관 대변인 지명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-05T05:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 최대 300% 관세 다시 꺼냈다…마이크 왈츠 백악관 대변인 지명",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633744"
-    },
-    {
-     "title": "트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767638?sid=104"
-    },
-    {
-     "title": "'시그널 게이트' 왈츠 주유엔 대사, 백악관 대변인 지명돼",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-05T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362317?sid=104"
+     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933340?sid=102"
     }
    ]
   },
   {
    "keyword": "FIFA 실사단 축구협회장 선거",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-05T05:28:00.000Z",
+   "firstArticleAt": "2026-12-05T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FIFA-AFC \"내년 2분기 이내 회장선거‥중심은 축구협회\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T06:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/214/0001540212"
+    },
     {
      "title": "FIFA·AFC 실사단 \"내년 2분기 내 축협회장 선거... 독립성·자율성 보장...",
      "press": "starnewskorea.com",
@@ -97,51 +72,45 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-05T05:50:00.000Z",
      "link": "https://www.newspim.com/news/view/20261205000082"
-    },
-    {
-     "title": "FIFA 실사단, 내년 2분기 내 축구협회장 선거 희망…'독립성' 중요",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T05:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/057/0001981318"
     }
    ]
   },
   {
-   "keyword": "한일 드림 플레이어즈 2026",
+   "keyword": "2026 행복나눔 플리마켓",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T06:19:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사진]'한일 드림 플레이어즈 게임' 일본 니시 도시히사 감독",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T06:44:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649756"
-    },
-    {
-     "title": "김태균, 한일전 3점포",
+     "title": "'2026 행복나눔 플리마켓'",
      "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:39:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365361"
+     "publishedAt": "2026-12-05T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365352?sid=102"
     },
     {
-     "title": "한일 레전드 선수 자녀들과 시구-시포[포토]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T06:30:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002087299"
+     "title": "행복나눔 플리마켓 둘러보는 시민들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365351?sid=102"
+    },
+    {
+     "title": "2026 행복나눔 플리마켓",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328561?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2035,
+  "flagged": 2036,
   "matched": 1008,
   "avgLeadMin": 666,
   "recent": [
