@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T10:52:37.883Z",
+ "builtAt": "2026-12-05T11:02:41.277Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "지하철서 폭행당한 중국계",
+   "keyword": "김도균 승강 PO",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T09:24:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T10:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 브루클린 중국계 요리사 폭행 사망…CCTV 공개되자 12세 처벌 놓고...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T10:46:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180663"
+     "title": "비기지 못하고 홈서 ‘완패’, 광주와의 ‘승강 PO’ 향하는 김도균 감...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-05T11:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001285650"
     },
     {
-     "title": "뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-05T10:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493594?sid=104"
+     "title": "[IS 패장] '승격 직행 좌절→승강 PO행' 김도균 서울E 감독 \"팬·선수들에...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T11:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/241/0003545375"
     },
     {
-     "title": "뉴욕 지하철서 10대들 집단 폭행…중국계 셰프 치료받다 숨져",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835528?sid=104"
+     "title": "'승강 PO행' 김도균 감독, \"내 부족함, 팬들께 죄송하다\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T10:52:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890790"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕 지하철 폭행 사망 중국계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T09:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 지하철서 10대들에 폭행당한 40대 중국계 男 숨져…'2급 살인' 기소...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-05T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122960?sid=104"
+    },
+    {
+     "title": "\"10대들에 맞아 숨진 中남성\"...'뉴욕 지하철 참변'에 21억 모여",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420717?sid=104"
+    },
+    {
+     "title": "뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307534?sid=104"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-05T09:30:00.000Z",
+   "firstArticleAt": "2026-12-05T10:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청년 10명 중 6명 “육아휴직·근로시간 단축 이용 어렵다”",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-05T11:00:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=544647"
+    },
     {
      "title": "서울시 수돗물 ‘아리수’ 음악으로 홍보…청년 뮤지션 5팀 참여 앨범 ‘...",
      "press": "biz.heraldcorp.com",
@@ -65,19 +103,13 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-05T10:36:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850197"
-    },
-    {
-     "title": "이상일 시장, 경희대 초청 특강서 청년들에게 관찰력·상상력 강조…\"도...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-05T10:20:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149929"
     }
    ]
   },
   {
-   "keyword": "F-16, 호르무즈서 격추",
+   "keyword": "호르무즈서 F-16 격추",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -107,45 +139,13 @@
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
+   "keyword": "민희진 무아지경 취소",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-05T09:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 태권도 유네스코 등재에 국민의힘 \"언제까지 尹 탓 할 건가\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-05T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194603?sid=100"
-    },
-    {
-     "title": "한지 문화 유네스코 등재…북한 태권도도 이름 올려",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-05T10:12:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74030"
-    },
-    {
-     "title": "李 “尹정부, 태권도 공동등재 활동 안해”...국힘 “또 前정부 책임론...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-05T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837874?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "민희진 콘텐츠 돌연 취소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
    "firstArticleAt": "2026-12-05T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -171,41 +171,41 @@
    ]
   },
   {
-   "keyword": "날아가고 이정표 제주서",
+   "keyword": "파키스탄 광산 인질극",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T09:49:00.000Z",
+   "firstArticleAt": "2026-12-05T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지붕 날아가고 이정표 부러지고...제주서 강풍 피해 속출",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442586?sid=102"
+     "title": "파키스탄 무장단체, 남서부 광산 습격…외국인 등 30여명 붙잡고 ‘인질...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307536?sid=104"
     },
     {
-     "title": "지붕 날아가고 이정표 부러지고…제주서 강풍 피해 속출",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933366?sid=102"
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여 명 붙잡고 인질극",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655541?sid=104"
     },
     {
-     "title": "주택 지붕 날아가고 가로수 꺾여…강풍에 항공기 결항 속출",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-05T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275124?sid=102"
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-05T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482238?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2031,
+  "flagged": 2036,
   "matched": 1028,
   "avgLeadMin": 677,
   "recent": [
