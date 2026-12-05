@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T17:04:41.292Z",
+ "builtAt": "2026-12-05T17:14:44.919Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-05T15:36:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T15:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘미스터 션샤인’ 이호재, 85세 일기로 별세…‘연극인생 60년’ 거목",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T17:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062881?sid=102"
+    },
     {
      "title": "‘미스터 션샤인 고사홍 대감’ 이호재 별세, 연극 열연 하루 만에 회복...",
      "press": "newsen.com",
@@ -33,12 +39,6 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-05T16:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004130874"
-    },
-    {
-     "title": "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-05T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614721?sid=103"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-05T15:56:00.000Z",
    "exclusive": true,
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-05T15:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "OKX, 미국 통화감독청에 신탁은행 인가 신청…사업계획은 비공개, 승인...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T17:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180705"
+    },
     {
      "title": "토큰터미널, 아르테미스 가상자산 데이터 사업 인수 계약",
      "press": "jemin.com",
@@ -97,12 +103,6 @@
      "press": "tournews21.com",
      "publishedAt": "2026-12-05T16:44:00.000Z",
      "link": "https://www.tournews21.com/news/articleView.html?idxno=149937"
-    },
-    {
-     "title": "장흥군, 농어촌기본소득 시범사업 선정…월 17만원 지급",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T16:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089722"
     }
    ]
   },
@@ -112,13 +112,19 @@
     "google",
     "daum"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-05T15:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박준용, 김동현 이어 한국인 역대 두 번째 UFC 10승 달성",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T17:05:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/018/0006420726"
+    },
     {
      "title": "‘UFC' 아데산야 대 코필로프, 맞대결 중계 티빙",
      "press": "enter.etoday.co.kr",
@@ -130,12 +136,6 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-05T16:16:00.000Z",
      "link": "https://m.sports.naver.com/general/article/477/0000642525"
-    },
-    {
-     "title": "박준용, 1년 2개월 만에 UFC 복귀…10승·통산 20승 도전",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T15:52:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629756"
     }
    ]
   }
