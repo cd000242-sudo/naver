@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T10:22:27.420Z",
+ "builtAt": "2026-12-05T10:32:30.953Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "11번가 개인정보 유출",
@@ -17,88 +17,90 @@
     "nate",
     "daum"
    ],
-   "articles90": 41,
-   "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-05T08:54:00.000Z",
+   "articles90": 40,
+   "recent20": 3,
+   "press": 40,
+   "firstArticleAt": "2026-12-05T09:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11번가 보안 사고 터졌다…7,485명 정보 노출에 피해 보상 절차 안내",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T10:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850182"
+     "title": "11번가도 개인정보 유출…판매자·고객 7485명 피해",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-05T10:28:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730799"
     },
     {
-     "title": "11번가도 개인정보 유출 사고…고객·판매자 7458명 정보 샜다",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-05T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558703?sid=101"
+     "title": "11번가서 7485명 정보 유출…피해자 대부분 판매자",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-05T10:24:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=416969"
     },
     {
-     "title": "11번가, 외부 비정상 접근에 7485명 개인정보 유출",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-05T10:06:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123505"
+     "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209617?sid=101"
     }
    ]
   },
   {
    "keyword": "대구 FC K리그1 승격",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 70,
-   "recent20": 11,
-   "press": 31,
+   "articles90": 82,
+   "recent20": 19,
+   "press": 32,
    "firstArticleAt": "2026-12-05T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[SPO 현장] '진짜 하기 싫다' 김도균 감독, 오늘 승격으로 끝내려고 했건...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T10:18:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000642506"
+     "title": "'1골 1도움' 고재현, 대구FC의 1부 복귀 이끌다",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-05T10:31:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/047/0002538476"
     },
     {
-     "title": "최성용 대구FC 감독 \"오늘이 이렇게 좋은 하루가 될지 몰랐다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-05T10:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016482236"
+     "title": "[IS 스타] '10월 전역→승격 주역' 고재현 \"레전드 세징야, K리그2서 은퇴...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T10:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/241/0003545373"
     },
     {
-     "title": "[대구FC, K리그1 귀환] 최성용 감독 “어떤 말을 해야할지 모를 정도로 ...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-05T10:14:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261205024004822"
+     "title": "'대구의 아들' 고재현이 해냈다, 세라핌과 2골 합작→서울 이랜드 2-0 격...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T10:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002087364"
     }
    ]
   },
   {
    "keyword": "F-16, 호르무즈서 격추",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T08:53:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-05T09:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T10:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524135?sid=104"
+    },
     {
      "title": "협상 멈춘 호르무즈 무력 충돌… 미 F-16 추락에 확전 우려",
      "press": "newscj.com",
      "publishedAt": "2026-12-05T10:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
-    },
-    {
-     "title": "호르무즈서 美 F-16 추락··· '미군 오인사격'·'방공망 격추' 이란 측...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-05T09:42:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563283"
     },
     {
      "title": "호르무즈서 미국 전투기 추락‥\"격추\"·\"오인사격\" 엇갈려",
@@ -109,13 +111,44 @@
    ]
   },
   {
+   "keyword": "한준호 발언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T09:09:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365485?sid=100"
+    },
+    {
+     "title": "'학력 누락' 중수청 고발에 외신 보도까지…한준호 '첩첩산중'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T10:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524131?sid=100"
+    },
+    {
+     "title": "한준호 \"더러운 인종\" 발언 외신도 보도…'학력 의혹'은 고발당해",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655520?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "청년",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-05T09:04:00.000Z",
    "exclusive": false,
@@ -147,7 +180,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-05T09:14:00.000Z",
    "exclusive": false,
@@ -174,40 +207,41 @@
    ]
   },
   {
-   "keyword": "한준호 외신 비하 발언 논란",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T09:09:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T09:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해외 번진 ‘한준호 말’ 논란…여야 충돌",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369759?sid=100"
+     "title": "한지 문화 유네스코 등재…북한 태권도도 이름 올려",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-05T10:12:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74030"
     },
     {
-     "title": "“더러운 인종” 한준호 발언…인종 비하 논란 외신 번졌다",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369750?sid=115"
+     "title": "李 “尹정부, 태권도 공동등재 활동 안해”...국힘 “또 前정부 책임론...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-05T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837874?sid=100"
     },
     {
-     "title": "'학력·이력세탁·인종비하' 의혹 한준호, 고발에 '외교 문제' 우려",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-05T09:30:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327500/?sc=Naver"
+     "title": "유네스코 인류무형유산 예순 건 추가…한지 포함",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852418?sid=103"
     }
    ]
   },
   {
    "keyword": "지하철서 폭행당한 중국계",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -238,12 +272,45 @@
    ]
   },
   {
+   "keyword": "기프트",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T09:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 꼴찌 야구부 맡은 김우빈…'기프트' 흥행 홈런 칠까",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T10:14:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890788"
+    },
+    {
+     "title": "김우빈X서은수 '기프트', 오늘(5일) 첫 방송…인물관계도→OTT?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T09:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294444"
+    },
+    {
+     "title": "김우빈, 야구 유니폼 입고 훈훈한 미소…'기프트' 오늘 첫 방송 [N샷]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T09:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009328626"
+    }
+   ]
+  },
+  {
    "keyword": "민희진 콘텐츠 돌연 취소",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-05T09:34:00.000Z",
    "exclusive": false,
@@ -302,38 +369,6 @@
    ]
   },
   {
-   "keyword": "마이진 불후 눈물",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여의도 챔피언스 불후의 명곡…성리x나태주·태진아 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612050133"
-    },
-    {
-     "title": "이찬원 깜짝, 파격적인 무대 선보인 마이진에 홍경민 \"'불후' 13년 역사...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294424"
-    },
-    {
-     "title": "마이진, ‘불후’ 첫 출연부터 역대급 사건 터졌다! 결국 왈칵 눈물",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T09:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330251"
-    }
-   ]
-  },
-  {
    "keyword": "기현 원필 AAA2026",
    "sources": [
     "daum"
@@ -368,8 +403,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2034,
-  "matched": 1021,
+  "flagged": 2030,
+  "matched": 1020,
   "avgLeadMin": 681,
   "recent": [
    {
