@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T12:33:10.615Z",
+ "builtAt": "2026-12-05T12:43:13.635Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "1253회 로또 당첨 번호",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 32,
-   "recent20": 8,
+   "recent20": 1,
    "press": 27,
    "firstArticleAt": "2026-12-05T11:42:00.000Z",
    "exclusive": false,
@@ -45,13 +45,12 @@
   {
    "keyword": "웅진씽크빅, 개인정보 212건 유출",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 5,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T11:06:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,74 +75,9 @@
    ]
   },
   {
-   "keyword": "기프트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T11:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김우빈·서은수, '기프트' 선물 같은 케미",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-05T12:30:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944565"
-    },
-    {
-     "title": "'기프트' 김우빈, 오동재 은퇴 발표에 진땀...서현우 \"구속만 올리면 될...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T12:28:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787422"
-    },
-    {
-     "title": "‘기프트’ 김우빈, 성과주의자 서현우에 작심 발언",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T12:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330266"
-    }
-   ]
-  },
-  {
-   "keyword": "어린이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 강북구·서울사이버대, 어린이 무료 발레교실 운영",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-05T12:26:00.000Z",
-     "link": "https://www.naeil.com/news/read/611288?ref=naver"
-    },
-    {
-     "title": "[문화기획]고양시, 어린이 문화체험부터 청년작가 실험예술까지…문화...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-05T12:22:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149934"
-    },
-    {
-     "title": "바운스·씨제이프레시웨이, 식음료 메뉴·어린이 요리 체험 공동 개발",
-     "press": "youngnong.co.kr",
-     "publishedAt": "2026-12-05T12:18:00.000Z",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72400"
-    }
-   ]
-  },
-  {
    "keyword": "젠슨 황 먼저 접근했다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 0,
@@ -173,34 +107,34 @@
    ]
   },
   {
-   "keyword": "UAE 유조선 피격",
+   "keyword": "기프트 김우빈 서현우",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:12:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"오만만 UAE 앞바다에서 유조선 잇단 피격\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T11:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442596?sid=104"
+     "title": "'기프트' 김우빈, 오동재 은퇴 발표에 진땀...서현우 \"구속만 올리면 될...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T12:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787422"
     },
     {
-     "title": "“UAE 앞바다서 이틀 새 유조선 3척 피격”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T11:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733006?sid=104"
+     "title": "‘기프트’ 김우빈, 성과주의자 서현우에 작심 발언",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T12:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330266"
     },
     {
-     "title": "오만만 UAE 앞바다서 유조선 잇단 피격…\"미확인 발사체\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T11:12:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888241"
+     "title": "‘기프트’ 서현우·권해효·이광수·정용검·박용택 특별출연",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-05T12:10:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306231"
     }
    ]
   },
@@ -209,13 +143,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-05T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "시민 곁을 지켜온 80년…대구시의사회, 창립 80주년 기념 기획전시",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-05T12:34:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567384"
+    },
     {
      "title": "대구의사회 창립 80주년 기념 기획전시회 개막",
      "press": "tbc.co.kr",
@@ -223,25 +163,51 @@
      "link": "https://www.tbc.co.kr/news/view?pno=20261205150615AE09657&id=214197"
     },
     {
-     "title": "대구시의사회 창립 80주년 '시민의 곁에서, 기록으로 읽는 진심(眞心)' ...",
+     "title": "대구시의사회 창립 80주년 기념 기획전 개막",
      "press": "news1.kr",
      "publishedAt": "2026-12-05T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328668?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009328667?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고발당한 한준호 민주당",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T11:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307540?sid=100"
     },
     {
-     "title": "대구시의사회 창립 80주년 기획전 축하하는 내빈",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328671?sid=102"
+     "title": "국민의힘, '학력 논란' 한준호 고발 추진…민주당 \"무리한 정치공세\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852428?sid=100"
+    },
+    {
+     "title": "한준호에 \"사기 범죄 드라마\"…\"학력 위조 아냐\" 반박",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408338?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
-  "matched": 1028,
-  "avgLeadMin": 678,
+  "flagged": 2039,
+  "matched": 1025,
+  "avgLeadMin": 679,
   "recent": [
    {
     "keyword": "신의 구슬",
