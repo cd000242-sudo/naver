@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T10:42:34.495Z",
+ "builtAt": "2026-12-05T10:52:37.883Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,81 +11,23 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "최성용 승격",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 38,
-   "recent20": 11,
-   "press": 21,
-   "firstArticleAt": "2026-12-05T09:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 이랜드, 홈에서 대구에 0-2 패배로 승격 놓쳐…K리그1 광주와 승강...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T10:36:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180662"
-    },
-    {
-     "title": "[kpo.interview] '재현아 고생했다' 대구 승격 일군 고재현…\"전역 전부터...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-05T10:34:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000090958"
-    },
-    {
-     "title": "대구에 승격 안긴 최성용 감독, \"세징야의 헌신과 희생이 팀 묶어\"",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-05T10:34:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890789"
-    }
-   ]
-  },
-  {
-   "keyword": "F-16, 호르무즈서 격추",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T09:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
-    },
-    {
-     "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524135?sid=104"
-    },
-    {
-     "title": "협상 멈춘 호르무즈 무력 충돌… 미 F-16 추락에 확전 우려",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T10:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
-    }
-   ]
-  },
-  {
    "keyword": "지하철서 폭행당한 중국계",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-05T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 브루클린 중국계 요리사 폭행 사망…CCTV 공개되자 12세 처벌 놓고...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T10:46:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180663"
+    },
     {
      "title": "뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해",
      "press": "etnews.com",
@@ -93,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/030/0003493594?sid=104"
     },
     {
-     "title": "뉴욕 지하철서 10대들에 집단 폭행…40대 중국계 셰프 사망",
+     "title": "뉴욕 지하철서 10대들 집단 폭행…중국계 셰프 치료받다 숨져",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-05T10:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002835528?sid=104"
-    },
-    {
-     "title": "美 뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655537?sid=104"
     }
    ]
   },
@@ -111,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-05T09:14:00.000Z",
+   "firstArticleAt": "2026-12-05T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,14 +75,46 @@
    ]
   },
   {
-   "keyword": "북한 태권도 유네스코 등재",
+   "keyword": "F-16, 호르무즈서 격추",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-05T09:20:00.000Z",
+   "firstArticleAt": "2026-12-05T09:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
+    },
+    {
+     "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T10:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524135?sid=104"
+    },
+    {
+     "title": "협상 멈춘 호르무즈 무력 충돌… 미 F-16 추락에 확전 우려",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T10:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 태권도 유네스코 등재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T09:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-05T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'민희진 출연' 콘텐츠 돌연 취소…김간지 \"어른들의 사정\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-05T10:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362338?sid=103"
+    },
     {
      "title": "민희진 출연 예고했던 콘텐츠, 본편 공개 직전 돌연 폐지…토스 \"사업적...",
      "press": "sportschosun.com",
@@ -193,12 +167,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-05T10:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/410/0001149302"
-    },
-    {
-     "title": "토스, '민희진 출연' 콘텐츠 돌연 취소 \"사업적 관계 고려해 결정\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T09:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642502"
     }
    ]
   },
@@ -237,7 +205,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2032,
+  "flagged": 2031,
   "matched": 1028,
   "avgLeadMin": 677,
   "recent": [
