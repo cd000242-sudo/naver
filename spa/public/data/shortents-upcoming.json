@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T01:09:12.586Z",
+ "builtAt": "2026-12-05T01:19:17.019Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,10 +18,16 @@
    "articles90": 23,
    "recent20": 2,
    "press": 22,
-   "firstArticleAt": "2026-12-04T23:44:00.000Z",
+   "firstArticleAt": "2026-12-04T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451122?sid=104"
+    },
     {
      "title": "[마켓펄스] AI 불안 다시 덮친 월가...엔비디아 7.8% 급락에 나스닥 2%대...",
      "press": "ntoday.co.kr",
@@ -33,12 +39,70 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-05T00:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002732913?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 학력",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 10,
+   "press": 21,
+   "firstArticleAt": "2026-12-05T00:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'학력 누락' 한준호, 중수청에 고발 당해",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-05T01:16:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321598"
     },
     {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-05T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013626?sid=101"
+     "title": "‘원광보건대 졸업 이력 누락’ 한준호 행안부 장관 후보자...중수청에...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T01:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657220"
+    },
+    {
+     "title": "'원광보건대 졸업 누락' 한준호, 중수청에 고발돼",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-05T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614679?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "페리조브 북미 확산",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-05T00:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코로나 19 변이 페리조브…한국 영향?",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T01:10:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050101"
+    },
+    {
+     "title": "북미서 코로나19 변이 '페리조브' 확산…전염력 높아",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217248?sid=104"
+    },
+    {
+     "title": "북미서 코로나19 변이 '페리조브' 확산…\"주의 놓아선 안돼\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981290?sid=104"
     }
    ]
   },
@@ -47,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 16,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
    "firstArticleAt": "2026-12-04T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'가능한 사랑' 크리틱스초이스 작품상·여우주연상 후보",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-05T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/047/0002538435"
+    },
     {
      "title": "전도연 여우주연상 도전…'가능한 사랑' 美 크리틱스 초이스 3개 부문 후...",
      "press": "nocutnews.co.kr",
@@ -65,12 +135,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-05T01:04:00.000Z",
      "link": "https://m.entertain.naver.com/article/410/0001149257"
-    },
-    {
-     "title": "‘가능한 사랑’, 오스카 청신호… 크리틱스 초이스 3개 부문 후보",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T00:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420645"
     }
    ]
   },
@@ -80,13 +144,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 3,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-04T23:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'김민재 풀타임' 바이에른 뮌헨, 파더보른에 진땀승...선두 복귀",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T01:18:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/018/0006420648"
+    },
     {
      "title": "'김민재 풀타임 무실점 수비' 뮌헨, 파더보른 1-0 꺾고 개막 12경기 연속...",
      "press": "mediapen.com",
@@ -98,12 +168,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-05T01:00:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850082"
-    },
-    {
-     "title": "'김민재 풀타임' 뮌헨, 파더보른 꺾고 개막 12경기째 무패",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T00:58:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/055/0001408265"
     }
    ]
   },
@@ -112,13 +176,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T23:44:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T23:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "손흥민 새 사령탑은 LAFC 두 번 꺾고 우승한 감독",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-05T01:10:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261204170921082"
+    },
     {
      "title": "LAFC, 셀틱서 8경기 만에 경질된 낭시 감독 선임…MLS컵 우승 이력 앞세...",
      "press": "wikitree.co.kr",
@@ -130,12 +200,6 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-05T01:06:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110228691355"
-    },
-    {
-     "title": "‘손흥민 활용법 다를까’ 손흥민의 LAFC ‘우승 사령탑’ 낭시 감독 선...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T01:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000762829"
     }
    ]
   },
@@ -147,15 +211,15 @@
    "articles90": 9,
    "recent20": 5,
    "press": 9,
-   "firstArticleAt": "2026-12-05T00:08:00.000Z",
+   "firstArticleAt": "2026-12-05T00:23:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "렉서스 ES·NX 동반 질주…일본차, 한국 시장 반등하나",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-05T01:04:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120411082059948"
+     "title": "마운자로 사러 일본행…일라이 릴리 \"日당뇨환자 공급부담 우려\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-05T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547775?sid=101"
     },
     {
      "title": "에어프레미아, 인천~호치민 운항재개...일본항공, 'APEX 5성급 글로벌 항...",
@@ -164,10 +228,10 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=787373"
     },
     {
-     "title": "최준용, 일본에 새 둥지…'이현중 전 소속팀' 나가사키와 계약",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000933243"
+     "title": "렉서스 ES·NX 동반 질주…일본차, 한국 시장 반등하나",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411082059948"
     }
    ]
   },
@@ -176,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T23:40:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,13 +266,77 @@
      "link": "https://www.tfmedia.co.kr/news/article.html?no=209495"
     }
    ]
+  },
+  {
+   "keyword": "개",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T00:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-05T00:46:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209496"
+    },
+    {
+     "title": "[속보] 2년 4개월 만 비트코인 5만달러 깨졌다…AI 암호위협 영향",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062852?sid=101"
+    },
+    {
+     "title": "[속보] '반토막' 비트코인 5만 달러 깨졌다…2년4개월 만에 처음",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655438?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "진성 아내 재력과 결혼",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "진성 \"♥아내, 별장·아파트·현금 재력가...경제권은 따로\"('전현무계획...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T01:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642467"
+    },
+    {
+     "title": "진성 “아내, 첫인상 마음에 안들었지만…재력 있었다” 결혼 이유가",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773691"
+    },
+    {
+     "title": "진성 \"팬이었던 아내..별장·아파트, 재력 자랑에 결혼 결심\" [전현무계...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492095"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2020,
-  "matched": 991,
-  "avgLeadMin": 681,
+  "flagged": 2021,
+  "matched": 990,
+  "avgLeadMin": 682,
   "recent": [
    {
     "keyword": "조세호, 연예인 할인 요구 사과",
