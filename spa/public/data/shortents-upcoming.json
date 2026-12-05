@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T22:06:34.861Z",
+ "builtAt": "2026-12-05T22:16:38.304Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "이마트 에브리데이 통합 매출 증가",
@@ -35,10 +35,10 @@
      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
     },
     {
-     "title": "이마트 에브리데이, 통합 매입 효과 '톡톡'…PL 매출 117%↑",
-     "press": "fnnews.com",
+     "title": "이마트 에브리데이, 합병 시너지 본격화…통합 PL 매출 두 배로",
+     "press": "inews24.com",
      "publishedAt": "2026-12-05T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614731?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/031/0001081501?sid=101"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
    "firstArticleAt": "2026-12-05T20:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "‘미군 13명 살인’ 포트후드 난사범 사형 집행…81년 만의 총살형",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-05T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135280?sid=104"
+    },
+    {
+     "title": "'육군 기지 총기 난사' 13명 살해, 전직 군의관에 총살형...2차 대전 이후...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-05T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000122976?sid=104"
+    },
+    {
      "title": "미군, 81년 만의 총살형…'포크후드 군기지 난사범' 사형",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-05T22:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004217302?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 공방",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외신까지 번진 한준호 발언…野 \"인생 날조\" 與 \"정치공세\"[오늘아침]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
     },
     {
-     "title": "美, 군기지 총기 난사범 니달 하산 총살형 집행",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209645?sid=104"
+     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307635?sid=100"
     },
     {
-     "title": "미군, ‘군 기지 난사’ 총격범 총살형…2차 대전 이후 최초 집행",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889427?sid=104"
+     "title": "한준호 '인종 비하' 논란 국경 넘었다… 홍콩·싱가포르 언론 보도",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455017"
     }
    ]
   }
