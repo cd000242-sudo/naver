@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T13:13:23.436Z",
+ "builtAt": "2026-12-05T13:23:26.855Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "로또 1등 16명 16억8143만원",
+   "keyword": "1253회 로또 당첨 번호",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T12:00:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 29,
+   "firstArticleAt": "2026-12-05T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1253회 로또 1등 16명 '대박'…당첨금 각 16억8천143만원",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T13:14:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888246"
+    },
     {
      "title": "1253회 로또 1등 16명 ‘16억8143만원’…광산구서 ‘자동’ 대박",
      "press": "kwangju.co.kr",
@@ -29,16 +35,10 @@
      "link": "http://www.kwangju.co.kr/article.php?aid=1796475900806036339"
     },
     {
-     "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T12:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773788?sid=102"
-    },
-    {
-     "title": "1253회 로또 1등 16명 당첨… 각 16.8억원 수령",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209622?sid=102"
+     "title": "로또 1253회 1등 16명…광주서도 16억 당첨",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T13:03:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090295"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T11:46:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,7 +81,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-05T11:55:00.000Z",
    "exclusive": false,
@@ -108,12 +108,44 @@
    ]
   },
   {
+   "keyword": "굿파트너2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T11:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 김소은 \"장나라, 결혼 생활 걸림돌...불륜녀 된 기분이었다...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T13:10:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787426"
+    },
+    {
+     "title": "‘굿파트너2’ 당돌한 김혜윤과 든든한 장나라의 미소",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-05T12:50:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306224"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤 본격 반격 개시…\"선 넘는 사람 밟아주는 ...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T12:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773334"
+    }
+   ]
+  },
+  {
    "keyword": "코로나19 페리조브 변이 확산",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-05T11:59:00.000Z",
    "exclusive": false,
@@ -138,13 +170,77 @@
      "link": "https://www.wikitree.co.kr/articles/1180671"
     }
    ]
+  },
+  {
+   "keyword": "마이진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T12:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마이진, 불후의 명곡 여의도 챔피언스 특집 우승",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T13:16:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050160"
+    },
+    {
+     "title": "마이진, '불후의 명곡' 여의도 챔피언스 1부 우승",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T13:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294546"
+    },
+    {
+     "title": "[불후의 명곡] 마이진, 우상 홍경민 앞에서 ‘흔들린 우정’ 열창~! 헌정...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-05T12:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082569"
+    }
+   ]
+  },
+  {
+   "keyword": "호르무즈 F-16 추락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T12:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미군 F-16 호르무즈서 추락…조종사 구조",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-05T12:52:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96662"
+    },
+    {
+     "title": "이란군 “미 F-16, 아군 F-16 미사일에 맞아 추락”…자국 매체 ‘격추’...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T12:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180678"
+    },
+    {
+     "title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487178?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 1024,
-  "avgLeadMin": 690,
+  "flagged": 2036,
+  "matched": 1022,
+  "avgLeadMin": 692,
   "recent": [
    {
     "keyword": "엄지원 부친상",
