@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T00:59:08.968Z",
+ "builtAt": "2026-12-05T01:09:12.586Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "F-16 조종사 구조",
+   "keyword": "엔비디아 분기보고서 지연",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-04T23:36:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-04T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 F-16 추락, 이란전쟁 격화되나?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T00:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294201"
+     "title": "[마켓펄스] AI 불안 다시 덮친 월가...엔비디아 7.8% 급락에 나스닥 2%대...",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-05T01:06:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131405"
     },
     {
-     "title": "美 F-16, 호르무즈 해협 인근서 추락…무인수상정이 조종사 구조",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852359?sid=104"
+     "title": "엔비디아, 젠슨황 논란에 분기보고서 제출 미뤘다…주가 7.8% 급락 [투자...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732913?sid=101"
     },
     {
-     "title": "美 F-16, 호르무즈 인근서 추락…트럼프 \"조종사 상태 양호\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365154?sid=104"
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T00:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013626?sid=101"
     }
    ]
   },
   {
-   "keyword": "크리틱스초이스 여우주연상 후보",
+   "keyword": "전도연, 여우주연상 후보",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-04T23:37:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-04T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전도연 여우주연상 도전…'가능한 사랑' 美 크리틱스 초이스 3개 부문 후...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217249?sid=103"
+    },
+    {
+     "title": "아시아 배우 첫 뉴욕비평가협회상 이어…전도연, 크리틱스초이스 후보",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149257"
+    },
     {
      "title": "‘가능한 사랑’, 오스카 청신호… 크리틱스 초이스 3개 부문 후보",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-05T00:58:00.000Z",
      "link": "https://m.entertain.naver.com/article/018/0006420645"
+    }
+   ]
+  },
+  {
+   "keyword": "김민재 뮌헨 1-0 승리",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-04T23:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김민재 풀타임 무실점 수비' 뮌헨, 파더보른 1-0 꺾고 개막 12경기 연속...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142633"
     },
     {
-     "title": "전도연, 또 일냈다…한국 배우 최초 '이 후보' 올랐다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T00:52:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180587"
+     "title": "김민재의 바이에른 뮌헨, 파더보른에 1-0 승리…올리세 결승골로 선두 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T01:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850082"
     },
     {
-     "title": "전도연, 크리틱스 초이스 후보…韓 최초 여우주연상 도전",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-05T00:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000132975"
+     "title": "'김민재 풀타임' 뮌헨, 파더보른 꺾고 개막 12경기째 무패",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T00:58:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/055/0001408265"
     }
    ]
   },
@@ -79,94 +112,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-04T23:30:00.000Z",
+   "articles90": 12,
+   "recent20": 6,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T23:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "계명문화대 경찰행정과 유도 동아리, 달서구청장기 대회 종합 우승 차지",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732911?sid=102"
+     "title": "LAFC, 셀틱서 8경기 만에 경질된 낭시 감독 선임…MLS컵 우승 이력 앞세...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T01:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180593"
     },
     {
-     "title": "[오피셜] 라이벌 팀으로 깜짝 이적…'다저스 2회 우승 멤버' 방출→깜짝...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T00:56:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/477/0000642464"
-    },
-    {
-     "title": "손흥민 뛰는 LAFC, 새 사령탑에 'MLS컵 우승' 낭시 감독 선임",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T00:55:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001408263"
-    }
-   ]
-  },
-  {
-   "keyword": "뮌헨 파더보른 제압",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'김민재 풀타임' 뮌헨, 파더보른 1-0 제압…개막 12경기 무패",
+     "title": "'손흥민 소속팀' LAFC, 새 사령탑으로 MLS컵 우승 경험 있는 낭시 감독 ...",
      "press": "stoo.com",
-     "publishedAt": "2026-12-05T00:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110228387622"
+     "publishedAt": "2026-12-05T01:06:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110228691355"
     },
     {
-     "title": "김민재 풀타임 활약…뮌헨, 파더보른 꺾고 분데스리가 선두 탈환",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T00:32:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787367"
-    },
-    {
-     "title": "‘김민재 풀타임’ 뮌헨, 파더보른 1-0 제압…개막 12경기 무패, 선두 복...",
+     "title": "‘손흥민 활용법 다를까’ 손흥민의 LAFC ‘우승 사령탑’ 낭시 감독 선...",
      "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T00:26:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000762824"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 해커 CIA FBI 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中 연계 해커들, AI로 CIA·FBI 뚫었다…미국 ‘비상’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732912?sid=104"
-    },
-    {
-     "title": "중국 연계 해커들, 미 CIA·FBI 해킹 정황… AI 보안 도구 악용",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981289?sid=104"
-    },
-    {
-     "title": "中 연계 해커, AI 도구로 美 CIA·FBI 전산망 공격…사이버 위협 확산",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852358?sid=104"
+     "publishedAt": "2026-12-05T01:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000762829"
     }
    ]
   },
@@ -175,104 +144,90 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T00:04:00.000Z",
+   "articles90": 9,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T00:08:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "마운자로 제조사, '한국인 원정구매'에 \"일본 당뇨환자 공급부담 우려\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540176?sid=104"
+     "title": "렉서스 ES·NX 동반 질주…일본차, 한국 시장 반등하나",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120411082059948"
     },
     {
-     "title": "‘시그널2’ 한국선 지운 조진웅, 일본선 ‘이재한’ 버젓이 등장",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T00:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153399"
+     "title": "에어프레미아, 인천~호치민 운항재개...일본항공, 'APEX 5성급 글로벌 항...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T01:04:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787373"
     },
     {
-     "title": "한국인들 ‘스시자로’ 일본 원정 싹쓸이에 제조사 “공급난 우려”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135222?sid=104"
+     "title": "최준용, 일본에 새 둥지…'이현중 전 소속팀' 나가사키와 계약",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000933243"
     }
    ]
   },
   {
-   "keyword": "개",
+   "keyword": "모덱서스 인수 막바지",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-04T23:33:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-04T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+     "title": "삼성전자, 모덱서스 인수에 왜 20조원?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T01:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294207"
+    },
+    {
+     "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 인수 막바지",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T00:48:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890734"
+    },
+    {
+     "title": "블룸버그 \"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
      "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-05T00:46:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209496"
-    },
-    {
-     "title": "[속보] 2년 4개월 만 비트코인 5만달러 깨졌다…AI 암호위협 영향",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062852?sid=101"
-    },
-    {
-     "title": "[속보] '반토막' 비트코인 5만 달러 깨졌다…2년4개월 만에 처음",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655438?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "러블리즈 진, 깜짝 결혼 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T23:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표… “평생 함께하고 싶은 사람 만나”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T00:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420642"
-    },
-    {
-     "title": "러블리즈 진, 일반인 연인과 깜짝 결혼 발표 \"평생 함께하고픈 사람\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-04T23:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642458"
-    },
-    {
-     "title": "러블리즈 진, 깜짝 결혼 발표 “평생 함께 하고 싶은 사람”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-04T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773689"
+     "publishedAt": "2026-12-05T00:14:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209495"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2021,
-  "matched": 992,
-  "avgLeadMin": 689,
+  "flagged": 2020,
+  "matched": 991,
+  "avgLeadMin": 681,
   "recent": [
+   {
+    "keyword": "조세호, 연예인 할인 요구 사과",
+    "hitKeyword": "박명수 연예인 커닝 폭로",
+    "hitAt": "2026-12-05T10:00:00+09:00",
+    "leadMin": 1555
+   },
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-05T10:00:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "러블리즈 진, 깜짝 결혼 발표",
+    "hitKeyword": "러블리즈 진 결혼 발표",
+    "hitAt": "2026-12-05T10:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "정을영",
     "hitKeyword": "박정수 정을영",
@@ -314,24 +269,6 @@
     "hitKeyword": "이강인 소신 발언",
     "hitAt": "2026-12-05T09:00:00+09:00",
     "leadMin": 8663
-   },
-   {
-    "keyword": "전국 강한 비 예보",
-    "hitKeyword": "전국 주말 강한 비",
-    "hitAt": "2026-12-05T09:00:00+09:00",
-    "leadMin": 112
-   },
-   {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 첫 방송",
-    "hitAt": "2026-12-05T09:00:00+09:00",
-    "leadMin": 31
-   },
-   {
-    "keyword": "엔비디아·오픈AI 악재로 나스닥 하락",
-    "hitKeyword": "오픈AI 매출 성장 둔화",
-    "hitAt": "2026-12-05T09:00:00+09:00",
-    "leadMin": 11
    }
   ]
  }
