@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T18:05:03.824Z",
+ "builtAt": "2026-12-05T18:15:07.440Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T16:39:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T16:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -42,44 +42,12 @@
      "link": "https://n.news.naver.com/mnews/article/029/0003062881?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "사업",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T16:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OKX, 미국 통화감독청에 신탁은행 인가 신청…사업계획은 비공개, 승인...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T17:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180705"
-    },
-    {
-     "title": "토큰터미널, 아르테미스 가상자산 데이터 사업 인수 계약",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T16:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850233"
-    },
-    {
-     "title": "박관열 광주시장, 민선 9기 시정 청사진 제시…숙원 철도사업 국가계획...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-05T16:44:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149937"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
-  "matched": 1013,
+  "flagged": 2039,
+  "matched": 1012,
   "avgLeadMin": 683,
   "recent": [
    {
