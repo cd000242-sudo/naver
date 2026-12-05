@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T03:50:09.226Z",
+ "builtAt": "2026-12-05T04:00:12.384Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "극좌극우 사익연합 문제",
@@ -16,24 +16,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 25,
+   "articles90": 22,
    "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-05T02:21:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-05T02:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"극과 극은 통한다…극좌·극우 사익 연합 심각\" 무슨 의미?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044112?sid=100"
+    },
     {
      "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
      "press": "donga.com",
      "publishedAt": "2026-12-05T03:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
-    },
-    {
-     "title": "[공존칼럼] ‘사익 연합’ 경계한 대통령의 경고, 민주공화정을 지키는...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L26120512194953ea"
     },
     {
      "title": "李대통령 \"극좌·극우 선동 사익 연합 경계··· 민주 공화정 지켜내야...",
@@ -49,13 +49,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T02:21:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "野 \"'스펙냥이' 한준호 사퇴해야\"… 與 \"저열한 정치공세 중단하라\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-05T03:50:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732374"
+    },
     {
      "title": "한준호 행안부 장관 후보자 중수청에 고발... 청문회 앞두고 논란 확산",
      "press": "dgmbc.com",
@@ -67,12 +73,6 @@
      "press": "kwnews.co.kr",
      "publishedAt": "2026-12-05T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001235596?sid=100"
-    },
-    {
-     "title": "‘원광보건대 졸업’ 누락 한준호, 공무집행방해 혐의 고발 당해",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
     }
    ]
   },
@@ -81,13 +81,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T02:21:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"극과 극은 통한다…극좌·극우 사익 연합 심각\" 무슨 의미?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044112?sid=100"
+    },
     {
      "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
      "press": "donga.com",
@@ -99,12 +105,38 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-05T02:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "롯데 이이무라 재계약",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T02:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[야구] 롯데, 아시아 쿼터 이이무라와 총액 20만달러 재계약",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T03:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454915"
     },
     {
-     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
+     "title": "롯데, 이이무라 쇼타와 20만달러 재계약…불펜 보강 선택",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T03:07:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090216"
+    },
+    {
+     "title": "롯데, 아시아쿼터 이이무라와 동행…20만 달러에 재계약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T03:06:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328448"
     }
    ]
   },
@@ -113,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T02:30:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-05T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,6 +169,38 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-05T03:26:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 연준 금리 인하",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T03:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-05T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837848?sid=101"
+    },
+    {
+     "title": "트럼프 “美에 공장 안지으면 300% 관세”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062861?sid=101"
+    },
+    {
+     "title": "트럼프, 연준에 금리인하 압박 “美 성장률 20%도 가능”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732945?sid=104"
     }
    ]
   },
@@ -171,45 +235,13 @@
      "link": "https://m.sports.naver.com/general/article/421/0009328432"
     }
    ]
-  },
-  {
-   "keyword": "부산 날씨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T02:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“수도권 최대 100㎜ 요란하게 쏟아진다”…주말 내내 날씨 심상치 않다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T03:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180607"
-    },
-    {
-     "title": "[부울경 오늘날씨] 6일까지 강한 비…돌풍·천둥·번개",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-05T03:16:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96656"
-    },
-    {
-     "title": "[날씨] 주말 내내 전국 '겨울 호우'...최대 120mm 이상 강한 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442482?sid=103"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2046,
-  "matched": 1003,
-  "avgLeadMin": 669,
+  "matched": 1002,
+  "avgLeadMin": 670,
   "recent": [
    {
     "keyword": "젠슨 황 청문회 무너진 이미지",
