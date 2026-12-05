@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T13:03:20.439Z",
+ "builtAt": "2026-12-05T13:13:23.436Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "로또 1등 16명 16억8143만원",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 1,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-05T12:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1253회 로또 1등 16명 ‘16억8143만원’…광산구서 ‘자동’ 대박",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-12-05T13:10:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1796475900806036339"
+    },
     {
      "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
      "press": "mk.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-05T12:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209622?sid=102"
-    },
-    {
-     "title": "로또 1253회 당첨번호 공개⋯1등 16명, 각각 16억8143만원",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T12:18:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657253"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T11:39:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,13 +80,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-05T11:55:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "로또 1253회 1등 16명…광주서도 16억 당첨",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T13:03:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090295"
+    },
     {
      "title": "로또 1253회 1등 16명 16억 원씩…대전·충남 각 1명",
      "press": "jbnews.com",
@@ -98,44 +104,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-05T12:18:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2657253"
-    },
-    {
-     "title": "로또 1253회 당첨번호 조회···'1등 16명 중 9명 자동'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-05T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558706?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "실버팰리스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T12:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "탐험·추리·액션 모두 담은 '실버 팰리스' 14일 출격...프리뷰 방송 공...",
-     "press": "fomos.kr",
-     "publishedAt": "2026-12-05T13:00:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/236/0000258444"
-    },
-    {
-     "title": "[실버 팰리스 프리뷰 上] 19세기 런던 추리물, 액션 게임을 만나다",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-05T12:52:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321616"
-    },
-    {
-     "title": "실버 팰리스 12월 14일 출시…킨텍스 AGF 체험 부스는 6일까지",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T12:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850213"
     }
    ]
   },
@@ -174,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2042,
-  "matched": 1027,
-  "avgLeadMin": 689,
+  "flagged": 2037,
+  "matched": 1024,
+  "avgLeadMin": 690,
   "recent": [
    {
     "keyword": "엄지원 부친상",
