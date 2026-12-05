@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T22:26:42.161Z",
+ "builtAt": "2026-12-05T22:36:45.405Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "이마트 에브리데이 통합",
+   "keyword": "미군 하산 총살형 집행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 23,
-   "firstArticleAt": "2026-12-05T21:00:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이마트·에브리데이 통합 시너지 가시화… PL 매출 117% 급증",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500823"
+     "title": "미군, 13명 살해한 전직 군의관 하산 총살형…2차 세계대전 이후 81년 만",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-05T22:34:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002035"
     },
-    {
-     "title": "이마트 에브리데이, 통합 자체브랜드 매출 117% 증가…이마트와 시너지...",
-     "press": "digitalchosun.dizzo.com",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
-    },
-    {
-     "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
-    }
-   ]
-  },
-  {
-   "keyword": "니달 하산 총살형",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T20:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "미군, 포트후드 총기 난사범 총살형 집행…81년 만",
      "press": "news.sbs.co.kr",
@@ -65,12 +40,6 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-05T22:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000135280?sid=104"
-    },
-    {
-     "title": "'육군 기지 총기 난사' 13명 살해, 전직 군의관에 총살형...2차 대전 이후...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-05T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122976?sid=104"
     }
    ]
   },
@@ -80,7 +49,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T22:02:00.000Z",
    "exclusive": false,
@@ -93,16 +62,16 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
     },
     {
-     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307635?sid=100"
-    },
-    {
      "title": "한준호 '인종 비하' 논란 국경 넘었다… 홍콩·싱가포르 언론 보도",
      "press": "newscj.com",
      "publishedAt": "2026-12-05T22:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3455017"
+    },
+    {
+     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307635?sid=100"
     }
    ]
   },
@@ -137,14 +106,52 @@
      "link": "https://m.entertain.naver.com/article/609/0001194845"
     }
    ]
+  },
+  {
+   "keyword": "이적",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-05T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘이적 후 첫 승’ 박준영 “오늘처럼 경기하면 모든 팀이 두려워할 것...",
+     "press": null,
+     "publishedAt": "2026-12-05T22:16:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000305673"
+    },
+    {
+     "title": "[영상] ‘부상 병동’ 뮌헨, 김민재로 버틴다… 겨울 이적시장에서 공격...",
+     "press": "weekly.donga.com",
+     "publishedAt": "2026-12-05T22:02:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/037/0000039266"
+    },
+    {
+     "title": "'前 삼성' 이마에 코치도 놀란 구자욱 이적…\"대구서 각광받던 선수인데...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T21:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328751"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1032,
-  "avgLeadMin": 701,
+  "flagged": 2041,
+  "matched": 1033,
+  "avgLeadMin": 700,
   "recent": [
+   {
+    "keyword": "맨유",
+    "hitKeyword": "맨유 포체티노 첫 승",
+    "hitAt": "2026-12-06T07:30:00+09:00",
+    "leadMin": 386
+   },
    {
     "keyword": "전력",
     "hitKeyword": "반도체 전력기기 주목",
@@ -198,12 +205,6 @@
     "hitKeyword": "거제 SUV 어린이 사망",
     "hitAt": "2026-12-06T06:30:00+09:00",
     "leadMin": 557
-   },
-   {
-    "keyword": "사업",
-    "hitKeyword": "AI 사업 4억 매출",
-    "hitAt": "2026-12-06T06:30:00+09:00",
-    "leadMin": 326
    }
   ]
  }
