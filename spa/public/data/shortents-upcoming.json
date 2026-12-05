@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T11:02:41.277Z",
+ "builtAt": "2026-12-05T11:12:44.542Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "대구 승격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 71,
+   "recent20": 9,
+   "press": 36,
+   "firstArticleAt": "2026-12-05T09:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'1골 1도움' 대구 승격 공신 고재현 \"세징야 2부 은퇴하는 것 용납 못 해...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T11:10:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014365497"
+    },
+    {
+     "title": "대구, '빗속 혈투' 완승...1년 만에 감격의 K리그1 복귀",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T11:08:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/052/0002442590"
+    },
+    {
+     "title": "[프로축구] 대구FC, 승격 PO서 서울 이랜드 2-0 제압…1년 만에 K리그1 복...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-05T11:06:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261205000114"
+    }
+   ]
+  },
   {
    "keyword": "김도균 승강 PO",
    "sources": [
     "daum"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 2,
    "press": 14,
    "firstArticleAt": "2026-12-05T10:08:00.000Z",
    "exclusive": false,
@@ -43,14 +75,47 @@
    ]
   },
   {
+   "keyword": "11번가 7485명 개인정보 유출",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T09:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-05T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251117?sid=101"
+    },
+    {
+     "title": "11번가도 뚫렸다…고객·판매자 7485명 개인정보 유출",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-05T10:44:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326578"
+    },
+    {
+     "title": "11번가도 개인정보 유출…판매자·고객 7485명 피해",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-05T10:28:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730799"
+    }
+   ]
+  },
+  {
    "keyword": "뉴욕 지하철 폭행 사망 중국계",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T09:37:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T09:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,49 +172,23 @@
    ]
   },
   {
-   "keyword": "호르무즈서 F-16 격추",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T09:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
-    },
-    {
-     "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524135?sid=104"
-    },
-    {
-     "title": "협상 멈춘 호르무즈 무력 충돌… 미 F-16 추락에 확전 우려",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T10:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
-    }
-   ]
-  },
-  {
    "keyword": "민희진 무아지경 취소",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-05T09:34:00.000Z",
+   "firstArticleAt": "2026-12-05T09:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김간지, 웹예능 공개 무산에 제작진 챙겼다…\"민희진 대표님은 곧 봬요...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T11:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087367"
+    },
     {
      "title": "'민희진 출연' 콘텐츠 돌연 취소…김간지 \"어른들의 사정\"",
      "press": "hankyung.com",
@@ -161,12 +200,70 @@
      "press": "sportschosun.com",
      "publishedAt": "2026-12-05T10:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/076/0004472663"
+    }
+   ]
+  },
+  {
+   "keyword": "호르무즈서 F-16 격추",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T10:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 “미군 전투기 F-16, 오인 사격해 또 다른 미군 F-16 격추”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013661?sid=104"
     },
     {
-     "title": "하이브 눈치 봤나… 토스, 민희진 출연 ‘무아지경’ 본편 공개 직전 백...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T10:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149302"
+     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
+    },
+    {
+     "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T10:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524135?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "마이진 불후의 명곡",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T10:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마이진 \"홍경민은 내 우상…처음으로 테이프 사기도\"(불후의 명곡)",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T10:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762873"
+    },
+    {
+     "title": "마이진, 홍경민 '흔들린 우정' 선곡 \"나의 우상...처음으로 테이프 산 가...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T10:46:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787415"
+    },
+    {
+     "title": "마이진, '불후의 명곡' 첫 출연서 눈물…우상 홍경민 앞에서 펼친 '흔들...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T10:45:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090282"
     }
    ]
   },
@@ -205,10 +302,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
+  "flagged": 2035,
   "matched": 1028,
-  "avgLeadMin": 677,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "주사",
+    "hitKeyword": "이승철 손주 사진 공개",
+    "hitAt": "2026-12-05T20:00:00+09:00",
+    "leadMin": 1506
+   },
+   {
+    "keyword": "한일 드림 플레이어즈 게임",
+    "hitKeyword": "한일 드림 플레이어즈 무승부",
+    "hitAt": "2026-12-05T20:00:00+09:00",
+    "leadMin": 309
+   },
    {
     "keyword": "남자친구 살해 후 자수한 30대 여성",
     "hitKeyword": "제천 남자친구 살해 검거",
@@ -256,18 +365,6 @@
     "hitKeyword": "제천 남자친구 살해 검거",
     "hitAt": "2026-12-05T19:30:00+09:00",
     "leadMin": 8
-   },
-   {
-    "keyword": "서울 지하철 5호선",
-    "hitKeyword": "뉴욕 지하철 폭행 사망",
-    "hitAt": "2026-12-05T19:00:00+09:00",
-    "leadMin": 2035
-   },
-   {
-    "keyword": "한일 드림 플레이어즈 전야제",
-    "hitKeyword": "놀면 뭐하니 전야제",
-    "hitAt": "2026-12-05T19:00:00+09:00",
-    "leadMin": 1376
    }
   ]
  }
