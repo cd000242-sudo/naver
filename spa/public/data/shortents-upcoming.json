@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T05:20:39.981Z",
+ "builtAt": "2026-12-05T05:30:43.324Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,162 +13,64 @@
   {
    "keyword": "트럼프 300% 관세 경고",
    "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 11,
-   "press": 42,
-   "firstArticleAt": "2026-12-05T03:55:00.000Z",
+   "articles90": 43,
+   "recent20": 8,
+   "press": 43,
+   "firstArticleAt": "2026-12-05T04:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"공장 안 지으면 300% 관세\"…\"한국도 관세로 미국 괴롭혀\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T05:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888229"
+     "title": "트럼프, 한국에 또 관세 경고…\"美에 공장 지어라\"",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-05T05:28:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922530"
+    },
+    {
+     "title": "트럼프 “美에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 압박",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-05T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369738?sid=104"
     },
     {
      "title": "트럼프 “미국서 공장 안 지으면 300% 관세”…한국도 언급",
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-05T05:18:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327495/?sc=Naver"
-    },
-    {
-     "title": "[속보] \"관세 최대 300% 때릴 것\" 트럼프, 한국 콕 집어 경고",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-05T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000106752?sid=101"
     }
    ]
   },
   {
-   "keyword": "한준호 누락",
+   "keyword": "한준호 후보자, 학력 누락 고발",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 6,
-   "press": 27,
+   "articles90": 15,
+   "recent20": 2,
+   "press": 14,
    "firstArticleAt": "2026-12-05T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여야, 한준호 학력 논란 놓고 정면충돌… 국힘 \"사퇴\" 민주 \"정치공세\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T05:16:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454932"
+     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933313?sid=102"
+    },
+    {
+     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발돼(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T05:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365305?sid=102"
     },
     {
      "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-05T05:06:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327494/?sc=Naver"
-    },
-    {
-     "title": "외신 번진 한준호 '인종 비하' 논란…홍콩 언론 \"더러운 인종\" 보도",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365300?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "FIFA·AFC 협회장 선거 예정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-05T03:55:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"협회 선거 치르면 역할 끝\" 박지성 K-축구혁신위원장 직접 밝혔다... 사...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T05:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003492124"
-    },
-    {
-     "title": "박지성 만난 FIFA·AFC 실사단 “축구협회가 선거 방식 결정해야”",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T05:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/119/0003162980"
-    },
-    {
-     "title": "FIFA·AFC \"축구협회장 선거는 협회가 결정\"…회장 선거 2분기 내 전망",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T05:11:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090244"
-    }
-   ]
-  },
-  {
-   "keyword": "거제 캠핑장에서 SUV가 어린이 치어",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T03:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "거제 캠핑장서 SUV가 어린이들 치어 여아 1명 ‘심정지’",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767635?sid=102"
-    },
-    {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 사망",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-05T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614704?sid=102"
-    },
-    {
-     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…1명 사망(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328510?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "페덱도 롯데 이적",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T04:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성 라이온즈, 구자욱 이어 크리스 페덱도 떠난다…우승 전력 재편 불...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T05:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850096"
-    },
-    {
-     "title": "삼성 떠난 크리스 페덱, 일본프로야구 지바 롯데 입단…KBO 통합우승 후...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T05:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294334"
-    },
-    {
-     "title": "구자욱 이어 크리스 페덱도 삼성과 이별…일본 지바 롯데행",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-05T04:50:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261205026224798"
     }
    ]
   },
@@ -206,44 +108,12 @@
    ]
   },
   {
-   "keyword": "법원장 탄핵 규탄",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘, 대법원장 탄핵 추진에 공세…\"헌법기관 독립성 훼손\"",
-     "press": "newswhoplus.com",
-     "publishedAt": "2026-12-05T05:00:00.000Z",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76249"
-    },
-    {
-     "title": "장동혁 \"조희대 탄핵은 삼권분립에 대한 탄핵\"…李 재판 재개 촉구",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-05T04:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905696"
-    },
-    {
-     "title": "장동혁 \"조희대 탄핵, 사법부·삼권분립에 대한 탄핵…李 재판 재개해야...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328490?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "캐디",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-05T04:42:00.000Z",
    "exclusive": false,
@@ -272,8 +142,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2043,
-  "matched": 1002,
+  "flagged": 2042,
+  "matched": 1001,
   "avgLeadMin": 660,
   "recent": [
    {
