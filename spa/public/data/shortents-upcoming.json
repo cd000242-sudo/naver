@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T15:04:00.176Z",
+ "builtAt": "2026-12-05T15:14:03.151Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T13:57:00.000Z",
    "exclusive": false,
@@ -39,6 +39,38 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-05T14:29:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003492553"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T14:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 지하철서 12살 소년 집단폭행에 숨진 40대 중국인…21억 성금 쏟아...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-05T15:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063618?sid=104"
+    },
+    {
+     "title": "뉴욕 지하철 집단폭행 피해자 사망…17세 용의자 2급 살인 기소 추진",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-05T15:10:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
+    },
+    {
+     "title": "엔비디아·오픈AI 발 'AI 쇼크'에 뉴욕증시 하락… 나스닥 2.4% 급락",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-05T14:44:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436346"
     }
    ]
   },
@@ -71,6 +103,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-05T13:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "차민지 결혼 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T13:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배우 차민지, 깜짝 결혼 발표 \"다음주에 식 올립니다\"..이상엽·이미도...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T14:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642519"
+    },
+    {
+     "title": "'고백부부' 장나라 언니 차민지 \"다음주에 결혼\" 깜짝 발표…이상엽도 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087396"
+    },
+    {
+     "title": "[전문] 깜짝 결혼 발표 또 나왔다..차민지, 직접 알린 “저 다음주 결혼...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T14:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649881"
     }
    ]
   },
@@ -110,8 +174,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
-  "matched": 1023,
+  "flagged": 2037,
+  "matched": 1022,
   "avgLeadMin": 680,
   "recent": [
    {
