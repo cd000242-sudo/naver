@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:11:39.927Z",
+ "builtAt": "2026-12-05T08:21:43.951Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "폭설 100만 관객 돌파",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 12,
    "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T06:44:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-05T06:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "현실은 폭우, 극장은 '폭설'⋯개봉 18일만 100만 돌파",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-05T08:14:00.000Z",
+     "link": "http://www.joynews24.com/view/2034261"
+    },
     {
      "title": "손익분기점 못 넘었지만..'폭설', 극장가 침체에도 100만 돌파 [공식]",
      "press": "osen.co.kr",
@@ -34,44 +40,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-05T08:06:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1180634"
-    },
-    {
-     "title": "영화 폭설, 개봉 18일 만에 100만 관객",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T08:03:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090260"
     }
    ]
   },
   {
-   "keyword": "한준호 인종 비하 발언",
+   "keyword": "우리카드 2연승",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 8,
+   "articles90": 11,
    "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T06:48:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-05T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스1번지] 한준호 학력 누락·이력 논란…중수청에 피고발도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933353?sid=100"
+     "title": "우리카드 1,2세트 따내고도 3,4세트 내준 끝에 '진땀승'",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-05T08:18:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/450/0000155826"
     },
     {
-     "title": "한준호, 15년 전 ‘싱가포르인 비하’ 발언…홍콩 언론도 다뤄",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-05T08:04:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261205022239231"
+     "title": "'비예나 39득점' 우리카드, OK저축은행에 풀세트 역전승…2연승 질주",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-05T08:10:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436338"
     },
     {
-     "title": "홍콩언론, 한준호 '인종혐오' 발언 보도. 파문 국제화",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-05T08:02:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240161"
+     "title": "비예나 39점 폭발…우리카드, OK저축은행에 풀세트 승리로 2연승·4위 도...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T08:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294402"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T06:49:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T06:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충북 증평군 다가구주택에서 가스 폭발 화재‥2명 부상",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540215?sid=102"
+    },
     {
      "title": "충북 증평 다가구주택서 폭발 사고…50대 주민 전신 화상·가스업체 직...",
      "press": "jemin.com",
@@ -98,12 +104,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-05T07:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009328583?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 42,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T06:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쯔위-성한빈, 'AAA 2026' 오늘의 MC[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492235"
     },
     {
-     "title": "증평 주택서 가스 폭발…2명 부상",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T07:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062870?sid=102"
+     "title": "'AAA 2026' 에이티즈, 이번엔 가슴으로 대만을 일으켰다",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T08:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496115"
+    },
+    {
+     "title": "우즈, 'AAA 2026' 출격[★포토]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T08:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492234"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-05T07:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'변준형 21점' 프로농구 정관장, 소노 완파…선두 삼성에 1경기 차 추격",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T08:19:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000933358"
+    },
     {
      "title": "'변준형 21점' 정관장, 소노에 23점 차 완승…LG는 KOGAS에 덜미",
      "press": "isplus.com",
@@ -130,24 +168,114 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-05T07:36:00.000Z",
      "link": "https://www.newspim.com/news/view/20261205000092"
-    },
-    {
-     "title": "변준형 21점 폭발…안양 정관장, 고양 소노 23점 차 완파하고 2위 수성",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T07:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294382"
     }
    ]
   },
   {
-   "keyword": "황재균 솔로 홈런",
+   "keyword": "코르티스 글로벌 아티스트",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-05T06:42:00.000Z",
+   "firstArticleAt": "2026-12-05T07:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코르티스, 테일러 스위프트도 제쳤다… 틱톡 연말 결산 세계 1위",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T07:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420707"
+    },
+    {
+     "title": "코르티스, 틱톡 연말 결산 ‘톱 글로벌 아티스트’ 1위",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T07:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773751"
+    },
+    {
+     "title": "방탄소년단 이끌고, 코르티스·아일릿 받쳤다…하이브 글로벌 성과 눈길",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T07:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762865"
+    }
+   ]
+  },
+  {
+   "keyword": "머니그라피",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T06:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민희진 출연 방송 찍어놓고 폐지한 머니그라피 논란",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-05T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139126?sid=103"
+    },
+    {
+     "title": "'머니그라피' 민희진 출연 콘텐츠, 돌연 공개 취소…\"사업적 관계 고려...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762866"
+    },
+    {
+     "title": "어른들의 사정?···머니그라피, 민희진 출연 방송 통째 폐지",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487162?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 엄호 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T07:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"졸업하지 않은 대학인 듯 오도\"… 한준호 엄호에 나선 민주당",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180703?sid=100"
+    },
+    {
+     "title": "'한준호 엄호' 나선 與, '학력 의혹' 제기한 나경원·주진우에 \"정치공세...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328600?sid=100"
+    },
+    {
+     "title": "與, 한준호 엄호…\"野 저열한 정치공세, 선거법 위반 단정 사과하라\"(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T07:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365423?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "황재균의 솔로 홈런",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T06:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,70 +296,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T07:29:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/003/0014365406"
-    }
-   ]
-  },
-  {
-   "keyword": "FIFA AFC 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T06:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "FIFA 실사단 \"내년 2분기 내에 협회장 선거…모든 결정의 주최는 축구협...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-05T07:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110235958523"
-    },
-    {
-     "title": "FIFA·AFC가 제시한 한국 축구 정상화의 길, \"내년 1분기 정관 개정→2분...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T07:23:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005649800"
-    },
-    {
-     "title": "FIFA-AFC \"내년 2분기 이내 회장선거‥중심은 축구협회\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T06:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/214/0001540212"
-    }
-   ]
-  },
-  {
-   "keyword": "전작권 환수 국민대회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T07:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "빗속에도 도심 곳곳 집회…'전작권 환수'·'대통령 퇴진' 목소리",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-05T07:38:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612051634502807139bf6e4b2_1"
-    },
-    {
-     "title": "빗속 도심 집회 이어져… 종로 전작권 환수·광화문 국민대회",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209611?sid=102"
-    },
-    {
-     "title": "빗줄기에도 도심 곳곳 집회…‘전작권 즉각 환수’ 촉구 등",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732978?sid=102"
     }
    ]
   },
@@ -270,7 +334,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
+  "flagged": 2035,
   "matched": 1009,
   "avgLeadMin": 663,
   "recent": [
