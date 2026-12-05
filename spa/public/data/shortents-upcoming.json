@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T06:21:00.776Z",
+ "builtAt": "2026-12-05T06:31:04.188Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
-  {
-   "keyword": "트럼프 300% 관세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 7,
-   "press": 29,
-   "firstArticleAt": "2026-12-05T04:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-05T06:16:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563279"
-    },
-    {
-     "title": "트럼프, 한국·중국·일본에 초고율 관세 압박…미국 공장 없으면 최대...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T06:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850099"
-    },
-    {
-     "title": "트럼프, 최대 300% 관세 경고… 외국 기업에 美 생산 압박",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-05T06:12:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002692"
-    }
-   ]
-  },
   {
    "keyword": "한준호 싱가포르 발언 논란",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 23,
+   "articles90": 24,
+   "recent20": 3,
+   "press": 24,
    "firstArticleAt": "2026-12-05T05:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 '싱가포르인 비하' 발언 논란…SCMP도 보도",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852400?sid=104"
+    },
     {
      "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
      "press": "ajunews.com",
@@ -65,24 +39,50 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-05T06:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000369741?sid=104"
-    },
-    {
-     "title": "홍콩 매체도 한준호 \"더러운 인종들\" 발언 보도…야권에선 \"외교 부담, ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T06:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180626"
     }
    ]
   },
   {
-   "keyword": "FIFA 실사단 축구협회장 선거 방식 결정",
+   "keyword": "트럼프 공장 안 지으면 300% 관세",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 22,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-05T05:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 또 한국 콕 집었다…\"美에 공장 안 지으면 관세 300%\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-05T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063609?sid=104"
+    },
+    {
+     "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T06:28:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890758"
+    },
+    {
+     "title": "트럼프, 한중일 거론하며 “美에 공장 안 지으면 300% 관세” 엄포",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-05T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837863?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA 실사단 축구협회장 선거",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
    "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T04:54:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-05T05:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T05:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
+  "flagged": 2037,
   "matched": 1009,
   "avgLeadMin": 666,
   "recent": [
