@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T09:22:05.639Z",
+ "builtAt": "2026-12-05T09:32:08.903Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "nate"
    ],
    "articles90": 12,
-   "recent20": 5,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-05T08:09:00.000Z",
    "exclusive": false,
@@ -35,10 +35,74 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005852415?sid=104"
     },
     {
-     "title": "이란군 \"미 F-16, 미군 오인 사격으로 추락\" 주장…트럼프는 \"격추 또는...",
-     "press": "mbn.mk.co.kr",
+     "title": "美 F-16 추락에 이란 “미군끼리 오인 사격”…격추 원인 놓고 엇갈린 주...",
+     "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-05T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981349?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/016/0002732992?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕 지하철 폭행 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T08:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487170?sid=104"
+    },
+    {
+     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
+    },
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 도시철도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T08:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 도시철도 무인 전동차 방화 시도에도 현장서 놓쳐… 안전관리 과제",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410489?sid=102"
+    },
+    {
+     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
+    },
+    {
+     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T07:53:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T08:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,49 +139,23 @@
    ]
   },
   {
-   "keyword": "뉴욕 지하철 폭행 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T08:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕 지하철서 10대 3명에게 폭행당한 40대 중국계 남성 사망",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889422?sid=104"
-    },
-    {
-     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
-    },
-    {
-     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T08:32:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
-    }
-   ]
-  },
-  {
    "keyword": "태권도",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T07:54:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T08:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한지, 유네스코 인류무형유산 등재…北 태권도도 이름 올려",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-05T09:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261205182431889"
+    },
     {
      "title": "유네스코 무형유산위원회 폐막…한국 한지·북한 태권도 등재, 차기 회...",
      "press": "jemin.com",
@@ -129,12 +167,6 @@
      "press": "kado.net",
      "publishedAt": "2026-12-05T08:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000215245?sid=103"
-    },
-    {
-     "title": "한지, 유네스코 인류무형유산 등재… 북한은 태권도",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T08:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209613?sid=102"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T08:03:00.000Z",
    "exclusive": false,
@@ -171,66 +203,34 @@
    ]
   },
   {
-   "keyword": "부산 도시철도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T08:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
-    },
-    {
-     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
-    },
-    {
-     "title": "부산도시철도 4호선 전동차 방화범 검거",
-     "press": "busanmbc.co.kr",
-     "publishedAt": "2026-12-05T08:22:00.000Z",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291678"
-    }
-   ]
-  },
-  {
    "keyword": "청년",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-05T07:54:00.000Z",
+   "firstArticleAt": "2026-12-05T08:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850176"
+    },
+    {
+     "title": "\"청년들과 함께 성평등\"...성평등부, 청공위 최종 보고회",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122974"
+    },
     {
      "title": "원주 백운아트홀서 국립청년극단 '햄릿'…6일까지 공연",
      "press": "jemin.com",
      "publishedAt": "2026-12-05T09:14:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850158"
-    },
-    {
-     "title": "2027년 공적주택 21만 8,000호 공급 계획…청년 월세 월 최대 20만원",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850149"
-    },
-    {
-     "title": "청년문화예술패스 12월 31일까지 사용…영화·도서 결제도 가능",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T08:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850137"
     }
    ]
   },
@@ -240,7 +240,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-05T08:46:00.000Z",
    "exclusive": false,
@@ -263,6 +263,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-05T09:00:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294420"
+    }
+   ]
+  },
+  {
+   "keyword": "여야, 한준호 학력 공방 격화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 야 \"한준호 학력세탁 고발\"…'연대 출신' 여당의원 \"동문 자랑스...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275122?sid=100"
+    },
+    {
+     "title": "여야, 한준호 '학력 기재' 공방 격화…野 \"고발 준비\" 與 \"악의적 왜곡\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657242"
+    },
+    {
+     "title": "한준호 논란에 여야 공방…“인생 날조” VS “저열한 정치공세” [이런...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732985?sid=100"
     }
    ]
   },
@@ -295,38 +327,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-05T08:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442578?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "파키스탄 무장단체 인질극",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T07:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파키스탄 광산에 무장단체 습격…외국인 등 30명 인질극",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217281?sid=104"
-    },
-    {
-     "title": "파키스탄 금광서 인질극…외국인 등 30명 억류",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T08:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773761?sid=104"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 습격…외국인 포함 30여명 인질극",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T07:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205165437864"
     }
    ]
   }
