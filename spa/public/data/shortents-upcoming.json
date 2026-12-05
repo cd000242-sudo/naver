@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T16:04:20.179Z",
+ "builtAt": "2026-12-05T16:14:23.566Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "배우 이호재 별세",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T14:35:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -50,7 +49,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-05T14:55:00.000Z",
    "exclusive": false,
@@ -109,6 +108,38 @@
    ]
   },
   {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T15:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "英 BBC “맨유, 전원 경기장 도착” 지연된 경기는 1시 35분 킥오프···...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T16:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153450"
+    },
+    {
+     "title": "맨유 팬들 선수단 버스 봉쇄…경영진 퇴진 압박",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-05T16:06:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96669"
+    },
+    {
+     "title": "맨유 팬들 버스 막아 코번트리전 킥오프 지연…구단 공식 발표",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-05T15:56:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629758"
+    }
+   ]
+  },
+  {
    "keyword": "뉴욕 지하철 폭행",
    "sources": [
     "signal.bz"
@@ -145,10 +176,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T14:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,45 +202,12 @@
      "link": "https://m.entertain.naver.com/article/477/0000642519"
     }
    ]
-  },
-  {
-   "keyword": "맨유",
-   "sources": [
-    "google",
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T15:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "맨유 팬들 버스 막아 코번트리전 킥오프 지연…구단 공식 발표",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T15:56:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629758"
-    },
-    {
-     "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T15:21:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001153447"
-    },
-    {
-     "title": "[오피셜] 포체티노 부임에도 달라진 건 없었다…참다못한 맨유 팬들 복...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-05T15:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227693"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1017,
+  "flagged": 2038,
+  "matched": 1016,
   "avgLeadMin": 682,
   "recent": [
    {
