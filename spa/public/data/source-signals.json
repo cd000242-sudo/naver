@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "이호재 별세",
-          "title": "이호재 별세",
-          "rawKeyword": "이호재 별세",
+          "keyword": "이호재 5일 별세",
+          "title": "이호재 5일 별세",
+          "rawKeyword": "이호재 5일 별세",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -50,11 +50,32 @@
         {
           "id": "naver-3",
           "rank": 3,
+          "keyword": "대구FC 1년 만에 K리그1 복귀",
+          "title": "대구FC 1년 만에 K리그1 복귀",
+          "rawKeyword": "대구FC 1년 만에 K리그1 복귀",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "1년 몇주",
+            "1년 퇴직금",
+            "1년 적금",
+            "듀오링고 1년",
+            "듀오링고 1년권",
+            "1년 렌트",
+            "1년차",
+            "시한부 1년"
+          ],
+          "expansionSeed": "대구FC"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "11번가 개인정보 유출",
           "title": "11번가 개인정보 유출",
           "rawKeyword": "11번가 개인정보 유출",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "개인정보유출",
@@ -69,76 +90,13 @@
           "expansionSeed": "11번"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "울브스 대 사우샘프턴",
-          "title": "울브스 대 사우샘프턴",
-          "rawKeyword": "울브스 대 사우샘프턴",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "울산 울브스",
-            "울브스팀",
-            "울브스맨즈헤어",
-            "울브스fc",
-            "미네소타 울브스",
-            "울브스 뜻",
-            "울브스파크",
-            "울브스 영화"
-          ],
-          "expansionSeed": "울브스"
-        },
-        {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "굿파트너 2",
-          "title": "굿파트너 2",
-          "rawKeyword": "굿파트너 2",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "굿파트너 2화 등장인물",
-            "굿파트너 2화 줄거리",
-            "굿파트너 2화",
-            "굿파트너 2회",
-            "굿파트너 2 시간",
-            "굿파트너 2화 배우",
-            "굿파트너 2회 등장인물",
-            "굿파트너 2화 조연"
-          ],
-          "expansionSeed": "굿파트너 2"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "사업자번호조회",
-          "title": "사업",
-          "rawKeyword": "사업",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "사업자번호조회",
-            "개인사업자 등록",
-            "사업자대출",
-            "사업 아이템",
-            "사업 시작",
-            "사업자등록증",
-            "우정사업본부",
-            "차량등록사업소"
-          ],
-          "expansionSeed": "사업"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
           "keyword": "뉴욕 지하철 폭행",
           "title": "뉴욕 지하철 폭행",
           "rawKeyword": "뉴욕 지하철 폭행",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "뉴욕 시간",
@@ -153,13 +111,76 @@
           "expansionSeed": "뉴욕"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "한준호 학력 누락 고발",
+          "title": "한준호 학력 누락 고발",
+          "rawKeyword": "한준호 학력 누락 고발",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "한준호 학력",
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호의원",
+            "한준호 아나운서",
+            "한준호 국회의원",
+            "한준호 프로필",
+            "한준호 행안부장관"
+          ],
+          "expansionSeed": "한준호"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "첫방 기프트 김우빈 초능력 자각",
+          "title": "첫방 기프트 김우빈 초능력 자각",
+          "rawKeyword": "첫방 기프트 김우빈 초능력 자각",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "김우빈 신민아",
+            "김우빈 야구 드라마",
+            "김우빈 나무위키",
+            "김우빈 투병",
+            "김우빈 드라마",
+            "김우빈 결혼식",
+            "김우빈 향수",
+            "김우빈 이종석"
+          ],
+          "expansionSeed": "김우빈"
+        },
+        {
           "id": "naver-8",
           "rank": 8,
+          "keyword": "챔피언십",
+          "title": "챔피언십",
+          "rawKeyword": "챔피언십",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "잉글랜드 챔피언십",
+            "원챔피언십",
+            "체스 챔피언십",
+            "링챔피언십",
+            "휴온스 pba 챔피언십",
+            "챔피언십리그",
+            "아시안 챔피언십 축구",
+            "챔피언십 순위"
+          ],
+          "expansionSeed": "챔피언십"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "트럼프 300% 관세 경고",
           "title": "트럼프 300% 관세 경고",
           "rawKeyword": "트럼프 300% 관세 경고",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "트럼프 임기",
@@ -174,46 +195,25 @@
           "expansionSeed": "트럼프"
         },
         {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "거제 캠핑장 SUV 사고",
-          "title": "거제 캠핑장 SUV 사고",
-          "rawKeyword": "거제 캠핑장 SUV 사고",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "거제 날씨",
-            "거제 가볼만한곳",
-            "거제 맛집",
-            "거제 소노캄",
-            "거제 야호",
-            "거제 벨버디어",
-            "거제 매미성",
-            "거제도"
-          ],
-          "expansionSeed": "거제"
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "김남일과 김보민 입국사진 해명",
-          "title": "김남일과 김보민 입국사진 해명",
-          "rawKeyword": "김남일과 김보민 입국사진 해명",
+          "keyword": "스포츠중계",
+          "title": "스포츠중계",
+          "rawKeyword": "스포츠중계",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "김보민아나운서",
-            "배우 김보민",
-            "김남일 김보민",
-            "김보민 배우",
-            "김보민 김남일",
-            "배구 김보민",
-            "김보민 성우",
-            "김보민 배구"
+            "무료 스포츠 중계 사이트",
+            "무료스포츠중계",
+            "실시간 스포츠 중계",
+            "네이버 스포츠 중계",
+            "스포츠중계 스포랭크tv",
+            "스포츠 중계 사이트",
+            "쿨티비 스포츠 중계",
+            "ena 스포츠 중계"
           ],
-          "expansionSeed": "김보민"
+          "expansionSeed": "스포츠중계"
         }
       ]
     },
@@ -413,53 +413,11 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "김남일",
-          "title": "김남일",
-          "rawKeyword": "김남일",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "김남일 신혼여행",
-            "김남일 김보민",
-            "김남일 나무위키",
-            "김남일 무릎보호대",
-            "김보민 김남일",
-            "김남일 김보민 입국",
-            "김남일 햄버거",
-            "김남일깔창"
-          ],
-          "expansionSeed": "김남일"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "첫방 기프트 김우빈",
-          "title": "첫방 기프트 김우빈",
-          "rawKeyword": "첫방 기프트 김우빈",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "김우빈 신민아",
-            "김우빈 야구 드라마",
-            "김우빈 나무위키",
-            "김우빈 투병",
-            "김우빈 드라마",
-            "김우빈 결혼식",
-            "김우빈 향수",
-            "김우빈 이종석"
-          ],
-          "expansionSeed": "김우빈"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
           "keyword": "로또 1등 16명",
           "title": "로또 1등 16명",
           "rawKeyword": "로또 1등 16명",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 100,
           "source": "nate",
           "expansions": [
             "로또 1등",
@@ -474,13 +432,34 @@
           "expansionSeed": "로또"
         },
         {
-          "id": "nate-4",
-          "rank": 4,
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "영케이",
+          "title": "영케이",
+          "rawKeyword": "영케이",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "데이식스 영케이",
+            "영케이 나무위키",
+            "영케이 콘서트",
+            "전참시 영케이",
+            "영케이 블루",
+            "영케이 전참시",
+            "영케이 생일",
+            "위아영케이크"
+          ],
+          "expansionSeed": "영케이"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
           "keyword": "INTRO 무대 영상",
           "title": "INTRO 무대 영상",
           "rawKeyword": "INTRO 무대 영상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "nate",
           "expansions": [
             "영상 편집 어플",
@@ -495,13 +474,13 @@
           "expansionSeed": "INTRO"
         },
         {
-          "id": "nate-5",
-          "rank": 5,
+          "id": "nate-4",
+          "rank": 4,
           "keyword": "젠슨 황",
           "title": "젠슨 황",
           "rawKeyword": "젠슨 황",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "nate",
           "expansions": [
             "젠슨 황 복귀",
@@ -514,6 +493,27 @@
             "젠슨 황 재킷"
           ],
           "expansionSeed": "젠슨 황"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
+          "keyword": "김수현 좋은 연기로",
+          "title": "김수현 좋은 연기로",
+          "rawKeyword": "김수현 좋은 연기로",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "nate",
+          "expansions": [
+            "김수현 김새론",
+            "김수현 나무위키",
+            "배우김수현",
+            "김수현 드라마",
+            "김수현갤",
+            "연기로 살아남은 꿈",
+            "연기론",
+            "연기론 뜻"
+          ],
+          "expansionSeed": "김수현"
         }
       ]
     },
@@ -2029,584 +2029,585 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
-          "title": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
-          "rawKeyword": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
-          "description": "스타뉴스 최신 기사 · 영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
+          "keyword": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
+          "title": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
+          "rawKeyword": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
+          "description": "스타뉴스 최신 기사 · 슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600540152963",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120602050965132",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "얼마나 맛있게요",
-            "얼마나 좋아",
-            "그 사랑 얼마나",
-            "베트남 환전 얼마나",
-            "장혁 얼마나좋아",
-            "독감 얼마나",
-            "발리 환전 얼마나",
-            "얼마나 영어로"
+            "영상 편집 어플",
+            "클래식이 함께하는 고두현의 영상시편",
+            "영상의학과",
+            "레이더영상",
+            "영상 용량 줄이기",
+            "김영상회",
+            "식전영상",
+            "한국영상대학교"
           ],
-          "expansionSeed": "영케",
-          "ago": "6분 전",
-          "agoMinutes": 6,
-          "publishedLabel": "2026-12-05T16:02:15.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600540152963_1.jpg",
+          "expansionSeed": "Oppa",
+          "ago": "1분 전",
+          "agoMinutes": 1,
+          "publishedLabel": "2026-12-05T17:07:37.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120602050965132_1.jpg",
           "insight": {
             "titles": {
-              "seo": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지 최신 이슈와 핵심 내용 정리",
-              "home": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지, 영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지 관련 확인할 점",
-              "topic": "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
+              "seo": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상 최신 이슈와 핵심 내용 정리",
+              "home": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상, 슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상 관련 확인할 점",
+              "topic": "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지",
+                "text": "스타뉴스 최신 기사 · 슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600540152963",
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120602050965132",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600540152963_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120602050965132_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "영케이, 허남준·김도훈과 얼마나 친하길래..집 비번 공유→부모님 선물까지"
+              "슈퍼주니어-D&E(SUPER JUNIOR-D&E), '땡겨(Danger)+떴다 오빠(Oppa, Oppa)' 무대 영상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
+            "collectedAt": "2026-12-05T17:09:07.902Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
-          "title": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
-          "rawKeyword": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
-          "description": "스타뉴스 최신 기사 · 영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
+          "keyword": "원필(WONPIL), '야 너네 둘~'",
+          "title": "원필(WONPIL), '야 너네 둘~'",
+          "rawKeyword": "원필(WONPIL), '야 너네 둘~'",
+          "description": "스타뉴스 최신 기사 · 원필(WONPIL), '야 너네 둘~'",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600293497199",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120602010847768",
           "sourceLabel": "스타뉴스",
           "expansions": [
+            "너네집",
+            "계양산 너네집",
+            "너네 뜻",
+            "너네들",
+            "계양산에너네집",
+            "너네 엄마",
+            "너네 너희",
+            "너네 너내"
+          ],
+          "expansionSeed": "너네",
+          "ago": "2분 전",
+          "agoMinutes": 2,
+          "publishedLabel": "2026-12-05T17:04:52.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120602010847768_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "원필(WONPIL), '야 너네 둘~' 최신 이슈와 핵심 내용 정리",
+              "home": "원필(WONPIL), '야 너네 둘~', 원필(WONPIL), '야 너네 둘~' 관련 확인할 점",
+              "topic": "원필(WONPIL), '야 너네 둘~'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 원필(WONPIL), '야 너네 둘~'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120602010847768",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120602010847768_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "원필(WONPIL), '야 너네 둘~'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "다영(DAYOUNG), '이 구역 퀸'",
+          "title": "다영(DAYOUNG), '이 구역 퀸'",
+          "rawKeyword": "다영(DAYOUNG), '이 구역 퀸'",
+          "description": "스타뉴스 최신 기사 · 다영(DAYOUNG), '이 구역 퀸'",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601563396111",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "한남3구역",
+            "공동급식구역",
+            "수진1구역",
+            "51구역",
+            "상대원2구역",
+            "북아현2구역",
+            "흡연구역",
+            "이문4구역"
+          ],
+          "expansionSeed": "구역",
+          "ago": "7분 전",
+          "agoMinutes": 7,
+          "publishedLabel": "2026-12-05T16:59:50.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601563396111_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "다영(DAYOUNG), '이 구역 퀸' 최신 이슈와 핵심 내용 정리",
+              "home": "다영(DAYOUNG), '이 구역 퀸', 다영(DAYOUNG), '이 구역 퀸' 관련 확인할 점",
+              "topic": "다영(DAYOUNG), '이 구역 퀸'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 다영(DAYOUNG), '이 구역 퀸'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601563396111",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601563396111_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "다영(DAYOUNG), '이 구역 퀸'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "윤경호(YoonKyungHo), '반가워요 AAA'",
+          "title": "윤경호(YoonKyungHo), '반가워요 AAA'",
+          "rawKeyword": "윤경호(YoonKyungHo), '반가워요 AAA'",
+          "description": "스타뉴스 최신 기사 · 윤경호(YoonKyungHo), '반가워요 AAA'",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601531891005",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "대전 반가워요 오늘",
+            "반가워요 오늘",
+            "반가워요 일본어",
+            "만나서 반가워요 영어",
+            "반가워요 스페인어",
+            "반가워요브",
+            "반가워요 스페인어로",
+            "반가워요 뜻"
+          ],
+          "expansionSeed": "반가워요",
+          "ago": "11분 전",
+          "agoMinutes": 11,
+          "publishedLabel": "2026-12-05T16:55:58.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601531891005_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "윤경호(YoonKyungHo), '반가워요 AAA' 최신 이슈와 핵심 내용 정리",
+              "home": "윤경호(YoonKyungHo), '반가워요 AAA', 윤경호(YoonKyungHo), '반가워요 AAA' 관련 확인할 점",
+              "topic": "윤경호(YoonKyungHo), '반가워요 AAA'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 윤경호(YoonKyungHo), '반가워요 AAA'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601531891005",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601531891005_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "윤경호(YoonKyungHo), '반가워요 AAA'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+          "title": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+          "rawKeyword": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+          "description": "스타뉴스 최신 기사 · 아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120522382750849",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "아이딧 나무위키",
+            "아이딧 장용훈",
+            "아이딧 정세민",
+            "아이딧 백준혁",
+            "훨훨 박성혜",
+            "훨훨훨",
+            "뛰어갈텐데 훨훨",
+            "훨훨 날아가자"
+          ],
+          "expansionSeed": "아이딧",
+          "ago": "12분 전",
+          "agoMinutes": 12,
+          "publishedLabel": "2026-12-05T16:54:50.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120522382750849_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!' 최신 이슈와 핵심 내용 정리",
+              "home": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!', 아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!' 관련 확인할 점",
+              "topic": "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120522382750849",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120522382750849_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "아이딧 'AAA'서 훨훨 날았다..차세대 K팝 주자 'FLY!'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
+          "keyword": "Accusefive(어큐즈파이브), '다들 진정해~'",
+          "title": "Accusefive(어큐즈파이브), '다들 진정해~'",
+          "rawKeyword": "Accusefive(어큐즈파이브), '다들 진정해~'",
+          "description": "스타뉴스 최신 기사 · Accusefive(어큐즈파이브), '다들 진정해~'",
+          "priority": 95,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601511721783",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "다들 뜻",
+            "합격다드림",
+            "다드림",
+            "진주 다드림",
+            "다드림마트",
+            "합격다드림 균쌤",
+            "다드레스",
+            "다드림조명"
+          ],
+          "expansionSeed": "다들",
+          "ago": "15분 전",
+          "agoMinutes": 15,
+          "publishedLabel": "2026-12-05T16:52:31.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601511721783_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "Accusefive(어큐즈파이브), '다들 진정해~' 최신 이슈와 핵심 내용 정리",
+              "home": "Accusefive(어큐즈파이브), '다들 진정해~', Accusefive(어큐즈파이브), '다들 진정해~' 관련 확인할 점",
+              "topic": "Accusefive(어큐즈파이브), '다들 진정해~'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · Accusefive(어큐즈파이브), '다들 진정해~'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601511721783",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601511721783_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "Accusefive(어큐즈파이브), '다들 진정해~'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-7",
+          "rank": 7,
+          "keyword": "몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+          "title": "몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+          "rawKeyword": "몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+          "description": "스타뉴스 최신 기사 · 몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+          "priority": 94,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601475261470",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "하트 특수기호",
+            "하트 오브 비스트",
+            "하트시그널5",
+            "하트 이모티콘",
+            "하트맨",
+            "하트시그널",
+            "하트랜드",
+            "하트 이모지"
+          ],
+          "expansionSeed": "몬베베",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-05T16:50:48.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601475261470_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "몬스타엑스(MONSTA X), '몬베베 하트 뿅' 최신 이슈와 핵심 내용 정리",
+              "home": "몬스타엑스(MONSTA X), '몬베베 하트 뿅', 몬스타엑스(MONSTA X), '몬베베 하트 뿅' 관련 확인할 점",
+              "topic": "몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 몬스타엑스(MONSTA X), '몬베베 하트 뿅'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601475261470",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601475261470_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "몬스타엑스(MONSTA X), '몬베베 하트 뿅'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-8",
+          "rank": 8,
+          "keyword": "&TEAM(앤팀), 'Good Boy' 무대 영상",
+          "title": "&TEAM(앤팀), 'Good Boy' 무대 영상",
+          "rawKeyword": "&TEAM(앤팀), 'Good Boy' 무대 영상",
+          "description": "스타뉴스 최신 기사 · &TEAM(앤팀), 'Good Boy' 무대 영상",
+          "priority": 93,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601321726701",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "영상 편집 어플",
+            "클래식이 함께하는 고두현의 영상시편",
+            "영상의학과",
+            "레이더영상",
+            "영상 용량 줄이기",
+            "김영상회",
+            "식전영상",
+            "한국영상대학교"
+          ],
+          "expansionSeed": "Good",
+          "ago": "22분 전",
+          "agoMinutes": 22,
+          "publishedLabel": "2026-12-05T16:45:40.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601321726701_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "&TEAM(앤팀), 'Good Boy' 무대 영상 최신 이슈와 핵심 내용 정리",
+              "home": "&TEAM(앤팀), 'Good Boy' 무대 영상, &TEAM(앤팀), 'Good Boy' 무대 영상 관련 확인할 점",
+              "topic": "&TEAM(앤팀), 'Good Boy' 무대 영상",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · &TEAM(앤팀), 'Good Boy' 무대 영상",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601321726701",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601321726701_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "&TEAM(앤팀), 'Good Boy' 무대 영상"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-9",
+          "rank": 9,
+          "keyword": "ATEEZ(에이티즈), 'Drip' 무대 영상",
+          "title": "ATEEZ(에이티즈), 'Drip' 무대 영상",
+          "rawKeyword": "ATEEZ(에이티즈), 'Drip' 무대 영상",
+          "description": "스타뉴스 최신 기사 · ATEEZ(에이티즈), 'Drip' 무대 영상",
+          "priority": 92,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120601233740395",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "영상 편집 어플",
+            "클래식이 함께하는 고두현의 영상시편",
+            "영상의학과",
+            "레이더영상",
+            "영상 용량 줄이기",
+            "김영상회",
+            "식전영상",
+            "한국영상대학교"
+          ],
+          "expansionSeed": "Drip",
+          "ago": "37분 전",
+          "agoMinutes": 37,
+          "publishedLabel": "2026-12-05T16:30:20.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601233740395_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "ATEEZ(에이티즈), 'Drip' 무대 영상 최신 이슈와 핵심 내용 정리",
+              "home": "ATEEZ(에이티즈), 'Drip' 무대 영상, ATEEZ(에이티즈), 'Drip' 무대 영상 관련 확인할 점",
+              "topic": "ATEEZ(에이티즈), 'Drip' 무대 영상",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · ATEEZ(에이티즈), 'Drip' 무대 영상",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120601233740395",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601233740395_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "ATEEZ(에이티즈), 'Drip' 무대 영상"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-05T17:09:07.902Z"
+          }
+        },
+        {
+          "id": "issue-10",
+          "rank": 10,
+          "keyword": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
+          "title": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
+          "rawKeyword": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
+          "description": "스타뉴스 최신 기사 · '미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
+          "priority": 91,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120601083146445",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이호재 배우",
             "무대뽀",
             "가요무대",
             "가요무대출연진",
             "가요무대김동건",
             "폭설 무대인사",
             "무대의상",
-            "청룡 축하무대",
-            "무대포"
+            "청룡 축하무대"
           ],
-          "expansionSeed": "영케",
-          "ago": "18분 전",
-          "agoMinutes": 18,
-          "publishedLabel": "2026-12-05T15:49:39.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600293497199_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌' 최신 이슈와 핵심 내용 정리",
-              "home": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌', 영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌' 관련 확인할 점",
-              "topic": "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600293497199",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600293497199_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "영케이, 무대 위 카리스마 어디로..운전연수 중 시속 30km도 '벌벌'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
-          }
-        },
-        {
-          "id": "issue-3",
-          "rank": 3,
-          "keyword": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
-          "title": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
-          "rawKeyword": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
-          "description": "스타뉴스 최신 기사 · 소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
-          "priority": 98,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120523385456183",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "서장훈 와이프",
-            "서장훈의 이웃집 백만장자 시즌2",
-            "서장훈 나무위키",
-            "서장훈 백만장자",
-            "서장훈 재산",
-            "서장훈 주식",
-            "서장훈 이효리",
-            "서장훈 건물"
-          ],
-          "expansionSeed": "서장훈",
+          "expansionSeed": "이호재",
           "ago": "43분 전",
           "agoMinutes": 43,
-          "publishedLabel": "2026-12-05T15:24:42.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523385456183_1.jpg",
+          "publishedLabel": "2026-12-05T16:24:17.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601083146445_1.jpg",
           "insight": {
             "titles": {
-              "seo": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\" 최신 이슈와 핵심 내용 정리",
-              "home": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\", 소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\" 관련 확인할 점",
-              "topic": "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
+              "seo": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대 최신 이슈와 핵심 내용 정리",
+              "home": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대, '미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대 관련 확인할 점",
+              "topic": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\"",
+                "text": "스타뉴스 최신 기사 · '미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120523385456183",
+                "url": "https://www.starnewskorea.com/star/2026/12/06/2026120601083146445",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523385456183_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120601083146445_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "소유, '수능 특혜 논란'에 서장훈 발끈 \"질문 쓸데없이 진지해\""
+              "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
-          }
-        },
-        {
-          "id": "issue-4",
-          "rank": 4,
-          "keyword": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-          "title": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-          "rawKeyword": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-          "description": "스타뉴스 최신 기사 · '아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-          "priority": 97,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120521425314264",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "감정평가사",
-            "감정평가사 시험",
-            "감정 종류",
-            "감정 뜻",
-            "감정평가사협회",
-            "양가감정",
-            "감정평가사 ai",
-            "감정선 프로젝트"
-          ],
-          "expansionSeed": "아형",
-          "ago": "46분 전",
-          "agoMinutes": 46,
-          "publishedLabel": "2026-12-05T15:21:49.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120521425314264_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정 최신 이슈와 핵심 내용 정리",
-              "home": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정, '아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정 관련 확인할 점",
-              "topic": "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120521425314264",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120521425314264_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'아형' 차강윤, 직접 만든 가죽 가방 공개..이상민 \"25만원\" 즉석 감정"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
-          }
-        },
-        {
-          "id": "issue-5",
-          "rank": 5,
-          "keyword": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-          "title": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-          "rawKeyword": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-          "description": "스타뉴스 최신 기사 · 영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-          "priority": 96,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600122386616",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "빨간색 니트",
-            "빨간색 옷",
-            "빨간색 캐릭터",
-            "빨간색 가디건",
-            "가스불 빨간색",
-            "콜대원 빨간색",
-            "빨강색 빨간색",
-            "빨간색연필"
-          ],
-          "expansionSeed": "영케",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-05T15:21:11.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600122386616_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색 최신 이슈와 핵심 내용 정리",
-              "home": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색, 영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색 관련 확인할 점",
-              "topic": "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120600122386616",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600122386616_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "영케이, 사주에 푹 빠졌다..휴대폰부터 배경 화면까지 온통 빨간색"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
-          }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-          "title": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-          "rawKeyword": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-          "description": "스타뉴스 최신 기사 · 에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120523474963891",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "2년 퇴직금",
-            "계약직 2년",
-            "계엄 2년",
-            "2년차",
-            "미국 국채 2년",
-            "2년차 연차개수",
-            "2년제 대학",
-            "토익 2년"
-          ],
-          "expansionSeed": "2년",
-          "ago": "55분 전",
-          "agoMinutes": 55,
-          "publishedLabel": "2026-12-05T15:13:36.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523474963891_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들 최신 이슈와 핵심 내용 정리",
-              "home": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들, 에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들 관련 확인할 점",
-              "topic": "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/06/2026120523474963891",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523474963891_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T16:09:16.463Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "안효섭(AhnHyoSeop), 'A급 잘생김'",
-          "title": "안효섭(AhnHyoSeop), 'A급 잘생김'",
-          "rawKeyword": "안효섭(AhnHyoSeop), 'A급 잘생김'",
-          "description": "스타뉴스 최신 기사 · 안효섭(AhnHyoSeop), 'A급 잘생김'",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120600055335385",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "a급 수학",
-            "a급화재",
-            "A급여액이란뜻",
-            "fa a급 기준",
-            "a급",
-            "a급 명품 사이트",
-            "a급 fa",
-            "A급여액"
-          ],
-          "expansionSeed": "A급",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-05T15:07:33.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600055335385_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "안효섭(AhnHyoSeop), 'A급 잘생김' 최신 이슈와 핵심 내용 정리",
-              "home": "안효섭(AhnHyoSeop), 'A급 잘생김', 안효섭(AhnHyoSeop), 'A급 잘생김' 관련 확인할 점",
-              "topic": "안효섭(AhnHyoSeop), 'A급 잘생김'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 안효섭(AhnHyoSeop), 'A급 잘생김'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120600055335385",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600055335385_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "안효섭(AhnHyoSeop), 'A급 잘생김'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T15:09:25.590Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "WOODZ(우즈), '우즈 비 마이 러브~'",
-          "title": "WOODZ(우즈), '우즈 비 마이 러브~'",
-          "rawKeyword": "WOODZ(우즈), '우즈 비 마이 러브~'",
-          "description": "스타뉴스 최신 기사 · WOODZ(우즈), '우즈 비 마이 러브~'",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120600021162732",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "우즈베키스탄",
-            "우즈 조승연",
-            "우즈커피",
-            "우즈 노래",
-            "우즈 나무위키",
-            "우즈겐",
-            "우즈 드라우닝",
-            "타이거우즈"
-          ],
-          "expansionSeed": "우즈",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-05T15:04:16.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600021162732_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "WOODZ(우즈), '우즈 비 마이 러브~' 최신 이슈와 핵심 내용 정리",
-              "home": "WOODZ(우즈), '우즈 비 마이 러브~', WOODZ(우즈), '우즈 비 마이 러브~' 관련 확인할 점",
-              "topic": "WOODZ(우즈), '우즈 비 마이 러브~'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · WOODZ(우즈), '우즈 비 마이 러브~'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120600021162732",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600021162732_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "WOODZ(우즈), '우즈 비 마이 러브~'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T15:09:25.590Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "성한빈X쯔위, '환상의 짝꿍'",
-          "title": "성한빈X쯔위, '환상의 짝꿍'",
-          "rawKeyword": "성한빈X쯔위, '환상의 짝꿍'",
-          "description": "스타뉴스 최신 기사 · 성한빈X쯔위, '환상의 짝꿍'",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120600002040189",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "짝꿍 캔디",
-            "짝꿍 짝궁",
-            "짝궁 짝꿍",
-            "짝꿍닷컴",
-            "단짝꿍",
-            "짝꿍할인",
-            "무한도전 짝꿍",
-            "짝꿍 뜻"
-          ],
-          "expansionSeed": "짝꿍",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-05T15:01:39.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600002040189_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "성한빈X쯔위, '환상의 짝꿍' 최신 이슈와 핵심 내용 정리",
-              "home": "성한빈X쯔위, '환상의 짝꿍', 성한빈X쯔위, '환상의 짝꿍' 관련 확인할 점",
-              "topic": "성한빈X쯔위, '환상의 짝꿍'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 성한빈X쯔위, '환상의 짝꿍'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120600002040189",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120600002040189_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "성한빈X쯔위, '환상의 짝꿍'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T15:09:25.590Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "김선호(KimSeonHo), '젠틀 A'",
-          "title": "김선호(KimSeonHo), '젠틀 A'",
-          "rawKeyword": "김선호(KimSeonHo), '젠틀 A'",
-          "description": "스타뉴스 최신 기사 · 김선호(KimSeonHo), '젠틀 A'",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/05/2026120523534141321",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "젠틀몬스터",
-            "젠틀몬스터 안경",
-            "젠틀맨",
-            "삼성 젠틀몬스터",
-            "젠틀몬스터 매장",
-            "젠틀맥스프로",
-            "젠트리",
-            "아이젠트리"
-          ],
-          "expansionSeed": "젠틀",
-          "ago": "2026.12.05 ・ 23:55",
-          "publishedLabel": "2026-12-05T14:55:03.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523534141321_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김선호(KimSeonHo), '젠틀 A' 최신 이슈와 핵심 내용 정리",
-              "home": "김선호(KimSeonHo), '젠틀 A', 김선호(KimSeonHo), '젠틀 A' 관련 확인할 점",
-              "topic": "김선호(KimSeonHo), '젠틀 A'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김선호(KimSeonHo), '젠틀 A'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/05/2026120523534141321",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120523534141321_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김선호(KimSeonHo), '젠틀 A'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-05T15:09:25.590Z"
+            "collectedAt": "2026-12-05T17:09:07.902Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T16:11:16.888Z"
+  "updatedAt": "2026-12-05T17:11:13.103Z"
 }
