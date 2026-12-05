@@ -8,7 +8,7 @@ import { ipcMain } from 'electron';
 import { loadConfig, applyConfigToEnv } from '../../configManager.js';
 import { ensureLicenseValid, enforceFreeTier } from '../utils/authUtils.js';
 import { validateIssueCollectPayload } from './validators.js';
-import { resolveVisionRouteForMode, resolveIssueVisionKey, type IssueVisionRoute, type PhotoCheckMode } from '../../crawler/issueHarness/visionRoute.js';
+import { resolveVisionRouteForMode, resolveIssueVisionKey, isPaidPhotoCheckMode, type IssueVisionRoute, type PhotoCheckMode } from '../../crawler/issueHarness/visionRoute.js';
 import { isVisionEngineUnavailableError, buildVisionUnavailableFields } from '../../crawler/issueHarness/visionEngineError.js';
 
 // 키 해석은 수집기 쪽 단일 구현(visionRoute)으로 옮겼다 — 기존 호출부/테스트를 위해 그대로 내보낸다.
@@ -78,6 +78,11 @@ export function registerIssueCollectHandlers(): void {
         ({ planCaller, planEngineLabel, visionRoute, paidVisionDeclined } = resolveIssueCollectRoutes(config, v.value.paidVisionCheck === true, v.value.photoCheckMode));
       } catch (e) {
         console.error('[Main] issue:collectImages - 설정 동기화 실패:', e);
+      }
+      // [2026-12-05] The owner picked a paid AI at the start window but its key cannot be read: stop and say so.
+      //   Going on with the free judgement (or another engine) would be a silent switch.
+      if (isPaidPhotoCheckMode(v.value.photoCheckMode) && v.value.paidVisionCheck === true && !visionRoute) {
+        return { success: false, message: '고른 유료 AI의 API 키를 찾지 못했습니다. 환경설정에서 키를 확인한 뒤 다시 수집해 주세요.', images: {}, candidates: {} };
       }
 
       /*

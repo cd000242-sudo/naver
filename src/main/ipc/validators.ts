@@ -92,7 +92,7 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
     return { ok: false, error: 'paidVisionCheck는 boolean이어야 합니다' };
   }
   if (p.photoCheckMode !== undefined && p.photoCheckMode !== null && !isPhotoCheckMode(p.photoCheckMode)) {
-    return { ok: false, error: 'photoCheckMode는 selected, agent-claude, agent-codex, caption 중 하나여야 합니다' };
+    return { ok: false, error: 'photoCheckMode는 selected, agent-claude, agent-codex, caption, api-gemini, api-openai, api-claude 중 하나여야 합니다' };
   }
   return {
     ok: true,
