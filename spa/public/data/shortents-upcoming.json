@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T10:12:23.313Z",
+ "builtAt": "2026-12-05T10:22:27.420Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,26 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "11번가 개인정보 유출",
    "sources": [
     "signal.bz",
+    "nate",
     "daum"
    ],
    "articles90": 41,
-   "recent20": 5,
+   "recent20": 4,
    "press": 41,
-   "firstArticleAt": "2026-12-05T08:52:00.000Z",
+   "firstArticleAt": "2026-12-05T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11번가, 외부 비정상 접근에 7485명 개인정보 유출",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-05T10:06:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123505"
+     "title": "11번가 보안 사고 터졌다…7,485명 정보 노출에 피해 보상 절차 안내",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T10:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850182"
     },
     {
      "title": "11번가도 개인정보 유출 사고…고객·판매자 7458명 정보 샜다",
@@ -36,54 +37,54 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000558703?sid=101"
     },
     {
-     "title": "11번가서 7485명 개인정보 유출…이름·휴대전화번호 등",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852419?sid=101"
+     "title": "11번가, 외부 비정상 접근에 7485명 개인정보 유출",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-05T10:06:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123505"
     }
    ]
   },
   {
-   "keyword": "대구 K리그1 복귀",
+   "keyword": "대구 FC K리그1 승격",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 37,
-   "recent20": 10,
-   "press": 25,
+   "articles90": 70,
+   "recent20": 11,
+   "press": 31,
    "firstArticleAt": "2026-12-05T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[IS 승장] '폭풍 눈물' 최성용 대구 감독 \"휘슬 울린 뒤 머릿속 하얘져…...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T10:04:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/241/0003545372"
+     "title": "[SPO 현장] '진짜 하기 싫다' 김도균 감독, 오늘 승격으로 끝내려고 했건...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T10:18:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000642506"
     },
     {
-     "title": "환상 크로스→헤더 쐐기골...'전역 후 복귀' 고재현 서울 이랜드전 1골 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T10:04:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/117/0004130844"
+     "title": "최성용 대구FC 감독 \"오늘이 이렇게 좋은 하루가 될지 몰랐다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-05T10:15:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016482236"
     },
     {
-     "title": "대구 승격 이끈 최성용 감독 \"수훈 선수는 세징야와 한국영\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T10:04:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009328628"
+     "title": "[대구FC, K리그1 귀환] 최성용 감독 “어떤 말을 해야할지 모를 정도로 ...",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-05T10:14:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261205024004822"
     }
    ]
   },
   {
-   "keyword": "이란군 F-16 미국 격추",
+   "keyword": "F-16, 호르무즈서 격추",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T08:43:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -94,16 +95,16 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
     },
     {
+     "title": "호르무즈서 美 F-16 추락··· '미군 오인사격'·'방공망 격추' 이란 측...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-05T09:42:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563283"
+    },
+    {
      "title": "호르무즈서 미국 전투기 추락‥\"격추\"·\"오인사격\" 엇갈려",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-05T09:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540218?sid=104"
-    },
-    {
-     "title": "호르무즈서 미 전투기 추락…\"격추\" \"오인사격\" 엇갈려",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408326?sid=104"
     }
    ]
   },
@@ -113,13 +114,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
+   "articles90": 8,
+   "recent20": 4,
    "press": 6,
-   "firstArticleAt": "2026-12-05T08:43:00.000Z",
+   "firstArticleAt": "2026-12-05T09:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이상일 시장, 경희대 초청 특강서 청년들에게 관찰력·상상력 강조…\"도...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-05T10:20:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149929"
+    },
     {
      "title": "신한銀, 외국인 유학생도 인턴으로 뽑는다…지역 청년 문턱도 완화",
      "press": "apnews.kr",
@@ -131,76 +138,38 @@
      "press": "mhns.co.kr",
      "publishedAt": "2026-12-05T10:08:00.000Z",
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771750"
-    },
-    {
-     "title": "원민경 장관, 제1기 청년 공존공감위원회 최종보고회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365481?sid=100"
     }
    ]
   },
   {
-   "keyword": "최민정 우승 실패",
+   "keyword": "결혼 약속한 남자친구 살해",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:48:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T09:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쇼트트랙 최민정, 월드투어 1000m 5개 대회 연속 우승 좌절(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T10:06:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014365482"
+     "title": "[속보] 결혼 약속한 남자친구 살해한 30대女⋯도주 후 자수",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-05T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081488?sid=102"
     },
     {
-     "title": "최민정, 쇼트트랙 월드 투어 1000m 5연속 金 무산… 라이벌 코트니 사로...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-05T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013659?sid=104"
+     "title": "[속보]예비신랑 살해 후 음주운전 도주한 예비신부, 검거",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T10:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002732997?sid=102"
     },
     {
-     "title": "최민정, 월드 투어 5차 1,000m 준결승 탈락…5개 대회 '연속 우승' 좌절",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T08:56:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000933361"
-    }
-   ]
-  },
-  {
-   "keyword": "태권도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 “尹정부, 태권도 공동등재 활동 안해”...국힘 “또 前정부 책임론...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-05T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837874?sid=100"
-    },
-    {
-     "title": "한지, 유네스코 인류무형유산 등재…北 태권도도 이름 올려",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-05T09:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261205182431889"
-    },
-    {
-     "title": "유네스코 무형유산위원회 폐막…한국 한지·북한 태권도 등재, 차기 회...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T09:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850165"
+     "title": "결혼 약속한 연인 살해…음주운전해 서울까지 도주",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524126?sid=102"
     }
    ]
   },
@@ -237,17 +206,87 @@
    ]
   },
   {
+   "keyword": "지하철서 폭행당한 중국계",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T09:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“끔찍하고 파렴치”…뉴욕 지하철서 집단폭행 40대 중국계 요리사 끝내...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773775?sid=104"
+    },
+    {
+     "title": "美뉴욕 지하철서 10대 3명에 집단 폭행 40대 중국계 남성 사망",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328621?sid=104"
+    },
+    {
+     "title": "美뉴욕 지하철서 중국계 40대 男 숨져…10대들이 집단폭행",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570326?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "민희진 콘텐츠 돌연 취소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T09:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민희진 출연 예고했던 콘텐츠, 본편 공개 직전 돌연 폐지…토스 \"사업적...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T10:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472663"
+    },
+    {
+     "title": "하이브 눈치 봤나… 토스, 민희진 출연 ‘무아지경’ 본편 공개 직전 백...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T10:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149302"
+    },
+    {
+     "title": "토스, '민희진 출연' 콘텐츠 돌연 취소 \"사업적 관계 고려해 결정\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T09:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642502"
+    }
+   ]
+  },
+  {
    "keyword": "부산 도시철도",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T08:47:00.000Z",
+   "firstArticleAt": "2026-12-05T09:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 부산 지하철에 불 지르려던 20대男 체포…\"직장 상사에 복수\" 황...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-05T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044128?sid=102"
+    },
     {
      "title": "부산 도시철도 무인 전동차 방화 시도에도 현장서 놓쳐… 안전관리 과제",
      "press": "busan.com",
@@ -259,12 +298,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-05T09:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "마이진 불후 눈물",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "여의도 챔피언스 불후의 명곡…성리x나태주·태진아 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050133"
     },
     {
-     "title": "[속보] 부산 도시철도서 방화 시도한 20대 긴급체포…승객이 제지",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-05T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
+     "title": "이찬원 깜짝, 파격적인 무대 선보인 마이진에 홍경민 \"'불후' 13년 역사...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T09:04:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294424"
+    },
+    {
+     "title": "마이진, ‘불후’ 첫 출연부터 역대급 사건 터졌다! 결국 왈칵 눈물",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T09:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330251"
     }
    ]
   },
@@ -303,7 +368,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
+  "flagged": 2034,
   "matched": 1021,
   "avgLeadMin": 681,
   "recent": [
