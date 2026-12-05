@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T16:34:30.568Z",
+ "builtAt": "2026-12-05T16:44:33.763Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "이호재 별세",
+   "keyword": "배우 이호재 5일 별세",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-05T15:08:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-05T15:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓 ‘연극계 거목’ 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
+     "title": "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-05T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614721?sid=103"
+    },
+    {
+     "title": "‘미스터 션샤인’ 고사홍 대감···연극계 거목 이호재 별세",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-05T16:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053854?sid=103"
+    },
+    {
+     "title": "韓 ‘연극계 거목’ 배우 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-05T16:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002733023?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T15:21:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'최하위 추락' 맨유, 팬들 버스 막기에 홈 경기 킥오프 지연",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T16:40:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890814"
     },
     {
-     "title": "'미스터 션샤인' 배우 이호재, 5일 별세..생의 마지막까지 지킨 무대",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T16:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492608"
+     "title": "'더는 못 참아'··· 맨유 팬들 훈련장 봉쇄, 코벤트리전 95분 지연",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T16:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773438"
     },
     {
-     "title": "'연극계 거목' 원로배우 故이호재 별세…향년 85세",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T16:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087414"
+     "title": "英 BBC “맨유, 전원 경기장 도착” 지연된 경기는 1시 35분 킥오프···...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T16:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153450"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T15:16:00.000Z",
    "exclusive": false,
@@ -75,76 +107,12 @@
    ]
   },
   {
-   "keyword": "맨유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T15:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'더는 못 참아'··· 맨유 팬들 훈련장 봉쇄, 코벤트리전 95분 지연",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T16:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773438"
-    },
-    {
-     "title": "英 BBC “맨유, 전원 경기장 도착” 지연된 경기는 1시 35분 킥오프···...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T16:06:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001153450"
-    },
-    {
-     "title": "맨유 팬들 선수단 버스 봉쇄…경영진 퇴진 압박",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-05T16:06:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96669"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕 지하철 폭행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕 지하철서 ‘10대들에 집단폭행’ 중국계 40대 남성 숨져",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-05T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003062880?sid=104"
-    },
-    {
-     "title": "뉴욕 지하철서 12살 소년 집단폭행에 숨진 40대 중국인…21억 성금 쏟아...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-05T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063618?sid=104"
-    },
-    {
-     "title": "뉴욕 지하철 집단폭행 피해자 사망…17세 용의자 2급 살인 기소 추진",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T15:10:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
-    }
-   ]
-  },
-  {
-   "keyword": "차민지, 다음 주 결혼 발표",
+   "keyword": "차민지 다음 주 결혼",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T15:20:00.000Z",
    "exclusive": false,
@@ -173,9 +141,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 1015,
-  "avgLeadMin": 682,
+  "flagged": 2039,
+  "matched": 1014,
+  "avgLeadMin": 683,
   "recent": [
    {
     "keyword": "굿파트너 2",
