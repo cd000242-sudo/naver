@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T00:38:59.669Z",
+ "builtAt": "2026-12-05T00:49:05.591Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,65 +13,128 @@
   {
    "keyword": "F-16 조종사 구조",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 32,
-   "recent20": 7,
+   "recent20": 4,
    "press": 28,
-   "firstArticleAt": "2026-12-04T23:15:00.000Z",
+   "firstArticleAt": "2026-12-04T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540175?sid=104"
+    },
+    {
+     "title": "美 F-16 전투기 호르무즈서 추락…트럼프 “격추 여부 불확실”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570300?sid=104"
+    },
     {
      "title": "호르무즈 해협서 미군 F-16 추락…무인수상정 '코르세어'가 조종사 구조",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-05T00:35:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090199"
-    },
-    {
-     "title": "美 언론 “F-16, 이란에 격추 가능성”…트럼프 “격추 여부 몰라”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732903?sid=104"
-    },
-    {
-     "title": "미 F-16, 호르무즈 해협 인근 추락…조종사 무인수상정으로 구조",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981285?sid=104"
     }
    ]
   },
   {
-   "keyword": "전도연 여우주연상 후보",
+   "keyword": "전도연, 여우주연상 후보",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T23:11:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-04T23:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전도연, 韓 배우 최초 크리틱스 초이스 여우주연상 후보…오스카 청신호",
-     "press": "spotvnews.co.kr",
+     "title": "전도연 주연 영화 '가능한 사랑', 크리틱스 초이스 3개 부문 후보…한국...",
+     "press": "lecturernews.com",
+     "publishedAt": "2026-12-05T00:46:00.000Z",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=214966"
+    },
+    {
+     "title": "전도연, '한국 배우 최초' 또 일냈다…크리틱스 초이스 여우주연상 후보",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087206"
+    },
+    {
+     "title": "‘가능한 사랑’, 크리틱스 3개 부문 후보…전도연,여우주연상 도전",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307465?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "뮌헨 12경기 무패",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-04T23:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김민재 풀타임' 뮌헨, 파더보른 1-0 제압…개막 12경기 무패",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T00:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110228387622"
+    },
+    {
+     "title": "김민재 풀타임 활약…뮌헨, 파더보른 꺾고 분데스리가 선두 탈환",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T00:32:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787367"
+    },
+    {
+     "title": "'김민재 선발 풀타임' 뮌헨, 파더보른 1-0 진땀승…12경기 무패 행진 선...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-05T00:28:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261205000030"
+    }
+   ]
+  },
+  {
+   "keyword": "일본",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T00:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[속보]한국인, '마운자로' 일본 원정구매 열풍에 제조사도 '우려'",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-05T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114177?sid=101"
+    },
+    {
+     "title": "‘시그널2’ 한국선 지운 조진웅, 일본선 ‘이재한’ 버젓이 등장",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T00:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153399"
+    },
+    {
+     "title": "한국인들 ‘스시자로’ 일본 원정 싹쓸이에 제조사 “공급난 우려”",
+     "press": "kyeonggi.com",
      "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642461"
-    },
-    {
-     "title": "전도연, 美 크리틱스초이스어워즈 韓 배우 최초 노미네이트 쾌거",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T00:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545333"
-    },
-    {
-     "title": "전도연, 韓배우 최초 크리틱스초이스 여우주연상 후보…‘가능한사랑’...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T00:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762822"
+     "link": "https://n.news.naver.com/mnews/article/666/0000135222?sid=104"
     }
    ]
   },
@@ -80,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-04T23:14:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-04T23:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -91,7 +154,7 @@
      "title": "\"갈 땐 가더라도 할 건 하고 가야\"…임창용, 구자욱 우승 퍼레이드 불참...",
      "press": "newsis.com",
      "publishedAt": "2026-12-05T00:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014365142"
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365142"
     },
     {
      "title": "LAFC, 새 사령탑에 낭시 감독 선임, MLS컵 우승 이끈 프랑스 출신 지도자",
@@ -108,66 +171,34 @@
    ]
   },
   {
-   "keyword": "일본",
+   "keyword": "개",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T00:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "한국인들 ‘스시자로’ 일본 원정 싹쓸이에 제조사 “공급난 우려”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135222?sid=104"
-    },
-    {
-     "title": "\"한국인 마운자로 원정구매로 일본 당뇨환자 공급부담 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442457?sid=104"
-    },
-    {
-     "title": "할아버지 소송 맡은 현직 판사…일본제철 2심도 '1억 배상'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420635?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-04T23:10:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-04T23:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' D-day, 안보현VS이성민 첫 만남부터 신경전",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-05T00:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021526"
+     "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-05T00:46:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209496"
     },
     {
-     "title": "'신의 구슬' 안보현·이성민, 첫 만남부터 충돌… 수현과 비밀 로맨스도...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-04T23:42:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454875"
+     "title": "[속보] 2년 4개월 만 비트코인 5만달러 깨졌다…AI 암호위협 영향",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062852?sid=101"
     },
     {
-     "title": "'신의 구슬' 오늘 첫 방송, 안보현 운명 바뀐다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-04T23:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294153"
+     "title": "[속보] '반토막' 비트코인 5만 달러 깨졌다…2년4개월 만에 처음",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655438?sid=101"
     }
    ]
   },
@@ -176,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-04T23:11:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-04T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,43 +235,43 @@
    ]
   },
   {
-   "keyword": "법원장들 탄핵 반대",
+   "keyword": "러블리즈 진, 깜짝 결혼 발표",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-04T23:50:00.000Z",
+   "firstArticleAt": "2026-12-04T23:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵 추진에 전국 법원장도 반대…\"재판 이유로 사법 독립 위협...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-05T00:12:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330045"
+     "title": "러블리즈 진, 일반인 연인과 깜짝 결혼 발표 \"평생 함께하고픈 사람\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-04T23:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642458"
     },
     {
-     "title": "전국 법원장들 공동 입장 발표 합의…\"외부 압력 없는 공정 재판\"",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-05T00:12:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403899"
+     "title": "러블리즈 진, 깜짝 결혼 발표 \"남편은 비연예인, 한 가정 이뤘다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-04T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009328359"
     },
     {
-     "title": "전국 법원장들 \"부당한 탄핵 단호히 반대\"... 사법부 수뇌부도 한 목소...",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-12-04T23:50:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61620"
+     "title": "러블리즈 진, 깜짝 결혼 발표 “평생 함께 하고 싶은 사람”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-04T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773689"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2021,
-  "matched": 996,
-  "avgLeadMin": 693,
+  "flagged": 2020,
+  "matched": 992,
+  "avgLeadMin": 689,
   "recent": [
    {
     "keyword": "정을영",
