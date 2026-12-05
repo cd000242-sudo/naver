@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T07:41:28.515Z",
+ "builtAt": "2026-12-05T07:51:32.236Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,12 +17,18 @@
     "nate"
    ],
    "articles90": 16,
-   "recent20": 1,
+   "recent20": 2,
    "press": 16,
-   "firstArticleAt": "2026-12-05T06:19:00.000Z",
+   "firstArticleAt": "2026-12-05T06:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김윤석·구교환 주연 ‘폭설’, 누적 관객 100만 명 돌파",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307509?sid=103"
+    },
     {
      "title": "김윤석·구교환 '폭설', 개봉 18일만 100만명 돌파",
      "press": "slist.kr",
@@ -34,12 +40,6 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-05T07:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000055356"
-    },
-    {
-     "title": "영화 '폭설', 개봉 18일째 100만 관객 돌파…17일 연속 박스오피스 1위",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-05T07:10:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612051603093706139bf6e4b2_1"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T06:12:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T06:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,7 +81,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-05T06:28:00.000Z",
    "exclusive": false,
@@ -108,14 +108,46 @@
    ]
   },
   {
+   "keyword": "정관장 소노 완파",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'변준형 21점' 정관장, 소노에 23점 차 완승…LG는 KOGAS에 덜미",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T07:49:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003545364"
+    },
+    {
+     "title": "[AI상보] '변준형 야투 성공률 90%' 정관장, 소노 23점 차 완파…선두 추...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-05T07:36:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261205000092"
+    },
+    {
+     "title": "변준형 21점 폭발…안양 정관장, 고양 소노 23점 차 완파하고 2위 수성",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T07:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294382"
+    }
+   ]
+  },
+  {
    "keyword": "전작권 환수 국민대회",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T06:14:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T07:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,7 +177,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-05T06:30:00.000Z",
    "exclusive": false,
@@ -176,13 +208,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-05T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김태균 스리런→황재균 솔로포까진 좋았는데…한국, 한일 드림 플레이어...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T07:41:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004130827"
+    },
     {
      "title": "김태균·황재균 홈런에도…한국 레전드, 5점 리드 못 지키고 일본과 무...",
      "press": "newsis.com",
@@ -194,21 +232,15 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T06:57:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/003/0014365380"
-    },
-    {
-     "title": "[포토] 황재균, 김재호와 솔로포 세리머니",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-05T06:42:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/076/0004472599"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2034,
-  "matched": 1008,
-  "avgLeadMin": 662,
+  "flagged": 2031,
+  "matched": 1006,
+  "avgLeadMin": 663,
   "recent": [
    {
     "keyword": "이선영 가슴 붕대 고백",
