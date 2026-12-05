@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T12:43:13.635Z",
+ "builtAt": "2026-12-05T12:53:17.144Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "1253회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
-   "articles90": 32,
-   "recent20": 1,
-   "press": 27,
+   "articles90": 34,
+   "recent20": 2,
+   "press": 28,
    "firstArticleAt": "2026-12-05T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "1253회 로또 1등 16매·16억8143만원 … 당첨번호 6 · 12 · 16 · 20 · 32...",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-05T12:48:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759724"
+    },
+    {
+     "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T12:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773788?sid=102"
+    },
+    {
      "title": "1253회 로또 1등 16명 당첨… 각 16.8억원 수령",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-05T12:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209622?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "실버팰리스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T11:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[실버 팰리스 프리뷰 上] 19세기 런던 추리물, 액션 게임을 만나다",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-05T12:52:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321616"
     },
     {
-     "title": "\"16.8억 대박\" 로또 1등 16명...수동도 6곳, 당첨 번호는?",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451164?sid=102"
+     "title": "실버 팰리스 12월 14일 출시…킨텍스 AGF 체험 부스는 6일까지",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T12:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850213"
     },
     {
-     "title": "로또 1253회 당첨번호 공개⋯1등 16명, 각각 16억8143만원",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T12:18:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657253"
+     "title": "14일 출격 앞둔 서브컬처 기대작 ‘실버팰리스’, 특별 방송으로 정식 ...",
+     "press": "game.donga.com",
+     "publishedAt": "2026-12-05T12:42:00.000Z",
+     "link": "https://game.donga.com/125461/"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T11:18:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T11:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +107,46 @@
    ]
   },
   {
+   "keyword": "고발당한 한준호 민주당",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T11:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘 “한준호 학력세탁 고발”…연대 출신 민주 의원 “동문 자랑스럽...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-05T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570334?sid=100"
+    },
+    {
+     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307540?sid=100"
+    },
+    {
+     "title": "국민의힘, '학력 논란' 한준호 고발 추진…민주당 \"무리한 정치공세\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852428?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "젠슨 황 먼저 접근했다",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T11:16:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T11:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,108 +169,12 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004013663?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "기프트 김우빈 서현우",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T11:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'기프트' 김우빈, 오동재 은퇴 발표에 진땀...서현우 \"구속만 올리면 될...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T12:28:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787422"
-    },
-    {
-     "title": "‘기프트’ 김우빈, 성과주의자 서현우에 작심 발언",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T12:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330266"
-    },
-    {
-     "title": "‘기프트’ 서현우·권해효·이광수·정용검·박용택 특별출연",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-05T12:10:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306231"
-    }
-   ]
-  },
-  {
-   "keyword": "대구시의사회 창립 80주년",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시민 곁을 지켜온 80년…대구시의사회, 창립 80주년 기념 기획전시",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-05T12:34:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567384"
-    },
-    {
-     "title": "대구의사회 창립 80주년 기념 기획전시회 개막",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-12-05T12:14:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261205150615AE09657&id=214197"
-    },
-    {
-     "title": "대구시의사회 창립 80주년 기념 기획전 개막",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328667?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고발당한 한준호 민주당",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307540?sid=100"
-    },
-    {
-     "title": "국민의힘, '학력 논란' 한준호 고발 추진…민주당 \"무리한 정치공세\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852428?sid=100"
-    },
-    {
-     "title": "한준호에 \"사기 범죄 드라마\"…\"학력 위조 아냐\" 반박",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408338?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1025,
+  "flagged": 2038,
+  "matched": 1023,
   "avgLeadMin": 679,
   "recent": [
    {
