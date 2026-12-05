@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:38:46.163Z",
+  "generatedAt": "2026-12-05T18:50:54.424Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -2093,75 +2093,6 @@
           "views": 74,
           "answers": 6,
           "askedAt": "2026.12.01"
-        }
-      ]
-    },
-    {
-      "id": "50ef69cbb3889634",
-      "urls": [
-        "https://bangulnote.com/entry/nps-voluntary-enrollment-qa/",
-        "https://digital-33.tistory.com/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EC%9E%84%EC%9D%98%EA%B0%80%EC%9E%85%C2%B7%EC%B6%94%EB%82%A9-%EC%B4%9D%EC%A0%95%EB%A6%AC-2026%EF%BD%9C%EC%9B%94-9%EB%A7%8C6%EC%B2%9C%EC%9B%90%EB%B6%80%ED%84%B0-%EB%B9%A0%EC%A7%84-%EA%B8%B0%EA%B0%84-10%EB%85%84%EA%B9%8C%EC%A7%80-%EB%90%98%EC%82%B4%EB%A6%AC%EB%8A%94-%EB%B0%A9%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "검색자는 지금 내는 월 96,230원이 1월부터 얼마로 바뀌는지 몰라 추납·탈퇴 결정을 못 내리고 막혀 있다. 고수 글들은 제목에서 '오를까?'로 질문만 던지고 실제 변경 금액을 못박지 않았다. 이 글은 2026년 1월 금액표와 6개월 미납 탈퇴 기준, 추납 신청 순서, 자녀 가입 조건을 표로 정리해 끝낸다.",
-        "searchTargets": [
-          "국민연금 임의가입 금액",
-          "국민연금 임의가입 추납",
-          "국민연금 임의가입 조건",
-          "자녀 국민연금 임의가입"
-        ],
-        "mustInclude": [
-          "전업주부 기준 현재 월 96,230원 → 2026년 1월 변경 예상 금액 (확인 필요: 국민연금공단 고시)",
-          "6개월 미납 시 자동 탈퇴(강제 상실) 처리 기준과 재가입 절차",
-          "추납 가능 기간·예상 추납액 조회 방법('내 곁에 국민연금' 앱 또는 135)",
-          "자녀(18세 이상 60세 미만) 임의가입 신청 조건과 절차",
-          "가입 처리 완료 여부 확인 방법: 앱 조회, 고객센터 135"
-        ],
-        "mustAvoid": [
-          "임의가입과 60세 이후 임의계속가입을 혼동하지 않기",
-          "임의가입자 추납을 지역가입자 추후납부와 섞어 설명하지 않기",
-          "탈퇴 후 재가입 불이익(수급 개시 연령 등)을 과장하지 않기"
-        ],
-        "checkBefore": [
-          "2026년 1월 임의가입 기준 금액 변경 여부와 정확한 수치 — 국민연금공단 공식 고시",
-          "6개월 미납 탈퇴 처리 기준(연속/누적 여부) — 국민연금공단 고객센터 135",
-          "자녀 가입 가능 연령·소득 기준 — 국민연금법 및 공단 안내"
-        ],
-        "solves": [
-          "매달 돈 내야 하나? → 형편 안 되면 탈퇴 후 추납 신청 가능한 조건과 순서 정리",
-          "가입 처리됐는지 모름 → 앱/135로 확인하는 방법 안내",
-          "자녀도 가입 가능? → 18~60세 자녀 임의가입 조건과 신청 절차 제시"
-        ],
-        "actionTitles": [
-          "국민연금 임의가입 금액 2026, 1월부터 얼마나 오를까 확인",
-          "국민연금 임의가입 추납 신청 순서, 탈퇴 후 다시 내는 법",
-          "자녀 국민연금 임의가입 조건, 신청 전 꼭 확인할 것"
-        ]
-      },
-      "at": "2026-12-02T16:02:50.662Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국민연금 임의가입과 추납",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495898484&answerNo=3&qb=6rWt66+87Jew6riI7J6E7J2Y6rCA7J6F",
-          "views": 684,
-          "answers": 6,
-          "askedAt": "2026.11.10"
-        },
-        {
-          "title": "국민연금 임의가입",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495773517&answerNo=3&qb=6rWt66+87Jew6riI7J6E7J2Y6rCA7J6F",
-          "views": 413,
-          "answers": 8,
-          "askedAt": "2026.10.31"
-        },
-        {
-          "title": "국민연금 임의가입",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=494973051&answerNo=1&qb=6rWt66+87Jew6riI7J6E7J2Y6rCA7J6F",
-          "views": 222,
-          "answers": 3,
-          "askedAt": "2026.08.31"
         }
       ]
     },
