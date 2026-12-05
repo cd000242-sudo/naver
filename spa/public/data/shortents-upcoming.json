@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T22:46:48.927Z",
+ "builtAt": "2026-12-05T22:56:52.927Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,7 +17,7 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-05T21:30:00.000Z",
    "exclusive": false,
@@ -44,18 +44,56 @@
    ]
   },
   {
+   "keyword": "천둥 동반 비",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T21:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "6일 전국에 돌풍·천둥·번개 동반 강한 비…일부 지역 100㎜ 이상",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T22:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773449"
+    },
+    {
+     "title": "'수도권 최대 60㎜↑' 전국에 돌풍·천둥 동반한 겨울비…제철 맞은 딸...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-05T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163014?sid=103"
+    },
+    {
+     "title": "부산 울산 경남 돌풍 동반 많은 비…강수량 5∼40㎜",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-05T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163141?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 3,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-05T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장나라, 전남편 지승현 참교육 했다 \"다 내 업보\"...전국 14.6% ('굿파트너...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T22:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649916"
+    },
     {
      "title": "'굿파트너2' 장나라 '독한 협상'→김혜윤 '재산분할 포기 조정안'...최고...",
      "press": "slist.kr",
@@ -67,12 +105,6 @@
      "press": "nc.press",
      "publishedAt": "2026-12-05T22:39:00.000Z",
      "link": "https://www.nc.press/news/articleView.html?idxno=632715"
-    },
-    {
-     "title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T22:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773801"
     }
    ]
   },
@@ -112,8 +144,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 2042,
-  "matched": 1033,
-  "avgLeadMin": 700,
+  "matched": 1032,
+  "avgLeadMin": 701,
   "recent": [
    {
     "keyword": "맨유",
