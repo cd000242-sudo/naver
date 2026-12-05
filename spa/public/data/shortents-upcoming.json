@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T14:43:53.192Z",
+ "builtAt": "2026-12-05T14:53:56.718Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 21,
  "candidates": [
   {
+   "keyword": "김보민 아나운서",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T13:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'수척한 얼굴' 김남일, ♥김보민에 기 빨렸다는 오해 직접 해명",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T14:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472687"
+    },
+    {
+     "title": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"[...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T14:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492560"
+    },
+    {
+     "title": "김남일♥김보민, 신혼보다 뜨거운 스킨십..\"웬만하면 붙어 있어\"[살림남...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T14:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492553"
+    }
+   ]
+  },
+  {
    "keyword": "엄지원",
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T13:17:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T13:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,45 +75,13 @@
    ]
   },
   {
-   "keyword": "한준호 학력 누락 고발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T13:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442619?sid=100"
-    },
-    {
-     "title": "'한준호 학력 누락' 두고 맞붙은 여야… \"고발 준비\" vs \"무리한 정치 공...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-05T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969702?sid=100"
-    },
-    {
-     "title": "국힘 “한준호 허위 학력 고발 검토”… 與 “해명·정정한 사안”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "굿파트너 2",
    "sources": [
     "nate",
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-05T13:26:00.000Z",
    "exclusive": false,
@@ -106,13 +106,45 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=787430"
     }
    ]
+  },
+  {
+   "keyword": "한준호 학력 누락 고발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T13:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442619?sid=100"
+    },
+    {
+     "title": "'한준호 학력 누락' 두고 맞붙은 여야… \"고발 준비\" vs \"무리한 정치 공...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-05T13:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969702?sid=100"
+    },
+    {
+     "title": "국힘 “한준호 허위 학력 고발 검토”… 與 “해명·정정한 사안”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
-  "matched": 1023,
-  "avgLeadMin": 680,
+  "flagged": 2036,
+  "matched": 1022,
+  "avgLeadMin": 681,
   "recent": [
    {
     "keyword": "신의 구슬",
