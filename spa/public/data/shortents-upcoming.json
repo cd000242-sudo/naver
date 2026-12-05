@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T02:59:50.422Z",
+ "builtAt": "2026-12-05T03:09:53.700Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,24 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "이 대통령 사익연합",
+   "keyword": "누락 한준호 중수청에",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 42,
-   "recent20": 13,
-   "press": 42,
-   "firstArticleAt": "2026-12-05T01:34:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-05T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-05T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
+     "title": "‘학력 누락 논란’ 한준호, 중수청에 고발당해",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
     },
-    {
-     "title": "이재명 대통령 “극좌·극우 선동 결합해 사욕 포장…가장 심각”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180675?sid=100"
-    },
-    {
-     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 학력 누락 고발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-05T01:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
      "press": "yonhapnewstv.co.kr",
@@ -65,59 +40,60 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-05T02:52:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550028.html"
-    },
-    {
-     "title": "\"'인생 날조' 한준호는 수사 대상\"‥중수청 고발",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540191?sid=100"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 청문회 답변",
+   "keyword": "거제 캠핑장 SUV 사고",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-05T01:32:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-05T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 젠슨 황 공개 옹호…\"엔비디아 CEO 자리 지켜야\"",
+     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨져",
      "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T02:33:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090218"
+     "publishedAt": "2026-12-05T03:04:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090229"
     },
     {
-     "title": "젠슨 황, '미국 핵 기밀 접근' 인가 수년간 유지…최근 박탈",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981304?sid=104"
+     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…6세 여아 심정지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328444?sid=102"
     },
     {
-     "title": "젠슨황 “모른다, 기억 안 난다” 260번…앨리스황 성관계는 “3년간 4번...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767626?sid=104"
+     "title": "[속보] 거제 캠핑장에서 SUV 차량이 '쾅'…6세 여아 심정지",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410474?sid=102"
     }
    ]
   },
   {
    "keyword": "이란",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 1,
    "press": 15,
    "firstArticleAt": "2026-12-05T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540195?sid=104"
+    },
     {
      "title": "미군 F-16 전투기 호르무즈서 추락…이란군 격추 가능성 무게",
      "press": "ichannela.com",
@@ -129,24 +105,50 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-05T02:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009328435?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "F-16 호르무즈 인근 추락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540195?sid=104"
     },
     {
-     "title": "美 전투기, 호르무즈 해협 부근서 추락... 美·이란 '조용한 전투'",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-05T02:18:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889657"
+     "title": "미군 F-16 전투기 호르무즈서 추락…이란군 격추 가능성 무게",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-05T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369733?sid=104"
+    },
+    {
+     "title": "미 F-16, 호르무즈 인근서 추락…\"미사일에 격추 추정\"",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-05T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142388?sid=104"
     }
    ]
   },
   {
    "keyword": "30대 여성 자수",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T01:33:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,10 +177,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T01:32:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T01:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -203,76 +205,69 @@
    ]
   },
   {
-   "keyword": "북미서 코로나 변이 확산",
+   "keyword": "전도연 韓 최초 여우주연상 후보",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T01:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북미서 코로나19 변이 바이러스 확산…\"전염력 높아\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-05T02:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547786?sid=104"
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-05T02:36:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889661"
     },
     {
-     "title": "북미서 코로나19 변이 ‘페리조브’ 확산… “전염력 더 강해”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209598?sid=104"
+     "title": "'가능한 사랑' 美 크리틱스 초이스 후보…전도연 韓 최초 여우주연상 도...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009328434"
     },
     {
-     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-05T01:40:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 북중회담 만날 것",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T01:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "달라진 트럼프?…'북중회담' 질문에 대뜸 \"우린 만날 것\" 한 마디",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655460?sid=104"
-    },
-    {
-     "title": "트럼프, 북·중 정상회담 질문에 \"우리는 만날 것\"…누구와?",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T01:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981295?sid=104"
-    },
-    {
-     "title": "\"엔비디아, 젠슨 황 없인 안 돼\"...하루 만에 태도 바꾼 트럼프 [자막뉴...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442467?sid=104"
+     "title": "전도연, 韓최초 여우주연상 도전‥'가능한사랑', 크리틱스 3개부문 후보",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540179?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2041,
-  "matched": 1000,
-  "avgLeadMin": 680,
+  "flagged": 2045,
+  "matched": 1004,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "그냥 사람 친구",
+    "hitKeyword": "그냥사람친구 박정수",
+    "hitAt": "2026-12-05T12:00:00+09:00",
+    "leadMin": 895
+   },
+   {
+    "keyword": "변이 페리조브 확산",
+    "hitKeyword": "코로나19 변이 확산",
+    "hitAt": "2026-12-05T12:00:00+09:00",
+    "leadMin": 71
+   },
+   {
+    "keyword": "코로나19 페리조브 변이 확산",
+    "hitKeyword": "코로나19 변이 확산",
+    "hitAt": "2026-12-05T12:00:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "북미서 코로나 변이 확산",
+    "hitKeyword": "코로나19 변이 확산",
+    "hitAt": "2026-12-05T12:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "호르무즈 유조선 피격 유가",
     "hitKeyword": "미군 F-16 호르무즈 추락",
@@ -308,30 +303,6 @@
     "hitKeyword": "미군 F-16 호르무즈 추락",
     "hitAt": "2026-12-05T11:30:00+09:00",
     "leadMin": 41
-   },
-   {
-    "keyword": "전도연, 최초 여우주연상 후보",
-    "hitKeyword": "전도연 한국 배우 최초",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "호르무즈 F-16 추락 구조",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "F-16 추락 조종사 구조",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 0
-   },
-   {
-    "keyword": "전도연 여우주연상 후보",
-    "hitKeyword": "전도연 한국 배우 최초",
-    "hitAt": "2026-12-05T11:30:00+09:00",
-    "leadMin": 0
    }
   ]
  }
