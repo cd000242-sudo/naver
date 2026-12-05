@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T05:00:32.966Z",
+ "builtAt": "2026-12-05T05:10:36.267Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,167 +13,201 @@
   {
    "keyword": "트럼프 300% 관세 경고",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 35,
-   "recent20": 12,
-   "press": 35,
-   "firstArticleAt": "2026-12-05T03:36:00.000Z",
+   "articles90": 39,
+   "recent20": 9,
+   "press": 39,
+   "firstArticleAt": "2026-12-05T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”⋯ 한국도 거론",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-05T04:56:00.000Z",
-     "link": "https://www.viva100.com/article/20261205500174"
+     "title": "“美에 공장 안 지으면 관세 300%”…트럼프, 또 관세 압박",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773731?sid=104"
     },
     {
-     "title": "트럼프 “韓·日·中 관세로 美 괴롭혀”…최대 300% 관세 경고",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-05T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689714?sid=104"
+     "title": "트럼프, 한국 등 관세 압박⋯\"美 공장 안 지으면 최대 300%\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-05T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081473?sid=104"
     },
     {
-     "title": "트럼프 \"美서 생산 안 하면 300% 관세\"…韓 포함 교역국 압박",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451133?sid=104"
+     "title": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408295?sid=104"
     }
    ]
   },
   {
-   "keyword": "한준호 원광보건대 누락",
+   "keyword": "한준호 누락",
    "sources": [
     "daum"
    ],
-   "articles90": 27,
+   "articles90": 32,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-05T03:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-05T05:06:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327494/?sc=Naver"
+    },
+    {
+     "title": "외신 번진 한준호 '인종 비하' 논란…홍콩 언론 \"더러운 인종\" 보도",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365300?sid=100"
+    },
+    {
+     "title": "'원광보건대·연세대 원주캠 편입' 빠뜨린 한준호 고발 당해",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217263?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA·AFC 협회장 선거 예정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-05T03:32:00.000Z",
-   "exclusive": false,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T03:55:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"한준호, 인생 날조해 온 것 아니냐\"…민주당 \"저열한 정치공세\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T04:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524109?sid=100"
+     "title": "축구협회장 선출 내년 상반기 목표…FIFA 실사단 \"선거 주체는 협회\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-05T05:08:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327493/?sc=Naver"
     },
     {
-     "title": "국힘 “‘인생 날조’, 한준호 사퇴해야”…민주 “저열한 정치공세”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-05T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689715?sid=100"
+     "title": "FIFA·AFC 실사단 “회장 선거, 축구협회 중심으로…내년 2분기 내 목표...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T04:59:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762854"
     },
     {
-     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933308?sid=102"
+     "title": "“대한축구협회장 선거 시한은…” FIFA 실사단 공식 발표 떴다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T04:58:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180609"
     }
    ]
   },
   {
-   "keyword": "라이터도 방화시도 긴급체포",
+   "keyword": "거제 캠핑장에서 SUV가 어린이 치어",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 6,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T04:18:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T03:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"전동차에서 탄 냄새\"…부산 지하철서 방화 시도 20대 검거",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981314?sid=102"
+     "title": "거제 캠핑장서 SUV가 어린이 3명 치어…1명 사망(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328510?sid=102"
     },
     {
-     "title": "부산 도시철도서 20대 방화 시도…승객 제지로 인명 피해 없어",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T04:18:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773201"
+     "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐… 1명 사망·2명 부상",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209606?sid=102"
     },
-    {
-     "title": "부산 도시철도 전동차서 20대 남성 방화 시도…승객이 막았다",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T04:18:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090232"
-    }
-   ]
-  },
-  {
-   "keyword": "거제 캠핑장에서 SUV가 어린이 치어 사상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T03:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상",
      "press": "idomin.com",
      "publishedAt": "2026-12-05T04:26:00.000Z",
      "link": "https://www.idomin.com/news/articleView.html?idxno=2021373"
-    },
-    {
-     "title": "거제 캠핑장서 SUV가 아이들 치어 3명 사상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442506?sid=102"
-    },
-    {
-     "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-05T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482071?sid=102"
     }
    ]
   },
   {
-   "keyword": "페덱도 삼성 떠났다",
+   "keyword": "법원장 탄핵 규탄",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-05T04:00:00.000Z",
+   "firstArticleAt": "2026-12-05T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성라이온즈, 구자욱 이어 ‘페덱’도 떠난다…‘왕조 재건’ 앞두고 ...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-05T04:40:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612051334472521b065b72042_1"
+     "title": "국민의힘, 대법원장 탄핵 추진에 공세…\"헌법기관 독립성 훼손\"",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-05T05:00:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76249"
     },
     {
-     "title": "'308억' 구자욱 이어 페덱까지 작별…삼성 원태인까지 놓칠까, '200억 3파...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T04:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649650"
+     "title": "장동혁 \"조희대 탄핵은 삼권분립에 대한 탄핵\"…李 재판 재개 촉구",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-05T04:56:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905696"
     },
     {
-     "title": "“우리는 치바 롯데입니다” 페덱도 떠났다…삼성 겨울 대충격, 구자욱...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T04:00:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004130789"
+     "title": "장동혁 \"조희대 탄핵, 사법부·삼권분립에 대한 탄핵…李 재판 재개해야...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328490?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "오픈ai",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T03:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "앤트로픽·오픈AI 최신 AI도 국가급 해킹에 취약…보안 수준 3단계 이하",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T04:34:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090236"
+    },
+    {
+     "title": "'오픈AI 암호 해독설' 확산 속 비트코인·양자컴퓨팅주 급락…오픈AI 연...",
+     "press": "platum.kr",
+     "publishedAt": "2026-12-05T04:14:00.000Z",
+     "link": "https://platum.kr/archives/300302"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442497?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2042,
+  "flagged": 2046,
   "matched": 1005,
   "avgLeadMin": 667,
   "recent": [
