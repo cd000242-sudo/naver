@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T11:22:47.954Z",
+ "builtAt": "2026-12-05T11:32:51.250Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "대구, 1년 만에 승격!",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-05T09:53:00.000Z",
+   "articles90": 28,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-05T10:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구, '빗속 혈투' 완승...1년 만에 감격의 K리그1 복귀",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T11:08:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/052/0002442590"
+     "title": "‘강등 1년 만에’ 대구FC K리그1 승격…서울 이랜드 2-0 제압",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-05T11:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/119/0003163003"
     },
     {
-     "title": "'1년 만에 승격' 대구 최성용 감독의 뜨거운 눈물! \"결과를 만든 건 선수...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T11:06:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/117/0004130849"
+     "title": "대구FC 온 지 1년 만에…승격 이룬 최성용 감독이 떠올린 얼굴 “선수단...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T11:27:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000762874"
     },
     {
-     "title": "[프로축구] 대구FC, 승격 PO서 서울 이랜드 2-0 제압…1년 만에 K리그1 복...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T11:06:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000114"
+     "title": "[IS 목동] '계약 만료' 앞둔 황재원, 마지막 약속 지켰다…\"대구를 K리그...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T11:23:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/241/0003545376"
     }
    ]
   },
   {
-   "keyword": "11번가 개인정보 유출",
+   "keyword": "웅진씽크빅 개인정보 유출",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T09:54:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-05T10:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 시스템 침입”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835530?sid=101"
+     "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487175?sid=102"
     },
     {
-     "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365499?sid=101"
+     "title": "웅진씽크빅, 외부 해킹 공격에 직원·교사 개인정보 212건 유출",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-05T11:18:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42061"
     },
     {
-     "title": "11번가, 7485명 정보 유출 피해…외부 비정상 접근 확인",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-05T11:12:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261205022389244"
+     "title": "웅진씽크빅 해킹에 개인정보 212건 유출… 자녀 이름·생년월일도",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209619?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김도균 승강 PO",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-05T10:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비기지 못하고 홈서 ‘완패’, 광주와의 ‘승강 PO’ 향하는 김도균 감...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-05T11:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001285650"
+    },
+    {
+     "title": "[IS 패장] '승격 직행 좌절→승강 PO행' 김도균 서울E 감독 \"팬·선수들에...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T11:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/241/0003545375"
+    },
+    {
+     "title": "'승강 PO행' 김도균 감독, \"내 부족함, 팬들께 죄송하다\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T10:52:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890790"
     }
    ]
   },
@@ -107,40 +140,105 @@
    ]
   },
   {
-   "keyword": "뉴욕 지하철 폭행 사망 중국계",
+   "keyword": "기프트",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T09:57:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T10:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕 지하철서 10대들에 폭행당한 40대 중국계 男 숨져…'2급 살인' 기소...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-05T11:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122960?sid=104"
+     "title": "‘기프트’ 김우빈, 180도 달라졌다…스포츠 장르 첫 도전",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T11:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330258"
     },
     {
-     "title": "\"10대들에 맞아 숨진 中남성\"...'뉴욕 지하철 참변'에 21억 모여",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420717?sid=104"
+     "title": "김우빈, 장례식장서 뜻밖의 만남…해체 위기 야구부 구할까 (기프트)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T11:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330257"
     },
     {
-     "title": "뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
+     "title": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T11:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492375"
+    }
+   ]
+  },
+  {
+   "keyword": "파키스탄 광산 인질극",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T10:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망...20여명 붙잡고 인질극",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442595?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 남서부 광산 습격…외국인 등 30여명 붙잡고 ‘인질...",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307534?sid=104"
+     "publishedAt": "2026-12-05T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307536?sid=104"
+    },
+    {
+     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여 명 붙잡고 인질극",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655541?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "호르무즈서 美 F-16 오인 격추",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T10:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란군 \"美 F-16 추락, 아군 오인 사격 탓\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933383?sid=104"
+    },
+    {
+     "title": "이란 “美 F-16기, 오인 사격해 또 다른 F-16기 격추”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013661?sid=104"
+    },
+    {
+     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
     }
    ]
   },
   {
    "keyword": "마이진",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -169,44 +267,12 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090282"
     }
    ]
-  },
-  {
-   "keyword": "파키스탄 광산 인질극",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T10:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파키스탄 무장단체, 남서부 광산 습격…외국인 등 30여명 붙잡고 ‘인질...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T10:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307536?sid=104"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여 명 붙잡고 인질극",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655541?sid=104"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-05T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482238?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2038,
-  "matched": 1028,
+  "matched": 1027,
   "avgLeadMin": 679,
   "recent": [
    {
