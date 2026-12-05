@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T14:13:42.395Z",
+ "builtAt": "2026-12-05T14:23:45.748Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "한준호 학력 누락 고발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T12:51:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T13:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,40 +43,41 @@
    ]
   },
   {
-   "keyword": "대구 K리그1 승격 확정",
+   "keyword": "김보민 아나운서",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T12:54:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[SPO 현장] '대구의 왕' 동상 후보, 1년 전과 다른 승격 눈물…강등에도...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T13:51:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000642514"
+     "title": "김남일♥김보민, 소파 위 스킨쉽에 아들도 손절..\"더러워\" ('살림남')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T14:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649879"
     },
     {
-     "title": "대구FC, 서울 이랜드 2-0 꺾고 1년 만에 K리그1 복귀",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-05T13:12:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517672"
+     "title": "'살림남' 김보민, 결혼 20년 차에도 김남일 바라기⋯\"얼굴 뜯어 먹고 산...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T14:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657255"
     },
     {
-     "title": "대구FC, 서울 이랜드 2-0 완파…강등 1년 만에 K리그1 복귀",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-05T13:08:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093177"
+     "title": "\"에휴, 더러워\"…'191cm 폭풍성장' 김남일♥김보민子, 부모 19금 스킨십...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T14:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472684"
     }
    ]
   },
   {
    "keyword": "신의 구슬",
    "sources": [
+    "nate",
     "daum"
    ],
    "articles90": 6,
@@ -105,11 +106,43 @@
      "link": "https://m.entertain.naver.com/article/408/0000330270"
     }
    ]
+  },
+  {
+   "keyword": "김남일 백수 일상 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘살림남’ 김남일, 백수 일상 공개…김보민 “오빠 미친 거야?”",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T13:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330268"
+    },
+    {
+     "title": "'살림남' 김남일♥김보민 아나운서, 집에서 애정행각…아들 한숨 폭소",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-05T13:26:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306223"
+    },
+    {
+     "title": "김보민 퇴근길 버려진 기념품 발견에 발끈…김남일 \"서우도 공범\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T13:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773340"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
+  "flagged": 2038,
   "matched": 1024,
   "avgLeadMin": 689,
   "recent": [
