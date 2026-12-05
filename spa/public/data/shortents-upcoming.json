@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T04:40:25.979Z",
+ "builtAt": "2026-12-05T04:50:29.952Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 12,
-   "press": 27,
-   "firstArticleAt": "2026-12-05T03:17:00.000Z",
+   "articles90": 32,
+   "recent20": 10,
+   "press": 32,
+   "firstArticleAt": "2026-12-05T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “한·중·일이 관세로 괴롭혀…미국에 공장 안 지으면 300%”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-05T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000135243?sid=104"
+     "title": "트럼프 \"한국도 관세로 美 괴롭혀…공장 안 지으면 최대 300% 부과\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-05T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395539?sid=104"
     },
     {
-     "title": "\"美에 공장 안 지으면 최대 300% 관세\"…트럼프, 한국 또 지목",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-05T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143703?sid=104"
+     "title": "트럼프 \"미국에 공장 짓지 않으면 최대 300% 관세 부과\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-05T04:46:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319247"
     },
     {
-     "title": "트럼프 \"미국에 공장 안 지으면 300% 관세…전 세계가 미국 괴롭혀\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981310?sid=104"
+     "title": "[속보] 트럼프 \"美에 공장 안지으면 300% 관세...'트럼프 혁명'으로 미국...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-05T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033829?sid=104"
     }
    ]
   },
@@ -47,30 +47,126 @@
    "sources": [
     "daum"
    ],
-   "articles90": 25,
-   "recent20": 11,
-   "press": 21,
-   "firstArticleAt": "2026-12-05T03:15:00.000Z",
+   "articles90": 27,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-05T03:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"한준호, 사기 범죄 드라마\" vs 민주 \"저열한 정치 공세\"",
+     "title": "野 \"한준호, 거짓 서사로 표 구걸했나\"…與 \"사실관계도 확인 않고\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-05T04:46:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091617"
+    },
+    {
+     "title": "'한준호 논란' 두고 여야 공방…\"잘 짜인 사기 드라마\" vs \"저열한 정치...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143704?sid=100"
+    },
+    {
+     "title": "한준호 행안부 장관 후보자 '원광보건대 학력 누락'으로 중수청에 고발",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-05T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969683?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "라이터도 방화시도 긴급체포",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T03:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"전동차에서 탄 냄새\"…부산 지하철서 방화 시도 20대 검거",
      "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981312?sid=102"
+     "publishedAt": "2026-12-05T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981314?sid=102"
     },
     {
-     "title": "한준호 '싱가포르 비하 발언' 외신까지 보도 … 학력 누락 이어 논란 확...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-05T04:36:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550039.html"
+     "title": "부산 도시철도 전동차서 20대 남성 방화 시도…승객이 막았다",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T04:18:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090232"
     },
     {
-     "title": "與 \"한준호 선거법 위반 단정, 주진우 사과하라…저열한 정치공세\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365281?sid=100"
+     "title": "부산 도시철도서 20대 방화 시도…승객 제지로 인명 피해 없어",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-05T04:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773201"
+    }
+   ]
+  },
+  {
+   "keyword": "페덱도 삼성 떠났다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성라이온즈, 구자욱 이어 ‘페덱’도 떠난다…‘왕조 재건’ 앞두고 ...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-05T04:40:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612051334472521b065b72042_1"
+    },
+    {
+     "title": "'308억' 구자욱 이어 페덱까지 작별…삼성 원태인까지 놓칠까, '200억 3파...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T04:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649650"
+    },
+    {
+     "title": "“우리는 치바 롯데입니다” 페덱도 떠났다…삼성 겨울 대충격, 구자욱...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T04:00:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004130789"
+    }
+   ]
+  },
+  {
+   "keyword": "거제 캠핑장에서 SUV가 어린이 치어 사상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T03:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-05T04:26:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021373"
+    },
+    {
+     "title": "거제 캠핑장서 SUV가 아이들 치어 3명 사상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442506?sid=102"
+    },
+    {
+     "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-05T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482071?sid=102"
     }
    ]
   }
@@ -78,7 +174,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2044,
-  "matched": 1006,
+  "matched": 1005,
   "avgLeadMin": 667,
   "recent": [
    {
