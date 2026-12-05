@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T14:23:45.748Z",
+ "builtAt": "2026-12-05T14:33:50.155Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,6 +10,38 @@
  },
  "measured": 21,
  "candidates": [
+  {
+   "keyword": "김보민 아나운서",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T13:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김남일♥김보민, 신혼보다 뜨거운 스킨십..\"웬만하면 붙어 있어\"[살림남...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T14:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492553"
+    },
+    {
+     "title": "김남일♥김보민, 소파 위 스킨쉽에 아들도 손절..\"더러워\" ('살림남')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T14:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649879"
+    },
+    {
+     "title": "'살림남' 김보민, 결혼 20년 차에도 김남일 바라기⋯\"얼굴 뜯어 먹고 산...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-05T14:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657255"
+    }
+   ]
+  },
   {
    "keyword": "한준호 학력 누락 고발",
    "sources": [
@@ -43,99 +75,36 @@
    ]
   },
   {
-   "keyword": "김보민 아나운서",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T13:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김남일♥김보민, 소파 위 스킨쉽에 아들도 손절..\"더러워\" ('살림남')",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T14:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649879"
-    },
-    {
-     "title": "'살림남' 김보민, 결혼 20년 차에도 김남일 바라기⋯\"얼굴 뜯어 먹고 산...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T14:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657255"
-    },
-    {
-     "title": "\"에휴, 더러워\"…'191cm 폭풍성장' 김남일♥김보민子, 부모 19금 스킨십...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-05T14:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472684"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
+   "keyword": "굿파트너 2",
    "sources": [
     "nate",
+    "google",
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T13:00:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T13:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 귀공자 안보현이 그려낼 고려 엘리트 장수",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T13:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524149"
+     "title": "'굿파트너2' 지승현, 재혼 후 ATM처럼 살았는데…장나라 \"친자보다 돈 더...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-05T14:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787666"
     },
     {
-     "title": "이성민·하윤경·안보현, '신의 구슬' 관음보주 호송대 3인방",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-05T13:40:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944671"
+     "title": "'굿파트너2' 장나라 \"먼저 선 넘으면 밟아주는게 내 원칙\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T14:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087394"
     },
     {
-     "title": "‘신의 구슬’ 황제 막내딸 수현, 안보현과의 추문에 결단 내린다",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T13:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330270"
-    }
-   ]
-  },
-  {
-   "keyword": "김남일 백수 일상 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T13:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘살림남’ 김남일, 백수 일상 공개…김보민 “오빠 미친 거야?”",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T13:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330268"
-    },
-    {
-     "title": "'살림남' 김남일♥김보민 아나운서, 집에서 애정행각…아들 한숨 폭소",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-05T13:26:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306223"
-    },
-    {
-     "title": "김보민 퇴근길 버려진 기념품 발견에 발끈…김남일 \"서우도 공범\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T13:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773340"
+     "title": "'굿파트너2' 김혜윤 \"재산분할 포기해라\" 초강수...권해효 담당 판사 등...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T14:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787430"
     }
    ]
   }
@@ -143,9 +112,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 2038,
-  "matched": 1024,
-  "avgLeadMin": 689,
+  "matched": 1025,
+  "avgLeadMin": 688,
   "recent": [
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-05T23:30:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "김남일 백수 일상 공개",
+    "hitKeyword": "김남일 백수 근황 공개",
+    "hitAt": "2026-12-05T23:30:00+09:00",
+    "leadMin": 6
+   },
    {
     "keyword": "굿파트너2",
     "hitKeyword": "굿파트너2 시청률 상승",
@@ -193,18 +174,6 @@
     "hitKeyword": "기프트 첫 방송",
     "hitAt": "2026-12-05T22:00:00+09:00",
     "leadMin": 409
-   },
-   {
-    "keyword": "기프트 김우빈 서현우",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T22:00:00+09:00",
-    "leadMin": 17
-   },
-   {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 첫 방송",
-    "hitAt": "2026-12-05T21:30:00+09:00",
-    "leadMin": 158
    }
   ]
  }
