@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "11번가 7485명 개인정보 유출",
-          "title": "11번가 7485명 개인정보 유출",
-          "rawKeyword": "11번가 7485명 개인정보 유출",
+          "keyword": "11번가 개인정보 유출",
+          "title": "11번가 개인정보 유출",
+          "rawKeyword": "11번가 개인정보 유출",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -29,9 +29,9 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "대구 K리그1 승격 확정",
-          "title": "대구 K리그1 승격 확정",
-          "rawKeyword": "대구 K리그1 승격 확정",
+          "keyword": "대구 1년 만에 승격",
+          "title": "대구 1년 만에 승격",
+          "rawKeyword": "대구 1년 만에 승격",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
@@ -50,53 +50,11 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "뉴욕 지하철 폭행 사망 중국계",
-          "title": "뉴욕 지하철 폭행 사망 중국계",
-          "rawKeyword": "뉴욕 지하철 폭행 사망 중국계",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "뉴욕 시간",
-            "뉴욕 날씨",
-            "NCIS 뉴욕",
-            "뉴욕증시",
-            "뉴욕 항공권",
-            "뉴욕걸즈",
-            "뉴욕 여행",
-            "뉴욕쥐"
-          ],
-          "expansionSeed": "뉴욕"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "실버팰리스",
-          "title": "실버팰리스",
-          "rawKeyword": "실버팰리스",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "실버팰리스 사전예약",
-            "실버팰리스 출시일",
-            "실버팰리스 갤",
-            "실버팰리스 나무위키",
-            "실버팰리스 용량",
-            "실버팰리스 사양",
-            "실버팰리스 agf",
-            "실버팰리스 캐릭터"
-          ],
-          "expansionSeed": "실버팰리스"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
           "keyword": "파키스탄 광산 인질극",
           "title": "파키스탄 광산 인질극",
           "rawKeyword": "파키스탄 광산 인질극",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "파키스탄 수도",
@@ -111,20 +69,20 @@
           "expansionSeed": "파키스탄"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "트럼프 북중회담 만날 것",
-          "title": "트럼프 북중회담 만날 것",
-          "rawKeyword": "트럼프 북중회담 만날 것",
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "트럼프 김정은 회동",
+          "title": "트럼프 김정은 회동",
+          "rawKeyword": "트럼프 김정은 회동",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 97,
           "source": "naver",
           "expansions": [
+            "트럼프 김정은",
             "트럼프 임기",
             "트럼프 젠슨황",
             "트럼프 이란",
             "트럼프 나무위키",
-            "트럼프 김정은",
             "트럼프카드",
             "트럼프 탄핵",
             "트럼프 코인"
@@ -132,67 +90,109 @@
           "expansionSeed": "트럼프"
         },
         {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "마이진",
+          "title": "마이진",
+          "rawKeyword": "마이진",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "가수 마이진",
+            "마이진 성별",
+            "마이진 콘서트",
+            "마이진 팬카페",
+            "마이진 나무위키",
+            "마이진헤어",
+            "마이지니",
+            "마이진옹이"
+          ],
+          "expansionSeed": "마이진"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "실버팰리스",
+          "title": "실버팰리스",
+          "rawKeyword": "실버팰리스",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "실버팰리스 사전예약",
+            "실버팰리스 출시일",
+            "실버팰리스 갤",
+            "실버팰리스 나무위키",
+            "실버팰리스 용량",
+            "실버팰리스 사양",
+            "실버팰리스 agf",
+            "실버팰리스 캐릭터"
+          ],
+          "expansionSeed": "실버팰리스"
+        },
+        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "굿파트너 2",
-          "title": "굿파트너 2",
-          "rawKeyword": "굿파트너 2",
+          "keyword": "삼성전자 모덱서스 인수",
+          "title": "삼성전자 모덱서스 인수",
+          "rawKeyword": "삼성전자 모덱서스 인수",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "굿파트너 2화 등장인물",
-            "굿파트너 2화 줄거리",
-            "굿파트너 2화",
-            "굿파트너 2회",
-            "굿파트너 2 시간",
-            "굿파트너 2화 배우",
-            "굿파트너 2회 등장인물",
-            "굿파트너 2화 조연"
+            "인수 뜻",
+            "인수인계",
+            "인수분해",
+            "인수대비",
+            "홈플러스 인수",
+            "인수자",
+            "인순이",
+            "브리드인숨"
           ],
-          "expansionSeed": "굿파트너 2"
+          "expansionSeed": "인수"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "불후의 명곡 전유진 출격",
-          "title": "불후의 명곡 전유진 출격",
-          "rawKeyword": "불후의 명곡 전유진 출격",
+          "keyword": "리센느 아일릿 1위 쟁탈전",
+          "title": "리센느 아일릿 1위 쟁탈전",
+          "rawKeyword": "리센느 아일릿 1위 쟁탈전",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "불후의명곡",
-            "불후의명곡 방청",
-            "불후의명곡 ott",
-            "불후의명곡 예고",
-            "전유진가수",
-            "전유진팬카페",
-            "전유진 나무위키",
-            "전유진근황"
+            "리센느 나무위키",
+            "리센느 빵",
+            "리센느 원이",
+            "리센느 제나",
+            "리센느 리브",
+            "리센느 메이",
+            "리센느 미나미",
+            "리센느 콘서트"
           ],
-          "expansionSeed": "전유진"
+          "expansionSeed": "리센느"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "한준호 공방 확산",
-          "title": "한준호 공방 확산",
-          "rawKeyword": "한준호 공방 확산",
+          "keyword": "이종범",
+          "title": "이종범",
+          "rawKeyword": "이종범",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호의원",
-            "한준호 아나운서",
-            "한준호 국회의원",
-            "한준호 프로필",
-            "한준호 학력",
-            "한준호 행안부장관"
+            "이종범 나무위키",
+            "이종범 사위",
+            "이종범 이정후",
+            "이종범 장나라",
+            "이종범 작가",
+            "고우석 이종범",
+            "이종범가족",
+            "이종범 고우석"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "이종범"
         },
         {
           "id": "naver-10",
@@ -224,74 +224,94 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "마이진 불후 눈물",
-          "title": "마이진 불후 눈물",
-          "rawKeyword": "마이진 불후 눈물",
+          "keyword": "마이진 불후의 명곡 첫 출연",
+          "title": "마이진 불후의 명곡 첫 출연",
+          "rawKeyword": "마이진 불후의 명곡 첫 출연",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
+            "불후의명곡",
+            "불후의명곡 방청",
+            "불후의명곡 ott",
+            "불후의명곡 예고",
             "가수 마이진",
             "마이진 성별",
             "마이진 콘서트",
-            "마이진 팬카페",
-            "마이진 나무위키",
-            "마이진헤어",
-            "마이진옹이",
-            "불후의명곡"
+            "마이진 팬카페"
           ],
           "expansionSeed": "마이진"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "대구 K리그1 승격",
-          "title": "대구 K리그1 승격",
-          "rawKeyword": "대구 K리그1 승격",
+          "keyword": "화사 이서진 김광규",
+          "title": "화사 이서진 김광규",
+          "rawKeyword": "화사 이서진 김광규",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "대구fc 승격",
-            "대구 날씨",
-            "대구fc",
-            "대구 가볼만한곳",
-            "대구 맛집",
-            "대구 서문시장",
-            "대구 놀거리",
-            "대구 동성로"
+            "이서진 김광규",
+            "이서진 나무위키",
+            "이서진 한지민",
+            "이서진 여자",
+            "이서진 집안",
+            "이서진 mbti",
+            "이서진 양모이불",
+            "이서진 치약"
           ],
-          "expansionSeed": "대구"
+          "expansionSeed": "이서진"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "김도균 승강 PO",
-          "title": "김도균 승강 PO",
-          "rawKeyword": "김도균 승강 PO",
+          "keyword": "웅진씽크빅 개인정보 유출",
+          "title": "웅진씽크빅 개인정보 유출",
+          "rawKeyword": "웅진씽크빅 개인정보 유출",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "김도균 판사",
-            "김도균 감독",
-            "82메이저 김도균",
-            "하트시그널 김도균",
-            "김도균 나무위키",
-            "김도균 기타",
-            "김도균 교수",
-            "김도균 축구"
+            "개인정보유출",
+            "웅진씽크빅 고객센터",
+            "웅진씽크빅 공부방",
+            "웅진씽크빅 학습지",
+            "웅진씽크빅 패드",
+            "웅진씽크빅 주가",
+            "웅진씽크빅 채용",
+            "웅진씽크빅 영어"
           ],
-          "expansionSeed": "김도균"
+          "expansionSeed": "웅진씽크빅"
         },
         {
           "id": "daum-4",
           "rank": 4,
+          "keyword": "기프트",
+          "title": "기프트",
+          "rawKeyword": "기프트",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "기프트카드",
+            "기프트영화",
+            "기프트샵",
+            "기프트밴드",
+            "가수기프트",
+            "영화기프트",
+            "박효신기프트"
+          ],
+          "expansionSeed": "기프트"
+        },
+        {
+          "id": "daum-5",
+          "rank": 5,
           "keyword": "조희대 헌법 넥타이",
           "title": "조희대 헌법 넥타이",
           "rawKeyword": "조희대 헌법 넥타이",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "조희대 대법원장",
@@ -306,97 +326,34 @@
           "expansionSeed": "조희대"
         },
         {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "놀뭐 서울가요제",
-          "title": "놀뭐",
-          "rawKeyword": "놀뭐",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "놀뭐 서울가요제",
-            "놀뭐 고경표",
-            "놀뭐 미나미",
-            "놀뭐 도훈",
-            "놀뭐 재방송",
-            "놀뭐 가요제",
-            "미나미 놀뭐",
-            "놀뭐 나잠수"
-          ],
-          "expansionSeed": "놀뭐"
-        },
-        {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "한준호 발언",
-          "title": "한준호 발언",
-          "rawKeyword": "한준호 발언",
+          "keyword": "신의 구슬",
+          "title": "신의 구슬",
+          "rawKeyword": "신의 구슬",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호의원",
-            "한준호 아나운서",
-            "한준호 국회의원",
-            "한준호 프로필",
-            "한준호 학력",
-            "한준호 행안부장관"
+            "신의 구슬 ott",
+            "신의 구슬 몇부작",
+            "신의 구슬 등장인물",
+            "신의 구슬 나무위키",
+            "신의 구슬 원작",
+            "신의 구슬 넷플릭스",
+            "신의 구슬 게임",
+            "신의 구슬 윤균상"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "신의 구슬"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "도훈 유노윤호",
-          "title": "도훈 유노윤호",
-          "rawKeyword": "도훈 유노윤호",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "도훈 투어스",
-            "투어스 도훈",
-            "도훈 나무위키",
-            "배우 도훈",
-            "놀면뭐하니 도훈",
-            "TWS 도훈",
-            "신유 도훈",
-            "도훈 생일"
-          ],
-          "expansionSeed": "도훈"
-        },
-        {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "김준현 이창민 MC 대타",
-          "title": "김준현 이창민 MC 대타",
-          "rawKeyword": "김준현 이창민 MC 대타",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "김준현 나무위키",
-            "개그맨 김준현",
-            "김준현 시인",
-            "가수 이창민",
-            "이창민팬카페",
-            "이창민 교수",
-            "이창민 신부님",
-            "이창민 나무위키"
-          ],
-          "expansionSeed": "김준현"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
           "keyword": "트럼프 관세 경고",
           "title": "트럼프 관세 경고",
           "rawKeyword": "트럼프 관세 경고",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "트럼프 임기",
@@ -411,25 +368,67 @@
           "expansionSeed": "트럼프"
         },
         {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "한준호 발언",
+          "title": "한준호 발언",
+          "rawKeyword": "한준호 발언",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호의원",
+            "한준호 아나운서",
+            "한준호 국회의원",
+            "한준호 프로필",
+            "한준호 학력",
+            "한준호 행안부장관"
+          ],
+          "expansionSeed": "한준호"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "김영진 비판",
+          "title": "김영진 비판",
+          "rawKeyword": "김영진 비판",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "비판텐 연고",
+            "비판텐",
+            "비판텐 효능",
+            "비판톨",
+            "비판 뜻",
+            "비판텐 연고 가격",
+            "비판적",
+            "비파나무"
+          ],
+          "expansionSeed": "비판"
+        },
+        {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "일본 축구 8강",
-          "title": "일본 축구 8강",
-          "rawKeyword": "일본 축구 8강",
+          "keyword": "그알 예고",
+          "title": "그알",
+          "rawKeyword": "그알",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "한국 일본 축구",
-            "일본 환율",
-            "일본 항공권",
-            "일본 여행",
-            "일본 날씨",
-            "일본 지진",
-            "일본 오사카",
-            "일본 마운자로"
+            "그알 예고",
+            "그알 둘만의 방",
+            "그알 엑셀",
+            "그알 창녕",
+            "그알 강서고문",
+            "그알갤",
+            "그알 레전드",
+            "그알 해솔이"
           ],
-          "expansionSeed": "일본"
+          "expansionSeed": "그알"
         }
       ]
     },
@@ -440,11 +439,74 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "1년 만에 K리그1",
+          "title": "1년 만에 K리그1",
+          "rawKeyword": "1년 만에 K리그1",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "1년 몇주",
+            "1년 퇴직금",
+            "1년 적금",
+            "듀오링고 1년",
+            "듀오링고 1년권",
+            "1년 렌트",
+            "1년차",
+            "시한부 1년"
+          ],
+          "expansionSeed": "1년"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "마이진",
+          "title": "마이진",
+          "rawKeyword": "마이진",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "가수 마이진",
+            "마이진 성별",
+            "마이진 콘서트",
+            "마이진 팬카페",
+            "마이진 나무위키",
+            "마이진헤어",
+            "마이지니",
+            "마이진옹이"
+          ],
+          "expansionSeed": "마이진"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "개인정보 유출 이름",
+          "title": "개인정보 유출 이름",
+          "rawKeyword": "개인정보 유출 이름",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "개인정보유출",
+            "개인정보포털",
+            "개인정보보호위원회",
+            "개인정보보호법",
+            "개인정보노출자",
+            "개인정보배움터",
+            "우체국 개인정보",
+            "트로스트 개인정보"
+          ],
+          "expansionSeed": "개인정보"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
           "keyword": "리센느",
           "title": "리센느",
           "rawKeyword": "리센느",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 97,
           "source": "nate",
           "expansions": [
             "리센느 나무위키",
@@ -459,88 +521,25 @@
           "expansionSeed": "리센느"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "한준호",
-          "title": "한준호",
-          "rawKeyword": "한준호",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호의원",
-            "한준호 아나운서",
-            "한준호 국회의원",
-            "한준호 프로필",
-            "한준호 학력",
-            "한준호 행안부장관"
-          ],
-          "expansionSeed": "한준호"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "조혜련",
-          "title": "조혜련",
-          "rawKeyword": "조혜련",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "조혜련 염색샴푸",
-            "조혜련 나무위키",
-            "조혜련 종교",
-            "조혜련 연극",
-            "조혜련 남동생",
-            "조혜련 성경책",
-            "조혜련샴푸",
-            "조혜련 동생"
-          ],
-          "expansionSeed": "조혜련"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "호르무즈서 오인 격추",
-          "title": "호르무즈서 오인 격추",
-          "rawKeyword": "호르무즈서 오인 격추",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "오인혜",
-            "오인 뜻",
-            "오인페",
-            "오인표",
-            "오인용",
-            "오인영",
-            "격추 뜻",
-            "대한항공 격추"
-          ],
-          "expansionSeed": "오인"
-        },
-        {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "캠핑장서 어린이 사망",
-          "title": "캠핑장서 어린이 사망",
-          "rawKeyword": "캠핑장서 어린이 사망",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "어린이대공원",
-            "어린이집",
-            "어린이",
-            "달빛어린이병원",
-            "어린이칫솔",
-            "어린이박물관",
-            "어린이 뮤지컬",
-            "어린왕자"
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2화",
+            "굿파트너 2회",
+            "굿파트너 2 시간",
+            "굿파트너 2화 배우",
+            "굿파트너 2회 등장인물",
+            "굿파트너 2화 조연"
           ],
-          "expansionSeed": "어린"
+          "expansionSeed": "굿파트너 2"
         }
       ]
     },
@@ -2056,585 +2055,585 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
-          "title": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
-          "rawKeyword": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
-          "description": "스타뉴스 최신 기사 · '기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
+          "keyword": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
+          "title": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
+          "rawKeyword": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
+          "description": "스타뉴스 최신 기사 · 박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/05/2026120520033532981",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514103623868",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "김우빈 야구 드라마",
-            "등판 뜻",
-            "등판 문신",
-            "본인등판",
-            "이레즈미 등판",
-            "등판하다",
-            "등판 이레즈미",
-            "건대 청춘등판"
+            "임팩트 뜻",
+            "롤 임팩트",
+            "임팩트 드릴",
+            "딥임팩트",
+            "한화임팩트",
+            "임팩트 롤",
+            "임팩트짐",
+            "루트임팩트"
           ],
-          "expansionSeed": "김우빈",
+          "expansionSeed": "박지환",
           "ago": "1분 전",
           "agoMinutes": 1,
-          "publishedLabel": "2026-12-05T11:08:13.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120520033532981_1.jpg",
+          "publishedLabel": "2026-12-05T11:54:42.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514103623868_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판 최신 이슈와 핵심 내용 정리",
-              "home": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판, '기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판 관련 확인할 점",
-              "topic": "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
+              "seo": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\" 최신 이슈와 핵심 내용 정리",
+              "home": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\", 박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\" 관련 확인할 점",
+              "topic": "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판",
+                "text": "스타뉴스 최신 기사 · 박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/05/2026120520033532981",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514103623868",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120520033532981_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514103623868_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'기프트' 김우빈, 가죽 재킷→귀걸이..범상치 않은 야구 감독 등판"
+              "박지환, 임팩트 아티스트 영예 \"이렇게 멋진 밤은 처음\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
-          "title": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
-          "rawKeyword": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
-          "description": "스타뉴스 최신 기사 · '환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
+          "keyword": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
+          "title": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
+          "rawKeyword": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
+          "description": "스타뉴스 최신 기사 · 이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120519225397328",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514061075130",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "박지현 배우",
-            "박지현 트로트",
-            "박지현 가수",
-            "박지현 콘서트",
-            "박지현 나무위키",
-            "박지현 팬카페",
-            "박지현 에미상",
-            "박지현 농구"
+            "임팩트 뜻",
+            "롤 임팩트",
+            "임팩트 드릴",
+            "딥임팩트",
+            "한화임팩트",
+            "임팩트 롤",
+            "임팩트짐",
+            "루트임팩트"
           ],
-          "expansionSeed": "박지현",
-          "ago": "10분 전",
-          "agoMinutes": 10,
-          "publishedLabel": "2026-12-05T10:57:43.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519225397328_1.jpg",
+          "expansionSeed": "임팩트",
+          "ago": "1분 전",
+          "agoMinutes": 1,
+          "publishedLabel": "2026-12-05T11:53:50.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514061075130_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\" 최신 이슈와 핵심 내용 정리",
-              "home": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\", '환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\" 관련 확인할 점",
-              "topic": "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
+              "seo": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\", 이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\" 관련 확인할 점",
+              "topic": "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\"",
+                "text": "스타뉴스 최신 기사 · 이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120519225397328",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514061075130",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519225397328_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514061075130_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'환승연애4' 박지현, 7년 연기 전공→배우로 무대 선다..\"진심 전해지길\""
+              "이다희·허남준, 이모셔널 임팩트 영예 \"앞으로 더 열심히 할 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
-          "title": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
-          "rawKeyword": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
-          "description": "스타뉴스 최신 기사 · 아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
+          "keyword": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
+          "title": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
+          "rawKeyword": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
+          "description": "스타뉴스 최신 기사 · 넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120519451027798",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514105356505",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "AAA 2026",
-            "2026 최저시급",
-            "2026 mama",
-            "2026년 달력",
-            "2026수능",
-            "2026년 띠",
-            "2026 청룡영화상",
-            "2026 mma"
+            "아티스트컴퍼니",
+            "아티스트베이커리",
+            "아티스트 뜻",
+            "아티스트샵",
+            "아티스트스튜디오",
+            "헤어아티스트엠",
+            "아티스트리",
+            "아티스트랩"
           ],
-          "expansionSeed": "2026",
-          "ago": "18분 전",
-          "agoMinutes": 18,
-          "publishedLabel": "2026-12-05T10:50:12.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519451027798_1.jpg",
+          "expansionSeed": "프로젝트",
+          "ago": "1분 전",
+          "agoMinutes": 1,
+          "publishedLabel": "2026-12-05T11:53:19.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514105356505_1.jpg",
           "insight": {
             "titles": {
-              "seo": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대 최신 이슈와 핵심 내용 정리",
-              "home": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대, 아워벌스데이(OURBIRTHDAY), 2026 AAA 무대 관련 확인할 점",
-              "topic": "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
+              "seo": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\", 넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\" 관련 확인할 점",
+              "topic": "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 아워벌스데이(OURBIRTHDAY), 2026 AAA 무대",
+                "text": "스타뉴스 최신 기사 · 넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120519451027798",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514105356505",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519451027798_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514105356505_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "아워벌스데이(OURBIRTHDAY), 2026 AAA 무대"
+              "넥스지·올데이 프로젝트, 그룹 부문 베스트 뮤지션 수상 \"멋진 아티스트 될 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
-          "title": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
-          "rawKeyword": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
-          "description": "스타뉴스 최신 기사 · 몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
+          "keyword": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
+          "title": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
+          "rawKeyword": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
+          "description": "스타뉴스 최신 기사 · 김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120515361781431",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514104257023",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "몬스타엑스 기현",
-            "몬스타엑스 주헌",
-            "몬스타엑스 셔누",
-            "몬스타엑스 콘서트",
-            "몬스타엑스 민혁",
-            "몬스타엑스 아이엠",
-            "몬스타엑스 나무위키",
-            "몬스타엑스 형원"
+            "찬송으로 보답할",
+            "보답할보",
+            "보답할수있게",
+            "타임리스 캐리어",
+            "타임리스 노래",
+            "타임리스스포츠웨어",
+            "타임리스 뜻",
+            "타임리스피부과 고덕"
           ],
-          "expansionSeed": "몬스타엑스",
-          "ago": "28분 전",
-          "agoMinutes": 28,
-          "publishedLabel": "2026-12-05T10:39:30.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120515361781431_1.jpg",
+          "expansionSeed": "김수현",
+          "ago": "2분 전",
+          "agoMinutes": 2,
+          "publishedLabel": "2026-12-05T11:51:32.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514104257023_1.jpg",
           "insight": {
             "titles": {
-              "seo": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대 최신 이슈와 핵심 내용 정리",
-              "home": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대, 몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대 관련 확인할 점",
-              "topic": "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
+              "seo": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\", 김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\" 관련 확인할 점",
+              "topic": "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대",
+                "text": "스타뉴스 최신 기사 · 김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120515361781431",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514104257023",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120515361781431_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514104257023_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "몬스타엑스 기현 X 데이식스 원필 AAA 2026 스페셜 무대"
+              "김수현, 타임리스 아티스트 수상 \"좋은 연기로 보답할 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
-          "title": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
-          "rawKeyword": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
-          "description": "스타뉴스 최신 기사 · NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
+          "keyword": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
+          "title": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
+          "rawKeyword": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
+          "description": "스타뉴스 최신 기사 · 나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/05/2026120519353467524",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514101955696",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "무대뽀",
-            "가요무대",
-            "가요무대출연진",
-            "가요무대김동건",
-            "폭설 무대인사",
-            "무대의상",
-            "청룡 축하무대",
-            "무대포"
+            "국경없는 의사회",
+            "국경일",
+            "국경 뜻",
+            "중국 국경절",
+            "국경절",
+            "국경의 아샤",
+            "5대 국경일",
+            "국경일 뜻"
           ],
-          "expansionSeed": "무대",
-          "ago": "30분 전",
-          "agoMinutes": 30,
-          "publishedLabel": "2026-12-05T10:37:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519353467524_1.jpg",
+          "expansionSeed": "국경",
+          "ago": "4분 전",
+          "agoMinutes": 4,
+          "publishedLabel": "2026-12-05T11:50:18.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514101955696_1.jpg",
           "insight": {
             "titles": {
-              "seo": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상 최신 이슈와 핵심 내용 정리",
-              "home": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상, NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상 관련 확인할 점",
-              "topic": "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
+              "seo": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예 최신 이슈와 핵심 내용 정리",
+              "home": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예, 나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예 관련 확인할 점",
+              "topic": "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상",
+                "text": "스타뉴스 최신 기사 · 나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/05/2026120519353467524",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514101955696",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519353467524_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514101955696_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "NEXZ(넥스지), 'Intro+SAUCIN' 무대 영상"
+              "나니와단시·앤팀, 국경 넘어 빛난 활약..베스트 아티스트 영예"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
-          "title": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
-          "rawKeyword": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
-          "description": "스타뉴스 최신 기사 · 추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
+          "keyword": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
+          "title": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
+          "rawKeyword": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
+          "description": "스타뉴스 최신 기사 · 윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514012458856",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514061831534",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "수상한 파트너",
-            "수상 뜻",
-            "수상구조사",
-            "수상한 PT샵",
-            "구자욱 대리수상",
-            "박진영 수상",
-            "수상하다",
-            "수상스키"
+            "AAA 2026",
+            "못할망정",
+            "피치못할 사정",
+            "피치못할",
+            "잊지못할",
+            "못할 것 같다",
+            "맺지못할인연",
+            "베스트슬립"
           ],
-          "expansionSeed": "올해",
-          "ago": "31분 전",
-          "agoMinutes": 31,
-          "publishedLabel": "2026-12-05T10:36:30.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514012458856_1.jpg",
+          "expansionSeed": "AAA",
+          "ago": "5분 전",
+          "agoMinutes": 5,
+          "publishedLabel": "2026-12-05T11:48:36.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514061831534_1.jpg",
           "insight": {
             "titles": {
-              "seo": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상 최신 이슈와 핵심 내용 정리",
-              "home": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상, 추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상 관련 확인할 점",
-              "topic": "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
+              "seo": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\", 윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\" 관련 확인할 점",
+              "topic": "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상",
+                "text": "스타뉴스 최신 기사 · 윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514012458856",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514061831534",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514012458856_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514061831534_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "추영우·문상민, 올해도 빛난 대세 행보..베스트 초이스 수상"
+              "윤경호·추영우, AAA 베스트 액터 수상 \"할 말 많지만..잊지 못할 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
-          "title": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
-          "rawKeyword": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
-          "description": "스타뉴스 최신 기사 · 라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
+          "keyword": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
+          "title": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
+          "rawKeyword": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
+          "description": "스타뉴스 최신 기사 · 슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514013658696",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514053048439",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "성장하는3년",
-            "서울성장하는치과",
-            "dl그룹",
-            "디엘그룹",
-            "스터디그룹",
-            "대림그룹",
-            "폰드그룹",
-            "효성그룹"
+            "유닛 뜻",
+            "유닛 캐시미어 100",
+            "아티스트컴퍼니",
+            "아티스트베이커리",
+            "아티스트 뜻",
+            "아티스트샵",
+            "아티스트스튜디오",
+            "헤어아티스트엠"
           ],
-          "expansionSeed": "성장하",
-          "ago": "37분 전",
-          "agoMinutes": 37,
-          "publishedLabel": "2026-12-05T10:30:46.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514013658696_1.jpg",
+          "expansionSeed": "유닛",
+          "ago": "6분 전",
+          "agoMinutes": 6,
+          "publishedLabel": "2026-12-05T11:47:29.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514053048439_1.jpg",
           "insight": {
             "titles": {
-              "seo": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\" 최신 이슈와 핵심 내용 정리",
-              "home": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\", 라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\" 관련 확인할 점",
-              "topic": "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
+              "seo": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트 최신 이슈와 핵심 내용 정리",
+              "home": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트, 슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트 관련 확인할 점",
+              "topic": "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\"",
+                "text": "스타뉴스 최신 기사 · 슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514013658696",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514053048439",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514013658696_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514053048439_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "라이즈, 리스너스 초이스 품었다..\"더 성장하는 그룹 될 것\""
+              "슈퍼주니어-D&E, 유닛 15주년에 값진 트로피..'AAA 2026' 리미트리스 아티스트"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
-          "title": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
-          "rawKeyword": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
-          "description": "스타뉴스 최신 기사 · 어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
+          "keyword": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
+          "title": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
+          "rawKeyword": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
+          "description": "스타뉴스 최신 기사 · 다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514011742263",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514052456772",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "목포 인스파이어링",
-            "인스파이어링 커피",
-            "인스파이어링 뜻",
-            "인스파이어링 카페",
-            "인스파이어링 디퓨저",
-            "영광 날씨",
-            "영광 가볼만한곳",
-            "영광 맛집"
+            "그랜드 하얏트 서울",
+            "그랜드세이코",
+            "그랜드cc",
+            "그랜드애플",
+            "그랜드조선 부산",
+            "그랜드 하얏트 제주",
+            "그랜드 머큐어 강남",
+            "그랜드캐년"
           ],
-          "expansionSeed": "영광",
-          "ago": "37분 전",
-          "agoMinutes": 37,
-          "publishedLabel": "2026-12-05T10:30:23.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514011742263_1.jpg",
+          "expansionSeed": "그랜드",
+          "ago": "7분 전",
+          "agoMinutes": 7,
+          "publishedLabel": "2026-12-05T11:47:19.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514052456772_1.jpg",
           "insight": {
             "titles": {
-              "seo": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\" 최신 이슈와 핵심 내용 정리",
-              "home": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\", 어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\" 관련 확인할 점",
-              "topic": "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
+              "seo": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\" 최신 이슈와 핵심 내용 정리",
+              "home": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\", 다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\" 관련 확인할 점",
+              "topic": "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\"",
+                "text": "스타뉴스 최신 기사 · 다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514011742263",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514052456772",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514011742263_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514052456772_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "어큐즈파이브, 인스파이어링 초이스 수상 \"함께하게 돼 큰 영광\""
+              "다현·연준, 그랜드 프레젠스 오브 K팝 수상 \"의미 있고 귀한 상\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
-          "title": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
-          "rawKeyword": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
-          "description": "스타뉴스 최신 기사 · 킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
+          "keyword": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
+          "title": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
+          "rawKeyword": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
+          "description": "스타뉴스 최신 기사 · 라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/05/2026120519211946261",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514051874807",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "영상 편집 어플",
-            "클래식이 함께하는 고두현의 영상시편",
-            "영상의학과",
-            "레이더영상",
-            "영상 용량 줄이기",
-            "김영상회",
-            "식전영상",
-            "한국영상대학교"
+            "라이즈 원빈",
+            "더 폴 앤 라이즈 오브 레지 딘킨스 시즌2",
+            "라이즈 성찬",
+            "라이즈 나무위키",
+            "라이즈 소희",
+            "라이즈 앤톤",
+            "라이즈 공항",
+            "라이즈 은석"
           ],
-          "expansionSeed": "Kick",
-          "ago": "45분 전",
-          "agoMinutes": 45,
-          "publishedLabel": "2026-12-05T10:22:42.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519211946261_1.jpg",
+          "expansionSeed": "라이즈",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-05T11:37:30.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514051874807_1.jpg",
           "insight": {
             "titles": {
-              "seo": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상 최신 이슈와 핵심 내용 정리",
-              "home": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상, 킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상 관련 확인할 점",
-              "topic": "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
+              "seo": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\", 라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\" 관련 확인할 점",
+              "topic": "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상",
+                "text": "스타뉴스 최신 기사 · 라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/05/2026120519211946261",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514051874807",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519211946261_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514051874807_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "킥플립(KickFlip), 'Kick Off The Wall(Twilight Glitch Remix)' 무대 영상"
+              "라이즈 원빈·고윤정, 아시아 셀러브리티 수상 \"더 열심히 활동할 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
-          "title": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
-          "rawKeyword": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
-          "description": "스타뉴스 최신 기사 · 하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
+          "keyword": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
+          "title": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
+          "rawKeyword": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
+          "description": "스타뉴스 최신 기사 · 에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/05/2026120519173617318",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/05/2026120514051260165",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "영상 편집 어플",
-            "클래식이 함께하는 고두현의 영상시편",
-            "영상의학과",
-            "레이더영상",
-            "영상 용량 줄이기",
-            "김영상회",
-            "식전영상",
-            "한국영상대학교"
+            "에이티즈 우영",
+            "에이티즈 나무위키",
+            "에이티즈 산",
+            "에이티즈 윤호",
+            "에이티즈 성화",
+            "에이티즈 민기",
+            "에이티즈 종호",
+            "에이티즈 홍중"
           ],
-          "expansionSeed": "Lemon",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-05T10:21:07.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519173617318_1.jpg",
+          "expansionSeed": "에이티즈",
+          "ago": "17분 전",
+          "agoMinutes": 17,
+          "publishedLabel": "2026-12-05T11:37:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514051260165_1.jpg",
           "insight": {
             "titles": {
-              "seo": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상 최신 이슈와 핵심 내용 정리",
-              "home": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상, 하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상 관련 확인할 점",
-              "topic": "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
+              "seo": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예 최신 이슈와 핵심 내용 정리",
+              "home": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예, 에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예 관련 확인할 점",
+              "topic": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상",
+                "text": "스타뉴스 최신 기사 · 에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/05/2026120519173617318",
+                "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514051260165",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120519173617318_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120514051260165_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "하츠투하츠(Hearts2Hearts), 'Lemon Tang(Winter Ver.)+RUDE!' 무대 영상"
+              "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-05T11:09:18.789Z"
+            "collectedAt": "2026-12-05T11:55:37.777Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-05T11:11:26.806Z"
+  "updatedAt": "2026-12-05T11:57:41.601Z"
 }
