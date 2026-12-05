@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T21:56:31.187Z",
+ "builtAt": "2026-12-05T22:06:34.861Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "이마트 에브리데이 PL 매출 ↑",
+   "keyword": "이마트 에브리데이 통합 매출 증가",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 20,
    "recent20": 0,
-   "press": 22,
+   "press": 20,
    "firstArticleAt": "2026-12-05T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "이마트와 통합 3년차 에브리데이…PL 매출 117% 늘어",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448187"
-    },
-    {
-     "title": "이마트·에브리데이 통합 시너지 가시화… PL 매출 117% 급증",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500823"
-    },
     {
      "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
-    }
-   ]
-  },
-  {
-   "keyword": "신세계 VIP 기프트 출시",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신세계百, 기프트카드에 VIP 서비스 담았다… 선물도 프리미엄 경쟁",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261204500820"
     },
     {
-     "title": "신세계백화점, VIP 서비스 결합 ‘기프트카드’ 선봬...11월 '선물' 관심...",
-     "press": "thebigdata.co.kr",
+     "title": "이마트 에브리데이, 통합 자체브랜드 매출 117% 증가…이마트와 시너지...",
+     "press": "digitalchosun.dizzo.com",
      "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754018559d0a8833aad_23"
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
     },
     {
-     "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
+     "title": "이마트 에브리데이, 통합 매입 효과 '톡톡'…PL 매출 117%↑",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-05T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614731?sid=101"
     }
    ]
   },
@@ -80,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T20:32:00.000Z",
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T20:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미군, 81년 만의 총살형…'포크후드 군기지 난사범' 사형",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217302?sid=104"
+    },
     {
      "title": "美, 군기지 총기 난사범 니달 하산 총살형 집행",
      "press": "biz.chosun.com",
@@ -97,22 +71,58 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-05T21:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001889427?sid=104"
-    },
-    {
-     "title": "美, 총기 난사범에 총살형 집행...2차 대전 이후 81년 만",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-05T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706267?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
-  "matched": 1025,
-  "avgLeadMin": 679,
+  "flagged": 2037,
+  "matched": 1032,
+  "avgLeadMin": 701,
   "recent": [
+   {
+    "keyword": "전력",
+    "hitKeyword": "반도체 전력기기 주목",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 8124
+   },
+   {
+    "keyword": "韓 전력기기 수출 2배",
+    "hitKeyword": "반도체 전력기기 주목",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 5789
+   },
+   {
+    "keyword": "김우빈 재혼 황후 과몰입",
+    "hitKeyword": "김우빈 기프트 원맨쇼",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 5253
+   },
+   {
+    "keyword": "김우빈 기프트가 기대돼!",
+    "hitKeyword": "김우빈 기프트 원맨쇼",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 5140
+   },
+   {
+    "keyword": "반도체 산업",
+    "hitKeyword": "반도체 전력기기 주목",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 1402
+   },
+   {
+    "keyword": "왈츠 백악관 대변인 지명",
+    "hitKeyword": "백악관 젠슨 황 지침",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 919
+   },
+   {
+    "keyword": "신세계 VIP 기프트 출시",
+    "hitKeyword": "김우빈 기프트 원맨쇼",
+    "hitAt": "2026-12-06T07:00:00+09:00",
+    "leadMin": 34
+   },
    {
     "keyword": "중국 터널 화재",
     "hitKeyword": "중국 터널 화재 참사",
@@ -130,48 +140,6 @@
     "hitKeyword": "AI 사업 4억 매출",
     "hitAt": "2026-12-06T06:30:00+09:00",
     "leadMin": 326
-   },
-   {
-    "keyword": "페리조브 북미 확산",
-    "hitKeyword": "페리조브 변이 확산",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 1181
-   },
-   {
-    "keyword": "11번가 7485명 개인정보 유출",
-    "hitKeyword": "11번가 개인정보 유출",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 587
-   },
-   {
-    "keyword": "11번가 개인정보 유출",
-    "hitKeyword": "11번가 개인정보 유출",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 577
-   },
-   {
-    "keyword": "웅진씽크빅 개인정보 유출",
-    "hitKeyword": "11번가 개인정보 유출",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 567
-   },
-   {
-    "keyword": "11번가, 7485명 개인정보 유출",
-    "hitKeyword": "11번가 개인정보 유출",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 527
-   },
-   {
-    "keyword": "웅진씽크빅, 개인정보 212건 유출",
-    "hitKeyword": "11번가 개인정보 유출",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 517
-   },
-   {
-    "keyword": "로또 1등 16명 16억8143만원",
-    "hitKeyword": "로또 1등 16명",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 477
    }
   ]
  }
