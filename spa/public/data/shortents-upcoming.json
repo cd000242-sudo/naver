@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T15:14:03.151Z",
+ "builtAt": "2026-12-05T15:24:06.705Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "김보민 아나운서",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T13:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'수척한 얼굴' 김남일, ♥김보민에 기 빨렸다는 오해 직접 해명",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-05T14:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472687"
-    },
-    {
-     "title": "김남일♥김보민, 191cm 훈남 아들 공개..\"父 유명세 유튜브 보고 실감\"[...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T14:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492560"
-    },
-    {
-     "title": "김남일♥김보민, 신혼보다 뜨거운 스킨십..\"웬만하면 붙어 있어\"[살림남...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T14:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492553"
-    }
-   ]
-  },
-  {
    "keyword": "뉴욕",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-05T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕 지하철서 ‘10대들에 집단폭행’ 중국계 40대 남성 숨져",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062880?sid=104"
+    },
     {
      "title": "뉴욕 지하철서 12살 소년 집단폭행에 숨진 40대 중국인…21억 성금 쏟아...",
      "press": "weekly.chosun.com",
@@ -65,12 +39,70 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-05T15:10:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
+    }
+   ]
+  },
+  {
+   "keyword": "차민지 결혼 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T14:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'고백부부' 차민지, 깜짝 결혼 발표…\"다음 주에 결혼합니다\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T15:22:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787441"
     },
     {
-     "title": "엔비디아·오픈AI 발 'AI 쇼크'에 뉴욕증시 하락… 나스닥 2.4% 급락",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-05T14:44:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436346"
+     "title": "배우 차민지, 다음 주 결혼…\"앞으로도 좋은 작품으로 인사\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-05T15:20:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629747"
+    },
+    {
+     "title": "배우 차민지, 깜짝 결혼 발표 \"다음주에 식 올립니다\"..이상엽·이미도...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T14:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642519"
+    }
+   ]
+  },
+  {
+   "keyword": "이찬원 고모 숯가마",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T14:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이찬원, 막창집 운영 힘든 부모님에 카페 선물‥고모들에도 용돈 주는 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194794"
+    },
+    {
+     "title": "이찬원, 고모 숯가마 방문...매니저 \"삼겹살 진짜 맛있어\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T15:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787434"
+    },
+    {
+     "title": "전참시 이찬원, 대구 집→고모 숯가마 방문",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T14:20:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050164"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T13:48:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T13:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,76 +137,11 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "차민지 결혼 발표",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T13:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 차민지, 깜짝 결혼 발표 \"다음주에 식 올립니다\"..이상엽·이미도...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-05T14:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642519"
-    },
-    {
-     "title": "'고백부부' 장나라 언니 차민지 \"다음주에 결혼\" 깜짝 발표…이상엽도 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T14:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087396"
-    },
-    {
-     "title": "[전문] 깜짝 결혼 발표 또 나왔다..차민지, 직접 알린 “저 다음주 결혼...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-05T14:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649881"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지원",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T13:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, 日서 낙상 사고로 철심까지..\"발목·정강이 동시 골절\"[아는형님...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T14:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492562"
-    },
-    {
-     "title": "엄지원, 일본 빙판길서 골절 사고…\"발목·정강이 180도 꺾였다\" ('아형...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-05T14:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787667"
-    },
-    {
-     "title": "엄지원 \"'왕사남' 엄흥도 후손…장항준, 왜 나를 캐스팅 안 했는지\"(아형...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T13:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762883"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
+  "flagged": 2038,
   "matched": 1022,
   "avgLeadMin": 680,
   "recent": [
