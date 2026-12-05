@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T04:30:22.977Z",
+ "builtAt": "2026-12-05T04:40:25.979Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,165 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 300% 관세 경고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 11,
-   "press": 21,
+   "articles90": 27,
+   "recent20": 12,
+   "press": 27,
    "firstArticleAt": "2026-12-05T03:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 한중일 또 저격…\"美에 공장 안 지으면 300% 관세\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933291?sid=104"
+     "title": "트럼프 “한·중·일이 관세로 괴롭혀…미국에 공장 안 지으면 300%”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-05T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135243?sid=104"
     },
     {
-     "title": "[속보]트럼프 \"美 공장 안지으면 관세 300% 부과\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-05T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410478?sid=104"
+     "title": "\"美에 공장 안 지으면 최대 300% 관세\"…트럼프, 한국 또 지목",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143703?sid=104"
     },
     {
-     "title": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…교역국 압박",
+     "title": "트럼프 \"미국에 공장 안 지으면 300% 관세…전 세계가 미국 괴롭혀\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981310?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 원광보건대 누락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 11,
+   "press": 21,
+   "firstArticleAt": "2026-12-05T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘 \"한준호, 사기 범죄 드라마\" vs 민주 \"저열한 정치 공세\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981312?sid=102"
+    },
+    {
+     "title": "한준호 '싱가포르 비하 발언' 외신까지 보도 … 학력 누락 이어 논란 확...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-05T04:36:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550039.html"
+    },
+    {
+     "title": "與 \"한준호 선거법 위반 단정, 주진우 사과하라…저열한 정치공세\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-05T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365277?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "누락 한준호 중수청에",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 6,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T03:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408291?sid=102"
-    },
-    {
-     "title": "'학력 누락 논란' 한준호 행안부 장관 후보자, 중수청에 고발돼",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852387?sid=102"
-    },
-    {
-     "title": "'원광보건대 학력 누락' 한준호 행안부 장관후보, 결국 중수청에 고발 ...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-05T04:20:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245211"
-    }
-   ]
-  },
-  {
-   "keyword": "극좌극우 사익 연합 문제",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T03:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"사욕을 좌파·우파 가치로 포장…사익연합 가장 문제\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-05T04:22:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091616"
-    },
-    {
-     "title": "이재명 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\"",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-05T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058184?sid=100"
-    },
-    {
-     "title": "李대통령 \"극과 극은 통한다…극좌·극우 사익 연합 심각\" 무슨 의미?",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044112?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연, 韓 최초 여우주연상 후보",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 韓 최초 크리틱스 초이스 여우주연상 새역사 쓰나",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T04:14:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732376"
-    },
-    {
-     "title": "전도연,韓배우 최초 크리틱스초이스 여우주연상 후보…‘가능한 사랑’...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-05T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969680?sid=103"
-    },
-    {
-     "title": "'가능한사랑' 美크리틱스 3개 후보…전도연, 韓최초 여우주연상 지명",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T03:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524100"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아 분기보고서 지연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T03:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442497?sid=104"
-    },
-    {
-     "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524102?sid=104"
-    },
-    {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
+     "publishedAt": "2026-12-05T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365281?sid=100"
     }
    ]
   }
@@ -175,8 +79,14 @@
   "days": 7,
   "flagged": 2044,
   "matched": 1006,
-  "avgLeadMin": 668,
+  "avgLeadMin": 667,
   "recent": [
+   {
+    "keyword": "롯데 이이무라 재계약",
+    "hitKeyword": "롯데 이이무라 재계약",
+    "hitAt": "2026-12-05T13:30:00+09:00",
+    "leadMin": 30
+   },
    {
     "keyword": "진성 아내 재력과 결혼",
     "hitKeyword": "진성 결혼 결심 고백",
@@ -230,12 +140,6 @@
     "hitKeyword": "젠슨 황 의혹 청문회",
     "hitAt": "2026-12-05T12:30:00+09:00",
     "leadMin": 50
-   },
-   {
-    "keyword": "거제 캠핑장 SUV 사고",
-    "hitKeyword": "거제 SUV 어린이 사망",
-    "hitAt": "2026-12-05T12:30:00+09:00",
-    "leadMin": 20
    }
   ]
  }
