@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T07:01:14.716Z",
+ "builtAt": "2026-12-05T07:11:17.883Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "한준호 고발",
+   "keyword": "한준호 비하 발언 논란",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T05:37:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T05:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-05T06:46:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546093"
+     "title": "전세계에 알려진 한준호 발언...\"싱가포르, 세상 가장 더러운 인종들 모...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-05T06:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133601"
     },
     {
-     "title": "한준호 행안부 장관 후보자 '학력 누락 논란'…중수청에 고발장 접수",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-05T06:38:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122959"
+     "title": "한준호 '싱가포르인 비하' 발언 논란…SCMP도 보도",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852400?sid=104"
     },
     {
-     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933340?sid=102"
+     "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-05T06:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261205151734828"
     }
    ]
   },
   {
-   "keyword": "FIFA 실사단 축구협회장 선거",
+   "keyword": "증평 가스 폭발",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T05:40:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T05:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "증평 다가구주택서 가스 폭발 화재...2명 부상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442550?sid=102"
+    },
+    {
+     "title": "증평 다가구주택서 가스 폭발…2명 부상",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-05T06:56:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517669"
+    },
+    {
+     "title": "증평 다가구주택서 가스 폭발 화재…2명 다쳐",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217271?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA 실사단 내년 축구협회장 선거",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,6 +107,70 @@
    ]
   },
   {
+   "keyword": "90세 백수련 100억 빚",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773748?sid=102"
+    },
+    {
+     "title": "백수련, 100억 빚 고백 \"동료들에 돈 못 갚아 슬퍼..사기 많이 당했다\" ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-05T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410736"
+    },
+    {
+     "title": "90세 백수련, 빚만 100억?…\"사기 당하니 순식간에 불어나\"",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T06:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762860"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 시상식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T06:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전석 매진 AAA 2026, 가오슝서 이틀간 배우·가수 협업 무대",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-05T06:56:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629724"
+    },
+    {
+     "title": "귀하다, 'AAA' 입성길..'프듀' 시절 소환 박지훈→90도 인사 김수현·얼...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T06:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492169"
+    },
+    {
+     "title": "'AAA 2026' 시상식, 화려한 배우·가수 라인업 개막…중계 디즈니플러스",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-05T06:00:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306215"
+    }
+   ]
+  },
+  {
    "keyword": "2026 행복나눔 플리마켓",
    "sources": [
     "nate"
@@ -88,16 +183,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "'2026 행복나눔 플리마켓'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365352?sid=102"
-    },
-    {
      "title": "행복나눔 플리마켓 둘러보는 시민들",
      "press": "newsis.com",
      "publishedAt": "2026-12-05T06:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014365351?sid=102"
+    },
+    {
+     "title": "'2026 행복나눔 플리마켓'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365360?sid=102"
     },
     {
      "title": "2026 행복나눔 플리마켓",
@@ -111,9 +206,27 @@
  "hitRate": {
   "days": 7,
   "flagged": 2036,
-  "matched": 1008,
-  "avgLeadMin": 666,
+  "matched": 1010,
+  "avgLeadMin": 669,
   "recent": [
+   {
+    "keyword": "2026년 12월 3일 운세",
+    "hitKeyword": "12월 초 이례적 폭우",
+    "hitAt": "2026-12-05T16:00:00+09:00",
+    "leadMin": 3435
+   },
+   {
+    "keyword": "2026년 12월 4일 운세",
+    "hitKeyword": "12월 초 이례적 폭우",
+    "hitAt": "2026-12-05T16:00:00+09:00",
+    "leadMin": 1996
+   },
+   {
+    "keyword": "트럼프 공장 안 지으면 300% 관세",
+    "hitKeyword": "트럼프 한국 관세 경고",
+    "hitAt": "2026-12-05T16:00:00+09:00",
+    "leadMin": 29
+   },
    {
     "keyword": "트럼프 300% 관세",
     "hitKeyword": "트럼프 관세 경고",
@@ -155,24 +268,6 @@
     "hitKeyword": "기프트 첫 방송",
     "hitAt": "2026-12-05T14:30:00+09:00",
     "leadMin": 221
-   },
-   {
-    "keyword": "트럼프 북중회담 만날 것",
-    "hitKeyword": "트럼프 관세 경고",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 200
-   },
-   {
-    "keyword": "전도연 韓 최초 여우주연상 후보",
-    "hitKeyword": "전도연 한국 배우 최초",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 140
-   },
-   {
-    "keyword": "기프트 첫 방송",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 130
    }
   ]
  }
