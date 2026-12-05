@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T04:20:19.852Z",
+ "builtAt": "2026-12-05T04:30:22.977Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
+   "articles90": 21,
+   "recent20": 11,
+   "press": 21,
    "firstArticleAt": "2026-12-05T03:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-05T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362300?sid=104"
+     "title": "트럼프, 한중일 또 저격…\"美에 공장 안 지으면 300% 관세\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933291?sid=104"
     },
     {
-     "title": "트럼프 “美에 공장 안지으면 300% 관세”.. SK 하이닉스 겨냥했나",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-05T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013643?sid=104"
+     "title": "[속보]트럼프 \"美 공장 안지으면 관세 300% 부과\"",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410478?sid=104"
     },
     {
-     "title": "트럼프, 美 현지공장 압박 재점화…\"최대 300% 관세\"",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-05T04:16:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371336"
+     "title": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…교역국 압박",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365277?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "누락 한준호 중수청에",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 6,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T03:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408291?sid=102"
+    },
+    {
+     "title": "'학력 누락 논란' 한준호 행안부 장관 후보자, 중수청에 고발돼",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-05T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852387?sid=102"
+    },
+    {
+     "title": "'원광보건대 학력 누락' 한준호 행안부 장관후보, 결국 중수청에 고발 ...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-05T04:20:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245211"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 11,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T02:51:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-05T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"사욕을 좌파·우파 가치로 포장…사익연합 가장 문제\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-05T04:22:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091616"
+    },
     {
      "title": "이재명 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\"",
      "press": "dgmbc.com",
@@ -65,87 +103,16 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-05T03:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001044112?sid=100"
-    },
-    {
-     "title": "李 “극좌-극우 선동 사익연합 시도 심각…민주공화정 지켜내야”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767631?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "누락 한준호 중수청에",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T02:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'원광보건대 학력 누락' 한준호 행안부 장관 후보자, 중수청에 고발",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981307?sid=100"
-    },
-    {
-     "title": "한준호 학력 누락에 언론도 비판 \"문제는 학벌 아닌 정직성\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-05T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139125?sid=102"
-    },
-    {
-     "title": "한준호 '학력 누락' 논란 결국 중수청 고발…여야 공방 격화",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-05T04:06:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905692"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아 분기보고서 지연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T02:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442497?sid=104"
-    },
-    {
-     "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524102?sid=104"
-    },
-    {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T03:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
     }
    ]
   },
   {
    "keyword": "전도연, 韓 최초 여우주연상 후보",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-05T03:20:00.000Z",
    "exclusive": false,
@@ -168,6 +135,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-05T03:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/437/0000524100"
+    }
+   ]
+  },
+  {
+   "keyword": "엔비디아 분기보고서 지연",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T03:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442497?sid=104"
+    },
+    {
+     "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524102?sid=104"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T03:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223"
     }
    ]
   }
