@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T09:42:12.222Z",
+ "builtAt": "2026-12-05T09:52:16.169Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 11,
-   "press": 34,
+   "articles90": 36,
+   "recent20": 6,
+   "press": 36,
    "firstArticleAt": "2026-12-05T08:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-05T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487172?sid=101"
+    },
+    {
+     "title": "11번가 \"외부 접근으로 개인정보 유출\"…피해자 7,485명",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-05T09:44:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74029"
+    },
+    {
      "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
      "press": "zdnet.co.kr",
      "publishedAt": "2026-12-05T09:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/092/0002448412?sid=103"
-    },
-    {
-     "title": "11번가도 개인정보 유출...권태섭 신임 대표 취임 전부터 '보안 시험대'",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-05T09:38:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321612"
-    },
-    {
-     "title": "[속보] 11번가서도 개인정보 유출 사고 발생…7485명 정보 유출",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-05T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469116?sid=101"
     }
    ]
   },
@@ -48,13 +48,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-05T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈서 미국 전투기 추락‥\"격추\"·\"오인사격\" 엇갈려",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T09:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540218?sid=104"
+    },
     {
      "title": "호르무즈서 미 전투기 추락…\"격추\" \"오인사격\" 엇갈려",
      "press": "news.sbs.co.kr",
@@ -66,12 +72,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-05T09:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689747?sid=104"
-    },
-    {
-     "title": "호르무즈서 美F-16 추락…이란군 \"미군 오인사격\"·메흐르는 \"격추\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-05T09:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888238"
     }
    ]
   },
@@ -80,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T08:13:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,17 +108,55 @@
    ]
   },
   {
+   "keyword": "신의 구슬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T08:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신의 구슬 등장 인물 관계도…몇부작·OTT?",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-05T09:46:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612050154"
+    },
+    {
+     "title": "안보현X수현 '신의 구슬', 오늘(5일) 첫 방송…OTT→인물관계도?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T09:36:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294427"
+    },
+    {
+     "title": "몽골 침략기 그린 '신의 구슬', '정도전' 같은 정치극일까?",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-05T09:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139127?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 외신 비하 발언 논란",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T08:20:00.000Z",
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "해외 번진 ‘한준호 말’ 논란…여야 충돌",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-05T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369759?sid=100"
+    },
     {
      "title": "“더러운 인종” 한준호 발언…인종 비하 논란 외신 번졌다",
      "press": "ichannela.com",
@@ -130,12 +168,6 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-05T09:30:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327500/?sc=Naver"
-    },
-    {
-     "title": "한준호 ‘싱가포르인 비하’ 외신도 보도…야권 “사퇴하라”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-05T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835527?sid=100"
     }
    ]
   },
@@ -144,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T08:21:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T08:25:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -172,14 +204,47 @@
    ]
   },
   {
-   "keyword": "폭설 100만 관객 돌파",
+   "keyword": "청년",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:14:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850176"
+    },
+    {
+     "title": "\"청년들과 함께 만드는 성평등사회\"...성평등부, 청공위 최종 보고회",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-05T09:30:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122974"
+    },
+    {
+     "title": "원주 백운아트홀서 국립청년극단 '햄릿'…6일까지 공연",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T09:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850158"
+    }
+   ]
+  },
+  {
+   "keyword": "폭설 100만 관객 18일 만 돌파",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,10 +273,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T08:22:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -234,45 +299,12 @@
      "link": "https://n.news.naver.com/mnews/article/087/0001235652?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "청년",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T08:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"청년들과 함께 만드는 성평등사회\"...성평등부, 청공위 최종 보고회",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-05T09:30:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122974"
-    },
-    {
-     "title": "청년농·후계농에 빌려줄 공공농지 6,220㏊…정부안의 두 배",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T09:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850176"
-    },
-    {
-     "title": "원주 백운아트홀서 국립청년극단 '햄릿'…6일까지 공연",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T09:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850158"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2033,
-  "matched": 1020,
+  "flagged": 2030,
+  "matched": 1018,
   "avgLeadMin": 678,
   "recent": [
    {
