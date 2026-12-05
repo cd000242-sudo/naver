@@ -2,8 +2,8 @@
  * Photo-check mode: the owner may re-run a stopped collection with another way of checking photos.
  * Pure functions only — no network, no electron.
  */
-import { describe, expect, it } from 'vitest';
-import { isPhotoCheckMode, normalizePhotoCheckMode, resolveVisionRouteForMode, resolveIssueVisionRoute } from '../crawler/issueHarness/visionRoute.js';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { cheapestVisionModelFor, isPhotoCheckMode, normalizePhotoCheckMode, resolveVisionRouteForMode, resolveIssueVisionRoute } from '../crawler/issueHarness/visionRoute.js';
 import { buildVisionUnavailableFields, VisionEngineUnavailableError } from '../crawler/issueHarness/visionEngineError.js';
 import { validateIssueCollectPayload } from '../main/ipc/validators.js';
 
@@ -53,6 +53,46 @@ describe('resolveVisionRouteForMode', () => {
     expect(resolveVisionRouteForMode(undefined, claudeEngine)?.vendor).toBe('agent-claude');
     // agy (Gemini CLI) cannot read photos headlessly: still no route, no silent switch to another vendor.
     expect(resolveVisionRouteForMode('selected', { primaryGeminiTextModel: 'agent-gemini' })).toBeNull();
+  });
+});
+
+// [2026-12-05] The owner may also pick a paid AI for the photo check at the start window, whatever the text engine is.
+describe('paid API modes', () => {
+  beforeEach(() => {
+    for (const name of ['OPENAI_API_KEY', 'GEMINI_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_API_KEY']) vi.stubEnv(name, '');
+  });
+  afterEach(() => { vi.unstubAllEnvs(); });
+
+  it('accepts the three paid values', () => {
+    for (const mode of ['api-gemini', 'api-openai', 'api-claude']) {
+      expect(isPhotoCheckMode(mode)).toBe(true);
+      expect(normalizePhotoCheckMode(mode)).toBe(mode);
+    }
+  });
+
+  it('api-openai checks with the OpenAI key and the cheapest vision model even when the text engine is a subscription', () => {
+    expect(resolveVisionRouteForMode('api-openai', { primaryGeminiTextModel: 'agent-codex', openaiApiKey: 'sk-test' })).toEqual({
+      vendor: 'openai', model: cheapestVisionModelFor('openai', ''), apiKey: 'sk-test',
+      label: `openai · ${cheapestVisionModelFor('openai', '')}`, free: false, fellBack: false,
+    });
+  });
+
+  it('api-gemini and api-claude take their own keys', () => {
+    const config = { primaryGeminiTextModel: 'agent-claude', geminiApiKey: 'g-key', claudeApiKey: 'c-key' };
+    expect(resolveVisionRouteForMode('api-gemini', config)).toMatchObject({ vendor: 'gemini', apiKey: 'g-key', free: false });
+    expect(resolveVisionRouteForMode('api-claude', config)).toMatchObject({ vendor: 'claude', apiKey: 'c-key', free: false });
+  });
+
+  it('no key for the picked vendor means no route — never another vendor, never the subscription', () => {
+    expect(resolveVisionRouteForMode('api-openai', { primaryGeminiTextModel: 'agent-codex', geminiApiKey: 'g-key' })).toBeNull();
+  });
+
+  it('the payload validator keeps the paid values', () => {
+    const base = { title: '김연아 은퇴', headings: [{ title: '은퇴 기자회견 그 후' }] };
+    for (const mode of ['api-gemini', 'api-openai', 'api-claude']) {
+      const v = validateIssueCollectPayload({ ...base, photoCheckMode: mode, paidVisionCheck: true });
+      expect(v.ok && v.value.photoCheckMode).toBe(mode);
+    }
   });
 });
 

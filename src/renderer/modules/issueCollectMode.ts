@@ -59,13 +59,13 @@ export async function runIssueEndgameCollect(
         appendLogFn('⛔ 저작권 동의가 없어 이슈 수집을 중단했습니다.');
         return 0;
     }
-    // [2026-09-17] 유료 AI 검사는 기본 OFF — 매 수집마다 무료/유료를 고른다(구독 엔진이면 묻지 않음).
+    // [2026-12-05] Every collection asks who checks the photos: a subscription, a paid AI (only when picked) or the free judgement.
     const visionChoice = await ensureIssueVisionChoice();
     if (!visionChoice) {
         appendLogFn('⛔ 이미지 검사 방식을 고르지 않아 수집을 중단했습니다.');
         return 0;
     }
-    appendLogFn(visionChoice.paid ? '💳 이미지 검사: AI 검사(유료, 최저가 모델)' : '🆓 이미지 검사: 캡션 판정(무료)');
+    appendLogFn(visionChoice.line || '🆓 사진 검사: 무료 판정');
 
     const currentHeadings = getCurrentImageHeadings();
     let headingTitles: string[] = currentHeadings.map(
@@ -131,13 +131,15 @@ export async function runIssueEndgameCollect(
             intro: introText,
             articleBody,
             paidVisionCheck: visionChoice.paid,
+            photoCheckMode: visionChoice.mode,
         };
         result = await (window as any).api.collectIssueImages(issueCollectPayload);
         // [2026-11-15] The photo-check engine could not run (limit / login): ask how to go on, then collect again from the start.
         //   "직접 고를게요" hands the failure back unchanged, so it ends below exactly as before.
         result = await photoCheckRetryLoop(
             result,
-            (mode) => (window as any).api.collectIssueImages({ ...issueCollectPayload, photoCheckMode: mode }),
+            // The re-run offers subscriptions and the free check only: the paid consent of the first pick must not ride along.
+            (mode) => (window as any).api.collectIssueImages({ ...issueCollectPayload, paidVisionCheck: false, photoCheckMode: mode }),
             appendLogFn,
         );
     } catch (ipcError: any) {
@@ -177,7 +179,9 @@ export async function runIssueEndgameCollect(
         appendLogFn(`👁️ Vision 게이트${engine}: ${stats.visionInspected ?? 0}장 검사, 지각 중복 ${stats.perceptualDuplicates ?? 0}장 통합`);
     } else {
         const wmSkipped = Number(stats.watermarkRejected) || 0;
-        appendLogFn(`⚠️ 고른 AI 엔진으로 이미지 검사를 할 수 없어 캡션 텍스트로 관련성을 판정했습니다(무료) — 워터마크·로고는 무료 픽셀 검사로 걸렀지만(의심 ${wmSkipped}장 제외) 옅은 워터마크는 놓칠 수 있고 구도는 미검사입니다.`);
+        // The owner may have picked the free check at the start window: that is a choice, not an engine failure.
+        const lead = visionChoice.mode === 'caption' ? '🆓 무료 판정으로 진행했습니다' : '⚠️ 고른 AI 엔진으로 이미지 검사를 할 수 없어 캡션 텍스트로 관련성을 판정했습니다(무료)';
+        appendLogFn(`${lead} — 워터마크·로고는 무료 픽셀 검사로 걸렀지만(의심 ${wmSkipped}장 제외) 옅은 워터마크는 놓칠 수 있고 구도는 미검사입니다.`);
     }
 
     // Only a run that widened sends these lines (the notice and what it filled, or why it stopped); otherwise nothing is added.

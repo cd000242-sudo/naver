@@ -4,6 +4,8 @@
 // NOTE: inline bundle = single scope. Every top-level identifier here is
 // prefixed with issueConsent* to avoid collisions (see memory: identifier clash).
 
+import { photoCheckReadConnection, type PhotoCheckConnection, type PhotoCheckConnectionState } from './photoCheckChoice.js';
+
 const ISSUE_CONSENT_STORAGE_KEY = 'issueCollectCopyrightConsentV3';
 const ISSUE_CONSENT_OVERLAY_ID = 'issue-consent-overlay';
 
@@ -95,66 +97,133 @@ export async function ensureIssueCopyrightConsent(): Promise<boolean> {
 }
 
 /*
- * [2026-09-17 사장님] "검사비용은 제일 싼 걸로 해주고 … 수집하는데 돈이 들면 생성하고 말지 누가 쓰니."
+ * [2026-09-17 owner] "검사비용은 제일 싼 걸로 해주고 … 수집하는데 돈이 들면 생성하고 말지 누가 쓰니."
+ * [2026-12-05 owner] "에이전트로 개입할지 ai로 개입할지 정할수있게" — asked at every collection, whatever the text engine is.
  *
- * 유료(API 키) 비전 검사는 기본 OFF 다. 수집을 시작할 때 무료(캡션 판정)와 유료(AI 검사, 같은 벤더 최저가
- * 모델) 중 고른다. 구독(에이전트) 엔진이면 검사도 구독으로 돌아 과금이 없으니 묻지 않는다.
- * 선택은 이번 실행 동안만 기억한다(체크 시) — 앱을 다시 켜면 다시 묻는다. 조용히 과금되는 일이 없게.
+ * The window lists both subscriptions (no extra charge), the paid AIs whose key is saved (that vendor's cheapest
+ * vision model) and the free caption judgement. A paid check never runs unless it was picked here.
+ * The pick is remembered for this app run only (when ticked) — after a restart it asks again, so nothing is billed silently.
  */
 const ISSUE_VISION_CHOICE_OVERLAY_ID = 'issue-vision-choice-overlay';
-let issueVisionChoiceRemembered: { paid: boolean } | null = null;
+export type IssueVisionPick = 'agent-codex' | 'agent-claude' | 'api-openai' | 'api-gemini' | 'api-claude' | 'caption';
+export interface IssueVisionChoice { paid: boolean; mode: IssueVisionPick; line: string }
+export interface IssueVisionOption { pick: IssueVisionPick; label: string; note: string; disabled: boolean; primary: boolean }
+interface IssueVisionKeys { openai: boolean; gemini: boolean; claude: boolean }
+let issueVisionChoiceRemembered: IssueVisionChoice | null = null;
 
-async function issueVisionChoiceEngineIsSubscription(): Promise<boolean> {
+const ISSUE_VISION_PAID: ReadonlyArray<{ pick: IssueVisionPick; key: keyof IssueVisionKeys; label: string }> = [
+    { pick: 'api-openai', key: 'openai', label: 'GPT (유료)' },
+    { pick: 'api-gemini', key: 'gemini', label: 'Gemini (유료)' },
+    { pick: 'api-claude', key: 'claude', label: 'Claude API (유료)' },
+];
+
+function issueVisionAgentOption(pick: 'agent-codex' | 'agent-claude', state: PhotoCheckConnectionState): IssueVisionOption {
+    const label = pick === 'agent-codex' ? 'Codex 구독' : 'Claude 구독';
+    if (state === 'disconnected') return { pick, label, note: '연결 안 됨', disabled: true, primary: false };
+    return { pick, label, note: `${state === 'connected' ? '연결됨' : '연결 확인 못 함'} · 추가 비용 없음`, disabled: false, primary: false };
+}
+
+/** Rows of the window. Highlighted = the text engine's own subscription when it can be picked, otherwise the free check. */
+export function buildIssueVisionOptions(input: { textEngine: string; keys: IssueVisionKeys; connection: PhotoCheckConnection }): IssueVisionOption[] {
+    const options: IssueVisionOption[] = [
+        issueVisionAgentOption('agent-codex', input.connection.codex),
+        issueVisionAgentOption('agent-claude', input.connection.claude),
+        ...ISSUE_VISION_PAID.filter((paid) => input.keys[paid.key]).map((paid) => ({
+            pick: paid.pick, label: paid.label, note: '가장 싼 모델이 사진을 직접 봅니다. API 사용량이 청구돼요.', disabled: false, primary: false,
+        })),
+        { pick: 'caption', label: '무료 판정', note: '사진 설명 글만 보고 고릅니다. 정확도가 떨어져요.', disabled: false, primary: false },
+    ];
+    const preferred = options.find((option) => option.pick === input.textEngine && !option.disabled) ?? options[options.length - 1];
+    return options.map((option) => ({ ...option, primary: option === preferred }));
+}
+
+function issueVisionChoiceOf(option: IssueVisionOption): IssueVisionChoice {
+    const paid = option.pick.startsWith('api-');
+    const icon = paid ? '💳' : option.pick === 'caption' ? '🆓' : '🤝';
+    return { paid, mode: option.pick, line: `${icon} 사진 검사: ${option.label}` };
+}
+
+/** Same test as the collector's key lookup: a value still stored encrypted ("enc:…") cannot be used, so it does not count. */
+function issueVisionHasKey(...values: unknown[]): boolean {
+    return values.some((value) => (Array.isArray(value) ? value : [value])
+        .some((key) => typeof key === 'string' && key.trim().length > 0 && !key.trim().startsWith('enc:')));
+}
+
+async function issueVisionReadSettings(): Promise<{ textEngine: string; keys: IssueVisionKeys }> {
     try {
-        const api = (window as any).api;
-        if (!api || typeof api.getConfig !== 'function') return false;
-        const config = await api.getConfig();
-        return String(config?.primaryGeminiTextModel || '').startsWith('agent-');
+        const config = (await (window as any).api?.getConfig?.()) || {};
+        return {
+            textEngine: String(config.primaryGeminiTextModel || ''),
+            keys: {
+                openai: issueVisionHasKey(config.openaiApiKey),
+                gemini: issueVisionHasKey(config.geminiApiKey, config.geminiApiKeys),
+                claude: issueVisionHasKey(config.claudeApiKey, config.anthropicApiKey),
+            },
+        };
     } catch {
-        return false;
+        return { textEngine: '', keys: { openai: false, gemini: false, claude: false } };
     }
 }
 
+function issueVisionBuildRow(option: IssueVisionOption, onPick: (option: IssueVisionOption) => void): HTMLDivElement {
+    const row = document.createElement('div');
+    row.style.marginTop = '8px';
+    const button = document.createElement('button');
+    button.className = `nv-btn nv-btn--block${option.primary ? ' nv-btn--primary' : ''}`;
+    button.dataset.issueVisionPick = option.pick;
+    button.textContent = option.label;
+    button.disabled = option.disabled;
+    button.addEventListener('click', () => onPick(option));
+    const note = document.createElement('div');
+    note.className = 'nv-modal__text';
+    note.textContent = option.note;
+    row.append(button, note);
+    return row;
+}
+
 /**
- * Resolve { paid } after the user picks, or the remembered choice. null = cancelled.
+ * Resolve the pick ({ paid, mode, line }) or the remembered one. null = cancelled.
  */
-export async function ensureIssueVisionChoice(): Promise<{ paid: boolean } | null> {
-    if (issueVisionChoiceRemembered) return issueVisionChoiceRemembered;
-    if (await issueVisionChoiceEngineIsSubscription()) return { paid: false };
+export async function ensureIssueVisionChoice(): Promise<IssueVisionChoice | null> {
+    if (issueVisionChoiceRemembered) {
+        // A remembered paid pick holds only while its key can still be read; otherwise ask again instead of failing every run.
+        const paidRow = ISSUE_VISION_PAID.find((paid) => paid.pick === issueVisionChoiceRemembered?.mode);
+        if (!paidRow || (await issueVisionReadSettings()).keys[paidRow.key]) return issueVisionChoiceRemembered;
+        issueVisionChoiceRemembered = null;
+    }
+    if (document.getElementById(ISSUE_VISION_CHOICE_OVERLAY_ID)) return null;
+    const [settings, connection] = await Promise.all([issueVisionReadSettings(), photoCheckReadConnection()]);
     if (document.getElementById(ISSUE_VISION_CHOICE_OVERLAY_ID)) return null;
 
-    return new Promise<{ paid: boolean } | null>((resolve) => {
+    return new Promise<IssueVisionChoice | null>((resolve) => {
         const overlay = document.createElement('div');
         overlay.id = ISSUE_VISION_CHOICE_OVERLAY_ID;
         overlay.className = 'nv-scrim';
         overlay.style.zIndex = '100000';
         overlay.innerHTML = `
     <div class="nv-modal nv-modal--info">
-      <div class="nv-modal__title">🖼️ 이미지 검사 방식</div>
-      <div class="nv-modal__text">
-        <b>무료</b>: 사진 캡션·출처 글자로 관련성만 판정합니다. 워터마크·자막·구도는 못 봅니다.<br>
-        <b>AI 검사(유료)</b>: 고른 엔진과 같은 벤더의 최저가 비전 모델이 사진을 직접 봅니다.
-        워터마크·자막·동명이인을 거릅니다. 한 편에 검토 100장 안팎 — API 사용량에 소액이 청구됩니다.
-      </div>
-      <label class="nv-check" style="margin-bottom: 1rem;">
+      <div class="nv-modal__title">🖼️ 사진 검사를 누가 할까요?</div>
+      <div class="nv-modal__text">구독은 추가 비용이 없습니다. 유료 AI는 한 편에 사진 100장 안팎을 봅니다.</div>
+      <div id="issue-vision-options"></div>
+      <label class="nv-check" style="margin: 1rem 0;">
         <input type="checkbox" id="issue-vision-remember">
         <span>이번 실행 동안 다시 묻지 않기</span>
       </label>
       <div class="nv-modal__actions">
         <button id="issue-vision-cancel" class="nv-btn">취소</button>
-        <button id="issue-vision-paid" class="nv-btn">AI 검사 켜기 (유료)</button>
-        <button id="issue-vision-free" class="nv-btn nv-btn--primary">무료로 수집</button>
       </div>
     </div>`;
-        document.body.appendChild(overlay);
         const remember = overlay.querySelector('#issue-vision-remember') as HTMLInputElement | null;
-        const finish = (choice: { paid: boolean } | null) => {
+        const finish = (choice: IssueVisionChoice | null) => {
             if (choice && remember?.checked) issueVisionChoiceRemembered = choice;
             overlay.remove();
             resolve(choice);
         };
-        overlay.querySelector('#issue-vision-free')?.addEventListener('click', () => finish({ paid: false }));
-        overlay.querySelector('#issue-vision-paid')?.addEventListener('click', () => finish({ paid: true }));
+        const list = overlay.querySelector('#issue-vision-options') as HTMLDivElement;
+        for (const option of buildIssueVisionOptions({ ...settings, connection })) {
+            list.append(issueVisionBuildRow(option, (picked) => finish(issueVisionChoiceOf(picked))));
+        }
         overlay.querySelector('#issue-vision-cancel')?.addEventListener('click', () => finish(null));
+        document.body.appendChild(overlay);
     });
 }
