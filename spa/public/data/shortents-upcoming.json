@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T16:44:33.763Z",
+ "builtAt": "2026-12-05T16:54:37.346Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
+   "articles90": 20,
+   "recent20": 3,
    "press": 19,
-   "firstArticleAt": "2026-12-05T15:15:00.000Z",
+   "firstArticleAt": "2026-12-05T15:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘미스터 션샤인 고사홍 대감’ 이호재 별세, 연극 열연 하루 만에 회복...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T16:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194802"
+    },
+    {
+     "title": "'미스터 션샤인' 김태리 조부 이호재 별세…향년 85세",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T16:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130874"
+    },
     {
      "title": "'연극계 거목' 원로배우 이호재 별세…별세 전날까지 무대 지킨 영원한...",
      "press": "fnnews.com",
      "publishedAt": "2026-12-05T16:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005614721?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "사업",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T15:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "토큰터미널, 아르테미스 가상자산 데이터 사업 인수 계약",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T16:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850233"
     },
     {
-     "title": "‘미스터 션샤인’ 고사홍 대감···연극계 거목 이호재 별세",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-05T16:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053854?sid=103"
+     "title": "박관열 광주시장, 민선 9기 시정 청사진 제시…숙원 철도사업 국가계획...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-05T16:44:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149937"
     },
     {
-     "title": "韓 ‘연극계 거목’ 배우 이호재 별세…63년 전 데뷔한 극장에서 떠나다",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733023?sid=103"
+     "title": "장흥군, 농어촌기본소득 시범사업 선정…월 17만원 지급",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T16:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089722"
     }
    ]
   },
@@ -49,11 +81,17 @@
    ],
    "articles90": 6,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T15:21:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-05T15:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "성난 맨유 팬들 뚜껑 열렸다! 선수단 버스 가로막고 '즉석 청문회'에 경...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-05T16:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/529/0000079469"
+    },
     {
      "title": "'최하위 추락' 맨유, 팬들 버스 막기에 홈 경기 킥오프 지연",
      "press": "hansbiz.co.kr",
@@ -65,83 +103,46 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-05T16:32:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773438"
-    },
-    {
-     "title": "英 BBC “맨유, 전원 경기장 도착” 지연된 경기는 1시 35분 킥오프···...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T16:06:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001153450"
     }
    ]
   },
   {
-   "keyword": "사업",
+   "keyword": "ufc",
    "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T15:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장흥군, 농어촌기본소득 시범사업 선정…월 17만원 지급",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T16:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089722"
-    },
-    {
-     "title": "창원특례시, 5조원대 철도사업 3건 국가철도망 계획안 반영",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-05T16:02:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=732360"
-    },
-    {
-     "title": "금산군, 정부 '2027 농어촌 기본소득 시범사업' 선정",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-05T15:54:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2455006"
-    }
-   ]
-  },
-  {
-   "keyword": "차민지 다음 주 결혼",
-   "sources": [
-    "nate"
+    "google",
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T15:20:00.000Z",
+   "firstArticleAt": "2026-12-05T15:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차민지, 깜짝 결혼 발표 \"다음 주에 합니다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T16:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365583"
+     "title": "‘UFC' 아데산야 대 코필로프, 맞대결 중계 티빙",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-05T16:50:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306238"
     },
     {
-     "title": "'고백부부' 차민지, 깜짝 결혼 발표…\"다음 주에 결혼합니다\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T15:22:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787441"
+     "title": "'17세부터 스토킹 피해' UFC 女 파이터 충격 고백…징역 19년→내년 1월...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-05T16:16:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/477/0000642525"
     },
     {
-     "title": "배우 차민지, 다음 주 결혼…\"앞으로도 좋은 작품으로 인사\"",
+     "title": "박준용, 1년 2개월 만에 UFC 복귀…10승·통산 20승 도전",
      "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T15:20:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629747"
+     "publishedAt": "2026-12-05T15:52:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629756"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
+  "flagged": 2040,
   "matched": 1014,
   "avgLeadMin": 683,
   "recent": [
