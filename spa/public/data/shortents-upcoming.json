@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T17:14:44.919Z",
+ "builtAt": "2026-12-05T17:24:49.031Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "배우 이호재 5일 별세",
+   "keyword": "이호재",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 14,
-   "recent20": 1,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-05T15:54:00.000Z",
+   "firstArticleAt": "2026-12-05T15:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘연극계 거목’ 이호재 별세...국립극단 ‘안티고네’ 공연 중단",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-05T17:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142395?sid=103"
+    },
     {
      "title": "‘미스터 션샤인’ 이호재, 85세 일기로 별세…‘연극인생 60년’ 거목",
      "press": "dt.co.kr",
@@ -33,44 +39,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-05T16:50:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001194802"
-    },
-    {
-     "title": "'미스터 션샤인' 김태리 조부 이호재 별세…향년 85세",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T16:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130874"
-    }
-   ]
-  },
-  {
-   "keyword": "맨유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T15:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[PL REVIEW] 맨유 가슴 쓸어내렸다…크리스탈 팰리스, 3골 차 리드에도 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-05T17:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227696"
-    },
-    {
-     "title": "맨유, 이제 이기기만 하면 초고속 상승 가능! '버스막기'로 경기 지연된...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-05T16:59:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115589"
-    },
-    {
-     "title": "성난 맨유 팬들 뚜껑 열렸다! 선수단 버스 가로막고 '즉석 청문회'에 경...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-05T16:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/529/0000079469"
     }
    ]
   },
@@ -79,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T15:54:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T16:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +80,10 @@
     "google",
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T15:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T16:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,7 +110,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
+  "flagged": 2040,
   "matched": 1014,
   "avgLeadMin": 683,
   "recent": [
