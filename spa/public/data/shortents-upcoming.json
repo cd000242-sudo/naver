@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T10:32:30.953Z",
+ "builtAt": "2026-12-05T10:42:34.495Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,88 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "11번가 개인정보 유출",
+   "keyword": "최성용 승격",
    "sources": [
-    "signal.bz",
-    "nate",
     "daum"
    ],
-   "articles90": 40,
-   "recent20": 3,
-   "press": 40,
-   "firstArticleAt": "2026-12-05T09:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11번가도 개인정보 유출…판매자·고객 7485명 피해",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-05T10:28:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730799"
-    },
-    {
-     "title": "11번가서 7485명 정보 유출…피해자 대부분 판매자",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-05T10:24:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=416969"
-    },
-    {
-     "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-05T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209617?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "대구 FC K리그1 승격",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 82,
-   "recent20": 19,
-   "press": 32,
+   "articles90": 38,
+   "recent20": 11,
+   "press": 21,
    "firstArticleAt": "2026-12-05T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'1골 1도움' 고재현, 대구FC의 1부 복귀 이끌다",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-05T10:31:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/047/0002538476"
+     "title": "서울 이랜드, 홈에서 대구에 0-2 패배로 승격 놓쳐…K리그1 광주와 승강...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T10:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180662"
     },
     {
-     "title": "[IS 스타] '10월 전역→승격 주역' 고재현 \"레전드 세징야, K리그2서 은퇴...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T10:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/241/0003545373"
+     "title": "[kpo.interview] '재현아 고생했다' 대구 승격 일군 고재현…\"전역 전부터...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-05T10:34:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/411/0000090958"
     },
     {
-     "title": "'대구의 아들' 고재현이 해냈다, 세라핌과 2골 합작→서울 이랜드 2-0 격...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T10:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/311/0002087364"
+     "title": "대구에 승격 안긴 최성용 감독, \"세징야의 헌신과 희생이 팀 묶어\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-05T10:34:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890789"
     }
    ]
   },
   {
    "keyword": "F-16, 호르무즈서 격추",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T09:06:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T09:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈서 美 F-16 전투기 추락… 격추·오인사격 주장 엇갈려",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180711?sid=104"
+    },
     {
      "title": "호르무즈서 '미 F-16' 추락…이란 소행시 확전 우려",
      "press": "news.jtbc.co.kr",
@@ -101,44 +71,38 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-05T10:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3454930"
-    },
-    {
-     "title": "호르무즈서 미국 전투기 추락‥\"격추\"·\"오인사격\" 엇갈려",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540218?sid=104"
     }
    ]
   },
   {
-   "keyword": "한준호 발언",
+   "keyword": "지하철서 폭행당한 중국계",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T09:09:00.000Z",
-   "exclusive": true,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T09:24:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365485?sid=100"
+     "title": "뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-05T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493594?sid=104"
     },
     {
-     "title": "'학력 누락' 중수청 고발에 외신 보도까지…한준호 '첩첩산중'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T10:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524131?sid=100"
+     "title": "뉴욕 지하철서 10대들에 집단 폭행…40대 중국계 셰프 사망",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-05T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835528?sid=104"
     },
     {
-     "title": "한준호 \"더러운 인종\" 발언 외신도 보도…'학력 의혹'은 고발당해",
+     "title": "美 뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
      "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655520?sid=102"
+     "publishedAt": "2026-12-05T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655537?sid=104"
     }
    ]
   },
@@ -147,62 +111,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T09:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이상일 시장, 경희대 초청 특강서 청년들에게 관찰력·상상력 강조…\"도...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-05T10:20:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149929"
-    },
-    {
-     "title": "신한銀, 외국인 유학생도 인턴으로 뽑는다…지역 청년 문턱도 완화",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-05T10:10:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3053855"
-    },
-    {
-     "title": "[기자수첩] 청년 떠나는 부산, 첫경력 예산마저 깎았다",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-05T10:08:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771750"
-    }
-   ]
-  },
-  {
-   "keyword": "결혼 약속한 남자친구 살해",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-05T09:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 결혼 약속한 남자친구 살해한 30대女⋯도주 후 자수",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-05T10:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081488?sid=102"
-    },
-    {
-     "title": "[속보]예비신랑 살해 후 음주운전 도주한 예비신부, 검거",
+     "title": "서울시 수돗물 ‘아리수’ 음악으로 홍보…청년 뮤지션 5팀 참여 앨범 ‘...",
      "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-05T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002732997?sid=102"
+     "publishedAt": "2026-12-05T10:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733000?sid=102"
     },
     {
-     "title": "결혼 약속한 연인 살해…음주운전해 서울까지 도주",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524126?sid=102"
+     "title": "2027년 K-뉴딜 아카데미 청년 5만 명 목표…예산 4,895억 원",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-05T10:36:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850197"
+    },
+    {
+     "title": "이상일 시장, 경희대 초청 특강서 청년들에게 관찰력·상상력 강조…\"도...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-05T10:20:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149929"
     }
    ]
   },
@@ -212,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-05T09:08:00.000Z",
+   "firstArticleAt": "2026-12-05T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "北 태권도 유네스코 등재에 국민의힘 \"언제까지 尹 탓 할 건가\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-05T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194603?sid=100"
+    },
     {
      "title": "한지 문화 유네스코 등재…북한 태권도도 이름 올려",
      "press": "m-economynews.com",
@@ -229,88 +167,16 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-05T10:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837874?sid=100"
-    },
-    {
-     "title": "유네스코 인류무형유산 예순 건 추가…한지 포함",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-05T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852418?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "지하철서 폭행당한 중국계",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T09:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“끔찍하고 파렴치”…뉴욕 지하철서 집단폭행 40대 중국계 요리사 끝내...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773775?sid=104"
-    },
-    {
-     "title": "美뉴욕 지하철서 10대 3명에 집단 폭행 40대 중국계 남성 사망",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328621?sid=104"
-    },
-    {
-     "title": "美뉴욕 지하철서 중국계 40대 男 숨져…10대들이 집단폭행",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-05T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570326?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "기프트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T09:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 꼴찌 야구부 맡은 김우빈…'기프트' 흥행 홈런 칠까",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-05T10:14:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890788"
-    },
-    {
-     "title": "김우빈X서은수 '기프트', 오늘(5일) 첫 방송…인물관계도→OTT?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T09:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294444"
-    },
-    {
-     "title": "김우빈, 야구 유니폼 입고 훈훈한 미소…'기프트' 오늘 첫 방송 [N샷]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T09:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009328626"
     }
    ]
   },
   {
    "keyword": "민희진 콘텐츠 돌연 취소",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T09:34:00.000Z",
    "exclusive": false,
@@ -337,76 +203,92 @@
    ]
   },
   {
-   "keyword": "부산 도시철도",
+   "keyword": "날아가고 이정표 제주서",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T09:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 부산 지하철에 불 지르려던 20대男 체포…\"직장 상사에 복수\" 황...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044128?sid=102"
-    },
-    {
-     "title": "부산 도시철도 무인 전동차 방화 시도에도 현장서 놓쳐… 안전관리 과제",
-     "press": "busan.com",
-     "publishedAt": "2026-12-05T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410489?sid=102"
-    },
-    {
-     "title": "\"직장 상사가 괴롭혀서\"…부산 만원 지하철서 불 지르려 한 20대",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-05T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451156?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "기현 원필 AAA2026",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T09:11:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T09:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AAA 2026' 첫 출연 리센느, ICONIC ARTIST 수상 쾌거... \"원이는 다래끼로...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T09:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496125"
+     "title": "지붕 날아가고 이정표 부러지고...제주서 강풍 피해 속출",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T10:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442586?sid=102"
     },
     {
-     "title": "원필-기현 '뜨거운 무대'[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T09:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492265"
+     "title": "지붕 날아가고 이정표 부러지고…제주서 강풍 피해 속출",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933366?sid=102"
     },
     {
-     "title": "기현-원필 'AAA2026 오프닝 무대'[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T09:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492259"
+     "title": "주택 지붕 날아가고 가로수 꺾여…강풍에 항공기 결항 속출",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275124?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 1020,
-  "avgLeadMin": 681,
+  "flagged": 2032,
+  "matched": 1028,
+  "avgLeadMin": 677,
   "recent": [
+   {
+    "keyword": "남자친구 살해 후 자수한 30대 여성",
+    "hitKeyword": "제천 남자친구 살해 검거",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 500
+   },
+   {
+    "keyword": "한일 드림 플레이어즈 2026",
+    "hitKeyword": "AAA 2026 시상식",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 229
+   },
+   {
+    "keyword": "2026 행복나눔 플리마켓",
+    "hitKeyword": "AAA 2026 시상식",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 209
+   },
+   {
+    "keyword": "11번가 개인정보 유출",
+    "hitKeyword": "11번가 개인정보 유출",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "대구, 1년 만에 K리그1 복귀",
+    "hitKeyword": "대구FC K리그1 승격",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "대구 K리그1 복귀",
+    "hitKeyword": "대구FC K리그1 승격",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 18
+   },
+   {
+    "keyword": "대구 FC K리그1 승격",
+    "hitKeyword": "대구FC K리그1 승격",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 8
+   },
+   {
+    "keyword": "결혼 약속한 남자친구 살해",
+    "hitKeyword": "제천 남자친구 살해 검거",
+    "hitAt": "2026-12-05T19:30:00+09:00",
+    "leadMin": 8
+   },
    {
     "keyword": "서울 지하철 5호선",
     "hitKeyword": "뉴욕 지하철 폭행 사망",
@@ -418,54 +300,6 @@
     "hitKeyword": "놀면 뭐하니 전야제",
     "hitAt": "2026-12-05T19:00:00+09:00",
     "leadMin": 1376
-   },
-   {
-    "keyword": "한일 드림 게임 전야제",
-    "hitKeyword": "놀면 뭐하니 전야제",
-    "hitAt": "2026-12-05T19:00:00+09:00",
-    "leadMin": 1336
-   },
-   {
-    "keyword": "뉴욕 지하철 폭행 사망",
-    "hitKeyword": "뉴욕 지하철 폭행 사망",
-    "hitAt": "2026-12-05T19:00:00+09:00",
-    "leadMin": 78
-   },
-   {
-    "keyword": "뉴욕 지하철 폭행",
-    "hitKeyword": "뉴욕 지하철 폭행 사망",
-    "hitAt": "2026-12-05T19:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "태연 서울 콘서트 매진",
-    "hitKeyword": "비 콘서트 당일 수액",
-    "hitAt": "2026-12-05T18:30:00+09:00",
-    "leadMin": 3323
-   },
-   {
-    "keyword": "태연 콘서트 매진",
-    "hitKeyword": "비 콘서트 당일 수액",
-    "hitAt": "2026-12-05T18:30:00+09:00",
-    "leadMin": 3303
-   },
-   {
-    "keyword": "백수련 빚 100억",
-    "hitKeyword": "백수련 100억 빚 고백",
-    "hitAt": "2026-12-05T18:30:00+09:00",
-    "leadMin": 229
-   },
-   {
-    "keyword": "90세 백수련 100억 빚",
-    "hitKeyword": "백수련 100억 빚 고백",
-    "hitAt": "2026-12-05T18:30:00+09:00",
-    "leadMin": 139
-   },
-   {
-    "keyword": "백수련 100억 빚",
-    "hitKeyword": "백수련 100억 빚 고백",
-    "hitAt": "2026-12-05T18:30:00+09:00",
-    "leadMin": 119
    }
   ]
  }
