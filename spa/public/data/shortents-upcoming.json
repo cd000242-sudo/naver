@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T05:30:43.324Z",
+ "builtAt": "2026-12-05T05:40:46.652Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "트럼프 300% 관세 경고",
+   "keyword": "한준호 고발",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 43,
-   "recent20": 8,
-   "press": 43,
-   "firstArticleAt": "2026-12-05T04:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 한국에 또 관세 경고…\"美에 공장 지어라\"",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-05T05:28:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922530"
-    },
-    {
-     "title": "트럼프 “美에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 압박",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369738?sid=104"
-    },
-    {
-     "title": "트럼프 “미국서 공장 안 지으면 300% 관세”…한국도 언급",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-05T05:18:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327495/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 후보자, 학력 누락 고발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T04:04:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-05T04:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'원광보건대 졸업 누락' 한준호, 공무집행방해 혐의 고발 당해",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-05T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166845?sid=100"
+    },
     {
      "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
      "press": "yonhapnewstv.co.kr",
@@ -65,23 +39,80 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T05:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014365305?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "AFC 실사단 브리핑",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T04:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "FIFA 실사단 \"축구협회 스스로 결정해야…내년 2분기 내 선거\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T05:19:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014365304"
     },
     {
-     "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-05T05:06:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327494/?sc=Naver"
+     "title": "FIFA·AFC \"축구협회장 선거는 협회가 결정\"…회장 선거 2분기 내 전망",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T05:11:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090244"
+    },
+    {
+     "title": "FIFA·AFC 실사단 \"내년 2분기 내 축구협회장 선거\"…독립성 거듭 강조",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655482?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "법원장들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T04:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 후보자 논란 확산...'조희대 탄핵' 공방 가열",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442515?sid=100"
+    },
+    {
+     "title": "전국 법원장 46명…\"재판 독립 침해하는 부당한 탄핵 반대\"",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-05T05:00:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76246"
+    },
+    {
+     "title": "전국 법원장들 '부당한 탄핵 반대'…여야 공방 격화",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-05T05:00:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931369"
     }
    ]
   },
   {
    "keyword": "오픈ai",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-05T04:14:00.000Z",
    "exclusive": false,
@@ -104,6 +135,38 @@
      "press": "platum.kr",
      "publishedAt": "2026-12-05T04:14:00.000Z",
      "link": "https://platum.kr/archives/300302"
+    }
+   ]
+  },
+  {
+   "keyword": "백수련 빚 100억",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T04:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "90세 백수련, 100억 빚 고백…\"돈 꿔준 배우들 명단\" 눈물",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T05:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005451135"
+    },
+    {
+     "title": "백수련, 빚 100억 \"나문희·김영옥 돈 못 갚아\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-05T04:52:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96435"
+    },
+    {
+     "title": "“빚 갚아야 저승가지” 90세 배우 백수련, 100억 빚더미 원래는 6억..눈...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T04:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194627"
     }
    ]
   },
@@ -142,69 +205,69 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2042,
-  "matched": 1001,
-  "avgLeadMin": 660,
+  "flagged": 2044,
+  "matched": 1010,
+  "avgLeadMin": 664,
   "recent": [
+   {
+    "keyword": "김우빈의 야구 기프트",
+    "hitKeyword": "기프트 첫 방송",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 4243
+   },
+   {
+    "keyword": "김우빈의 기프트 기대해!",
+    "hitKeyword": "기프트 첫 방송",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 4192
+   },
+   {
+    "keyword": "기프트",
+    "hitKeyword": "기프트 첫 방송",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 221
+   },
+   {
+    "keyword": "트럼프 북중회담 만날 것",
+    "hitKeyword": "트럼프 관세 경고",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 200
+   },
+   {
+    "keyword": "전도연 韓 최초 여우주연상 후보",
+    "hitKeyword": "전도연 한국 배우 최초",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 140
+   },
+   {
+    "keyword": "기프트 첫 방송",
+    "hitKeyword": "기프트 첫 방송",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 130
+   },
+   {
+    "keyword": "트럼프 연준 금리 인하",
+    "hitKeyword": "트럼프 관세 경고",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 90
+   },
+   {
+    "keyword": "트럼프 300% 관세 경고",
+    "hitKeyword": "트럼프 관세 경고",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "전도연, 韓 최초 여우주연상 후보",
+    "hitKeyword": "전도연 한국 배우 최초",
+    "hitAt": "2026-12-05T14:30:00+09:00",
+    "leadMin": 70
+   },
    {
     "keyword": "롯데 이이무라 재계약",
     "hitKeyword": "롯데 이이무라 재계약",
     "hitAt": "2026-12-05T13:30:00+09:00",
     "leadMin": 30
-   },
-   {
-    "keyword": "진성 아내 재력과 결혼",
-    "hitKeyword": "진성 결혼 결심 고백",
-    "hitAt": "2026-12-05T13:00:00+09:00",
-    "leadMin": 161
-   },
-   {
-    "keyword": "워런 버핏 영면",
-    "hitKeyword": "워런 버핏 가족장",
-    "hitAt": "2026-12-05T13:00:00+09:00",
-    "leadMin": 141
-   },
-   {
-    "keyword": "음주운전 646건 적발",
-    "hitKeyword": "금요일 음주운전 단속",
-    "hitAt": "2026-12-05T13:00:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "F-16 호르무즈 인근 추락",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T13:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "호르무즈서 F-16 추락",
-    "hitKeyword": "미군 F-16 호르무즈 추락",
-    "hitAt": "2026-12-05T13:00:00+09:00",
-    "leadMin": 30
-   },
-   {
-    "keyword": "젠슨 황 청문회 무너진 이미지",
-    "hitKeyword": "젠슨 황 의혹 청문회",
-    "hitAt": "2026-12-05T12:30:00+09:00",
-    "leadMin": 121
-   },
-   {
-    "keyword": "젠슨 황 청문회",
-    "hitKeyword": "젠슨 황 의혹 청문회",
-    "hitAt": "2026-12-05T12:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "마운자로",
-    "hitKeyword": "마운자로 원정구매 우려",
-    "hitAt": "2026-12-05T12:30:00+09:00",
-    "leadMin": 70
-   },
-   {
-    "keyword": "젠슨 황 청문회 답변",
-    "hitKeyword": "젠슨 황 의혹 청문회",
-    "hitAt": "2026-12-05T12:30:00+09:00",
-    "leadMin": 50
    }
   ]
  }
