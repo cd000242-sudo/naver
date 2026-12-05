@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T02:19:37.459Z",
+ "builtAt": "2026-12-05T02:29:40.369Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "호르무즈 F-16 추락 구조",
+   "keyword": "젠슨 황 청문회",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-05T00:50:00.000Z",
+   "articles90": 39,
+   "recent20": 3,
+   "press": 34,
+   "firstArticleAt": "2026-12-05T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 전투기, 호르무즈 해협 부근서 추락... 美·이란 '조용한 전투'",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-05T02:18:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889657"
+     "title": "젠슨 황, 청문회서 “모른다·기억 안난다” 답변만 260회",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767626?sid=104"
     },
     {
-     "title": "미 F-16 전투기 호르무즈 해협 인근 추락…이란군에 격추됐을 가능성",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524097?sid=104"
+     "title": "美하원 청문회서 “모른다” “기억 안 나”만 260번 반복한 젠슨 황",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889415?sid=104"
     },
     {
-     "title": "美 F-16 추락한 호르무즈 해협…미·이란 ‘조용한 전투’ 격화",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-05T02:12:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612050013"
+     "title": "기억력 떨어졌나?…젠슨황, “모른다·기억 안난다” 답변 260회",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-05T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837842?sid=101"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T00:54:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +75,46 @@
    ]
   },
   {
-   "keyword": "전도연, 최초 여우주연상 후보",
+   "keyword": "F-16 추락 조종사 구조",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T00:50:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T01:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 F-16 전투기 호르무즈 해협 인근 추락…이란군에 격추됐을 가능성",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524097?sid=104"
+    },
+    {
+     "title": "호르무즈서 추락한 美 F-16, 이란에 격추됐나…트럼프 \"조종사 상태 양...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-05T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558682?sid=104"
+    },
+    {
+     "title": "美 F-16, 호르무즈 인근서 추락…\"이란에 격추 가능성\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-05T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655461?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전도연 여우주연상 후보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-05T01:07:00.000Z",
    "exclusive": false,
@@ -139,46 +171,14 @@
    ]
   },
   {
-   "keyword": "마운자로",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T00:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마운자로 제작사, '스시자로' 열풍에 \"현지 당뇨환자 공급 부담\" 우려",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981298?sid=104"
-    },
-    {
-     "title": "韓日 마운자로 가격 5배 차이…일라이 릴리 “日 당뇨 환자 공급 차질 ...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-05T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493522?sid=105"
-    },
-    {
-     "title": "한국인 몰리자 일본 마운자로 공급 비상…대마도 냉장배송까지 중단",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T01:38:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090197"
-    }
-   ]
-  },
-  {
    "keyword": "김민재 풀타임 뮌헨 12경기 무패",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T00:58:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,34 +203,34 @@
    ]
   },
   {
-   "keyword": "반효진, ISSF 월드컵 은메달",
+   "keyword": "서현진 유연석 종영 충격",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T01:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반효진, 0.7점 차 석패…ISSF 월드컵 파이널 2년 연속 은메달",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T01:56:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732366"
+     "title": "서현진-임성재 중 유연석 살인범은? ‘라이어’ 최종회 앞두고 시청률↑",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T01:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330209"
     },
     {
-     "title": "사격 반효진, ISSF 월드컵 파이널 여자 공기소총 은메달",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T01:16:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/396/0000762831"
+     "title": "피빛 엔딩 예고로 시청률 수식 상승한 ‘라이어’ 유연석 살인범, 서현...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T01:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194606"
     },
     {
-     "title": "사격 반효진, ISSF 월드컵 파이널 여자 공기소총 2년 연속 은",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-05T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001408267"
+     "title": "'라이어' 오늘 종영, 유연석·서현진 진실 공방",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-05T01:08:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294209"
     }
    ]
   },
@@ -247,16 +247,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
-    },
-    {
      "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
      "press": "techm.kr",
      "publishedAt": "2026-12-05T01:32:00.000Z",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
+    },
+    {
+     "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-05T01:32:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
     },
     {
      "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
@@ -270,7 +270,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 2033,
-  "matched": 994,
+  "matched": 992,
   "avgLeadMin": 678,
   "recent": [
    {
