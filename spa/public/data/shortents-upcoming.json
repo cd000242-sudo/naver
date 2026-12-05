@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T22:16:38.304Z",
+ "builtAt": "2026-12-05T22:26:42.161Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,25 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "이마트 에브리데이 통합 매출 증가",
+   "keyword": "이마트 에브리데이 통합",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 23,
    "recent20": 0,
-   "press": 20,
+   "press": 23,
    "firstArticleAt": "2026-12-05T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
-     "press": "biz.newdaily.co.kr",
+     "title": "이마트·에브리데이 통합 시너지 가시화… PL 매출 117% 급증",
+     "press": "viva100.com",
      "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
+     "link": "https://www.viva100.com/article/20261204500823"
     },
     {
      "title": "이마트 에브리데이, 통합 자체브랜드 매출 117% 증가…이마트와 시너지...",
@@ -35,10 +35,10 @@
      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/04/2026120480219.html"
     },
     {
-     "title": "이마트 에브리데이, 합병 시너지 본격화…통합 PL 매출 두 배로",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-05T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081501?sid=101"
+     "title": "이마트·에브리데이 통합 시너지 … 자체브랜드 매출 117% 증가",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450289.html"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 3,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2026-12-05T20:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미군, 포트후드 총기 난사범 총살형 집행…81년 만",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-05T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408374?sid=104"
+    },
     {
      "title": "‘미군 13명 살인’ 포트후드 난사범 사형 집행…81년 만의 총살형",
      "press": "kyeonggi.com",
@@ -65,12 +71,6 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-05T22:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122976?sid=104"
-    },
-    {
-     "title": "미군, 81년 만의 총살형…'포크후드 군기지 난사범' 사형",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217302?sid=104"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-05T22:02:00.000Z",
    "exclusive": false,
@@ -105,11 +105,43 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3455017"
     }
    ]
+  },
+  {
+   "keyword": "김남일·김보민 아들 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-05T21:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'결혼 20년차' 김남일♥김보민, 틈만 나면 스킨십...\"KBS 방송 아니었다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087441"
+    },
+    {
+     "title": "김보민♥김남일 “얼굴 뜯어 먹고 살아” 실제 스킨십 파격, 191cm 농구선...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T21:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194847"
+    },
+    {
+     "title": "김남일, ♥김보민 호피 취향은 괜찮고 축구선수 트로피 싹 버려 ‘갈등...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T21:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194845"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
+  "flagged": 2039,
   "matched": 1032,
   "avgLeadMin": 701,
   "recent": [
