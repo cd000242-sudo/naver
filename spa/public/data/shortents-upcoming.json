@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T15:44:13.152Z",
+ "builtAt": "2026-12-05T15:54:16.943Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 12,
+   "articles90": 15,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-05T14:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘한국 연극계 거목’ 원로배우 이호재 별세",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-05T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889425?sid=103"
+    },
     {
      "title": "‘미스터 션샤인’ 원로배우 이호재 별세…향년 85세",
      "press": "enews.imbc.com",
@@ -33,12 +39,6 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-05T15:36:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629753"
-    },
-    {
-     "title": "'미스터 선샤인' 배우 이호재 별세…향년 85세",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-05T15:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496140"
     }
    ]
   },
@@ -105,45 +105,13 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629745"
     }
    ]
-  },
-  {
-   "keyword": "맨유 경기",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T14:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T15:21:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001153447"
-    },
-    {
-     "title": "[오피셜] 포체티노 부임에도 달라진 건 없었다…참다못한 맨유 팬들 복...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-05T15:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227693"
-    },
-    {
-     "title": "[속보] 맨유, 킥오프 연기 공식 발표! 팬들 훈련장서 선수단 버스 막기...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-05T14:24:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000090965"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
-  "matched": 1018,
-  "avgLeadMin": 681,
+  "flagged": 2035,
+  "matched": 1017,
+  "avgLeadMin": 682,
   "recent": [
    {
     "keyword": "굿파트너 2",
