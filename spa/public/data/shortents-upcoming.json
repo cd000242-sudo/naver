@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T06:31:04.188Z",
+ "builtAt": "2026-12-05T06:41:07.553Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호 싱가포르 발언 논란",
+   "keyword": "한준호 비하 발언 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-05T05:05:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-05T05:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +43,46 @@
    ]
   },
   {
-   "keyword": "트럼프 공장 안 지으면 300% 관세",
+   "keyword": "왈츠 백악관 대변인 지명",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-05T05:02:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-05T05:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 또 한국 콕 집었다…\"美에 공장 안 지으면 관세 300%\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-05T06:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063609?sid=104"
+     "title": "트럼프, 최대 300% 관세 다시 꺼냈다…마이크 왈츠 백악관 대변인 지명",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-05T06:32:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633744"
     },
     {
-     "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-05T06:28:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890758"
+     "title": "트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T06:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767638?sid=104"
     },
     {
-     "title": "트럼프, 한중일 거론하며 “美에 공장 안 지으면 300% 관세” 엄포",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-05T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837863?sid=101"
+     "title": "'시그널 게이트' 왈츠 주유엔 대사, 백악관 대변인 지명돼",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-05T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362317?sid=104"
     }
    ]
   },
   {
    "keyword": "FIFA 실사단 축구협회장 선거",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T05:08:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-05T05:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "daum"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-05T05:14:00.000Z",
    "exclusive": false,
@@ -137,14 +137,52 @@
      "link": "https://www.harpersbazaar.co.kr/article/1914400"
     }
    ]
+  },
+  {
+   "keyword": "한일 드림 플레이어즈 2026",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T05:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김태균, 한일전 3점포",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T06:39:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365361"
+    },
+    {
+     "title": "한일 레전드 선수 자녀들과 시구-시포[포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T06:30:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002087299"
+    },
+    {
+     "title": "김태균, '한일 야구 우정'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T06:24:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365343"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2037,
+  "flagged": 2039,
   "matched": 1009,
-  "avgLeadMin": 666,
+  "avgLeadMin": 665,
   "recent": [
+   {
+    "keyword": "트럼프 300% 관세",
+    "hitKeyword": "트럼프 관세 경고",
+    "hitAt": "2026-12-05T15:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "번트 볼링 타자게임 황재균, 이대호, 박용택",
     "hitKeyword": "박용택 선수 섭외 해명",
@@ -198,12 +236,6 @@
     "hitKeyword": "기프트 첫 방송",
     "hitAt": "2026-12-05T14:30:00+09:00",
     "leadMin": 130
-   },
-   {
-    "keyword": "트럼프 연준 금리 인하",
-    "hitKeyword": "트럼프 관세 경고",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 90
    }
   ]
  }
