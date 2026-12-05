@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T14:53:56.718Z",
+ "builtAt": "2026-12-05T15:04:00.176Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "김보민 아나운서",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T13:26:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T13:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,71 +39,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-05T14:29:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003492553"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지원",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T13:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, 日서 낙상 사고로 철심까지..\"발목·정강이 동시 골절\"[아는형님...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T14:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492562"
-    },
-    {
-     "title": "엄지원, 일본 빙판길서 골절 사고…\"발목·정강이 180도 꺾였다\" ('아형...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-05T14:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787667"
-    },
-    {
-     "title": "엄지원 \"'왕사남' 엄흥도 후손…장항준, 왜 나를 캐스팅 안 했는지\"(아형...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T13:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762883"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T13:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 지승현, 재혼 후 ATM처럼 살았는데…장나라 \"친자보다 돈 더...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-05T14:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787666"
-    },
-    {
-     "title": "'굿파트너2' 장나라 \"먼저 선 넘으면 밟아주는게 내 원칙\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T14:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087394"
-    },
-    {
-     "title": "'굿파트너2' 김혜윤 \"재산분할 포기해라\" 초강수...권해효 담당 판사 등...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T14:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787430"
     }
    ]
   },
@@ -138,14 +73,53 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "엄지원",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T13:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엄지원, 日서 낙상 사고로 철심까지..\"발목·정강이 동시 골절\"[아는형님...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T14:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003492562"
+    },
+    {
+     "title": "엄지원, 일본 빙판길서 골절 사고…\"발목·정강이 180도 꺾였다\" ('아형...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-05T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787667"
+    },
+    {
+     "title": "엄지원 \"'왕사남' 엄흥도 후손…장항준, 왜 나를 캐스팅 안 했는지\"(아형...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T13:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762883"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 2036,
-  "matched": 1022,
-  "avgLeadMin": 681,
+  "matched": 1023,
+  "avgLeadMin": 680,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 시청률 상승",
+    "hitAt": "2026-12-06T00:00:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "신의 구슬",
     "hitKeyword": "신의 구슬 첫 방송",
@@ -199,12 +173,6 @@
     "hitKeyword": "장원영 장다아 AAA 출국",
     "hitAt": "2026-12-05T22:00:00+09:00",
     "leadMin": 6297
-   },
-   {
-    "keyword": "기프트",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T22:00:00+09:00",
-    "leadMin": 409
    }
   ]
  }
