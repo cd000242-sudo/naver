@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T12:23:07.750Z",
+ "builtAt": "2026-12-05T12:33:10.615Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "1253회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
-   "articles90": 30,
-   "recent20": 19,
-   "press": 25,
+   "articles90": 32,
+   "recent20": 8,
+   "press": 27,
    "firstArticleAt": "2026-12-05T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "1253회 로또 1등 16명 당첨… 각 16.8억원 수령",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209622?sid=102"
+    },
+    {
+     "title": "\"16.8억 대박\" 로또 1등 16명...수동도 6곳, 당첨 번호는?",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-05T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451164?sid=102"
+    },
+    {
      "title": "로또 1253회 당첨번호 공개⋯1등 16명, 각각 16억8143만원",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-05T12:18:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2657253"
-    },
-    {
-     "title": "1253회 로또 1등 각 16억씩…자동 9명·수동 6명·반자동 1명(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365510?sid=102"
-    },
-    {
-     "title": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773785?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김영진 유시민 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-05T10:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "친명 김영진, '李 비판' 유시민에 \"이월상품은 수명이 끝나\"",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-05T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033834?sid=100"
-    },
-    {
-     "title": "김영진 “유시민 비판 약효 다했다…그만할 때”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-05T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689758?sid=100"
-    },
-    {
-     "title": "李대통령 '독재자 돼지' 비유한 유시민…김영진 \"이제 그만\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-05T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044131?sid=100"
     }
    ]
   },
   {
    "keyword": "웅진씽크빅, 개인정보 212건 유출",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-05T10:58:00.000Z",
+   "firstArticleAt": "2026-12-05T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-05T12:26:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248281"
+    },
     {
      "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출",
      "press": "ekn.kr",
@@ -97,24 +72,83 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-05T11:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000122961?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "기프트",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T11:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김우빈·서은수, '기프트' 선물 같은 케미",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-05T12:30:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944565"
     },
     {
-     "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-05T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487175?sid=102"
+     "title": "'기프트' 김우빈, 오동재 은퇴 발표에 진땀...서현우 \"구속만 올리면 될...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T12:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787422"
+    },
+    {
+     "title": "‘기프트’ 김우빈, 성과주의자 서현우에 작심 발언",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T12:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330266"
+    }
+   ]
+  },
+  {
+   "keyword": "어린이",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 강북구·서울사이버대, 어린이 무료 발레교실 운영",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-05T12:26:00.000Z",
+     "link": "https://www.naeil.com/news/read/611288?ref=naver"
+    },
+    {
+     "title": "[문화기획]고양시, 어린이 문화체험부터 청년작가 실험예술까지…문화...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-05T12:22:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=149934"
+    },
+    {
+     "title": "바운스·씨제이프레시웨이, 식음료 메뉴·어린이 요리 체험 공동 개발",
+     "press": "youngnong.co.kr",
+     "publishedAt": "2026-12-05T12:18:00.000Z",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72400"
     }
    ]
   },
   {
    "keyword": "젠슨 황 먼저 접근했다",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T10:56:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,98 +173,34 @@
    ]
   },
   {
-   "keyword": "어린이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T11:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[문화기획]고양시, 어린이 문화체험부터 청년작가 실험예술까지…문화...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-05T12:22:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=149934"
-    },
-    {
-     "title": "바운스·씨제이프레시웨이, 식음료 메뉴·어린이 요리 체험 공동 개발",
-     "press": "youngnong.co.kr",
-     "publishedAt": "2026-12-05T12:18:00.000Z",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72400"
-    },
-    {
-     "title": "어린이 농장 체험에 '저탄소' 접목…미래 소비자 인식 높인다",
-     "press": "youngnong.co.kr",
-     "publishedAt": "2026-12-05T12:12:00.000Z",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72403"
-    }
-   ]
-  },
-  {
-   "keyword": "파키스탄 광산 인질극",
+   "keyword": "UAE 유조선 피격",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-05T10:57:00.000Z",
+   "firstArticleAt": "2026-12-05T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "파키스탄 무장세력 광산 공격, 5명 사망·수십명 붙잡고 인질극",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-05T12:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570333?sid=104"
-    },
-    {
-     "title": "파키스탄 무장단체, 광산 공격 5명 사망...20여명 붙잡고 인질극",
+     "title": "\"오만만 UAE 앞바다에서 유조선 잇단 피격\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442595?sid=104"
+     "publishedAt": "2026-12-05T11:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442596?sid=104"
     },
     {
-     "title": "파키스탄 무장단체, 남서부 광산 습격…외국인 등 30여명 붙잡고 ‘인질...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T10:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307536?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성전자 모덱서스 인수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T11:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, 모덱서스 인수 막바지 협상…성사되면 하만 80억 달러 넘는 역...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-05T12:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180674"
+     "title": "“UAE 앞바다서 이틀 새 유조선 3척 피격”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-05T11:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733006?sid=104"
     },
     {
-     "title": "삼성전자, 美 데이터센터 냉각 업체 모덱서스 150억달러에 인수 임박",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-05T11:50:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720879"
-    },
-    {
-     "title": "역대 최대 빅딜 나선 삼성전자, 美 데이터센터 냉각업체 인수 추진",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T11:08:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850128"
+     "title": "오만만 UAE 앞바다서 유조선 잇단 피격…\"미확인 발사체\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T11:12:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888241"
     }
    ]
   },
@@ -253,16 +223,16 @@
      "link": "https://www.tbc.co.kr/news/view?pno=20261205150615AE09657&id=214197"
     },
     {
-     "title": "김승수 국힘 대구시당위원장, 대구시의사회 창립 80주년 기획전 축하",
+     "title": "대구시의사회 창립 80주년 '시민의 곁에서, 기록으로 읽는 진심(眞心)' ...",
      "press": "news1.kr",
      "publishedAt": "2026-12-05T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328669?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009328668?sid=102"
     },
     {
-     "title": "대구시의사회 창립 80주년 기념 기획전 개막",
+     "title": "대구시의사회 창립 80주년 기획전 축하하는 내빈",
      "press": "news1.kr",
      "publishedAt": "2026-12-05T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328667?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009328671?sid=102"
     }
    ]
   }
@@ -270,9 +240,27 @@
  "hitRate": {
   "days": 7,
   "flagged": 2040,
-  "matched": 1026,
-  "avgLeadMin": 679,
+  "matched": 1028,
+  "avgLeadMin": 678,
   "recent": [
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-05T21:30:00+09:00",
+    "leadMin": 158
+   },
+   {
+    "keyword": "대구, 1년 만에 승격!",
+    "hitKeyword": "대구FC 1년 만에 승격",
+    "hitAt": "2026-12-05T21:30:00+09:00",
+    "leadMin": 67
+   },
+   {
+    "keyword": "삼성전자 모덱서스 인수",
+    "hitKeyword": "삼성전자 모덱서스 인수 추진",
+    "hitAt": "2026-12-05T21:30:00+09:00",
+    "leadMin": 17
+   },
    {
     "keyword": "트럼프 김정은 회동",
     "hitKeyword": "트럼프 한국 관세 압박",
@@ -314,24 +302,6 @@
     "hitKeyword": "불후의 명곡 챔피언 대결",
     "hitAt": "2026-12-05T20:30:00+09:00",
     "leadMin": 17
-   },
-   {
-    "keyword": "주사",
-    "hitKeyword": "이승철 손주 사진 공개",
-    "hitAt": "2026-12-05T20:00:00+09:00",
-    "leadMin": 1506
-   },
-   {
-    "keyword": "한일 드림 플레이어즈 게임",
-    "hitKeyword": "한일 드림 플레이어즈 무승부",
-    "hitAt": "2026-12-05T20:00:00+09:00",
-    "leadMin": 309
-   },
-   {
-    "keyword": "남자친구 살해 후 자수한 30대 여성",
-    "hitKeyword": "제천 남자친구 살해 검거",
-    "hitAt": "2026-12-05T19:30:00+09:00",
-    "leadMin": 500
    }
   ]
  }
