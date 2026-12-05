@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T16:54:37.346Z",
+ "builtAt": "2026-12-05T17:04:41.292Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,12 +13,12 @@
   {
    "keyword": "배우 이호재 5일 별세",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-05T15:25:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-05T15:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,46 @@
    ]
   },
   {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T15:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[PL REVIEW] 맨유 가슴 쓸어내렸다…크리스탈 팰리스, 3골 차 리드에도 ...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-05T17:01:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227696"
+    },
+    {
+     "title": "맨유, 이제 이기기만 하면 초고속 상승 가능! '버스막기'로 경기 지연된...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-05T16:59:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000115589"
+    },
+    {
+     "title": "성난 맨유 팬들 뚜껑 열렸다! 선수단 버스 가로막고 '즉석 청문회'에 경...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-05T16:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/529/0000079469"
+    }
+   ]
+  },
+  {
    "keyword": "사업",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T15:28:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T15:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,38 +103,6 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-05T16:20:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089722"
-    }
-   ]
-  },
-  {
-   "keyword": "맨유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T15:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성난 맨유 팬들 뚜껑 열렸다! 선수단 버스 가로막고 '즉석 청문회'에 경...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-05T16:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/529/0000079469"
-    },
-    {
-     "title": "'최하위 추락' 맨유, 팬들 버스 막기에 홈 경기 킥오프 지연",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-05T16:40:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890814"
-    },
-    {
-     "title": "'더는 못 참아'··· 맨유 팬들 훈련장 봉쇄, 코벤트리전 95분 지연",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-05T16:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773438"
     }
    ]
   },
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2040,
+  "flagged": 2039,
   "matched": 1014,
   "avgLeadMin": 683,
   "recent": [
