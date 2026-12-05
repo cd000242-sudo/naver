@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T06:41:07.553Z",
+ "builtAt": "2026-12-05T06:51:11.255Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 23,
    "recent20": 1,
-   "press": 22,
+   "press": 23,
    "firstArticleAt": "2026-12-05T05:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전세계에 알려진 한준호 발언...\"싱가포르, 세상 가장 더러운 인종들 모...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-05T06:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133601"
+    },
     {
      "title": "한준호 '싱가포르인 비하' 발언 논란…SCMP도 보도",
      "press": "view.asiae.co.kr",
@@ -33,12 +39,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-05T06:20:00.000Z",
      "link": "https://www.ajunews.com/view/20261205151734828"
-    },
-    {
-     "title": "홍콩매체, 한준호 ‘더러운 인종’ 발언 보도",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369741?sid=104"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-05T05:13:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-05T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,11 +79,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 5,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T05:12:00.000Z",
-   "exclusive": true,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T05:28:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -107,49 +107,23 @@
    ]
   },
   {
-   "keyword": "기프트",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T05:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-05T06:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021534"
-    },
-    {
-     "title": "김우빈, 사고로 특별한 능력 얻었다…해체 위기 야구부 구원 (기프트)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-05T06:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308591"
-    },
-    {
-     "title": "드라마에 상태창이? 김우빈 '기프트'가 의미하는 것",
-     "press": "harpersbazaar.co.kr",
-     "publishedAt": "2026-12-05T05:44:00.000Z",
-     "link": "https://www.harpersbazaar.co.kr/article/1914400"
-    }
-   ]
-  },
-  {
    "keyword": "한일 드림 플레이어즈 2026",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
+   "articles90": 5,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-05T05:51:00.000Z",
+   "firstArticleAt": "2026-12-05T06:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사진]'한일 드림 플레이어즈 게임' 일본 니시 도시히사 감독",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T06:44:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005649756"
+    },
     {
      "title": "김태균, 한일전 3점포",
      "press": "newsis.com",
@@ -161,21 +135,15 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-05T06:30:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/311/0002087299"
-    },
-    {
-     "title": "김태균, '한일 야구 우정'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:24:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014365343"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2039,
-  "matched": 1009,
-  "avgLeadMin": 665,
+  "flagged": 2035,
+  "matched": 1008,
+  "avgLeadMin": 666,
   "recent": [
    {
     "keyword": "트럼프 300% 관세",
