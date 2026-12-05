@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T02:49:47.168Z",
+ "builtAt": "2026-12-05T02:59:50.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 36,
-   "recent20": 11,
-   "press": 36,
+   "articles90": 42,
+   "recent20": 13,
+   "press": 42,
    "firstArticleAt": "2026-12-05T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"극좌적 선동·극우 손잡은 사익연합 심각한 문제\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T02:48:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732369"
+     "title": "‘권력 사유화’ 이어 또 경고…李대통령 “극좌·극우 사익 연합이 가...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-05T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395538?sid=100"
     },
     {
-     "title": "이 대통령 \"극좌·극우 선동 '사익 연합' 시도...심각한 문제\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442486?sid=100"
+     "title": "이재명 대통령 “극좌·극우 선동 결합해 사욕 포장…가장 심각”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180675?sid=100"
     },
     {
-     "title": "李대통령 \"극좌·극우 선동의 '사익 연합' 심각…민주 공화정 지켜내야...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-05T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143690?sid=100"
+     "title": "李대통령 \"극좌·극우 사익연합 가장 심각\"…메르코수르엔 \"농업 피해 보...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230831"
     }
    ]
   },
@@ -48,29 +48,61 @@
     "signal.bz"
    ],
    "articles90": 27,
-   "recent20": 1,
-   "press": 26,
-   "firstArticleAt": "2026-12-05T01:22:00.000Z",
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-05T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘원광보건대 학력 누락’ 한준호, 중수청에 고발당해…공무집행방해 ...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-05T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013641?sid=102"
+     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933280?sid=102"
     },
     {
-     "title": "[속보] '원광보건대 학력 누락' 한준호, 중수청에 고발",
-     "press": "busan.com",
+     "title": "'학력 누락 논란' 한준호 행안부 장관 후보자 중수청 고발",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-05T02:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550028.html"
+    },
+    {
+     "title": "\"'인생 날조' 한준호는 수사 대상\"‥중수청 고발",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540191?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 청문회 답변",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-05T01:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 젠슨 황 공개 옹호…\"엔비디아 CEO 자리 지켜야\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T02:33:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090218"
+    },
+    {
+     "title": "젠슨 황, '미국 핵 기밀 접근' 인가 수년간 유지…최근 박탈",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981304?sid=104"
+    },
+    {
+     "title": "젠슨황 “모른다, 기억 안 난다” 260번…앨리스황 성관계는 “3년간 4번...",
+     "press": "donga.com",
      "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410471?sid=100"
-    },
-    {
-     "title": "'원광보건대 누락 논란' 한준호, 중수청에 고발 당해",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-05T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558685?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/020/0003767626?sid=104"
     }
    ]
   },
@@ -82,10 +114,16 @@
    "articles90": 16,
    "recent20": 1,
    "press": 15,
-   "firstArticleAt": "2026-12-05T01:20:00.000Z",
+   "firstArticleAt": "2026-12-05T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미군 F-16 전투기 호르무즈서 추락…이란군 격추 가능성 무게",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-05T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369733?sid=104"
+    },
     {
      "title": "미·이란 협상 교착…밴스, 카타르·UAE 고위 당국자 만나 소통 조율",
      "press": "news1.kr",
@@ -97,12 +135,6 @@
      "press": "getnews.co.kr",
      "publishedAt": "2026-12-05T02:18:00.000Z",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889657"
-    },
-    {
-     "title": "미 F-16 전투기 호르무즈 해협 인근 추락…이란군에 격추됐을 가능성",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524097?sid=104"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-05T01:26:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-05T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T01:26:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T01:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘활동 중단’ 언차일드 히키, 6개월 만에 돌아온다 “건강 회복”",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T02:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330218"
+    },
     {
      "title": "'언차일드' 히키, 활동 재개…\"컨디션 회복, 연습 복귀\"",
      "press": "dispatch.co.kr",
@@ -161,44 +199,6 @@
      "press": "celuvmedia.com",
      "publishedAt": "2026-12-05T02:14:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1796436765532120007"
-    },
-    {
-     "title": "언차일드 히키, 6개월 만에 복귀 시동…“컨디션 회복” [공식]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T02:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773715"
-    }
-   ]
-  },
-  {
-   "keyword": "마운자로",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마운자로 없이 10㎏ 뺀 황혜영, 성형 오해에 분노 “코 수술 했다고 지...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T02:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194617"
-    },
-    {
-     "title": "마운자로 제작사, '스시자로' 열풍에 \"현지 당뇨환자 공급 부담\" 우려",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-05T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981298?sid=104"
-    },
-    {
-     "title": "韓日 마운자로 가격 5배 차이…일라이 릴리 “日 당뇨 환자 공급 차질 ...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-05T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493522?sid=105"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T01:21:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T01:27:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-05T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -265,44 +265,12 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002442467?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "김민재 뮌헨 풀타임 승리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T01:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'역시 괴물' 김민재, 상대 '슈팅 18개' 무실점으로 막았다 '철벽수비+평...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T02:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003492106"
-    },
-    {
-     "title": "올리세 선제골, 기뻐하는 뮌헨 선수들",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T01:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014365185"
-    },
-    {
-     "title": "김민재 풀타임 활약 뮌헨, 12경기 연속 무패",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T01:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014365183"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2043,
-  "matched": 1002,
+  "flagged": 2041,
+  "matched": 1000,
   "avgLeadMin": 680,
   "recent": [
    {
