@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-04T23:58:41.686Z",
+ "builtAt": "2026-12-05T00:08:45.314Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,146 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "추락 조종사 구조",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-04T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 F-16, 호르무즈 인근서 추락…\"무인수상정이 조종사 구조\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408254?sid=104"
+    },
+    {
+     "title": "호르무즈 해협 인근 미군 F-16 전투기 추락…조종사 구조",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-04T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166828?sid=104"
+    },
+    {
+     "title": "미 F-16, 호르무즈 인근서 추락…조종사는 무인보트가 구조",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420627?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "미 F-16 추락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-04T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 F-16, 호르무즈 인근서 추락…\"무인수상정이 조종사 구조\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-04T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408254?sid=104"
+    },
+    {
+     "title": "호르무즈 해협 인근 미군 F-16 전투기 추락…조종사 구조",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-04T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166828?sid=104"
+    },
+    {
+     "title": "미 F-16, 호르무즈 인근서 추락…조종사는 무인보트가 구조",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-04T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420627?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전도연, 여우주연상 후보",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-04T22:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전도연, 또 韓 배우 최초 됐다..'크리틱스 초이스' 여우주연상 후보[공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T00:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649592"
+    },
+    {
+     "title": "전도연, 크리틱스 초이스 여우주연상 후보…해외 수상 레이스 이어갈까",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-04T23:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/032/0003487138"
+    },
+    {
+     "title": "전도연, 한국 배우 최초 크리틱스 초이스 여우주연상 도전…'가능한 사...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-04T23:55:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090190"
+    }
+   ]
+  },
+  {
+   "keyword": "우승",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T22:55:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 손흥민 대형 호재! LA FC '공식 발표'...'MLS 우승 경험' 낭시 ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-05T00:01:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004130752"
+    },
+    {
+     "title": "'손흥민 스승 바뀌었다' … LA, 'MLS컵 우승 경험' 낭시 감독 선임",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-04T23:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550008.html"
+    },
+    {
+     "title": "손흥민 뛰는 LAFC, MLS컵 플레이오프 ‘탈락’ 충격파…우승 ‘경험’ 있...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-04T23:47:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/468/0001285609"
+    }
+   ]
+  },
   {
    "keyword": "삼성전자 모덱서스 인수",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-04T22:36:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-04T22:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,106 +164,10 @@
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114433"
     },
     {
-     "title": "“삼성, 이르면 다음주 美 DC 냉각업체 20조원 인수”",
+     "title": "“삼성, 이르면 다음주 美 DC 냉각업체 인수”",
      "press": "sedaily.com",
      "publishedAt": "2026-12-04T23:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004689684?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연, 여우주연상 후보",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-04T22:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 한국 배우 최초 크리틱스 초이스 여우주연상 도전…'가능한 사...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-04T23:55:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090190"
-    },
-    {
-     "title": "전도연, 韓최초 크리틱스초이스 여우주연상 후보",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-04T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002837825"
-    },
-    {
-     "title": "‘가능한 사랑’·‘참교육’, 크리틱스 초이스 후보…전도연 여우주연...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-04T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003162964?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "우승",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-04T22:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'손흥민 스승 바뀌었다' … LA, 'MLS컵 우승 경험' 낭시 감독 선임",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-04T23:54:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550008.html"
-    },
-    {
-     "title": "손흥민 뛰는 LAFC, MLS컵 플레이오프 ‘탈락’ 충격파…우승 ‘경험’ 있...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-04T23:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/468/0001285609"
-    },
-    {
-     "title": "손흥민의 LAFC, 'MLS컵 우승 경험' 낭시 감독 선임",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-04T23:44:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009328362"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아·오픈AI 악재로 나스닥 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-04T22:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴욕증시] 겹악재 '혼돈의 AI', '속슬' 20%↓···엔비디아 8%↓·앤트로...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-04T23:53:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645026"
-    },
-    {
-     "title": "뉴욕증시, AI 악재에 일제히 하락…엔비디아 7.81% 급락",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-04T23:38:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1796427377694522276"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-04T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933199?sid=104"
     }
    ]
   },
@@ -144,12 +177,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-04T22:33:00.000Z",
+   "firstArticleAt": "2026-12-04T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 CIA·FBI 해킹, 中 연계 해커 소행 정황...\"AI 활용해 침투\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-05T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275097?sid=104"
+    },
     {
      "title": "중국 연계 AI 해커, 美 CIA·FBI 전산망 잇단 침투",
      "press": "4th.kr",
@@ -161,12 +200,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-04T23:34:00.000Z",
      "link": "https://www.ajunews.com/view/20261205081826606"
-    },
-    {
-     "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-04T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016481942?sid=104"
     }
    ]
   }
@@ -174,9 +207,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 2022,
-  "matched": 992,
-  "avgLeadMin": 692,
+  "matched": 995,
+  "avgLeadMin": 698,
   "recent": [
+   {
+    "keyword": "신발",
+    "hitKeyword": "이강인 소신 발언",
+    "hitAt": "2026-12-05T09:00:00+09:00",
+    "leadMin": 8663
+   },
+   {
+    "keyword": "전국 강한 비 예보",
+    "hitKeyword": "전국 주말 강한 비",
+    "hitAt": "2026-12-05T09:00:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-05T09:00:00+09:00",
+    "leadMin": 31
+   },
+   {
+    "keyword": "엔비디아·오픈AI 악재로 나스닥 하락",
+    "hitKeyword": "오픈AI 매출 성장 둔화",
+    "hitAt": "2026-12-05T09:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "김민재 결장 뮌헨 8강행",
     "hitKeyword": "김민재 풀타임 승리",
@@ -212,30 +269,6 @@
     "hitKeyword": "굿파트너2 전개",
     "hitAt": "2026-12-05T08:00:00+09:00",
     "leadMin": 22
-   },
-   {
-    "keyword": "나스닥 지수",
-    "hitKeyword": "나스닥 AI 악재",
-    "hitAt": "2026-12-05T07:30:00+09:00",
-    "leadMin": 3297
-   },
-   {
-    "keyword": "뉴욕증시 혼조",
-    "hitKeyword": "뉴욕증시 하락",
-    "hitAt": "2026-12-05T07:30:00+09:00",
-    "leadMin": 1415
-   },
-   {
-    "keyword": "100 일 의 거짓말",
-    "hitKeyword": "박진영 100일 거짓말",
-    "hitAt": "2026-12-05T07:30:00+09:00",
-    "leadMin": 1254
-   },
-   {
-    "keyword": "세종 중학교 흉기 난동",
-    "hitKeyword": "세종 흉기 살인 피의자",
-    "hitAt": "2026-12-05T07:30:00+09:00",
-    "leadMin": 867
    }
   ]
  }
