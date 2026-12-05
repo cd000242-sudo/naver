@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T02:29:40.369Z",
+ "builtAt": "2026-12-05T02:39:43.578Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,146 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "젠슨 황 청문회",
+   "keyword": "한준호 고발",
    "sources": [
     "daum"
    ],
-   "articles90": 39,
+   "articles90": 33,
    "recent20": 3,
-   "press": 34,
-   "firstArticleAt": "2026-12-05T01:04:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-05T01:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] '원광보건대 학력 누락' 한준호, 중수청에 고발",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410471?sid=100"
+    },
+    {
+     "title": "'원광보건대 누락 논란' 한준호, 중수청에 고발 당해",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-05T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558685?sid=102"
+    },
+    {
+     "title": "국힘 \"'인생 날조' 한준호는 수사 대상\"‥중수청에 고발",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540184?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 청문회 답변",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 5,
+   "press": 27,
+   "firstArticleAt": "2026-12-05T01:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 젠슨 황 공개 옹호…\"엔비디아 CEO 자리 지켜야\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T02:33:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090218"
+    },
+    {
+     "title": "젠슨 황, '미국 핵 기밀 접근' 인가 수년간 유지…최근 박탈",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981304?sid=104"
+    },
     {
      "title": "젠슨 황, 청문회서 “모른다·기억 안난다” 답변만 260회",
      "press": "donga.com",
      "publishedAt": "2026-12-05T02:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767626?sid=104"
-    },
-    {
-     "title": "美하원 청문회서 “모른다” “기억 안 나”만 260번 반복한 젠슨 황",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-05T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889415?sid=104"
-    },
-    {
-     "title": "기억력 떨어졌나?…젠슨황, “모른다·기억 안난다” 답변 260회",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-05T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837842?sid=101"
     }
    ]
   },
   {
-   "keyword": "코로나19 페리조브 변이 확산",
+   "keyword": "이란",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
+   "articles90": 17,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T01:02:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-05T01:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미·이란 협상 교착…밴스, 카타르·UAE 고위 당국자 만나 소통 조율",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009328435?sid=104"
+    },
+    {
+     "title": "美 전투기, 호르무즈 해협 부근서 추락... 美·이란 '조용한 전투'",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-05T02:18:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889657"
+    },
+    {
+     "title": "미 F-16 전투기 호르무즈 해협 인근 추락…이란군에 격추됐을 가능성",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524097?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "음주운전 646건 적발",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-05T01:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연말 술자리에 음주 특별단속…경찰 646건 적발",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-05T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217253?sid=102"
+    },
+    {
+     "title": "경찰, 연말 음주운전 특별 단속‥금요일 밤 600명 넘게 적발",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540187?sid=102"
+    },
+    {
+     "title": "금요일밤 음주운전 646건 적발…다음 달까지 연말연시 단속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-05T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307473?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "북미서 코로나 변이 확산",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,74 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001209598?sid=104"
     },
     {
-     "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
-     "press": "hani.co.kr",
+     "title": "코로나19 새 변이 '페리조브' 확산…미국 검체 20% 차지, 백신 효과는?",
+     "press": "cbci.co.kr",
      "publishedAt": "2026-12-05T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835505?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "F-16 추락 조종사 구조",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T01:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 F-16 전투기 호르무즈 해협 인근 추락…이란군에 격추됐을 가능성",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-05T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524097?sid=104"
-    },
-    {
-     "title": "호르무즈서 추락한 美 F-16, 이란에 격추됐나…트럼프 \"조종사 상태 양...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-05T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558682?sid=104"
-    },
-    {
-     "title": "美 F-16, 호르무즈 인근서 추락…\"이란에 격추 가능성\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-05T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655461?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연 여우주연상 후보",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T01:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 亞 최초 뉴욕비평가협회 여우주연상…‘가능한 사랑’ 2관왕",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-05T02:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308571"
-    },
-    {
-     "title": "전도연, 韓최초 여우주연상 도전‥'가능한사랑', 크리틱스 3개부문 후보",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540179?sid=101"
-    },
-    {
-     "title": "韓 배우 최초…전도연, 美 크리틱스초이스 여우주연상 후보 올랐다",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-05T01:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055344"
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633699"
     }
    ]
   },
@@ -143,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T01:07:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-05T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,17 +204,24 @@
    ]
   },
   {
-   "keyword": "김민재 풀타임 뮌헨 12경기 무패",
+   "keyword": "김민재 뮌헨 풀타임 승리",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T01:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T01:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'역시 괴물' 김민재, 상대 '슈팅 18개' 무실점으로 막았다 '철벽수비+평...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-05T02:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/108/0003492106"
+    },
     {
      "title": "올리세 선제골, 기뻐하는 뮌헨 선수들",
      "press": "newsis.com",
@@ -193,44 +233,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T01:29:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/003/0014365183"
-    },
-    {
-     "title": "'김민재 풀타임' 바이에른 뮌헨, 파더보른에 진땀승...선두 복귀",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T01:18:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006420648"
     }
    ]
   },
   {
-   "keyword": "서현진 유연석 종영 충격",
+   "keyword": "100 일 의 거짓말",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T01:04:00.000Z",
-   "exclusive": false,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T01:22:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서현진-임성재 중 유연석 살인범은? ‘라이어’ 최종회 앞두고 시청률↑",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-05T01:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330209"
+     "title": "‘꿀알바’→‘100일의 거짓말’까지…기자들이 선정한 하반기 최고의 ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-05T01:50:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796435237532119006"
     },
     {
-     "title": "피빛 엔딩 예고로 시청률 수식 상승한 ‘라이어’ 유연석 살인범, 서현...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T01:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194606"
+     "title": "'100일의 거짓말' 기획의도에 나온 윤봉길 충의사 직접 가보니",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-05T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538442?sid=103"
     },
     {
-     "title": "'라이어' 오늘 종영, 유연석·서현진 진실 공방",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T01:08:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294209"
+     "title": "[단독] '외신기자 유필립' 실존 모델 손녀가 '100일의 거짓말'에 한 말",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-05T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538437?sid=102"
     }
    ]
   },
@@ -247,16 +281,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-05T01:32:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
-    },
-    {
      "title": "[AGF 26] 엘리멘타 '실버 팰리스', 서브컬처 게임 신성 킨텍스서 빛났다",
      "press": "techm.kr",
      "publishedAt": "2026-12-05T01:32:00.000Z",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158097"
+    },
+    {
+     "title": "[AGF 26] 킨텍스를 클럽으로 뒤바꾼 '카오스 제로 나이트메어', 1주년 축...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-05T01:32:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158099"
     },
     {
      "title": "[가보니] 'AGF 2026' 개막…킨텍스로 향하는 게임·애니 팬들",
@@ -269,69 +303,69 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2033,
-  "matched": 992,
-  "avgLeadMin": 678,
+  "flagged": 2040,
+  "matched": 1002,
+  "avgLeadMin": 680,
   "recent": [
    {
-    "keyword": "코드쿤스트 앨범 공개",
-    "hitKeyword": "코드쿤스트 정국 협업",
-    "hitAt": "2026-12-05T11:00:00+09:00",
-    "leadMin": 564
+    "keyword": "호르무즈 유조선 피격 유가",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 4579
    },
    {
-    "keyword": "일본",
-    "hitKeyword": "일본 U17 8강 진출",
-    "hitAt": "2026-12-05T11:00:00+09:00",
-    "leadMin": 101
+    "keyword": "국제유가 호르무즈 상승",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 3145
    },
    {
-    "keyword": "100 일 의 거짓말",
-    "hitKeyword": "박진영 100일 거짓말",
-    "hitAt": "2026-12-05T11:00:00+09:00",
-    "leadMin": 21
+    "keyword": "미군",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 1494
    },
    {
-    "keyword": "롯데 이이무라 재계약",
-    "hitKeyword": "롯데 이이무라 재계약",
-    "hitAt": "2026-12-05T11:00:00+09:00",
-    "leadMin": 11
+    "keyword": "이서진 화사 실물",
+    "hitKeyword": "이서진 화사 칭찬",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 171
    },
    {
-    "keyword": "이이무라 쇼타 재계약",
-    "hitKeyword": "롯데 이이무라 재계약",
-    "hitAt": "2026-12-05T11:00:00+09:00",
+    "keyword": "호르무즈 추락 조종사 구조",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 61
+   },
+   {
+    "keyword": "미 F-16 추락",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "전도연, 최초 여우주연상 후보",
+    "hitKeyword": "전도연 한국 배우 최초",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "호르무즈 F-16 추락 구조",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "F-16 추락 조종사 구조",
+    "hitKeyword": "미군 F-16 호르무즈 추락",
+    "hitAt": "2026-12-05T11:30:00+09:00",
     "leadMin": 0
    },
    {
-    "keyword": "전도연, 여우주연상 후보",
-    "hitKeyword": "전도연 여우주연상 후보",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 101
-   },
-   {
     "keyword": "전도연 여우주연상 후보",
-    "hitKeyword": "전도연 여우주연상 후보",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 51
-   },
-   {
-    "keyword": "크리틱스초이스 여우주연상 후보",
-    "hitKeyword": "전도연 여우주연상 후보",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 31
-   },
-   {
-    "keyword": "뮌헨 파더보른 제압",
-    "hitKeyword": "뮌헨 파더보른 승리",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 31
-   },
-   {
-    "keyword": "김민재 뮌헨 1-0 승리",
-    "hitKeyword": "뮌헨 파더보른 승리",
-    "hitAt": "2026-12-05T10:30:00+09:00",
-    "leadMin": 21
+    "hitKeyword": "전도연 한국 배우 최초",
+    "hitAt": "2026-12-05T11:30:00+09:00",
+    "leadMin": 0
    }
   ]
  }
