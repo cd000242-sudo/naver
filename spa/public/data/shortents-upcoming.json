@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T03:19:57.546Z",
+ "builtAt": "2026-12-05T03:30:01.170Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "극좌극우 사익연합 문제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-05T02:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"극좌·극우 선동 사익 연합 경계··· 민주 공화정 지켜내야...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-05T03:26:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563278"
+    },
+    {
+     "title": "이재명 대통령 “극좌·극우 선동 만나 사익 연합 시도…민주공화정 지...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-05T03:26:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261205121802bdd2"
+    },
+    {
+     "title": "[공존칼럼] ‘사익 연합’ 경계한 대통령의 경고, 민주공화정을 지키는...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-05T03:26:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L26120512194953ea"
+    }
+   ]
+  },
   {
    "keyword": "거제 캠핑장 SUV 사고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
+   "articles90": 17,
+   "recent20": 1,
    "press": 17,
-   "firstArticleAt": "2026-12-05T01:57:00.000Z",
+   "firstArticleAt": "2026-12-05T02:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,35 +75,34 @@
    ]
   },
   {
-   "keyword": "누락 한준호 중수청에",
+   "keyword": "호르무즈서 F-16 추락",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-05T01:51:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-05T02:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘학력 누락 논란’ 한준호, 중수청에 고발당해",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
+     "title": "\"미군 F-16, 이란에 격추 가능성\"…트럼프 \"알 수 없다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524101?sid=104"
     },
     {
-     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-05T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933280?sid=102"
+     "title": "호르무즈서 F-16 추락…미언론 \"이란 격추 가능성\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T03:24:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888222"
     },
     {
-     "title": "'학력 누락 논란' 한준호 행안부 장관 후보자 중수청 고발",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-05T02:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/05/2026120550028.html"
+     "title": "美 F-16, 호르무즈서 추락…트럼프 \"아마 맞았을 것\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-05T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143695?sid=104"
     }
    ]
   },
@@ -80,10 +111,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T01:52:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-05T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,61 +145,94 @@
     "google"
    ],
    "articles90": 13,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T01:50:00.000Z",
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T02:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"미군 F-16, 이란에 격추 가능성\"…트럼프 \"알 수 없다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524101?sid=104"
+    },
+    {
+     "title": "호르무즈서 F-16 추락…미언론 \"이란 격추 가능성\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-05T03:24:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888222"
+    },
     {
      "title": "트럼프 \"이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격\"",
      "press": "newsis.com",
      "publishedAt": "2026-12-05T03:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014365249?sid=104"
-    },
-    {
-     "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540195?sid=104"
-    },
-    {
-     "title": "미군 F-16 전투기 호르무즈서 추락…이란군 격추 가능성 무게",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-05T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369733?sid=104"
     }
    ]
   },
   {
-   "keyword": "F-16 호르무즈 인근 추락",
+   "keyword": "누락 한준호 중수청에",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
+   "articles90": 11,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-05T01:55:00.000Z",
+   "firstArticleAt": "2026-12-05T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 F-16, 호르무즈서 추락…트럼프 \"아마 맞았을 것\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-05T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143695?sid=104"
+     "title": "[속보] ‘학력 누락 논란’ 한준호 행안부 장관 후보자 고발…중수청에...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-05T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235596?sid=100"
     },
     {
-     "title": "트럼프 “F-16 추락 원인 아직 파악 안 돼”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307481?sid=104"
+     "title": "‘학력 누락 논란’ 한준호, 중수청에 고발당해",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T03:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767628?sid=100"
     },
     {
-     "title": "\"F-16, 이란에 격추 가능성\"‥\"격추 여부 몰라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540195?sid=104"
+     "title": "'원광보건대 누락' 의혹에…한준호, 중수청 고발당해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933280?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T02:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[부울경 오늘날씨] 6일까지 강한 비…돌풍·천둥·번개",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-05T03:16:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96656"
+    },
+    {
+     "title": "[날씨] 주말 내내 전국 '겨울 호우'...최대 120mm 이상 강한 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442482?sid=103"
+    },
+    {
+     "title": "[내일날씨] 전국 흐리고 많은 비…돌풍·천둥·번개 주의",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-05T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547785?sid=103"
     }
    ]
   },
@@ -177,10 +241,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T01:51:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -209,10 +273,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T01:58:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-05T02:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -237,74 +301,73 @@
    ]
   },
   {
-   "keyword": "전도연 韓 최초 여우주연상 후보",
+   "keyword": "스트레이 키즈 17일 앨범 발매",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-05T01:50:00.000Z",
+   "firstArticleAt": "2026-12-05T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-05T02:36:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889661"
+     "title": "스트레이 키즈, 17일 디지털 앨범 ‘스키즈-리플레이Y 2026 파트 2’ 발매",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T02:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545346"
     },
     {
-     "title": "'가능한 사랑' 美 크리틱스 초이스 후보…전도연 韓 최초 여우주연상 도...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T02:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009328434"
+     "title": "스트레이 키즈, 연말엔 신보·새해엔 콘서트… 팬들과 함께 연말연시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-05T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420669"
     },
     {
-     "title": "전도연, 韓최초 여우주연상 도전‥'가능한사랑', 크리틱스 3개부문 후보",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540179?sid=101"
+     "title": "스트레이 키즈, ‘스키즈 리플레이 파트2’ 17일 발매…팬들과 함께할 ...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T02:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762838"
     }
    ]
   },
   {
-   "keyword": "기프트 첫 방송",
+   "keyword": "보이스 피싱",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-05T02:00:00.000Z",
+   "firstArticleAt": "2026-12-05T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김우빈, 꼴찌 야구부 감독으로 등판… ‘기프트’ 오늘 첫방",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T02:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420673"
+     "title": "AI 보이스피싱 탐지 기준 생긴다",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-05T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448404?sid=105"
     },
     {
-     "title": "박진영 가니 김우빈 왔다…‘기프트’ 오늘(5일) 첫방 앞두고 살벌한 대...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-05T02:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815301"
+     "title": "하루 16만원 받고 보이스피싱 수거책 중국 유학생 구속 송치",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-05T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142389?sid=102"
     },
     {
-     "title": "'기프트' 김우빈, 꼴찌 야구부 감독으로 변신…특별한 능력으로 그려낼...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T02:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850087"
+     "title": "중국인 유학생이 일당 16만원 받고 보이스피싱 수거책… 경찰, 구속 송치",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-05T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013636?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2044,
+  "flagged": 2048,
   "matched": 1001,
   "avgLeadMin": 672,
   "recent": [
