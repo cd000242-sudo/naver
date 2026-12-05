@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:01:35.567Z",
+ "builtAt": "2026-12-05T08:11:39.927Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "폭설 100만 관객 돌파",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T06:39:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-05T06:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손익분기점 못 넘었지만..'폭설', 극장가 침체에도 100만 돌파 [공식]",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649812"
+    },
+    {
+     "title": "제대로 통했다…극장가 1위 차지하더니 마침내 100만 관객 돌파한 '한국...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T08:06:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180634"
+    },
+    {
+     "title": "영화 폭설, 개봉 18일 만에 100만 관객",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T08:03:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090260"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 인종 비하 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김윤석·구교환 '폭설', 개봉 18일째 100만 관객 돌파",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-05T07:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003162994"
+     "title": "[뉴스1번지] 한준호 학력 누락·이력 논란…중수청에 피고발도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-05T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933353?sid=100"
     },
     {
-     "title": "김윤석·구교환 주연 ‘폭설’, 누적 관객 100만 명 돌파",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-05T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307509?sid=103"
+     "title": "한준호, 15년 전 ‘싱가포르인 비하’ 발언…홍콩 언론도 다뤄",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-05T08:04:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261205022239231"
     },
     {
-     "title": "김윤석·구교환 '폭설', 개봉 18일만 100만명 돌파",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-05T07:38:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787395"
+     "title": "홍콩언론, 한준호 '인종혐오' 발언 보도. 파문 국제화",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-05T08:02:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240161"
     }
    ]
   },
@@ -76,44 +108,12 @@
    ]
   },
   {
-   "keyword": "한준호 인종 비하 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T06:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“더러운 인종” 한준호 발언, 외신도 보도…외교문제 번지나",
-     "press": "donga.com",
-     "publishedAt": "2026-12-05T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767641?sid=100"
-    },
-    {
-     "title": "한준호 '인종 비하' 발언 논란 외신까지 확산… 홍콩 SCMP도 보도",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T07:38:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454964"
-    },
-    {
-     "title": "홍콩매체, 한준호 '싱가포르인 더럽다' 발언 보도... 논란 확산",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-05T07:36:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732388"
-    }
-   ]
-  },
-  {
    "keyword": "정관장 소노 완파",
    "sources": [
     "daum"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-05T07:10:00.000Z",
    "exclusive": false,
@@ -144,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-05T06:40:00.000Z",
+   "firstArticleAt": "2026-12-05T06:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,6 +168,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T07:29:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/003/0014365406"
+    }
+   ]
+  },
+  {
+   "keyword": "FIFA AFC 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-05T06:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "FIFA 실사단 \"내년 2분기 내에 협회장 선거…모든 결정의 주최는 축구협...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T07:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110235958523"
+    },
+    {
+     "title": "FIFA·AFC가 제시한 한국 축구 정상화의 길, \"내년 1분기 정관 개정→2분...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-05T07:23:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005649800"
+    },
+    {
+     "title": "FIFA-AFC \"내년 2분기 이내 회장선거‥중심은 축구협회\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T06:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/214/0001540212"
     }
    ]
   },
@@ -202,14 +234,70 @@
      "link": "https://n.news.naver.com/mnews/article/016/0002732978?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "백수련 100억 빚",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-05T07:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘90세 배우’ 백수련 “100억 빚 갚아야 하는데…땅 안 팔려”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T08:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773757"
+    },
+    {
+     "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T07:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365408"
+    },
+    {
+     "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773748?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2032,
-  "matched": 1006,
+  "flagged": 2029,
+  "matched": 1009,
   "avgLeadMin": 663,
   "recent": [
+   {
+    "keyword": "베스티 연애의 조건",
+    "hitKeyword": "베스티 13년 만에 역주행",
+    "hitAt": "2026-12-05T17:00:00+09:00",
+    "leadMin": 1764
+   },
+   {
+    "keyword": "FIFA 실사단 축구협회장 선거 방식 결정",
+    "hitKeyword": "축구협회장 선거 추진",
+    "hitAt": "2026-12-05T17:00:00+09:00",
+    "leadMin": 119
+   },
+   {
+    "keyword": "FIFA 실사단 축구협회장 선거",
+    "hitKeyword": "축구협회장 선거 추진",
+    "hitAt": "2026-12-05T17:00:00+09:00",
+    "leadMin": 89
+   },
+   {
+    "keyword": "FIFA 실사단 내년 축구협회장 선거",
+    "hitKeyword": "축구협회장 선거 추진",
+    "hitAt": "2026-12-05T17:00:00+09:00",
+    "leadMin": 49
+   },
    {
     "keyword": "이선영 가슴 붕대 고백",
     "hitKeyword": "이선영 임신 중 뉴스 진행",
@@ -245,30 +333,6 @@
     "hitKeyword": "트럼프 관세 경고",
     "hitAt": "2026-12-05T15:30:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "번트 볼링 타자게임 황재균, 이대호, 박용택",
-    "hitKeyword": "박용택 선수 섭외 해명",
-    "hitAt": "2026-12-05T15:00:00+09:00",
-    "leadMin": 1146
-   },
-   {
-    "keyword": "황재균 이대호 박용택 번트 게임",
-    "hitKeyword": "박용택 선수 섭외 해명",
-    "hitAt": "2026-12-05T15:00:00+09:00",
-    "leadMin": 1136
-   },
-   {
-    "keyword": "오픈ai",
-    "hitKeyword": "오픈AI 코스피 급락",
-    "hitAt": "2026-12-05T15:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "김우빈의 야구 기프트",
-    "hitKeyword": "기프트 첫 방송",
-    "hitAt": "2026-12-05T14:30:00+09:00",
-    "leadMin": 4243
    }
   ]
  }
