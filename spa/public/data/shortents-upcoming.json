@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T08:31:47.456Z",
+ "builtAt": "2026-12-05T08:41:50.751Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "우리카드 2연승",
    "sources": [
     "daum"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 1,
-   "press": 11,
+   "press": 12,
    "firstArticleAt": "2026-12-05T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'비예나 39점' 우리카드, OK저축은행 꺾고 2연승…4위 도약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-05T08:36:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/421/0009328608"
+    },
     {
      "title": "우리카드 1,2세트 따내고도 3,4세트 내준 끝에 '진땀승'",
      "press": "stnsports.co.kr",
@@ -33,12 +39,38 @@
      "press": "dailysportshankook.co.kr",
      "publishedAt": "2026-12-05T08:10:00.000Z",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436338"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕 지하철 폭행 사망",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T07:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 뉴욕 지하철서 10대들에 집단 폭행당한 40대 중국계 남성 숨져",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454974"
     },
     {
-     "title": "비예나 39점 폭발…우리카드, OK저축은행에 풀세트 승리로 2연승·4위 도...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-05T08:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294402"
+     "title": "뉴욕 지하철서 10대들에게 집단폭행당한 중국계 남성 사망…17세 살인 혐...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T08:32:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090271"
+    },
+    {
+     "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
+     "press": "donga.com",
+     "publishedAt": "2026-12-05T08:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767642?sid=104"
     }
    ]
   },
@@ -48,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T07:10:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T07:20:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -76,108 +108,77 @@
    ]
   },
   {
-   "keyword": "aaa 2026",
+   "keyword": "중국 터널 화재",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 10,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:08:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T07:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "슈퍼주니어 D&E로 'AAA 2026' 참석합니다[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492241"
+     "title": "중국 고속도로서 화물차 화재…26명 사망·10명 부상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981336?sid=104"
+    },
+    {
+     "title": "중국 터널서 트럭 화재로 26명 사망…뒤따르던 버스 탑승자들 연기 흡입",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T08:14:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090262"
+    },
+    {
+     "title": "중국 고속도로 터널서 트럭 화재‥26명 사망",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540214?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "aaa 2026",
+   "sources": [
+    "google"
+   ],
+   "articles90": 47,
+   "recent20": 8,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T07:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'AAA 2026' 트와이스 쯔위·제로베이스원 성한빈, 비주얼 끝판왕 MC 조합...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-05T08:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496118"
+    },
+    {
+     "title": "이다희·혜리·다현·김유정·배종옥·다영·키키, ‘AAA 2026’ 아름다운...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-05T08:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194719"
     },
     {
      "title": "'AAA 2026' 천만 배우 박지훈, 피곤한 기색 역력한 레드카펫 등장... \"스...",
      "press": "mhnse.com",
      "publishedAt": "2026-12-05T08:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000496117"
-    },
-    {
-     "title": "배종옥, 퀸의 'AAA 2026'[★포토]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T08:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492239"
-    }
-   ]
-  },
-  {
-   "keyword": "황재균의 솔로 홈런",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한일 야구 레전드 매치 6-6 무승부…김태균·황재균 홈런포",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-05T08:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657240"
-    },
-    {
-     "title": "김태균·황재균 홈런포...한일 드림 플레이어즈 게임 무승부",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T08:27:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/052/0002442563"
-    },
-    {
-     "title": "김태균·황재균 빛바랜 홈런포…한일 레전드 맞대결 6-6 무승부",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T07:51:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328598"
-    }
-   ]
-  },
-  {
-   "keyword": "증평 가스 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T07:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충북 증평군 다가구주택에서 가스 폭발 화재‥2명 부상",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540215?sid=102"
-    },
-    {
-     "title": "충북 증평 다가구주택서 폭발 사고…50대 주민 전신 화상·가스업체 직...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-05T07:32:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850106"
-    },
-    {
-     "title": "증평 다가구주택서 가스 폭발 추정 화재…1명 전신화상",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328583?sid=102"
     }
    ]
   },
   {
    "keyword": "태권도",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-05T07:54:00.000Z",
    "exclusive": false,
@@ -206,7 +207,7 @@
   {
    "keyword": "한준호 엄호 논란",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -222,7 +223,7 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000933359?sid=100"
     },
     {
-     "title": "민주당, 한준호 엄호… \"인사청문회서 밝혀질 것\"",
+     "title": "민주당, 한준호 후보자 논란 엄호…\"인사청문회서 밝혀질 것\"",
      "press": "segye.com",
      "publishedAt": "2026-12-05T08:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004180703?sid=100"
@@ -236,49 +237,23 @@
    ]
   },
   {
-   "keyword": "코르티스 글로벌 아티스트",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T07:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코르티스, 테일러 스위프트도 제쳤다… 틱톡 연말 결산 세계 1위",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T07:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420707"
-    },
-    {
-     "title": "코르티스, 틱톡 연말 결산 ‘톱 글로벌 아티스트’ 1위",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T07:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773751"
-    },
-    {
-     "title": "방탄소년단 이끌고, 코르티스·아일릿 받쳤다…하이브 글로벌 성과 눈길",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T07:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762865"
-    }
-   ]
-  },
-  {
    "keyword": "백수련 100억 빚",
    "sources": [
     "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T07:04:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T07:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'100억대 빚' 백수련, 90세에도 김미숙·나문희에게 돈 못 갚았다…\"갚아...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-05T08:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787644"
+    },
     {
      "title": "‘90세 배우’ 백수련 “100억 빚 갚아야 하는데…땅 안 팔려”",
      "press": "mk.co.kr",
@@ -290,22 +265,46 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-05T07:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014365408"
-    },
-    {
-     "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T07:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773748?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 1008,
-  "avgLeadMin": 661,
+  "flagged": 2028,
+  "matched": 1012,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "빌보드",
+    "hitKeyword": "베스티 빌보드 인터뷰",
+    "hitAt": "2026-12-05T17:30:00+09:00",
+    "leadMin": 5966
+   },
+   {
+    "keyword": "K팝 아티스트, 美 빌보드 톱 1위",
+    "hitKeyword": "베스티 빌보드 인터뷰",
+    "hitAt": "2026-12-05T17:30:00+09:00",
+    "leadMin": 5876
+   },
+   {
+    "keyword": "한국 일본 축구",
+    "hitKeyword": "한국 일본 무승부",
+    "hitAt": "2026-12-05T17:30:00+09:00",
+    "leadMin": 5332
+   },
+   {
+    "keyword": "빌보드 재팬 연간 1위 아리랑",
+    "hitKeyword": "베스티 빌보드 인터뷰",
+    "hitAt": "2026-12-05T17:30:00+09:00",
+    "leadMin": 1925
+   },
+   {
+    "keyword": "빌보드 재팬 연간 1위",
+    "hitKeyword": "베스티 빌보드 인터뷰",
+    "hitAt": "2026-12-05T17:30:00+09:00",
+    "leadMin": 1905
+   },
    {
     "keyword": "베스티 연애의 조건",
     "hitKeyword": "베스티 13년 만에 역주행",
@@ -335,36 +334,6 @@
     "hitKeyword": "이선영 임신 중 뉴스 진행",
     "hitAt": "2026-12-05T16:30:00+09:00",
     "leadMin": 1176
-   },
-   {
-    "keyword": "페덱도 롯데 이적",
-    "hitKeyword": "페덱 지바 롯데 이적",
-    "hitAt": "2026-12-05T16:30:00+09:00",
-    "leadMin": 129
-   },
-   {
-    "keyword": "2026년 12월 3일 운세",
-    "hitKeyword": "12월 초 이례적 폭우",
-    "hitAt": "2026-12-05T16:00:00+09:00",
-    "leadMin": 3435
-   },
-   {
-    "keyword": "2026년 12월 4일 운세",
-    "hitKeyword": "12월 초 이례적 폭우",
-    "hitAt": "2026-12-05T16:00:00+09:00",
-    "leadMin": 1996
-   },
-   {
-    "keyword": "트럼프 공장 안 지으면 300% 관세",
-    "hitKeyword": "트럼프 한국 관세 경고",
-    "hitAt": "2026-12-05T16:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "트럼프 300% 관세",
-    "hitKeyword": "트럼프 관세 경고",
-    "hitAt": "2026-12-05T15:30:00+09:00",
-    "leadMin": 19
    }
   ]
  }
