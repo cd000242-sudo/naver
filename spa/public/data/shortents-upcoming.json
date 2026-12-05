@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T21:26:20.862Z",
+ "builtAt": "2026-12-05T21:36:23.992Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,6 +13,7 @@
   {
    "keyword": "신세계 VIP 기프트 출시",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 13,
@@ -23,16 +24,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-05T21:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
-    },
-    {
      "title": "신세계백화점, VIP 서비스 결합 ‘기프트카드’ 선봬...11월 '선물' 관심...",
      "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-05T21:02:00.000Z",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612041754018559d0a8833aad_23"
+    },
+    {
+     "title": "\"VIP 서비스 맛본다\" … 신세계백화점, 기프트카드에 '특별한 경험' 담았...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-05T21:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450279.html"
     },
     {
      "title": "신세계百, 기프트카드에 VIP 서비스 담았다… 선물도 프리미엄 경쟁",
@@ -47,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T20:05:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T20:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,20 +68,38 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005451187?sid=104"
     },
     {
-     "title": "미군, '군기지 난사범' 총살형 집행‥81년 만에 처음",
-     "press": "imnews.imbc.com",
+     "title": "미군, '군기지 난사' 니달 하산 총살형…2차대전 이후 처음(종합2보)",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-05T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540246?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/001/0016482318?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2038,
-  "matched": 1025,
-  "avgLeadMin": 678,
+  "flagged": 2037,
+  "matched": 1027,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "중국 터널 화재",
+    "hitKeyword": "중국 터널 화재 참사",
+    "hitAt": "2026-12-06T06:30:00+09:00",
+    "leadMin": 768
+   },
+   {
+    "keyword": "어린이",
+    "hitKeyword": "거제 SUV 어린이 사망",
+    "hitAt": "2026-12-06T06:30:00+09:00",
+    "leadMin": 557
+   },
+   {
+    "keyword": "사업",
+    "hitKeyword": "AI 사업 4억 매출",
+    "hitAt": "2026-12-06T06:30:00+09:00",
+    "leadMin": 326
+   },
    {
     "keyword": "페리조브 북미 확산",
     "hitKeyword": "페리조브 변이 확산",
@@ -122,24 +141,6 @@
     "hitKeyword": "로또 1등 16명",
     "hitAt": "2026-12-06T06:00:00+09:00",
     "leadMin": 477
-   },
-   {
-    "keyword": "코로나19 페리조브 변이 확산",
-    "hitKeyword": "페리조브 변이 확산",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 477
-   },
-   {
-    "keyword": "뉴욕",
-    "hitKeyword": "SK하이닉스 뉴욕 공장 철회",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 346
-   },
-   {
-    "keyword": "이호재 별세",
-    "hitKeyword": "배우 이호재 별세",
-    "hitAt": "2026-12-06T06:00:00+09:00",
-    "leadMin": 326
    }
   ]
  }
