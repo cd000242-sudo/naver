@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T07:11:17.883Z",
+ "builtAt": "2026-12-05T07:21:22.049Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,78 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "한준호 비하 발언 논란",
+   "keyword": "폭설 100만 관객 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-05T06:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김윤석·구교환 '폭설', 개봉 18일만 100만 관객 돌파",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-05T07:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055356"
+    },
+    {
+     "title": "영화 '폭설', 개봉 18일째 100만 관객 돌파…17일 연속 박스오피스 1위",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-05T07:10:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612051603093706139bf6e4b2_1"
+    },
+    {
+     "title": "'폭설', 100만 관객 돌파…개봉 18일 만",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-05T06:58:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110234737673"
+    }
+   ]
+  },
+  {
+   "keyword": "증평 가스 폭발",
    "sources": [
     "signal.bz"
    ],
    "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T05:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "증평 주택서 가스 폭발…2명 부상",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-05T07:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062870?sid=102"
+    },
+    {
+     "title": "증평 다가구주택서 가스 폭발 화재...2명 부상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-05T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442550?sid=102"
+    },
+    {
+     "title": "증평 다가구주택서 가스 폭발…2명 부상",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-05T06:56:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517669"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 비하 발언 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T05:43:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-05T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,130 +107,66 @@
    ]
   },
   {
-   "keyword": "증평 가스 폭발",
+   "keyword": "코르티스 글로벌 1위",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T05:52:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T06:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "증평 다가구주택서 가스 폭발 화재...2명 부상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T07:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442550?sid=102"
+     "title": "방탄소년단 이끌고, 코르티스·아일릿 받쳤다…하이브 글로벌 성과 눈길",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-05T07:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000762865"
     },
     {
-     "title": "증평 다가구주택서 가스 폭발…2명 부상",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-05T06:56:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517669"
+     "title": "저스틴 비버도 제쳤다…'톱 글로벌 아티스트' 1위 찍은 한국 아이돌",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-05T07:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180632"
     },
     {
-     "title": "증평 다가구주택서 가스 폭발 화재…2명 다쳐",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-05T06:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217271?sid=102"
+     "title": "코르티스, 틱톡 연말 결산 ‘톱 글로벌 아티스트’ 1위…전 세계 숏폼 ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T06:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330240"
     }
    ]
   },
   {
-   "keyword": "FIFA 실사단 내년 축구협회장 선거",
+   "keyword": "기프트",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-05T05:48:00.000Z",
+   "firstArticleAt": "2026-12-05T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "FIFA-AFC \"내년 2분기 이내 회장선거‥중심은 축구협회\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-05T06:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/214/0001540212"
+     "title": "‘기프트’ 김우빈X서은수, 장례식장에서 만났다…살얼음판 분위기에 ‘...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-05T07:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815319"
     },
     {
-     "title": "FIFA·AFC 실사단 \"내년 2분기 내 축협회장 선거... 독립성·자율성 보장...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T06:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003492149"
+     "title": "'100일의 거짓말' 후속 '기프트' 오늘(5일) 첫방...장례식장서 마주한 김...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-05T06:53:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632696"
     },
     {
-     "title": "차기 축구협회장 선거 내년 2분기 전망…선거제도 TF 구성 제안까지 나...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-05T05:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261205000082"
-    }
-   ]
-  },
-  {
-   "keyword": "90세 백수련 100억 빚",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "100억 빚진 백수련, 심경 토로 “나문희·김영옥 돈도 못 갚아 죄송”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-05T07:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773748?sid=102"
-    },
-    {
-     "title": "백수련, 100억 빚 고백 \"동료들에 돈 못 갚아 슬퍼..사기 많이 당했다\" ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-05T06:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410736"
-    },
-    {
-     "title": "90세 백수련, 빚만 100억?…\"사기 당하니 순식간에 불어나\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-05T06:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762860"
-    }
-   ]
-  },
-  {
-   "keyword": "aaa 시상식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T06:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전석 매진 AAA 2026, 가오슝서 이틀간 배우·가수 협업 무대",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-05T06:56:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629724"
-    },
-    {
-     "title": "귀하다, 'AAA' 입성길..'프듀' 시절 소환 박지훈→90도 인사 김수현·얼...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-05T06:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492169"
-    },
-    {
-     "title": "'AAA 2026' 시상식, 화려한 배우·가수 라인업 개막…중계 디즈니플러스",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-05T06:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306215"
+     "title": "'기프트' 김우빈, 장례식장 당당 등장...서은수와 뜻밖의 만남",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-05T06:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021534"
     }
    ]
   },
@@ -175,24 +175,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T05:46:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-05T06:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "행복나눔 플리마켓 둘러보는 시민들",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365351?sid=102"
-    },
-    {
      "title": "'2026 행복나눔 플리마켓'",
      "press": "newsis.com",
      "publishedAt": "2026-12-05T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365360?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014365357?sid=102"
+    },
+    {
+     "title": "행복나눔 플리마켓 둘러보는 시민들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-05T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014365353?sid=102"
     },
     {
      "title": "2026 행복나눔 플리마켓",
@@ -205,9 +205,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2036,
-  "matched": 1010,
-  "avgLeadMin": 669,
+  "flagged": 2035,
+  "matched": 1008,
+  "avgLeadMin": 663,
   "recent": [
    {
     "keyword": "2026년 12월 3일 운세",
