@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T22:36:45.405Z",
+ "builtAt": "2026-12-05T22:46:48.927Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "미군 하산 총살형 집행",
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T21:07:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,13 +44,46 @@
    ]
   },
   {
-   "keyword": "한준호 공방",
+   "keyword": "굿파트너 2",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라 '독한 협상'→김혜윤 '재산분할 포기 조정안'...최고...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T22:40:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787459"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤, 아이 지키려 재산 포기...16.4% 시청률 경신",
+     "press": "nc.press",
+     "publishedAt": "2026-12-05T22:39:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632715"
+    },
+    {
+     "title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-05T22:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773801"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 발언 논란 확산 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-05T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -62,10 +95,10 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004217303?sid=100"
     },
     {
-     "title": "한준호 '인종 비하' 논란 국경 넘었다… 홍콩·싱가포르 언론 보도",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-05T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455017"
+     "title": "한준호 \"더러운 인종\" 외신 보도‥싱가포르 '발끈'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-05T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540251?sid=100"
     },
     {
      "title": "국민의힘 “한준호 고발 검토”…민주당 “악의적 왜곡”",
@@ -74,75 +107,11 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012307635?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "김남일·김보민 아들 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T21:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'결혼 20년차' 김남일♥김보민, 틈만 나면 스킨십...\"KBS 방송 아니었다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087441"
-    },
-    {
-     "title": "김보민♥김남일 “얼굴 뜯어 먹고 살아” 실제 스킨십 파격, 191cm 농구선...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T21:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194847"
-    },
-    {
-     "title": "김남일, ♥김보민 호피 취향은 괜찮고 축구선수 트로피 싹 버려 ‘갈등...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T21:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194845"
-    }
-   ]
-  },
-  {
-   "keyword": "이적",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-05T21:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘이적 후 첫 승’ 박준영 “오늘처럼 경기하면 모든 팀이 두려워할 것...",
-     "press": null,
-     "publishedAt": "2026-12-05T22:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000305673"
-    },
-    {
-     "title": "[영상] ‘부상 병동’ 뮌헨, 김민재로 버틴다… 겨울 이적시장에서 공격...",
-     "press": "weekly.donga.com",
-     "publishedAt": "2026-12-05T22:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/037/0000039266"
-    },
-    {
-     "title": "'前 삼성' 이마에 코치도 놀란 구자욱 이적…\"대구서 각광받던 선수인데...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-05T21:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009328751"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2041,
+  "flagged": 2042,
   "matched": 1033,
   "avgLeadMin": 700,
   "recent": [
