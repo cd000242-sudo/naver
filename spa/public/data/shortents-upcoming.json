@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T13:53:36.320Z",
+ "builtAt": "2026-12-05T14:03:39.447Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "굿파트너2",
+   "keyword": "한준호 학력 누락 고발",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T12:40:00.000Z",
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T12:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 김소은, 장나라와 손 잡은 지승현에 \"이 XXX이!\" 흥분",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T13:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087388"
+     "title": "'한준호 학력 누락' 두고 맞붙은 여야… \"고발 준비\" vs \"무리한 정치 공...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-05T13:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969702?sid=100"
     },
     {
-     "title": "'굿파트너2' 지승현, 전처 장나라 찾아 이혼 소송 부탁...\"이번엔 피해자...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-05T13:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087384"
+     "title": "국힘 “한준호 허위 학력 고발 검토”… 與 “해명·정정한 사안”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-05T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209625?sid=100"
     },
     {
-     "title": "‘굿파트너2’ 불륜남 지승현, 재혼 아내 외도에도 정신 못 차렸나…장...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T13:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153444"
+     "title": "'원광보건대 학력 누락' 한준호, 중수청에 '공무집행방해' 고발",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-05T13:48:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467061"
     }
    ]
   },
   {
-   "keyword": "대구FC, 1년 만에 K리그1",
+   "keyword": "대구 K리그1 승격 확정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-05T12:39:00.000Z",
+   "firstArticleAt": "2026-12-05T12:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,14 +73,96 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093177"
     }
    ]
+  },
+  {
+   "keyword": "김영진, 유시민 비판 끝났다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T12:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'친명' 김영진 \"유시민 말은 수명끝난 이월 상품…절제하고 그만하실 때...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-05T13:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981371?sid=102"
+    },
+    {
+     "title": "'친명' 김영진, 유시민 향해 \"이제 절제하고 그만하실 때\" 일침",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-05T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969700?sid=100"
+    },
+    {
+     "title": "與김영진 \"유시민, 이제 절제하고 그만할 때…수명 끝난 이월상품\"",
+     "press": "busan.com",
+     "publishedAt": "2026-12-05T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410494?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의 구슬' 귀공자 안보현이 그려낼 고려 엘리트 장수",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-05T13:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524149"
+    },
+    {
+     "title": "이성민·하윤경·안보현, '신의 구슬' 관음보주 호송대 3인방",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-05T13:40:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944671"
+    },
+    {
+     "title": "‘신의 구슬’ 황제 막내딸 수현, 안보현과의 추문에 결단 내린다",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-05T13:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330270"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2033,
-  "matched": 1021,
-  "avgLeadMin": 691,
+  "flagged": 2036,
+  "matched": 1024,
+  "avgLeadMin": 689,
   "recent": [
+   {
+    "keyword": "굿파트너2",
+    "hitKeyword": "굿파트너2 시청률 상승",
+    "hitAt": "2026-12-05T23:00:00+09:00",
+    "leadMin": 37
+   },
+   {
+    "keyword": "호르무즈 F-16 추락",
+    "hitKeyword": "호르무즈 F-16 추락",
+    "hitAt": "2026-12-05T23:00:00+09:00",
+    "leadMin": 37
+   },
+   {
+    "keyword": "대구FC, 1년 만에 K리그1",
+    "hitKeyword": "대구FC 1부 승격",
+    "hitAt": "2026-12-05T23:00:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "1253회 로또 당첨 번호",
     "hitKeyword": "로또 1253회 당첨",
@@ -123,24 +204,6 @@
     "hitKeyword": "신의 구슬 첫 방송",
     "hitAt": "2026-12-05T21:30:00+09:00",
     "leadMin": 158
-   },
-   {
-    "keyword": "대구, 1년 만에 승격!",
-    "hitKeyword": "대구FC 1년 만에 승격",
-    "hitAt": "2026-12-05T21:30:00+09:00",
-    "leadMin": 67
-   },
-   {
-    "keyword": "삼성전자 모덱서스 인수",
-    "hitKeyword": "삼성전자 모덱서스 인수 추진",
-    "hitAt": "2026-12-05T21:30:00+09:00",
-    "leadMin": 17
-   },
-   {
-    "keyword": "트럼프 김정은 회동",
-    "hitKeyword": "트럼프 한국 관세 압박",
-    "hitAt": "2026-12-05T21:00:00+09:00",
-    "leadMin": 17
    }
   ]
  }
