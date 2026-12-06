@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T01:07:41.103Z",
+ "builtAt": "2026-12-06T01:17:44.525Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "투입 4분 마인츠",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-05T23:42:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,6 +43,38 @@
    ]
   },
   {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 아이 위한 이혼 전쟁 …14.6% 자체 최고 경신",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T01:14:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796519416532139006"
+    },
+    {
+     "title": "‘굿파트너2’ 유나, 먹먹한 오열→사이다 일침 '깊어진 열연'",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-06T01:12:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306245"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤 통했다…14.6% 자체 최고 경신 [시청률]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-06T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055374"
+    }
+   ]
+  },
+  {
    "keyword": "드라마",
    "sources": [
     "signal.bz",
@@ -51,10 +83,16 @@
    "articles90": 7,
    "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-05T23:58:00.000Z",
+   "firstArticleAt": "2026-12-06T00:15:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "문희경, 드라마 종영 3개월만 비보‥故이호재 별세에 황망 “쩌렁쩌렁 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-06T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194871"
+    },
     {
      "title": "충남도, 드라마 촬영 명소 발굴…작가 95% \"경쟁력 높다\"",
      "press": "ajunews.com",
@@ -66,44 +104,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-06T01:02:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002046"
-    },
-    {
-     "title": "'AAA 2026', K팝과 K드라마가 만난 대축제…가오슝 밝힌 첫날 [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-06T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021546"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라·김혜윤 통했다…14.6% 자체 최고 경신 [시청률]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-06T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055374"
-    },
-    {
-     "title": "[순위표] '굿파트너2' 활짝 14.6%⋯'기프트'x'신의구슬' 3%대 출발",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-06T00:46:00.000Z",
-     "link": "http://www.joynews24.com/view/2034295"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라·김혜윤, 딸 지키기 위한 사이다 반격…자체 최고...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-06T00:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285690"
     }
    ]
   },
@@ -113,13 +113,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-06T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이경규, 80평 대저택+축구선수 사위 있는데 “사는 게 재미없어졌다”(...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-06T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194870"
+    },
     {
      "title": "조폭 행동대장 변신한 축구 전설…\"카리스마 장난 아니네\"",
      "press": "sportschosun.com",
@@ -131,12 +137,6 @@
      "press": "footballist.co.kr",
      "publishedAt": "2026-12-06T00:48:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/436/0000115596"
-    },
-    {
-     "title": "[포토뉴스]강원 축구인의 날 행사 성료",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-06T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235672?sid=102"
     }
    ]
   },
@@ -145,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-06T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "거짓말에 속아 캄보디아行...대법 \"피유인자 국외이송죄는 성립 안해\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362384?sid=102"
+    },
     {
      "title": "\"캄보디아 다녀오면 돈 줄게\" 속인 30대…일부 무죄로 파기환송",
      "press": "news.tf.co.kr",
@@ -163,12 +169,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-06T00:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
-    },
-    {
-     "title": "속여서 캄보디아 범죄조직 넘겼어도… 대법 “스스로 출국했다면 ‘국...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689784?sid=102"
     }
    ]
   },
@@ -180,10 +180,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-05T23:43:00.000Z",
+   "firstArticleAt": "2026-12-05T23:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%로 순조로운 출발[시청률...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T01:00:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796518262532138006"
+    },
     {
      "title": "‘신의 구슬’ 안보현 사극 통했다…첫방 3.1% 쾌조의 출발",
      "press": "sports.khan.co.kr",
@@ -195,12 +201,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T00:35:00.000Z",
      "link": "https://m.entertain.naver.com/article/001/0016482467"
-    },
-    {
-     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%, 새 토일극 순조롭게 출...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238678475"
     }
    ]
   },
@@ -242,10 +242,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-05T23:44:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-06T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,9 +272,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2030,
-  "matched": 1030,
-  "avgLeadMin": 684,
+  "flagged": 2027,
+  "matched": 1028,
+  "avgLeadMin": 685,
   "recent": [
    {
     "keyword": "박준용 UFC 10승 도전",
