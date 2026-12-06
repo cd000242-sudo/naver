@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T10:10:46.362Z",
+ "builtAt": "2026-12-06T10:20:48.992Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "이재명 대통령 청와대 관저 입주",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
+   "articles90": 28,
    "recent20": 5,
-   "press": 24,
+   "press": 26,
    "firstArticleAt": "2026-12-06T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 한남동 관저 -> 청와대 관저로",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-06T10:04:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218475"
+     "title": "‘청와대 관저 입주' 이 대통령 \"직주일치로 일할 시간 확보\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408481?sid=100"
     },
     {
-     "title": "이 대통령 부부, 청와대 관저 입주…1672일 만에 완전 복귀",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-06T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369833?sid=100"
+     "title": "'청와대 관저 입주' 이 대통령 \"직주일치로 일할 시간 확보\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-06T10:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123044"
     },
     {
-     "title": "이 대통령 \"청와대 이사로 '직주일치'...온 힘 다해 일할 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442815?sid=100"
+     "title": "[뉴스더] 정청래發 '독자노선'에 다시 갈라지는 與…靑 관저 돌아온 李",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655645?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성생명 공동 선두",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-06T09:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[경기 후] 하상윤 삼성생명 감독 “흐름 오니 할 수 있는 부분 강조” …...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-06T10:11:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089805"
+    },
+    {
+     "title": "'삼성생명전 11연패' 악몽에 빠진 최윤아 감독 \"다그칠 수 밖에 없다\"",
+     "press": "rookie.co.kr",
+     "publishedAt": "2026-12-06T10:02:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000106344"
+    },
+    {
+     "title": "용인 삼성생명, 단독 선두 신한은행 꺾고 공동 1위 도약… 이해란 26점 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-06T10:02:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436375"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "nate"
    ],
    "articles90": 14,
-   "recent20": 4,
+   "recent20": 1,
    "press": 13,
    "firstArticleAt": "2026-12-06T09:17:00.000Z",
    "exclusive": false,
@@ -80,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T08:46:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,13 +140,141 @@
    ]
   },
   {
+   "keyword": "원희",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원희, 고1 때 길거리 캐스팅 당한 비주얼 \"연습생 한달만 서바이벌 출연...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T10:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472870"
+    },
+    {
+     "title": "아일릿 원희, 스타 될 운명이었네…데뷔 전 사진보니 \"길거리 캐스팅 한...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-06T09:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087551"
+    },
+    {
+     "title": "김종국 \"상병·일병·이등병\"…나연·채령·원희, '런닝맨'서 계급장 달...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-06T09:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055393"
+    }
+   ]
+  },
+  {
+   "keyword": "더 제너레이션 매치",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T09:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진]최준용-박건우, '이벤트 매치서 위험천만한 순간'",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T10:03:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650111"
+    },
+    {
+     "title": "류현진 vs 이정후 '2026 더 제너레이션' 실시간 중계 채널 및 출전 명단",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T09:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773779"
+    },
+    {
+     "title": "[사진]이벤트 매치 즐기는 '195억 사나이' 원태인",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T09:52:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650104"
+    }
+   ]
+  },
+  {
+   "keyword": "수학",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T08:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“수학 빼고 다 1등급” 고교 내신 ‘AI 부정행위’ 인증글…학교 측 “...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-06T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733180?sid=102"
+    },
+    {
+     "title": "\"수학 빼고 올 1등급 맞았다\"…'내신냥이' 등장에 '발칵'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362535?sid=102"
+    },
+    {
+     "title": "AI, 120년 넘게 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-06T08:58:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
+    }
+   ]
+  },
+  {
+   "keyword": "노화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T08:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'급속 노화' 논란 속…배두나 \"모공·다크서클 어쩔 수 없어, 굳이 가릴...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-06T10:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087562"
+    },
+    {
+     "title": "배두나, '급속 노화 논란' 속 외모 소신 \"굳이 가릴 필요 못 느껴..맨얼...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T09:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472865"
+    },
+    {
+     "title": "네오이뮨텍 항암제 '역노화' 도전",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362508?sid=105"
+    }
+   ]
+  },
+  {
    "keyword": "무기",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-06T09:24:00.000Z",
    "exclusive": false,
@@ -139,44 +299,12 @@
      "link": "https://m.sports.naver.com/basketball/article/351/0000089801"
     }
    ]
-  },
-  {
-   "keyword": "삼성생명 신한은행 제압 공동 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T09:28:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "용인 삼성생명, 단독 선두 신한은행 꺾고 공동 1위 도약… 이해란 26점 ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-06T10:02:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436375"
-    },
-    {
-     "title": "'이해란 26득점 폭발' 삼성생명, 신한은행 73-69 제압... 공동 1위 등극",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-06T09:40:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003493021"
-    },
-    {
-     "title": "여자농구 삼성생명, 신한은행 꺾고 공동 선두…이해란 26점",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T09:28:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/001/0016482960"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1976,
-  "matched": 1017,
+  "flagged": 1978,
+  "matched": 1015,
   "avgLeadMin": 676,
   "recent": [
    {
