@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T05:29:17.407Z",
+ "builtAt": "2026-12-06T05:39:21.806Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "주가 누르기 방지법 독소조항 삭제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 8,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T04:04:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-06T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,50 +43,23 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T04:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 안보현X이성민X하윤경, 호송 작전 돌입",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T05:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060058"
-    },
-    {
-     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T04:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308685"
-    },
-    {
-     "title": "SLL, '신의 구슬' OST Part.1 이홍기 '타올라' 공개!",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T04:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524173"
-    }
-   ]
-  },
-  {
    "keyword": "니달 하산 총살형",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-06T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미군, '포트후드 총기 난사' 니달 하산 총살형 집행...2차 세계대전 후 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T05:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000085"
+    },
     {
      "title": "미군, '군기지 총기난사범' 니달 하산 총살형 집행",
      "press": "kookje.co.kr",
@@ -98,44 +71,39 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-06T04:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487218?sid=104"
-    },
-    {
-     "title": "2차 세계대전 후 처음…미군 니달 하산 총살형 집행",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933526?sid=104"
     }
    ]
   },
   {
-   "keyword": "앤트로픽",
+   "keyword": "지일주 20일 결혼",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T04:00:00.000Z",
-   "exclusive": false,
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T04:19:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "오픈AI·앤트로픽, 양자내성암호 전환 2027년 상반기로 앞당겨",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-06T05:12:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261206500204"
+     "title": "[단독] '20일 결혼' 지일주, 예비 신부는 '41세' 동갑내기 친구..\"그저 감...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T05:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649975"
     },
     {
-     "title": "\"수년 뒤면 된다더니…\" 앤트로픽·오픈AI 보안 일정 앞당긴 까닭",
-     "press": "fortunekorea.co.kr",
-     "publishedAt": "2026-12-06T05:00:00.000Z",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55008"
+     "title": "'IQ 142' 지일주, 20일 결혼⋯박사과정 합격 이어 '겹경사'",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-06T04:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657330"
     },
     {
-     "title": "오픈AI·앤트로픽, 기존 인터넷 보안에 경고등⋯암호체계 교체 속도",
-     "press": "viva100.com",
+     "title": "‘멘사 회원’ 배우 지일주, 20일 비연예인 여성과 결혼",
+     "press": "isplus.com",
      "publishedAt": "2026-12-06T04:42:00.000Z",
-     "link": "https://www.viva100.com/article/20261206500453"
+     "link": "https://m.entertain.naver.com/article/241/0003545445"
     }
    ]
   },
@@ -144,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-06T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "故이호재 이어 '오라리오' 김훈도 별세했다…같은날 저문 연예계 두 별",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-06T05:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787726"
+    },
     {
      "title": "‘오라리오’ 부른 80년대 인기 가수 김훈 별세",
      "press": "sports.khan.co.kr",
@@ -162,27 +136,28 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-06T05:07:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000055383"
-    },
-    {
-     "title": "'오라리오' 김훈, 5일 별세..사인 비공개",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T04:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649969"
     }
    ]
   },
   {
    "keyword": "장동혁 구미 방문",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-06T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주말 ‘TK혈전’ 장동혁·한동훈, 전국 돌며 장외전",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062987?sid=100"
+    },
     {
      "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁",
      "press": "m-i.kr",
@@ -194,22 +169,22 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T04:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016482739?sid=100"
-    },
-    {
-     "title": "국가5산단 조성 현황 설명 듣는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329145?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1999,
-  "matched": 1012,
-  "avgLeadMin": 641,
+  "flagged": 1996,
+  "matched": 1011,
+  "avgLeadMin": 638,
   "recent": [
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 3.1% 출발",
+    "hitAt": "2026-12-06T14:30:00+09:00",
+    "leadMin": 110
+   },
    {
     "keyword": "이은우 KTV 원장 집행유예",
     "hitKeyword": "불륜녀 폭행 집행유예",
@@ -263,12 +238,6 @@
     "hitKeyword": "기프트 3.8% 출발",
     "hitAt": "2026-12-06T12:00:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "이찬원 고모 숯가마",
-    "hitKeyword": "이찬원 매니저 결혼 선물",
-    "hitAt": "2026-12-06T11:30:00+09:00",
-    "leadMin": 666
    }
   ]
  }
