@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T09:30:34.447Z",
+ "builtAt": "2026-12-06T09:40:37.138Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한준호 경솔한 사과",
    "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T08:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]‘인종차별·싱가포르 비하 논란’ 한준호, 외신 통해 “경솔한 ...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163172?sid=100"
+    },
+    {
+     "title": "\"리플리증후군 중증\" 김건희 때렸던 한준호…'착오' 해명 통할까",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362536?sid=100"
+    },
+    {
+     "title": "“인생은 연기다”…한준호 과거 인터뷰 속속 ‘파묘’",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-06T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369810?sid=115"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 부부 청와대 관저 입주",
+   "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 16,
-   "recent20": 3,
+   "recent20": 7,
    "press": 16,
-   "firstArticleAt": "2026-12-06T08:08:00.000Z",
+   "firstArticleAt": "2026-12-06T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"李 재판 재개·한준호 지명 철회\" 총공세",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614958?sid=100"
+     "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362537?sid=100"
     },
     {
-     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482952?sid=104"
+     "title": "李대통령 \"출퇴근 없는 직주일치…일할 시간 확보해 기쁘다\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852560?sid=100"
     },
     {
-     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T09:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408477?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 부부, 청와대 입주",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T08:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대통령 관저, 1672일만에 청와대 복귀",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614957?sid=100"
-    },
-    {
-     "title": "尹은 왜 떠났고 李는 왜 돌아왔나…청와대의 정치학",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-06T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143730?sid=100"
-    },
-    {
-     "title": "李대통령, 靑 관저 입주에 \"이제 출퇴근 따로 없는 '직주일치' 됐다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329439?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 장동혁 대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T08:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 구미 규탄집회에서 \"이 대통령이 내란\"…연일 강경발언",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408480?sid=100"
-    },
-    {
-     "title": "국힘, 구미서 규탄대회…장동혁 \"이 대통령이 내란\" 연일 강경발언",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T09:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933593?sid=100"
-    },
-    {
-     "title": "같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-06T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835600?sid=100"
+     "title": "이 대통령, 靑관저 입주…\"직주일치로 일 할 시간 더 확보하게 돼\"(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366292?sid=100"
     }
    ]
   },
@@ -112,13 +82,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-06T08:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "소녀시대 티파니, 서울 콘서트 3주 앞 돌연 취소…“전액 환불”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767713?sid=102"
+    },
     {
      "title": "티파니 영, 서울 피날레 단독 콘서트 돌연 취소",
      "press": "biz.heraldcorp.com",
@@ -130,22 +106,152 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-06T09:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570437?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "수학",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수학 빼고 올 1등급 '내신냥이'…학교 \"허위 확인\"·경찰 \"수사 계속\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362535?sid=102"
     },
     {
-     "title": "티파니 영, 서울 콘서트 3주 앞두고 취소..\"부득이한 사정\" [공식]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-06T08:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003492965"
+     "title": "AI, 120년 넘게 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-06T08:58:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
+    },
+    {
+     "title": "[교육 알림장]비상교육, 수학 학습 전환기 맞춤형 입문교재 ‘런’ 출시",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689894?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "팀 프렌즈 우승!",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T08:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국내파 주축 '팀 프렌즈', 해외파 '팀 김효주' 눌렀다",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T09:21:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/277/0005852559"
+    },
+    {
+     "title": "[종합] 팀 프렌즈, 여자 골프 이벤트대회 ‘백송홀딩스컵 김효주 인비테...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-06T08:24:00.000Z",
+     "link": "https://www.viva100.com/article/20261206500647"
+    },
+    {
+     "title": "[mhn포토] 박현경, 올해도 또 우승했습니다",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-06T08:19:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/445/0000496416"
+    }
+   ]
+  },
+  {
+   "keyword": "추경호 YTN 민영화 소환",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T08:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내란특수본, 추경호 소환조사…YTN 민영화 부당개입 혐의",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362504?sid=102"
+    },
+    {
+     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사 중",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-06T08:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546144"
+    },
+    {
+     "title": "내란 특수본, ‘YTN 민영화 부당 개입 의혹’ 추경호 소환 조사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307714?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "무기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T08:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[게임 리포트] ‘속공’ 한국가스공사가 선두 삼성을 무너트린 무기",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-06T09:24:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089801"
+    },
+    {
+     "title": "\"필리핀, 韓무기 구매 넘어 … K방산 성장모델 배우고 싶어\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T08:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774029?sid=104"
+    },
+    {
+     "title": "젠슨 황 청문회서 '노다지' 캔 변호사들…\"집단소송 무기로 활용\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329418?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1975,
+  "flagged": 1978,
   "matched": 1018,
   "avgLeadMin": 673,
   "recent": [
+   {
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-06T18:30:00+09:00",
+    "leadMin": 170
+   },
    {
     "keyword": "최민정, 월드투어 연속 금메달 실패",
     "hitKeyword": "쇼트트랙 혼성계주 금메달",
@@ -199,12 +305,6 @@
     "hitKeyword": "현대캐피탈 선두 탈환",
     "hitAt": "2026-12-06T17:30:00+09:00",
     "leadMin": 40
-   },
-   {
-    "keyword": "국민의힘 공소청 장외집회",
-    "hitKeyword": "공소청 개인정보 유출",
-    "hitAt": "2026-12-06T16:30:00+09:00",
-    "leadMin": 5689
    }
   ]
  }
