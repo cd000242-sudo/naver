@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T01:27:48.618Z",
+ "builtAt": "2026-12-06T01:49:17.504Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "10억 부자 50만명 돌파",
+   "keyword": "제주 강풍 피해 속출",
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "articles90": 17,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T00:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주말 103.5㎜ 폭우에 전국 피해 속출",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614773?sid=102"
+    },
+    {
+     "title": "폭우·강풍에 전국 피해 속출…고립·정전·교통사고 잇따라",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614771?sid=102"
+    },
+    {
+     "title": "강풍에 대형 간판이 '뚝'…때아닌 겨울 폭우에 피해 속출",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275150?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "성과급",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자 전삼노, 반도체 특별성과급 재협상 요구…노조 간 갈등 심화",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-06T01:48:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612061045391363112616b072_1"
+    },
+    {
+     "title": "삼성전자 전삼노, 반도체 성과급 지급 제동…DX 중심 노조로 재편",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-06T01:43:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090366"
+    },
+    {
+     "title": "삼성전자 성과급 갈등 확산…노조 내부 분열에 사회적 재분배 논쟁까지",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-06T01:42:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219550"
+    }
+   ]
+  },
+  {
+   "keyword": "10억 부자 50만명 돌파",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T00:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933473?sid=101"
+    },
     {
      "title": "증시 호황에 국내 부자 50만명 돌파…인구 1%가 금융자산 60% 보유",
      "press": "hidomin.com",
@@ -33,221 +103,59 @@
      "press": "straightnews.co.kr",
      "publishedAt": "2026-12-06T01:14:00.000Z",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317022"
-    },
-    {
-     "title": "주식 열풍에 '10억원 이상 부자' 54만명 돌파…국민 1%가 금융자산 60% 보...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215271?sid=101"
     }
    ]
   },
   {
-   "keyword": "대학생 AI 구독료 지원 추진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학생 AI 구독료 걱정 던다…정부, 내년 200억원 지원",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-06T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547834?sid=101"
-    },
-    {
-     "title": "[달라지는 것] 대학생 AI 유료 구독료 부담 줄인다… 교육부, 2027년부터...",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-06T00:54:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157631"
-    },
-    {
-     "title": "'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614759?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "투입 4분 마인츠",
+   "keyword": "정청래 국회 기자회견",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T23:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재성, 교체 투입 4분만에 결승골…엄지성은 유럽 무대 진출 후 첫 멀티...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-06T01:02:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944829"
-    },
-    {
-     "title": "이재성, 교체 투입 4분 만에 결승 골",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T00:48:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014365766"
-    },
-    {
-     "title": "이재성, 교체 4분 만에 왼발 결승골…마인츠 시즌 첫 연승 견인",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T00:42:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006420776"
-    }
-   ]
-  },
-  {
-   "keyword": "축구",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'내년 2분기' 새로운 축구협회장 선출한다",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-06T01:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650027.html"
-    },
-    {
-     "title": "FIFA·AFC 실사단 방한, 축구협회 주도로 선거 재정비…내년 2분기 새 회...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T01:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/382/0001308650"
-    },
-    {
-     "title": "야구 이어 축구도 경사 난 달구벌… 대구, 강등 1년 만에 K리그1 복귀",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T01:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/469/0000969719"
-    }
-   ]
-  },
-  {
-   "keyword": "교체 4분 결승골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T23:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재성, 교체 투입 4분만에 결승골…엄지성은 유럽 무대 진출 후 첫 멀티...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-06T01:02:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944829"
-    },
-    {
-     "title": "이재성, 교체 4분 만에 왼발 결승골…마인츠 시즌 첫 연승 견인",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T00:42:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006420776"
-    },
-    {
-     "title": "좁아진 입지에도 빛난 이재성, 교체 투입 4분 만에 결승골… 평점 7.6",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-06T00:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000762897"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 아이 위한 이혼 전쟁 …14.6% 자체 최고 경신",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T01:14:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796519416532139006"
-    },
-    {
-     "title": "‘굿파트너2’ 유나, 먹먹한 오열→사이다 일침 '깊어진 열연'",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-06T01:12:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306245"
-    },
-    {
-     "title": "'굿파트너2' 장나라·김혜윤 통했다…14.6% 자체 최고 경신 [시청률]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-06T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055374"
-    }
-   ]
-  },
-  {
-   "keyword": "장애연금 거부 부당",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "firstArticleAt": "2026-12-06T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "34년 전 입영검사 5급 받았다고 장애연금 거부…법원 \"부당\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655558?sid=102"
+     "title": "정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T01:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773532"
     },
     {
-     "title": "법원 \"34년 전 신검 5급 판정 이유로 장애연금 지급거부는 부당\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362385?sid=102"
+     "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163147?sid=100"
     },
     {
-     "title": "법원 \"34년 전 입영검사 5급 판정 이유로 장애연금 지급거부 부당\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408395?sid=102"
+     "title": "[속보] 정청래 “당대표 1인중심 정당 안돼“",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-06T01:38:00.000Z",
+     "link": "https://www.kyeongin.com/article/1776036"
     }
    ]
   },
   {
    "keyword": "드라마",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-06T00:32:00.000Z",
+   "firstArticleAt": "2026-12-06T00:41:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "드라마 작가가 주목한 명소…아산 외암민속마을 1위",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889456?sid=102"
+    },
     {
      "title": "김수현 AAA 수상, 드라마 복귀는",
      "press": "topstarnews.net",
@@ -259,118 +167,154 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-06T01:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001194871"
-    },
-    {
-     "title": "충남도, 드라마 촬영 명소 발굴…작가 95% \"경쟁력 높다\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-06T01:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261206095251108"
     }
    ]
   },
   {
-   "keyword": "안보현·이성민 3.1% 출발",
+   "keyword": "가수 김훈 별세",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T00:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1980년대 히트곡 '오라리오' 남기고…가수 김훈 별세",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933472?sid=102"
+    },
+    {
+     "title": "‘오라리오’ 가수 김훈 별세…1980년대 풍미한 그룹사운드의 전설",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T01:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773835"
+    },
+    {
+     "title": "'오라리오' 부른 가수 김훈, 5일 별세",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T01:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004217316"
+    }
+   ]
+  },
+  {
+   "keyword": "김시우, 히어로 3R 공동 6위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T00:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위…선두와 2타 차",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T01:15:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/422/0000933459"
+    },
+    {
+     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위…셰플러 공동 선두",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T01:11:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/469/0000969718"
+    },
+    {
+     "title": "[PGA] 김시우, 히어로 월드 챌린지 3R 공동 6위…우즈 최하위 부진 이어...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T01:08:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000020"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬 3.1% 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
+   "press": 3,
    "firstArticleAt": "2026-12-06T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김우빈·안보현 안방극장 복귀…연말 토일극 새판 짜인다",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-06T01:18:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002098"
-    },
-    {
-     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%로 순조로운 출발[시청률...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T01:00:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796518262532138006"
+     "title": "신의 구슬 시청률 3.1%…안보현·이성민, JTBC 주말극 반등 시동",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T01:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294699"
     },
     {
      "title": "‘신의 구슬’ 안보현 사극 통했다…첫방 3.1% 쾌조의 출발",
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T00:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001153484"
-    }
-   ]
-  },
-  {
-   "keyword": "캄보디아 무죄 판결",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법 \"캄보디아 범죄조직에 넘겼어도 출국 전 지배 없었다면 '국외이송...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655552?sid=102"
     },
     {
-     "title": "‘월 800만원’ 미끼로 캄보디아 유인…대법, \"국외 이송 무죄\" 이유는",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
-    },
-    {
-     "title": "속여서 캄보디아 범죄조직 넘겼어도… 대법 “스스로 출국했다면 ‘국...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689784?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "부산 앞바다서 해녀 숨져",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T00:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부산 기장 이천리 앞바다서 물질하던 70대 해녀 숨져",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T00:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000015"
-    },
-    {
-     "title": "부산 앞바다에서 70대 해녀 숨져",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307642?sid=102"
-    },
-    {
-     "title": "부산 앞바다서 물질하던 70대 해녀 숨져",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217309?sid=102"
+     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%, 새 토일극 순조롭게 출...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110238678475"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2032,
+  "flagged": 2026,
   "matched": 1028,
-  "avgLeadMin": 685,
+  "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "이재명 집값 하락 대책",
+    "hitKeyword": "강남 집값 하락",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 9499
+   },
+   {
+    "keyword": "이재명 집값 하락",
+    "hitKeyword": "강남 집값 하락",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 8634
+   },
+   {
+    "keyword": "보안 취약점",
+    "hitKeyword": "인터넷암호 취약점 발견",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 3025
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 시청률 상승",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 52
+   },
+   {
+    "keyword": "김남일 김보민 스킨십",
+    "hitKeyword": "살림남 김남일 부부",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "대학생 AI 구독료 지원 추진",
+    "hitKeyword": "대학생 AI 지원",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 2
+   },
+   {
+    "keyword": "교체 4분 결승골",
+    "hitKeyword": "이재성 교체 결승골",
+    "hitAt": "2026-12-06T10:30:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "박준용 UFC 10승 도전",
     "hitKeyword": "박준용 UFC 10승",
@@ -388,48 +332,6 @@
     "hitKeyword": "12월 폭우 강풍 피해",
     "hitAt": "2026-12-06T10:00:00+09:00",
     "leadMin": 33
-   },
-   {
-    "keyword": "보안",
-    "hitKeyword": "비트코인 보안 쇼크",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 1612
-   },
-   {
-    "keyword": "뮌헨 12경기 무패",
-    "hitKeyword": "맨유 12경기 만에 승리",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 1421
-   },
-   {
-    "keyword": "김민재 풀타임 뮌헨 12경기 무패",
-    "hitKeyword": "맨유 12경기 만에 승리",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 1361
-   },
-   {
-    "keyword": "니달 하산 총살형",
-    "hitKeyword": "미군 총살형 집행",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 204
-   },
-   {
-    "keyword": "김남일·김보민 아들 공개",
-    "hitKeyword": "김남일 신혼 해명",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 123
-   },
-   {
-    "keyword": "하산 총살형 집행",
-    "hitKeyword": "미군 총살형 집행",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 63
-   },
-   {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 첫 방송",
-    "hitAt": "2026-12-06T09:30:00+09:00",
-    "leadMin": 63
    }
   ]
  }
