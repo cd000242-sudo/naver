@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T09:00:24.374Z",
+ "builtAt": "2026-12-06T09:10:27.396Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
-  {
-   "keyword": "제주 우박 피해",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-06T07:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "농식품부, 제주 서귀포 우박 농작물 피해 긴급 점검",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-06T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087601?sid=100"
-    },
-    {
-     "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T08:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442802?sid=102"
-    },
-    {
-     "title": "[종합] 과수원·차량 등 '우박' 피해 속출…다행히 인명피해 없어",
-     "press": "jejusori.net",
-     "publishedAt": "2026-12-06T08:54:00.000Z",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509020"
-    }
-   ]
-  },
   {
    "keyword": "이 대통령 부부, 청와대 입주",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T07:31:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 부부, 청와대 관저 입주",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-06T09:02:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240165"
+    },
     {
      "title": "李대통령 부부, 청와대 관저 입주…1672일만에 ‘완전한 靑복귀’",
      "press": "sedaily.com",
@@ -65,77 +39,70 @@
      "press": "sidae.com",
      "publishedAt": "2026-12-06T08:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166902?sid=100"
-    },
-    {
-     "title": "이재명 대통령 부부, 청와대 관저 입주…4년 7개월 만에 완전 복귀",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-06T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063634?sid=100"
     }
    ]
   },
   {
-   "keyword": "공소청 개인정보 유출",
+   "keyword": "한준호 인종차별 사과",
    "sources": [
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T07:32:00.000Z",
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공소청 복지사이트 외부 침입에 1.4만명 개인정보 유출",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T08:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852551?sid=102"
+     "title": "\"스펙냥이\" 한준호 논란 일파만파…야권 십자포화에 여권서도 우려",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-06T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044254?sid=100"
     },
     {
-     "title": "공소청, 1만 3927명 개인정보 유출",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T08:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294903"
+     "title": "'싱가포르 비하' 논란 한준호 \"경솔한 표현 사과\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-06T08:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546145"
     },
     {
-     "title": "공소청 1만4천명 개인정보 유출",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T08:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774002?sid=102"
+     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T08:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442796?sid=104"
     }
    ]
   },
   {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 4,
    "press": 8,
-   "firstArticleAt": "2026-12-06T07:34:00.000Z",
+   "firstArticleAt": "2026-12-06T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국힘, 구미서 규탄대회…장동혁 \"이 대통령이 내란\" 연일 강경발언",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T09:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933593?sid=100"
+    },
+    {
+     "title": "같은 날 영주서…장동혁 “배신의 DNA” 한동훈 “당 위해 복당”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-06T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835600?sid=100"
+    },
     {
      "title": "[포토2] 장동혁, 경북서 이틀째 '이재명 탈옥법' 규탄…\"재판 재개해야...",
      "press": "weeklytoday.com",
      "publishedAt": "2026-12-06T08:58:00.000Z",
      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804707"
-    },
-    {
-     "title": "장동혁, '보수의 심장' 구미서 \"李 독재 무너뜨려야\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-06T08:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261206175219844"
-    },
-    {
-     "title": "장동혁 “범죄자 이재명 한 사람 때문에 대한민국 송두리째 무너져 내리...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-06T08:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235790?sid=100"
     }
    ]
   }
@@ -143,9 +110,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1987,
-  "matched": 1018,
-  "avgLeadMin": 672,
+  "matched": 1022,
+  "avgLeadMin": 671,
   "recent": [
+   {
+    "keyword": "최민정, 월드투어 연속 금메달 실패",
+    "hitKeyword": "쇼트트랙 혼성계주 금메달",
+    "hitAt": "2026-12-06T18:00:00+09:00",
+    "leadMin": 1277
+   },
+   {
+    "keyword": "AI 채용 축소 전망",
+    "hitKeyword": "AI 신입 채용 축소 전망",
+    "hitAt": "2026-12-06T18:00:00+09:00",
+    "leadMin": 320
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 사과 영상",
+    "hitAt": "2026-12-06T18:00:00+09:00",
+    "leadMin": 130
+   },
+   {
+    "keyword": "공소청 개인정보 유출",
+    "hitKeyword": "공소청 개인정보 유출",
+    "hitAt": "2026-12-06T18:00:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "제주 우박 피해",
+    "hitKeyword": "제주 우박 피해",
+    "hitAt": "2026-12-06T18:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "가수 김훈 별세",
     "hitKeyword": "가수 김훈 별세",
@@ -175,36 +172,6 @@
     "hitKeyword": "공소청 개인정보 유출",
     "hitAt": "2026-12-06T16:30:00+09:00",
     "leadMin": 5689
-   },
-   {
-    "keyword": "공소청 선거사범 기소",
-    "hitKeyword": "공소청 개인정보 유출",
-    "hitAt": "2026-12-06T16:30:00+09:00",
-    "leadMin": 3194
-   },
-   {
-    "keyword": "공소청 지방선거 사범 기소",
-    "hitKeyword": "공소청 개인정보 유출",
-    "hitAt": "2026-12-06T16:30:00+09:00",
-    "leadMin": 3139
-   },
-   {
-    "keyword": "공소청 개인정보 유출",
-    "hitKeyword": "공소청 개인정보 유출",
-    "hitAt": "2026-12-06T16:30:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "제주 우박 피해",
-    "hitKeyword": "제주 우박 강풍 피해",
-    "hitAt": "2026-12-06T16:30:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "한준호 싱가포르 발언 논란",
-    "hitKeyword": "시메오네 선수단 발언 논란",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 1509
    }
   ]
  }
