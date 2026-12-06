@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T08:30:14.599Z",
+ "builtAt": "2026-12-06T08:40:17.793Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,79 +11,145 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 대통령 청와대 관저 입주",
+   "keyword": "한준호 경솔한 사과",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 54,
-   "recent20": 2,
-   "press": 51,
-   "firstArticleAt": "2026-12-06T07:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 한남동 떠나 청와대 관저 입주",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-06T08:24:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612060030"
-    },
-    {
-     "title": "이 대통령 부부, 靑 관저 입주…1,672일 만에 완전 복귀",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T08:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933579?sid=100"
-    },
-    {
-     "title": "이 대통령, 청와대 관저 입주 완료…4년 212일 만에 복귀",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-06T08:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261206500649"
-    }
-   ]
-  },
-  {
-   "keyword": "돈",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-06T07:04:00.000Z",
+   "articles90": 24,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-06T07:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[단독] 투자자는 돈 떼이고, 명의자는 빚 떠안고…안마시술소 사기의 덫",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-06T08:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835596?sid=102"
+     "title": "학력누락서 인종비하로 한준호 논란 '일파만파'",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T08:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774028?sid=100"
     },
     {
-     "title": "후보 사무실에 돈 봉투 몰래 두고 온 50대 집행유예",
-     "press": "busanmbc.co.kr",
-     "publishedAt": "2026-12-06T08:12:00.000Z",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291699"
+     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T08:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442796?sid=104"
     },
     {
-     "title": "지갑 얇아진 직장인…월급 12만원 늘때 나갈 돈 16만원 더 늘어",
-     "press": "donga.com",
-     "publishedAt": "2026-12-06T08:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767704?sid=101"
+     "title": "한준호 \"제일 더러운 인종\" 과거 발언, 외신서 사과",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T08:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275179?sid=100"
     }
    ]
   },
   {
-   "keyword": "YTN 민영화 부당개입 의혹",
+   "keyword": "이 대통령 부부, 청와대 입주 1672일 만",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T07:02:00.000Z",
+   "articles90": 24,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-06T07:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령 부부, 청와대 관저 입주…4년 7개월 만에 완전 복귀",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-06T08:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063634?sid=100"
+    },
+    {
+     "title": "이재명 대통령 부부, 청와대 관저 입주…집무·거주 한곳에",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-06T08:36:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093256"
+    },
+    {
+     "title": "李대통령 부부, 청와대 관저 입주 완료…4년 212일 만에 복귀",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-06T08:34:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890871"
+    }
+   ]
+  },
+  {
+   "keyword": "공소청 개인정보 유출",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-06T07:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공소청 1만4천명 개인정보 유출",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T08:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774002?sid=102"
+    },
+    {
+     "title": "공소청 복지사이트 해킹… 검사 등 직원 1.4만 명 개인정보 유출",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-06T08:28:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230674"
+    },
+    {
+     "title": "검사 정보도 탈탈 털렸다...공소청 복지사이트 1.4만명 정보 유출",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275178?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 우박 피해",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T07:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“탁구공만 하네”… 제주에 우박 피해 잇따라",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969794?sid=103"
+    },
+    {
+     "title": "겨울 호우·우박에 양파·감귤 피해 신고…농식품부 긴급점검",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366266?sid=101"
+    },
+    {
+     "title": "골프공만한 우박이 제주에 ‘와다다다’…차유리 깨지고 감귤 상처나고...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-06T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706371?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "YTN 민영화 의혹 조사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T07:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,10 +179,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T07:09:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T07:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,44 +207,68 @@
    ]
   },
   {
-   "keyword": "티파니 서울 콘서트 취소",
+   "keyword": "아일릿 체포하겠어 1위 감사해",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T07:04:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T07:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "소녀시대 티파니 영, 서울 콘서트 취소…\"부득이한 사정\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T08:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000933586"
+     "title": "아일릿, '체포하겠어'로 '음중' 1위…음악방송 5관왕 달성",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-06T07:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330320"
     },
     {
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T08:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482939?sid=103"
+     "title": "아일릿 '체포하겠어' 롱런 인기 속 '인기가요' 1위 \"글릿 너무 감사해\"[...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T07:30:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796541691532150007"
     },
     {
-     "title": "티파니 영, 서울 콘서트 3주 앞두고 돌연 취소… \"부득이한 사정\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T08:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969789"
+     "title": "아일릿, ‘체포하겠어’ 롱런 ing…‘음악중심’ 이어 ‘인기가요’도...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T07:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545473"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1992,
-  "matched": 1022,
-  "avgLeadMin": 674,
+  "flagged": 1994,
+  "matched": 1023,
+  "avgLeadMin": 673,
   "recent": [
+   {
+    "keyword": "가수 김훈 별세",
+    "hitKeyword": "가수 김훈 별세",
+    "hitAt": "2026-12-06T17:30:00+09:00",
+    "leadMin": 462
+   },
+   {
+    "keyword": "김훈 별세",
+    "hitKeyword": "가수 김훈 별세",
+    "hitAt": "2026-12-06T17:30:00+09:00",
+    "leadMin": 452
+   },
+   {
+    "keyword": "김훈 가수",
+    "hitKeyword": "가수 김훈 별세",
+    "hitAt": "2026-12-06T17:30:00+09:00",
+    "leadMin": 191
+   },
+   {
+    "keyword": "현대캐피탈 대한항공 선두",
+    "hitKeyword": "현대캐피탈 선두 탈환",
+    "hitAt": "2026-12-06T17:30:00+09:00",
+    "leadMin": 40
+   },
    {
     "keyword": "국민의힘 공소청 장외집회",
     "hitKeyword": "공소청 개인정보 유출",
@@ -214,30 +304,6 @@
     "hitKeyword": "시메오네 선수단 발언 논란",
     "hitAt": "2026-12-06T16:00:00+09:00",
     "leadMin": 1509
-   },
-   {
-    "keyword": "한준호 비하 발언 논란",
-    "hitKeyword": "시메오네 선수단 발언 논란",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 1459
-   },
-   {
-    "keyword": "한준호 외신 비하 발언 논란",
-    "hitKeyword": "시메오네 선수단 발언 논란",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 1278
-   },
-   {
-    "keyword": "한준호 발언 논란 확산 중",
-    "hitKeyword": "시메오네 선수단 발언 논란",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 493
-   },
-   {
-    "keyword": "니달 하산 총살형",
-    "hitKeyword": "미군 총살형 집행",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 101
    }
   ]
  }
