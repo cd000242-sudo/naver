@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T00:37:30.576Z",
+ "builtAt": "2026-12-06T00:47:33.722Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "한국 부자 50만명 돌파",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국 부자 54만5000명…처음으로 인구 1% 넘었다",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261206503058?OutUrl=naver"
-    },
-    {
-     "title": "한국 부자, 증시호황에 50만명 돌파…\"주식·ETF 더 투자\"",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261206500058"
-    },
-    {
-     "title": "주가 상승에 금융자산 '10억 이상' 부자 50만명 첫 돌파",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-06T00:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787488"
-    }
-   ]
-  },
   {
    "keyword": "캄보디아 국외이송 대법원",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-06T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘월 800만원’ 미끼로 캄보디아 유인…대법, \"국외 이송 무죄\" 이유는",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
+    },
     {
      "title": "캄보디아 범죄조직에 50대 넘겼는데…대법 파기환송 이유는",
      "press": "news.sbs.co.kr",
@@ -65,12 +39,39 @@
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-06T00:06:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230562"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T23:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[순위표] '굿파트너2' 활짝 14.6%⋯'기프트'x'신의구슬' 3%대 출발",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-06T00:46:00.000Z",
+     "link": "http://www.joynews24.com/view/2034295"
     },
     {
-     "title": "대법원, 피유인자국외이송 부분 유죄 원심 파기환송…국외이송유인, 특...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-06T00:02:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026120522382679749a8c8bf58f_12"
+     "title": "‘굿파트너2’ 장나라·김혜윤, 딸 지키기 위한 사이다 반격…자체 최고...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T00:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285690"
+    },
+    {
+     "title": "‘굿파트너2’ 최고 14.6% 폭발…불륜으로 이혼한 지승현, 재혼 아내 외...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T00:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285688"
     }
    ]
   },
@@ -79,10 +80,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T23:12:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-05T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,35 +108,34 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "기프트 3.8%",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-05T23:10:00.000Z",
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장나라, 전남편 지승현에 똑같이 갚아줬다…'굿파트너2' 14.6% 우뚝",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130917"
+     "title": "김우빈의 장점을 한데 모은 ‘기프트’…3.8%로 스타트",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-06T00:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002837922"
     },
     {
-     "title": "'굿파트너2', 장나라-김혜윤이 펼친 '자의 복리'와 인과응보 이혼 전쟁",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-06T00:26:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603987"
+     "title": "[순위표] '굿파트너2' 활짝 14.6%⋯'기프트'x'신의구슬' 3%대 출발",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-06T00:46:00.000Z",
+     "link": "http://www.joynews24.com/view/2034295"
     },
     {
-     "title": "‘굿파트너2’ 시청률 4.1%p 상승 자체 최고 또 경신",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-06T00:18:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306241"
+     "title": "전작 '100일의 거짓말' 14.3% 후광 못 받았다...김우빈 '기프트', 3.8%로 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-06T00:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496165"
     }
    ]
   },
@@ -144,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T23:15:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T23:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,43 +172,76 @@
    ]
   },
   {
-   "keyword": "기프트 3.8%",
+   "keyword": "신세계 VIP 혜택 기프트카드로 확대",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T23:51:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-06T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%, 새 토일극 순조롭게 출...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238678475"
+     "title": "“VIP 혜택도 선물한다”…신세계百, 새 기프트 카드 출시",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689788?sid=101"
     },
     {
-     "title": "'기프트' 김우빈, 폭언 코치 누명 쓰고 오열…첫방 시청률 3.8%",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-06T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021545"
+     "title": "신세계백화점, 업계 최초 VIP 체험형 기프트카드 선봬",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-06T00:42:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612060011"
     },
     {
-     "title": "김우빈, 초능력 가졌다…‘기프트’ 3.8% 출발 [IS차트]",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T23:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545396"
+     "title": "“백화점 VIP 혜택도 선물한다”…신세계百, 기프트카드로 우수고객 확...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420763?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "가수 김훈 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T23:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009328871"
+    },
+    {
+     "title": "'오라리오' 김훈, 세상 떠났다..향년·사인 비공개",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T00:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472731"
+    },
+    {
+     "title": "1980년대 히트곡 '오라리오' 가수 김훈 별세",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-05T23:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090335"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2029,
-  "matched": 1033,
-  "avgLeadMin": 682,
+  "flagged": 2025,
+  "matched": 1030,
+  "avgLeadMin": 683,
   "recent": [
    {
     "keyword": "보안",
