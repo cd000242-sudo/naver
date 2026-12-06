@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:03:26.360Z",
+ "builtAt": "2026-12-06T22:13:29.223Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트, 새 정부 구성",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 4,
+   "articles90": 26,
+   "recent20": 3,
    "press": 25,
-   "firstArticleAt": "2026-12-06T20:34:00.000Z",
+   "firstArticleAt": "2026-12-06T20:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘 아이젠코트, ‘소수 정부’ 공식 통보… 네타냐후 실각 가시화",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-06T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209769?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-06T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142401?sid=104"
+    },
     {
      "title": "이스라엘 아이젠코트 \"새 정부 구성 성공\"…네타냐후 실각 기정사실",
      "press": "sidae.com",
      "publishedAt": "2026-12-06T22:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166921?sid=104"
-    },
-    {
-     "title": "이스라엘 야권, 소수정부 구성 선언⋯네타냐후 퇴진 여부 의회 표결로",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-06T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081586?sid=104"
-    },
-    {
-     "title": "아이젠코트, ‘소수정부’ 개문발차…“네타냐후 축출의 길 열었다”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-06T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487352?sid=104"
     }
    ]
   },
@@ -75,14 +75,47 @@
    ]
   },
   {
+   "keyword": "엔비디아",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황 논란 가운데 엔비디아 대만지사 사원들, 日·印尼 등 경유해 中...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-06T22:06:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133638"
+    },
+    {
+     "title": "[Invest]메타·엔비디아 이어 스페이스X까지…한국 향하는 글로벌 빅테크...",
+     "press": "investchosun.com",
+     "publishedAt": "2026-12-06T22:02:00.000Z",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480091.html"
+    },
+    {
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 일제히 하락-[글로벌 마감 시황]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275203?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "미군 이란 봉쇄 유조선 무력화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T20:40:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T20:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,46 +138,13 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005852591?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "엔비디아",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T21:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[Invest]메타·엔비디아 이어 스페이스X까지…한국 향하는 글로벌 빅테크...",
-     "press": "investchosun.com",
-     "publishedAt": "2026-12-06T22:02:00.000Z",
-     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480091.html"
-    },
-    {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 일제히 하락-[글로벌 마감 시황]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T21:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275203?sid=101"
-    },
-    {
-     "title": "'美제재' 중국 AI업체 즈푸, 엔비디아 칩 의존 정황",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366490?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1929,
-  "matched": 996,
-  "avgLeadMin": 670,
+  "flagged": 1927,
+  "matched": 994,
+  "avgLeadMin": 671,
   "recent": [
    {
     "keyword": "네타냐후 이란 공격 제안",
