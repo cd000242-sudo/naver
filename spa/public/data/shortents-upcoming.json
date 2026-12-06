@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T06:29:36.458Z",
+ "builtAt": "2026-12-06T06:39:39.343Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,56 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "추경호 YTN 민영화 소환",
+   "keyword": "공소청 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-06T05:22:00.000Z",
+   "articles90": 25,
+   "recent20": 20,
+   "press": 22,
+   "firstArticleAt": "2026-12-06T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]내란특수본, 추경호 또 소환…‘YTN 민영화 부당개입 의혹’ 조사...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-06T06:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369801?sid=102"
+     "title": "검사 개인정보도 털렸다…공소청 복지사이트 해킹",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-06T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733143?sid=102"
     },
     {
-     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 대구시장 소환",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614852?sid=102"
+     "title": "공소청도 뚫렸다…검사 등 전·현직 직원 1만3927명 개인정보 유출",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-06T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835576?sid=102"
     },
     {
-     "title": "'YTN 민영화 개입 의혹' 추경호 대구시장, 피의자 소환 조사",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-06T06:20:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219568"
+     "title": "공소청 전·현직원 1.4만명 개인정보 유출...\"사칭 보이스피싱 주의보\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969770?sid=102"
     }
    ]
   },
   {
    "keyword": "정점식 원내대표 기자간담회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 7,
-   "press": 13,
+   "articles90": 33,
+   "recent20": 4,
+   "press": 14,
    "firstArticleAt": "2026-12-06T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식, 대법원장 탄핵 추진에 반발…\"대통령 5개 재판 즉각 재개하라\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215318?sid=100"
+    },
     {
      "title": "정점식, 與 법원장 국회 소환 움직임에 “헌재까지 압박하려는 것”",
      "press": "etnews.com",
@@ -65,28 +72,61 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-06T06:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442774?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 우박 피해",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T05:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서귀포에 굵은 우박 떨어져…피해 신고 잇따라",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307698?sid=102"
     },
     {
-     "title": "정점식 \"민주, 헌법재판소 공개 압박‥조폭 행태와 같아\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-06T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540283?sid=100"
+     "title": "갑자기 쏟아진 우박에 차량 2대 도랑으로…서귀포 피해 잇따라",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329295?sid=102"
+    },
+    {
+     "title": "차량 유리 깨지고 통신주 기울어져…서귀포에 밤톨만한 우박 쏟아져",
+     "press": "segye.com",
+     "publishedAt": "2026-12-06T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180835?sid=102"
     }
    ]
   },
   {
    "keyword": "티파니 영 서울 콘서트 취소",
    "sources": [
+    "signal.bz",
     "nate",
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-06T05:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "티파니 영, 개최 3주 앞두고 서울 콘서트 취소",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004217378"
+    },
     {
      "title": "‘변요한♥’ 티파니, 솔로 10주년 콘서트 돌연 취소…3주 앞두고 이유...",
      "press": "sports.khan.co.kr",
@@ -98,87 +138,152 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-06T06:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002087490"
-    },
-    {
-     "title": "티파니 영, 10주년 서울 콘서트 돌연 취소 \"불편 드려 죄송\"[공식]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T05:56:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796535784532148007"
     }
    ]
   },
   {
-   "keyword": "경제",
+   "keyword": "신의 구슬",
    "sources": [
     "signal.bz",
-    "google"
+    "nate",
+    "daum"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T06:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"경제 활성화, 관광산업 발전 다짐\"",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-06T06:26:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850350"
-    },
-    {
-     "title": "횡성군의회 행정 감사…경제·문화관광·농업·산림 점검",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-06T06:24:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612060025"
-    },
-    {
-     "title": "[단독] 한미의원연맹, 12일 방미…美 중간선거 후 경제·안보 현안 점검",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689853?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "파키스탄 광산 인질극",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T05:24:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
-     "press": "ytn.co.kr",
+     "title": "안보현, 재벌 이미지 벗었다…카리스마 가득한 고려 장수('신의구슬')",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-06T06:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787732"
+    },
+    {
+     "title": "'신의 구슬' 안보현·이성민·하윤경, 호송 작전 시작하자마자 빨간불",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T06:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649988"
+    },
+    {
+     "title": "이성민, 안보현에 노련한 작전 제안…일촉즉발 긴장감 ('신의 구슬')",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T06:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472804"
+    }
+   ]
+  },
+  {
+   "keyword": "k리그1",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T05:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구시, K리그1 승격 대구FC 지원 강화한다",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482851?sid=102"
+    },
+    {
+     "title": "대구FC의 반전 드라마… 1년 만에 K리그1 무대 밟는다",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T06:06:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/005/0001889479"
+    },
+    {
+     "title": "[K리그1 현장메모] 득점 순간마다 '은퇴' 오재석 있는 벤치로 ...17년 여...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-06T06:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000227728"
+    }
+   ]
+  },
+  {
+   "keyword": "골프",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T06:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토뉴스] 강원다누리신협 한아름 파크골프 월례대회",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-06T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235766?sid=102"
+    },
+    {
+     "title": "버핏과 내기골프 회상한 우즈…“무릎 꿇고 딴 5달러, 다 썼다”",
+     "press": "joongang.co.kr",
      "publishedAt": "2026-12-06T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442773?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/025/0003570401?sid=104"
     },
     {
-     "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-06T05:44:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090416"
-    },
-    {
-     "title": "파키스탄 광산 인질극 진압… 외국인 3명 등 8명 사망",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-06T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209708?sid=104"
+     "title": "100년 클럽이 시계를 0으로 돌렸다 [성호준의 골프인사이드]",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T06:11:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/025/0003570399"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1995,
-  "matched": 1012,
-  "avgLeadMin": 647,
+  "flagged": 2000,
+  "matched": 1018,
+  "avgLeadMin": 662,
   "recent": [
+   {
+    "keyword": "한반도 평화 기대",
+    "hitKeyword": "한반도 겨울 폭우",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 5803
+   },
+   {
+    "keyword": "북중 교류, 한반도 평화 기대",
+    "hitKeyword": "한반도 겨울 폭우",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 5783
+   },
+   {
+    "keyword": "브런슨 한반도 개입 차단",
+    "hitKeyword": "한반도 겨울 폭우",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 3406
+   },
+   {
+    "keyword": "브런슨 한반도 개입 차단 훈련",
+    "hitKeyword": "한반도 겨울 폭우",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 3386
+   },
+   {
+    "keyword": "성과급",
+    "hitKeyword": "삼성전자 성과급 갈등",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 281
+   },
+   {
+    "keyword": "내년 수출 1.4조 반도체 성장",
+    "hitKeyword": "오픈AI발 반도체 쇼크",
+    "hitAt": "2026-12-06T15:30:00+09:00",
+    "leadMin": 220
+   },
    {
     "keyword": "비행기",
     "hitKeyword": "귀국 비행기 폭행 실형",
@@ -202,42 +307,6 @@
     "hitKeyword": "미군 오인사격 가능성",
     "hitAt": "2026-12-06T15:00:00+09:00",
     "leadMin": 230
-   },
-   {
-    "keyword": "지일주 20일 결혼",
-    "hitKeyword": "지일주 20일 결혼",
-    "hitAt": "2026-12-06T15:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 3.1% 출발",
-    "hitAt": "2026-12-06T14:30:00+09:00",
-    "leadMin": 110
-   },
-   {
-    "keyword": "이은우 KTV 원장 집행유예",
-    "hitKeyword": "불륜녀 폭행 집행유예",
-    "hitAt": "2026-12-06T12:30:00+09:00",
-    "leadMin": 4373
-   },
-   {
-    "keyword": "김용건",
-    "hitKeyword": "김용건 늦둥이 출산",
-    "hitAt": "2026-12-06T12:30:00+09:00",
-    "leadMin": 2275
-   },
-   {
-    "keyword": "금융자산 10억 이상 부자",
-    "hitKeyword": "한국 10억 부자 증가",
-    "hitAt": "2026-12-06T12:30:00+09:00",
-    "leadMin": 152
-   },
-   {
-    "keyword": "축구",
-    "hitKeyword": "축구협회장 선거 전망",
-    "hitAt": "2026-12-06T12:30:00+09:00",
-    "leadMin": 152
    }
   ]
  }
