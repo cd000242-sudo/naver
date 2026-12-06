@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T07:29:55.496Z",
+ "builtAt": "2026-12-06T07:39:58.277Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "공소청 개인정보 유출",
+   "keyword": "추경호 YTN 민영화 의혹 소환",
    "sources": [
     "signal.bz",
-    "daum"
-   ],
-   "articles90": 59,
-   "recent20": 8,
-   "press": 49,
-   "firstArticleAt": "2026-12-06T06:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "검사 포함 공소청 전·현직 직원 1만4천 명 개인정보 유출, \"사칭 보이스...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-06T07:22:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453794"
-    },
-    {
-     "title": "공소청 직원전용 사이트서 전·현직 1만3천여명 개인정보 유출",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-06T07:22:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323156&inflow=N"
-    },
-    {
-     "title": "공소청 전현직 직원 1만3927명 개인정보 유출 [자막뉴스]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-06T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369806?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "추경호 YTN 민영화 소환",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 19,
    "recent20": 4,
    "press": 19,
-   "firstArticleAt": "2026-12-06T06:03:00.000Z",
+   "firstArticleAt": "2026-12-06T06:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내란특수본, 'YTN 민영화 부당 개입 의혹' 추경호 소환",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-06T07:38:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142733"
+    },
+    {
+     "title": "내란 특수본, 'YTN 민영화 개입 의혹' 추경호 대구시장 소환 조사",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-06T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058209?sid=100"
+    },
     {
      "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사",
      "press": "kbsm.net",
      "publishedAt": "2026-12-06T07:28:00.000Z",
      "link": "https://www.kbsm.net/news/view.php?idx=544795"
-    },
-    {
-     "title": "내란특수본, 추경호 다시 소환…YTN 민영화 부당개입 의혹 수사",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-06T07:24:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102698"
-    },
-    {
-     "title": "내란특수본, 추경호 소환 조사…YTN 민영화 부당개입 의혹",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217385?sid=102"
     }
    ]
   },
@@ -81,10 +49,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 17,
    "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T06:04:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-06T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,51 +77,24 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "티파니 영 서울 콘서트 취소",
    "sources": [
-    "signal.bz",
     "nate",
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T06:12:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안보현, ‘재벌형사’ 완전히 지웠다…첫 사극 ‘신의 구슬’ 강렬한 출...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-06T07:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285747"
+     "title": "티파니 영, 개최 3주 앞두고 서울 콘서트 취소 \"진심으로 사과\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T07:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009329385"
     },
-    {
-     "title": "'신의 구슬' 안보현-이성민-하윤경, 호송작전 돌입→반란군에 몽골군까...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-06T07:16:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787529"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 이성민X하윤경과 호송 작전 돌입...시작부터 위기",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-06T06:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021550"
-    }
-   ]
-  },
-  {
-   "keyword": "티파니 서울 콘서트 취소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T06:09:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
     {
      "title": "2800석 공연장에 예매 집계 378건…티파니 콘서트 취소, 부득이한 사정...",
      "press": "sportsseoul.com",
@@ -165,27 +106,78 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-06T07:04:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850356"
+    }
+   ]
+  },
+  {
+   "keyword": "핸드볼 H리그 개막",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T06:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK호크스, 핸드볼 H리그 개막전서 챔피언 인천도시공사 제압",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T07:38:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016482923"
     },
     {
-     "title": "티파니 영, 27일 서울 콘서트 취소…\"진심으로 사과\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-06T06:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787734"
+     "title": "핸드볼 H리그 개막 선언하는 곽노정 총재",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T06:56:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009329353"
+    },
+    {
+     "title": "핸드볼 H리그 개막전 시구하는 조계원 의원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T06:55:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009329351"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
-  "matched": 1022,
+  "flagged": 1996,
+  "matched": 1025,
   "avgLeadMin": 672,
   "recent": [
    {
-    "keyword": "인사하는 삼성 선수단",
-    "hitKeyword": "시메오네 선수단 발언 논란",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 10050
+    "keyword": "국민의힘 공소청 장외집회",
+    "hitKeyword": "공소청 개인정보 유출",
+    "hitAt": "2026-12-06T16:30:00+09:00",
+    "leadMin": 5689
+   },
+   {
+    "keyword": "공소청 선거사범 기소",
+    "hitKeyword": "공소청 개인정보 유출",
+    "hitAt": "2026-12-06T16:30:00+09:00",
+    "leadMin": 3194
+   },
+   {
+    "keyword": "공소청 지방선거 사범 기소",
+    "hitKeyword": "공소청 개인정보 유출",
+    "hitAt": "2026-12-06T16:30:00+09:00",
+    "leadMin": 3139
+   },
+   {
+    "keyword": "공소청 개인정보 유출",
+    "hitKeyword": "공소청 개인정보 유출",
+    "hitAt": "2026-12-06T16:30:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "제주 우박 피해",
+    "hitKeyword": "제주 우박 강풍 피해",
+    "hitAt": "2026-12-06T16:30:00+09:00",
+    "leadMin": 50
    },
    {
     "keyword": "한준호 싱가포르 발언 논란",
@@ -216,30 +208,6 @@
     "hitKeyword": "미군 총살형 집행",
     "hitAt": "2026-12-06T16:00:00+09:00",
     "leadMin": 101
-   },
-   {
-    "keyword": "미국, 81년 만 총살형",
-    "hitKeyword": "미군 총살형 집행",
-    "hitAt": "2026-12-06T16:00:00+09:00",
-    "leadMin": 40
-   },
-   {
-    "keyword": "한반도 평화 기대",
-    "hitKeyword": "한반도 겨울 폭우",
-    "hitAt": "2026-12-06T15:30:00+09:00",
-    "leadMin": 5803
-   },
-   {
-    "keyword": "북중 교류, 한반도 평화 기대",
-    "hitKeyword": "한반도 겨울 폭우",
-    "hitAt": "2026-12-06T15:30:00+09:00",
-    "leadMin": 5783
-   },
-   {
-    "keyword": "브런슨 한반도 개입 차단",
-    "hitKeyword": "한반도 겨울 폭우",
-    "hitAt": "2026-12-06T15:30:00+09:00",
-    "leadMin": 3406
    }
   ]
  }
