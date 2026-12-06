@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T10:00:43.561Z",
+ "builtAt": "2026-12-06T10:10:46.362Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이 대통령 부부 청와대 관저 입주",
+   "keyword": "이재명 대통령 청와대 관저 입주",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 26,
    "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T08:34:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-06T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'청와대 관저 입주' 이 대통령 \"직주일치로 일할 시간 확보\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-06T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410605?sid=100"
+     "title": "이 대통령, 한남동 관저 -> 청와대 관저로",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-12-06T10:04:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218475"
     },
     {
-     "title": "'청와대 관저 입주' 이 대통령 \"일할 시간 더 확보하게 돼 기쁘다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524194?sid=100"
+     "title": "이 대통령 부부, 청와대 관저 입주…1672일 만에 완전 복귀",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-06T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369833?sid=100"
     },
     {
-     "title": "이 대통령 부부 청와대 관저 입주...4년 7개월 만",
+     "title": "이 대통령 \"청와대 이사로 '직주일치'...온 힘 다해 일할 것\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442811?sid=100"
+     "publishedAt": "2026-12-06T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442815?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타 웨딩화보 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-06T09:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, 꿀 쏟아지는 웨딩화보 공개.. 보는 사람이 다 설레네 [RE...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-06T10:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001410837"
+    },
+    {
+     "title": "지예은·바타, 웨딩화보 속 달콤한 투샷 \"생애 가장 따뜻한 12월\" [스타엿...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-06T09:54:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110242041815"
+    },
+    {
+     "title": "'결혼 D-6' 지예은♥바타, 웨딩 화보 공개⋯\"생애 가장 따뜻한 12월\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-06T09:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657381"
     }
    ]
   },
@@ -48,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T08:31:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-06T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“경솔한 표현 사용”…‘인종차별 발언 논란’ 한준호, 외신 통해 사과",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774049?sid=100"
+    },
     {
      "title": "한준호, 싱가포르 비하 발언 외신 통해 사과…\"경솔한 표현\"",
      "press": "fnnews.com",
@@ -66,119 +104,93 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-06T09:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000163172?sid=100"
-    },
-    {
-     "title": "\"리플리증후군 중증\" 김건희 때렸던 한준호…'착오' 해명 통할까",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362536?sid=100"
     }
    ]
   },
   {
-   "keyword": "김서연 김도윤 열애 4년",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T09:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "흑백요리사 김도윤, 6세 연하 여배우와 교제 중이었다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T09:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014366304"
-    },
-    {
-     "title": "김도윤 셰프♥김서연, 오작교는 강두였다…\"연극 뒤풀이서 만나\" ('사당...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-06T09:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410830"
-    },
-    {
-     "title": "'4년 열애' 김도윤 셰프♥김서연, 오작교는 강두..\"연극 뒤풀이 때 처음...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T09:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650071"
-    }
-   ]
-  },
-  {
-   "keyword": "수학",
+   "keyword": "무기",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T08:44:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"수학 빼고 올 1등급 맞았다\"…'내신냥이' 등장에 '발칵'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362535?sid=102"
+     "title": "[세상읽기] 민원이 무기가 될 때, 돌봄은 무너진다",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T10:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163188?sid=110"
     },
     {
-     "title": "AI, 120년 넘게 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러...",
-     "press": "aitimes.kr",
-     "publishedAt": "2026-12-06T08:58:00.000Z",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
+     "title": "중국, 위성 무기 발사 시험…美 우주 안보 긴장",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-06T09:48:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96697"
     },
     {
-     "title": "[교육 알림장]비상교육, 수학 학습 전환기 맞춤형 입문교재 ‘런’ 출시",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689894?sid=102"
+     "title": "[게임 리포트] ‘속공’ 한국가스공사가 선두 삼성을 무너트린 무기",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-06T09:24:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089801"
     }
    ]
   },
   {
-   "keyword": "추경호 YTN 민영화 소환",
+   "keyword": "삼성생명 신한은행 제압 공동 1위",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-06T08:48:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-06T09:28:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘YTN 민영화 부당개입’ 의혹 추경호 소환",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180874?sid=102"
+     "title": "용인 삼성생명, 단독 선두 신한은행 꺾고 공동 1위 도약… 이해란 26점 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-06T10:02:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436375"
     },
     {
-     "title": "내란특수본, 추경호 소환조사…YTN 민영화 부당개입 혐의",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362504?sid=102"
+     "title": "'이해란 26득점 폭발' 삼성생명, 신한은행 73-69 제압... 공동 1위 등극",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-06T09:40:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003493021"
     },
     {
-     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사 중",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-06T08:48:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546144"
+     "title": "여자농구 삼성생명, 신한은행 꺾고 공동 선두…이해란 26점",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T09:28:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/001/0016482960"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1975,
-  "matched": 1015,
-  "avgLeadMin": 675,
+  "flagged": 1976,
+  "matched": 1017,
+  "avgLeadMin": 676,
   "recent": [
+   {
+    "keyword": "우승",
+    "hitKeyword": "대전 2시즌 연속 준우승",
+    "hitAt": "2026-12-06T19:00:00+09:00",
+    "leadMin": 2041
+   },
+   {
+    "keyword": "김서연 김도윤 열애 4년",
+    "hitKeyword": "김도윤 열애 비화",
+    "hitAt": "2026-12-06T19:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "신의 구슬",
     "hitKeyword": "신의 구슬 첫 방송",
@@ -226,18 +238,6 @@
     "hitKeyword": "가수 김훈 별세",
     "hitAt": "2026-12-06T17:30:00+09:00",
     "leadMin": 452
-   },
-   {
-    "keyword": "김훈 가수",
-    "hitKeyword": "가수 김훈 별세",
-    "hitAt": "2026-12-06T17:30:00+09:00",
-    "leadMin": 191
-   },
-   {
-    "keyword": "현대캐피탈 대한항공 선두",
-    "hitKeyword": "현대캐피탈 선두 탈환",
-    "hitAt": "2026-12-06T17:30:00+09:00",
-    "leadMin": 40
    }
   ]
  }
