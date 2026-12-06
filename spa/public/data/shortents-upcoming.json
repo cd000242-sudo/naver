@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T02:49:51.674Z",
+ "builtAt": "2026-12-06T02:59:56.208Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 76,
-   "recent20": 28,
-   "press": 30,
-   "firstArticleAt": "2026-12-06T02:11:00.000Z",
+   "articles90": 78,
+   "recent20": 16,
+   "press": 35,
+   "firstArticleAt": "2026-12-06T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] '反김민석 깃발' 정청래…\"민주당 개혁·쇄신 앞장서겠다\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-06T02:48:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002154"
+     "title": "[속보] 정청래 \"민주당을 민주당답게\".. 10대 쇄신과제 제시",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-06T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049329?sid=100"
     },
     {
-     "title": "정청래 \"무책임·무능·무기력\"…김민석 저격",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-06T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166876?sid=100"
+     "title": "정청래 \"1인 중심 정당 안 돼\"…청와대 만찬 앞두고 김민석 '직격'",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-06T02:56:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323128&inflow=N"
     },
     {
-     "title": "\"당대표 1인 중심정당 안 돼\"…'반석' 깃발 든 정청래",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-06T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143715?sid=100"
+     "title": "‘개혁’ 깃발 들고 당내 노선투쟁 전면에 나선 정청래",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-06T02:56:00.000Z",
+     "link": "https://vop.co.kr/A00001697912.html"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 16,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-12-06T01:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "靑 \"李대통령 지시로 '주가 누르기 방지법' 독소조항 수정\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217351?sid=100"
+    },
+    {
+     "title": "李대통령, '주가 누르기 방지법' 독소조항 직접 손봤다…상속세 시가 9...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-06T02:48:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9246"
+    },
+    {
      "title": "[속보] 李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-06T02:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000547845?sid=101"
-    },
-    {
-     "title": "이 대통령, '주가누르기 방지법' 재검토 지시했었다…\"세계 최고 자본시...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981390?sid=100"
-    },
-    {
-     "title": "[속보] 李대통령, 주가누르기 방지법 수정 지시…靑 “독소조항 걷어내...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180797?sid=100"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 2,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-06T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"코리아 디스카운트 넘어 프리미엄으로\"…주가 저평가 해소 속...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-06T02:54:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155918"
+    },
     {
      "title": "李대통령 “국가 역량 총동원해 기업 저평가 요인 신속하게 제거”",
      "press": "chosun.com",
@@ -97,12 +103,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-06T02:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002837958?sid=100"
-    },
-    {
-     "title": "이재명 대통령 \"코리아 디스카운트 넘어 코리아 프리미엄\"…기업 저평가...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-06T02:17:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114443"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-06T01:40:00.000Z",
    "exclusive": false,
@@ -144,7 +144,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-06T02:00:00.000Z",
    "exclusive": false,
@@ -171,44 +171,12 @@
    ]
   },
   {
-   "keyword": "축구",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T01:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[게임 브리프] 조이시티, 신작 축구 게임 '프리스타일 풋볼 2' 글로벌 출...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-06T02:30:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93293"
-    },
-    {
-     "title": "이탈리아 여자축구, 월드컵 본선 진출…남자는 3회 연속 탈락",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T02:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009328951"
-    },
-    {
-     "title": "‘체육회 고유 권한’ 어디까지…축구협회 정관 개정, 인준·징계권이 ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-06T01:40:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153491"
-    }
-   ]
-  },
-  {
    "keyword": "성과급",
    "sources": [
     "google"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-06T01:42:00.000Z",
    "exclusive": false,
@@ -239,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T01:28:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -271,13 +239,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-06T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘굿파트너2’ 강해졌다, 유나",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T02:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153502"
+    },
     {
      "title": "'굿파트너2' 장나라X김혜윤, 아이 위한 이혼 전쟁 돌입…최고 6.2%",
      "press": "enews.imbc.com",
@@ -289,12 +263,6 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T01:38:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001153489"
-    },
-    {
-     "title": "'굿파트너2' 장나라·김혜윤, 딸 지키기 반격…최고 16.4%",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-06T01:34:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436359"
     }
    ]
   },
@@ -304,12 +272,18 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-06T01:21:00.000Z",
+   "firstArticleAt": "2026-12-06T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T02:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014365962"
+    },
     {
      "title": "홍진경, 주식 -97%까지 추락…\"10년째 못 팔고 갖고 있다\" [옥문아]",
      "press": "mydaily.co.kr",
@@ -321,12 +295,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-06T01:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005773833?sid=103"
-    },
-    {
-     "title": "'연매출 180억' 홍진경, 투자 손실 -97% 떠안았다..\"10년째 못 팔아\" ('옥...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T01:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649941"
     }
    ]
   },
