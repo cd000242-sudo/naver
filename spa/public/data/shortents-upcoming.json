@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T15:51:34.469Z",
+ "builtAt": "2026-12-06T16:01:37.787Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "강금실 국가보안법 폐지",
+   "keyword": "박은영",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-06T14:26:00.000Z",
+   "firstArticleAt": "2026-12-06T14:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실, 국보법 폐지 반대 입장…\"안보 지형상 현명한 선택 아냐\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T15:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981454?sid=102"
+     "title": "박은영 셰프, 결혼 7개월 만에 임신 소식…\"17주 차, 아들이다\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-06T15:50:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629803"
     },
     {
-     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-06T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
+     "title": "‘의사♥’ 박은영, 깜짝 임신 발표…“태몽은 사자, 성별은 아들”",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T15:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308722"
     },
     {
-     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
+     "title": "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014366387"
     }
    ]
   },
@@ -73,11 +73,75 @@
      "link": "https://n.news.naver.com/mnews/article/654/0000215464?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "강금실 국가보안법 폐지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T14:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강금실, 국보법 폐지 반대 입장…\"안보 지형상 현명한 선택 아냐\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981454?sid=102"
+    },
+    {
+     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-06T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
+    },
+    {
+     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 청와대 관저 입주",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李, 한남동서 靑 관저로… 文 이후 1672일 만에 복귀",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-06T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013812?sid=100"
+    },
+    {
+     "title": "이 대통령 부부 청와대 관저 입주…4년 212일 만에 '완전체'",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215444?sid=100"
+    },
+    {
+     "title": "청와대 관저로 옮긴 이 대통령…첫 손님은 여당 중진 13명",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570466?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1944,
+  "flagged": 1946,
   "matched": 1007,
   "avgLeadMin": 661,
   "recent": [
