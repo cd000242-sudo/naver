@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T09:11:58.664Z",
+  "generatedAt": "2026-12-06T18:40:02.415Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -52,74 +52,6 @@
       "at": "2026-11-30T23:49:51.185Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "e4a4a1096ce57599",
-      "urls": [
-        "https://expert-j.com/entry/%EB%8C%80%ED%95%99-%EC%9E%A5%ED%95%99%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%E2%80%94-%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88-1%EC%9B%94-7%EC%9D%BC-%EB%A7%88%EA%B0%90-%EC%B2%AD%EB%85%84%EC%B0%BD%EC%97%85%EB%86%8D-%EC%9E%A5%ED%95%99%EA%B8%88-12%EC%9B%94-1%EC%9D%BC-%EC%8B%9C%EC%9E%91",
-        "https://queenohora.tistory.com/908",
-        "https://ace4.jspeopleone.com/entry/%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88-%EB%B6%80%EB%AA%A8-%EC%9D%B4%ED%98%BC-%EC%84%9C%EB%A5%98-%EC%83%81%EC%84%B8-%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%C2%B71%EC%9B%94-14%EC%9D%BC-%EB%A7%88%EA%B0%90",
-        "https://pdnote.com/entry/%ea%b5%ad%eb%af%bc%ec%b7%a8%ec%97%85%ec%a7%80%ec%9b%90%ec%a0%9c%eb%8f%84-%ec%97%b0%eb%a7%90-%eb%a7%88%ea%b0%90-%ec%a0%84-%ed%95%84%eb%8f%85-2027%eb%85%84-%ea%b0%9c%ed%8e%b8-%ec%a0%84-%ea%b5%ac/",
-        "https://thinkingatelier.tistory.com/entry/national-scholarship-2027-first-application",
-        "https://mway2.tistory.com/6407"
-      ],
-      "guide": {
-        "direction": "검색자는 소득구간이 10단계에서 5단계로 개편되면서 내 구간이 어디로 바뀌는지, 마감이 정확히 몇 시인지 몰라 막혀 있다. 고수 글들은 날짜(1월 7일)만 나열하고 구·신 구간 매핑표나 마감 시각, 구제신청 절차 변경은 짚지 않는다. 이 글은 구간 매핑표와 마감 시각, 구제신청 유무를 정리해 신청 순서만 따르면 끝나게 한다.",
-        "searchTargets": [
-          "국가장학금 마감시간",
-          "국가장학금 마감일"
-        ],
-        "mustInclude": [
-          "국가장학금 1차 신청 마감일 1월 7일 (확인 필요: 한국장학재단 공지)",
-          "마감일 24시간 접수 가능 여부 (확인 필요: 한국장학재단 공지)",
-          "소득구간 10→5구간 매핑표(1~3→4~6→다7~8→9)",
-          "구제신청서 제출 없이 심사 전환 여부 (확인 필요: 한국장학재단)",
-          "청년창업농 장학금 12월 1일 시작과 국가장학금 일정 구분"
-        ],
-        "mustAvoid": [
-          "국가장학금과 청년창업농 장학금·여성청소년 지원금을 같은 신청 절차로 혼동",
-          "구간 개편으로 지원금액이 반드시 줄어든다고 확정적으로 단정"
-        ],
-        "checkBefore": [
-          "소득구간 개편 매핑과 마감 정확 시각을 한국장학재단 홈페이지 공지에서 확인",
-          "구제신청서 제출 폐지 여부를 한국장학재단 공식 공지에서 확인"
-        ],
-        "solves": [
-          "마감이 정확히 몇 시인지 몰라서 → 24시간 접수 여부 포함한 마감일시 명시",
-          "10→5구간 개편으로 내 구간이 어디인지 몰라서 → 신·구 구간 매핑표 제공",
-          "탈락 시 구제신청 절차가 바뀌었는지 몰라서 → 개편 후 구제 절차 정리"
-        ],
-        "actionTitles": [
-          "국가장학금 마감일·마감시간 확인하고 신청하는 순서",
-          "국가장학금 마감일 확인과 5구간 개편 총정리"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "2027년 국가장학금 소득분위 개편, 지금 신청....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110503&docId=495911950&answerNo=4&qb=6rWt6rCA7J6l7ZWZ6riIIOuniOqwkCDqsJztjrgg7KeA7JuQ6riI",
-          "views": 394,
-          "answers": 8,
-          "askedAt": "2026.11.12"
-        },
-        {
-          "title": "국가장학금 탈락 구제신청에 대해 질문드립....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61401&docId=300414031&answerNo=1&qb=6rWt6rCA7J6l7ZWZ6riIIOuniOqwkCDqsJztjrgg7KeA7JuQ6riI",
-          "views": 334,
-          "answers": 2,
-          "askedAt": "2018.04.30"
-        },
-        {
-          "title": "국가장학금 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110505&docId=492133889&answerNo=2&qb=6rWt6rCA7J6l7ZWZ6riIIOuniOqwkCDqsJztjrgg7KeA7JuQ6riI",
-          "views": 125,
-          "answers": 4,
-          "askedAt": "2026.02.23"
-        }
-      ]
     },
     {
       "id": "340c377692f2053b",
@@ -183,62 +115,6 @@
           "views": 228,
           "answers": 12,
           "askedAt": "2026.11.08"
-        }
-      ]
-    },
-    {
-      "id": "5d6c5ed6391f38c7",
-      "urls": [
-        "https://issuesnap.dateinsight.co.kr/feeds/5120505862383690993/comments/default",
-        "https://chamchi37.tistory.com/entry/%EA%B5%AD%EA%B0%80%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-%ED%8F%90%EA%B8%B0%EB%8A%A5%EA%B2%80%EC%82%AC-56%EC%84%B8-66%EC%84%B8-%EB%8C%80%EC%83%81%EC%9E%90%EC%99%80-%EA%B2%80%EC%82%AC-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://kjw6633.tistory.com/entry/2026-%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-12%EC%9B%94-31%EC%9D%BC-%EB%A7%88%EA%B0%90%EF%BD%9C%EC%A7%9D%EC%88%98%EB%85%84%EC%83%9D-%EB%8C%80%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C%C2%B7%EC%98%88%EC%95%BD%C2%B7%EB%AF%B8%EC%88%98%EA%B2%80-%EC%8B%9C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94-%EA%B2%83"
-      ],
-      "guide": {
-        "direction": "검색자는 2025년에 대상이었는데 2026년엔 왜 대상자가 아니라고 뜨는지, 홀수/짝수년 로직 자체를 헷갈려 막힌다. 고수 글들은 조회 방법과 폐기능검사 연령은 다뤘지만 전년도 미수검자 추가신청 메뉴 경로는 짚지 않았다. 출생연도 끝자리 기준 대상 조견표와 '나의 건강 > 검진대상 조회' 경로, 추가신청 메뉴까지 보여주면 끝난다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "짝수년생(1960, 1962…) 출생연도 끝자리 기준 대상 조견표",
-          "2025년 대상이었던 사람이 2026년에 제외되는 이유(홀수/짝수 해 교차)",
-          "국민건강보험공단 앱·홈페이지 '나의 건강 > 검진대상 조회' 메뉴 경로",
-          "전년도 미수검자 추가신청 메뉴 위치와 조건",
-          "공단 고객센터 1577-1000"
-        ],
-        "mustAvoid": [
-          "암검진 등 다른 검진 항목과 일반 건강검진 대상 기준을 섞어 쓰지 않기",
-          "미수검 시 불이익을 확인 안 된 채 단정적으로 과장하지 않기"
-        ],
-        "checkBefore": [
-          "국민건강보험공단 홈페이지·앱 공지에서 2026년 대상자 기준과 마감일 확인",
-          "1577-1000 고객센터 공지사항에서 추가신청 조건 확인"
-        ],
-        "solves": [
-          "2025년엔 대상이었는데 2026년에 왜 아니라고 뜨나 → 홀짝 연도 로직을 출생연도 기준으로 정리",
-          "작년에 못 받은 검진 올해 신청 가능한가 → 전년도 미수검자 추가신청 메뉴 경로 안내",
-          "내가 올해 대상인지 바로 확인하는 법 → 나의건강>검진대상조회 경로 캡처 제공"
-        ],
-        "actionTitles": [
-          "2026 국가건강검진 대상자 조회 바로 확인하는 법",
-          "짝수년생 건강검진 대상 여부 지금 조회해보기",
-          "전년도 미수검자 추가신청 하는 법 총정리"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "홀수년생 홀수년 해가 지나고 짝수년 3월 건....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=710&docId=461720894&answerNo=5&qb=6rG06rCV6rKA7KeEIOuniOqwkOynneyImOuFhOyDnSDrjIDsg4HsnpAg66+47IiY6rKAIOuLrOudvOyngA==",
-          "views": 2139,
-          "answers": 5,
-          "askedAt": "2026.11.21"
-        },
-        {
-          "title": "작년에 공단에서 건강검진 받으라고 날아 왔....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=491187693&answerNo=6&qb=6rG06rCV6rKA7KeEIOuniOqwkOynneyImOuFhOyDnSDrjIDsg4HsnpAg66+47IiY6rKAIOuLrOudvOyngA==",
-          "views": 1816,
-          "answers": 6,
-          "askedAt": "2026.11.21"
         }
       ]
     },
@@ -407,73 +283,6 @@
       "at": "2026-11-30T23:49:51.185Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "7955470d45b76ff4",
-      "urls": [
-        "https://orbitjournal.tistory.com/entry/%EA%B3%84%EC%95%BD%EB%A7%8C%EB%A3%8C-%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-%EA%B0%B1%EC%8B%A0-%EA%B1%B0%EC%A0%88%ED%95%98%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%A0%EA%B9%8C",
-        "https://bangulnote.com/entry/lotte-rental-tender-offer-qa/"
-      ],
-      "guide": {
-        "direction": "이 소재의 실제 재료(자동완성·지식인 질문)는 모두 롯데렌탈 공개매수에 관한 것으로, 제목에 적힌 '계약만료 실업급여'와 재료가 맞지 않는다. 검색자가 막힌 지점은 '공개매수 응모를 어떻게 신청하고, 12월3일까지 안 하면 내 주식이 어떻게 되는지'다. 응모 절차·세금·미응모 시 결과를 순서표로 정리하고, 과거 공모주 청약 증거금·환불과 지금 공개매수 응모를 구분해주면 글이 끝난다.",
-        "searchTargets": [
-          "롯데렌탈 공개매수 신청 방법",
-          "롯데렌탈 공개매수 세금",
-          "롯데렌탈 공개매수 기간",
-          "롯데렌탈 공개매수 하는법"
-        ],
-        "mustInclude": [
-          "공개매수 응모 마감 기한 12월 3일",
-          "KB증권을 통한 공개매수 응모(이동) 절차",
-          "공개매수 양도세 등 세금 발생 여부와 과세 기준(확인 필요: 공개매수 공고문)",
-          "공개매수에 응모하지 않을 경우 보유 주식 처리와 상장폐지 가능성(확인 필요: 공개매수 공고문)",
-          "과거 공모주 청약 시 50% 증거금·배정주식 기준 정산 방식과 지금의 공개매수 응모는 별개 절차라는 구분"
-        ],
-        "mustAvoid": [
-          "과거 공모주 청약 당시 증거금·환불 절차를 현재 공개매수 응모 절차와 같은 것으로 섞어 쓰지 않기",
-          "공개매수 이후 상장폐지가 확정되는 것처럼 단정하지 않기(조건 확인 필요)"
-        ],
-        "checkBefore": [
-          "공개매수 응모 기간·가격·대상 물량의 정확한 공고 내용(확인 필요: 금감원 전자공시 공개매수 공고문)",
-          "공개매수 세금 과세 기준과 KB증권 이동 절차 세부사항(확인 필요: 공개매수 공고문·KB증권 공지)"
-        ],
-        "solves": [
-          "'롯데렌탈 공개매수 신청 어떻게 하나요?' → KB증권을 통한 응모 절차를 순서대로 정리",
-          "'12월3일까지 응모 안 하면 주식 어떻게 되나요?' → 미응모 시 보유 주식 처리와 상장폐지 가능성 안내",
-          "'공모주 청약 때처럼 환불되나요?' → 과거 증거금 환불 방식과 공개매수 응모의 차이를 구분해 혼동 해소"
-        ],
-        "actionTitles": [
-          "롯데렌탈 공개매수 신청 방법, 12월3일 마감 전 응모 순서",
-          "롯데렌탈 공개매수 세금과 KB증권 이동 절차 확인하기",
-          "롯데렌탈 공개매수 응모 안 하면 생기는 일, 기한 전 체크"
-        ]
-      },
-      "at": "2026-11-30T23:49:51.185Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "롯데렌탈 주식 팔고 싶어요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=398121211&answerNo=3&qb=66Gv642w66CM7YOI6rO16rCc66ek7IiY",
-          "views": 7674,
-          "answers": 6,
-          "askedAt": "2021.08.24"
-        },
-        {
-          "title": "롯데렌탈 주가, 2조332억 시총으로 시작하네요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=612&docId=397720238&answerNo=1&qb=66Gv642w66CM7YOI6rO16rCc66ek7IiY",
-          "views": 4633,
-          "answers": 1,
-          "askedAt": "2021.08.20"
-        },
-        {
-          "title": "롯데렌탈 공모주",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=398239833&answerNo=4&qb=66Gv642w66CM7YOI6rO16rCc66ek7IiY",
-          "views": 4205,
-          "answers": 5,
-          "askedAt": "2021.08.25"
-        }
-      ]
     },
     {
       "id": "98dfd3e39d4787bf",
@@ -1731,60 +1540,6 @@
           "views": 72,
           "answers": 3,
           "askedAt": "2026.09.22"
-        }
-      ]
-    },
-    {
-      "id": "560c8dd7fa600fea",
-      "urls": [
-        "https://ezecon.co.kr/news/nvidia-spacex-launch-space-ai-supercomputer-kyber-galaxy/"
-      ],
-      "guide": {
-        "direction": "이 뉴스를 검색한 사람은 '카이버 갤럭시가 정확히 뭔지, 왜 스페이스X가 끼는지, 내년 일정이 언제인지'를 알고 싶어 들어오지만, 지식인 질문들은 이 사안과 무관한 내용뿐이어서 검색 의도 확인조차 어렵다. 고수 블로그들은 보도자료 제목만 그대로 걸었을 뿐 정의·역할 분담·일정을 표로 정리하지 않았다. 이 글은 '정의-역할분담-예정 시기'를 한 장 표로 정리해 제목만 보고 들어온 독자가 바로 이해하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "프로젝트명 '카이버 갤럭시'의 정의와 목적(확인 필요: 엔비디아·스페이스X 공식 발표)",
-          "엔비디아-스페이스X 역할 분담(하드웨어/발사·궤도 담당) 정리",
-          "가동(발사) 예정 시기 '내년'의 구체 일정(확인 필요: 원문 기사)",
-          "기존 지상 AI 데이터센터와의 차이점 비교표"
-        ],
-        "mustAvoid": [
-          "스타십·스타링크 등 스페이스X의 다른 프로젝트와 혼동",
-          "일정이 확정되지 않았는데 확정된 것처럼 서술"
-        ],
-        "checkBefore": [
-          "카이버 갤럭시 프로젝트의 정확한 명칭·일정 - 엔비디아/스페이스X 공식 발표 또는 원문 기사"
-        ],
-        "solves": [
-          "카이버 갤럭시가 뭔지 모르겠다 → 정의와 목적을 한 문단으로 정리",
-          "스페이스X가 왜 끼는지 모르겠다 → 역할 분담을 표로 설명",
-          "내년이 정확히 언제냐 → 공개된 일정 정리(확인 필요)"
-        ]
-      },
-      "at": "2026-12-02T16:02:50.662Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "표현의 자유",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80101&docId=495646170&answerNo=16&qb=7JeU67mE65SU7JWEIOyKpO2OmOydtOyKpHgg7IaQ7J6h6rOgIOyasOyjvCBhaQ==",
-          "views": 38058,
-          "answers": 19,
-          "askedAt": "2026.11.07"
-        },
-        {
-          "title": "이 영상 한글자막 달아주시는 분께 내공 3만 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080306&docId=441984420&answerNo=1&qb=7JeU67mE65SU7JWEIOyKpO2OmOydtOyKpHgg7IaQ7J6h6rOgIOyasOyjvCBhaQ==",
-          "views": 5258,
-          "answers": 8,
-          "askedAt": "2023.03.20"
-        },
-        {
-          "title": "퓨리오사AI는 어떤 회사인가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=404&docId=487778805&answerNo=8&qb=7JeU67mE65SU7JWEIOyKpO2OmOydtOyKpHgg7IaQ7J6h6rOgIOyasOyjvCBhaQ==",
-          "views": 3243,
-          "answers": 8,
-          "askedAt": "2026.06.04"
         }
       ]
     }
