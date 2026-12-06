@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T20:02:50.143Z",
+ "builtAt": "2026-12-06T20:12:53.183Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 연정 시한",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 6,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-06T19:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이젠코트, 새 정부 구성 선언… 네타냐후 총리 실각 초읽기",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889598?sid=104"
+    },
     {
      "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결 예정\"",
      "press": "ytn.co.kr",
@@ -33,12 +39,6 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-06T19:56:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261207500015"
-    },
-    {
-     "title": "이스라엘 야권 지도자 “정부 구성 완료”…네타냐후 실각 가시화",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T19:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307818?sid=104"
     }
    ]
   },
@@ -77,9 +77,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1946,
-  "matched": 1006,
-  "avgLeadMin": 661,
+  "flagged": 1945,
+  "matched": 1005,
+  "avgLeadMin": 657,
   "recent": [
    {
     "keyword": "드라마",
