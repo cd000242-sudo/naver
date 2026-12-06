@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T08:50:20.800Z",
+ "builtAt": "2026-12-06T09:00:24.374Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "제주 우박 피해",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-06T07:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "농식품부, 제주 서귀포 우박 농작물 피해 긴급 점검",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-06T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087601?sid=100"
+    },
+    {
+     "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T08:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442802?sid=102"
+    },
+    {
+     "title": "[종합] 과수원·차량 등 '우박' 피해 속출…다행히 인명피해 없어",
+     "press": "jejusori.net",
+     "publishedAt": "2026-12-06T08:54:00.000Z",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509020"
+    }
+   ]
+  },
+  {
    "keyword": "이 대통령 부부, 청와대 입주",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-06T07:21:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 부부, 청와대 관저 입주…1672일만에 ‘완전한 靑복귀’",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689904?sid=100"
+    },
     {
      "title": "이 대통령 부부, 한남동 떠나 청와대 관저 입주…1672일 만",
      "press": "sidae.com",
@@ -33,44 +71,6 @@
      "press": "weekly.chosun.com",
      "publishedAt": "2026-12-06T08:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/053/0000063634?sid=100"
-    },
-    {
-     "title": "이재명 대통령 부부, 청와대 관저 입주…집무·거주 한곳에",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-06T08:36:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093256"
-    }
-   ]
-  },
-  {
-   "keyword": "제주 우박 피해",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T07:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주 서귀포에 골프공 크기 우박...유리창 깨지고 교통사고 잇따라",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-12-06T08:48:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603344"
-    },
-    {
-     "title": "서귀포 덮친 우박…차량 파손·농작물 피해",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-06T08:42:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850403"
-    },
-    {
-     "title": "5분간 귤만한 우박 '와르르'…차량 유리창 박살 초토화된 제주도",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362493?sid=102"
     }
    ]
   },
@@ -80,29 +80,29 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 1,
+   "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-06T07:22:00.000Z",
+   "firstArticleAt": "2026-12-06T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공소청 복지사이트 외부 침입에 1.4만명 개인정보 유출",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852551?sid=102"
+    },
+    {
+     "title": "공소청, 1만 3927명 개인정보 유출",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T08:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294903"
+    },
     {
      "title": "공소청 1만4천명 개인정보 유출",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-06T08:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005774002?sid=102"
-    },
-    {
-     "title": "공소청 복지사이트 해킹… 검사 등 직원 1.4만 명 개인정보 유출",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-06T08:28:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230674"
-    },
-    {
-     "title": "검사 정보도 탈탈 털렸다...공소청 복지사이트 1.4만명 정보 유출",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T08:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275178?sid=102"
     }
    ]
   },
@@ -112,39 +112,39 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-06T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[포토2] 장동혁, 경북서 이틀째 '이재명 탈옥법' 규탄…\"재판 재개해야...",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-06T08:58:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804707"
+    },
+    {
+     "title": "장동혁, '보수의 심장' 구미서 \"李 독재 무너뜨려야\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T08:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261206175219844"
+    },
+    {
      "title": "장동혁 “범죄자 이재명 한 사람 때문에 대한민국 송두리째 무너져 내리...",
      "press": "kwnews.co.kr",
      "publishedAt": "2026-12-06T08:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001235790?sid=100"
-    },
-    {
-     "title": "경북 구미 간 장동혁 “이재명은 대한민국 무너뜨린 주적” 맹비난",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-06T08:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063024?sid=100"
-    },
-    {
-     "title": "구미 찾은 장동혁 “李 대통령, 대법원장 탄핵 도끼로 삼권분립 기둥 무...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-06T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706363?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1991,
-  "matched": 1020,
-  "avgLeadMin": 675,
+  "flagged": 1987,
+  "matched": 1018,
+  "avgLeadMin": 672,
   "recent": [
    {
     "keyword": "가수 김훈 별세",
