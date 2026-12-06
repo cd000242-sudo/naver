@@ -8,11 +8,95 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "이호재 별세",
-          "title": "이호재 별세",
-          "rawKeyword": "이호재 별세",
+          "keyword": "장동혁 구미 5산단",
+          "title": "장동혁 구미 5산단",
+          "rawKeyword": "장동혁 구미 5산단",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "장동혁 한동훈",
+            "장동혁 임기",
+            "장동혁 어묵",
+            "장동혁학력",
+            "5산단로",
+            "구미 날씨",
+            "구미 가볼만한곳",
+            "구미 맛집"
+          ],
+          "expansionSeed": "장동혁"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "수원 kt 대 부산 kcc",
+          "title": "수원 kt 대 부산 kcc",
+          "rawKeyword": "수원 kt 대 부산 kcc",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "수원 날씨",
+            "수원 스타필드",
+            "수원 가볼만한곳",
+            "수원 맛집",
+            "수원 행궁동",
+            "수원역",
+            "수원삼성",
+            "수원fc"
+          ],
+          "expansionSeed": "수원"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "원태인 삼성 잔류 확정",
+          "title": "원태인 삼성 잔류 확정",
+          "rawKeyword": "원태인 삼성 잔류 확정",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "원태인 삼성 잔류",
+            "원태인 잔류",
+            "원태인 nc",
+            "원태인 fa",
+            "원태인 기아",
+            "원태인 책",
+            "원태인 형",
+            "원태인 이적"
+          ],
+          "expansionSeed": "원태인"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "신의 구슬",
+          "title": "신의 구슬",
+          "rawKeyword": "신의 구슬",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "신의 구슬 ott",
+            "신의 구슬 등장인물",
+            "신의 구슬 몇부작",
+            "신의 구슬 나무위키",
+            "신의 구슬 원작",
+            "신의 구슬 넷플릭스",
+            "신의 구슬 재방송",
+            "신의 구슬 윤균상"
+          ],
+          "expansionSeed": "신의 구슬"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "이호재 별세 추모",
+          "title": "이호재 별세 추모",
+          "rawKeyword": "이호재 별세 추모",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "이호재 배우",
@@ -20,199 +104,116 @@
             "이호재 감독",
             "이호재 축구선수",
             "이호재 기자",
-            "별세 뜻",
-            "배우 김혜숙 별세",
-            "김혜자 별세"
+            "추모 뜻",
+            "부산추모공원",
+            "추모 꽃"
           ],
           "expansionSeed": "이호재"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "원태인 삼성 잔류 결정",
-          "title": "원태인 삼성 잔류 결정",
-          "rawKeyword": "원태인 삼성 잔류 결정",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "원태인 잔류",
-            "원태인 nc",
-            "원태인 fa",
-            "원태인 기아",
-            "원태인 책",
-            "원태인 형",
-            "원태인 이적",
-            "nc 원태인"
-          ],
-          "expansionSeed": "원태인"
-        },
-        {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "개혁 민생 법안 촉구",
-          "title": "개혁 민생 법안 촉구",
-          "rawKeyword": "개혁 민생 법안 촉구",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "개혁신당",
-            "개혁 뜻",
-            "갑오개혁",
-            "개혁신당 이기인",
-            "화폐개혁",
-            "을미개혁",
-            "광무개혁",
-            "종교개혁"
-          ],
-          "expansionSeed": "개혁"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "지일주 겹경사 결혼과 합격",
-          "title": "지일주 겹경사 결혼과 합격",
-          "rawKeyword": "지일주 겹경사 결혼과 합격",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "합격의법학원",
-            "진학사 합격예측",
-            "합격부적",
-            "합격다드림",
-            "합격 초콜릿",
-            "정시 합격예측",
-            "나합격",
-            "야구 상무 합격자"
-          ],
-          "expansionSeed": "합격"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "lpba 당구",
-          "title": "lpba 당구",
-          "rawKeyword": "lpba 당구",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "lpba 당구 결과",
-            "lpba 당구 상금",
-            "lpba 당구 일정",
-            "lpba 당구 결승",
-            "lpba 당구대회",
-            "lpba 당구 중계",
-            "lpba 당구 우승자",
-            "lpba 당구대 규격"
-          ],
-          "expansionSeed": "lpba 당구"
-        },
-        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "주가 누르기 방지법 독소조항 삭제",
-          "title": "주가 누르기 방지법 독소조항 삭제",
-          "rawKeyword": "주가 누르기 방지법 독소조항 삭제",
+          "keyword": "추경호 YTN 민영화 소환",
+          "title": "추경호 YTN 민영화 소환",
+          "rawKeyword": "추경호 YTN 민영화 소환",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "주가누르기방지법",
-            "주가누르기",
-            "주식 누르기 방지법",
-            "누르기방지법",
-            "주가누르기법",
-            "주가누르기방지",
-            "주가방지법",
-            "옆머리 누르기"
+            "민영화 뜻",
+            "공기업 민영화",
+            "의료민영화",
+            "공기업 민영화 뜻",
+            "추경호 재판",
+            "추경호 무죄",
+            "이재명 추경호",
+            "소환뜻"
           ],
-          "expansionSeed": "누르기"
+          "expansionSeed": "민영화"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "1박3식찜질방",
-          "title": "1박3식찜질방",
-          "rawKeyword": "1박3식찜질방",
+          "keyword": "지일주 20일 결혼",
+          "title": "지일주 20일 결혼",
+          "rawKeyword": "지일주 20일 결혼",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "1박3식 찜질방",
-            "극한직업1박3식찜질방",
-            "양평 1박3식 찜질방",
-            "1박3식 찜질방 가격",
-            "1박3식 찜질방 양평",
-            "극한작업1박3식찜질방",
-            "1박3식 찜질방 극한직업"
+            "결혼에대하여",
+            "결혼이란",
+            "결혼영어로",
+            "결혼가사",
+            "김승현결혼",
+            "김동현결혼",
+            "권상우결혼",
+            "12월20일"
           ],
-          "expansionSeed": "1박3식찜질방"
+          "expansionSeed": "결혼"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "니달 하산 총살형",
-          "title": "니달 하산 총살형",
-          "rawKeyword": "니달 하산 총살형",
+          "keyword": "파키스탄 광산 인질극",
+          "title": "파키스탄 광산 인질극",
+          "rawKeyword": "파키스탄 광산 인질극",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "니달 하산",
-            "니달리",
-            "니달리 덱",
-            "니달리 스킨",
-            "니달리 증강",
-            "니달리 템트리",
-            "니달리 템",
-            "니달리 아수라장"
+            "파키스탄 수도",
+            "파키스탄 인구",
+            "파키스탄 여행",
+            "파키스탄 언어",
+            "파키스탄 지도",
+            "파키스탄 종교",
+            "파키스탄 국기",
+            "파키스탄어"
           ],
-          "expansionSeed": "니달"
+          "expansionSeed": "파키스탄"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "이병찬 사랑이 온다 발매",
-          "title": "이병찬 사랑이 온다 발매",
-          "rawKeyword": "이병찬 사랑이 온다 발매",
+          "keyword": "젠슨 황 앨리스 황 관계 증언",
+          "title": "젠슨 황 앨리스 황 관계 증언",
+          "rawKeyword": "젠슨 황 앨리스 황 관계 증언",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "사랑이온다",
-            "이병찬갤",
-            "이병찬 마이너",
-            "이병찬 팬카페",
-            "발매트",
-            "욕실발매트",
-            "주방발매트",
-            "규조토 발매트"
+            "젠슨황",
+            "젠슨황 청문회",
+            "젠슨황 국적",
+            "젠슨황 여자",
+            "젠슨황 와이프",
+            "젠슨황 복귀",
+            "젠슨황 스파이",
+            "젠슨황 나무위키"
           ],
-          "expansionSeed": "이병찬"
+          "expansionSeed": "젠슨"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "송해 나",
-          "title": "송해 나",
-          "rawKeyword": "송해 나",
+          "keyword": "경제뉴스",
+          "title": "경제",
+          "rawKeyword": "경제",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "송해 나무위키",
-            "송해나",
-            "송해나 나무위키",
-            "송해나 집",
-            "송해나 옷",
-            "송해나 소개팅",
-            "데프콘 송해나",
-            "모델 송해나"
+            "경제뉴스",
+            "매일경제",
+            "한국경제",
+            "경제 책 추천",
+            "다인경제",
+            "한국경제신문",
+            "매일경제신문",
+            "서울경제"
           ],
-          "expansionSeed": "송해 나"
+          "expansionSeed": "경제"
         }
       ]
     },
@@ -244,11 +245,74 @@
         {
           "id": "daum-2",
           "rank": 2,
+          "keyword": "영케이 직관 경기",
+          "title": "영케이 직관 경기",
+          "rawKeyword": "영케이 직관 경기",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "영케이",
+            "데이식스 영케이",
+            "영케이 나무위키",
+            "전참시 영케이",
+            "영케이 대만",
+            "영케이 더쿠",
+            "경기대학교",
+            "경기떡집"
+          ],
+          "expansionSeed": "영케"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "추경호 소환 조사",
+          "title": "추경호 소환 조사",
+          "rawKeyword": "추경호 소환 조사",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "추경호 재판",
+            "추경호 무죄",
+            "이재명 추경호",
+            "조사 뜻",
+            "조사 예시",
+            "전수조사",
+            "여론조사",
+            "소환뜻"
+          ],
+          "expansionSeed": "추경호"
+        },
+        {
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "원태인 삼성 4년 계약",
+          "title": "원태인 삼성 4년 계약",
+          "rawKeyword": "원태인 삼성 4년 계약",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "원태인 4년",
+            "원태인 nc",
+            "원태인 fa",
+            "원태인 기아",
+            "원태인 책",
+            "원태인 형",
+            "원태인 이적",
+            "nc 원태인"
+          ],
+          "expansionSeed": "원태인"
+        },
+        {
+          "id": "daum-5",
+          "rank": 5,
           "keyword": "신의 구슬",
           "title": "신의 구슬",
           "rawKeyword": "신의 구슬",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "신의 구슬 ott",
@@ -263,97 +327,13 @@
           "expansionSeed": "신의 구슬"
         },
         {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "원태인 삼성 잔류",
-          "title": "원태인 삼성 잔류",
-          "rawKeyword": "원태인 삼성 잔류",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "원태인 삼성 잔류",
-            "원태인 잔류",
-            "원태인 nc",
-            "원태인 fa",
-            "원태인 기아",
-            "원태인 책",
-            "원태인 형",
-            "원태인 이적"
-          ],
-          "expansionSeed": "원태인"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "티파니 서울 콘서트 취소",
-          "title": "티파니 서울 콘서트 취소",
-          "rawKeyword": "티파니 서울 콘서트 취소",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "티파니앤코",
-            "티파니 목걸이",
-            "티파니 반지",
-            "티파니 팔찌",
-            "티파니 변요한",
-            "티파니 귀걸이",
-            "티파니 소녀시대",
-            "티파니 영"
-          ],
-          "expansionSeed": "티파니"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "이찬원 전참시 출격",
-          "title": "이찬원 전참시 출격",
-          "rawKeyword": "이찬원 전참시 출격",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "이찬원예비신부",
-            "이찬원 콘서트",
-            "이찬원 갤러리",
-            "이찬원 나무위키",
-            "이찬원 팬카페",
-            "이찬원 간장계란밥",
-            "이찬원 노래",
-            "이찬원 콘드로이친"
-          ],
-          "expansionSeed": "이찬원"
-        },
-        {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "은평구 청소차 끼임 사고",
-          "title": "은평구 청소차 끼임 사고",
-          "rawKeyword": "은평구 청소차 끼임 사고",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "청소차사고",
-            "은평구청",
-            "은평구 날씨",
-            "은평구 맛집",
-            "은평구 아파트",
-            "은평구 한옥마을",
-            "은평구립도서관",
-            "은평구 진관사"
-          ],
-          "expansionSeed": "은평구"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
           "keyword": "김훈 별세",
           "title": "김훈 별세",
           "rawKeyword": "김훈 별세",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 95,
           "source": "daum",
           "expansions": [
             "김훈 셰프",
@@ -366,6 +346,27 @@
             "김훈수내과"
           ],
           "expansionSeed": "김훈"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "김민석 당 단결",
+          "title": "김민석 당 단결",
+          "rawKeyword": "김민석 당 단결",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "김민석 국무총리",
+            "멜로망스 김민석",
+            "김민석 직무정지",
+            "김민석 신천지",
+            "김민석 사퇴",
+            "김민석 배우",
+            "김민석 동생",
+            "김민석 김우석"
+          ],
+          "expansionSeed": "김민석"
         },
         {
           "id": "daum-8",
@@ -387,43 +388,44 @@
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "지일주 결혼",
-          "title": "지일주 결혼",
-          "rawKeyword": "지일주 결혼",
+          "keyword": "티파니 영 서울 콘서트 취소",
+          "title": "티파니 영 서울 콘서트 취소",
+          "rawKeyword": "티파니 영 서울 콘서트 취소",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "결혼에대하여",
-            "결혼이란",
-            "결혼영어로",
-            "결혼가사",
-            "김승현결혼",
-            "김동현결혼",
-            "권상우결혼"
+            "티파니앤코",
+            "티파니 목걸이",
+            "티파니 반지",
+            "티파니 팔찌",
+            "티파니 변요한",
+            "티파니 귀걸이",
+            "티파니 소녀시대",
+            "티파니 영"
           ],
-          "expansionSeed": "결혼"
+          "expansionSeed": "티파니"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "한동훈 한준호 비판",
-          "title": "한동훈 한준호 비판",
-          "rawKeyword": "한동훈 한준호 비판",
+          "keyword": "유튜브 AI 음악 수익 제외",
+          "title": "유튜브 AI 음악 수익 제외",
+          "rawKeyword": "유튜브 AI 음악 수익 제외",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "한동훈 복당",
-            "한동훈프로필",
-            "한동훈 가처분",
-            "한동훈팬카페",
-            "한동훈 장인",
-            "한동훈 관련주",
-            "장동혁 한동훈",
-            "한동훈 영주"
+            "유튜브 프리미엄",
+            "유튜브 음원추출",
+            "유튜브 뮤직",
+            "유튜브 오류",
+            "유튜브 리캡",
+            "유튜브 다운로드",
+            "유튜브 pip모드",
+            "유튜브 백그라운드"
           ],
-          "expansionSeed": "한동훈"
+          "expansionSeed": "유튜브"
         }
       ]
     },
@@ -434,107 +436,104 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "신의 구슬",
-          "title": "신의 구슬",
-          "rawKeyword": "신의 구슬",
+          "keyword": "장동혁 구미 5산단",
+          "title": "장동혁 구미 5산단",
+          "rawKeyword": "장동혁 구미 5산단",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "신의 구슬 ott",
-            "신의 구슬 등장인물",
-            "신의 구슬 몇부작",
-            "신의 구슬 나무위키",
-            "신의 구슬 원작",
-            "신의 구슬 넷플릭스",
-            "신의 구슬 재방송",
-            "신의 구슬 윤균상"
+            "장동혁 한동훈",
+            "장동혁 임기",
+            "장동혁 어묵",
+            "장동혁학력",
+            "5산단로",
+            "구미 날씨",
+            "구미 가볼만한곳",
+            "구미 맛집"
           ],
-          "expansionSeed": "신의 구슬"
+          "expansionSeed": "장동혁"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "AI 청년 신입",
-          "title": "AI 청년 신입",
-          "rawKeyword": "AI 청년 신입",
+          "keyword": "유러피언 크리스마스 마켓",
+          "title": "유러피언 크리스마스 마켓",
+          "rawKeyword": "유러피언 크리스마스 마켓",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "AI 안경",
-            "신입사원 강회장",
-            "신입사원",
-            "신입사관 구해령",
-            "신입생",
-            "신입감독",
-            "중고신입",
-            "신입 채용"
+            "유러피언 크리스마스 마켓 2025",
+            "유러피언 크리스마스 마켓 후기",
+            "유러피언 크리스마스 마켓 2026",
+            "유러피언 크리스마스 마켓 주차",
+            "유러피언 크리스마스 마켓 위치"
           ],
-          "expansionSeed": "AI"
+          "expansionSeed": "유러피언 크리스마스 마켓"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "정청래 전 대표",
-          "title": "정청래 전 대표",
-          "rawKeyword": "정청래 전 대표",
+          "keyword": "급등 내구재 물가",
+          "title": "급등 내구재 물가",
+          "rawKeyword": "급등 내구재 물가",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "정청래파",
-            "정청래계",
-            "대표기도문",
-            "국가대표",
-            "블랙컴뱃 대표",
-            "법관대표회의",
-            "하나증권 대표",
-            "이장언 대표"
+            "급등 뜻",
+            "급등주",
+            "미국 급등주",
+            "성장급등기",
+            "급등주 뜻",
+            "코스피 급등",
+            "급등락",
+            "급등주 단타"
           ],
-          "expansionSeed": "정청래"
+          "expansionSeed": "급등"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "한준호",
-          "title": "한준호",
-          "rawKeyword": "한준호",
+          "keyword": "81년 총살형 집행했다",
+          "title": "81년 총살형 집행했다",
+          "rawKeyword": "81년 총살형 집행했다",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호의원",
-            "한준호 아나운서",
-            "한준호 국회의원",
-            "한준호 프로필",
-            "한준호 학력",
-            "한준호 행안부장관"
+            "81년생 나이",
+            "81년생 띠",
+            "81년생 연예인",
+            "81년생",
+            "81년 띠",
+            "81년생 만나이",
+            "81년 나이",
+            "81년생 삼재"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "81년"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "금융자산 10억 부자",
-          "title": "금융자산 10억 부자",
-          "rawKeyword": "금융자산 10억 부자",
+          "keyword": "지일주 20일 결혼",
+          "title": "지일주 20일 결혼",
+          "rawKeyword": "지일주 20일 결혼",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "금융자산 10억",
-            "금융자산 뜻",
-            "금융자산 종류",
-            "금융자산관리사",
-            "숨은금융자산찾기",
-            "금융자산 5억",
-            "금융자산 20억",
-            "금융자산이란"
+            "결혼에대하여",
+            "결혼이란",
+            "결혼영어로",
+            "결혼가사",
+            "김승현결혼",
+            "김동현결혼",
+            "권상우결혼",
+            "12월20일"
           ],
-          "expansionSeed": "금융자산"
+          "expansionSeed": "결혼"
         }
       ]
     },
@@ -2049,11 +2048,185 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+          "title": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+          "rawKeyword": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+          "description": "스타뉴스 최신 기사 · 단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120614025511782",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "재회하다",
+            "재회노래",
+            "헤어진남자친구재회",
+            "재회방법",
+            "이별후재회",
+            "재회상담",
+            "남궁옥분재회",
+            "이렇게 좋아해본적"
+          ],
+          "expansionSeed": "이렇게",
+          "ago": "8분 전",
+          "agoMinutes": 8,
+          "publishedLabel": "2026-12-06T06:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614025511782_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회 최신 이슈와 핵심 내용 정리",
+              "home": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회, 단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회 관련 확인할 점",
+              "topic": "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/06/2026120614025511782",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614025511782_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "단독 \"이렇게 큰 축제라니..\" 박지환, TXT 연준과 가오슝 재회"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T06:09:36.613Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+          "title": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+          "rawKeyword": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+          "description": "스타뉴스 최신 기사 · '기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/06/2026120614391699286",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "김우빈 야구 드라마",
+            "김우빈 신민아",
+            "김우빈 나무위키",
+            "김우빈 투병",
+            "김우빈 드라마",
+            "김우빈 결혼식",
+            "김우빈 향수",
+            "김우빈 이종석"
+          ],
+          "expansionSeed": "김우빈",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-06T05:52:18.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614391699286_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까 최신 이슈와 핵심 내용 정리",
+              "home": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까, '기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까 관련 확인할 점",
+              "topic": "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/06/2026120614391699286",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614391699286_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'기프트' 김우빈, '폐부 위기' 덕천고 야구부 살릴 동아줄 찾을까"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T06:09:36.613Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+          "title": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+          "rawKeyword": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+          "description": "스타뉴스 최신 기사 · 도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120614171693282",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "kt 달달혜택",
+            "달달몰",
+            "달달구리",
+            "달달하지",
+            "달닭",
+            "달달룸",
+            "카페달달",
+            "케이크달달"
+          ],
+          "expansionSeed": "달달",
+          "ago": "30분 전",
+          "agoMinutes": 30,
+          "publishedLabel": "2026-12-06T05:38:38.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614171693282_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달' 최신 이슈와 핵심 내용 정리",
+              "home": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달', 도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달' 관련 확인할 점",
+              "topic": "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/06/2026120614171693282",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120614171693282_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "도끼♥이하이, 하와이서 수영장→쇼핑 데이트..손 꼭 잡고 '달달'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T06:09:36.613Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "이태성, 류효영과 결혼 안 하면 대역죄인?..\"'신랑수업' 대본이면 은퇴\"",
           "title": "이태성, 류효영과 결혼 안 하면 대역죄인?..\"'신랑수업' 대본이면 은퇴\"",
           "rawKeyword": "이태성, 류효영과 결혼 안 하면 대역죄인?..\"'신랑수업' 대본이면 은퇴\"",
           "description": "스타뉴스 최신 기사 · 이태성, 류효영과 결혼 안 하면 대역죄인?..\"'신랑수업' 대본이면 은퇴\"",
-          "priority": 100,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120613495338405",
           "sourceLabel": "스타뉴스",
@@ -2068,8 +2241,8 @@
             "이태성 류효영"
           ],
           "expansionSeed": "이태성",
-          "ago": "1분 전",
-          "agoMinutes": 1,
+          "ago": "59분 전",
+          "agoMinutes": 59,
           "publishedLabel": "2026-12-06T05:08:48.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120613495338405_1.jpg",
           "insight": {
@@ -2105,13 +2278,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'굿파트너2' 지승현, 또 사과 영상 공개..장나라 \"안 돼 돌아가\"",
           "title": "'굿파트너2' 지승현, 또 사과 영상 공개..장나라 \"안 돼 돌아가\"",
           "rawKeyword": "'굿파트너2' 지승현, 또 사과 영상 공개..장나라 \"안 돼 돌아가\"",
           "description": "스타뉴스 최신 기사 · '굿파트너2' 지승현, 또 사과 영상 공개..장나라 \"안 돼 돌아가\"",
-          "priority": 99,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120613361649627",
           "sourceLabel": "스타뉴스",
@@ -2126,8 +2299,8 @@
             "굿파트너2 몇부작"
           ],
           "expansionSeed": "굿파트너2",
-          "ago": "22분 전",
-          "agoMinutes": 22,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T04:48:32.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120613361649627_1.jpg",
           "insight": {
@@ -2163,13 +2336,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "단독 원빈 눈빛에 반했다..라이즈의 성장 서사 \"독감 딛고 퍼포먼스 대상\"",
           "title": "단독 원빈 눈빛에 반했다..라이즈의 성장 서사 \"독감 딛고 퍼포먼스 대상\"",
           "rawKeyword": "단독 원빈 눈빛에 반했다..라이즈의 성장 서사 \"독감 딛고 퍼포먼스 대상\"",
           "description": "스타뉴스 최신 기사 · 단독 원빈 눈빛에 반했다..라이즈의 성장 서사 \"독감 딛고 퍼포먼스 대상\"",
-          "priority": 98,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120512570842338",
           "sourceLabel": "스타뉴스",
@@ -2184,8 +2357,8 @@
             "원빈 리즈"
           ],
           "expansionSeed": "원빈",
-          "ago": "23분 전",
-          "agoMinutes": 23,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T04:47:34.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120512570842338_1.jpg",
           "insight": {
@@ -2221,13 +2394,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "故 이호재, 별세 전날까지 무대 섰다..연극 잠정 중단 \"애도의 시간\"",
           "title": "故 이호재, 별세 전날까지 무대 섰다..연극 잠정 중단 \"애도의 시간\"",
           "rawKeyword": "故 이호재, 별세 전날까지 무대 섰다..연극 잠정 중단 \"애도의 시간\"",
           "description": "스타뉴스 최신 기사 · 故 이호재, 별세 전날까지 무대 섰다..연극 잠정 중단 \"애도의 시간\"",
-          "priority": 97,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120613121154338",
           "sourceLabel": "스타뉴스",
@@ -2242,8 +2415,8 @@
             "워렌버핏 별세"
           ],
           "expansionSeed": "이호재",
-          "ago": "42분 전",
-          "agoMinutes": 42,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T04:28:29.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120613121154338_1.jpg",
           "insight": {
@@ -2279,13 +2452,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'2년 연속 AAA 특수' 가오슝..지하철 기록 경신·호텔값 2배",
           "title": "'2년 연속 AAA 특수' 가오슝..지하철 기록 경신·호텔값 2배",
           "rawKeyword": "'2년 연속 AAA 특수' 가오슝..지하철 기록 경신·호텔값 2배",
           "description": "스타뉴스 최신 기사 · '2년 연속 AAA 특수' 가오슝..지하철 기록 경신·호텔값 2배",
-          "priority": 96,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120613151833258",
           "sourceLabel": "스타뉴스",
@@ -2300,8 +2473,8 @@
             "연속극"
           ],
           "expansionSeed": "2년",
-          "ago": "45분 전",
-          "agoMinutes": 45,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T04:25:06.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120613151833258_6.jpg",
           "insight": {
@@ -2337,13 +2510,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "유재석, 운동회에 민원 넣는 어른들에 한숨..\"그게 말이 되냐\"",
           "title": "유재석, 운동회에 민원 넣는 어른들에 한숨..\"그게 말이 되냐\"",
           "rawKeyword": "유재석, 운동회에 민원 넣는 어른들에 한숨..\"그게 말이 되냐\"",
           "description": "스타뉴스 최신 기사 · 유재석, 운동회에 민원 넣는 어른들에 한숨..\"그게 말이 되냐\"",
-          "priority": 95,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/06/2026120612555249679",
           "sourceLabel": "스타뉴스",
@@ -2358,8 +2531,8 @@
             "유재석캠프"
           ],
           "expansionSeed": "유재석",
-          "ago": "59분 전",
-          "agoMinutes": 59,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T04:10:56.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120612555249679_1.jpg",
           "insight": {
@@ -2395,13 +2568,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'런닝맨' 10분 확대 편성..나연·채령·원희, 걸그룹 3인방 등판",
           "title": "'런닝맨' 10분 확대 편성..나연·채령·원희, 걸그룹 3인방 등판",
           "rawKeyword": "'런닝맨' 10분 확대 편성..나연·채령·원희, 걸그룹 3인방 등판",
           "description": "스타뉴스 최신 기사 · '런닝맨' 10분 확대 편성..나연·채령·원희, 걸그룹 3인방 등판",
-          "priority": 94,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/06/2026120611510433302",
           "sourceLabel": "스타뉴스",
@@ -2416,8 +2589,8 @@
             "등판 이레즈미"
           ],
           "expansionSeed": "런닝맨",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-06T02:53:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611510433302_1.jpg",
           "insight": {
@@ -2451,176 +2624,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-06T05:11:40.758Z"
           }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "리센느(RESCENE), '가오슝~ 야~호'",
-          "title": "리센느(RESCENE), '가오슝~ 야~호'",
-          "rawKeyword": "리센느(RESCENE), '가오슝~ 야~호'",
-          "description": "스타뉴스 최신 기사 · 리센느(RESCENE), '가오슝~ 야~호'",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120611313389322",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "가오슝 날씨",
-            "가오슝 항공권",
-            "가오슝 여행",
-            "대만 가오슝",
-            "가오슝 맛집",
-            "가오슝 호텔",
-            "가오슝 치진섬",
-            "가오슝 쇼핑"
-          ],
-          "expansionSeed": "가오슝",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-06T02:33:02.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611313389322_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "리센느(RESCENE), '가오슝~ 야~호' 최신 이슈와 핵심 내용 정리",
-              "home": "리센느(RESCENE), '가오슝~ 야~호', 리센느(RESCENE), '가오슝~ 야~호' 관련 확인할 점",
-              "topic": "리센느(RESCENE), '가오슝~ 야~호'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 리센느(RESCENE), '가오슝~ 야~호'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120611313389322",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611313389322_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "리센느(RESCENE), '가오슝~ 야~호'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T05:11:40.758Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "&TEAM(앤팀), '차도남들'",
-          "title": "&TEAM(앤팀), '차도남들'",
-          "rawKeyword": "&TEAM(앤팀), '차도남들'",
-          "description": "스타뉴스 최신 기사 · &TEAM(앤팀), '차도남들'",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120611295115513",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "차도남 드라마"
-          ],
-          "expansionSeed": "차도남들",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-06T02:31:15.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611295115513_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "&TEAM(앤팀), '차도남들' 최신 이슈와 핵심 내용 정리",
-              "home": "&TEAM(앤팀), '차도남들', &TEAM(앤팀), '차도남들' 관련 확인할 점",
-              "topic": "&TEAM(앤팀), '차도남들'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · &TEAM(앤팀), '차도남들'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120611295115513",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611295115513_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "&TEAM(앤팀), '차도남들'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T05:11:40.758Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-          "title": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-          "rawKeyword": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-          "description": "스타뉴스 최신 기사 · KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/06/2026120611280977464",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "사나다 10용사 SHADOWS OF THE TEN NINJA",
-            "kiss n tell",
-            "kiss",
-            "kiss 논문",
-            "kiss of life",
-            "kiss kiss kiss 가사",
-            "kisskh",
-            "kiss and tell"
-          ],
-          "expansionSeed": "KISS",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-06T02:29:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611280977464_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~' 최신 이슈와 핵심 내용 정리",
-              "home": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~', KISS OF LIFE(키스오브라이프), '가오슝 퀸~' 관련 확인할 점",
-              "topic": "KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · KISS OF LIFE(키스오브라이프), '가오슝 퀸~'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/06/2026120611280977464",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120611280977464_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "KISS OF LIFE(키스오브라이프), '가오슝 퀸~'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T05:11:40.758Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-06T05:13:48.471Z"
+  "updatedAt": "2026-12-06T06:11:31.365Z"
 }
