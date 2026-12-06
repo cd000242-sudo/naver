@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T05:19:14.949Z",
+ "builtAt": "2026-12-06T05:29:17.407Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "주가 누르기 방지법 독소조항 삭제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-06T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령 ‘주가누르기 방지법’ 직접 수정 지시…靑 “독소조항 걷어...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773879?sid=100"
+    },
     {
      "title": "靑 “李대통령 지시로 ‘주가 누르기 방지법’ 독조소항 삭제”",
      "press": "siminilbo.co.kr",
@@ -33,12 +39,39 @@
      "press": "jeonmae.co.kr",
      "publishedAt": "2026-12-06T05:00:00.000Z",
      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319416"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T04:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의 구슬' 안보현X이성민X하윤경, 호송 작전 돌입",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T05:28:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612060058"
     },
     {
-     "title": "李대통령 '주가 누르기 방지법' 독소조항 손질…상속세 상한 삭제 지시",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-06T04:48:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890837"
+     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T04:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308685"
+    },
+    {
+     "title": "SLL, '신의 구슬' OST Part.1 이홍기 '타올라' 공개!",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-06T04:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524173"
     }
    ]
   },
@@ -75,35 +108,34 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "앤트로픽",
    "sources": [
-    "nate",
-    "daum"
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T04:06:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T04:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308685"
+     "title": "오픈AI·앤트로픽, 양자내성암호 전환 2027년 상반기로 앞당겨",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-06T05:12:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261206500204"
     },
     {
-     "title": "SLL, '신의 구슬' OST Part.1 이홍기 '타올라' 공개!",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T04:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524173"
+     "title": "\"수년 뒤면 된다더니…\" 앤트로픽·오픈AI 보안 일정 앞당긴 까닭",
+     "press": "fortunekorea.co.kr",
+     "publishedAt": "2026-12-06T05:00:00.000Z",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55008"
     },
     {
-     "title": "신의 구슬 줄거리…OTT·등장인물",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T04:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060052"
+     "title": "오픈AI·앤트로픽, 기존 인터넷 보안에 경고등⋯암호체계 교체 속도",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-06T04:42:00.000Z",
+     "link": "https://www.viva100.com/article/20261206500453"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-06T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘오라리오’ 부른 80년대 인기 가수 김훈 별세",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T05:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153519"
+    },
     {
      "title": "1980년대 히트곡 '오라리오' 가수 김훈 별세",
      "press": "tvdaily.co.kr",
@@ -130,12 +168,38 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-06T04:37:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005649969"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 구미 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁은 TK·한동훈은 PK…불붙은 주도권 경쟁",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-06T04:56:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027526"
     },
     {
-     "title": "가요계·연극계 함께 울었다…시대 빛낸 김훈·이호재 같은 날 별세",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-06T04:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285719"
+     "title": "장동혁, 구미 방문…국가 5산단 현장 찾아",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482739?sid=100"
+    },
+    {
+     "title": "국가5산단 조성 현황 설명 듣는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329145?sid=100"
     }
    ]
   }
