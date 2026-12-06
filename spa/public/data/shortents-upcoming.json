@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T08:40:17.793Z",
+ "builtAt": "2026-12-06T08:50:20.800Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,50 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "한준호 경솔한 사과",
+   "keyword": "이 대통령 부부, 청와대 입주",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-06T07:12:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "학력누락서 인종비하로 한준호 논란 '일파만파'",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774028?sid=100"
-    },
-    {
-     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T08:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442796?sid=104"
-    },
-    {
-     "title": "한준호 \"제일 더러운 인종\" 과거 발언, 외신서 사과",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T08:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275179?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 부부, 청와대 입주 1672일 만",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 24,
+   "articles90": 28,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-06T07:11:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-06T07:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 부부, 한남동 떠나 청와대 관저 입주…1672일 만",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-06T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166902?sid=100"
+    },
     {
      "title": "이재명 대통령 부부, 청와대 관저 입주…4년 7개월 만에 완전 복귀",
      "press": "weekly.chosun.com",
@@ -66,25 +39,50 @@
      "press": "kyongbuk.co.kr",
      "publishedAt": "2026-12-06T08:36:00.000Z",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093256"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 우박 피해",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T07:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주 서귀포에 골프공 크기 우박...유리창 깨지고 교통사고 잇따라",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2026-12-06T08:48:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603344"
     },
     {
-     "title": "李대통령 부부, 청와대 관저 입주 완료…4년 212일 만에 복귀",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-06T08:34:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890871"
+     "title": "서귀포 덮친 우박…차량 파손·농작물 피해",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-06T08:42:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850403"
+    },
+    {
+     "title": "5분간 귤만한 우박 '와르르'…차량 유리창 박살 초토화된 제주도",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362493?sid=102"
     }
    ]
   },
   {
    "keyword": "공소청 개인정보 유출",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-06T07:14:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T07:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,80 +107,15 @@
    ]
   },
   {
-   "keyword": "제주 우박 피해",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T07:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“탁구공만 하네”… 제주에 우박 피해 잇따라",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969794?sid=103"
-    },
-    {
-     "title": "겨울 호우·우박에 양파·감귤 피해 신고…농식품부 긴급점검",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366266?sid=101"
-    },
-    {
-     "title": "골프공만한 우박이 제주에 ‘와다다다’…차유리 깨지고 감귤 상처나고...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-06T08:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706371?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "YTN 민영화 의혹 조사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T07:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내란 특수본, ‘YTN 민영화 부당 개입 의혹’ 추경호 소환 조사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307714?sid=102"
-    },
-    {
-     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사중",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-06T08:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787539"
-    },
-    {
-     "title": "내란특수본, 'YTN 민영화 부당개입' 추경호 소환조사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T08:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933583?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T07:14:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,45 +138,13 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003706363?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "아일릿 체포하겠어 1위 감사해",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T07:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아일릿, '체포하겠어'로 '음중' 1위…음악방송 5관왕 달성",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-06T07:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330320"
-    },
-    {
-     "title": "아일릿 '체포하겠어' 롱런 인기 속 '인기가요' 1위 \"글릿 너무 감사해\"[...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T07:30:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796541691532150007"
-    },
-    {
-     "title": "아일릿, ‘체포하겠어’ 롱런 ing…‘음악중심’ 이어 ‘인기가요’도...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-06T07:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545473"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1994,
-  "matched": 1023,
-  "avgLeadMin": 673,
+  "flagged": 1991,
+  "matched": 1020,
+  "avgLeadMin": 675,
   "recent": [
    {
     "keyword": "가수 김훈 별세",
