@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T23:43:57.728Z",
+ "builtAt": "2026-12-06T23:54:00.938Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "이스라엘 아이젠코트 연정 시한",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T22:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네타냐후 19년 집권 막 내리나…이스라엘 야권, 새 정부 구성 완료",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215483?sid=104"
+    },
+    {
+     "title": "이스라엘 야권 아이젠코트, 정부 구성 통보...네타냐후 실각 갈림길",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-06T23:52:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569228"
+    },
+    {
+     "title": "네타냐후 실각 가시화…아이젠코트, '소수 정부' 선언",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-06T23:46:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546171"
+    }
+   ]
+  },
   {
    "keyword": "전도연, LA 주연상 수상",
    "sources": [
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 4,
+   "recent20": 5,
    "press": 18,
-   "firstArticleAt": "2026-12-06T22:16:00.000Z",
+   "firstArticleAt": "2026-12-06T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"오스카가 보인다\"...전도연, 뉴욕 이어 LA비평가협회도 주연상",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275216?sid=104"
+     "title": "뉴욕 휩쓴 전도연, LA비평가협회 주연상 쾌거",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T23:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285819"
     },
     {
-     "title": "전도연, 뉴욕 이어 LA도 휩쓸었다…美 3대 비평가상 2관왕",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T23:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005774095"
+     "title": "'가능한 사랑', LA비평가협회서도 2관왕…전도연 주연상",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-06T23:44:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106970"
     },
     {
-     "title": "‘가능한 사랑’, LA비평가협회서도 각본상·주연상 2관왕…오스카 ‘성...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-06T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767840?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 아이젠코트 연정 시한",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T22:18:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"아들처럼 딸도 죽을 수 있다\"…이란 해커, 이스라엘 차기 총리 후보 협...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-06T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163176?sid=104"
-    },
-    {
-     "title": "아이젠코트, 이스라엘 새 정부 구성 공식 통보…네타냐후 퇴진 눈앞",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-06T23:28:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245274"
-    },
-    {
-     "title": "이스라엘 야권 '소수 정부' 구성 선언…'19년 집권' 네타냐후 실각 임박",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655699?sid=104"
+     "title": "전도연, 美 LA비평가협회 주연상…미국 3대 비평가협회상 2관왕",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006421086"
     }
    ]
   },
@@ -80,29 +80,62 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 4,
+   "recent20": 6,
    "press": 14,
-   "firstArticleAt": "2026-12-06T22:19:00.000Z",
+   "firstArticleAt": "2026-12-06T22:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "판사들 집단 반발 확산…서울중앙지법도 '조희대 탄핵' 회의",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362606?sid=102"
+     "title": "민주당, 조희대 탄핵 절차 본격화...국민의힘 저지 총력",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-06T23:52:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49544"
     },
     {
-     "title": "[속보] ‘전국 최대’ 서울중앙지법, 오늘 연쇄 판사회의…‘曺 탄핵 반...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163231?sid=102"
+     "title": "'조희대 탄핵' 관련 법원 판사회의 잇따라 … 서울중앙지법, 오늘 다 모...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-06T23:48:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750026.html"
     },
     {
-     "title": "'조희대 탄핵' 갈등 격화…서울중앙지법 판사들 '집단 논의'",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-06T23:36:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230852"
+     "title": "서울중앙지법 오늘 잇따라 판사회의··· ‘조희대 탄핵’ 관련 입장 논...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-06T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487364?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T23:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안보현X이성민 ‘신의 구슬’ 2회만 4.5% 기세 올랐다 [차트IS]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T23:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545529"
+    },
+    {
+     "title": "'신의 구슬' 안보현·이성민, 시청률 4.5%…'문무'와 사극 경쟁",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T23:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295133"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 이성민과 대립→방패 뚫렸다⋯시청률 4.5%",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-06T23:26:00.000Z",
+     "link": "http://www.joynews24.com/view/2034382"
     }
    ]
   },
@@ -111,18 +144,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T22:18:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "자산운용사, 3분기 순익 94% 급감…10곳 중 6곳 적자",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-06T23:38:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730847"
+     "title": "증시 조정에 자산운용사 3분기 순익 1740억 원…93.5% 급감",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-06T23:44:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612070014"
     },
     {
      "title": "증시 조정에 자산운용사 3분기 순익 90% 넘게 급감",
@@ -131,10 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002442985?sid=101"
     },
     {
-     "title": "자산운용사 321곳 3분기 적자…석 달 새 101곳 증가",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-06T23:14:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=63383"
+     "title": "자산운용사, 3분기 순익 94% 급감…10곳 중 6곳 적자",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-06T23:38:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730847"
     }
    ]
   },
@@ -143,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T22:15:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,109 +204,12 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T23:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 안보현, 이성민과 대립→방패 뚫렸다⋯시청률 4.5%",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-06T23:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2034382"
-    },
-    {
-     "title": "[S기획] 안보현 주연 '신의 구슬' 첫 방송 어땠나…사극 흥행의 새 길 열...",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-06T23:18:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604000"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 화살에 방패 뚫렸다 '아찔 엔딩'...자체 최고 4.5% ...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-06T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021558"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 인공위성 알고리즘 거짓말",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T22:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“한준호, 데이콤서 인공위성 알고리즘 짰다더니, 통신요금 시스템 개발...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-06T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053874?sid=100"
-    },
-    {
-     "title": "\"인공위성 알고리즘 개발했다던 한준호, 또 거짓말\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981483?sid=100"
-    },
-    {
-     "title": "한준호 \"인공위성 알고리즘 개발 연구원\"했다고…박정훈 \"또 거짓말...전...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-06T22:22:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327539/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T22:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박은빈X김재원, 궁중 로맨스 온다..'궁에는 개꽃이 산다' 캐스팅 [공식]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-06T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493601"
-    },
-    {
-     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T22:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
-    },
-    {
-     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-06T22:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330352"
-    }
-   ]
-  },
-  {
    "keyword": "리트 출제 위원 해고 정당",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-06T22:36:00.000Z",
    "exclusive": false,
@@ -306,7 +242,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-06T22:35:00.000Z",
    "exclusive": false,
@@ -331,45 +267,13 @@
      "link": "https://m.sports.naver.com/wfootball/article/413/0000227766"
     }
    ]
-  },
-  {
-   "keyword": "신세계百, VIP 기프트카드 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발레파킹·멤버스바까지 선물...신세계百, VIP 결합 기프트카드 출시",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615059?sid=101"
-    },
-    {
-     "title": "\"발렛파킹도 선물하세요\"…신세계百, VIP 패스 담은 기프트카드 출시",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852626?sid=101"
-    },
-    {
-     "title": "“오늘은 나도 백화점 VIP”…신세계百, 기프트카드 스페셜 패키지 선봬",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-06T22:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733242?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1930,
-  "matched": 992,
-  "avgLeadMin": 663,
+  "flagged": 1926,
+  "matched": 989,
+  "avgLeadMin": 662,
   "recent": [
    {
     "keyword": "죽음",
