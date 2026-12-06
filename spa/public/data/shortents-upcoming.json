@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T06:19:33.347Z",
+ "builtAt": "2026-12-06T06:29:36.458Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,74 +15,75 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 30,
+   "articles90": 32,
+   "recent20": 7,
+   "press": 32,
    "firstArticleAt": "2026-12-06T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내란특수본, 추경호 대구시장 소환조사… YTN 민영화 부당개입 의혹",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-06T06:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706338?sid=102"
+     "title": "[속보]내란특수본, 추경호 또 소환…‘YTN 민영화 부당개입 의혹’ 조사...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-06T06:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369801?sid=102"
     },
     {
-     "title": "내란 특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-06T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143727?sid=102"
+     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 대구시장 소환",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614852?sid=102"
     },
     {
-     "title": "내란특수본, 'YTN 민영화 개입 의혹' 추경호 대구시장 첫 소환",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T06:13:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000109"
+     "title": "'YTN 민영화 개입 의혹' 추경호 대구시장, 피의자 소환 조사",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-06T06:20:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219568"
     }
    ]
   },
   {
-   "keyword": "기자간담회 정점식 원내대표",
+   "keyword": "정점식 원내대표 기자간담회",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 10,
+   "articles90": 32,
+   "recent20": 7,
+   "press": 13,
    "firstArticleAt": "2026-12-06T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식, 與 조희대 탄핵 추진에 \"'냥이 주권정부'가 사회 모든 제도·시...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366167?sid=100"
+     "title": "정점식, 與 법원장 국회 소환 움직임에 “헌재까지 압박하려는 것”",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-06T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493722?sid=100"
     },
     {
-     "title": "정점식 \"사법부, 與 '조희대 탄핵 추진' 맞서 李 재판 재개해야\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-06T06:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261206144918511"
+     "title": "정점식 \"대법원장 탄핵추진 여당, 헌재에도 공개 협박...조폭 행태\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T06:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442774?sid=100"
     },
     {
-     "title": "정점식 \"與, 법원장 국회로 불러 헌재까지 압박\"…한준호 지명 철회 촉...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-06T06:12:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261206500212"
+     "title": "정점식 \"민주, 헌법재판소 공개 압박‥조폭 행태와 같아\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-06T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540283?sid=100"
     }
    ]
   },
   {
    "keyword": "티파니 영 서울 콘서트 취소",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T04:57:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T05:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -107,28 +108,61 @@
    ]
   },
   {
+   "keyword": "경제",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T06:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"경제 활성화, 관광산업 발전 다짐\"",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-06T06:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850350"
+    },
+    {
+     "title": "횡성군의회 행정 감사…경제·문화관광·농업·산림 점검",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-06T06:24:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612060025"
+    },
+    {
+     "title": "[단독] 한미의원연맹, 12일 방미…美 중간선거 후 경제·안보 현안 점검",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689853?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "파키스탄 광산 인질극",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-06T05:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442773?sid=104"
+    },
+    {
      "title": "파키스탄 광산 인질극 24시간 만에 종료…외국인 등 9명 사망",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-06T05:44:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090416"
-    },
-    {
-     "title": "파키스탄 광산 인질극 24시간 만에 진압...인질 8명·군인 1명 사망",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442758?sid=104"
     },
     {
      "title": "파키스탄 광산 인질극 진압… 외국인 3명 등 8명 사망",
@@ -137,111 +171,13 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001209708?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "경제",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T06:04:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[단독] 한미의원연맹, 12일 방미…美 중간선거 후 경제·안보 현안 점검",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689853?sid=100"
-    },
-    {
-     "title": "충남경제진흥원, 기업인 모임'오신지우'와 지역사회 나눔 실천",
-     "press": "cctimes.kr",
-     "publishedAt": "2026-12-06T06:06:00.000Z",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=940816"
-    },
-    {
-     "title": "충남 청양군지역활성화재단, 농촌 경제·사회서비스 활성화를 위한 역량...",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-06T06:04:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115733"
-    }
-   ]
-  },
-  {
-   "keyword": "미국, 81년 만 총살형",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T05:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "13명 목숨 빼앗은 육군 소령…미국은 '이런 방식'으로 사형 집행",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-06T06:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180785"
-    },
-    {
-     "title": "미군 총살형 81년 만에 부활…군 기지 총기 난사범 처형",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-06T06:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163093?sid=104"
-    },
-    {
-     "title": "미군, '포트후드 총기 난사' 니달 하산 총살형 집행...2차 세계대전 후 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T05:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000085"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 구미 5산단",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T04:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 구미 방문…국가 5산단 현장 찾아",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482739?sid=100"
-    },
-    {
-     "title": "구미 찾은 장동혁 \"신공항 국비 지원 촉구\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366085?sid=102"
-    },
-    {
-     "title": "국가5산단 조성 현황 설명 듣는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329145?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1997,
-  "matched": 1013,
-  "avgLeadMin": 646,
+  "flagged": 1995,
+  "matched": 1012,
+  "avgLeadMin": 647,
   "recent": [
    {
     "keyword": "비행기",
