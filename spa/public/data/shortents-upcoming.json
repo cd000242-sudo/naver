@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T15:01:18.807Z",
+ "builtAt": "2026-12-06T15:11:22.264Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,40 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "제5차 국가철도망 계획 반영",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 7,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T13:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "달빛철도, 계획에는 올랐지만 출발선에 멈췄다",
+     "press": "gjdream.com",
+     "publishedAt": "2026-12-06T15:10:00.000Z",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=674904"
+    },
+    {
+     "title": "태백, 수도권 2시간 ‘두 갈래 고속철길’ 국가계획에 담았다",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-06T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235877?sid=102"
+    },
+    {
+     "title": "철도망 '역대 최다' 7개 노선 반영, 여야 정치권 합심 빛났다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215464?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "나이지리아 무장 습격 사망",
    "sources": [
@@ -43,43 +75,75 @@
    ]
   },
   {
-   "keyword": "제5차 국가철도망 계획 반영",
+   "keyword": "강금실 국보법 폐지, 현명한 선택 아냐",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T13:42:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "성남시, 핵심 철도사업 4건, 국가철도망 계획안 반영",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T14:18:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773846"
+     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-06T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
     },
     {
-     "title": "의왕시, 위례~과천선 의왕연장, 국가철도망 계획안 반영",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T14:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773866"
+     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
     },
     {
-     "title": "광주시, 건의 철도사업 국가철도망 계획안 반영… 경강선 연장은 추가 ...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T14:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773867"
+     "title": "[속보]강금실“국보법 폐지, 안보상 현명 선택 아냐”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-06T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838031?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 부부 청와대 입주",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2026-12-06T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 부부 청와대 관저 입주…4년 212일 만에 '완전체'",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215444?sid=100"
+    },
+    {
+     "title": "[사진] 막 내린 한남동 시대…다시 청와대 관저 시대",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570459?sid=100"
+    },
+    {
+     "title": "청와대 관저로 옮긴 이 대통령…첫 손님은 여당 중진 13명",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570466?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1943,
-  "matched": 1008,
-  "avgLeadMin": 662,
+  "flagged": 1944,
+  "matched": 1007,
+  "avgLeadMin": 661,
   "recent": [
    {
     "keyword": "드라마",
