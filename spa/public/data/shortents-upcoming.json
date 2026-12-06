@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:43:38.675Z",
+ "builtAt": "2026-12-06T22:53:41.605Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 정부 구성",
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-06T21:15:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-06T21:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-06T22:42:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027594"
+     "title": "아이젠코트, 새 이스라엘 정부 구성 선언…네타냐후 퇴진 분수령",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-06T22:50:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120707475394679a1f309431_1"
     },
     {
-     "title": "19년 '네타냐후 시대' 막 내리나…이스라엘 정권교체 문턱",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362589?sid=104"
+     "title": "이스라엘 아이젠코트, 소수정부 출범 승부수…네타냐후 19년 집권 막 내...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-06T22:47:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090546"
     },
     {
-     "title": "이스라엘, 아이젠코트 \"새 정부 구성 성공\"... 네타냐후 실각 임박",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://www.insight.co.kr/news/585024"
+     "title": "'네타냐후 실각 카운트다운'... 이스라엘 아이젠코트, '소수 정부' 선언",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-06T22:46:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889725"
+    }
+   ]
+  },
+  {
+   "keyword": "날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 22,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T21:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[모닝와이드 날씨] 주 중반까지 비 오락가락..오늘 늦은 오후 강한 비·...",
+     "press": "news.knn.co.kr",
+     "publishedAt": "2026-12-06T22:50:00.000Z",
+     "link": "https://news.knn.co.kr/news/article/195427"
+    },
+    {
+     "title": "[날씨] 전국 대부분 비‥강풍·풍랑 주의",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-06T22:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540376?sid=103"
+    },
+    {
+     "title": "[날씨]'대설'인데 전국 겨울비…강원 최대 100㎜ 이상",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852605?sid=103"
     }
    ]
   },
@@ -48,10 +80,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T21:16:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-06T21:20:00.000Z",
+   "firstArticleAt": "2026-12-06T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"트럼프, 기자회견장에 투사 원해\"…새 백악관 대변인, 언론에 선전포고",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969852?sid=104"
+    },
     {
      "title": "백악관 새 대변인 \"트럼프 위해 싸울 것…편향적 언론 바로잡겠다\"",
      "press": "joseilbo.com",
@@ -98,12 +136,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-06T22:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009329621?sid=104"
-    },
-    {
-     "title": "백악관 대변인 내정자 “대통령 기자회견장에 ‘투사’ 원해”⋯언론 강...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-06T22:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657407"
     }
    ]
   },
@@ -112,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T21:16:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -138,13 +170,45 @@
      "link": "https://www.newspim.com/news/view/20261207000010"
     }
    ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
+    },
+    {
+     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-06T22:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330352"
+    },
+    {
+     "title": "'사랑이온다' 배윤규, 5명 구하고 실신",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T22:38:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612070044"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1927,
-  "matched": 994,
-  "avgLeadMin": 677,
+  "flagged": 1925,
+  "matched": 991,
+  "avgLeadMin": 669,
   "recent": [
    {
     "keyword": "젠슨 황 의회 출석 영향",
