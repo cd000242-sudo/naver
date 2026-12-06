@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T17:22:00.086Z",
+ "builtAt": "2026-12-06T17:42:04.688Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [],
+ "measured": 18,
+ "candidates": [
+  {
+   "keyword": "사우디 드론 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T16:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "후티, 사우디 리야드 랜드마크 드론 공격…\"사우디 공습 보복\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T17:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329494?sid=104"
+    },
+    {
+     "title": "사우디 리야드 랜드마크 '알파이살리야 타워' 드론 피격",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T17:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366399?sid=104"
+    },
+    {
+     "title": "사우디 수도 초고층 랜드마크 드론 피격… 폭발에 화염 치솟아",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-06T17:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209744?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1946,
+  "flagged": 1947,
   "matched": 1006,
   "avgLeadMin": 661,
   "recent": [
