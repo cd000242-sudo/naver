@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T06:09:30.312Z",
+ "builtAt": "2026-12-06T06:19:33.347Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "추경호 YTN 민영화 소환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 29,
+   "articles90": 30,
+   "recent20": 6,
+   "press": 30,
    "firstArticleAt": "2026-12-06T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내란 특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환조사",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420881?sid=102"
+     "title": "내란특수본, 추경호 대구시장 소환조사… YTN 민영화 부당개입 의혹",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-06T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706338?sid=102"
     },
     {
-     "title": "내란특수본, 추경호 대구시장 소환…'YTN 민영화 개입 의혹' 조사",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408449?sid=102"
+     "title": "내란 특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-06T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143727?sid=102"
     },
     {
-     "title": "내란 특수본 ‘YTN 민영화 부당개입 의혹’ 추경호 대구시장 첫 소환",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005773889?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "티파니 영 서울 콘서트 취소",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T04:45:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "티파니 영, 10주년 서울 콘서트 돌연 취소 \"불편 드려 죄송\"[공식]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T05:56:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796535784532148007"
-    },
-    {
-     "title": "소녀시대 티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T05:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420876"
-    },
-    {
-     "title": "티파니 서울 콘서트 취소, 예매 378건…판매 부진 영향 있었나",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T05:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294848"
+     "title": "내란특수본, 'YTN 민영화 개입 의혹' 추경호 대구시장 첫 소환",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T06:13:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000109"
     }
    ]
   },
@@ -80,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 29,
+   "recent20": 5,
+   "press": 10,
    "firstArticleAt": "2026-12-06T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식, 한준호 학력·경력 논란에 \"허언증 넘어 리플리 증후군 의심\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T06:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329276?sid=100"
+     "title": "정점식, 與 조희대 탄핵 추진에 \"'냥이 주권정부'가 사회 모든 제도·시...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366167?sid=100"
     },
     {
-     "title": "정점식 \"대법원장 탄핵추진 與, 헌재에도 공개 협박…조폭 행태\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482846?sid=100"
+     "title": "정점식 \"사법부, 與 '조희대 탄핵 추진' 맞서 李 재판 재개해야\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T06:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261206144918511"
     },
     {
-     "title": "정점식 “법원장 ‘탄핵 반대’가 정치 행위? 민주당의 자아비판이자 자...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T05:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307690?sid=100"
+     "title": "정점식 \"與, 법원장 국회로 불러 헌재까지 압박\"…한준호 지명 철회 촉...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-06T06:12:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261206500212"
+    }
+   ]
+  },
+  {
+   "keyword": "티파니 영 서울 콘서트 취소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T04:57:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘변요한♥’ 티파니, 솔로 10주년 콘서트 돌연 취소…3주 앞두고 이유...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T06:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153526"
+    },
+    {
+     "title": "[공식] 티파니 영, 서울 콘서트 3주 앞두고 돌연 취소…\"부득이한 사정...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-06T06:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087490"
+    },
+    {
+     "title": "티파니 영, 10주년 서울 콘서트 돌연 취소 \"불편 드려 죄송\"[공식]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T05:56:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796535784532148007"
     }
    ]
   },
@@ -148,10 +147,16 @@
    "articles90": 3,
    "recent20": 3,
    "press": 3,
-   "firstArticleAt": "2026-12-06T05:52:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-06T06:04:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
+    {
+     "title": "[단독] 한미의원연맹, 12일 방미…美 중간선거 후 경제·안보 현안 점검",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689853?sid=100"
+    },
     {
      "title": "충남경제진흥원, 기업인 모임'오신지우'와 지역사회 나눔 실천",
      "press": "cctimes.kr",
@@ -163,12 +168,38 @@
      "press": "ccdn.co.kr",
      "publishedAt": "2026-12-06T06:04:00.000Z",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115733"
+    }
+   ]
+  },
+  {
+   "keyword": "미국, 81년 만 총살형",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "13명 목숨 빼앗은 육군 소령…미국은 '이런 방식'으로 사형 집행",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-06T06:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180785"
     },
     {
-     "title": "[기고] 안보는 경제력, 한·미동맹은 생명줄이다",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-06T05:52:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093184"
+     "title": "미군 총살형 81년 만에 부활…군 기지 총기 난사범 처형",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163093?sid=104"
+    },
+    {
+     "title": "미군, '포트후드 총기 난사' 니달 하산 총살형 집행...2차 세계대전 후 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T05:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000085"
     }
    ]
   },
@@ -178,10 +209,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-06T04:41:00.000Z",
+   "firstArticleAt": "2026-12-06T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,7 +239,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1996,
+  "flagged": 1997,
   "matched": 1013,
   "avgLeadMin": 646,
   "recent": [
