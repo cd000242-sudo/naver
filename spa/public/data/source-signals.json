@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "이스라엘 아이젠코트 새 정부 구성",
-          "title": "이스라엘 아이젠코트 새 정부 구성",
-          "rawKeyword": "이스라엘 아이젠코트 새 정부 구성",
+          "keyword": "이스라엘 아이젠코트 정부 구성",
+          "title": "이스라엘 아이젠코트 정부 구성",
+          "rawKeyword": "이스라엘 아이젠코트 정부 구성",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -29,32 +29,74 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "대법원 중개사 보증금 설명 의무",
-          "title": "대법원 중개사 보증금 설명 의무",
-          "rawKeyword": "대법원 중개사 보증금 설명 의무",
+          "keyword": "이강인 2호 도움",
+          "title": "이강인 2호 도움",
+          "rawKeyword": "이강인 2호 도움",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "대법원 나의사건",
-            "대법원경매",
-            "대법원인터넷등기",
-            "대법원 홈페이지",
-            "대법원장",
-            "대법원 전자소송",
-            "대법원경매정보",
-            "조희대 대법원장"
+            "이강인 아틀레티코",
+            "이강인 나무위키",
+            "이강인 경기일정",
+            "이강인 갤러리",
+            "이강인 골",
+            "이강인 연봉",
+            "이강인 여자",
+            "이강인경기"
           ],
-          "expansionSeed": "대법원"
+          "expansionSeed": "이강인"
         },
         {
           "id": "naver-3",
           "rank": 3,
+          "keyword": "젠슨 황 조사 뉴스",
+          "title": "젠슨 황 조사 뉴스",
+          "rawKeyword": "젠슨 황 조사 뉴스",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "젠슨황",
+            "젠슨황 청문회",
+            "젠슨황 국적",
+            "젠슨황 여자",
+            "젠슨황 와이프",
+            "젠슨황 복귀",
+            "젠슨황 스파이",
+            "젠슨황 나무위키"
+          ],
+          "expansionSeed": "젠슨"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "트럼프 백악관 대변인",
+          "title": "트럼프 백악관 대변인",
+          "rawKeyword": "트럼프 백악관 대변인",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "인천 백악관 나이트",
+            "백악관갤",
+            "백악관 탈취제",
+            "백악관 최후의 날",
+            "서면 백악관",
+            "주안 백악관",
+            "백악관모텔",
+            "동해 백악관"
+          ],
+          "expansionSeed": "백악관"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "신의 구슬",
           "title": "신의 구슬",
           "rawKeyword": "신의 구슬",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "신의 구슬 ott",
@@ -69,13 +111,55 @@
           "expansionSeed": "신의 구슬"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "사우디 드론 공격",
-          "title": "사우디 드론 공격",
-          "rawKeyword": "사우디 드론 공격",
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "이호재 김훈 별세 애도",
+          "title": "이호재 김훈 별세 애도",
+          "rawKeyword": "이호재 김훈 별세 애도",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "이호재 별세",
+            "배우 이호재 별세",
+            "김훈 별세",
+            "가수김훈별세",
+            "이호재 배우",
+            "배우 이호재",
+            "이호재 감독",
+            "이호재 축구선수"
+          ],
+          "expansionSeed": "이호재"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "주가지수",
+          "title": "주가",
+          "rawKeyword": "주가",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "삼성전자 주가",
+            "하이닉스 주가",
+            "주가지수",
+            "SK하이닉스 주가",
+            "엔비디아 주가",
+            "현대차 주가",
+            "테슬라 주가",
+            "주간 날씨"
+          ],
+          "expansionSeed": "주가"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "사우디 랜드마크 드론 피격",
+          "title": "사우디 랜드마크 드론 피격",
+          "rawKeyword": "사우디 랜드마크 드론 피격",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "사우디아라비아",
@@ -90,130 +174,25 @@
           "expansionSeed": "사우디"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "엔비디아",
-          "title": "엔비디아",
-          "rawKeyword": "엔비디아",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "엔비디아 주가",
-            "엔비디아 젠슨황",
-            "엔비디아 주식",
-            "엔비디아 그래픽카드",
-            "엔비디아 청문회",
-            "엔비디아 실적발표",
-            "엔비디아 ai",
-            "엔비디아 시총"
-          ],
-          "expansionSeed": "엔비디아"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "유튜버 햄지 결혼 발표",
-          "title": "유튜버 햄지 결혼 발표",
-          "rawKeyword": "유튜버 햄지 결혼 발표",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "유튜버 햄지",
-            "햄지 결혼식",
-            "유튜버 수익계산기",
-            "유튜버 내화",
-            "엄태웅 유튜버 갤",
-            "유튜버 규진",
-            "유튜버 순위",
-            "유튜버 진자림"
-          ],
-          "expansionSeed": "유튜버"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "원태인 4년 195억 계약",
-          "title": "원태인 4년 195억 계약",
-          "rawKeyword": "원태인 4년 195억 계약",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "원태인 4년",
-            "원태인 4년 190억",
-            "원태인 195억",
-            "원태인 nc",
-            "원태인 fa",
-            "원태인 기아",
-            "원태인 책",
-            "원태인 형"
-          ],
-          "expansionSeed": "원태인"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "전투기",
-          "title": "전투기",
-          "rawKeyword": "전투기",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "러시아 전투기",
-            "전투기 소리",
-            "한국 전투기",
-            "f16 전투기",
-            "레고 전투기",
-            "삼국전투기",
-            "미국 전투기",
-            "스텔스 전투기"
-          ],
-          "expansionSeed": "전투기"
-        },
-        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "강금실 국가보안법 폐지",
-          "title": "강금실 국가보안법 폐지",
-          "rawKeyword": "강금실 국가보안법 폐지",
+          "keyword": "전국 겨울비 강원 눈",
+          "title": "전국 겨울비 강원 눈",
+          "rawKeyword": "전국 겨울비 강원 눈",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "국가보안법 폐지",
-            "국가보안법 폐지 반대",
-            "국가보안법 폐지 이유",
-            "국가보안법 폐지 발의",
-            "국가보안법 폐지 통과",
-            "강금실프로필",
-            "강금실 나무위키",
-            "강금실 국정원장"
+            "김종서 겨울비",
+            "겨울비 가사",
+            "겨울비니",
+            "겨울비 시",
+            "겨울비 노래",
+            "강원fc",
+            "강원랜드",
+            "강원대학교"
           ],
-          "expansionSeed": "강금실"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "미군 이란 봉쇄 유조선 무력화",
-          "title": "미군 이란 봉쇄 유조선 무력화",
-          "rawKeyword": "미군 이란 봉쇄 유조선 무력화",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "이란 유조선",
-            "유조선 피격",
-            "유조선 뜻",
-            "호르무즈 유조선",
-            "태안 유조선",
-            "유조선 크기",
-            "유조선 가격",
-            "유조선 용량"
-          ],
-          "expansionSeed": "유조선"
+          "expansionSeed": "겨울비"
         }
       ]
     },
@@ -245,32 +224,53 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "오세훈 달빛야장 조성",
-          "title": "오세훈 달빛야장 조성",
-          "rawKeyword": "오세훈 달빛야장 조성",
+          "keyword": "음문석 김하얀 공개 청혼",
+          "title": "음문석 김하얀 공개 청혼",
+          "rawKeyword": "음문석 김하얀 공개 청혼",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "오세훈 3심",
-            "오세훈시장",
-            "오세훈 엑소",
-            "오세훈 편입",
-            "오세훈 관련주",
-            "오세훈 축구선수",
-            "엑소 오세훈",
-            "오세훈 학력"
+            "음문석 김하얀",
+            "모델 김하얀",
+            "김하얀 모델",
+            "까망김하얀밥",
+            "까만김하얀밥",
+            "김하얀꿈",
+            "음문석 나무위키",
+            "음문석 호프"
           ],
-          "expansionSeed": "오세훈"
+          "expansionSeed": "김하얀"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "아이젠코트 소수 정부 구성",
-          "title": "아이젠코트 소수 정부 구성",
-          "rawKeyword": "아이젠코트 소수 정부 구성",
+          "keyword": "아틀레티코 베티스 패배",
+          "title": "아틀레티코 베티스 패배",
+          "rawKeyword": "아틀레티코 베티스 패배",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "아틀레티코 마드리드",
+            "아틀레티코 경기일정",
+            "아틀레티코 유니폼",
+            "이강인 아틀레티코",
+            "아틀레티코 일정",
+            "바셀 아틀레티코",
+            "아틀레티코 경기",
+            "아틀레티코 바르셀로나"
+          ],
+          "expansionSeed": "아틀레티코"
+        },
+        {
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "아이젠코트 새 정부 구성",
+          "title": "아이젠코트 새 정부 구성",
+          "rawKeyword": "아이젠코트 새 정부 구성",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
           "source": "daum",
           "expansions": [
             "아이젠코트 정부 구성",
@@ -285,34 +285,55 @@
           "expansionSeed": "아이젠코트"
         },
         {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "이강인 시즌 2호 도움",
-          "title": "이강인 시즌 2호 도움",
-          "rawKeyword": "이강인 시즌 2호 도움",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "이강인 아틀레티코",
-            "이강인 나무위키",
-            "이강인 경기일정",
-            "이강인 갤러리",
-            "이강인 골",
-            "이강인 연봉",
-            "이강인 여자",
-            "이강인경기"
-          ],
-          "expansionSeed": "이강인"
-        },
-        {
           "id": "daum-5",
           "rank": 5,
+          "keyword": "美 F-16 추락",
+          "title": "美 F-16 추락",
+          "rawKeyword": "美 F-16 추락",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "추락의 해부",
+            "추락사",
+            "추락방지대",
+            "비행기 추락",
+            "추락방지망",
+            "추락사고",
+            "대전 추락",
+            "에코델타 추락"
+          ],
+          "expansionSeed": "추락"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "정청래 기자회견",
+          "title": "정청래 기자회견",
+          "rawKeyword": "정청래 기자회견",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "정청래 기자회견",
+            "정청래파",
+            "정청래계",
+            "정청래프로필",
+            "정청래고향",
+            "구자욱 기자회견",
+            "한동훈 기자회견",
+            "민희진 기자회견"
+          ],
+          "expansionSeed": "정청래"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
           "keyword": "장훈 별세",
           "title": "장훈 별세",
           "rawKeyword": "장훈 별세",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "장훈고등학교",
@@ -327,87 +348,13 @@
           "expansionSeed": "장훈"
         },
         {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "이호재 배우",
-          "title": "이호재 배우",
-          "rawKeyword": "이호재 배우",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "이호재 배우 나무위키",
-            "이호재 배우별세",
-            "이호재 배우가족",
-            "이호재 배우자"
-          ],
-          "expansionSeed": "이호재 배우"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "리플리 증후군",
-          "title": "리플리 증후군",
-          "rawKeyword": "리플리 증후군",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "리플리 증후군 뜻",
-            "리플리 증후군 영화",
-            "리플리 증후군 치료법",
-            "리플리 증후군 영어",
-            "리플리 증후군 나무위키",
-            "리플리 증후군 책",
-            "리플리 증후군 드라마",
-            "리플리 증후군 원인"
-          ],
-          "expansionSeed": "리플리 증후군"
-        },
-        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "엘니뇨 현상",
-          "title": "엘니뇨 현상",
-          "rawKeyword": "엘니뇨 현상",
+          "keyword": "네타냐후 실각 가시화",
+          "title": "네타냐후 실각 가시화",
+          "rawKeyword": "네타냐후 실각 가시화",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "엘니뇨 현상 원인",
-            "엘니뇨 현상 한국",
-            "엘니뇨 현상 겨울",
-            "엘니뇨 현상 뜻",
-            "슈퍼 엘니뇨 현상",
-            "엘니뇨 현상 영어로",
-            "엘니뇨 현상 피해",
-            "엘니뇨 현상 이유"
-          ],
-          "expansionSeed": "엘니뇨 현상"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
-          "keyword": "제주도 우박",
-          "title": "제주도 우박",
-          "rawKeyword": "제주도 우박",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "daum",
-          "expansions": [
-            "제주도 우박 렌트카",
-            "제주도 우박 피해"
-          ],
-          "expansionSeed": "제주도 우박"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "네타냐후 퇴진 가시화",
-          "title": "네타냐후 퇴진 가시화",
-          "rawKeyword": "네타냐후 퇴진 가시화",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
           "source": "daum",
           "expansions": [
             "네타냐후 실각",
@@ -420,6 +367,42 @@
             "네타냐후 대통령"
           ],
           "expansionSeed": "네타냐후"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "한준호 보좌진 채용",
+          "title": "한준호 보좌진 채용",
+          "rawKeyword": "한준호 보좌진 채용",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "보좌진 채용",
+            "한준호 나무위키",
+            "한준호의원",
+            "행안부장관 한준호",
+            "한준호 아나운서",
+            "한준호 국회의원",
+            "한준호 학력",
+            "한준호 프로필"
+          ],
+          "expansionSeed": "한준호"
+        },
+        {
+          "id": "daum-10",
+          "rank": 10,
+          "keyword": "신인감독 김연경 시즌2",
+          "title": "신인감독 김연경 시즌2",
+          "rawKeyword": "신인감독 김연경 시즌2",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 91,
+          "source": "daum",
+          "expansions": [
+            "신인감독 김연경2",
+            "신인감독김연경시즌2 일정"
+          ],
+          "expansionSeed": "신인감독 김연경 시즌2"
         }
       ]
     },
@@ -430,11 +413,32 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "이스라엘 아이젠코트 네타냐후",
+          "title": "이스라엘 아이젠코트 네타냐후",
+          "rawKeyword": "이스라엘 아이젠코트 네타냐후",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "이스라엘 네타냐후",
+            "이스라엘 아이젠코트",
+            "이스라엘 총리",
+            "이스라엘 아데산야",
+            "이스라엘 팔레스타인",
+            "이스라엘 전쟁",
+            "이스라엘 종교",
+            "이스라엘 지도"
+          ],
+          "expansionSeed": "이스라엘"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
           "keyword": "신의 구슬",
           "title": "신의 구슬",
           "rawKeyword": "신의 구슬",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "nate",
           "expansions": [
             "신의 구슬 ott",
@@ -449,87 +453,67 @@
           "expansionSeed": "신의 구슬"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "이스라엘 아이젠코트 구성",
-          "title": "이스라엘 아이젠코트 구성",
-          "rawKeyword": "이스라엘 아이젠코트 구성",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "이스라엘 아이젠코트",
-            "아이젠코트 정부 구성",
-            "아이젠코트 정부 구성권",
-            "이스라엘 총리",
-            "이스라엘 아데산야",
-            "이스라엘 팔레스타인",
-            "이스라엘 전쟁",
-            "이스라엘 종교"
-          ],
-          "expansionSeed": "이스라엘"
-        },
-        {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "햄지 식당",
-          "title": "햄지",
-          "rawKeyword": "햄지",
+          "keyword": "이강인 2호 도움",
+          "title": "이강인 2호 도움",
+          "rawKeyword": "이강인 2호 도움",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "유튜버 햄지",
-            "햄지 나무위키",
-            "햄지 식당",
-            "집나간햄지",
-            "햄지르",
-            "햄지 결혼식",
-            "햄지 국밥",
-            "햄지 먹방"
+            "이강인 아틀레티코",
+            "이강인 나무위키",
+            "이강인 경기일정",
+            "이강인 갤러리",
+            "이강인 골",
+            "이강인 연봉",
+            "이강인 여자",
+            "이강인경기"
           ],
-          "expansionSeed": "햄지"
+          "expansionSeed": "이강인"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "사우디 수도 랜드마크",
-          "title": "사우디 수도 랜드마크",
-          "rawKeyword": "사우디 수도 랜드마크",
+          "keyword": "이호재",
+          "title": "이호재",
+          "rawKeyword": "이호재",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "사우디 수도",
-            "사우디아라비아",
-            "사우디 전쟁",
-            "사우디 후티",
-            "한국 사우디 농구",
-            "사우디리그",
-            "ufc 사우디",
-            "사우디시간"
+            "이호재 배우",
+            "배우 이호재",
+            "이호재 감독",
+            "이호재 별세",
+            "이호재 축구선수",
+            "이호재 나무위키",
+            "원로배우 이호재",
+            "배우 이호재 별세"
           ],
-          "expansionSeed": "사우디"
+          "expansionSeed": "이호재"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "기프트",
-          "title": "기프트",
-          "rawKeyword": "기프트",
+          "keyword": "젠슨 황",
+          "title": "젠슨 황",
+          "rawKeyword": "젠슨 황",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "기프트카드",
-            "기프트영화",
-            "기프트샵",
-            "기프트밴드",
-            "가수기프트",
-            "영화기프트",
-            "박효신기프트"
+            "젠슨 황 배우자",
+            "젠슨 황 폭로",
+            "젠슨 황 나무위키",
+            "젠슨 황 청문회",
+            "미국 젠슨 황",
+            "젠슨 황 퇴진",
+            "젠슨 황 주가",
+            "젠슨 황 직업"
           ],
-          "expansionSeed": "기프트"
+          "expansionSeed": "젠슨 황"
         }
       ]
     },
@@ -2044,11 +2028,359 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+          "title": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+          "rawKeyword": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+          "description": "스타뉴스 최신 기사 · 클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120708020678162",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "상하이 동방명주",
+            "클라랑스",
+            "클라랑스 넥크림",
+            "클라라와 태양",
+            "클라란스",
+            "클라라웨딩",
+            "클라라 드레스",
+            "클라라 근황"
+          ],
+          "expansionSeed": "클라라",
+          "ago": "2분 전",
+          "agoMinutes": 2,
+          "publishedLabel": "2026-12-06T23:05:27.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120708020678162_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\" 최신 이슈와 핵심 내용 정리",
+              "home": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\", 클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\" 관련 확인할 점",
+              "topic": "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120708020678162",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120708020678162_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "클라라, '동방명주 뷰' 상하이 집 공개.. 끝내 눈물 \"낯선 타지에서 혼자\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+          "title": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+          "rawKeyword": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+          "description": "스타뉴스 최신 기사 · 단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120703093934868",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "소처럼 일하다",
+            "소처럼걸어가라",
+            "소처럼 연하여 뜻",
+            "소처럼 연하다 뜻",
+            "소처럼 벌어서",
+            "소처럼 일하다 뜻",
+            "김혜윤 나무위키",
+            "김혜윤 변우석"
+          ],
+          "expansionSeed": "김혜윤",
+          "ago": "7분 전",
+          "agoMinutes": 7,
+          "publishedLabel": "2026-12-06T23:01:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120703093934868_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\" 최신 이슈와 핵심 내용 정리",
+              "home": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\", 단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\" 관련 확인할 점",
+              "topic": "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120703093934868",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120703093934868_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "단독 소처럼 일한 김혜윤, 3년 연속 '인기상' 결실..\"맹목적 사랑에 감사\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+          "title": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+          "rawKeyword": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+          "description": "스타뉴스 최신 기사 · '국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120707434695785",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "비비 신경쓰여",
+            "국민연금공단",
+            "국민은행",
+            "국민 퀴즈",
+            "국민건강보험",
+            "국민카드",
+            "국민연금",
+            "국민대"
+          ],
+          "expansionSeed": "국민",
+          "ago": "18분 전",
+          "agoMinutes": 18,
+          "publishedLabel": "2026-12-06T22:49:11.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707434695785_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\" 최신 이슈와 핵심 내용 정리",
+              "home": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\", '국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\" 관련 확인할 점",
+              "topic": "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120707434695785",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707434695785_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'국민 불륜남' 지승현, 알고 보니 프로 N잡러..\"주변 시선 신경 쓰여\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+          "title": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+          "rawKeyword": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+          "description": "스타뉴스 최신 기사 · 배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120707314392066",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "근처피부과",
+            "연예인피부과",
+            "여드름피부과",
+            "피부과재생크림",
+            "피부과전문의",
+            "피부과재생연고",
+            "피부과병원",
+            "외모지상주의"
+          ],
+          "expansionSeed": "배두나",
+          "ago": "28분 전",
+          "agoMinutes": 28,
+          "publishedLabel": "2026-12-06T22:39:07.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707314392066_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\" 최신 이슈와 핵심 내용 정리",
+              "home": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\", 배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\" 관련 확인할 점",
+              "topic": "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120707314392066",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707314392066_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "배두나, 외모 관리 소신 \"분장팀도 기겁..7개월 만에 피부과 가\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+          "title": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+          "rawKeyword": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+          "description": "스타뉴스 최신 기사 · 블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120707171141235",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "블랙핑크 지수",
+            "블랙핑크 리사",
+            "블랙핑크 나무위키",
+            "블랙핑크 제니",
+            "블랙핑크 로제",
+            "블랙핑크 해체",
+            "블랙핑크 데뷔일",
+            "블랙핑크 소속사"
+          ],
+          "expansionSeed": "블랙핑크",
+          "ago": "44분 전",
+          "agoMinutes": 44,
+          "publishedLabel": "2026-12-06T22:23:20.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707171141235_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남 최신 이슈와 핵심 내용 정리",
+              "home": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남, 블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남 관련 확인할 점",
+              "topic": "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120707171141235",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707171141235_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "블랙핑크 리사, BTS 방콕 콘서트 찾았다..정국·제이홉과 특급 만남"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
+          "keyword": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+          "title": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+          "rawKeyword": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+          "description": "스타뉴스 최신 기사 · 안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+          "priority": 95,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/07/2026120707033236952",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "운명전쟁49",
+            "운명 뜻",
+            "운명네컷",
+            "운명해주세요",
+            "운명 가사",
+            "운명 영어로",
+            "운명전쟁",
+            "너는 내운명"
+          ],
+          "expansionSeed": "안재홍",
+          "ago": "55분 전",
+          "agoMinutes": 55,
+          "publishedLabel": "2026-12-06T22:13:03.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707033236952_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명 최신 이슈와 핵심 내용 정리",
+              "home": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명, 안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명 관련 확인할 점",
+              "topic": "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/07/2026120707033236952",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120707033236952_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "안재홍, '두번째 시그널' 새 얼굴..무전기가 뒤흔든 운명"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-06T23:09:29.266Z"
+          }
+        },
+        {
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "단독 \"내 사랑의 크기 보여주고파\"..음문석, 5만명 앞 '♥김하얀'에 프러포즈 한 이유",
           "title": "단독 \"내 사랑의 크기 보여주고파\"..음문석, 5만명 앞 '♥김하얀'에 프러포즈 한 이유",
           "rawKeyword": "단독 \"내 사랑의 크기 보여주고파\"..음문석, 5만명 앞 '♥김하얀'에 프러포즈 한 이유",
           "description": "스타뉴스 최신 기사 · 단독 \"내 사랑의 크기 보여주고파\"..음문석, 5만명 앞 '♥김하얀'에 프러포즈 한 이유",
-          "priority": 100,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120701364111513",
           "sourceLabel": "스타뉴스",
@@ -2063,8 +2395,8 @@
             "산골이유식"
           ],
           "expansionSeed": "사랑",
-          "ago": "2분 전",
-          "agoMinutes": 2,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T22:05:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120701364111513_1.jpg",
           "insight": {
@@ -2096,17 +2428,17 @@
               "단독 \"내 사랑의 크기 보여주고파\"..음문석, 5만명 앞 '♥김하얀'에 프러포즈 한 이유"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
+            "collectedAt": "2026-12-06T23:09:29.266Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "단독 이제는 군필돌..'11주년' 몬스타엑스 \"AAA 개근상 받는 날까지\"",
           "title": "단독 이제는 군필돌..'11주년' 몬스타엑스 \"AAA 개근상 받는 날까지\"",
           "rawKeyword": "단독 이제는 군필돌..'11주년' 몬스타엑스 \"AAA 개근상 받는 날까지\"",
           "description": "스타뉴스 최신 기사 · 단독 이제는 군필돌..'11주년' 몬스타엑스 \"AAA 개근상 받는 날까지\"",
-          "priority": 99,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/07/2026120512574293199",
           "sourceLabel": "스타뉴스",
@@ -2121,8 +2453,8 @@
             "개근상 조퇴"
           ],
           "expansionSeed": "이제",
-          "ago": "7분 전",
-          "agoMinutes": 7,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T22:00:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120512574293199_1.jpg",
           "insight": {
@@ -2154,17 +2486,17 @@
               "단독 이제는 군필돌..'11주년' 몬스타엑스 \"AAA 개근상 받는 날까지\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
+            "collectedAt": "2026-12-06T23:09:29.266Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "단독 '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\"",
           "title": "단독 '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\"",
           "rawKeyword": "단독 '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\"",
           "description": "스타뉴스 최신 기사 · 단독 '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\"",
-          "priority": 98,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120606573433618",
           "sourceLabel": "스타뉴스",
@@ -2179,8 +2511,8 @@
             "김선호 고윤정"
           ],
           "expansionSeed": "고윤정",
-          "ago": "17분 전",
-          "agoMinutes": 17,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T21:50:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120606573433618_1.jpg",
           "insight": {
@@ -2212,17 +2544,17 @@
               "단독 '대상 배우' 고윤정 \"김선호 오빠와 현실서도 해피엔딩..'사극' 재회 바라요\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
+            "collectedAt": "2026-12-06T23:09:29.266Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "안세영, 24세인데 입맛은 할머니?..\"두쫀쿠보다 오란다가 좋아\"",
           "title": "안세영, 24세인데 입맛은 할머니?..\"두쫀쿠보다 오란다가 좋아\"",
           "rawKeyword": "안세영, 24세인데 입맛은 할머니?..\"두쫀쿠보다 오란다가 좋아\"",
           "description": "스타뉴스 최신 기사 · 안세영, 24세인데 입맛은 할머니?..\"두쫀쿠보다 오란다가 좋아\"",
-          "priority": 97,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120623082385661",
           "sourceLabel": "스타뉴스",
@@ -2237,8 +2569,8 @@
             "안세영 고향"
           ],
           "expansionSeed": "안세영",
-          "ago": "27분 전",
-          "agoMinutes": 27,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-06T21:40:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120623082385661_1.jpg",
           "insight": {
@@ -2270,359 +2602,11 @@
               "안세영, 24세인데 입맛은 할머니?..\"두쫀쿠보다 오란다가 좋아\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-5",
-          "rank": 5,
-          "keyword": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-          "title": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-          "rawKeyword": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-          "description": "스타뉴스 최신 기사 · '새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-          "priority": 96,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120620340627662",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "부녀 뜻",
-            "부녀자",
-            "부녀자 뜻",
-            "부녀회",
-            "부녀회장",
-            "부녀자공제",
-            "부녀자공제 기준",
-            "새마을부녀회"
-          ],
-          "expansionSeed": "김종국",
-          "ago": "37분 전",
-          "agoMinutes": 37,
-          "publishedLabel": "2026-12-06T21:30:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120620340627662_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\" 최신 이슈와 핵심 내용 정리",
-              "home": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\", '새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\" 관련 확인할 점",
-              "topic": "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120620340627662",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120620340627662_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'새신랑' 김종국, 아일릿 원희와 뜻밖의 부녀 케미..\"키즈카페야?\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-          "title": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-          "rawKeyword": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-          "description": "스타뉴스 최신 기사 · 단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/07/2026120616151090253",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "후회 뜻",
-            "후회 영어로",
-            "늦은후회",
-            "후회막심",
-            "보보 늦은후회",
-            "후회막급",
-            "후회하다",
-            "외동 후회"
-          ],
-          "expansionSeed": "후회",
-          "ago": "40분 전",
-          "agoMinutes": 40,
-          "publishedLabel": "2026-12-06T21:27:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120616151090253_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수' 최신 이슈와 핵심 내용 정리",
-              "home": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수', 단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수' 관련 확인할 점",
-              "topic": "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/07/2026120616151090253",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120616151090253_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "단독 \"후회 없이 만족\" 투바투, 7년 만에 증명한 'AAA 올해의 가수'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-          "title": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-          "rawKeyword": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-          "description": "스타뉴스 최신 기사 · \"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120700475252910",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "남경주 탄원서",
-            "일침 뜻",
-            "낭독 뜻",
-            "낭독 살롱",
-            "낭독극",
-            "낭독회",
-            "시 낭독",
-            "낭독공연"
-          ],
-          "expansionSeed": "남경주",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-06T21:20:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120700475252910_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침 최신 이슈와 핵심 내용 정리",
-              "home": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침, \"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침 관련 확인할 점",
-              "topic": "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120700475252910",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120700475252910_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"남경주 탄원서 낭독 매우 기괴..유준상·송승환, 몰랐다면 경솔\" 현직 변호사 일침"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-          "title": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-          "rawKeyword": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-          "description": "스타뉴스 최신 기사 · 단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120703025211093",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "깜짝볼",
-            "깜짝아",
-            "브이텍 깜짝볼",
-            "눈 깜짝할 새",
-            "깜짝이야",
-            "깜짝 루돌프",
-            "토스 깜짝선물",
-            "깜짝선물"
-          ],
-          "expansionSeed": "깜짝",
-          "ago": "49분 전",
-          "agoMinutes": 49,
-          "publishedLabel": "2026-12-06T21:18:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120703025211093_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼 최신 이슈와 핵심 내용 정리",
-              "home": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼, 단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼 관련 확인할 점",
-              "topic": "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120703025211093",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120703025211093_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "단독 깜짝 프러포즈였다..음문석, 7살 연하 모델 김하얀과 내년 1월 결혼"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-          "title": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-          "rawKeyword": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-          "description": "스타뉴스 최신 기사 · 12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120700295052222",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "12년생 나이",
-            "야마자키 12년",
-            "12년생 띠",
-            "발베니 12년",
-            "히비키 12년",
-            "노예 12년",
-            "글렌피딕 12년",
-            "12년생"
-          ],
-          "expansionSeed": "12년",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-06T21:00:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120700295052222_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼 최신 이슈와 핵심 내용 정리",
-              "home": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼, 12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼 관련 확인할 점",
-              "topic": "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/07/2026120700295052222",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120700295052222_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "12년 만난 연인과 부부 된다..'1420만 구독자' 햄지, 임신 발표 이어 12일 결혼"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-          "title": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-          "rawKeyword": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-          "description": "스타뉴스 최신 기사 · 김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120622201345017",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "김원훈 와이프",
-            "김원훈 나무위키",
-            "김원훈 엄지윤",
-            "김원훈 mbti",
-            "김원훈 모발이식",
-            "엄지윤 김원훈",
-            "김원훈 주식",
-            "이재욱 김원훈"
-          ],
-          "expansionSeed": "김원훈",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-06T21:00:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120622201345017_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\" 최신 이슈와 핵심 내용 정리",
-              "home": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\", 김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\" 관련 확인할 점",
-              "topic": "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120622201345017",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120622201345017_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김원훈, 부모님에 현금 1000만원 통 큰 효도..\"돈방석 대신 돈침대\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-06T22:09:25.420Z"
+            "collectedAt": "2026-12-06T23:09:29.266Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-06T22:11:39.335Z"
+  "updatedAt": "2026-12-06T23:11:35.817Z"
 }
