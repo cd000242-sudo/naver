@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T03:20:04.241Z",
+ "builtAt": "2026-12-06T03:30:08.152Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "정청래 더불어민주당 의원",
    "sources": [
     "nate"
    ],
-   "articles90": 81,
-   "recent20": 11,
-   "press": 60,
-   "firstArticleAt": "2026-12-06T01:52:00.000Z",
+   "articles90": 77,
+   "recent20": 8,
+   "press": 56,
+   "firstArticleAt": "2026-12-06T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정청래 “위헌·범법 정당 위험 누가 만들었나”…김민석 체제 정면",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-06T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395549?sid=100"
+     "title": "정청래 국회 기자회견…전당원투표, 이미 2월 당헌에 명문화",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T03:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294738"
     },
     {
-     "title": "[정가 왕래] 정청래, 김민석 체제에 공개 반기…\"반분신 의혹 해소해야...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-06T03:15:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9248"
+     "title": "정청래, 김민석 지도부 공개 비판…\"'반분신' 의혹 해소해야\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-06T03:26:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123020"
     },
     {
-     "title": "'김민석의 민주당' 저격한 정청래 \"할 말 하겠다\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-06T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538495?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "주가누르기방지법 독소조항 지시로",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-06T01:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李, 주가누르기 방지법 수정 직접 지시…상속세 시가 상한 90%조항 삭제",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-06T03:16:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027545"
-    },
-    {
-     "title": "임광현 “주가 누르기 방지법 독소조항 걷어내”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307670?sid=100"
-    },
-    {
-     "title": "주가누르기 방지법 '독소조항' 제거…이 대통령 \"기업 저평가 요인 제거...",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-06T03:02:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323126&inflow=N"
+     "title": "정청래, 김민석 체제에 공개 반기…'반분신 의혹' 재점화하며 당 쇄신 ...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-06T03:22:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102692"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T01:56:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주가누르기 방지법 독소조항 걷어낸 이 대통령 “기업 저평가 요인 제거...",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-06T03:22:00.000Z",
+     "link": "https://vop.co.kr/A00001697913.html"
+    },
     {
      "title": "주가누르기 방지법 '독소조항' 제거…이 대통령 \"기업 저평가 요인 제거...",
      "press": "newstomato.com",
@@ -97,12 +71,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-06T03:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002733108?sid=100"
-    },
-    {
-     "title": "李대통령 \"코리아 디스카운트 넘어 프리미엄으로\"…주가 저평가 해소 속...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-06T02:54:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155918"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-06T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'으라차차 내 인생' 배우 차민지 \"다음 주에 저 결혼합니다!\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T03:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004217359"
+    },
     {
      "title": "차민지, 마크·이정현 이어 깜짝 결혼 발표 “인생의 소중한 인연 만나...",
      "press": "heraldmuse.com",
@@ -129,17 +103,43 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T02:36:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001153501"
-    },
-    {
-     "title": "차민지, 깜짝 결혼 발표…“다음 주에 저 결혼합니다” [DA★]",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T02:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308664"
     }
    ]
   },
   {
-   "keyword": "개혁 민생 입법 촉구",
+   "keyword": "가수 김훈 별세",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "故이호재와 같은 날 떠났다‥‘오라리오’ 가수 김훈 별세, 향년·사인...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-06T03:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194882"
+    },
+    {
+     "title": "'오라리오' 가수 김훈, 지난 5일 별세…사인 미공개",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T02:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130935"
+    },
+    {
+     "title": "1980년대 히트곡 '오라리오' 부른 김훈, 5일 별세",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T02:40:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796524312532142007"
+    }
+   ]
+  },
+  {
+   "keyword": "개혁 입법과제 촉구",
    "sources": [
     "nate"
    ],
@@ -166,39 +166,71 @@
      "title": "조국혁신당, 개혁 및 민생 8대 입법과제 연내 처리 촉구 기자회견",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482582?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016482583?sid=100"
     }
    ]
   },
   {
-   "keyword": "김훈 별세",
+   "keyword": "변우석, MBC 연기대상 불참 팬미팅 개최",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T02:02:00.000Z",
+   "firstArticleAt": "2026-12-06T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'오라리오' 가수 김훈, 지난 5일 별세…사인 미공개",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T02:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130935"
+     "title": "역사 왜곡 후폭풍 여전한가…변우석, 13.8% 흥행에도 ‘MBC 연기대상’ ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T03:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153509"
     },
     {
-     "title": "1980년대 히트곡 '오라리오' 부른 김훈, 5일 별세",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-06T02:40:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796524312532142007"
+     "title": "변우석 근황, 연기대상 불참ㆍ차기작",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T03:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294726"
     },
     {
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T02:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420811"
+     "title": "‘21세기 대군부인’ 대박 났지만…변우석, ‘2026 MBC 연기대상’ 불참",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T02:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545429"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지원 매직컬2 출격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T02:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지운 고경표 대신 엄지원…'보검매직컬2' 초특급 알바생 '출격'",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-06T03:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642550"
+    },
+    {
+     "title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T02:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649957"
+    },
+    {
+     "title": "엄지원, '보검 매직컬2' 특급 알바생 출격…박보검·이상이 지원사격",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-06T02:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055378"
     }
    ]
   },
@@ -269,9 +301,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2021,
-  "matched": 1029,
-  "avgLeadMin": 649,
+  "flagged": 2022,
+  "matched": 1027,
+  "avgLeadMin": 644,
   "recent": [
    {
     "keyword": "대구 승격",
