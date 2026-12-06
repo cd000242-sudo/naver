@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:13:29.223Z",
+ "builtAt": "2026-12-06T22:23:32.165Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 6,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트, 새 정부 구성",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
+   "articles90": 25,
    "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-06T20:49:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-06T20:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘 아이젠코트, 새 정부 구성 성공…네타냐후 19년 집권 막 내리...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-06T22:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369841?sid=104"
+    },
     {
      "title": "이스라엘 아이젠코트, ‘소수 정부’ 공식 통보… 네타냐후 실각 가시화",
      "press": "biz.chosun.com",
@@ -33,12 +39,39 @@
      "press": "womennews.co.kr",
      "publishedAt": "2026-12-06T22:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/310/0000142401?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "엔비디아",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔비디아 칩 1426억 원어치 러시아로 흘러갔다…순항미사일·드론 잔해...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-06T22:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612070706225596fbbec65dfb_1"
     },
     {
-     "title": "이스라엘 아이젠코트 \"새 정부 구성 성공\"…네타냐후 실각 기정사실",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-06T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166921?sid=104"
+     "title": "'젠슨 황 스캔들'에 회계 신뢰도 무너진 엔비디아…분기보고서 제출 연...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163158?sid=104"
+    },
+    {
+     "title": "美 법무장관, 엔비디아와 젠슨 황 적극 옹호…\"범죄 증거 없다\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T22:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000010"
     }
    ]
   },
@@ -71,71 +104,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-06T21:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006421018?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T21:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황 논란 가운데 엔비디아 대만지사 사원들, 日·印尼 등 경유해 中...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-06T22:06:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133638"
-    },
-    {
-     "title": "[Invest]메타·엔비디아 이어 스페이스X까지…한국 향하는 글로벌 빅테크...",
-     "press": "investchosun.com",
-     "publishedAt": "2026-12-06T22:02:00.000Z",
-     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480091.html"
-    },
-    {
-     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 일제히 하락-[글로벌 마감 시황]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T21:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275203?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "미군 이란 봉쇄 유조선 무력화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T20:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美중부사령부 \"이란 봉쇄 위반한 유조선 한 척 무력화\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-06T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547894?sid=101"
-    },
-    {
-     "title": "美중부사령부 \"오만만서 앙골라 국적 유조선 1척 무력화\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217435?sid=104"
-    },
-    {
-     "title": "美, 오만만서 대이란 해상봉쇄 위반 유조선 무력화",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852591?sid=104"
     }
    ]
   }
