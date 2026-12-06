@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T20:43:02.891Z",
+ "builtAt": "2026-12-06T20:53:05.805Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 14,
    "firstArticleAt": "2026-12-06T19:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "네타냐후 실각 초읽기…아랍계 지원 업은 아이젠코트 '소수정부' 선언",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T20:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408524?sid=104"
+     "title": "네타냐후 시대 막 내리나…이스라엘 야권 정부 구성 완료",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T20:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217432?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366434?sid=104"
+     "title": "이스라엘 아이젠코트, 소수 정부 출범 강행…‘19년 집권’ 네타냐후 실...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-06T20:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733206?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T20:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442949?sid=104"
+     "title": "아이젠코트, 4주 가시밭 협상 끝 '소수정부'로 정권교체 승부수",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016483080?sid=104"
     }
    ]
   },
@@ -48,23 +48,23 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-06T19:19:00.000Z",
+   "firstArticleAt": "2026-12-06T19:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사우디 수도 초고층빌딩, 드론 피격…\"폭발음\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933631?sid=104"
+    },
     {
      "title": "사우디 수도 랜드마크 드론 피격…후티 “우리 소행”",
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-06T20:30:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261207500032"
-    },
-    {
-     "title": "사우디 랜드마크 파이살리아 타워, 후티 반군에 피격 폭발·화염",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889599?sid=104"
     },
     {
      "title": "사우디 수도 랜드마크 파이살리워 타워, 드론에 피격",
@@ -109,9 +109,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1942,
-  "matched": 1004,
-  "avgLeadMin": 657,
+  "flagged": 1941,
+  "matched": 1003,
+  "avgLeadMin": 658,
   "recent": [
    {
     "keyword": "드라마",
