@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T23:13:47.975Z",
+ "builtAt": "2026-12-06T23:23:51.277Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "날씨",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-06T21:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 절기 '대설' 전국 비바람…남부·제주 오후 강한 비",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933656?sid=103"
-    },
-    {
-     "title": "[날씨] '레베카' 신영숙의 깜짝 등장…\"전국 곳곳 비, 강풍 동반\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T23:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524229?sid=103"
-    },
-    {
-     "title": "[공항날씨] 양양 80㎜·제주 순간풍속 35kt…전국 공항 비·강풍에 비정...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-06T23:00:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888306"
-    }
-   ]
-  },
-  {
    "keyword": "이스라엘 아이젠코트 정부 구성",
    "sources": [
     "signal.bz"
    ],
    "articles90": 21,
-   "recent20": 4,
+   "recent20": 5,
    "press": 21,
-   "firstArticleAt": "2026-12-06T21:46:00.000Z",
+   "firstArticleAt": "2026-12-06T22:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "아이젠코트 '소수 정부' 구성 통보…네타냐후 19년 집권 '막바지'",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-06T23:12:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888308"
+     "title": "아이젠코트 '이스라엘 새 정부' 구성…네타냐후 퇴진 가시화",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-06T23:22:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327545/?sc=Naver"
     },
     {
-     "title": "이스라엘 아이젠코트 새 정부 구성...네타냐후 퇴진 기로",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-06T23:10:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96701"
+     "title": "이란전쟁 끝나나…이스라엘 네타냐후 19년 집권 종식 가시권",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-06T23:20:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123556"
     },
     {
-     "title": "네타냐후 장기 집권 끝나나…아이젠코트 \"새 정부 구성 완료\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-06T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163164?sid=104"
+     "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 장기 집권 종지부 ...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T23:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163230?sid=104"
     }
    ]
   },
@@ -82,11 +49,17 @@
    ],
    "articles90": 24,
    "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T21:46:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-06T22:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘아깝다! 오버헤드킥’ 이강인, 베티스 상대로 리그 2호 도움",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T23:23:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/119/0003163174"
+    },
     {
      "title": "‘날카로운 왼발 크로스’ 이강인 2호 도움 기록했지만…‘역대급 미친...",
      "press": "goal.com",
@@ -98,12 +71,39 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T23:08:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/144/0001153611"
+    }
+   ]
+  },
+  {
+   "keyword": "날씨",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 25,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-06T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 전국 비 10일까지 이어져…강원 산지엔 최대 30㎝ 폭설",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-06T23:16:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931477"
     },
     {
-     "title": "이강인 2호 도움+오버헤드킥 골 취소...ATM 난타전 끝 5-6패",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T23:07:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003570567"
+     "title": "[오늘날씨] 절기상 대설(大雪)⋯전 지역에 '최대 100㎜' 폭우 쏟아진다",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-06T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081591?sid=103"
+    },
+    {
+     "title": "[날씨] 절기 '대설' 전국 비바람…남부·제주 오후 강한 비",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933656?sid=103"
     }
    ]
   },
@@ -113,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-12-06T21:54:00.000Z",
    "exclusive": false,
@@ -147,10 +147,16 @@
    "articles90": 10,
    "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-06T21:51:00.000Z",
+   "firstArticleAt": "2026-12-06T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백악관 새 대변인 왈츠 \"트럼프, 언론 상대할 투사 원해\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-06T23:12:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090556"
+    },
     {
      "title": "여전히 젠슨 황 감싸는 트럼프 행정부...의회, 책임 추궁 본격화",
      "press": "ytn.co.kr",
@@ -162,12 +168,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-06T22:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000655678?sid=104"
-    },
-    {
-     "title": "'트럼프의 입', 언론에 선전포고... \"북한과 팔씨름 할 수 있다면 언론도...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969852?sid=104"
     }
    ]
   },
@@ -177,30 +177,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-06T23:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[S기획] 안보현 주연 '신의 구슬' 첫 방송 어땠나…사극 흥행의 새 길 열...",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-06T23:18:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604000"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 화살에 방패 뚫렸다 '아찔 엔딩'...자체 최고 4.5% ...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-06T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021558"
+    },
+    {
      "title": "'신의 구슬' 안보현, 몽골군 화살에 방패 뚫렸다...호송대 생존 위기",
      "press": "nc.press",
      "publishedAt": "2026-12-06T23:09:00.000Z",
      "link": "https://www.nc.press/news/articleView.html?idxno=632762"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 몽골군 습격에 생사 위기…시청률 4.5%",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-06T23:08:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787643"
-    },
-    {
-     "title": "신의구슬, 시청률 최고 5.7%",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T23:06:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612070070"
     }
    ]
   },
@@ -211,11 +211,17 @@
    ],
    "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T21:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-06T22:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔비디아, 젠슨황 청문회 후 분기보고서 제출 연기",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T23:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295115"
+    },
     {
      "title": "엔비디아 악재에 뉴욕증시 일제히 하락…나스닥 2.37%↓[뉴스새벽배송]",
      "press": "edaily.co.kr",
@@ -227,12 +233,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-06T22:30:00.000Z",
      "link": "https://www.ajunews.com/view/20261207072447180"
-    },
-    {
-     "title": "트럼프 행정부, 젠슨 황 연일 옹호…“범죄혐의 조사 아냐”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-06T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487356?sid=104"
     }
    ]
   },
@@ -242,10 +242,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T22:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-06T22:46:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -272,7 +272,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1926,
+  "flagged": 1925,
   "matched": 989,
   "avgLeadMin": 660,
   "recent": [
