@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T20:12:53.183Z",
+ "builtAt": "2026-12-06T20:22:56.050Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 연정 시한",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 13,
    "recent20": 4,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2026-12-06T19:36:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "아이젠코트, 새 정부 구성 선언… 네타냐후 총리 실각 초읽기",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889598?sid=104"
+     "title": "이스라엘 정권교체 현실화하나…아이젠코트, 새 정부 구성 완료 선언",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T20:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969849?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결 예정\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T19:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442946?sid=104"
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016483074?sid=104"
     },
     {
-     "title": "이스라엘 47석 소수정부 추진…네타냐후 퇴진 기로",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-06T19:56:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261207500015"
+     "title": "아이젠코트, 이스라엘 새 정부 구성 공식 통보…네타냐후 퇴진 눈앞",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570537?sid=104"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-06T19:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사우디 수도 랜드마크 초고층빌딩 드론 피격…\"큰 폭발음\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T20:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981456?sid=104"
+    },
     {
      "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
      "press": "imnews.imbc.com",
@@ -65,19 +71,13 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-06T19:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014366405?sid=104"
-    },
-    {
-     "title": "후티, 사우디 수도 랜드마크 파이살리아 타워 드론 피격",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-06T19:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547868?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1945,
+  "flagged": 1944,
   "matched": 1005,
   "avgLeadMin": 657,
   "recent": [
