@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T02:09:30.757Z",
+ "builtAt": "2026-12-06T02:19:35.946Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 20,
  "candidates": [
   {
-   "keyword": "정청래 국회 기자회견",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 31,
-   "recent20": 18,
-   "press": 26,
-   "firstArticleAt": "2026-12-06T01:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與 정청래 \"위헌·범법정당 만든 게 누군가... \"반분신' 먹구름 해소해...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-06T02:08:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889684"
-    },
-    {
-     "title": "[속보] 정청래 “민주당, 당대표 1인 중심 아니라 당원 중심돼야”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420805?sid=100"
-    },
-    {
-     "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-06T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733095?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "5G 슬라이싱 야구중계 실증",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T00:42:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T01:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] LG유플러스, 5G SA 슬라이싱 야구 중계 첫 실증",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-06T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493661?sid=105"
+    },
     {
      "title": "LG유플러스, 야구 중계에 5G 네트워크 슬라이싱 적용",
      "press": "news.einfomax.co.kr",
@@ -65,12 +39,6 @@
      "press": "zdnet.co.kr",
      "publishedAt": "2026-12-06T01:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/092/0002448432?sid=105"
-    },
-    {
-     "title": "LG유플러스, 고척돔 야구 중계에 5G 단독모드 네트워크 슬라이싱 실증",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-06T01:44:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121011"
     }
    ]
   },
@@ -81,14 +49,20 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-06T00:42:00.000Z",
+   "firstArticleAt": "2026-12-06T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융자산 10억이상 부자 50만명 돌파…“내년 투자금, 현재 수준 유지”",
+     "title": "주가 치솟자 ‘10억 이상 부자’ 54.5만명…전체 인구 1% 넘어서",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-06T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251131?sid=101"
+    },
+    {
+     "title": "‘금융자산 10억이상’ 50만명 돌파…“향후 유망 투자처 1위도 주식”",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-06T02:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002835548?sid=101"
@@ -98,12 +72,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-12-06T01:54:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633859"
-    },
-    {
-     "title": "주가 상승에 금융자산 10억 이상 부자 50만명 돌파…전체 인구 1% 넘어섰...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-06T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209681?sid=101"
     }
    ]
   },
@@ -112,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-06T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"미, 호르무즈 추락 F-16 '아군 오인사격' 가능성 조사\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981387?sid=104"
+    },
     {
      "title": "미군 F-16 추락, 아군 오인 사격 가능성 조사…다른 원인도 수사",
      "press": "gukjenews.com",
@@ -130,12 +104,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-06T01:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540261?sid=104"
-    },
-    {
-     "title": "호르무즈서 추락한 美 F-16, 아군에 격추됐나…美 당국 ‘오인 사격’ ...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570365?sid=104"
     }
    ]
   },
@@ -145,10 +113,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T00:45:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-06T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +145,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T00:48:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-06T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -210,7 +178,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-06T00:50:00.000Z",
    "exclusive": false,
@@ -237,34 +205,34 @@
    ]
   },
   {
-   "keyword": "드라마",
+   "keyword": "김훈 별세",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-06T01:02:00.000Z",
+   "firstArticleAt": "2026-12-06T00:53:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "김수현 근황…드라마 복귀?",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T01:52:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060036"
+     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T02:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006420811"
     },
     {
-     "title": "드라마 작가가 주목한 명소…아산 외암민속마을 1위",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889456?sid=102"
+     "title": "'오라리오' 김훈, 안타까운 비보…5일 별세",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-06T02:02:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110238748096"
     },
     {
-     "title": "김수현 AAA 수상, 드라마 복귀는",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T01:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294693"
+     "title": "‘오라리오’ 가수 김훈 별세…1980년대 풍미한 그룹사운드의 전설",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T01:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005773835"
     }
    ]
   },
@@ -274,7 +242,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-06T00:53:00.000Z",
    "exclusive": false,
@@ -299,11 +267,43 @@
      "link": "https://n.news.naver.com/mnews/article/015/0005362384?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "드라마",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T01:22:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "김수현 근황…드라마 복귀?",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T01:52:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612060036"
+    },
+    {
+     "title": "드라마 작가가 주목한 명소…아산 외암민속마을 1위",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889456?sid=102"
+    },
+    {
+     "title": "김수현 AAA 수상, 드라마 복귀는",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T01:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294693"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2028,
+  "flagged": 2026,
   "matched": 1028,
   "avgLeadMin": 691,
   "recent": [
