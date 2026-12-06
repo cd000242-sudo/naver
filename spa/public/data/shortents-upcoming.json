@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T00:47:33.722Z",
+ "builtAt": "2026-12-06T00:57:37.621Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "캄보디아 국외이송 대법원",
+   "keyword": "금융자산 10억 이상 부자",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 39,
+   "recent20": 2,
+   "press": 37,
    "firstArticleAt": "2026-12-06T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'금융자산 10억' 부자 첫 50만명 돌파",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T00:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261206094758081"
+    },
+    {
+     "title": "지난해 금융자산 10억 이상 부자 50만 명 첫 돌파",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442684?sid=101"
+    },
+    {
+     "title": "증시 호황에 한국 부자 50만명 돌파…금융자산 100억 미만이 주도",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614757?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "캄보디아 국외이송 대법원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"캄보디아 다녀오면 돈 줄게\" 속인 30대…일부 무죄로 파기환송",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-06T00:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558726?sid=102"
+    },
+    {
+     "title": "대법원, 출국 때 지배 없었다면 피유인자국외이송죄 불성립",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T00:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773518"
+    },
+    {
      "title": "‘월 800만원’ 미끼로 캄보디아 유인…대법, \"국외 이송 무죄\" 이유는",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-06T00:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 강풍 피해 항공기 결항",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T23:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "간판 떨어지고 나무 쓰러지고…제주서 강풍 피해 속출",
+     "press": "segye.com",
+     "publishedAt": "2026-12-06T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180770?sid=102"
     },
     {
-     "title": "캄보디아 범죄조직에 50대 넘겼는데…대법 파기환송 이유는",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408396?sid=102"
+     "title": "제주 강풍 피해 잇따라…간판·신호등 추락 등 안전조치 42건",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-06T00:54:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890815"
     },
     {
-     "title": "[판결] '캄보디아 사건' 출국 전 통제 여부, 유인·이송죄 갈랐다",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-06T00:06:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230562"
+     "title": "오후부터 강한 바람...밤 사이 남부 강풍 피해 속출",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442687?sid=102"
     }
    ]
   },
@@ -48,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T23:19:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,98 +140,66 @@
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "축구",
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T23:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 휴일 남부·제주 중심 많은 비…중부 낮까지 소강",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933438?sid=103"
-    },
-    {
-     "title": "[날씨] 중부 낮까지 비 소강, 남부·제주 오후부터 강한 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442679?sid=103"
-    },
-    {
-     "title": "[오늘 전국 날씨예보] 6일, 전국 곳곳 겨울비 이어져…남부·제주 돌풍과...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-06T00:04:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215001"
-    }
-   ]
-  },
-  {
-   "keyword": "기프트 3.8%",
-   "sources": [
-    "daum"
-   ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-05T23:51:00.000Z",
+   "firstArticleAt": "2026-12-06T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김우빈의 장점을 한데 모은 ‘기프트’…3.8%로 스타트",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-06T00:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002837922"
+     "title": "조폭 행동대장 변신한 축구 전설…\"카리스마 장난 아니네\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T00:52:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004472738"
     },
     {
-     "title": "[순위표] '굿파트너2' 활짝 14.6%⋯'기프트'x'신의구슬' 3%대 출발",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-06T00:46:00.000Z",
-     "link": "http://www.joynews24.com/view/2034295"
+     "title": "'우리도 축구협회 안 건드릴 테니, 체육회와 문체부도 건드리지 마라' ...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-06T00:48:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115596"
     },
     {
-     "title": "전작 '100일의 거짓말' 14.3% 후광 못 받았다...김우빈 '기프트', 3.8%로 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-06T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496165"
-    }
-   ]
-  },
-  {
-   "keyword": "제주 강풍 피해 항공기 결항",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T23:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지붕 날아가고 캠핑카 고립…12월 이례적 폭우에 전국 곳곳 피해",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261206092641048"
-    },
-    {
-     "title": "제주 덮친 강풍에 피해 속출…항공기 운항도 차질",
-     "press": "samdailbo.com",
-     "publishedAt": "2026-12-06T00:26:00.000Z",
-     "link": "http://www.samdailbo.com/news/articleView.html?idxno=273551"
-    },
-    {
-     "title": "전국 덮친 폭우·강풍에 피해 속출…차량 고립·정전·항공기 결항",
+     "title": "[포토뉴스]강원 축구인의 날 행사 성료",
      "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-06T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235671?sid=102"
+     "publishedAt": "2026-12-06T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235672?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "드라마",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-05T23:58:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "'AAA 2026', K팝과 K드라마가 만난 대축제…가오슝 밝힌 첫날 [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-06T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021546"
+    },
+    {
+     "title": "'로스트 소드'부터 '메이크 드라마 : MAD'까지…위메이드커넥트 게임 3종...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-06T00:41:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/311/0002087457"
+    },
+    {
+     "title": "안효섭, ‘AAA 2026’ 베스트 아티스트상 수상…드라마·음악·애니메이...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308641"
     }
    ]
   },
@@ -205,17 +237,23 @@
    ]
   },
   {
-   "keyword": "가수 김훈 별세",
+   "keyword": "김훈 별세",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-05T23:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김훈 별세...80년대 히트곡 ‘오라리오’ 남기고 떠났다",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T00:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545411"
+    },
     {
      "title": "가수 김훈, 별세…'오라리오'·'보낼 수밖에' 등 히트곡 남겨",
      "press": "news1.kr",
@@ -227,21 +265,15 @@
      "press": "sportschosun.com",
      "publishedAt": "2026-12-06T00:26:00.000Z",
      "link": "https://m.entertain.naver.com/article/076/0004472731"
-    },
-    {
-     "title": "1980년대 히트곡 '오라리오' 가수 김훈 별세",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-05T23:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090335"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
-  "matched": 1030,
-  "avgLeadMin": 683,
+  "flagged": 2027,
+  "matched": 1029,
+  "avgLeadMin": 684,
   "recent": [
    {
     "keyword": "보안",
