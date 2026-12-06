@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T20:22:56.050Z",
+ "builtAt": "2026-12-06T20:32:59.542Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 연정 시한",
@@ -16,14 +16,20 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 4,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2026-12-06T19:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 정권교체 현실화하나…아이젠코트, 새 정부 구성 완료 선언",
+     "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결 예정\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T20:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442949?sid=104"
+    },
+    {
+     "title": "이스라엘 정권교체 현실화?…아이젠코트, '반네타냐후' 새 정부 구성 선...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-06T20:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000969849?sid=104"
@@ -33,12 +39,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T20:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016483074?sid=104"
-    },
-    {
-     "title": "아이젠코트, 이스라엘 새 정부 구성 공식 통보…네타냐후 퇴진 눈앞",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T20:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570537?sid=104"
     }
    ]
   },
@@ -47,38 +47,70 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
    "firstArticleAt": "2026-12-06T19:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사우디 수도 랜드마크 초고층빌딩 드론 피격…\"큰 폭발음\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T20:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981456?sid=104"
+     "title": "사우디 수도 랜드마크 드론 피격…후티 “우리 소행”",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-06T20:30:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261207500032"
     },
     {
-     "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-06T19:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540328?sid=104"
+     "title": "사우디 랜드마크 파이살리아 타워, 후티 반군에 피격 폭발·화염",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889599?sid=104"
     },
     {
-     "title": "사우디 리야드 '알파이살리야 타워' 드론 피격…후티 배후 자처(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T19:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366405?sid=104"
+     "title": "사우디 수도 랜드마크 파이살리워 타워, 드론에 피격",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655661?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "강금실 국가보안법 폐지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T19:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강금실 \"국보법 폐지, 현명한 선택 아냐\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933618?sid=100"
+    },
+    {
+     "title": "강금실 “국가보안법 폐지, 현명한 선택 아냐”",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-06T19:48:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261207500006"
+    },
+    {
+     "title": "강금실 “국보법 폐지, 안보지형상 현명한 선택 아냐”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767823?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1944,
-  "matched": 1005,
+  "flagged": 1943,
+  "matched": 1004,
   "avgLeadMin": 657,
   "recent": [
    {
