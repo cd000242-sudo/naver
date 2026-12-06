@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T08:00:04.902Z",
+ "builtAt": "2026-12-06T08:10:08.216Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,79 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "추경호 YTN 민영화 의혹 소환",
+   "keyword": "이재명 대통령 청와대 관저 입주",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T06:36:00.000Z",
+   "articles90": 91,
+   "recent20": 5,
+   "press": 79,
+   "firstArticleAt": "2026-12-06T06:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 청와대 관저 입주 완료…4년 212일 만에 복귀",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-06T08:02:00.000Z",
+     "link": "https://www.viva100.com/article/20261206500649"
+    },
+    {
+     "title": "李대통령 부부, 한남동 떠나 청와대로…1672일만 '靑 복귀'",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-06T08:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787534"
+    },
+    {
+     "title": "이재명 대통령 부부, 청와대 관저 입주…1672일 만의 복귀",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-06T07:56:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732532"
+    }
+   ]
+  },
+  {
+   "keyword": "돈",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T06:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "돈 풀면 물가 뛰고 금리 올리면 경기 위축… 李 정부 앞 '물가 딜레마' ...",
+     "press": "thescoop.co.kr",
+     "publishedAt": "2026-12-06T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/665/0000008726?sid=101"
+    },
+    {
+     "title": "\"국힘 골수팬\"…군수 예비후보 사무소에 돈봉투 두고 간 50대 벌금형",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215351?sid=102"
+    },
+    {
+     "title": "\"인덕션 냄비 고를 때 '이것' 안 대보면 돈 날리는 이유\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T08:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773742"
+    }
+   ]
+  },
+  {
+   "keyword": "YTN 민영화 부당개입 의혹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,49 +108,23 @@
    ]
   },
   {
-   "keyword": "정점식 국민의힘 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T06:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 \"대법원장 탄핵 추진 민주당, 헌재까지 협박 … 조폭 행태\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-06T07:28:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650077.html"
-    },
-    {
-     "title": "정점식 “대통령은 탈옥냥이, 장관 후보자는 스펙냥이”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-06T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838011?sid=100"
-    },
-    {
-     "title": "정점식 \"전청조도 사면해 검찰총장 시켜야\"…한준호 겨냥한 국민의힘",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524183?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
+   "articles90": 9,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-06T06:35:00.000Z",
+   "firstArticleAt": "2026-12-06T06:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경북 구미 간 장동혁 “이재명은 대한민국 무너뜨린 주적” 맹비난",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063024?sid=100"
+    },
     {
      "title": "구미 찾은 장동혁 “李 대통령, 대법원장 탄핵 도끼로 삼권분립 기둥 무...",
      "press": "seoul.co.kr",
@@ -97,45 +136,38 @@
      "press": "kyongbuk.co.kr",
      "publishedAt": "2026-12-06T07:50:00.000Z",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093238"
-    },
-    {
-     "title": "장동혁 국민의힘 대표, 구미 반도체 공장 유치에 힘 실어",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-06T07:50:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093235"
     }
    ]
   },
   {
-   "keyword": "핸드볼 H리그 개막",
+   "keyword": "티파니 서울 콘서트 취소",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T06:55:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신한 super SOL 26-27 핸드볼 H리그 개막, 화력 앞세운 SK호크스 개막전 ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T07:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/410/0001149351"
+     "title": "‘변요한♥’티파니 콘서트 3주 앞두고 돌연 취소‥최고 15만원대 티켓...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-06T08:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001194927"
     },
     {
-     "title": "핸드볼 H리그 남자부 개막… 만원 관중 속 SK호크스 승리",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-06T07:56:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/023/0004013728"
+     "title": "티파니 영, 개최 3주 앞두고 서울 콘서트 취소 \"진심으로 사과\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T07:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009329385"
     },
     {
-     "title": "SK호크스, 핸드볼 H리그 개막전서 챔피언 인천도시공사 제압",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T07:38:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016482923"
+     "title": "2800석 공연장에 예매 집계 378건…티파니 콘서트 취소, 부득이한 사정...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T07:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285745"
     }
    ]
   }
