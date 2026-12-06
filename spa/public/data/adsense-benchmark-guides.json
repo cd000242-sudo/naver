@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:58:59.489Z",
+  "generatedAt": "2026-12-06T08:36:21.656Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -677,71 +677,6 @@
       ]
     },
     {
-      "id": "478ff531211b7ce8",
-      "urls": [
-        "https://blanc888.tistory.com/227",
-        "https://info.mhb-blog.com/dependent-deduction-requirements-2026/"
-      ],
-      "guide": {
-        "direction": "중도해지나 재예치·만기연장을 하면 이자소득이 어느 해로 귀속되는지 몰라 건보료·종합과세 계산이 막힌다. 고수 글은 '어느 연도일까'라는 질문만 던지고 상황별(만기지급·중도해지·재예치·연장) 판단 기준을 표로 안 정리했다. 이 글은 상황별 귀속연도 판단표와 건보료·근로장려금 소득기준 연계 체크리스트로 끝낸다.",
-        "searchTargets": [
-          "예금이자 소득세 연말정산",
-          "예금이자소득세 건보료",
-          "예금 이자 소득세 면제",
-          "예금이자소득 한도"
-        ],
-        "mustInclude": [
-          "중도해지 시 이자소득은 해지한 해의 소득으로 귀속된다는 원칙",
-          "만기 후 재예치·연장 계약 시 귀속연도가 달라지는 상황별 예시",
-          "재예치 청약예금 이자는 발생시점이 아닌 실제 인출(지급)시점 기준으로 귀속",
-          "2025년 귀속 근로장려금 기한 후 신청 마감일 2026년 12월 1일(확인 필요: 국세청 공지)과 이자소득 포함 여부",
-          "금융소득종합과세 기준과 건보료 피부양자 탈락 연계 체크리스트"
-        ],
-        "mustAvoid": [
-          "중도해지와 재예치를 같은 기준으로 혼동해서 서술"
-        ],
-        "checkBefore": [
-          "소득세법상 이자소득 귀속시기 규정을 국세청 홈택스에서 확인",
-          "2025년 귀속 근로장려금 기한 후 신청기한을 국세청 공지로 재확인"
-        ],
-        "solves": [
-          "정기예금 중도해지 시 이자소득이 어느 해 소득으로 잡히는지 몰라 헷갈림 → 해지시점 기준 귀속 원칙 정리",
-          "만기연장 계약 시 귀속연도가 바뀌는지 몰라 불안 → 연장 유형별 판단 기준 제공",
-          "재예치 청약예금 이자 인출 시 귀속연도 기준을 몰라 혼란 → 인출(지급)시점 기준임을 명시"
-        ],
-        "actionTitles": [
-          "예금이자 소득세 연말정산에 반영되는 귀속연도 확인하는 법",
-          "예금 이자 소득세 면제 여부와 한도 모두 확인하는 법"
-        ]
-      },
-      "at": "2026-12-01T06:34:07.501Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "정기예금 중도해지 이자소득 차감",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=460167246&answerNo=1&qb=7JiI6riI7J207J6QIOyGjOuTnSDqt4Dsho0g7Ja064qQ",
-          "views": 1537,
-          "answers": 1,
-          "askedAt": "2023.12.11"
-        },
-        {
-          "title": "예금만기시 이자포함 연장하면 금융소득",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40305&docId=469832984&answerNo=1&qb=7JiI6riI7J207J6QIOyGjOuTnSDqt4Dsho0g7Ja064qQ",
-          "views": 1497,
-          "answers": 1,
-          "askedAt": "2024.05.19"
-        },
-        {
-          "title": "1년단위 재예치 청약예금 이자 인출시 소득귀....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=403&docId=479398774&answerNo=1&qb=7JiI6riI7J207J6QIOyGjOuTnSDqt4Dsho0g7Ja064qQ",
-          "views": 266,
-          "answers": 1,
-          "askedAt": "2025.01.19"
-        }
-      ]
-    },
-    {
       "id": "cbc76f31157f88c4",
       "urls": [
         "https://support.jcmoney.co.kr/%ec%a6%9d%ec%95%88%ed%8e%80%eb%93%9c-%eb%9c%bb%ea%b3%bc-%ea%b7%9c%eb%aa%a8-%ec%b4%9d%ec%a0%95%eb%a6%ac-%ec%a0%95%eb%b6%80-%ec%a6%9d%ec%95%88%ed%8e%80%eb%93%9c-%ed%88%ac%ec%9e%85-%ec%8b%9c%ea%b8%b0/",
@@ -902,71 +837,6 @@
           "views": 295,
           "answers": 1,
           "askedAt": "2025.09.08"
-        }
-      ]
-    },
-    {
-      "id": "13d4586103fda2b6",
-      "urls": [
-        "https://kyunalid.tankyuro.com/entry/%EB%87%8C%EC%A1%B8%EC%A4%91-%EC%A0%84%EC%A1%B0%EC%A6%9D%EC%83%81-%EC%9E%90%EC%84%B8%ED%9E%88-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0",
-        "https://issuesnap.dateinsight.co.kr/feeds/5159372585136789763/comments/default"
-      ],
-      "guide": {
-        "direction": "검색자는 '이게 뇌졸중 전조증상인지' 스스로 판단할 기준을 찾아 지식인에 올리지만 답변마다 기준이 제각각이다(어지럼증-이석증, 실신과의 구분 등). 고수 글은 전조증상 목록만 나열해 '그래서 지금 병원에 가야 하는지'를 판단하는 기준은 주지 않는다. FAST 체크리스트와 어지럼증·시야장애별 구분표, 응급 vs 관찰 가능 기준으로 읽고 바로 판단하게 한다.",
-        "searchTargets": [
-          "뇌졸중 전조증상 자가진단",
-          "뇌졸중 전조증상 시야",
-          "뇌졸중 전조증상 어지럼증",
-          "뇌졸중 전조증상 얼굴"
-        ],
-        "mustInclude": [
-          "FAST 자가진단 체크리스트(얼굴·팔·언어·시간)",
-          "어지럼증이 이석증·빈혈과 다른 뇌졸중 신호 구분 기준",
-          "시야장애·복시 등 눈 증상",
-          "증상 발생 후 치료 가능한 골든타임 (확인 필요: 대한뇌졸중학회·질병관리청 자료)",
-          "즉시 응급실 가야 하는 신호 vs 경과관찰 가능한 신호 구분표"
-        ],
-        "mustAvoid": [
-          "자가진단 결과만으로 안심시켜 병원행을 늦추게 하는 서술",
-          "뇌졸중과 이석증·실신·편두통을 구분 없이 섞어 설명"
-        ],
-        "checkBefore": [
-          "대한뇌졸중학회·질병관리청 등 공식 자료에서 전조증상 기준과 골든타임 수치 확인"
-        ],
-        "solves": [
-          "이 증상이 뇌졸중인지 헷갈린다 → FAST 체크리스트로 자가진단 기준 제공",
-          "어지럼증이 단순 빈혈인지 뇌졸중인지 모르겠다 → 구분 포인트 표로 정리",
-          "지금 병원에 가야 하는지 판단이 안 된다 → 응급 신호 vs 경과관찰 신호 구분"
-        ],
-        "actionTitles": [
-          "뇌졸중 전조증상 자가진단 체크리스트 확인하기",
-          "뇌졸중 전조증상 시야장애·골든타임 확인"
-        ]
-      },
-      "at": "2026-12-01T17:46:40.038Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "뇌졸중 전조증상인지 알려주세요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70107&docId=495042135&answerNo=1&qb=64eM7KG47KSR7KCE7KGw7Kad7IOB",
-          "views": 593,
-          "answers": 1,
-          "askedAt": "2026.09.05"
-        },
-        {
-          "title": "자꾸 어지럽고 비틀거리는데 뇌졸중 초기 증....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70108&docId=495841273&answerNo=1&qb=64eM7KG47KSR7KCE7KGw7Kad7IOB",
-          "views": 175,
-          "answers": 1,
-          "askedAt": "2026.11.06"
-        },
-        {
-          "title": "뇌졸중 전조증상인가요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40603&docId=495827026&answerNo=1&qb=64eM7KG47KSR7KCE7KGw7Kad7IOB",
-          "views": 130,
-          "answers": 1,
-          "askedAt": "2026.11.04"
         }
       ]
     },
@@ -1395,73 +1265,6 @@
       "provider": "claude"
     },
     {
-      "id": "58ef12f245710ce8",
-      "urls": [
-        "https://nicplan.com/%ed%83%9c%ec%96%91%ea%b4%91-%eb%b0%9c%ec%a0%84%ec%82%ac%ec%97%85-%ec%a2%85%ed%95%a9%ec%86%8c%eb%93%9d%ec%84%b8-%ec%8b%a0%ea%b3%a0%eb%b0%a9%eb%b2%95/",
-        "https://nicplan.com/%ed%83%9c%ec%96%91%ea%b4%91-%eb%b0%9c%ec%a0%84%ec%82%ac%ec%97%85-%ea%b0%90%ea%b0%80%ec%83%81%ea%b0%81-%ea%b3%84%ec%82%b0%eb%b0%a9%eb%b2%95/",
-        "https://onsum.kr/entry/%ED%8F%90%EC%97%85-%ED%9B%84-%EC%A2%85%ED%95%A9%EC%86%8C%EB%93%9D%EC%84%B8-%EC%8B%A0%EA%B3%A0%EB%B0%A9%EB%B2%95-2026%EF%BD%9C%ED%8F%90%EC%97%85%EC%9E%90-%EC%8B%A0%EA%B3%A0%EA%B8%B0%ED%95%9C%C2%B7%ED%99%88%ED%83%9D%EC%8A%A4-%EC%8B%A0%EA%B3%A0%C2%B7%ED%95%84%EC%9A%94%EC%84%9C%EB%A5%98-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "검색자는 '종합소득세 0원이면 신고 안 해도 되는지', '대출 이자·보험료도 경비 처리되는지'를 지식인에 반복해서 묻는다. 고수 글은 감가상각 계산법은 따로 다루지만 이 신고방법 글에서는 대출이자 비용처리 기준과 경비 항목을 표로 정리해주지 않는다. 신고 대상 여부 판단과 경비 처리 가능 항목 체크리스트를 제시해 한 번에 끝내도록 한다.",
-        "searchTargets": [
-          "태양광발전사업대출",
-          "태양광발전사업수익",
-          "태양광발전사업허가"
-        ],
-        "mustInclude": [
-          "소득세액 0원이면 신고 의무 없는지 기준(국세청 공지 확인 필요)",
-          "대출 이자는 소득공제가 아니라 사업소득 계산시 비용처리 가능하다는 구분",
-          "수수료·발전소 보험료 등 경비 처리 가능 항목 리스트",
-          "홈택스 전자신고 메뉴 진입 경로(종합소득세 신고하기)",
-          "조회수 22,247건 질문 '태양광발전소 종합소득세 계산'의 핵심 쟁점 반영"
-        ],
-        "mustAvoid": [
-          "감가상각 계산법과 혼동(별도 글 주제, 이 글은 신고 절차·경비 중심)",
-          "근로소득자 연말정산 공제 기준과 사업소득 경비 기준을 섞어 서술",
-          "폐업자 신고기한과 일반 종합소득세 신고기한(매년 5월)을 혼동"
-        ],
-        "checkBefore": [
-          "소득세액 0원 시 신고 면제 여부, 최신 연도 기준 국세청(홈택스) 공지로 확인",
-          "대출이자 비용처리 인정 범위, 세무서·세무사 상담으로 최종 확인"
-        ],
-        "solves": [
-          "소득세 0원이면 신고 안해도 되나요? → 신고의무 기준과 예외 상황 설명",
-          "대출 이자도 경비 처리되나요? → 사업소득 계산시 비용처리 가능 여부 정리",
-          "수수료·보험료는 경비 처리되나요? → 경비 항목 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "태양광 개인사업자 대출이자 경비처리 가능 여부 확인하기",
-          "태양광발전사업 종합소득세 0원이면 신고해야 할까 체크"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "태양광 개인사업자 종합소득세",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=485265696&answerNo=4&qb=7YOc7JaR6rSRIOuwnOyghOyCrOyXhSDsooXtlanshozrk53shLgg7Iug6rOg67Cp67KVIOyLoOqzoA==",
-          "views": 3521,
-          "answers": 4,
-          "askedAt": "2025.07.15"
-        },
-        {
-          "title": "태양광 발전 사업자 종합소득세 신고관련",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=445898525&answerNo=2&qb=7YOc7JaR6rSRIOuwnOyghOyCrOyXhSDsooXtlanshozrk53shLgg7Iug6rOg67Cp67KVIOyLoOqzoA==",
-          "views": 1575,
-          "answers": 2,
-          "askedAt": "2023.05.15"
-        },
-        {
-          "title": "태양광 개인 사업자 종합소득세 신고시 공제 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40305&docId=488109355&answerNo=1&qb=7YOc7JaR6rSRIOuwnOyghOyCrOyXhSDsooXtlanshozrk53shLgg7Iug6rOg67Cp67KVIOyLoOqzoA==",
-          "views": 1394,
-          "answers": 3,
-          "askedAt": "2025.08.18"
-        }
-      ]
-    },
-    {
       "id": "09868f9f76404b33",
       "urls": [
         "https://cheerful24.com/%eb%a7%88%ec%9d%b4%eb%84%88%ec%8a%a4%ed%86%b5%ec%9e%a5-%ec%8b%a0%ec%9a%a9%ec%a0%90%ec%88%98-%ec%96%bc%eb%a7%88%eb%82%98-%eb%96%a8%ec%96%b4%ec%a7%88%ea%b9%8c-%ea%b0%9c%ec%84%a4%c2%b7%ec%82%ac%ec%9a%a9/"
@@ -1522,73 +1325,6 @@
           "views": 708,
           "answers": 3,
           "askedAt": "2022.04.21"
-        }
-      ]
-    },
-    {
-      "id": "83ddd93ea4b285b4",
-      "urls": [
-        "https://info-247.kr/blog/living/esta-application-guide/"
-      ],
-      "guide": {
-        "direction": "검색자들은 ESTA 공식 사이트를 못 찾아 대행·사기 사이트에서 40.62달러보다 비싼 금액을 결제하거나, 신청번호를 받고도 승인 상태를 어떻게 재조회하는지 몰라 헤맨다. 고수 블로그 제목은 '공식 사이트와 비용'까지만 짚었지, 사기 사이트와 구분하는 법이나 승인·보류·거부별 대처는 못 담았다. 독자는 공식 URL·정확한 결제 금액·입력 규칙·승인 재조회 순서를 체크리스트 하나로 확인하면 이 글에서 끝낼 수 있다.",
-        "searchTargets": [
-          "ESTA 공식 웹사이트",
-          "esta 공식",
-          "Esta 공식사이트 가격",
-          "esta 공식 결제 금액"
-        ],
-        "mustInclude": [
-          "공식 사이트 주소 esta.cbp.dhs.gov (확인 필요: 공식 발표)",
-          "정확한 결제 금액 40.62달러와 사기 사이트가 요구하는 초과 금액 비교",
-          "여권번호 등 입력란은 기호 없이 숫자만 순서대로 입력해야 한다는 규칙",
-          "승인 후 Status Check에서 여권번호·생년월일로 재조회하는 순서",
-          "DS-160(비자 신청)과 ESTA는 별개 절차라는 구분"
-        ],
-        "mustAvoid": [
-          "대행 사이트의 결제 화면이나 가격을 공식 사이트인 것처럼 안내하지 않기",
-          "DS-160 비자 신청, SB-1 재입국 비자 등 ESTA와 무관한 절차를 같은 글에서 섞어 설명하지 않기",
-          "승인 100% 보장처럼 단정하지 않기(입국 허가는 별개 심사)"
-        ],
-        "checkBefore": [
-          "현재 ESTA 공식 수수료가 40.62달러가 맞는지 CBP 공식 사이트에서 재확인",
-          "공식 URL이 esta.cbp.dhs.gov인지 직접 접속해 확인"
-        ],
-        "solves": [
-          "ESTA 공식 웹사이트가 어디인지 모르겠어요 → 공식 URL과 사기 사이트 구분법 제시",
-          "신청번호 받았는데 승인된 건지 모르겠어요 → Status Check 재조회 순서 안내",
-          "입력할 때 뭘 조심해야 하나요 → 숫자만 기호 없이 입력하는 규칙 정리"
-        ],
-        "actionTitles": [
-          "ESTA 공식 웹사이트 구분하고 40.62달러 결제 확인하는 법",
-          "esta 공식 결제 금액 맞는지 확인하는 순서 정리",
-          "Esta 공식사이트 가격 비교하고 승인 상태 조회하는 법"
-        ]
-      },
-      "at": "2026-12-02T04:00:55.241Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "미국 ESTA 신청했는데요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=9020201&docId=495070554&answerNo=1&qb=ZXN0YSDqs7Xsi50g7Iq57J24IOyInOyEnA==",
-          "views": 400,
-          "answers": 4,
-          "askedAt": "2026.09.07"
-        },
-        {
-          "title": "미국비자 거절된 적 있는 캐나다유학생 미국....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110601&docId=494336681&answerNo=11&qb=ZXN0YSDqs7Xsi50g7Iq57J24IOyInOyEnA==",
-          "views": 368,
-          "answers": 11,
-          "askedAt": "2026.08.19"
-        },
-        {
-          "title": "영주권 장기 미입국자 SB-1 비자 자격 심사 및 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60217&docId=495115774&answerNo=1&qb=ZXN0YSDqs7Xsi50g7Iq57J24IOyInOyEnA==",
-          "views": 327,
-          "answers": 2,
-          "askedAt": "2026.09.11"
         }
       ]
     },
