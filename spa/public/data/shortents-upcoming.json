@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T20:32:59.542Z",
+ "builtAt": "2026-12-06T20:43:02.891Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 연정 시한",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 12,
    "firstArticleAt": "2026-12-06T19:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결 예정\"",
+     "title": "네타냐후 실각 초읽기…아랍계 지원 업은 아이젠코트 '소수정부' 선언",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T20:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408524?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366434?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"조만간 의회 표결\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-06T20:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442949?sid=104"
-    },
-    {
-     "title": "이스라엘 정권교체 현실화?…아이젠코트, '반네타냐후' 새 정부 구성 선...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969849?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T20:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016483074?sid=104"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T19:09:00.000Z",
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T19:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-06T19:33:00.000Z",
    "exclusive": false,
@@ -109,7 +109,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1943,
+  "flagged": 1942,
   "matched": 1004,
   "avgLeadMin": 657,
   "recent": [
