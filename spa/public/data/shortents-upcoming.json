@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T00:27:25.375Z",
+ "builtAt": "2026-12-06T00:37:30.576Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,87 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "한국 부자 50만명 돌파",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국 부자 54만5000명…처음으로 인구 1% 넘었다",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261206503058?OutUrl=naver"
+    },
+    {
+     "title": "한국 부자, 증시호황에 50만명 돌파…\"주식·ETF 더 투자\"",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261206500058"
+    },
+    {
+     "title": "주가 상승에 금융자산 '10억 이상' 부자 50만명 첫 돌파",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-06T00:24:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787488"
+    }
+   ]
+  },
+  {
+   "keyword": "캄보디아 국외이송 대법원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "캄보디아 범죄조직에 50대 넘겼는데…대법 파기환송 이유는",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408396?sid=102"
+    },
+    {
+     "title": "[판결] '캄보디아 사건' 출국 전 통제 여부, 유인·이송죄 갈랐다",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-06T00:06:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230562"
+    },
+    {
+     "title": "대법원, 피유인자국외이송 부분 유죄 원심 파기환송…국외이송유인, 특...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-06T00:02:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=2026120522382679749a8c8bf58f_12"
+    }
+   ]
+  },
+  {
    "keyword": "날씨",
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-05T23:00:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-05T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 휴일 남부·제주 중심 많은 비…중부 낮까지 소강",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933438?sid=103"
+    },
     {
      "title": "[날씨] 중부 낮까지 비 소강, 남부·제주 오후부터 강한 비",
      "press": "ytn.co.kr",
@@ -33,77 +103,39 @@
      "press": "lecturernews.com",
      "publishedAt": "2026-12-06T00:04:00.000Z",
      "link": "https://www.lecturernews.com/news/articleView.html?idxno=215001"
-    },
-    {
-     "title": "[오늘날씨] 남부·제주 많은 비…돌풍·천둥·번개 동반",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-06T00:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091645"
     }
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-05T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이홍기, '신의 구슬' 첫 OST '타올라' 가창…강인한 의지 담은 곡 ('신의...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-06T00:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496157"
-    },
-    {
-     "title": "위기의 JTBC 꺼낸 사극 카드‥‘신의 구슬’ 첫방 3.1%, 전작 굴욕 씻고...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-05T23:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194860"
-    },
-    {
-     "title": "안보현·수현, 첫 회부터 밀애 틀통…'신의 구슬' 3.1% 출발",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130913"
-    }
-   ]
-  },
-  {
-   "keyword": "니달 하산 총살형",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-05T23:04:00.000Z",
+   "firstArticleAt": "2026-12-05T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미군 니달 하산 총살형…미 상원 \"막을 수 있었던 참사\"",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T00:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294666"
+     "title": "장나라, 전남편 지승현에 똑같이 갚아줬다…'굿파트너2' 14.6% 우뚝",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T00:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130917"
     },
     {
-     "title": "미군, 17년 전 총기 난사범 사형 집행... 제2차 세계대전 이후 첫 총살형",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969709?sid=104"
+     "title": "'굿파트너2', 장나라-김혜윤이 펼친 '자의 복리'와 인과응보 이혼 전쟁",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-06T00:26:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=603987"
     },
     {
-     "title": "미군, 총기난사범 니달 하산 총살형…2차 대전 이후 81년 만",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-05T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001166859?sid=104"
+     "title": "‘굿파트너2’ 시청률 4.1%p 상승 자체 최고 또 경신",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-06T00:18:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306241"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
    "firstArticleAt": "2026-12-05T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지붕 날아가고 캠핑카 고립…12월 이례적 폭우에 전국 곳곳 피해",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261206092641048"
+    },
     {
      "title": "제주 덮친 강풍에 피해 속출…항공기 운항도 차질",
      "press": "samdailbo.com",
@@ -130,76 +168,38 @@
      "press": "kwnews.co.kr",
      "publishedAt": "2026-12-06T00:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001235671?sid=102"
-    },
-    {
-     "title": "강원 고속도로 곳곳서 빗길 사고…전국 폭우·강풍 피해 속출",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215259?sid=102"
     }
    ]
   },
   {
-   "keyword": "김남일 김보민 19금 스킨십",
+   "keyword": "기프트 3.8%",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T23:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"빨래하는 남자 중 제일 섹시\"…김보민, ♥김남일 향한 20년 차 부부의 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T00:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130914"
-    },
-    {
-     "title": "김남일, ♥김보민 향한 ‘나쁜 손’ 포착…‘살림남’ 최초 ‘19금 부부...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-05T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308612"
-    },
-    {
-     "title": "김남일♥김보민, 꽁냥꽁냥 '19금 스킨십'…민망한 아들 \"어휴, 더러워\" ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T23:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130905"
-    }
-   ]
-  },
-  {
-   "keyword": "신세계 VIP 혜택 기프트카드로 확대",
-   "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-05T23:00:00.000Z",
+   "firstArticleAt": "2026-12-05T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“백화점 VIP 혜택도 선물한다”…신세계百, 기프트카드로 우수고객 확...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420763?sid=101"
+     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%, 새 토일극 순조롭게 출...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-06T00:32:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110238678475"
     },
     {
-     "title": "'하루쯤 나도 백화점 VIP'…신세계, 기프트카드로 차별화",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-06T00:02:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759733"
+     "title": "'기프트' 김우빈, 폭언 코치 누명 쓰고 오열…첫방 시청률 3.8%",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-06T00:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021545"
     },
     {
-     "title": "신세계백화점, VIP가 누리던 혜택을 선물로···고객층 확장",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-05T23:00:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269028"
+     "title": "김우빈, 초능력 가졌다…‘기프트’ 3.8% 출발 [IS차트]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-05T23:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545396"
     }
    ]
   }
@@ -207,68 +207,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 2029,
-  "matched": 1026,
-  "avgLeadMin": 692,
+  "matched": 1033,
+  "avgLeadMin": 682,
   "recent": [
    {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 전남편",
-    "hitAt": "2026-12-06T09:00:00+09:00",
-    "leadMin": 73
+    "keyword": "보안",
+    "hitKeyword": "비트코인 보안 쇼크",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 1612
    },
    {
-    "keyword": "이재성, 4분 만에 결승골!",
-    "hitKeyword": "이재성 결승골",
-    "hitAt": "2026-12-06T09:00:00+09:00",
-    "leadMin": 13
+    "keyword": "뮌헨 12경기 무패",
+    "hitKeyword": "맨유 12경기 만에 승리",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 1421
    },
    {
-    "keyword": "엔비디아 분기보고서 지연",
-    "hitKeyword": "엔비디아 CEO 리스크",
-    "hitAt": "2026-12-06T08:30:00+09:00",
-    "leadMin": 1341
+    "keyword": "김민재 풀타임 뮌헨 12경기 무패",
+    "hitKeyword": "맨유 12경기 만에 승리",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 1361
    },
    {
-    "keyword": "FIFA·AFC 협회장 선거 예정",
-    "hitKeyword": "FIFA 축구협회 선거",
-    "hitAt": "2026-12-06T08:30:00+09:00",
-    "leadMin": 1099
+    "keyword": "니달 하산 총살형",
+    "hitKeyword": "미군 총살형 집행",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 204
    },
    {
-    "keyword": "FIFA AFC 회의",
-    "hitKeyword": "FIFA 축구협회 선거",
-    "hitAt": "2026-12-06T08:30:00+09:00",
-    "leadMin": 949
+    "keyword": "김남일·김보민 아들 공개",
+    "hitKeyword": "김남일 신혼 해명",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 123
    },
    {
-    "keyword": "이적",
-    "hitKeyword": "구자욱 이적 반응",
-    "hitAt": "2026-12-06T08:30:00+09:00",
-    "leadMin": 53
+    "keyword": "하산 총살형 집행",
+    "hitKeyword": "미군 총살형 집행",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 63
    },
    {
-    "keyword": "대구 K리그1 승격 확정",
-    "hitKeyword": "세징야 K리그1 목표",
-    "hitAt": "2026-12-06T08:00:00+09:00",
-    "leadMin": 536
+    "keyword": "신의 구슬",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 63
    },
    {
-    "keyword": "미군 하산 총살형 집행",
-    "hitKeyword": "미군 난사범 사형 집행",
-    "hitAt": "2026-12-06T08:00:00+09:00",
+    "keyword": "김남일 김보민 19금 스킨십",
+    "hitKeyword": "김남일 신혼 해명",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "김남일 김보민 스킨십",
+    "hitKeyword": "김남일 신혼 해명",
+    "hitAt": "2026-12-06T09:30:00+09:00",
     "leadMin": 23
    },
    {
-    "keyword": "맨유",
-    "hitKeyword": "맨유 포체티노 첫 승",
-    "hitAt": "2026-12-06T07:30:00+09:00",
-    "leadMin": 386
-   },
-   {
-    "keyword": "전력",
-    "hitKeyword": "반도체 전력기기 주목",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 8124
+    "keyword": "엄지성 유럽 첫 멀티골!",
+    "hitKeyword": "엄지성 유럽 첫 2골",
+    "hitAt": "2026-12-06T09:30:00+09:00",
+    "leadMin": 23
    }
   ]
  }
