@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T07:39:58.277Z",
+ "builtAt": "2026-12-06T07:50:01.030Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "추경호 YTN 민영화 의혹 소환",
+   "keyword": "이 대통령 부부 청와대 입주",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-06T06:13:00.000Z",
+   "articles90": 94,
+   "recent20": 7,
+   "press": 83,
+   "firstArticleAt": "2026-12-06T06:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 부부, 청와대 관저 입주…文 퇴임 이후 1672일만",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767702?sid=100"
+    },
+    {
+     "title": "이 대통령 부부, 청와대 관저 입주…1,672일만 '완전한 청와대 복귀'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408469?sid=100"
+    },
+    {
+     "title": "이재명 대통령 부부 청와대 관저 입주…1672일 만",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-06T07:42:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2021496"
+    }
+   ]
+  },
+  {
+   "keyword": "YTN 민영화 부당개입 의혹",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,15 +75,46 @@
    ]
   },
   {
-   "keyword": "정점식 원내대표 기자간담회",
+   "keyword": "돈",
    "sources": [
-    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T06:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전철역 살인 후 '일본 안 간다' 글 확산…반중 감정 부추겨 돈 버는 SNS ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163111?sid=102"
+    },
+    {
+     "title": "번 돈 24% 세금·이자 등으로…상용직 가구 '쓸 돈' 처음으로 줄어들어",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-06T07:32:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=544704"
+    },
+    {
+     "title": "겨울에 쓰는 비니를 싹둑 잘라 보세요… 돈 새는 구멍을 막아줍니다 [위...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-06T07:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1179640"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 국민의힘 원내대표",
+   "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T06:10:00.000Z",
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-06T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,15 +139,111 @@
    ]
   },
   {
-   "keyword": "티파니 영 서울 콘서트 취소",
+   "keyword": "현대캐피탈 대한항공 선두",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T06:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대캐피탈, 대한항공전 4연패 끊고 V리그 선두 도약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T07:35:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/421/0009329390"
+    },
+    {
+     "title": "15·15·15 ‘삼각편대’가 함께 날았다… 현대캐피탈, 대한항공 완파하...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T07:28:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/144/0001153534"
+    },
+    {
+     "title": "'개막전 완패 설욕' 현대캐피탈, 대한항공 꺾고 선두 도약...삼각편대 4...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T07:14:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/241/0003545467"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
    "sources": [
     "nate",
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 8,
    "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T06:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의구슬' 안보현·이성민·하윤경 호송대, 출정 직후부터 연쇄 위기",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T07:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773727"
+    },
+    {
+     "title": "안보현, 수현에 목숨 건 첫 사극…이성민과 칼 맞대다 [신의 구슬]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T07:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130966"
+    },
+    {
+     "title": "안보현, ‘재벌형사’ 완전히 지웠다…첫 사극 ‘신의 구슬’ 강렬한 출...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T07:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285747"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-06T06:18:00.000Z",
+   "firstArticleAt": "2026-12-06T06:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "구미 찾은 장동혁 \"李, 대한민국 주적…우리 손으로 끌어내려야\"",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-06T07:38:00.000Z",
+     "link": "http://www.metroseoul.co.kr/article/20261206500248"
+    },
+    {
+     "title": "장동혁, 曺 탄핵 추진에 “이재명이 진짜 내란 우두머리…국민이 심판해...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-06T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004689872?sid=100"
+    },
+    {
+     "title": "\"안 될 사람 빼고\" \"합쳐야 이긴다\"…장동혁·한동훈 충돌",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-06T07:14:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323164&inflow=N"
+    }
+   ]
+  },
+  {
+   "keyword": "티파니 서울 콘서트 취소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,7 +303,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1996,
+  "flagged": 2000,
   "matched": 1025,
   "avgLeadMin": 672,
   "recent": [
