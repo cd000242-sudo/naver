@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T05:49:24.181Z",
+ "builtAt": "2026-12-06T05:59:27.419Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "주가 누르기 방지법 독소조항 삭제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-12-06T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李대통령 “주가누르기 방지법 상속세 시가 90% 상한 삭제 지시”...독소...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-06T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000135320?sid=100"
+    },
+    {
+     "title": "李대통령 \"이건 좀 이상하다\" 지시에 '주가누르기 방지법' 수정",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-06T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469139?sid=100"
+    },
+    {
      "title": "李 대통령 ‘주가누르기 방지법’ 직접 수정 지시…靑 “독소조항 걷어...",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-06T05:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005773879?sid=100"
-    },
-    {
-     "title": "靑 “李대통령 지시로 ‘주가 누르기 방지법’ 독조소항 삭제”",
-     "press": "siminilbo.co.kr",
-     "publishedAt": "2026-12-06T05:02:00.000Z",
-     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160283560160714"
-    },
-    {
-     "title": "李대통령, '주가 누르기 방지법' 독소조항 직접 수정 지시",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-06T05:00:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319416"
-    }
-   ]
-  },
-  {
-   "keyword": "니달 하산 총살형",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T04:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미군, '포트후드 총기 난사' 니달 하산 총살형 집행...2차 세계대전 후 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T05:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000085"
-    },
-    {
-     "title": "미군, '군기지 총기난사범' 니달 하산 총살형 집행",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163154?sid=104"
-    },
-    {
-     "title": "미군, 81년 만에 총살형 집행···트럼프 “정의 실현”, 피해자 측 “...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-06T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487218?sid=104"
     }
    ]
   },
@@ -79,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-06T04:22:00.000Z",
+   "firstArticleAt": "2026-12-06T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,105 +108,41 @@
    ]
   },
   {
-   "keyword": "남대문 크리스마스 시장",
+   "keyword": "니달 하산 총살형",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T05:06:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-06T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'화려한 크리스마스 장식'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329177?sid=102"
+     "title": "미군, '포트후드 총기 난사' 니달 하산 총살형 집행...2차 세계대전 후 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T05:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000085"
     },
     {
-     "title": "'두근두근 크리스마스'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329175?sid=102"
+     "title": "미군, '군기지 총기난사범' 니달 하산 총살형 집행",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163154?sid=104"
     },
     {
-     "title": "'설렘 가득한 크리스마스'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329174?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "건물 배치도 파악",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T04:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'세종 학교 흉기 살해범' 김건학, 범행 전 3차례 답사에 건물 배치도 저...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180822?sid=102"
-    },
-    {
-     "title": "김건학, 범행 전 학교 주변 3차례 답사…건물 배치도까지 저장",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655578?sid=102"
-    },
-    {
-     "title": "파면 일주일 만에 3차례 사전 답사·배치도 저장…치밀했던 김건학의 계...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614817?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "패키지여행 중 갈등 비행기서 징역",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T04:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "패키지여행 중 갈등으로 비행기서 자던 30대 폭행한 20대 실형",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T04:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215288?sid=102"
-    },
-    {
-     "title": "여행 중 갈등에 비행기서 '습격'…20대 여성 실형",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-06T04:28:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=486512"
-    },
-    {
-     "title": "패키지 여행 중 귀국 비행기서 폭행…20대 여성 징역 1년",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981392?sid=102"
+     "title": "미군, 81년 만에 총살형 집행···트럼프 “정의 실현”, 피해자 측 “...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-06T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487218?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1997,
+  "flagged": 1995,
   "matched": 1009,
   "avgLeadMin": 630,
   "recent": [
