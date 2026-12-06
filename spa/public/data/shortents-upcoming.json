@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T01:49:17.504Z",
+ "builtAt": "2026-12-06T01:59:21.154Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,78 @@
  "measured": 20,
  "candidates": [
   {
+   "keyword": "정청래 국회 기자회견",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 8,
+   "press": 14,
+   "firstArticleAt": "2026-12-06T01:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-06T01:58:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905709"
+    },
+    {
+     "title": "[속보]정청래 “당대표 1인 정당 안 돼…‘반분신’ 먹구름 해소해야”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-06T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002837945?sid=100"
+    },
+    {
+     "title": "청와대 만찬 앞두고 정청래 “현 민주당, 생기 잃은 무능한 정당”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767661?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "10억 부자 50만명 돌파",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-06T00:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KB금융 '2026 한국 부자 보고서'…부자 54만5천명, 사상 첫 인구 1% 돌파",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633859"
+    },
+    {
+     "title": "주가 상승에 금융자산 10억 이상 부자 50만명 돌파…전체 인구 1% 넘어섰...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-06T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209681?sid=101"
+    },
+    {
+     "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362391?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "제주 강풍 피해 속출",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-06T00:21:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T00:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T00:21:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-06T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,66 +139,66 @@
    ]
   },
   {
-   "keyword": "10억 부자 50만명 돌파",
+   "keyword": "축구",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T00:23:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-06T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'10억 부자' 50만명 첫 돌파…주식 뛰자 7만명 늘었다",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933473?sid=101"
+     "title": "‘체육회 고유 권한’ 어디까지…축구협회 정관 개정, 인준·징계권이 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T01:40:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153491"
     },
     {
-     "title": "증시 호황에 국내 부자 50만명 돌파…인구 1%가 금융자산 60% 보유",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-06T01:22:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732421"
+     "title": "축구협회장 선거 내년 2분기 전망…선거제도 개편 원점",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-06T01:38:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002119"
     },
     {
-     "title": "한국, 10억 금융 부자 54.5만명…'저축에서 투자로'",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-06T01:14:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317022"
+     "title": "'내년 2분기' 새로운 축구협회장 선출한다",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-06T01:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650027.html"
     }
    ]
   },
   {
-   "keyword": "정청래 국회 기자회견",
+   "keyword": "김시우, 히어로 3R 공동 6위",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 8,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T01:04:00.000Z",
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T00:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정청래, 6일 국회 기자회견…김민석 대표 체제 평가 주목",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T01:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773532"
+     "title": "\"감각이 살아나기 시작했다\" 자신감 보이는 타이거 우즈… 히어로 월드...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161630"
     },
     {
-     "title": "정청래, 오늘 국회서 기자회견…反김민석 공세 본격화하나",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163147?sid=100"
+     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위-선두와 2타 차",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96454"
     },
     {
-     "title": "[속보] 정청래 “당대표 1인중심 정당 안돼“",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-06T01:38:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776036"
+     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T01:52:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/055/0001408410"
     }
    ]
   },
@@ -146,10 +210,16 @@
    "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-06T00:41:00.000Z",
+   "firstArticleAt": "2026-12-06T00:49:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "김수현 근황…드라마 복귀?",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T01:52:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612060036"
+    },
     {
      "title": "드라마 작가가 주목한 명소…아산 외암민속마을 1위",
      "press": "kmib.co.kr",
@@ -161,12 +231,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-06T01:22:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294693"
-    },
-    {
-     "title": "문희경, 드라마 종영 3개월만 비보‥故이호재 별세에 황망 “쩌렁쩌렁 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-06T01:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194871"
     }
    ]
   },
@@ -175,10 +239,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T00:26:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-06T00:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,34 +267,35 @@
    ]
   },
   {
-   "keyword": "김시우, 히어로 3R 공동 6위",
+   "keyword": "캄보디아 무죄 판결",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T00:31:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T00:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위…선두와 2타 차",
-     "press": "yonhapnewstv.co.kr",
+     "title": "800만 원 미끼로 캄보디아 보냈는데…대법 파기환송, 왜?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217324?sid=102"
+    },
+    {
+     "title": "'고수익 알바' 미끼 캄보디아 유인…대법 \"피유인자국외이송죄 처벌 못...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T01:56:00.000Z",
+     "link": "https://www.ajunews.com/view/20261206100205121"
+    },
+    {
+     "title": "대법 \"캄보디아 범죄조직에 넘겼어도 출국 전 지배 없었다면 '국외이송...",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-06T01:15:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/422/0000933459"
-    },
-    {
-     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위…셰플러 공동 선두",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T01:11:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/469/0000969718"
-    },
-    {
-     "title": "[PGA] 김시우, 히어로 월드 챌린지 3R 공동 6위…우즈 최하위 부진 이어...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T01:08:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000020"
+     "link": "https://n.news.naver.com/mnews/article/448/0000655552?sid=102"
     }
    ]
   },
@@ -240,7 +305,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-06T00:32:00.000Z",
    "exclusive": false,
@@ -269,7 +334,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
+  "flagged": 2025,
   "matched": 1028,
   "avgLeadMin": 693,
   "recent": [
