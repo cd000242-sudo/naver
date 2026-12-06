@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T01:17:44.525Z",
+ "builtAt": "2026-12-06T01:27:48.618Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,12 +11,76 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "10억 부자 50만명 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "증시 호황에 국내 부자 50만명 돌파…인구 1%가 금융자산 60% 보유",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-06T01:22:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732421"
+    },
+    {
+     "title": "한국, 10억 금융 부자 54.5만명…'저축에서 투자로'",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-06T01:14:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317022"
+    },
+    {
+     "title": "주식 열풍에 '10억원 이상 부자' 54만명 돌파…국민 1%가 금융자산 60% 보...",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215271?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "대학생 AI 구독료 지원 추진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대학생 AI 구독료 걱정 던다…정부, 내년 200억원 지원",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547834?sid=101"
+    },
+    {
+     "title": "[달라지는 것] 대학생 AI 유료 구독료 부담 줄인다… 교육부, 2027년부터...",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-06T00:54:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=157631"
+    },
+    {
+     "title": "'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005614759?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "투입 4분 마인츠",
    "sources": [
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-05T23:59:00.000Z",
    "exclusive": false,
@@ -43,12 +107,77 @@
    ]
   },
   {
+   "keyword": "축구",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T00:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'내년 2분기' 새로운 축구협회장 선출한다",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-06T01:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650027.html"
+    },
+    {
+     "title": "FIFA·AFC 실사단 방한, 축구협회 주도로 선거 재정비…내년 2분기 새 회...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T01:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/382/0001308650"
+    },
+    {
+     "title": "야구 이어 축구도 경사 난 달구벌… 대구, 강등 1년 만에 K리그1 복귀",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T01:21:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/469/0000969719"
+    }
+   ]
+  },
+  {
+   "keyword": "교체 4분 결승골",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-05T23:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재성, 교체 투입 4분만에 결승골…엄지성은 유럽 무대 진출 후 첫 멀티...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-06T01:02:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944829"
+    },
+    {
+     "title": "이재성, 교체 4분 만에 왼발 결승골…마인츠 시즌 첫 연승 견인",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T00:42:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/018/0006420776"
+    },
+    {
+     "title": "좁아진 입지에도 빛난 이재성, 교체 투입 4분 만에 결승골… 평점 7.6",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-06T00:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000762897"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-06T00:14:00.000Z",
    "exclusive": false,
@@ -75,18 +204,56 @@
    ]
   },
   {
+   "keyword": "장애연금 거부 부당",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "34년 전 입영검사 5급 받았다고 장애연금 거부…법원 \"부당\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655558?sid=102"
+    },
+    {
+     "title": "법원 \"34년 전 신검 5급 판정 이유로 장애연금 지급거부는 부당\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362385?sid=102"
+    },
+    {
+     "title": "법원 \"34년 전 입영검사 5급 판정 이유로 장애연금 지급거부 부당\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408395?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "드라마",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-06T00:15:00.000Z",
+   "firstArticleAt": "2026-12-06T00:32:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "김수현 AAA 수상, 드라마 복귀는",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T01:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294693"
+    },
     {
      "title": "문희경, 드라마 종영 3개월만 비보‥故이호재 별세에 황망 “쩌렁쩌렁 ...",
      "press": "newsen.com",
@@ -98,77 +265,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-06T01:04:00.000Z",
      "link": "https://www.ajunews.com/view/20261206095251108"
-    },
-    {
-     "title": "드라마 작가 95%가 인정한 충남…논산·아산 촬영지로 주목",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-06T01:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002046"
-    }
-   ]
-  },
-  {
-   "keyword": "축구",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이경규, 80평 대저택+축구선수 사위 있는데 “사는 게 재미없어졌다”(...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-06T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194870"
-    },
-    {
-     "title": "조폭 행동대장 변신한 축구 전설…\"카리스마 장난 아니네\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-06T00:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004472738"
-    },
-    {
-     "title": "'우리도 축구협회 안 건드릴 테니, 체육회와 문체부도 건드리지 마라' ...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-06T00:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115596"
-    }
-   ]
-  },
-  {
-   "keyword": "캄보디아 대법 무죄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "거짓말에 속아 캄보디아行...대법 \"피유인자 국외이송죄는 성립 안해\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362384?sid=102"
-    },
-    {
-     "title": "\"캄보디아 다녀오면 돈 줄게\" 속인 30대…일부 무죄로 파기환송",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-06T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558726?sid=102"
-    },
-    {
-     "title": "‘월 800만원’ 미끼로 캄보디아 유인…대법, \"국외 이송 무죄\" 이유는",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
     }
    ]
   },
@@ -180,10 +276,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-05T23:55:00.000Z",
+   "firstArticleAt": "2026-12-06T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김우빈·안보현 안방극장 복귀…연말 토일극 새판 짜인다",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-06T01:18:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002098"
+    },
     {
      "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%로 순조로운 출발[시청률...",
      "press": "celuvmedia.com",
@@ -195,84 +297,77 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T00:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001153484"
-    },
-    {
-     "title": "대몽 항쟁 속 안보현의 호송 작전…'신의 구슬' 3.1% 출발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T00:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016482467"
     }
    ]
   },
   {
-   "keyword": "장애연금 거부 부당",
+   "keyword": "캄보디아 무죄 판결",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-06T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원 \"34년 전 입영검사 5급 판정 이유로 장애연금 지급거부 부당\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408395?sid=102"
+     "title": "대법 \"캄보디아 범죄조직에 넘겼어도 출국 전 지배 없었다면 '국외이송...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655552?sid=102"
     },
     {
-     "title": "30여년 전 軍 신체검사 이유로 장애연금 거부… 법원 “부당”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-06T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209653?sid=102"
+     "title": "‘월 800만원’ 미끼로 캄보디아 유인…대법, \"국외 이송 무죄\" 이유는",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420774?sid=102"
     },
     {
-     "title": "법원 \"30년 전 신검 근거로 장애연금 지급 거부는 부당\"",
-     "press": "news.tf.co.kr",
+     "title": "속여서 캄보디아 범죄조직 넘겼어도… 대법 “스스로 출국했다면 ‘국...",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-06T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558722?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/011/0004689784?sid=102"
     }
    ]
   },
   {
-   "keyword": "김남일 김보민 스킨십",
+   "keyword": "부산 앞바다서 해녀 숨져",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-06T00:09:00.000Z",
+   "firstArticleAt": "2026-12-06T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'결혼 23년 차' 이요원, 남편 담배 냄새 손도 안 잡는다더니…\"스킨십 불...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-06T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472729"
+     "title": "부산 기장 이천리 앞바다서 물질하던 70대 해녀 숨져",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T00:28:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000015"
     },
     {
-     "title": "김남일♥김보민, 부부싸움 5초 만에 끝…비결은 뽀뽀 (살림남)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308631"
+     "title": "부산 앞바다에서 70대 해녀 숨져",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307642?sid=102"
     },
     {
-     "title": "\"빨래하는 남자 중 제일 섹시\"…김보민, ♥김남일 향한 20년 차 부부의 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T00:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130914"
+     "title": "부산 앞바다서 물질하던 70대 해녀 숨져",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217309?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2027,
+  "flagged": 2032,
   "matched": 1028,
   "avgLeadMin": 685,
   "recent": [
