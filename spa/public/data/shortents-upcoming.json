@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:23:32.165Z",
+ "builtAt": "2026-12-06T22:33:35.556Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 6,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "이스라엘 아이젠코트, 새 정부 구성",
+   "keyword": "이스라엘 정부 구성 완료",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-06T20:54:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T21:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트, 새 정부 구성 성공…네타냐후 19년 집권 막 내리...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-06T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369841?sid=104"
+     "title": "이스라엘 아이젠코트, 새 정부 선언…네타냐후 집권 끝낼까",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981469?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, ‘소수 정부’ 공식 통보… 네타냐후 실각 가시화",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-06T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209769?sid=104"
+     "title": "이스라엘 총리 후보 아이젠코트, 47석 '비상 정부' 선언…네타냐후 실각...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-06T22:28:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002343"
     },
     {
-     "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-06T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142401?sid=104"
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…19년 집권 네타냐후 실각 가시...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-06T22:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123021?sid=104"
     }
    ]
   },
@@ -48,62 +49,94 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T21:01:00.000Z",
+   "articles90": 13,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-06T22:30:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720907"
+    },
+    {
+     "title": "[넥스트-샷] \"이놈의 엔비디아\"···공시 지연에 반등 분위기 '찬물', 오...",
+     "press": "womaneconomy.co.kr",
+     "publishedAt": "2026-12-06T22:30:00.000Z",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262000"
+    },
     {
      "title": "엔비디아 칩 1426억 원어치 러시아로 흘러갔다…순항미사일·드론 잔해...",
      "press": "g-enews.com",
      "publishedAt": "2026-12-06T22:20:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612070706225596fbbec65dfb_1"
-    },
-    {
-     "title": "'젠슨 황 스캔들'에 회계 신뢰도 무너진 엔비디아…분기보고서 제출 연...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-06T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163158?sid=104"
-    },
-    {
-     "title": "美 법무장관, 엔비디아와 젠슨 황 적극 옹호…\"범죄 증거 없다\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T22:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000010"
     }
    ]
   },
   {
-   "keyword": "대법원 중개사 보증금 설명 의무",
+   "keyword": "트럼프 백악관 대변인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T21:00:00.000Z",
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"집주인이 함구해도\"…대법 \"중개사, 선순위보증금 조사해 설명해야\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-06T21:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888301"
+     "title": "백악관 새 대변인 \"트럼프 위해 싸울 것…편향적 언론 바로잡겠다\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-06T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395564?sid=104"
     },
     {
-     "title": "[판결] \"집주인이 임대차 자료 안 줘도 공인중개사는 보증금 조사해야\"",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-06T21:06:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230523"
+     "title": "새 백악관 대변인 \"北·쿠바와 팔씨름한 투사\"…對언론 전쟁 예고",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329621?sid=104"
     },
     {
-     "title": "선순위 보증금 9억이라더니 실제론 14억…대법 “중개사 주의의무 위반...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421018?sid=102"
+     "title": "백악관 대변인 내정자 “대통령 기자회견장에 ‘투사’ 원해”⋯언론 강...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-06T22:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657407"
+    }
+   ]
+  },
+  {
+   "keyword": "전투기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T22:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "호르무즈서 추락한 미군 전투기, 아군 오인 사격으로 발생",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-06T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487358?sid=104"
+    },
+    {
+     "title": "호르무즈서 추락한 美 F-16 전투기에… 美 중부사령부 “다른 군용기의...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-06T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209770?sid=104"
+    },
+    {
+     "title": "美 F-16 전투기 호르무즈 해협서 추락…아군 항공기 표적 오인 탓",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-06T22:22:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090548"
     }
    ]
   }
@@ -111,9 +144,27 @@
  "hitRate": {
   "days": 7,
   "flagged": 1927,
-  "matched": 994,
-  "avgLeadMin": 671,
+  "matched": 995,
+  "avgLeadMin": 676,
   "recent": [
+   {
+    "keyword": "젠슨 황 의회 출석 영향",
+    "hitKeyword": "젠슨 황 의회 책임 추궁",
+    "hitAt": "2026-12-07T07:30:00+09:00",
+    "leadMin": 6066
+   },
+   {
+    "keyword": "대설",
+    "hitKeyword": "대설 전국 겨울비",
+    "hitAt": "2026-12-07T07:30:00+09:00",
+    "leadMin": 87
+   },
+   {
+    "keyword": "겨울",
+    "hitKeyword": "대설 전국 겨울비",
+    "hitAt": "2026-12-07T07:30:00+09:00",
+    "leadMin": 57
+   },
    {
     "keyword": "네타냐후 이란 공격 제안",
     "hitKeyword": "네타냐후 실각 가시화",
@@ -155,24 +206,6 @@
     "hitKeyword": "기프트 드라마 첫 방송",
     "hitAt": "2026-12-06T23:00:00+09:00",
     "leadMin": 2372
-   },
-   {
-    "keyword": "더 제너레이션 매치",
-    "hitKeyword": "더 제너레이션 매치",
-    "hitAt": "2026-12-06T23:00:00+09:00",
-    "leadMin": 219
-   },
-   {
-    "keyword": "피클 ai",
-    "hitKeyword": "피클 AI 비서 논란",
-    "hitAt": "2026-12-06T22:00:00+09:00",
-    "leadMin": 4983
-   },
-   {
-    "keyword": "피클",
-    "hitKeyword": "피클 AI 비서 논란",
-    "hitAt": "2026-12-06T22:00:00+09:00",
-    "leadMin": 4711
    }
   ]
  }
