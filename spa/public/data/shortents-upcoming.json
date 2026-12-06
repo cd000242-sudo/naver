@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T08:20:11.321Z",
+ "builtAt": "2026-12-06T08:30:14.599Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 67,
-   "recent20": 3,
-   "press": 62,
-   "firstArticleAt": "2026-12-06T06:51:00.000Z",
+   "articles90": 54,
+   "recent20": 2,
+   "press": 51,
+   "firstArticleAt": "2026-12-06T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, 한남동 떠나 청와대 관저 입주",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-06T08:24:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612060030"
+    },
     {
      "title": "이 대통령 부부, 靑 관저 입주…1,672일 만에 완전 복귀",
      "press": "yonhapnewstv.co.kr",
@@ -33,12 +39,6 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-06T08:02:00.000Z",
      "link": "https://www.viva100.com/article/20261206500649"
-    },
-    {
-     "title": "李대통령 부부, 한남동 떠나 청와대로…1672일만 '靑 복귀'",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-06T08:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787534"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T06:53:00.000Z",
-   "exclusive": false,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T07:04:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[단독] 투자자는 돈 떼이고, 명의자는 빚 떠안고…안마시술소 사기의 덫",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-06T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835596?sid=102"
+    },
     {
      "title": "후보 사무실에 돈 봉투 몰래 두고 온 50대 집행유예",
      "press": "busanmbc.co.kr",
@@ -66,12 +72,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-06T08:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003767704?sid=101"
-    },
-    {
-     "title": "월급 올라도 쓸 돈 줄었다…직장인 가구 소득 24% 세금·이자로 지출",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-06T08:10:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=219563"
     }
    ]
   },
@@ -80,41 +80,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-06T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "내란 특수본, ‘YTN 민영화 부당 개입 의혹’ 추경호 소환 조사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307714?sid=102"
+    },
+    {
+     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사중",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-06T08:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787539"
+    },
+    {
      "title": "내란특수본, 'YTN 민영화 부당개입' 추경호 소환조사",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-06T08:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933583?sid=102"
-    },
-    {
-     "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 추경호 소환 조사",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-06T08:10:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455110"
-    },
-    {
-     "title": "'YTN 민영화 부당 개입 의혹' 추경호 대구시장 첫 소환 조사",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-06T07:50:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327526/?sc=Naver"
     }
    ]
   },
   {
-   "keyword": "구미 대회 발언 장동혁",
+   "keyword": "발언하는 장동혁 대표",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-06T07:09:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -147,10 +148,16 @@
    "articles90": 7,
    "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-06T06:54:00.000Z",
+   "firstArticleAt": "2026-12-06T07:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "소녀시대 티파니 영, 서울 콘서트 취소…\"부득이한 사정\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T08:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000933586"
+    },
     {
      "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
      "press": "yna.co.kr",
@@ -162,21 +169,15 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-06T08:13:00.000Z",
      "link": "https://m.entertain.naver.com/article/469/0000969789"
-    },
-    {
-     "title": "‘변요한♥’티파니 콘서트 3주 앞두고 돌연 취소‥최고 15만원대 티켓...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-06T08:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194927"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1994,
-  "matched": 1023,
-  "avgLeadMin": 673,
+  "flagged": 1992,
+  "matched": 1022,
+  "avgLeadMin": 674,
   "recent": [
    {
     "keyword": "국민의힘 공소청 장외집회",
