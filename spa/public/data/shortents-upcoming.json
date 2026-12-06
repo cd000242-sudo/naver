@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T01:59:21.154Z",
+ "builtAt": "2026-12-06T02:09:30.757Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,47 +13,86 @@
   {
    "keyword": "정청래 국회 기자회견",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 8,
-   "press": 14,
+   "articles90": 31,
+   "recent20": 18,
+   "press": 26,
    "firstArticleAt": "2026-12-06T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 정청래 \"민주당, 국민과 멀어져…당대표 1인 중심 정당 안 돼\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-06T01:58:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905709"
+     "title": "與 정청래 \"위헌·범법정당 만든 게 누군가... \"반분신' 먹구름 해소해...",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-06T02:08:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889684"
     },
     {
-     "title": "[속보]정청래 “당대표 1인 정당 안 돼…‘반분신’ 먹구름 해소해야”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-06T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002837945?sid=100"
+     "title": "[속보] 정청래 “민주당, 당대표 1인 중심 아니라 당원 중심돼야”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420805?sid=100"
     },
     {
-     "title": "청와대 만찬 앞두고 정청래 “현 민주당, 생기 잃은 무능한 정당”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-06T01:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767661?sid=100"
+     "title": "[속보] 정청래 “與, 당대표 1인 중심정당 안돼”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-06T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733095?sid=100"
     }
    ]
   },
   {
-   "keyword": "10억 부자 50만명 돌파",
+   "keyword": "5G 슬라이싱 야구중계 실증",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T00:32:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T00:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG유플러스, 야구 중계에 5G 네트워크 슬라이싱 적용",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-06T02:04:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448206"
+    },
+    {
+     "title": "LGU+, 야구장서 5G 네트워크 슬라이싱 실증",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-06T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448432?sid=105"
+    },
+    {
+     "title": "LG유플러스, 고척돔 야구 중계에 5G 단독모드 네트워크 슬라이싱 실증",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-06T01:44:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121011"
+    }
+   ]
+  },
+  {
+   "keyword": "금융자산 10억 부자 50만명 돌파",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금융자산 10억이상 부자 50만명 돌파…“내년 투자금, 현재 수준 유지”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-06T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835548?sid=101"
+    },
     {
      "title": "KB금융 '2026 한국 부자 보고서'…부자 54만5천명, 사상 첫 인구 1% 돌파",
      "press": "cbci.co.kr",
@@ -65,54 +104,49 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-06T01:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001209681?sid=101"
-    },
-    {
-     "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362391?sid=101"
     }
    ]
   },
   {
-   "keyword": "제주 강풍 피해 속출",
+   "keyword": "F-16 아군 오인 가능성 조사",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T00:38:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주말 103.5㎜ 폭우에 전국 피해 속출",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614773?sid=102"
+     "title": "미군 F-16 추락, 아군 오인 사격 가능성 조사…다른 원인도 수사",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T01:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773540"
     },
     {
-     "title": "폭우·강풍에 전국 피해 속출…고립·정전·교통사고 잇따라",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614771?sid=102"
+     "title": "미국, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-06T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540261?sid=104"
     },
     {
-     "title": "강풍에 대형 간판이 '뚝'…때아닌 겨울 폭우에 피해 속출",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275150?sid=102"
+     "title": "호르무즈서 추락한 美 F-16, 아군에 격추됐나…美 당국 ‘오인 사격’ ...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570365?sid=104"
     }
    ]
   },
   {
    "keyword": "성과급",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-06T00:45:00.000Z",
    "exclusive": false,
@@ -146,10 +180,16 @@
    "articles90": 9,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-06T00:34:00.000Z",
+   "firstArticleAt": "2026-12-06T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이탈리아 여자축구, 월드컵 본선 진출…남자는 3회 연속 탈락",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T02:02:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009328951"
+    },
     {
      "title": "‘체육회 고유 권한’ 어디까지…축구협회 정관 개정, 인준·징계권이 ...",
      "press": "sports.khan.co.kr",
@@ -161,38 +201,32 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-06T01:38:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002119"
-    },
-    {
-     "title": "'내년 2분기' 새로운 축구협회장 선출한다",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-06T01:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650027.html"
     }
    ]
   },
   {
-   "keyword": "김시우, 히어로 3R 공동 6위",
+   "keyword": "김시우 히어로 6위 도전",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T00:31:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "\"감각이 살아나기 시작했다\" 자신감 보이는 타이거 우즈… 히어로 월드...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-06T01:54:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161630"
-    },
     {
      "title": "김시우, 히어로 월드 챌린지 3R 공동 6위-선두와 2타 차",
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-06T01:54:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96454"
+    },
+    {
+     "title": "\"감각이 살아나기 시작했다\" 자신감 보이는 타이거 우즈… 히어로 월드...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161630"
     },
     {
      "title": "김시우, 히어로 월드 챌린지 3R 공동 6위",
@@ -207,10 +241,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T00:49:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T01:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -235,47 +269,14 @@
    ]
   },
   {
-   "keyword": "가수 김훈 별세",
+   "keyword": "캄보디아 대법 무죄 판단",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-06T00:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1980년대 히트곡 '오라리오' 남기고…가수 김훈 별세",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933472?sid=102"
-    },
-    {
-     "title": "‘오라리오’ 가수 김훈 별세…1980년대 풍미한 그룹사운드의 전설",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T01:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773835"
-    },
-    {
-     "title": "'오라리오' 부른 가수 김훈, 5일 별세",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004217316"
-    }
-   ]
-  },
-  {
-   "keyword": "캄보디아 무죄 판결",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T00:38:00.000Z",
+   "firstArticleAt": "2026-12-06T00:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -292,52 +293,32 @@
      "link": "https://www.ajunews.com/view/20261206100205121"
     },
     {
-     "title": "대법 \"캄보디아 범죄조직에 넘겼어도 출국 전 지배 없었다면 '국외이송...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655552?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬 3.1% 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T00:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신의 구슬 시청률 3.1%…안보현·이성민, JTBC 주말극 반등 시동",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T01:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294699"
-    },
-    {
-     "title": "‘신의 구슬’ 안보현 사극 통했다…첫방 3.1% 쾌조의 출발",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-06T00:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153484"
-    },
-    {
-     "title": "김우빈 '기프트' 3.8%·안보현 '신의 구슬' 3.1%, 새 토일극 순조롭게 출...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T00:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238678475"
+     "title": "거짓말에 속아 캄보디아行…대법 \"피유인자 국외이송죄는 성립 안해\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362384?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2025,
+  "flagged": 2028,
   "matched": 1028,
-  "avgLeadMin": 693,
+  "avgLeadMin": 691,
   "recent": [
+   {
+    "keyword": "제주 강풍 피해 속출",
+    "hitKeyword": "전국 폭우 강풍 피해",
+    "hitAt": "2026-12-06T11:00:00+09:00",
+    "leadMin": 11
+   },
+   {
+    "keyword": "신의 구슬 3.1% 시작",
+    "hitKeyword": "신의 구슬 첫 방송",
+    "hitAt": "2026-12-06T11:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "이재명 집값 하락 대책",
     "hitKeyword": "강남 집값 하락",
@@ -385,18 +366,6 @@
     "hitKeyword": "박준용 UFC 10승",
     "hitAt": "2026-12-06T10:00:00+09:00",
     "leadMin": 1270
-   },
-   {
-    "keyword": "ufc",
-    "hitKeyword": "박준용 UFC 10승",
-    "hitAt": "2026-12-06T10:00:00+09:00",
-    "leadMin": 485
-   },
-   {
-    "keyword": "제주 강풍 피해 항공기 결항",
-    "hitKeyword": "12월 폭우 강풍 피해",
-    "hitAt": "2026-12-06T10:00:00+09:00",
-    "leadMin": 33
    }
   ]
  }
