@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T21:53:22.921Z",
+ "builtAt": "2026-12-06T22:03:26.360Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이스라엘 아이젠코트 정부 구성",
+   "keyword": "이스라엘 아이젠코트, 새 정부 구성",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-06T20:24:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-06T20:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘 아이젠코트 \"새 정부 구성 성공\"…네타냐후 실각 기정사실",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-06T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166921?sid=104"
+    },
     {
      "title": "이스라엘 야권, 소수정부 구성 선언⋯네타냐후 퇴진 여부 의회 표결로",
      "press": "inews24.com",
@@ -33,45 +39,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-06T21:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487352?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트 새 정부 구성 통보…네타냐후 장기 집권 기로, 트...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-06T21:46:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633936"
-    }
-   ]
-  },
-  {
-   "keyword": "겨울",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 32,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-06T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘날씨] 눈 대신 비·우박… '대설'이 잊은 겨울",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-06T21:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455175"
-    },
-    {
-     "title": "[날씨] 이번 주 '겨울 장마' 지속...남부·제주 돌풍, 벼락 동반",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442964?sid=103"
-    },
-    {
-     "title": "겨울 풍경",
-     "press": "labortoday.co.kr",
-     "publishedAt": "2026-12-06T21:32:00.000Z",
-     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238111"
     }
    ]
   },
@@ -113,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-06T20:33:00.000Z",
+   "firstArticleAt": "2026-12-06T20:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美중부사령부 \"이란 봉쇄 위반한 유조선 한 척 무력화\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547894?sid=101"
+    },
     {
      "title": "美중부사령부 \"오만만서 앙골라 국적 유조선 1척 무력화\"",
      "press": "nocutnews.co.kr",
@@ -130,21 +103,48 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-06T21:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005852591?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "엔비디아",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[Invest]메타·엔비디아 이어 스페이스X까지…한국 향하는 글로벌 빅테크...",
+     "press": "investchosun.com",
+     "publishedAt": "2026-12-06T22:02:00.000Z",
+     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480091.html"
     },
     {
-     "title": "美중부사령부 \"이란 해상봉쇄 돌파 시도 유조선 또 무력화\"",
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 일제히 하락-[글로벌 마감 시황]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275203?sid=101"
+    },
+    {
+     "title": "'美제재' 중국 AI업체 즈푸, 엔비디아 칩 의존 정황",
      "press": "newsis.com",
-     "publishedAt": "2026-12-06T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366480?sid=104"
+     "publishedAt": "2026-12-06T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366490?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1931,
-  "matched": 1000,
-  "avgLeadMin": 671,
+  "flagged": 1929,
+  "matched": 996,
+  "avgLeadMin": 670,
   "recent": [
    {
     "keyword": "네타냐후 이란 공격 제안",
