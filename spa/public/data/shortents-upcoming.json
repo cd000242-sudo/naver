@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T21:03:09.437Z",
+ "builtAt": "2026-12-06T21:13:12.494Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,46 +8,13 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
- "candidates": [
-  {
-   "keyword": "대설",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T19:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대설(大雪), 눈 오는 밤 고기 굽는 한겨울 문턱",
-     "press": "nongmin.com",
-     "publishedAt": "2026-12-06T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/662/0000110096?sid=103"
-    },
-    {
-     "title": "[오늘의 날씨] 대설에도 전국 겨울비…강풍 동반",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004689981?sid=102"
-    },
-    {
-     "title": "[날씨] 대설에도 눈 대신 '겨울비'…강원 동해안·산지 최대 80㎜",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-06T21:00:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68997"
-    }
-   ]
-  }
- ],
+ "measured": 10,
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 1941,
-  "matched": 1006,
-  "avgLeadMin": 661,
+  "flagged": 1939,
+  "matched": 1005,
+  "avgLeadMin": 660,
   "recent": [
    {
     "keyword": "사우디 시리아 장교 사망",
