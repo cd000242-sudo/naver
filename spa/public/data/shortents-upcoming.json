@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T19:12:34.038Z",
+ "builtAt": "2026-12-06T19:22:36.996Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,41 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
- "candidates": [
-  {
-   "keyword": "사우디 드론 공격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T17:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "후티, 사우디 수도 랜드마크 파이살리아 타워 드론 피격",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-06T19:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547868?sid=104"
-    },
-    {
-     "title": "후티, 사우디 수도 초고층빌딩 공격...\"부상자 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T18:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442939?sid=104"
-    },
-    {
-     "title": "\"타격하겠다\" 하루 만에…사우디 첫 마천루 드론 피격",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T17:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408517?sid=104"
-    }
-   ]
-  }
- ],
+ "measured": 7,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1946,
