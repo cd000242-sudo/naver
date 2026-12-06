@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T21:13:12.494Z",
+ "builtAt": "2026-12-06T21:33:17.182Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,13 +9,162 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "이스라엘 아이젠코트 정부 구성",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-06T20:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네타냐후 19년 집권 막 내리나…아이젠코트, 새 정부 구성 선언",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-06T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524219?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…19년 집권 네타냐후 실각 초읽...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615037?sid=104"
+    },
+    {
+     "title": "19년 집권 네타냐후 퇴진하나…이스라엘 야권, 새 정부 구성",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T21:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774073?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "겨울",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 31,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-06T20:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "겨울 풍경",
+     "press": "labortoday.co.kr",
+     "publishedAt": "2026-12-06T21:32:00.000Z",
+     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238111"
+    },
+    {
+     "title": "구자욱 잡은 SSG의 끝나지 않은 겨울→‘커하’ 박성한에 얼마나 쏠까",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T21:31:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/382/0001308729"
+    },
+    {
+     "title": "롯데온, 12월 '퍼스트앱더블데이' 개최…겨울 간편식·가전부터 1만원 미...",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-06T21:22:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142941"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원 중개사 보증금 설명 의무",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"집주인이 함구해도\"…대법 \"중개사, 선순위보증금 조사해 설명해야\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-06T21:24:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888301"
+    },
+    {
+     "title": "[판결] \"집주인이 임대차 자료 안 줘도 공인중개사는 보증금 조사해야\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-06T21:06:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230523"
+    },
+    {
+     "title": "선순위 보증금 9억이라더니 실제론 14억…대법 “중개사 주의의무 위반...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421018?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미군 이란 봉쇄 유조선 무력화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T20:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美중부사령부 \"오만만서 앙골라 국적 유조선 1척 무력화\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217435?sid=104"
+    },
+    {
+     "title": "美, 오만만서 대이란 해상봉쇄 위반 유조선 무력화",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T21:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852591?sid=104"
+    },
+    {
+     "title": "美중부사령부 \"이란 해상봉쇄 돌파 시도 유조선 또 무력화\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366480?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1939,
+  "flagged": 1938,
   "matched": 1005,
-  "avgLeadMin": 660,
+  "avgLeadMin": 668,
   "recent": [
+   {
+    "keyword": "네타냐후 이란 공격 제안",
+    "hitKeyword": "네타냐후 실각 가시화",
+    "hitAt": "2026-12-07T06:30:00+09:00",
+    "leadMin": 8186
+   },
+   {
+    "keyword": "차민지 결혼 발표",
+    "hitKeyword": "햄지 결혼 발표",
+    "hitAt": "2026-12-07T06:30:00+09:00",
+    "leadMin": 1816
+   },
+   {
+    "keyword": "차민지, 다음 주 결혼 발표",
+    "hitKeyword": "햄지 결혼 발표",
+    "hitAt": "2026-12-07T06:30:00+09:00",
+    "leadMin": 1746
+   },
    {
     "keyword": "사우디 시리아 장교 사망",
     "hitKeyword": "사우디 타워 드론 피격",
@@ -57,24 +206,6 @@
     "hitKeyword": "피클 AI 비서 논란",
     "hitAt": "2026-12-06T22:00:00+09:00",
     "leadMin": 4711
-   },
-   {
-    "keyword": "엄지원",
-    "hitKeyword": "엄지원 왕사남 언급",
-    "hitAt": "2026-12-06T21:30:00+09:00",
-    "leadMin": 1306
-   },
-   {
-    "keyword": "엄지원 매직컬2 출격",
-    "hitKeyword": "엄지원 왕사남 언급",
-    "hitAt": "2026-12-06T21:30:00+09:00",
-    "leadMin": 540
-   },
-   {
-    "keyword": "패키지여행 중 갈등 비행기서 징역",
-    "hitKeyword": "패키지여행 기내 폭행",
-    "hitAt": "2026-12-06T20:30:00+09:00",
-    "leadMin": 341
    }
   ]
  }
