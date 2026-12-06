@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T23:03:45.153Z",
+ "builtAt": "2026-12-06T23:13:47.975Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이스라엘 아이젠코트 정부 구성",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-06T21:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "네타냐후 장기 집권 끝나나…아이젠코트 \"새 정부 구성 완료\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-06T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163164?sid=104"
-    },
-    {
-     "title": "네타냐후 19년 집권 종지부 찍나…이스라엘 아이젠코트, ‘47석 소수 정...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-06T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063068?sid=104"
-    },
-    {
-     "title": "아이젠코트, 새 이스라엘 정부 구성 선언…네타냐후 퇴진 분수령",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-06T22:50:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026120707475394679a1f309431_1"
-    }
-   ]
-  },
-  {
    "keyword": "날씨",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 24,
-   "recent20": 8,
-   "press": 20,
+   "articles90": 26,
+   "recent20": 6,
+   "press": 21,
    "firstArticleAt": "2026-12-06T21:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[날씨] 절기 '대설' 전국 비바람…남부·제주 오후 강한 비",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933656?sid=103"
+    },
+    {
+     "title": "[날씨] '레베카' 신영숙의 깜짝 등장…\"전국 곳곳 비, 강풍 동반\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-06T23:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524229?sid=103"
+    },
+    {
      "title": "[공항날씨] 양양 80㎜·제주 순간풍속 35kt…전국 공항 비·강풍에 비정...",
      "press": "gokorea.kr",
      "publishedAt": "2026-12-06T23:00:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888306"
-    },
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘 아이젠코트 정부 구성",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-06T21:46:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
     {
-     "title": "오늘 날씨, 전국 겨울비·강풍",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T23:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295111"
-    },
-    {
-     "title": "[오늘날씨] 강원산지 모레 눈 30cm 이상…오늘은 전국 비·남부 천둥번개",
+     "title": "아이젠코트 '소수 정부' 구성 통보…네타냐후 19년 집권 '막바지'",
      "press": "gokorea.kr",
-     "publishedAt": "2026-12-06T22:56:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888305"
+     "publishedAt": "2026-12-06T23:12:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888308"
+    },
+    {
+     "title": "이스라엘 아이젠코트 새 정부 구성...네타냐후 퇴진 기로",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-06T23:10:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96701"
+    },
+    {
+     "title": "네타냐후 장기 집권 끝나나…아이젠코트 \"새 정부 구성 완료\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163164?sid=104"
     }
    ]
   },
@@ -80,30 +80,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T21:36:00.000Z",
+   "articles90": 24,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-06T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'11골 터진 역대급 난타전' 이강인을 56분밖에 볼 수 없었다니! 리그 2호...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T23:02:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/109/0005650249"
+     "title": "‘날카로운 왼발 크로스’ 이강인 2호 도움 기록했지만…‘역대급 미친...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-06T23:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144235"
     },
     {
-     "title": "이강인 '2호 도움'에도 웃지 못했다 … ATM, '11골' 난타전 끝에 패배",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-06T22:44:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750012.html"
+     "title": "‘이강인 2호 도움’에도 마드리드 6실점 충격···수비진 붕괴 베티스...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T23:08:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001153611"
     },
     {
-     "title": "‘이강인 2호 도움’ 아틀레티코, 최악의 난타전→‘베티스에 5-6 패배’",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T22:44:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/382/0001308734"
+     "title": "이강인 2호 도움+오버헤드킥 골 취소...ATM 난타전 끝 5-6패",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T23:07:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003570567"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-06T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 흐리고 겨울비…남부·제주 시간당 20㎜ 강한 비",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-06T23:06:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82359"
+    },
+    {
+     "title": "오늘 날씨, 전국 겨울비·강풍",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T23:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295111"
+    },
+    {
+     "title": "‘대설’인데 전국에 겨울비…남부지방 천둥 동반 강한 비",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-06T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835650?sid=105"
     }
    ]
   },
@@ -113,12 +145,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-12-06T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여전히 젠슨 황 감싸는 트럼프 행정부...의회, 책임 추궁 본격화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442975?sid=104"
+    },
     {
      "title": "백악관 새 대변인 \"트럼프, 기자회견장 투사 원해\"…언론에 강경 대응 ...",
      "press": "news.tvchosun.com",
@@ -126,80 +164,43 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000655678?sid=104"
     },
     {
-     "title": "\"트럼프, 기자회견장에 투사 원해\"…새 백악관 대변인, 언론에 선전포고",
+     "title": "'트럼프의 입', 언론에 선전포고... \"북한과 팔씨름 할 수 있다면 언론도...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-06T22:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000969852?sid=104"
-    },
-    {
-     "title": "백악관 새 대변인 \"트럼프 위해 싸울 것…편향적 언론 바로잡겠다\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-06T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395564?sid=104"
     }
    ]
   },
   {
-   "keyword": "전국 겨울비 강원 눈",
+   "keyword": "신의 구슬",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T21:54:00.000Z",
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T23:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오늘 날씨, 전국 겨울비·강풍",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T23:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295111"
+     "title": "'신의 구슬' 안보현, 몽골군 화살에 방패 뚫렸다...호송대 생존 위기",
+     "press": "nc.press",
+     "publishedAt": "2026-12-06T23:09:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632762"
     },
     {
-     "title": "절기 '대설'인데 전국 '겨울 장마'…출근길 빗길·강풍 비상",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655673?sid=102"
+     "title": "'신의 구슬' 안보현, 몽골군 습격에 생사 위기…시청률 4.5%",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-06T23:08:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787643"
     },
     {
-     "title": "[날씨]'대설'인데 전국 겨울비…강원 최대 100㎜ 이상",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852605?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "주가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T22:02:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "주가 하락에 자산운용사 3분기 순익 93.5% 줄어… 10곳 중 6곳이 적자",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-06T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013833?sid=101"
-    },
-    {
-     "title": "[애프터마켓 리뷰] 신성델타테크 주가 ‘불기둥’…초전도체 테마 들썩",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-06T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547907?sid=101"
-    },
-    {
-     "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408555?sid=101"
+     "title": "신의구슬, 시청률 최고 5.7%",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T23:06:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612070070"
     }
    ]
   },
@@ -234,13 +235,46 @@
      "link": "https://n.news.naver.com/mnews/article/032/0003487356?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "주가",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T22:20:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "주가 하락에 자산운용사 3분기 순익 93.5% 줄어… 10곳 중 6곳이 적자",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-06T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013833?sid=101"
+    },
+    {
+     "title": "[애프터마켓 리뷰] 신성델타테크 주가 ‘불기둥’…초전도체 테마 들썩",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547907?sid=101"
+    },
+    {
+     "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408555?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1928,
-  "matched": 991,
-  "avgLeadMin": 669,
+  "flagged": 1926,
+  "matched": 989,
+  "avgLeadMin": 660,
   "recent": [
    {
     "keyword": "젠슨 황 의회 출석 영향",
