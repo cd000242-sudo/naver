@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T16:21:43.517Z",
+ "builtAt": "2026-12-06T16:31:47.030Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-06T15:02:00.000Z",
    "exclusive": false,
@@ -71,70 +71,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-06T15:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000969824?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "나이지리아 무장 습격 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T14:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나이지리아 플래토주 무장 공격에 최소 72명 사망…현지 단체는 80명 주...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-06T15:28:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629802"
-    },
-    {
-     "title": "나이지리아 무장 괴한 습격…최소 72명 사망 발표, 피해 규모 엇갈려",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-06T15:16:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633919"
-    },
-    {
-     "title": "나이지리아서 무장괴한 습격…최소 72명 사망",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-06T14:52:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090533"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실, 국보법 폐지 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T14:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실, 국보법 폐지 반대 입장…\"안보 지형상 현명한 선택 아냐\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T15:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981454?sid=102"
-    },
-    {
-     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-06T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
-    },
-    {
-     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
     }
    ]
   }
