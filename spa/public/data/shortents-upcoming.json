@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T03:50:15.253Z",
+ "builtAt": "2026-12-06T05:19:14.949Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,270 +8,143 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "정청래 민주당 쇄신",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 52,
-   "recent20": 7,
-   "press": 51,
-   "firstArticleAt": "2026-12-06T02:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정청래, 독자노선 깃발 들다… 계파 갈등 악화일로",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-06T03:40:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315784"
-    },
-    {
-     "title": "정청래 “앞으론 할 말 하겠다”…反김민석 깃발 들었다",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-06T03:40:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612060013"
-    },
-    {
-     "title": "“위헌·범법 정당 위험 만든 게 누구냐”... 정청래가 분노한 이유",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-06T03:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180766"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 채용 축소 전망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-06T03:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI가 신입 자리 가져가나…대기업 절반은 \"청년 채용 축소\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275163?sid=101"
-    },
-    {
-     "title": "기업 10곳 중 9곳 “AI로 업무시간 단축”… 대기업 절반, 신입 채용 줄...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-06T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706312?sid=101"
-    },
-    {
-     "title": "기업 99.5% AI 활용 … 대기업·중견기업은 청년 채용 축소 우려",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-06T03:08:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93299"
-    }
-   ]
-  },
   {
    "keyword": "주가 누르기 방지법 독소조항 삭제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T02:26:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, '주가누르기 방지법' 수정 지시…靑 “독소조항 삭제”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-06T03:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493693?sid=100"
+     "title": "靑 “李대통령 지시로 ‘주가 누르기 방지법’ 독조소항 삭제”",
+     "press": "siminilbo.co.kr",
+     "publishedAt": "2026-12-06T05:02:00.000Z",
+     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160283560160714"
     },
     {
-     "title": "'주가 누르기 방지법' 독소조항 삭제…\"李대통령 수정 지시\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275162?sid=100"
+     "title": "李대통령, '주가 누르기 방지법' 독소조항 직접 수정 지시",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-06T05:00:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319416"
     },
     {
-     "title": "주가누르기 방지법 독소조항 걷어낸 이 대통령 “기업 저평가 요인 제거...",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-06T03:22:00.000Z",
-     "link": "https://vop.co.kr/A00001697913.html"
+     "title": "李대통령 '주가 누르기 방지법' 독소조항 손질…상속세 상한 삭제 지시",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-06T04:48:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890837"
     }
    ]
   },
   {
-   "keyword": "주가누르기방지법 재검토 지시로",
+   "keyword": "니달 하산 총살형",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T02:41:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주가누르기 방지법 독소조항 걷어낸 이 대통령 “기업 저평가 요인 제거...",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-06T03:22:00.000Z",
-     "link": "https://vop.co.kr/A00001697913.html"
+     "title": "미군, '군기지 총기난사범' 니달 하산 총살형 집행",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163154?sid=104"
     },
     {
-     "title": "임광현 “주가 누르기 방지법 독소조항 걷어내”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307670?sid=100"
+     "title": "미군, 81년 만에 총살형 집행···트럼프 “정의 실현”, 피해자 측 “...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-06T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487218?sid=104"
     },
     {
-     "title": "주가누르기 방지법 '독소조항' 제거…이 대통령 \"기업 저평가 요인 제거...",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-06T03:02:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323126&inflow=N"
+     "title": "2차 세계대전 후 처음…미군 니달 하산 총살형 집행",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933526?sid=104"
     }
    ]
   },
   {
-   "keyword": "김훈 별세",
+   "keyword": "신의 구슬",
    "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T02:40:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T04:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308685"
+    },
+    {
+     "title": "SLL, '신의 구슬' OST Part.1 이홍기 '타올라' 공개!",
      "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T03:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524172"
+     "publishedAt": "2026-12-06T04:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524173"
     },
     {
-     "title": "故이호재와 같은 날 떠났다‥‘오라리오’ 가수 김훈 별세, 향년·사인...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-06T03:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001194882"
-    },
-    {
-     "title": "'오라리오' 가수 김훈, 지난 5일 별세…사인 미공개",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T02:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130935"
+     "title": "신의 구슬 줄거리…OTT·등장인물",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-06T04:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612060052"
     }
    ]
   },
   {
-   "keyword": "개혁 입법과제 촉구",
+   "keyword": "김훈 가수",
    "sources": [
     "nate"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T02:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000051"
-    },
-    {
-     "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000052"
-    },
-    {
-     "title": "조국혁신당, '개혁 및 민생 8대 입법과제 연내처리 촉구'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000049"
-    }
-   ]
-  },
-  {
-   "keyword": "성과급",
-   "sources": [
-    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-06T02:38:00.000Z",
+   "firstArticleAt": "2026-12-06T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국삼성전자노조 반도체 성과급 내홍에 DX 중심으로 재편, 부문별 갈등...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-06T02:46:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453784"
+     "title": "1980년대 히트곡 '오라리오' 가수 김훈 별세",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-06T05:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055383"
     },
     {
-     "title": "전삼노, 반도체 성과급 전면 거부…DS vs DX 갈등 격화",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852487?sid=101"
+     "title": "'오라리오' 김훈, 5일 별세..사인 비공개",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T04:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649969"
     },
     {
-     "title": "삼성전자 노조, 성과급 놓고 내홍…DS·DX 갈등 격화",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-06T02:38:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142705"
-    }
-   ]
-  },
-  {
-   "keyword": "주유소 기름값 29주 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-06T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 주유소 기름값 29주 연속 하락",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329069?sid=101"
-    },
-    {
-     "title": "주유소 기름값 29주째 하락… 국제유가 상승에 반등 우려",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329075?sid=101"
-    },
-    {
-     "title": "전국 주유소 기름값 29주째 하락… 1800원대 유지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329070?sid=101"
+     "title": "가요계·연극계 함께 울었다…시대 빛낸 김훈·이호재 같은 날 별세",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T04:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285719"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2017,
-  "matched": 1025,
-  "avgLeadMin": 649,
+  "flagged": 1999,
+  "matched": 1012,
+  "avgLeadMin": 641,
   "recent": [
    {
     "keyword": "이은우 KTV 원장 집행유예",
