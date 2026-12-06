@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T10:20:48.992Z",
+ "builtAt": "2026-12-06T15:01:18.807Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,364 +8,138 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "이재명 대통령 청와대 관저 입주",
+   "keyword": "나이지리아 무장 습격 사망",
    "sources": [
     "signal.bz"
-   ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-06T08:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘청와대 관저 입주' 이 대통령 \"직주일치로 일할 시간 확보\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408481?sid=100"
-    },
-    {
-     "title": "'청와대 관저 입주' 이 대통령 \"직주일치로 일할 시간 확보\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-06T10:14:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123044"
-    },
-    {
-     "title": "[뉴스더] 정청래發 '독자노선'에 다시 갈라지는 與…靑 관저 돌아온 李",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655645?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성생명 공동 선두",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-06T09:12:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[경기 후] 하상윤 삼성생명 감독 “흐름 오니 할 수 있는 부분 강조” …...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-06T10:11:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089805"
-    },
-    {
-     "title": "'삼성생명전 11연패' 악몽에 빠진 최윤아 감독 \"다그칠 수 밖에 없다\"",
-     "press": "rookie.co.kr",
-     "publishedAt": "2026-12-06T10:02:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000106344"
-    },
-    {
-     "title": "용인 삼성생명, 단독 선두 신한은행 꺾고 공동 1위 도약… 이해란 26점 ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-06T10:02:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436375"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은♥바타 웨딩화보 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T09:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지예은♥바타, 꿀 쏟아지는 웨딩화보 공개.. 보는 사람이 다 설레네 [RE...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-06T10:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410837"
-    },
-    {
-     "title": "지예은·바타, 웨딩화보 속 달콤한 투샷 \"생애 가장 따뜻한 12월\" [스타엿...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T09:54:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110242041815"
-    },
-    {
-     "title": "'결혼 D-6' 지예은♥바타, 웨딩 화보 공개⋯\"생애 가장 따뜻한 12월\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-06T09:52:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657381"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 경솔한 사과",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“경솔한 표현 사용”…‘인종차별 발언 논란’ 한준호, 외신 통해 사과",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774049?sid=100"
-    },
-    {
-     "title": "한준호, 싱가포르 비하 발언 외신 통해 사과…\"경솔한 표현\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005614997?sid=100"
-    },
-    {
-     "title": "[속보]‘인종차별·싱가포르 비하 논란’ 한준호, 외신 통해 “경솔한 ...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163172?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "원희",
-   "sources": [
-    "google"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T09:00:00.000Z",
+   "firstArticleAt": "2026-12-06T13:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원희, 고1 때 길거리 캐스팅 당한 비주얼 \"연습생 한달만 서바이벌 출연...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-06T10:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472870"
+     "title": "나이지리아서 무장괴한 습격…최소 72명 사망",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-06T14:52:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090533"
     },
     {
-     "title": "아일릿 원희, 스타 될 운명이었네…데뷔 전 사진보니 \"길거리 캐스팅 한...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-06T09:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087551"
+     "title": "나이지리아서 무장 괴한 동시다발 습격…최소 72명 사망",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570455?sid=104"
     },
     {
-     "title": "김종국 \"상병·일병·이등병\"…나연·채령·원희, '런닝맨'서 계급장 달...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-06T09:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055393"
+     "title": "나이지리아 무장 괴한 동시다발 습격…사망자 80명으로 늘어",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-06T13:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612060039"
     }
    ]
   },
   {
-   "keyword": "더 제너레이션 매치",
+   "keyword": "제5차 국가철도망 계획 반영",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T09:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사진]최준용-박건우, '이벤트 매치서 위험천만한 순간'",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T10:03:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650111"
-    },
-    {
-     "title": "류현진 vs 이정후 '2026 더 제너레이션' 실시간 중계 채널 및 출전 명단",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T09:56:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773779"
-    },
-    {
-     "title": "[사진]이벤트 매치 즐기는 '195억 사나이' 원태인",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T09:52:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650104"
-    }
-   ]
-  },
-  {
-   "keyword": "수학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T08:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“수학 빼고 다 1등급” 고교 내신 ‘AI 부정행위’ 인증글…학교 측 “...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-06T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733180?sid=102"
-    },
-    {
-     "title": "\"수학 빼고 올 1등급 맞았다\"…'내신냥이' 등장에 '발칵'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362535?sid=102"
-    },
-    {
-     "title": "AI, 120년 넘게 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러...",
-     "press": "aitimes.kr",
-     "publishedAt": "2026-12-06T08:58:00.000Z",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061"
-    }
-   ]
-  },
-  {
-   "keyword": "노화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T08:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'급속 노화' 논란 속…배두나 \"모공·다크서클 어쩔 수 없어, 굳이 가릴...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-06T10:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087562"
-    },
-    {
-     "title": "배두나, '급속 노화 논란' 속 외모 소신 \"굳이 가릴 필요 못 느껴..맨얼...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-06T09:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472865"
-    },
-    {
-     "title": "네오이뮨텍 항암제 '역노화' 도전",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-06T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005362508?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "무기",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 7,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T09:24:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-06T13:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[세상읽기] 민원이 무기가 될 때, 돌봄은 무너진다",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163188?sid=110"
+     "title": "성남시, 핵심 철도사업 4건, 국가철도망 계획안 반영",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T14:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773846"
     },
     {
-     "title": "중국, 위성 무기 발사 시험…美 우주 안보 긴장",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-06T09:48:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96697"
+     "title": "의왕시, 위례~과천선 의왕연장, 국가철도망 계획안 반영",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T14:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773866"
     },
     {
-     "title": "[게임 리포트] ‘속공’ 한국가스공사가 선두 삼성을 무너트린 무기",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-06T09:24:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089801"
+     "title": "광주시, 건의 철도사업 국가철도망 계획안 반영… 경강선 연장은 추가 ...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T14:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773867"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1978,
-  "matched": 1015,
-  "avgLeadMin": 676,
+  "flagged": 1943,
+  "matched": 1008,
+  "avgLeadMin": 662,
   "recent": [
    {
-    "keyword": "우승",
-    "hitKeyword": "대전 2시즌 연속 준우승",
-    "hitAt": "2026-12-06T19:00:00+09:00",
-    "leadMin": 2041
+    "keyword": "드라마",
+    "hitKeyword": "기프트 드라마 첫 방송",
+    "hitAt": "2026-12-06T23:00:00+09:00",
+    "leadMin": 2372
    },
    {
-    "keyword": "김서연 김도윤 열애 4년",
-    "hitKeyword": "김도윤 열애 비화",
-    "hitAt": "2026-12-06T19:00:00+09:00",
-    "leadMin": 9
+    "keyword": "더 제너레이션 매치",
+    "hitKeyword": "더 제너레이션 매치",
+    "hitAt": "2026-12-06T23:00:00+09:00",
+    "leadMin": 219
    },
    {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 첫 방송",
-    "hitAt": "2026-12-06T18:30:00+09:00",
-    "leadMin": 170
+    "keyword": "피클 ai",
+    "hitKeyword": "피클 AI 비서 논란",
+    "hitAt": "2026-12-06T22:00:00+09:00",
+    "leadMin": 4983
    },
    {
-    "keyword": "최민정, 월드투어 연속 금메달 실패",
-    "hitKeyword": "쇼트트랙 혼성계주 금메달",
-    "hitAt": "2026-12-06T18:00:00+09:00",
-    "leadMin": 1277
+    "keyword": "피클",
+    "hitKeyword": "피클 AI 비서 논란",
+    "hitAt": "2026-12-06T22:00:00+09:00",
+    "leadMin": 4711
    },
    {
-    "keyword": "AI 채용 축소 전망",
-    "hitKeyword": "AI 신입 채용 축소 전망",
-    "hitAt": "2026-12-06T18:00:00+09:00",
-    "leadMin": 320
+    "keyword": "엄지원",
+    "hitKeyword": "엄지원 왕사남 언급",
+    "hitAt": "2026-12-06T21:30:00+09:00",
+    "leadMin": 1306
    },
    {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 사과 영상",
-    "hitAt": "2026-12-06T18:00:00+09:00",
-    "leadMin": 130
+    "keyword": "엄지원 매직컬2 출격",
+    "hitKeyword": "엄지원 왕사남 언급",
+    "hitAt": "2026-12-06T21:30:00+09:00",
+    "leadMin": 540
    },
    {
-    "keyword": "공소청 개인정보 유출",
-    "hitKeyword": "공소청 개인정보 유출",
-    "hitAt": "2026-12-06T18:00:00+09:00",
-    "leadMin": 20
+    "keyword": "패키지여행 중 갈등 비행기서 징역",
+    "hitKeyword": "패키지여행 기내 폭행",
+    "hitAt": "2026-12-06T20:30:00+09:00",
+    "leadMin": 341
    },
    {
-    "keyword": "제주 우박 피해",
-    "hitKeyword": "제주 우박 피해",
-    "hitAt": "2026-12-06T18:00:00+09:00",
-    "leadMin": 20
+    "keyword": "지예은♥바타 웨딩화보 공개",
+    "hitKeyword": "지예은 바타 웨딩화보 공개",
+    "hitAt": "2026-12-06T20:30:00+09:00",
+    "leadMin": 79
    },
    {
-    "keyword": "가수 김훈 별세",
-    "hitKeyword": "가수 김훈 별세",
-    "hitAt": "2026-12-06T17:30:00+09:00",
-    "leadMin": 462
+    "keyword": "이스라엘 국제안정화군 가자지구",
+    "hitKeyword": "이스라엘 하마스 수장 제거",
+    "hitAt": "2026-12-06T20:00:00+09:00",
+    "leadMin": 9355
    },
    {
-    "keyword": "김훈 별세",
-    "hitKeyword": "가수 김훈 별세",
-    "hitAt": "2026-12-06T17:30:00+09:00",
-    "leadMin": 452
+    "keyword": "유엔 이스라엘 전쟁범죄",
+    "hitKeyword": "이스라엘 하마스 수장 제거",
+    "hitAt": "2026-12-06T20:00:00+09:00",
+    "leadMin": 6922
    }
   ]
  }
