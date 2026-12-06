@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T15:21:25.183Z",
+ "builtAt": "2026-12-06T15:31:28.352Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "제5차 국가철도망 계획 반영",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T13:58:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-06T13:52:00.000Z",
+   "firstArticleAt": "2026-12-06T14:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "나이지리아 플래토주 무장 공격에 최소 72명 사망…현지 단체는 80명 주...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-06T15:28:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629802"
+    },
     {
      "title": "나이지리아 무장 괴한 습격…최소 72명 사망 발표, 피해 규모 엇갈려",
      "press": "cbci.co.kr",
@@ -65,12 +71,38 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-06T14:52:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090533"
+    }
+   ]
+  },
+  {
+   "keyword": "강금실 국보법 폐지, 현명한 선택 아냐",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T14:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강금실, 국보법 폐지 반대 입장…\"안보 지형상 현명한 선택 아냐\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981454?sid=102"
     },
     {
-     "title": "나이지리아서 무장 괴한 동시다발 습격…최소 72명 사망",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570455?sid=104"
+     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-06T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
+    },
+    {
+     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-06T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-06T15:02:00.000Z",
    "exclusive": false,
@@ -93,16 +125,16 @@
      "link": "https://n.news.naver.com/mnews/article/654/0000215444?sid=100"
     },
     {
-     "title": "[사진] 막 내린 한남동 시대…다시 청와대 관저 시대",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570459?sid=100"
-    },
-    {
      "title": "청와대 관저로 옮긴 이 대통령…첫 손님은 여당 중진 13명",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-06T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570466?sid=100"
+    },
+    {
+     "title": "[사진] 막 내린 한남동 시대…다시 청와대 관저 시대",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570459?sid=100"
     }
    ]
   }
