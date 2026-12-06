@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T21:33:17.182Z",
+ "builtAt": "2026-12-06T21:43:20.178Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,32 @@
   {
    "keyword": "이스라엘 아이젠코트 정부 구성",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 27,
+   "articles90": 25,
    "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-06T20:05:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-06T20:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "네타냐후 19년 집권 막 내리나…아이젠코트, 새 정부 구성 선언",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-06T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524219?sid=104"
+     "title": "이스라엘 아이젠코트, 소수 정부 구성 선언…네타냐후 시대 막 내리나",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T21:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207063317099"
+    },
+    {
+     "title": "이스라엘 아이젠코트, 연정 구성 성공 통보… 네타냐후 총리 실각 수순",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767837?sid=104"
     },
     {
      "title": "이스라엘 아이젠코트, '소수 정부' 선언…19년 집권 네타냐후 실각 초읽...",
      "press": "fnnews.com",
      "publishedAt": "2026-12-06T21:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005615037?sid=104"
-    },
-    {
-     "title": "19년 집권 네타냐후 퇴진하나…이스라엘 야권, 새 정부 구성",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T21:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774073?sid=104"
     }
    ]
   },
@@ -50,7 +49,7 @@
     "google"
    ],
    "articles90": 31,
-   "recent20": 4,
+   "recent20": 2,
    "press": 19,
    "firstArticleAt": "2026-12-06T20:16:00.000Z",
    "exclusive": false,
@@ -114,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-06T20:33:00.000Z",
    "exclusive": false,
@@ -143,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1938,
-  "matched": 1005,
-  "avgLeadMin": 668,
+  "flagged": 1934,
+  "matched": 1002,
+  "avgLeadMin": 670,
   "recent": [
    {
     "keyword": "네타냐후 이란 공격 제안",
