@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T15:11:22.264Z",
+ "builtAt": "2026-12-06T15:21:25.183Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 7,
  "candidates": [
   {
    "keyword": "제5차 국가철도망 계획 반영",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 7,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T13:42:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,16 +29,16 @@
      "link": "http://www.gjdream.com/news/articleView.html?idxno=674904"
     },
     {
-     "title": "태백, 수도권 2시간 ‘두 갈래 고속철길’ 국가계획에 담았다",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-06T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235877?sid=102"
-    },
-    {
      "title": "철도망 '역대 최다' 7개 노선 반영, 여야 정치권 합심 빛났다",
      "press": "kado.net",
      "publishedAt": "2026-12-06T15:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000215464?sid=100"
+    },
+    {
+     "title": "태백, 수도권 2시간 ‘두 갈래 고속철길’ 국가계획에 담았다",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-06T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235877?sid=102"
     }
    ]
   },
@@ -50,10 +50,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T13:49:00.000Z",
+   "firstArticleAt": "2026-12-06T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "나이지리아 무장 괴한 습격…최소 72명 사망 발표, 피해 규모 엇갈려",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-06T15:16:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633919"
+    },
     {
      "title": "나이지리아서 무장괴한 습격…최소 72명 사망",
      "press": "jnilbo.com",
@@ -65,44 +71,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-06T14:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570455?sid=104"
-    },
-    {
-     "title": "나이지리아 무장 괴한 동시다발 습격…사망자 80명으로 늘어",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-06T13:52:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612060039"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실 국보법 폐지, 현명한 선택 아냐",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T14:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실, 국보법 폐지론자 논란에 첫 입장 \"폐지는 현명한 선택 아냐\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-06T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063642?sid=100"
-    },
-    {
-     "title": "강금실 국보법 폐지 반대 표명… “안보 지형상 현명한 선택 아냐”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889543?sid=100"
-    },
-    {
-     "title": "[속보]강금실“국보법 폐지, 안보상 현명 선택 아냐”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-06T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838031?sid=100"
     }
    ]
   },
@@ -141,7 +109,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1944,
+  "flagged": 1943,
   "matched": 1007,
   "avgLeadMin": 661,
   "recent": [
