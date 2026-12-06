@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T00:17:21.553Z",
+ "builtAt": "2026-12-06T00:27:25.375Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "날씨",
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
+   "articles90": 12,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-05T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 중부 낮까지 비 소강, 남부·제주 오후부터 강한 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442679?sid=103"
+    },
     {
      "title": "[오늘 전국 날씨예보] 6일, 전국 곳곳 겨울비 이어져…남부·제주 돌풍과...",
      "press": "lecturernews.com",
@@ -33,12 +39,6 @@
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-06T00:02:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091645"
-    },
-    {
-     "title": "겨울 장대비 곳곳 소강상태…남부·제주 천둥·번개 동반 비[내일날씨]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009328846?sid=103"
     }
    ]
   },
@@ -76,44 +76,12 @@
    ]
   },
   {
-   "keyword": "엄지성 유럽 첫 멀티골!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-05T22:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[EFL] 엄지성, 유럽 진출 후 첫 멀티골…스완지, 브리스틀 시티에 4-2 승",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T00:06:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000009"
-    },
-    {
-     "title": "역시 韓 축구 차세대 에이스! 엄지성, '생애 최초' 유럽 무대 멀티골 작...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T00:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005649927"
-    },
-    {
-     "title": "엄지성 유럽무대 첫 멀티골... 스완지는 EPL 향해 한 걸음 더",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-05T23:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/081/0003706275"
-    }
-   ]
-  },
-  {
    "keyword": "니달 하산 총살형",
    "sources": [
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-05T23:04:00.000Z",
    "exclusive": false,
@@ -136,6 +104,38 @@
      "press": "sidae.com",
      "publishedAt": "2026-12-05T23:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166859?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 강풍 피해 항공기 결항",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-05T23:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주 덮친 강풍에 피해 속출…항공기 운항도 차질",
+     "press": "samdailbo.com",
+     "publishedAt": "2026-12-06T00:26:00.000Z",
+     "link": "http://www.samdailbo.com/news/articleView.html?idxno=273551"
+    },
+    {
+     "title": "전국 덮친 폭우·강풍에 피해 속출…차량 고립·정전·항공기 결항",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-06T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001235671?sid=102"
+    },
+    {
+     "title": "강원 고속도로 곳곳서 빗길 사고…전국 폭우·강풍 피해 속출",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215259?sid=102"
     }
    ]
   },
@@ -168,6 +168,38 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-05T23:15:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004130905"
+    }
+   ]
+  },
+  {
+   "keyword": "신세계 VIP 혜택 기프트카드로 확대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-05T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“백화점 VIP 혜택도 선물한다”…신세계百, 기프트카드로 우수고객 확...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420763?sid=101"
+    },
+    {
+     "title": "'하루쯤 나도 백화점 VIP'…신세계, 기프트카드로 차별화",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-06T00:02:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759733"
+    },
+    {
+     "title": "신세계백화점, VIP가 누리던 혜택을 선물로···고객층 확장",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-05T23:00:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269028"
     }
    ]
   }
