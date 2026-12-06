@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T02:39:46.978Z",
+ "builtAt": "2026-12-06T02:49:51.674Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,64 @@
   {
    "keyword": "정청래 국회 기자회견",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 77,
-   "recent20": 48,
+   "articles90": 76,
+   "recent20": 28,
    "press": 30,
-   "firstArticleAt": "2026-12-06T02:08:00.000Z",
+   "firstArticleAt": "2026-12-06T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정청래 \"당대표 1인 중심정당 안돼\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217344?sid=100"
+     "title": "[포토] '反김민석 깃발' 정청래…\"민주당 개혁·쇄신 앞장서겠다\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-06T02:48:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002154"
     },
     {
-     "title": "기자회견장 입장하는 정청래 의원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-06T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014365944?sid=100"
+     "title": "정청래 \"무책임·무능·무기력\"…김민석 저격",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-06T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001166876?sid=100"
     },
     {
-     "title": "김민석 직격한 정청래 \"민주당, 무능…개혁 선봉장될 것\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217342?sid=100"
+     "title": "\"당대표 1인 중심정당 안 돼\"…'반석' 깃발 든 정청래",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-06T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143715?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "주가 방지법 독소조항 삭제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547845?sid=101"
+    },
+    {
+     "title": "이 대통령, '주가누르기 방지법' 재검토 지시했었다…\"세계 최고 자본시...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981390?sid=100"
+    },
+    {
+     "title": "[속보] 李대통령, 주가누르기 방지법 수정 지시…靑 “독소조항 걷어내...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-06T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180797?sid=100"
     }
    ]
   },
@@ -49,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-06T01:18:00.000Z",
+   "firstArticleAt": "2026-12-06T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “국가 역량 총동원해 기업 저평가 요인 신속하게 제거”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-06T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013686?sid=100"
+    },
     {
      "title": "[속보]李 대통령 “기업 저평가 요인 철저히 제거…모든 기업 제대로 평...",
      "press": "munhwa.com",
@@ -66,44 +103,70 @@
      "press": "kizmom.com",
      "publishedAt": "2026-12-06T02:17:00.000Z",
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114443"
-    },
-    {
-     "title": "李대통령 “국가 역량 총동원해 기업 저평가 요인 신속 제거”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180793?sid=100"
     }
    ]
   },
   {
-   "keyword": "법관들 탄핵 반대",
+   "keyword": "차민지 다음 주 결혼",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T01:12:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T01:40:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김병주 \"조희대 탄핵, 이재명 탈옥 내란?...국힘·한동훈 궤변, 결국 태...",
-     "press": "ikbc.co.kr",
+     "title": "차민지, 마크·이정현 이어 깜짝 결혼 발표 “인생의 소중한 인연 만나...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-06T02:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815329"
+    },
+    {
+     "title": "‘우생순’ 최연소 국대가 어느새 36세…차민지, 연말 깜짝 웨딩마치",
+     "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-06T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000122988?sid=100"
+     "link": "https://m.entertain.naver.com/article/144/0001153501"
     },
     {
-     "title": "민주당 “법원장들 ‘집단 탄핵 반대’는 명백한 정치 행위”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307664?sid=100"
+     "title": "차민지, 깜짝 결혼 발표…“다음 주에 저 결혼합니다” [DA★]",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T02:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308664"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 수출 1.4조 반도체 성장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무협 “내년 수출 1.4조달러”…‘반도체’ 훈풍에 올해보다 상향",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062954?sid=101"
     },
     {
-     "title": "윤상현, '조희대 탄핵 저지' 범야권·시민연대 공동투쟁위 구성 제안",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T02:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000031"
+     "title": "무협 \"내년 수출 1.4조달러 전망…반도체 36.7% 증가\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-06T02:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448208"
+    },
+    {
+     "title": "내년 수출 1.4조 달러 전망…반도체·조선 고성장세 지속",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T02:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420803?sid=101"
     }
    ]
   },
@@ -140,46 +203,46 @@
    ]
   },
   {
-   "keyword": "LGU+, 5G 슬라이싱 실증",
+   "keyword": "성과급",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T01:16:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경기장 트래픽 몰려도 중계는 따로…LGU+, 5G 슬라이싱 검증",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-06T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493671?sid=105"
+     "title": "전국삼성전자노조 반도체 성과급 내홍에 DX 중심으로 재편, 부문별 갈등...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-06T02:46:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453784"
     },
     {
-     "title": "LGU+, 야구장서 5G 네트워크 슬라이싱 실증",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-06T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448432?sid=105"
+     "title": "전삼노, 반도체 성과급 전면 거부…DS vs DX 갈등 격화",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852487?sid=101"
     },
     {
-     "title": "LGU+, 야구 방송 중계에 5G 네트워크 슬라이싱 실증",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933468?sid=105"
+     "title": "삼성전자 노조, 성과급 놓고 내홍…DS·DX 갈등 격화",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-06T02:38:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142705"
     }
    ]
   },
   {
-   "keyword": "김시우 3R 공동 6위",
+   "keyword": "김시우, 히어로 챌린지 6위",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T01:11:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -196,23 +259,22 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96454"
     },
     {
-     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-06T01:52:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/055/0001408410"
+     "title": "\"감각이 살아나기 시작했다\" 자신감 보이는 타이거 우즈… 히어로 월드...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-06T01:54:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161630"
     }
    ]
   },
   {
    "keyword": "굿파트너2 14.6% 최고 시청률",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T01:14:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-06T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,139 +299,75 @@
    ]
   },
   {
-   "keyword": "연기대상 팬미팅 개최",
+   "keyword": "홍진경, 10년째 -97% 손실",
    "sources": [
     "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T01:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘21세기 대군부인’ 대박 났지만…변우석, ‘2026 MBC 연기대상’ 불참",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-06T02:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545429"
-    },
-    {
-     "title": "변우석, 올해 MBC 최고 시청률 찍고도 '연기대상' 불참…연말엔 팬들의...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-06T02:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130932"
-    },
-    {
-     "title": "“역사왜곡 논란 의식했나”…변우석, MBC 연기대상 불참→당일 팬미팅...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-06T01:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285699"
-    }
-   ]
-  },
-  {
-   "keyword": "성과급",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자 노조, 성과급 놓고 내홍…DS·DX 갈등 격화",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-06T02:38:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142705"
-    },
-    {
-     "title": "삼성전자 전삼노, 반도체 특별성과급 재협상 요구…노조 간 갈등 심화",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-06T01:48:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612061045391363112616b072_1"
-    },
-    {
-     "title": "삼성전자 전삼노, 반도체 성과급 지급 제동…DX 중심 노조로 재편",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-06T01:43:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090366"
-    }
-   ]
-  },
-  {
-   "keyword": "김훈 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T01:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T02:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420811"
-    },
-    {
-     "title": "'오라리오' 김훈, 안타까운 비보…5일 별세",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T02:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238748096"
-    },
-    {
-     "title": "‘오라리오’ 가수 김훈 별세…1980년대 풍미한 그룹사운드의 전설",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T01:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773835"
-    }
-   ]
-  },
-  {
-   "keyword": "기프트 첫방",
-   "sources": [
-    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-06T01:12:00.000Z",
+   "firstArticleAt": "2026-12-06T01:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'기프트' 김우빈, 첫방부터 강렬…다정한 낭만 코치에서 거침없는 승부...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T01:18:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110239255447"
+     "title": "홍진경, 주식 -97%까지 추락…\"10년째 못 팔고 갖고 있다\" [옥문아]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T01:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130930"
     },
     {
-     "title": "'기프트' 김우빈, 전두엽 손상 뒤 초능력…첫방 시청률 케이블·종편 1위...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-06T01:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021547"
+     "title": "‘연평균 매출 180억’ 홍진경도 주식은 쓴맛…“97% 손실, 10년째 못 팔...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773833?sid=103"
     },
     {
-     "title": "'100일의 거짓말' 후속 김우빈 '기프트' 첫방 시청률?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T01:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294684"
+     "title": "'연매출 180억' 홍진경, 투자 손실 -97% 떠안았다..\"10년째 못 팔아\" ('옥...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T01:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649941"
+    }
+   ]
+  },
+  {
+   "keyword": "이재성이 결승골 라이프치히",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재성, 교체투입 4분 만에 결승골…마인츠, 라이프치히 3-1 제압",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T01:57:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/056/0012307655"
+    },
+    {
+     "title": "이재성, 교체투입 4분만에 결승골…마인츠, 라이프치히 제압",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T01:53:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/055/0001408411"
+    },
+    {
+     "title": "이재성, 교체 투입 4분 만에 결승골-마인츠, 라이프치히 3-1 제압",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-06T01:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96453"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2020,
-  "matched": 1030,
-  "avgLeadMin": 669,
+  "flagged": 2019,
+  "matched": 1026,
+  "avgLeadMin": 655,
   "recent": [
    {
     "keyword": "이찬원 고모 숯가마",
