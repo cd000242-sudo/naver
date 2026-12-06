@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T19:22:36.996Z",
+ "builtAt": "2026-12-06T19:32:40.337Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
- "candidates": [],
+ "measured": 10,
+ "candidates": [
+  {
+   "keyword": "사우디 드론 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T18:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-06T19:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540328?sid=104"
+    },
+    {
+     "title": "사우디 리야드 '알파이살리야 타워' 드론 피격…후티 배후 자처(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-06T19:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366405?sid=104"
+    },
+    {
+     "title": "후티, 사우디 수도 랜드마크 파이살리아 타워 드론 피격",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T19:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547868?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1946,
+  "flagged": 1945,
   "matched": 1006,
   "avgLeadMin": 661,
   "recent": [
