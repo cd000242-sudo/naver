@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T02:19:35.946Z",
+ "builtAt": "2026-12-06T02:29:40.397Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "5G 슬라이싱 야구중계 실증",
+   "keyword": "정청래 국회 기자회견",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T01:08:00.000Z",
-   "exclusive": true,
+   "articles90": 82,
+   "recent20": 50,
+   "press": 45,
+   "firstArticleAt": "2026-12-06T01:38:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] LG유플러스, 5G SA 슬라이싱 야구 중계 첫 실증",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-06T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493661?sid=105"
+     "title": "'反김민석 깃발' 정청래 “당대표 1인 중심 안돼...쇄신 앞장서겠다\"”",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-06T02:28:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327513/?sc=Naver"
     },
     {
-     "title": "LG유플러스, 야구 중계에 5G 네트워크 슬라이싱 적용",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-06T02:04:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448206"
+     "title": "정청래 \"국민과 멀어진 민주당... 개혁·쇄신 앞장서겠다\"",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-06T02:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/584989"
     },
     {
-     "title": "LGU+, 야구장서 5G 네트워크 슬라이싱 실증",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-06T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448432?sid=105"
+     "title": "정청래, 민주당 개혁·쇄신에 앞장서겠다고 선언 : 당대표 1인 중심 체제...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-06T02:28:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262696"
     }
    ]
   },
   {
    "keyword": "금융자산 10억 부자 50만명 돌파",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-06T00:52:00.000Z",
+   "firstArticleAt": "2026-12-06T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국내 금융부자 54만5000명…증시 호황에 1년 새 14.6% 증가",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-06T02:22:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773565"
+    },
+    {
+     "title": "'주식 불장'에 부자 50만명 돌파…인구 1%가 금융자산 60% 보유",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163051?sid=101"
+    },
     {
      "title": "주가 치솟자 ‘10억 이상 부자’ 54.5만명…전체 인구 1% 넘어서",
      "press": "ddaily.co.kr",
      "publishedAt": "2026-12-06T02:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/138/0002251131?sid=101"
-    },
-    {
-     "title": "‘금융자산 10억이상’ 50만명 돌파…“향후 유망 투자처 1위도 주식”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-06T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835548?sid=101"
-    },
-    {
-     "title": "KB금융 '2026 한국 부자 보고서'…부자 54만5천명, 사상 첫 인구 1% 돌파",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-06T01:54:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633859"
-    }
-   ]
-  },
-  {
-   "keyword": "F-16 아군 오인 가능성 조사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T00:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미, 호르무즈 추락 F-16 '아군 오인사격' 가능성 조사\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-06T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981387?sid=104"
-    },
-    {
-     "title": "미군 F-16 추락, 아군 오인 사격 가능성 조사…다른 원인도 수사",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-06T01:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773540"
-    },
-    {
-     "title": "미국, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-06T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540261?sid=104"
     }
    ]
   },
@@ -113,10 +80,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T00:52:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T00:52:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,14 +140,46 @@
    ]
   },
   {
-   "keyword": "김시우 히어로 6위 도전",
+   "keyword": "LGU+, 5G 슬라이싱 실증",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T00:50:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T01:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LGU+, 야구장서 5G 네트워크 슬라이싱 실증",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-06T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448432?sid=105"
+    },
+    {
+     "title": "LGU+, 야구 방송 중계에 5G 네트워크 슬라이싱 실증",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933468?sid=105"
+    },
+    {
+     "title": "1만 관중 몰린 야구장서도 끊김없이…LGU+ 5G 중계 실증",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307648?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "김시우 3R 공동 6위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -191,60 +190,92 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96454"
     },
     {
-     "title": "\"감각이 살아나기 시작했다\" 자신감 보이는 타이거 우즈… 히어로 월드...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-06T01:54:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161630"
-    },
-    {
      "title": "김시우, 히어로 월드 챌린지 3R 공동 6위",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-06T01:52:00.000Z",
      "link": "https://m.sports.naver.com/golf/article/055/0001408410"
+    },
+    {
+     "title": "김시우, 히어로 월드 챌린지 3R 공동 6위…선두와 2타 차",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T01:15:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/422/0000933459"
     }
    ]
   },
   {
-   "keyword": "김훈 별세",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T00:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T02:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006420811"
-    },
-    {
-     "title": "'오라리오' 김훈, 안타까운 비보…5일 별세",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-06T02:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110238748096"
-    },
-    {
-     "title": "‘오라리오’ 가수 김훈 별세…1980년대 풍미한 그룹사운드의 전설",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T01:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005773835"
-    }
-   ]
-  },
-  {
-   "keyword": "캄보디아 대법 무죄 판단",
+   "keyword": "굿파트너2 14.6% 최고 시청률",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-06T00:53:00.000Z",
+   "firstArticleAt": "2026-12-06T01:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 전국 14.6%…권혁의 두 얼굴",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T01:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153489"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤, 딸 지키기 반격…최고 16.4%",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-06T01:34:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436359"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 아이 위한 이혼 전쟁 …14.6% 자체 최고 경신",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-06T01:14:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796519416532139006"
+    }
+   ]
+  },
+  {
+   "keyword": "연기대상 팬미팅 개최",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘21세기 대군부인’ 대박 났지만…변우석, ‘2026 MBC 연기대상’ 불참",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-06T02:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545429"
+    },
+    {
+     "title": "변우석, 올해 MBC 최고 시청률 찍고도 '연기대상' 불참…연말엔 팬들의...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T02:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130932"
+    },
+    {
+     "title": "“역사왜곡 논란 의식했나”…변우석, MBC 연기대상 불참→당일 팬미팅...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-06T01:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285699"
+    }
+   ]
+  },
+  {
+   "keyword": "캄보디아 유인 무죄 판단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T01:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,45 +298,13 @@
      "link": "https://n.news.naver.com/mnews/article/015/0005362384?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "드라마",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T01:22:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "김수현 근황…드라마 복귀?",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T01:52:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060036"
-    },
-    {
-     "title": "드라마 작가가 주목한 명소…아산 외암민속마을 1위",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889456?sid=102"
-    },
-    {
-     "title": "김수현 AAA 수상, 드라마 복귀는",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T01:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294693"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2026,
-  "matched": 1028,
-  "avgLeadMin": 691,
+  "flagged": 2025,
+  "matched": 1025,
+  "avgLeadMin": 676,
   "recent": [
    {
     "keyword": "제주 강풍 피해 속출",
