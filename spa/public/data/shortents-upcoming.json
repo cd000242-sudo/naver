@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:33:35.556Z",
+ "builtAt": "2026-12-06T22:43:38.675Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "이스라엘 정부 구성 완료",
+   "keyword": "이스라엘 아이젠코트 정부 구성",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T21:04:00.000Z",
+   "articles90": 26,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-06T21:15:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트, 새 정부 선언…네타냐후 집권 끝낼까",
-     "press": "mbn.mk.co.kr",
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-06T22:42:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027594"
+    },
+    {
+     "title": "19년 '네타냐후 시대' 막 내리나…이스라엘 정권교체 문턱",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362589?sid=104"
+    },
+    {
+     "title": "이스라엘, 아이젠코트 \"새 정부 구성 성공\"... 네타냐후 실각 임박",
+     "press": "insight.co.kr",
      "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981469?sid=104"
-    },
-    {
-     "title": "이스라엘 총리 후보 아이젠코트, 47석 '비상 정부' 선언…네타냐후 실각...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-06T22:28:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002343"
-    },
-    {
-     "title": "이스라엘 아이젠코트, '소수 정부' 선언…19년 집권 네타냐후 실각 가시...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-06T22:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123021?sid=104"
+     "link": "https://www.insight.co.kr/news/585024"
     }
    ]
   },
@@ -49,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-06T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[마켓무버]뉴욕증시, 엔비디아·오픈AI 겹악재에 급락…AI 거품론 재점화",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421043?sid=101"
+    },
     {
      "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
      "press": "digitaltoday.co.kr",
@@ -67,12 +72,6 @@
      "press": "womaneconomy.co.kr",
      "publishedAt": "2026-12-06T22:30:00.000Z",
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262000"
-    },
-    {
-     "title": "엔비디아 칩 1426억 원어치 러시아로 흘러갔다…순항미사일·드론 잔해...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-06T22:20:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612070706225596fbbec65dfb_1"
     }
    ]
   },
@@ -82,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 2,
    "press": 9,
    "firstArticleAt": "2026-12-06T21:20:00.000Z",
    "exclusive": false,
@@ -109,34 +108,34 @@
    ]
   },
   {
-   "keyword": "전투기",
+   "keyword": "젠슨 황 조사 뉴스",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T22:22:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "호르무즈서 추락한 미군 전투기, 아군 오인 사격으로 발생",
+     "title": "美 법무장관, 젠슨 황 거듭 엄호…범죄 혐의 수사 대상은 거래업체",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T22:30:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207072447180"
+    },
+    {
+     "title": "트럼프 행정부, 젠슨 황 연일 옹호…“범죄혐의 조사 아냐”",
      "press": "khan.co.kr",
-     "publishedAt": "2026-12-06T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487358?sid=104"
-    },
-    {
-     "title": "호르무즈서 추락한 美 F-16 전투기에… 美 중부사령부 “다른 군용기의...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-06T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209770?sid=104"
-    },
-    {
-     "title": "美 F-16 전투기 호르무즈 해협서 추락…아군 항공기 표적 오인 탓",
-     "press": "jnilbo.com",
      "publishedAt": "2026-12-06T22:22:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090548"
+     "link": "https://n.news.naver.com/mnews/article/032/0003487356?sid=104"
+    },
+    {
+     "title": "美 법무장관, 엔비디아와 젠슨 황 적극 옹호…\"범죄 증거 없다\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T22:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000010"
     }
    ]
   }
@@ -144,8 +143,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1927,
-  "matched": 995,
-  "avgLeadMin": 676,
+  "matched": 994,
+  "avgLeadMin": 677,
   "recent": [
    {
     "keyword": "젠슨 황 의회 출석 영향",
