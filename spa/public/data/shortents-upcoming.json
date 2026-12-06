@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T21:43:20.178Z",
+ "builtAt": "2026-12-06T21:53:22.921Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-06T20:19:00.000Z",
+   "articles90": 29,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-06T20:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트, 소수 정부 구성 선언…네타냐후 시대 막 내리나",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-06T21:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261207063317099"
+     "title": "이스라엘 야권, 소수정부 구성 선언⋯네타냐후 퇴진 여부 의회 표결로",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-06T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081586?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, 연정 구성 성공 통보… 네타냐후 총리 실각 수순",
-     "press": "donga.com",
-     "publishedAt": "2026-12-06T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767837?sid=104"
+     "title": "아이젠코트, ‘소수정부’ 개문발차…“네타냐후 축출의 길 열었다”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-06T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487352?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트, '소수 정부' 선언…19년 집권 네타냐후 실각 초읽...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-06T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615037?sid=104"
+     "title": "이스라엘 아이젠코트 새 정부 구성 통보…네타냐후 장기 집권 기로, 트...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-06T21:46:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633936"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 31,
+   "articles90": 32,
    "recent20": 2,
    "press": 19,
-   "firstArticleAt": "2026-12-06T20:16:00.000Z",
+   "firstArticleAt": "2026-12-06T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘날씨] 눈 대신 비·우박… '대설'이 잊은 겨울",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-06T21:50:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455175"
+    },
+    {
+     "title": "[날씨] 이번 주 '겨울 장마' 지속...남부·제주 돌풍, 벼락 동반",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442964?sid=103"
+    },
     {
      "title": "겨울 풍경",
      "press": "labortoday.co.kr",
      "publishedAt": "2026-12-06T21:32:00.000Z",
      "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238111"
-    },
-    {
-     "title": "구자욱 잡은 SSG의 끝나지 않은 겨울→‘커하’ 박성한에 얼마나 쏠까",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-06T21:31:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/382/0001308729"
-    },
-    {
-     "title": "롯데온, 12월 '퍼스트앱더블데이' 개최…겨울 간편식·가전부터 1만원 미...",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-06T21:22:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142941"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-06T21:00:00.000Z",
    "exclusive": false,
@@ -113,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-06T20:33:00.000Z",
    "exclusive": false,
@@ -142,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1934,
-  "matched": 1002,
-  "avgLeadMin": 670,
+  "flagged": 1931,
+  "matched": 1000,
+  "avgLeadMin": 671,
   "recent": [
    {
     "keyword": "네타냐후 이란 공격 제안",
