@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T23:33:54.751Z",
+ "builtAt": "2026-12-06T23:43:57.728Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
+  {
+   "keyword": "전도연, LA 주연상 수상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"오스카가 보인다\"...전도연, 뉴욕 이어 LA비평가협회도 주연상",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275216?sid=104"
+    },
+    {
+     "title": "전도연, 뉴욕 이어 LA도 휩쓸었다…美 3대 비평가상 2관왕",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005774095"
+    },
+    {
+     "title": "‘가능한 사랑’, LA비평가협회서도 각본상·주연상 2관왕…오스카 ‘성...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-06T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767840?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "이스라엘 아이젠코트 연정 시한",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T22:07:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T22:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
-    {
-     "title": "아이젠코트, 이스라엘 새 정부 구성 공식 통보…네타냐후 퇴진 눈앞",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-06T23:28:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245274"
-    },
     {
      "title": "\"아들처럼 딸도 죽을 수 있다\"…이란 해커, 이스라엘 차기 총리 후보 협...",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-06T23:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003163176?sid=104"
+    },
+    {
+     "title": "아이젠코트, 이스라엘 새 정부 구성 공식 통보…네타냐후 퇴진 눈앞",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-06T23:28:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245274"
     },
     {
      "title": "이스라엘 야권 '소수 정부' 구성 선언…'19년 집권' 네타냐후 실각 임박",
@@ -43,67 +75,66 @@
    ]
   },
   {
-   "keyword": "전도연, LA 주연상 수상",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T22:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 뉴욕 이어 LA비평가협회까지 주연상…전미만 남았다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-06T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838070?sid=103"
-    },
-    {
-     "title": "전도연, 뉴욕 이어 LA비평가협회 주연상…韓 최초 오스카 주연 후보 나...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655697?sid=103"
-    },
-    {
-     "title": "전도연, 美 동·서부를 사로잡다...뉴욕 이어 LA비평가협회상 수상 ‘오...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T23:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149373"
-    }
-   ]
-  },
-  {
    "keyword": "서울중앙지법 판사회의 조희대 탄핵",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T22:04:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-06T22:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 오늘 단독·부장판사회의...'탄핵' 반발 확산할까",
+     "title": "판사들 집단 반발 확산…서울중앙지법도 '조희대 탄핵' 회의",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-06T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362606?sid=102"
+    },
+    {
+     "title": "[속보] ‘전국 최대’ 서울중앙지법, 오늘 연쇄 판사회의…‘曺 탄핵 반...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163231?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵' 갈등 격화…서울중앙지법 판사들 '집단 논의'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-06T23:36:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230852"
+    }
+   ]
+  },
+  {
+   "keyword": "6곳 적자 운용사 순익 급감",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-06T22:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "자산운용사, 3분기 순익 94% 급감…10곳 중 6곳 적자",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-06T23:38:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730847"
+    },
+    {
+     "title": "증시 조정에 자산운용사 3분기 순익 90% 넘게 급감",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442983?sid=102"
+     "publishedAt": "2026-12-06T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442985?sid=101"
     },
     {
-     "title": "'전국 최대' 서울중앙지법 연쇄 판사회의…조희대 탄핵 반대 안건 상정",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-06T23:20:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091909"
-    },
-    {
-     "title": "[투데이 라인업] 이 대통령, 민주당 4선 의원 만찬 / 서울중앙지법 부장...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-06T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981484?sid=102"
+     "title": "자산운용사 321곳 3분기 적자…석 달 새 101곳 증가",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-06T23:14:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=63383"
     }
    ]
   },
@@ -113,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-06T22:13:00.000Z",
+   "firstArticleAt": "2026-12-06T22:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백악관 새 대변인 왈츠 \"트럼프, 對언론 '투사' 원해\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-06T23:36:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888313"
+    },
     {
      "title": "백악관 새 대변인 왈츠 \"트럼프, 언론 상대할 투사 원해\"",
      "press": "jnilbo.com",
@@ -130,12 +167,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-06T22:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002442975?sid=104"
-    },
-    {
-     "title": "백악관 새 대변인 \"트럼프, 기자회견장 투사 원해\"…언론에 강경 대응 ...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-06T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655678?sid=104"
     }
    ]
   },
@@ -146,7 +177,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-06T23:01:00.000Z",
    "exclusive": false,
@@ -173,67 +204,98 @@
    ]
   },
   {
-   "keyword": "6곳 적자 운용사 순익 급감",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T22:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "자산운용사 321곳 3분기 적자…석 달 새 101곳 증가",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-06T23:14:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=63383"
-    },
-    {
-     "title": "증시 조정에 운용사도 직격탄…3분기 순익 94% 급감",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-06T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733239?sid=101"
-    },
-    {
-     "title": "주가 하락에 자산운용사 3분기 순익 93.5% 줄어… 10곳 중 6곳이 적자",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-06T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013833?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느, 실수 인정하며 눈물",
+   "keyword": "한준호, 인공위성 알고리즘 거짓말",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T22:08:00.000Z",
+   "firstArticleAt": "2026-12-06T22:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“내가 틀린 건 틀린 것”…리센느 원이, 안무 실수 논란에 결국 눈물 ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-06T22:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005774082"
+     "title": "“한준호, 데이콤서 인공위성 알고리즘 짰다더니, 통신요금 시스템 개발...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-06T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053874?sid=100"
     },
     {
-     "title": "\"변명의 여지없다\"… 방송 도중 갑자기 '폭풍 눈물' 쏟은 걸그룹 멤버",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-06T22:42:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180889"
+     "title": "\"인공위성 알고리즘 개발했다던 한준호, 또 거짓말\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-06T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981483?sid=100"
     },
     {
-     "title": "리센느 원이, 안무 실수 논란 인정하며 눈물…\"틀린 건 맞으니까\"",
+     "title": "한준호 \"인공위성 알고리즘 개발 연구원\"했다고…박정훈 \"또 거짓말...전...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-06T22:22:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327539/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑이 온다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T22:38:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박은빈X김재원, 궁중 로맨스 온다..'궁에는 개꽃이 산다' 캐스팅 [공식]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-06T23:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003493601"
+    },
+    {
+     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
+    },
+    {
+     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
      "press": "enews.imbc.com",
-     "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330349"
+     "publishedAt": "2026-12-06T22:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330352"
+    }
+   ]
+  },
+  {
+   "keyword": "리트 출제 위원 해고 정당",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "리트 출제 문제 담긴 USB 방치하고 상사에 폭언…“해고 정당”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-06T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570568?sid=102"
+    },
+    {
+     "title": "리트 문항 담긴 USB 보안 소홀·상급자 폭언…법원 \"해고 정당\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-06T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215479?sid=102"
+    },
+    {
+     "title": "리트 출제 담당자가 USB 보안 소홀…법원 \"해고 정당\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275211?sid=102"
     }
    ]
   },
@@ -244,7 +306,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-06T22:35:00.000Z",
    "exclusive": false,
@@ -269,12 +331,44 @@
      "link": "https://m.sports.naver.com/wfootball/article/413/0000227766"
     }
    ]
+  },
+  {
+   "keyword": "신세계百, VIP 기프트카드 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T22:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발레파킹·멤버스바까지 선물...신세계百, VIP 결합 기프트카드 출시",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615059?sid=101"
+    },
+    {
+     "title": "\"발렛파킹도 선물하세요\"…신세계百, VIP 패스 담은 기프트카드 출시",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852626?sid=101"
+    },
+    {
+     "title": "“오늘은 나도 백화점 VIP”…신세계百, 기프트카드 스페셜 패키지 선봬",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-06T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733242?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1930,
-  "matched": 993,
+  "matched": 992,
   "avgLeadMin": 663,
   "recent": [
    {
