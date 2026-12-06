@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T16:31:47.030Z",
+ "builtAt": "2026-12-06T16:41:49.986Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,76 +9,11 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [
-  {
-   "keyword": "제5차 국가철도망 계획 반영",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "영광군, 서해안철도·신산업선 철도망 반영 촉구",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-06T16:10:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089939"
-    },
-    {
-     "title": "달빛철도, 계획에는 올랐지만 출발선에 멈췄다",
-     "press": "gjdream.com",
-     "publishedAt": "2026-12-06T15:10:00.000Z",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=674904"
-    },
-    {
-     "title": "태백, 수도권 2시간 ‘두 갈래 고속철길’ 국가계획에 담았다",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-06T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001235877?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 표현 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T15:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 한준호 학력 논란의 본질은 장관 후보자의 신뢰",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T16:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889568?sid=110"
-    },
-    {
-     "title": "서울역 노숙했다는 1995년… 한준호 책엔 “가이드로 싱가포르 방문”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-06T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013811?sid=100"
-    },
-    {
-     "title": "[사설] 외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969824?sid=110"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 1947,
-  "matched": 1007,
+  "flagged": 1946,
+  "matched": 1006,
   "avgLeadMin": 661,
   "recent": [
    {
