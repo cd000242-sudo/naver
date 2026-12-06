@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T18:22:17.800Z",
+ "builtAt": "2026-12-06T18:32:21.229Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "사우디 드론 공격",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-06T17:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "후티, 사우디 수도 초고층빌딩 공격...\"부상자 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T18:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442939?sid=104"
+    },
     {
      "title": "\"타격하겠다\" 하루 만에…사우디 첫 마천루 드론 피격",
      "press": "news.sbs.co.kr",
@@ -33,19 +39,13 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T17:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016483064?sid=104"
-    },
-    {
-     "title": "후티, 사우디 리야드 랜드마크 드론 공격…\"사우디 공습 보복\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T17:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329494?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1947,
+  "flagged": 1946,
   "matched": 1006,
   "avgLeadMin": 661,
   "recent": [
