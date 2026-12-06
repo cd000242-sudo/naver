@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T22:53:41.605Z",
+ "builtAt": "2026-12-06T23:03:45.153Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이스라엘 아이젠코트 정부 구성",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-06T21:24:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-06T21:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "네타냐후 장기 집권 끝나나…아이젠코트 \"새 정부 구성 완료\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-06T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163164?sid=104"
+    },
+    {
+     "title": "네타냐후 19년 집권 종지부 찍나…이스라엘 아이젠코트, ‘47석 소수 정...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063068?sid=104"
+    },
     {
      "title": "아이젠코트, 새 이스라엘 정부 구성 선언…네타냐후 퇴진 분수령",
      "press": "g-enews.com",
      "publishedAt": "2026-12-06T22:50:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=2026120707475394679a1f309431_1"
-    },
-    {
-     "title": "이스라엘 아이젠코트, 소수정부 출범 승부수…네타냐후 19년 집권 막 내...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-06T22:47:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090546"
-    },
-    {
-     "title": "'네타냐후 실각 카운트다운'... 이스라엘 아이젠코트, '소수 정부' 선언",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-06T22:46:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889725"
     }
    ]
   },
   {
    "keyword": "날씨",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 22,
-   "recent20": 4,
+   "articles90": 24,
+   "recent20": 8,
    "press": 20,
-   "firstArticleAt": "2026-12-06T21:28:00.000Z",
+   "firstArticleAt": "2026-12-06T21:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[모닝와이드 날씨] 주 중반까지 비 오락가락..오늘 늦은 오후 강한 비·...",
-     "press": "news.knn.co.kr",
-     "publishedAt": "2026-12-06T22:50:00.000Z",
-     "link": "https://news.knn.co.kr/news/article/195427"
+     "title": "[공항날씨] 양양 80㎜·제주 순간풍속 35kt…전국 공항 비·강풍에 비정...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-06T23:00:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888306"
     },
     {
-     "title": "[날씨] 전국 대부분 비‥강풍·풍랑 주의",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-06T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540376?sid=103"
+     "title": "오늘 날씨, 전국 겨울비·강풍",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T23:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295111"
     },
     {
-     "title": "[날씨]'대설'인데 전국 겨울비…강원 최대 100㎜ 이상",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-06T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852605?sid=103"
+     "title": "[오늘날씨] 강원산지 모레 눈 30cm 이상…오늘은 전국 비·남부 천둥번개",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-06T22:56:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888305"
     }
    ]
   },
   {
-   "keyword": "엔비디아",
+   "keyword": "이강인 2호 도움!",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-06T21:38:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T21:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[마켓무버]뉴욕증시, 엔비디아·오픈AI 겹악재에 급락…AI 거품론 재점화",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421043?sid=101"
+     "title": "'11골 터진 역대급 난타전' 이강인을 56분밖에 볼 수 없었다니! 리그 2호...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T23:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/109/0005650249"
     },
     {
-     "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720907"
+     "title": "이강인 '2호 도움'에도 웃지 못했다 … ATM, '11골' 난타전 끝에 패배",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-06T22:44:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750012.html"
     },
     {
-     "title": "[넥스트-샷] \"이놈의 엔비디아\"···공시 지연에 반등 분위기 '찬물', 오...",
-     "press": "womaneconomy.co.kr",
-     "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262000"
+     "title": "‘이강인 2호 도움’ 아틀레티코, 최악의 난타전→‘베티스에 5-6 패배’",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-06T22:44:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001308734"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-12-06T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백악관 새 대변인 \"트럼프, 기자회견장 투사 원해\"…언론에 강경 대응 ...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655678?sid=104"
+    },
     {
      "title": "\"트럼프, 기자회견장에 투사 원해\"…새 백악관 대변인, 언론에 선전포고",
      "press": "hankookilbo.com",
@@ -130,27 +136,91 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-06T22:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002395564?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오늘 날씨, 전국 겨울비·강풍",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T23:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295111"
     },
     {
-     "title": "새 백악관 대변인 \"北·쿠바와 팔씨름한 투사\"…對언론 전쟁 예고",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329621?sid=104"
+     "title": "절기 '대설'인데 전국 '겨울 장마'…출근길 빗길·강풍 비상",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-06T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000655673?sid=102"
+    },
+    {
+     "title": "[날씨]'대설'인데 전국 겨울비…강원 최대 100㎜ 이상",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-06T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852605?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "주가",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T22:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "주가 하락에 자산운용사 3분기 순익 93.5% 줄어… 10곳 중 6곳이 적자",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-06T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004013833?sid=101"
+    },
+    {
+     "title": "[애프터마켓 리뷰] 신성델타테크 주가 ‘불기둥’…초전도체 테마 들썩",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547907?sid=101"
+    },
+    {
+     "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-06T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408555?sid=101"
     }
    ]
   },
   {
    "keyword": "젠슨 황 조사 뉴스",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-06T21:32:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-06T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔비디아 악재에 뉴욕증시 일제히 하락…나스닥 2.37%↓[뉴스새벽배송]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421050?sid=101"
+    },
     {
      "title": "美 법무장관, 젠슨 황 거듭 엄호…범죄 혐의 수사 대상은 거래업체",
      "press": "ajunews.com",
@@ -162,51 +232,13 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-06T22:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487356?sid=104"
-    },
-    {
-     "title": "美 법무장관, 엔비디아와 젠슨 황 적극 옹호…\"범죄 증거 없다\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T22:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000010"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T22:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T22:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
-    },
-    {
-     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-06T22:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330352"
-    },
-    {
-     "title": "'사랑이온다' 배윤규, 5명 구하고 실신",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T22:38:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612070044"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1925,
+  "flagged": 1928,
   "matched": 991,
   "avgLeadMin": 669,
   "recent": [
