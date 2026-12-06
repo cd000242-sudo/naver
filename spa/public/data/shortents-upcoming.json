@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T06:49:42.278Z",
+ "builtAt": "2026-12-06T06:59:45.477Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "공소청 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 33,
-   "recent20": 19,
-   "press": 29,
+   "articles90": 42,
+   "recent20": 15,
+   "press": 36,
    "firstArticleAt": "2026-12-06T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 공소청 전현직 1.4만명 개인정보 유출…\"직원 사칭 보이스피싱 ...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-06T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033842?sid=102"
+     "title": "검사들도 털렸다…공소청 복지사이트 해킹에 1만4000명 개인정보 유출",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-06T06:56:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732518"
     },
     {
-     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-06T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163162?sid=102"
+     "title": "검사도 털렸다…공소청 직원 1만 3927명 개인정보 유출에 “사칭 보이스...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-06T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706352?sid=102"
     },
     {
-     "title": "공소청 전현직 직원 개인정보 1만3927명 유출…“보이스피싱 유의”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T06:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180841?sid=102"
+     "title": "[속보] 공소청도 털렸다…직원전용 사이트 1.4만명 개인정보 유출",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063008?sid=102"
     }
    ]
   },
@@ -48,30 +49,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T05:24:00.000Z",
+   "articles90": 21,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T05:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식 \"전청조도 사면해 검찰총장 시켜야\"…한준호 지명 철회 촉구",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T06:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420914?sid=100"
+     "title": "국힘 정점식, 與 대법원장 탄핵 추진에 \"헌재에도 공개 협박…조폭 행태...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-06T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194666?sid=100"
     },
     {
-     "title": "정점식 \"李 대통령은 탈옥냥이, 與는 탄핵냥이, 한준호는 스펙냥이\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-06T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451323?sid=100"
+     "title": "정점식 \"與, 사법부 탄압 본색…대통령 재판 즉각 재개해야\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-06T06:52:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448220"
     },
     {
-     "title": "정점식, 대법원장 탄핵 추진에 반발…\"대통령 5개 재판 즉각 재개하라\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T06:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215318?sid=100"
+     "title": "정점식 \"한준호, 거짓말·뻥튀기로 점철돼… 李대통령 지명 철회해야\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-06T06:50:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455086"
     }
    ]
   },
@@ -80,30 +81,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 8,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T05:22:00.000Z",
+   "articles90": 19,
+   "recent20": 10,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "간판 떨어지고 벼락에 정전…'이례적' 겨울 강풍·폭우 피해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T06:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933558?sid=102"
+     "title": "제주 서귀포 덮친 우박…차량 파손·사고 잇따라",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-06T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081538?sid=102"
     },
     {
-     "title": "제주 기습 우박에 피해 속출",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-06T06:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329345?sid=103"
+     "title": "떨어지고, 터지고...1년 귤 농사 망친 우박 [제보영상]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-06T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002442781?sid=102"
     },
     {
-     "title": "우박 맞고 훼손된 제주감귤",
+     "title": "제주에 쏟아진 우박",
      "press": "news1.kr",
-     "publishedAt": "2026-12-06T06:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329344?sid=103"
+     "publishedAt": "2026-12-06T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329350?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "티파니 영 서울 콘서트 취소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T05:55:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "티파니 영, 27일 서울 콘서트 취소…\"진심으로 사과\"",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-06T06:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787734"
+    },
+    {
+     "title": "티파니 영, 개최 3주 앞두고 서울 콘서트 취소",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-06T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004217378"
+    },
+    {
+     "title": "‘변요한♥’ 티파니, 솔로 10주년 콘서트 돌연 취소…3주 앞두고 이유...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T06:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153526"
     }
    ]
   },
@@ -114,10 +147,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T05:28:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,68 +175,35 @@
    ]
   },
   {
-   "keyword": "티파니 영 서울 콘서트 취소",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T05:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "티파니 영, 개최 3주 앞두고 서울 콘서트 취소",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-06T06:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004217378"
-    },
-    {
-     "title": "‘변요한♥’ 티파니, 솔로 10주년 콘서트 돌연 취소…3주 앞두고 이유...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-06T06:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153526"
-    },
-    {
-     "title": "[공식] 티파니 영, 서울 콘서트 3주 앞두고 돌연 취소…\"부득이한 사정...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-06T06:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087490"
-    }
-   ]
-  },
-  {
    "keyword": "k리그1",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-06T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[K리그1 현장리뷰] 4위 강원, 시도민구단 최초 ACL 3시즌 연속 진출 확정...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-06T06:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004472812"
+    },
+    {
+     "title": "[K리그1 현장리뷰] 황선홍 감독 놀라운 반전...대전, 울산 3-1 격파! 막판...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-06T06:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000227730"
+    },
+    {
      "title": "대구시, K리그1 승격 대구FC 지원 강화한다",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-06T06:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016482851?sid=102"
-    },
-    {
-     "title": "대구FC의 반전 드라마… 1년 만에 K리그1 무대 밟는다",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-06T06:06:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/005/0001889479"
-    },
-    {
-     "title": "[K리그1 현장메모] 득점 순간마다 '은퇴' 오재석 있는 벤치로 ...17년 여...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-06T06:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000227728"
     }
    ]
   },
@@ -213,13 +213,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-06T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LIV골프 출신 호아킨 니만, 연장 끝에 호주오픈 우승…이민우 1타차 3위",
+     "press": "golfhankook.hankooki.com",
+     "publishedAt": "2026-12-06T06:58:00.000Z",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022835"
+    },
     {
      "title": "[포토뉴스] 강원다누리신협 한아름 파크골프 월례대회",
      "press": "kwnews.co.kr",
@@ -231,12 +237,38 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-06T06:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570401?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 구미 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T05:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘, 구미서 10번째 규탄대회…\"이재명 재판 재개·독재 저지\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329348?sid=102"
     },
     {
-     "title": "100년 클럽이 시계를 0으로 돌렸다 [성호준의 골프인사이드]",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T06:11:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/025/0003570399"
+     "title": "장동혁, '보수 심장' 구미서 지지층 결집 고삐…파괴력은 '글쎄'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420908?sid=100"
+    },
+    {
+     "title": "주말 ‘TK혈전’ 장동혁·한동훈, 전국 돌며 장외전",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-06T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003062987?sid=100"
     }
    ]
   },
@@ -275,7 +307,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1998,
+  "flagged": 1997,
   "matched": 1017,
   "avgLeadMin": 661,
   "recent": [
