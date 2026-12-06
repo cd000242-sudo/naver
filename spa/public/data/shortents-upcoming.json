@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-05T23:57:14.440Z",
+ "builtAt": "2026-12-06T00:07:17.708Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,45 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-05T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘 전국 날씨예보] 6일, 전국 곳곳 겨울비 이어져…남부·제주 돌풍과...",
+     "press": "lecturernews.com",
+     "publishedAt": "2026-12-06T00:04:00.000Z",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215001"
+    },
+    {
+     "title": "[오늘날씨] 남부·제주 많은 비…돌풍·천둥·번개 동반",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-06T00:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091645"
+    },
+    {
+     "title": "[내일날씨] 대설에 눈 대신 비…강원 동해안·산지 최대 80㎜",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016482423?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "신의 구슬",
    "sources": [
     "signal.bz",
-    "nate",
     "daum"
    ],
    "articles90": 11,
-   "recent20": 6,
+   "recent20": 3,
    "press": 10,
    "firstArticleAt": "2026-12-05T22:41:00.000Z",
    "exclusive": false,
@@ -45,68 +76,66 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "김남일 김보민 스킨십",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
    "articles90": 9,
    "recent20": 0,
    "press": 9,
-   "firstArticleAt": "2026-12-05T22:36:00.000Z",
+   "firstArticleAt": "2026-12-05T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘장나라 前남편’ 지승현 인과응보…‘굿파트너2’ 14.6% 자체 최고 [IS...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-05T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545389"
+     "title": "김남일, ♥김보민과 거침없는 스킨십…191㎝ 아들에게도 뽀뽀 (살림남)",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-05T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153471"
     },
     {
-     "title": "장나라, 아이 위한 이혼 전쟁…‘굿파트너2’, 최고 16.4% 돌파",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-05T23:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308611"
+     "title": "'살림남' 김남일♥김보민, 부부싸움 '뽀뽀'로 화해...박서진, 'ABU 송 페...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-05T23:32:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787474"
     },
     {
-     "title": "'굿파트너2' 장나라, 딸 모욕한 김소은·권혁에 폭발…시청률 자체 최고...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-05T23:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021539"
+     "title": "김남일♥김보민, 거실서 '나쁜손' 스킨십...19세 子도 절레절레 ('살림남...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-05T23:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004472720"
     }
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "엄지성 유럽 첫 멀티골!",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-05T23:00:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-05T22:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 오늘 남부지방 중심으로 많은 비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-05T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442672?sid=103"
+     "title": "역시 韓 축구 차세대 에이스! 엄지성, '생애 최초' 유럽 무대 멀티골 작...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T00:02:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005649927"
     },
     {
-     "title": "[전국 지역별 오늘의 날씨 및 내일날씨]전국 비, 남부지방 중심 돌풍.천...",
-     "press": "economytalk.kr",
-     "publishedAt": "2026-12-05T23:24:00.000Z",
-     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425732"
+     "title": "엄지성 유럽무대 첫 멀티골... 스완지는 EPL 향해 한 걸음 더",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-05T23:56:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/081/0003706275"
     },
     {
-     "title": "[사찰 날씨] 12월 6일(음 10.28) 전국 흐리고 비, 남부 돌풍·천둥번개…...",
-     "press": "bulkyo21.com",
-     "publishedAt": "2026-12-05T23:12:00.000Z",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65733"
+     "title": "'AG 금메달 영웅' 엄지성 미쳤다! 유럽 진출 후 첫 멀티골 폭발…英 언론...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-05T23:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/311/0002087448"
     }
    ]
   },
@@ -115,104 +144,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-05T22:34:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-05T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미군 니달 하산 총살형…미 상원 \"막을 수 있었던 참사\"",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T00:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294666"
+    },
+    {
+     "title": "미군, 17년 전 총기 난사범 사형 집행... 제2차 세계대전 이후 첫 총살형",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-06T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000969709?sid=104"
+    },
     {
      "title": "미군, 총기난사범 니달 하산 총살형…2차 대전 이후 81년 만",
      "press": "sidae.com",
      "publishedAt": "2026-12-05T23:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001166859?sid=104"
-    },
-    {
-     "title": "미군, 총기난사범 총살형…2차 대전 이후 81년만",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-05T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006420746?sid=104"
-    },
-    {
-     "title": "미군, 2009년 포트후드 총기 난사범 하산 총살형 집행…1961년 이후 처음",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-05T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033835?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이재성, 4분 만에 결승골!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-05T22:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "34세 베테랑의 존재감이란 이런 것…교체 투입 4분 만에 결승골 시즌 2호...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-05T23:44:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/021/0002837908"
-    },
-    {
-     "title": "이재성, 교체 투입 4분 만에 ‘결승골’+리그 2호골…마인츠도 라이프치...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-05T23:42:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/468/0001285675"
-    },
-    {
-     "title": "교체 투입 ‘4분’ 만에 결승골 터뜨린 이재성, ‘시즌 2호 골’로 마인...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-05T23:07:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001153465"
-    }
-   ]
-  },
-  {
-   "keyword": "김남일 김보민 19금 스킨십",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-05T23:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김남일, ♥김보민 향한 ‘나쁜 손’ 포착…‘살림남’ 최초 ‘19금 부부...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-05T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308612"
-    },
-    {
-     "title": "김남일♥김보민, 꽁냥꽁냥 '19금 스킨십'…민망한 아들 \"어휴, 더러워\" ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-05T23:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004130905"
-    },
-    {
-     "title": "김남일·김보민, 아침부터 '19금 스킨십'…191㎝ 아들 \"에휴 더러워\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-05T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014365676"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2034,
-  "matched": 1027,
+  "flagged": 2035,
+  "matched": 1028,
   "avgLeadMin": 691,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 전남편",
+    "hitAt": "2026-12-06T09:00:00+09:00",
+    "leadMin": 73
+   },
+   {
+    "keyword": "이재성, 4분 만에 결승골!",
+    "hitKeyword": "이재성 결승골",
+    "hitAt": "2026-12-06T09:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "엔비디아 분기보고서 지연",
     "hitKeyword": "엔비디아 CEO 리스크",
@@ -260,18 +237,6 @@
     "hitKeyword": "반도체 전력기기 주목",
     "hitAt": "2026-12-06T07:00:00+09:00",
     "leadMin": 8124
-   },
-   {
-    "keyword": "韓 전력기기 수출 2배",
-    "hitKeyword": "반도체 전력기기 주목",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 5789
-   },
-   {
-    "keyword": "김우빈 재혼 황후 과몰입",
-    "hitKeyword": "김우빈 기프트 원맨쇼",
-    "hitAt": "2026-12-06T07:00:00+09:00",
-    "leadMin": 5253
    }
   ]
  }
