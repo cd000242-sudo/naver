@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T06:39:39.343Z",
+ "builtAt": "2026-12-06T06:49:42.278Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 20,
-   "press": 22,
+   "articles90": 33,
+   "recent20": 19,
+   "press": 29,
    "firstArticleAt": "2026-12-06T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "검사 개인정보도 털렸다…공소청 복지사이트 해킹",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-06T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733143?sid=102"
+     "title": "[속보] 공소청 전현직 1.4만명 개인정보 유출…\"직원 사칭 보이스피싱 ...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-06T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033842?sid=102"
     },
     {
-     "title": "공소청도 뚫렸다…검사 등 전·현직 직원 1만3927명 개인정보 유출",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-06T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835576?sid=102"
+     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163162?sid=102"
     },
     {
-     "title": "공소청 전·현직원 1.4만명 개인정보 유출...\"사칭 보이스피싱 주의보\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000969770?sid=102"
+     "title": "공소청 전현직 직원 개인정보 1만3927명 유출…“보이스피싱 유의”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-06T06:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004180841?sid=102"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-06T05:16:00.000Z",
+   "articles90": 34,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T05:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식 \"전청조도 사면해 검찰총장 시켜야\"…한준호 지명 철회 촉구",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-06T06:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420914?sid=100"
+    },
+    {
+     "title": "정점식 \"李 대통령은 탈옥냥이, 與는 탄핵냥이, 한준호는 스펙냥이\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-06T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451323?sid=100"
+    },
     {
      "title": "정점식, 대법원장 탄핵 추진에 반발…\"대통령 5개 재판 즉각 재개하라\"",
      "press": "kado.net",
      "publishedAt": "2026-12-06T06:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000215318?sid=100"
-    },
-    {
-     "title": "정점식, 與 법원장 국회 소환 움직임에 “헌재까지 압박하려는 것”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-06T06:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493722?sid=100"
-    },
-    {
-     "title": "정점식 \"대법원장 탄핵추진 여당, 헌재에도 공개 협박...조폭 행태\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T06:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442774?sid=100"
     }
    ]
   },
@@ -80,30 +80,64 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T05:15:00.000Z",
+   "articles90": 17,
+   "recent20": 8,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서귀포에 굵은 우박 떨어져…피해 신고 잇따라",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-06T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307698?sid=102"
+     "title": "간판 떨어지고 벼락에 정전…'이례적' 겨울 강풍·폭우 피해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T06:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933558?sid=102"
     },
     {
-     "title": "갑자기 쏟아진 우박에 차량 2대 도랑으로…서귀포 피해 잇따라",
+     "title": "제주 기습 우박에 피해 속출",
      "press": "news1.kr",
-     "publishedAt": "2026-12-06T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329295?sid=102"
+     "publishedAt": "2026-12-06T06:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329345?sid=103"
     },
     {
-     "title": "차량 유리 깨지고 통신주 기울어져…서귀포에 밤톨만한 우박 쏟아져",
-     "press": "segye.com",
-     "publishedAt": "2026-12-06T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004180835?sid=102"
+     "title": "우박 맞고 훼손된 제주감귤",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T06:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329344?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T05:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의 구슬' 안보현, 이성민X하윤경과 호송 작전 돌입...시작부터 위기",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-06T06:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021550"
+    },
+    {
+     "title": "안보현, 재벌 이미지 벗었다…카리스마 가득한 고려 장수('신의구슬')",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-06T06:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787732"
+    },
+    {
+     "title": "'신의 구슬' 안보현·이성민·하윤경, 호송 작전 시작하자마자 빨간불",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-06T06:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005649988"
     }
    ]
   },
@@ -111,13 +145,12 @@
    "keyword": "티파니 영 서울 콘서트 취소",
    "sources": [
     "signal.bz",
-    "nate",
     "daum"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T05:16:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-06T05:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -138,40 +171,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-06T06:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002087490"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T05:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현, 재벌 이미지 벗었다…카리스마 가득한 고려 장수('신의구슬')",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-06T06:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000787732"
-    },
-    {
-     "title": "'신의 구슬' 안보현·이성민·하윤경, 호송 작전 시작하자마자 빨간불",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T06:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649988"
-    },
-    {
-     "title": "이성민, 안보현에 노련한 작전 제안…일촉즉발 긴장감 ('신의 구슬')",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-06T06:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004472804"
     }
    ]
   },
@@ -215,7 +214,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-06T06:02:00.000Z",
    "exclusive": false,
@@ -240,13 +239,45 @@
      "link": "https://m.sports.naver.com/golf/article/025/0003570399"
     }
    ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-06T05:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인과응보 지승현, N번째 사과 \"미안해…아빠도 할 말 있어\"(굿파트너2)",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-06T06:24:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110241056513"
+    },
+    {
+     "title": "지승현, '굿파트너2'서 또 사과 영상… 누리꾼 \"재희야 아빠 버려\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-06T06:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055385"
+    },
+    {
+     "title": "'굿파트너2' 지승현, 2년만 또 눈물의 사과…장나라 \"안돼 돌아가\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-06T05:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004130954"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2000,
-  "matched": 1018,
-  "avgLeadMin": 662,
+  "flagged": 1998,
+  "matched": 1017,
+  "avgLeadMin": 661,
   "recent": [
    {
     "keyword": "한반도 평화 기대",
