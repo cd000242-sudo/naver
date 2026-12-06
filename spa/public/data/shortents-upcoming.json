@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T03:40:11.805Z",
+ "builtAt": "2026-12-06T03:50:15.253Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 59,
-   "recent20": 9,
-   "press": 57,
-   "firstArticleAt": "2026-12-06T02:11:00.000Z",
+   "articles90": 52,
+   "recent20": 7,
+   "press": 51,
+   "firstArticleAt": "2026-12-06T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정청래, 독자노선 깃발 들다… 계파 갈등 악화일로",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-06T03:40:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315784"
+    },
+    {
+     "title": "정청래 “앞으론 할 말 하겠다”…反김민석 깃발 들었다",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-06T03:40:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612060013"
+    },
     {
      "title": "“위헌·범법 정당 위험 만든 게 누구냐”... 정청래가 분노한 이유",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-06T03:38:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1180766"
-    },
-    {
-     "title": "정청래, 김민석 지도부에 공개 반기...\"민주당 무결정·무결단·무단결...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-06T03:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569175"
-    },
-    {
-     "title": "정청래, 李 대통령 4선 만찬 하루 앞두고 김민석 체제에 공개 반기",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-06T03:36:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131418"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 22,
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
    "firstArticleAt": "2026-12-06T03:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "AI가 신입 자리 가져가나…대기업 절반은 \"청년 채용 축소\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-06T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275163?sid=101"
+    },
     {
      "title": "기업 10곳 중 9곳 “AI로 업무시간 단축”… 대기업 절반, 신입 채용 줄...",
      "press": "seoul.co.kr",
@@ -65,12 +71,6 @@
      "press": "worktoday.co.kr",
      "publishedAt": "2026-12-06T03:08:00.000Z",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93299"
-    },
-    {
-     "title": "경영계 \"AI 확산에 청년·신입 채용 위축 우려 커져\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-06T03:08:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027543"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-06T02:16:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-06T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,68 +107,34 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "주가누르기방지법 재검토 지시로",
    "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-06T02:12:00.000Z",
+   "firstArticleAt": "2026-12-06T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 안보현의 첫 사극… '문무'와 다른 승부수 [HI★첫방]",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-06T03:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000969727"
+     "title": "주가누르기 방지법 독소조항 걷어낸 이 대통령 “기업 저평가 요인 제거...",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-06T03:22:00.000Z",
+     "link": "https://vop.co.kr/A00001697913.html"
     },
     {
-     "title": "FT아일랜드 이홍기, '신의 구슬' OST 첫 번째 주자",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-06T02:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612060044"
+     "title": "임광현 “주가 누르기 방지법 독소조항 걷어내”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-06T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307670?sid=100"
     },
     {
-     "title": "'신의 구슬' 첫 방송부터 휘몰아쳤다..안보현, 고려 명운 짊어졌다",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T02:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649952"
-    }
-   ]
-  },
-  {
-   "keyword": "개혁 입법과제 촉구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 7,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T02:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국혁신당, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000054"
-    },
-    {
-     "title": "개혁·민생 입법과제 처리 촉구하는 조국혁신당",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000055"
-    },
-    {
-     "title": "개혁 및 민생 8대 입법과제 연내처리 촉구하는 신장식-김선민",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-06T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261206000050"
+     "title": "주가누르기 방지법 '독소조항' 제거…이 대통령 \"기업 저평가 요인 제거...",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-06T03:02:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323126&inflow=N"
     }
    ]
   },
@@ -178,7 +144,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-06T02:40:00.000Z",
    "exclusive": false,
@@ -186,9 +152,9 @@
    "samples": [
     {
      "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-06T03:36:00.000Z",
-     "link": "https://www.insight.co.kr/news/584996"
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-06T03:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524172"
     },
     {
      "title": "故이호재와 같은 날 떠났다‥‘오라리오’ 가수 김훈 별세, 향년·사인...",
@@ -205,66 +171,34 @@
    ]
   },
   {
-   "keyword": "엄지원 매직컬2 출격",
+   "keyword": "개혁 입법과제 촉구",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 15,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-06T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고경표 싹 지운 ‘보검 매직컬2’..박보검, 찐팬 알바생 출격에 깜짝",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-06T03:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815333"
+     "title": "신장식 대표, '개혁 및 민생 8대 입법과제 연내처리 촉구'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T03:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000051"
     },
     {
-     "title": "지운 고경표 대신 엄지원…'보검매직컬2' 초특급 알바생 '출격'",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-06T03:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642550"
+     "title": "신장식-김선민, 개혁 및 민생 8대 입법과제 연내처리 촉구 기자회견",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T03:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000052"
     },
     {
-     "title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T02:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005649957"
-    }
-   ]
-  },
-  {
-   "keyword": "변우석, MBC 연기대상 불참 팬미팅 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T02:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "역사 왜곡 후폭풍 여전한가…변우석, 13.8% 흥행에도 ‘MBC 연기대상’ ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-06T03:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153509"
-    },
-    {
-     "title": "변우석 근황, 연기대상 불참ㆍ차기작",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T03:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294726"
-    },
-    {
-     "title": "‘21세기 대군부인’ 대박 났지만…변우석, ‘2026 MBC 연기대상’ 불참",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-06T02:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545429"
+     "title": "조국혁신당, '개혁 및 민생 8대 입법과제 연내처리 촉구'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-06T03:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261206000049"
     }
    ]
   },
@@ -301,43 +235,43 @@
    ]
   },
   {
-   "keyword": "서울중앙지법 부장판사회의 개최",
+   "keyword": "주유소 기름값 29주 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-06T02:24:00.000Z",
+   "firstArticleAt": "2026-12-06T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내일 서울중앙지법 회의...'탄핵' 반발 확산 분수령",
-     "press": "ytn.co.kr",
+     "title": "전국 주유소 기름값 29주 연속 하락",
+     "press": "news1.kr",
      "publishedAt": "2026-12-06T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442727?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009329069?sid=101"
     },
     {
-     "title": "서울중앙지법 부장판사회의 7일 개최",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482564?sid=102"
+     "title": "주유소 기름값 29주째 하락… 국제유가 상승에 반등 우려",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329075?sid=101"
     },
     {
-     "title": "서울중앙지법 부장판사회의 7일 개최…휘날리는 대법 깃발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-06T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016482562?sid=102"
+     "title": "전국 주유소 기름값 29주째 하락… 1800원대 유지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-06T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329070?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 2018,
-  "matched": 1027,
-  "avgLeadMin": 650,
+  "flagged": 2017,
+  "matched": 1025,
+  "avgLeadMin": 649,
   "recent": [
    {
     "keyword": "이은우 KTV 원장 집행유예",
