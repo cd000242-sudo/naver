@@ -86,6 +86,8 @@ export interface IssueCandidateImage {
   qualityScore?: number;
   verifiedRoles?: EditorialImageRole[];
   evidenceLevel?: EditorialEvidenceLevel;
+  /** Placed although it carries a watermark / text overlay, because the heading had no clean photo (the source line names where it came from). */
+  creditedFallback?: boolean;
   /** Explicit source publication metadata, never an inferred photo capture date. */
   sourcePublishedAt?: string;
   publicationDateSource?: 'news-api' | 'article-meta' | 'instagram-post';
@@ -158,6 +160,8 @@ export interface IssueHarnessOptions {
   visionInspectionLimit?: number;
   /** Attempted downloads, including failures, shared per heading across runs. */
   attemptedUrlsByHeading?: Map<string, Set<string>>;
+  /** [2026-12-05] Photos rejected ONLY for a watermark / overlay, per heading, shared across runs; the caller applies them once at the end (creditedFallback.ts). */
+  creditedFallbackSink?: import('./creditedFallback.js').CreditedFallbackSink;
   /** Called at each pipeline stage — wired to the renderer progress modal. */
   onProgress?: (info: IssueProgressInfo) => void;
   /** Optional narrowing of sources and candidates; the daily post and the issue tab leave it out. */
@@ -204,6 +208,8 @@ export interface IssueHarnessStats {
   perceptualDuplicates?: number;
   /** 무료 워터마크·로고 픽셀 검사로 제외된 후보 수. */
   watermarkRejected?: number;
+  /** Headings filled with a credited, watermarked photo because no clean one existed (set only when above 0). */
+  creditedFallbacks?: number;
 }
 
 export interface IssueHarnessResult {

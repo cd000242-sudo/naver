@@ -250,7 +250,7 @@ export async function collectIssueImages(
       const headingInspectionCeiling = visionBudget.inspected + Math.ceil(remainingInspections / (plan.querySets.length - hi));
       const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
         visionRoute: options.visionRoute,
-        visionBudget,
+        visionBudget, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling,
         phashRegistry,
         attemptedUrls,
