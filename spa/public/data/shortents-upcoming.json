@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T19:38:36.073Z",
+ "builtAt": "2026-12-07T19:48:39.798Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "테슬라·스페이스X 합병 무산",
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T18:12:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-07T19:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,38 +40,6 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-07T19:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000548085?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "탄핵 반대 의견",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 2,
-   "firstArticleAt": "2026-12-07T19:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 판사들 “부당한 탄핵 반대”… 與는 발의 속도전",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768100?sid=102"
-    },
-    {
-     "title": "중앙지법 판사들 “재판 독립 흔들어”… 일부는 “공동 입장문 반대”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768060?sid=102"
-    },
-    {
-     "title": "중앙지법 단독·부장판사 \"부당 탄핵 반대\"... \"자성해야\" 신중론도",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-07T19:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970045?sid=102"
     }
    ]
   }
