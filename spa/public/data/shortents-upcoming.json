@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T00:34:14.602Z",
+ "builtAt": "2026-12-07T00:44:20.134Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,147 +8,115 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "수출의 탑 수상 기업들",
+   "keyword": "수출의 탑 수상",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 79,
-   "recent20": 31,
-   "press": 47,
-   "firstArticleAt": "2026-12-06T23:10:00.000Z",
+   "articles90": 78,
+   "recent20": 41,
+   "press": 55,
+   "firstArticleAt": "2026-12-07T00:04:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "테솔로, 무역의 날 '200만불 수출 탑' 수상",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-07T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448479?sid=105"
+     "title": "(주)엔에스브이, 제63회 무역의 날 '500만불 수출의 탑' 수상",
+     "press": "kmecnews.co.kr",
+     "publishedAt": "2026-12-07T00:42:00.000Z",
+     "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53144"
     },
     {
-     "title": "삼천당제약, 3000만 달러 수출의 탑 수상…바이오시밀러·점안제 수출 호...",
-     "press": "medicopharma.co.kr",
-     "publishedAt": "2026-12-07T00:32:00.000Z",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70824"
+     "title": "영풍, 무역의 날 '6억불 수출의 탑' 수상",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558862?sid=101"
     },
     {
-     "title": "롯데인프라셀·롯데패키징솔루션즈, 무역의 날 ‘수출의 탑’ 수상",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-07T00:32:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261207090725838624debea800_1"
+     "title": "안랩, '2천만불 수출의 탑' 수상…무역의날 2관왕 달성",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-07T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251171?sid=105"
     }
    ]
   },
   {
    "keyword": "NHN클라우드 해킹",
    "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 34,
+   "recent20": 7,
+   "press": 34,
+   "firstArticleAt": "2026-12-06T23:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NHN클라우드 광주 데이터센터 해킹...고객사 정보 유출 가능성",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-07T00:42:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83005"
+    },
+    {
+     "title": "NHN클라우드, 광주 데이터센터 해킹 당해…\"외부인 비인가 접근\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-07T00:40:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889736"
+    },
+    {
+     "title": "NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無”",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-07T00:38:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750060.html"
+    }
+   ]
+  },
+  {
+   "keyword": "서울중앙지법 판사회의 조희대 탄핵",
+   "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 30,
-   "firstArticleAt": "2026-12-06T23:24:00.000Z",
-   "exclusive": false,
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T23:20:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "NHN클라우드도 뚫렸다…해킹 피해 범위 조사",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-07T00:32:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142993"
+     "title": "서영교 \"민주당, 김민석 중심 뭉쳐야…조희대 탄핵 연내 처리\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T00:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207091351438"
     },
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹 피해…고객 서버 외부 통신 흔적 확...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-07T00:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787713"
+     "title": "서울중앙지법 오늘 판사회의‥'사법 독립' 논의",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540386?sid=102"
     },
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹···엔비디아 GPU 드라이버 취약점 ...",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-07T00:26:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42072"
-    }
-   ]
-  },
-  {
-   "keyword": "광주 데이터센터 해킹",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-06T23:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NHN클라우드 광주 데이터센터 해킹 피해…고객 서버 외부 통신 흔적 확...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-07T00:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787713"
-    },
-    {
-     "title": "NHN클라우드 광주 데이터센터 해킹···엔비디아 GPU 드라이버 취약점 ...",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-07T00:26:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42072"
-    },
-    {
-     "title": "NHN클라우드, 광주 데이터센터 해킹 발생···개인정보 유출 여부 조사...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-07T00:22:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161647"
-    }
-   ]
-  },
-  {
-   "keyword": "대설 절기",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-06T23:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "절기상 대설에 전국 겨울비, 9일 강원 산지 30㎝ 이상 폭설",
-     "press": "abcn.kr",
-     "publishedAt": "2026-12-07T00:30:00.000Z",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=95449"
-    },
-    {
-     "title": "대설에 눈 대신 전국에 비…수도권은 오후에 소강",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408577?sid=103"
-    },
-    {
-     "title": "대설에 쏟아진 '겨울 장마'…포항 갈평리에 129㎜·평균 82.1㎜",
+     "title": "조희대, '탄핵 강행' 질문에 묵묵부답…중앙지법 등 릴레이 판사회의",
      "press": "news1.kr",
-     "publishedAt": "2026-12-07T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329840?sid=102"
+     "publishedAt": "2026-12-07T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329811?sid=102"
     }
    ]
   },
   {
-   "keyword": "박진영 올해도 10억 기부",
+   "keyword": "박진영 10억 기부",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 15,
    "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T23:06:00.000Z",
-   "exclusive": true,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T23:15:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -172,109 +140,12 @@
    ]
   },
   {
-   "keyword": "서울중앙지법 판사회의 조희대 탄핵",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T23:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대, '탄핵 강행' 질문에 묵묵부답…중앙지법 등 릴레이 판사회의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329811?sid=102"
-    },
-    {
-     "title": "서울중앙지법 단독판사회의.부장판사회의 잇따라 개최...대법원장 탄핵...",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-07T00:22:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123082"
-    },
-    {
-     "title": "서울중앙지법 오늘 연쇄 판사회의…'조희대 탄핵' 규탄 입장 낼까",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408576?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "자본시장대전환위 다올證 인수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-06T23:11:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "자본시장대전환위 \"다올證 지분거래 우려…주주 불평등\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547918?sid=101"
-    },
-    {
-     "title": "자본시장대전환위 \"다올證 지분거래, 대주주만 웃돈\"…의무공개매수 설...",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-07T00:16:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612070037"
-    },
-    {
-     "title": "자본시장대전환위, 다올證 인수에 우려…대주주만 309% 프리미엄",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-07T00:16:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261207500033"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T23:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 안보현, 최광록 화살에 방패 뚫렸다…난전 속 충격 엔딩",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-07T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330368"
-    },
-    {
-     "title": "수현, 안보현 호송대 전멸 오보에 충격…'신의 구슬' 2회만 4.5% 상승",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-07T00:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004131060"
-    },
-    {
-     "title": "'신의구슬' 하윤경, 사투리부터 액션까지",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-07T00:18:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612070148"
-    }
-   ]
-  },
-  {
    "keyword": "여수 공장 화재",
    "sources": [
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 7,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-07T00:08:00.000Z",
    "exclusive": false,
@@ -301,34 +172,35 @@
    ]
   },
   {
-   "keyword": "이란",
+   "keyword": "신의 구슬",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
-   "firstArticleAt": "2026-12-06T23:11:00.000Z",
+   "firstArticleAt": "2026-12-06T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329802?sid=104"
+     "title": "'신의 구슬' 안보현, 최광록 화살에 방패 뚫렸다…난전 속 충격 엔딩",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-07T00:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330368"
     },
     {
-     "title": "백악관 새 대변인 왈츠 “北·이란 맞선 투사처럼 언론 상대할 것”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-07T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733282?sid=104"
+     "title": "수현, 안보현 호송대 전멸 오보에 충격…'신의 구슬' 2회만 4.5% 상승",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-07T00:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004131060"
     },
     {
-     "title": "미 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-06T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933664?sid=104"
+     "title": "'신의구슬' 하윤경, 사투리부터 액션까지",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-07T00:18:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612070148"
     }
    ]
   },
@@ -339,7 +211,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-06T23:16:00.000Z",
    "exclusive": false,
@@ -366,49 +238,23 @@
    ]
   },
   {
-   "keyword": "강유정 스쿨존 위반",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정(문체부 장관 후보자)의 '황당한 과거'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-07T00:20:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180914"
-    },
-    {
-     "title": "강유정, 스쿨존 위반 8차례 적발…박장범 교통법규 위반 비판",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-07T00:18:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629846"
-    },
-    {
-     "title": "'스쿨존 난폭운전' 지적한 강유정...본인은 '8번' 속도·신호 위반",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-07T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524246?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 백악관 대변인",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T23:12:00.000Z",
+   "firstArticleAt": "2026-12-06T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 백악관 대변인 지명된 왈츠 주유엔 대사",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T00:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329888?sid=104"
+    },
     {
      "title": "백악관 새 대변인 \"브리핑룸에 '파이터' 기질 불어넣을 것\"",
      "press": "newspim.com",
@@ -420,85 +266,15 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-07T00:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002733282?sid=104"
-    },
-    {
-     "title": "백악관 새 대변인 왈츠 \"트럼프, 對언론 '투사' 원해\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-06T23:36:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888313"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T23:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[순위표] '굿파트너2' 없는 日⋯'사랑이 온다'→'문무' 자체 최고 찍었다",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-07T00:26:00.000Z",
-     "link": "http://www.joynews24.com/view/2034425"
-    },
-    {
-     "title": "‘사랑이 온다’ 시청률 자체 최고 기록 경신",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-07T00:14:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306296"
-    },
-    {
-     "title": "박은빈X김재원, 궁중 로맨스 온다..'궁에는 개꽃이 산다' 캐스팅 [공식]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-06T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493601"
-    }
-   ]
-  },
-  {
-   "keyword": "기홍주 김민지",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-06T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘시각장애인’ 56살 기홍주, ♥35살 김민지와 교제 전 동거 “당시 남...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-07T00:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195038"
-    },
-    {
-     "title": "'아침마당' 김민지 \"남편 기홍주, 사심 없다며 동거→먼저 대시\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-07T00:06:00.000Z",
-     "link": "http://www.joynews24.com/view/2034400"
-    },
-    {
-     "title": "56살 기홍주♥35살 김민지, 21살차 시각장애인 부부 “오른쪽 귀도 안 들...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-06T23:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195036"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1928,
-  "matched": 989,
-  "avgLeadMin": 671,
+  "flagged": 1926,
+  "matched": 987,
+  "avgLeadMin": 672,
   "recent": [
    {
     "keyword": "부문 대상 수상",
