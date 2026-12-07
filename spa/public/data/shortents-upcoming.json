@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T22:19:31.483Z",
+ "builtAt": "2026-12-07T22:29:34.835Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "김민석 정청래와 회동",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정청래 김민석 갈등 봉합되나…공개 사과에도 사진 공개 신경전",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T22:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296112"
-    },
-    {
-     "title": "與 내홍에 직접 등판한 李…金·鄭과 6시간 '마라톤 회동' [청와대+]",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853170?sid=100"
-    },
-    {
-     "title": "이 대통령, 김민석·정청래와 6시간 회동…당내 갈등 해소 당부",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-07T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981626?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T20:59:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-07T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"미 민주당 셧다운 밀어붙이면 해외 주둔 미군 철수\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-07T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167074?sid=104"
+    },
     {
      "title": "트럼프, 셧다운 강행 시 해외 주둔 미군 이동 경고… 민주당 압박",
      "press": "biz.chosun.com",
@@ -65,12 +39,70 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-07T22:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002443537?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "가능한 사랑 4개 부문 후보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T21:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전도연, 오스카에 더 가까이…韓 첫 골든글로브 여우주연상 후보",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363102?sid=103"
     },
     {
-     "title": "트럼프 “셧다운 시 아시아·유럽 주둔 미군 철수”…민주당 압박",
-     "press": "kukinews.com",
+     "title": "전도연, 골든글로브 새 역사 도전…이창동 '가능한 사랑' 4개 부문 노미...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-07T22:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850733"
+    },
+    {
+     "title": "전도연, 韓최초 골든글로브 여우주연상 후보 “얼떨떨해…과정 즐기고...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-07T22:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545729"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 전국 겨울비 계속...강원산지 밤부터 많은 눈",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-07T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142435?sid=103"
+    },
+    {
+     "title": "겨울비 내리는 출근길…강원 산지엔 최대 8㎝ 눈",
+     "press": "khan.co.kr",
      "publishedAt": "2026-12-07T22:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612080003"
+     "link": "https://n.news.naver.com/mnews/article/032/0003487599?sid=103"
+    },
+    {
+     "title": "[오늘날씨] 서울 오후까지 비…강원산지 내일·모레 30cm 이상 눈",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T22:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296081"
     }
    ]
   },
@@ -93,48 +125,16 @@
      "link": "https://n.news.naver.com/mnews/article/658/0000163343?sid=101"
     },
     {
-     "title": "철도시설 긴급점검 시 타인 토지 출입 허용…음주·약물 미신고 제재 강...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-07T21:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657880"
-    },
-    {
      "title": "철도종사자 음주 근무 숨기면 과태료… 17일부터 신고 의무화",
      "press": "ajunews.com",
      "publishedAt": "2026-12-07T21:02:00.000Z",
      "link": "https://www.ajunews.com/view/20261207175034684"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울비 강원 눈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "겨울비 내리는 출근길…강원 산지엔 최대 8㎝ 눈",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-07T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487599?sid=103"
     },
     {
-     "title": "[오늘날씨] 서울 오후까지 비…강원산지 내일·모레 30cm 이상 눈",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T22:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296081"
-    },
-    {
-     "title": "[날씨] 당분간 이례적 긴 겨울비…오후부터 강원 산지 많은 눈",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934026?sid=103"
+     "title": "코레일이 약물·음주 기관사 신고 안 하면 과태료 부과받는다",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210037?sid=101"
     }
    ]
   },
@@ -145,11 +145,11 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-07T21:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "기사도 정신 발휘한 ‘어벤저스’ 토르? 인터뷰 도중 괴한 난입하자 여...",
@@ -170,43 +170,11 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005451999?sid=105"
     }
    ]
-  },
-  {
-   "keyword": "용인 기흥구 1단계 화재 대응",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T21:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한밤 용인서 상가건물 화재…7시간 만에 완진",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009331794?sid=102"
-    },
-    {
-     "title": "용인 상가 건물서 큰불…사고로 선 화물차 추돌해 2명 사망",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-07T21:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012308652?sid=102"
-    },
-    {
-     "title": "간밤 용인 기흥구 철물점서 화재 발생",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-07T21:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657940"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1857,
+  "flagged": 1858,
   "matched": 976,
   "avgLeadMin": 679,
   "recent": [
