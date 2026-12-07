@@ -35,6 +35,12 @@ describe('resolveRealPhotoField — which posts are issue · entertainment · sp
     expect(resolveRealPhotoField({ categoryHint: '스포츠', isShopping: true })).toBeNull();
   });
 
+  // 2026-12-08: the detector now also answers '스포츠'; that must reach the sports field instead of silently dropping to AI images.
+  it('with no category, a sports text goes to the sports field', () => {
+    const text = '역대 최연소 2회 최우수선수(MVP)를 수상한 김도영이 KBO리그 정규시즌 대기록을 세운 날에도 새로운 도전을 이야기했다. 구단과 선수 모두 우승을 다짐했다.';
+    expect(resolveRealPhotoField({ contentMode: 'homefeed', text })).toBe('sports');
+  });
+
   it('a picked category wins over the text', () => {
     expect(resolveRealPhotoField({ articleType: 'health', contentMode: 'homefeed', text: ENTERTAINMENT_TEXT })).toBeNull();
   });

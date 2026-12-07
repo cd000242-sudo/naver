@@ -55,8 +55,9 @@ export function resolveRealPhotoField(input: RealPhotoFieldInput): RealPhotoFiel
   const fromTopics = fieldOfTopics(input.topics);
   if (fromTopics) return fromTopics;
   // No category: the homefeed prompt builder's own detector. Its '사회' result also covers policy and finance
-  // information posts, so only its entertainment result is taken.
+  // information posts, so only its entertainment and sports results are taken.
   if (input.contentMode !== 'homefeed' || !input.text) return null;
   const detected = resolveHomefeedIssueHint('homefeed', undefined, true, input.text);
-  return detected.upgraded && detected.hint === '연예' ? 'entertainment' : null;
+  if (!detected.upgraded) return null;
+  return detected.hint === '연예' ? 'entertainment' : detected.hint === '스포츠' ? 'sports' : null;
 }

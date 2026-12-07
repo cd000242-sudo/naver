@@ -30,8 +30,9 @@ describe('T11 — 홈판 제목은 질문형으로 만들지 않는다', () => {
     expect(base).toContain('한 줄로 답할 수 있는 질문 하나로 닫는다');
   });
 
-  it('길이 예산(기준 15,727 + 2,500바이트) 안이다', () => {
-    expect(Buffer.byteLength(base, 'utf8')).toBeLessThanOrEqual(15727 + 2500);
+  // [2026-12-08] 2,500 -> 3,000 with homefeedGuideV52Alignment (title "strongest hook" rule; no body rule was removed for it).
+  it('길이 예산(기준 15,727 + 3,000바이트) 안이다', () => {
+    expect(Buffer.byteLength(base, 'utf8')).toBeLessThanOrEqual(15727 + 3000);
   });
 });
 

@@ -75,7 +75,8 @@ export function sanitizeTitleSpecialChars(raw: string): string {
   t = t.replace(/,\s*,/g, ',');
   // 천 단위 구분자(1,000원) 보호
   t = t.replace(/(?<!\d)\s*,\s*/g, ', ');
-  t = t.replace(/,\s+(?=\d{3})/g, ',');
+  // Only a real thousands group ("2, 990" -> "2,990"); "없는데, 2029년" keeps its space.
+  t = t.replace(/(?<=(?<!\d)\d{1,3}),\s+(?=\d{3}(?!\d))/g, ',');
 
   // 5. 이중 공백 정리
   t = t.replace(/\s{2,}/g, ' ').trim();

@@ -15,6 +15,7 @@ import { reviewDailyPublishingTitle, validateDailyPublishingTitle } from '../mai
 import { windowSourceBody } from '../main/services/dailyHomefeedEditorial.js';
 import type { DailyEditorialAngle } from '../main/services/dailyHomefeedEditorialContract.js';
 import type { DailyTitleCaller, DailyTitleInput } from '../main/services/dailyPublishingTitleReview.js';
+import { guardTitleSwap, judgeHomefeedTitleSwap, type TitleSwapJudge } from './homefeedTitleSwapGuard.js';
 
 type Article = { readonly selectedTitle: string; readonly bodyPlain: string };
 type Source = { readonly rawText: string; readonly [key: string]: unknown };
@@ -69,6 +70,8 @@ export async function generateWithHomefeedReview<T extends Article>(args: {
   /** 테스트 · 특수 경로용 주입(기본은 실제 검수 함수). */
   review?: (input: DailyTitleInput, deps: DailyTitleCaller) => Promise<{ title: string }>;
   validate?: (input: DailyTitleInput, deps: DailyTitleCaller) => Promise<unknown>;
+  /** 2026-12-08: a different winning title replaces the first one only when this says it is better. Default: the real guard, but only with the real review (an injected review is taken as given). */
+  swapGuard?: TitleSwapJudge;
 }): Promise<{ article: T; titleReview: TitleReviewStatus }> {
   if (args.contentMode !== 'homefeed') return { article: await args.generate(args.source), titleReview: 'not-homefeed' };
   const grounding = titleReviewGrounding(args.source.rawText);
@@ -84,6 +87,7 @@ export async function generateWithHomefeedReview<T extends Article>(args: {
   }
   const review = args.review || reviewDailyPublishingTitle;
   const validate = args.validate || validateDailyPublishingTitle;
+  const swapGuard = args.swapGuard ?? (args.review ? undefined : judgeHomefeedTitleSwap);
   const titleInput = (article: Article): DailyTitleInput => ({
     title: article.selectedTitle, body: article.bodyPlain, sourceGrounding: grounding, sourceVerification: String(args.source.rawText),
     editorialAngle: args.editorial, blogProfile: args.blogProfile, signal: args.signal,
@@ -114,7 +118,10 @@ export async function generateWithHomefeedReview<T extends Article>(args: {
   const article = await generateReviewedDailyHomefeedArticle({ source: args.source, editorial: args.editorial, signal: args.signal }, {
     generate: async source => { if (pending) { const reuse = pending; pending = undefined; return reuse; } return args.generate(source); },
     review: async a => {
-      try { return await review(titleInput(a), { ...deps, tournament: true }); }
+      try {
+        const result = await review(titleInput(a), { ...deps, tournament: true });
+        return swapGuard ? guardTitleSwap(result, a.selectedTitle, { body: a.bodyPlain, judge: swapGuard, log: args.log }) : result;
+      }
       catch (error) { if (!isSoftTitleFailure(error)) throw error; reviewFailed = true; return { title: a.selectedTitle, ...warn('candidates', error) }; }
     },
     validate: async a => {
