@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T21:29:15.585Z",
+ "builtAt": "2026-12-07T21:39:18.844Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "미국 셧다운 예산 협상",
+   "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 5,
    "press": 15,
-   "firstArticleAt": "2026-12-07T20:00:00.000Z",
+   "firstArticleAt": "2026-12-07T20:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 셧다운 임박…\"외국 주둔 미군 이동시켜야\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408793?sid=104"
+     "title": "트럼프 \"셧다운 땐 해외 미군 재배치\" … 주한미군도 영향권 거론",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-07T21:38:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850004.html"
     },
     {
-     "title": "미 예산안 협상 난항에 셧다운 우려...트럼프, 아시아 미군 철수 가능성...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-07T21:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443521?sid=104"
+     "title": "트럼프 “정부 셧다운 땐 아시아 등서 미군 옮길 수밖에…대외 원조도 ...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-07T21:36:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657945"
     },
     {
-     "title": "트럼프 \"정부 '셧다운' 강행하면 해외 미군 철수\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T21:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540585?sid=104"
+     "title": "트럼프, 민주당과 예산 대치에 “해외 미군 철수할 수도” 벼랑 끝 전술",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-07T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889859?sid=104"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-07T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'김민석과 활~짝' 사진 공개되자 정청래 뿔났다 \"하도 찍자 해서 못 뿌리...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-07T21:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044517?sid=100"
+    },
     {
      "title": "李대통령, 김민석·정청래에 당내 갈등 해소 주문… '반·분·신' 사과 요...",
      "press": "newscj.com",
@@ -65,24 +71,51 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-07T21:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004690409?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "철도종사자 음주 신고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도시설 긴급점검 시 타인 토지 출입 허용…음주·약물 미신고 제재 강...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-07T21:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657880"
     },
     {
-     "title": "이 대통령, 김민석·정청래에 \"작은 차이 넘어 역사적 소명의식 가져야...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-07T21:18:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090963"
+     "title": "코레일이 약물·음주 기관사 신고 안 하면 과태료 부과받는다",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210037?sid=101"
+    },
+    {
+     "title": "철도종사자 음주 근무 숨기면 과태료… 17일부터 신고 의무화",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T21:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207175034684"
     }
    ]
   },
   {
    "keyword": "예금",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T20:05:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-07T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,87 +126,23 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004690401?sid=102"
     },
     {
-     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207001149"
-    },
-    {
      "title": "서울시, 지자체 최초 지역사랑상품권 정산에 예금토큰 적용",
      "press": "newsis.com",
      "publishedAt": "2026-12-07T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014369028?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "배당",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T20:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK㈜, 에코플랜트 배당 파이 키워 투자금 회수…2.3조 들여 내년 2월 완...",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-07T21:10:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769926"
     },
     {
-     "title": "스톰테크, 제28기 배당 기준일 12월 31일…배당 여부 미정",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-07T21:08:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=418341"
-    },
-    {
-     "title": "“매년 배당금 2배 올려준다…코스피 폭락 질렸다면 이게 딱”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570830?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조윤희",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조윤희, 10살 딸 입담이 신동엽급..\"날 보고 '꽤 큰데?'라고, 부끄럽다\"...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-07T21:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004473262"
-    },
-    {
-     "title": "조윤희, 이동건과 이혼 6년만 “남편 내조하며 살고 싶었다‥꿈이 현모...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-07T21:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195264"
-    },
-    {
-     "title": "조윤희, 딸 남친 칭찬했다가 “아빠는 안 그랬나 봐?” 이동건 소환에 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-07T21:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195263"
+     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T21:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207001149"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
+  "flagged": 1859,
   "matched": 978,
   "avgLeadMin": 677,
   "recent": [
