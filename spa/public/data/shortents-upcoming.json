@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T21:59:24.856Z",
+ "builtAt": "2026-12-07T22:09:28.408Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "트럼프 셧다운 미군 이동",
@@ -16,29 +16,61 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-07T20:38:00.000Z",
+   "firstArticleAt": "2026-12-07T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “셧다운 시 아시아·유럽 주둔 미군 철수”…민주당 압박",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-07T22:08:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612080003"
+    },
+    {
+     "title": "[밤사이 세계는] \"셧다운 강행시, 주한미군 등 전 세계 군대 이동 불가...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-07T22:04:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305501"
+    },
     {
      "title": "美 예산안 협상 '난항'⋯트럼프 \"셧다운 땐 미군 재배치·원조 중단\"",
      "press": "inews24.com",
      "publishedAt": "2026-12-07T21:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001081974?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 정청래와 회동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-07T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 중진들과 '마라톤 만찬'…김민석·정청래와 80분 별도 회동",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408802?sid=100"
     },
     {
-     "title": "트럼프 \"야당 셧다운 강행 시 아시아·유럽서 미군 철수\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548110?sid=104"
+     "title": "李 대통령 6시간 중재… 김민석 사과, 정청래는 청와대 사진에 “유출 ...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-07T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087676?sid=100"
     },
     {
-     "title": "트럼프 \"미군 뺀다\" vs 민주 \"전쟁 돈줄 죈다\"…셧다운 벼랑끝 대치(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009331772?sid=104"
+     "title": "이 대통령 \"갈등해소 역할해야\"…정청래 '반분신 사과요구'에 김민석 수...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-07T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410801?sid=100"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-07T21:00:00.000Z",
    "exclusive": false,
@@ -75,109 +107,83 @@
    ]
   },
   {
-   "keyword": "예금",
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T20:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘날씨] 서울 오후까지 비…강원산지 내일·모레 30cm 이상 눈",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T22:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296081"
+    },
+    {
+     "title": "[날씨] 당분간 이례적 긴 겨울비…오후부터 강원 산지 많은 눈",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934026?sid=103"
+    },
+    {
+     "title": "[날씨] 전국 흐리고 비 이어져...강원산지에 많은 눈",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-07T21:56:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126387"
+    }
+   ]
+  },
+  {
+   "keyword": "기사",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-07T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울시, 지자체 최초 예금토큰 도입 실증… 소상공인 정산기간 단축",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838353?sid=102"
+     "title": "기사도 정신 발휘한 ‘어벤저스’ 토르? 인터뷰 도중 괴한 난입하자 여...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-07T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369966?sid=104"
     },
     {
-     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입…결제 다음 날 대금 지급",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690401?sid=102"
+     "title": "“길을 왜 못찾아” 남양주서 대리기사 목덜미 잡고 폭행한 30대 남성",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-07T22:00:00.000Z",
+     "link": "https://www.kyeongin.com/article/1776135"
     },
     {
-     "title": "서울시, 지자체 최초 예금토큰 도입 추진…가맹점 정산 단축",
-     "press": "yna.co.kr",
+     "title": "머스크 \"택시기사, 자율주행차 20대 굴릴 것…교통체증은 악화\" [IT썰]",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485333?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 4선 만찬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T21:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 만찬에도 좁혀지지 않은 '명청 갈등'…결국은 총선 공천권 싸움?",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-07T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044516?sid=100"
-    },
-    {
-     "title": "이 대통령, 민주당 중진과 만찬…\"흑백논리 탈피해야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934020?sid=100"
-    },
-    {
-     "title": "‘심야 중재’ 나선 李…4시간 반 만찬 뒤 김민석·정청래와 따로 만났...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690409?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이동경 2년 MVP",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T20:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"해낸다면 대대손손 기뻐할 일\"...이동경 'MVP 2연패' 소원 이뤄진 날",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-07T21:32:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944931"
-    },
-    {
-     "title": "2년 연속 '최고의 별' 이동경, 'K리그 전설' 이동국과 어깨 나란히",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014369050"
-    },
-    {
-     "title": "감독상·영플레이어는 '우승팀', MVP는 '기록 제조기'…제대로 갈린 2026...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944932"
+     "link": "https://n.news.naver.com/mnews/article/008/0005451999?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1854,
-  "matched": 975,
-  "avgLeadMin": 678,
+  "flagged": 1857,
+  "matched": 976,
+  "avgLeadMin": 679,
   "recent": [
+   {
+    "keyword": "이스라엘 아이젠코트 연정 시한",
+    "hitKeyword": "이스라엘 새 정부 선언",
+    "hitAt": "2026-12-08T07:00:00+09:00",
+    "leadMin": 1014
+   },
    {
     "keyword": "감사",
     "hitKeyword": "회계 감사 공무원 사망",
@@ -229,12 +235,6 @@
    {
     "keyword": "사랑 골든글로브 4개 부문 후보",
     "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 262
-   },
-   {
-    "keyword": "영덕 저수지 제방 유실 주민 대피",
-    "hitKeyword": "영덕 저수지 주민 대피",
     "hitAt": "2026-12-08T06:00:00+09:00",
     "leadMin": 262
    }
