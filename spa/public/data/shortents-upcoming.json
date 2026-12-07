@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T16:47:33.817Z",
+ "builtAt": "2026-12-07T16:57:37.204Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "테슬라 스페이스X 합병 결렬",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T15:18:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T15:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-07T16:56:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
+    },
     {
      "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
      "press": "news.einfomax.co.kr",
@@ -33,12 +39,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-07T16:10:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775087"
-    },
-    {
-     "title": "\"머스크 빅딜 무산\"...테슬라(TSLA), 개장 전 11% 폭락",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "http://coinreaders.com/276748"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-07T15:21:00.000Z",
+   "firstArticleAt": "2026-12-07T15:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘가능한 사랑’ 일내나…전도연, 韓최초 골든글로브 여우주연상 후보",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-07T16:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/005/0001889824"
+    },
     {
      "title": "전도연, 골든글로브 여우주연상 후보…한국 여배우 최초",
      "press": "enter.etoday.co.kr",
@@ -65,12 +71,6 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-07T16:12:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110258919738"
-    },
-    {
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485293?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T15:27:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-07T15:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,34 +107,34 @@
    ]
   },
   {
-   "keyword": "울진 지진 발생",
+   "keyword": "부장판사들도 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-07T15:23:00.000Z",
+   "firstArticleAt": "2026-12-07T15:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 울진 북북동쪽 해역서 규모 2.8 지진…한울원전 \"정상 운전\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T15:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000004"
+     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-07T15:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
     },
     {
-     "title": "울진 앞바다 규모 2.8 지진…경북·강원 5곳 재난문자·유감신고 접수",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217827?sid=102"
+     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
     },
     {
-     "title": "경북 울진 규모 2.8 지진…인근 지역 흔들림",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T15:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933982?sid=103"
+     "title": "서울중앙지법 판사들도 \"부당한 탄핵 반대\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540569?sid=102"
     }
    ]
   },
@@ -143,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T15:19:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-07T15:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,7 +173,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1850,
+  "flagged": 1851,
   "matched": 967,
   "avgLeadMin": 674,
   "recent": [
