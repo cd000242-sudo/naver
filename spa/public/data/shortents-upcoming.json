@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T22:29:34.835Z",
+ "builtAt": "2026-12-07T22:39:38.061Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,176 +8,144 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 11,
  "candidates": [
   {
-   "keyword": "트럼프 셧다운 미군 이동",
+   "keyword": "테슬라 스페이스X 합병 무산",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 16,
+   "articles90": 65,
+   "recent20": 9,
+   "press": 49,
    "firstArticleAt": "2026-12-07T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"미 민주당 셧다운 밀어붙이면 해외 주둔 미군 철수\"",
+     "title": "[데일리 머니마켓] 합병 무산 테슬라 10.36% 급락",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-07T22:38:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612080002"
+    },
+    {
+     "title": "뉴욕증시 일제히 하락…테슬라 10.36%·엔비디아 5.72% 급락에 나스닥 휘...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-07T22:28:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850735"
+    },
+    {
+     "title": "뉴욕증시, 테슬라·스페이스X 합병 무산에…나스닥 1.49%↓",
      "press": "sidae.com",
-     "publishedAt": "2026-12-07T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167074?sid=104"
+     "publishedAt": "2026-12-07T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167075?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석·정청래와 회동",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-07T21:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 민주당 4선 의원들과 만찬...김민석·정청래에 당내 통합 주문",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-07T22:36:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74095"
     },
     {
-     "title": "트럼프, 셧다운 강행 시 해외 주둔 미군 이동 경고… 민주당 압박",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-07T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210042?sid=104"
+     "title": "이 대통령 6시간 '중재 만찬'…정청래 \"사과\" 요구에 김민석 \"수용\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-07T22:30:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323336&inflow=N"
     },
     {
-     "title": "트럼프 \"민주당, 셧다운 강행하면 아시아 주둔 미군 철수 가능성\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-07T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443537?sid=104"
+     "title": "김민석과 '활짝' 손잡은 정청래…\"하도 찍자고 해서 찍은 사진, 유출될...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-07T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981631?sid=100"
     }
    ]
   },
   {
    "keyword": "가능한 사랑 4개 부문 후보",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T21:09:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-07T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전도연, 한국배우 첫 골든글로브 여우주연상 후보…'가능한 사랑' 4개 부...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-07T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410804?sid=103"
+    },
+    {
+     "title": "이창동VS놀란-전도연VS에밀리 블런트…'가능한 사랑' 골든글로브 수상할...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-07T22:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004131304"
+    },
     {
      "title": "전도연, 오스카에 더 가까이…韓 첫 골든글로브 여우주연상 후보",
      "press": "hankyung.com",
      "publishedAt": "2026-12-07T22:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005363102?sid=103"
-    },
-    {
-     "title": "전도연, 골든글로브 새 역사 도전…이창동 '가능한 사랑' 4개 부문 노미...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-07T22:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850733"
-    },
-    {
-     "title": "전도연, 韓최초 골든글로브 여우주연상 후보 “얼떨떨해…과정 즐기고...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-07T22:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545729"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울비 강원 눈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 전국 겨울비 계속...강원산지 밤부터 많은 눈",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-07T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142435?sid=103"
-    },
-    {
-     "title": "겨울비 내리는 출근길…강원 산지엔 최대 8㎝ 눈",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-07T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487599?sid=103"
-    },
-    {
-     "title": "[오늘날씨] 서울 오후까지 비…강원산지 내일·모레 30cm 이상 눈",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T22:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296081"
-    }
-   ]
-  },
-  {
-   "keyword": "철도종사자 음주 신고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "철도 운영자가 종사자 음주·약물 사용 신고 않으면 500만 원 이하 과태...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-07T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163343?sid=101"
-    },
-    {
-     "title": "철도종사자 음주 근무 숨기면 과태료… 17일부터 신고 의무화",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-07T21:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261207175034684"
-    },
-    {
-     "title": "코레일이 약물·음주 기관사 신고 안 하면 과태료 부과받는다",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-07T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210037?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "기사",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T21:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "기사도 정신 발휘한 ‘어벤저스’ 토르? 인터뷰 도중 괴한 난입하자 여...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-07T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000369966?sid=104"
-    },
-    {
-     "title": "“길을 왜 못찾아” 남양주서 대리기사 목덜미 잡고 폭행한 30대 남성",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-07T22:00:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776135"
-    },
-    {
-     "title": "머스크 \"택시기사, 자율주행차 20대 굴릴 것…교통체증은 악화\" [IT썰]",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451999?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
-  "matched": 976,
-  "avgLeadMin": 679,
+  "flagged": 1860,
+  "matched": 981,
+  "avgLeadMin": 678,
   "recent": [
+   {
+    "keyword": "트럼프 백악관 대변인",
+    "hitKeyword": "트럼프 셧다운 미군 철수 압박",
+    "hitAt": "2026-12-08T07:30:00+09:00",
+    "leadMin": 1436
+   },
+   {
+    "keyword": "AI 암호 해독 규제",
+    "hitKeyword": "비트코인 암호 해독 우려",
+    "hitAt": "2026-12-08T07:30:00+09:00",
+    "leadMin": 1105
+   },
+   {
+    "keyword": "미국 셧다운 예산 협상",
+    "hitKeyword": "트럼프 셧다운 미군 철수 압박",
+    "hitAt": "2026-12-08T07:30:00+09:00",
+    "leadMin": 322
+   },
+   {
+    "keyword": "트럼프 셧다운 미군 이동",
+    "hitKeyword": "트럼프 셧다운 미군 철수 압박",
+    "hitAt": "2026-12-08T07:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "전국 겨울비 강원 눈",
+    "hitKeyword": "전국 겨울비 지속",
+    "hitAt": "2026-12-08T07:30:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "이스라엘 아이젠코트 연정 시한",
     "hitKeyword": "이스라엘 새 정부 선언",
@@ -207,36 +175,6 @@
     "hitKeyword": "전도연 골든글로브 후보",
     "hitAt": "2026-12-08T06:00:00+09:00",
     "leadMin": 343
-   },
-   {
-    "keyword": "테슬라·스페이스X 합병 무산",
-    "hitKeyword": "테슬라 스페이스X 합병 결렬",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 343
-   },
-   {
-    "keyword": "가능한 사랑 골든글로브 4개 후보",
-    "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 323
-   },
-   {
-    "keyword": "전국 겨울비 강원 눈",
-    "hitKeyword": "전국 겨울비 예보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 323
-   },
-   {
-    "keyword": "테슬라 스페이스X 합병 결렬",
-    "hitKeyword": "테슬라 스페이스X 합병 결렬",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 262
-   },
-   {
-    "keyword": "사랑 골든글로브 4개 부문 후보",
-    "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 262
    }
   ]
  }
