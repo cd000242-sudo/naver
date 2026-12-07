@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T22:59:44.183Z",
+ "builtAt": "2026-12-07T23:09:48.351Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,31 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
-  {
-   "keyword": "테슬라 스페이스X 합병 무산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 67,
-   "recent20": 13,
-   "press": 50,
-   "firstArticleAt": "2026-12-07T21:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "테슬라·스페이스X 합병 무산 일론 머스크는 어쩌나",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-07T22:58:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261208502477?OutUrl=naver"
-    },
-    {
-     "title": "테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421755?sid=101"
-    },
-    {
-     "title": "스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...",
-     "press": "slownews.kr",
-     "publishedAt": "2026-12-07T22:54:00.000Z",
-     "link": "https://slownews.kr/170823"
-    }
-   ]
-  },
   {
    "keyword": "날씨",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T21:30:00.000Z",
+   "articles90": 22,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-07T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘 전국 날씨예보] 8일, 강원 산지 내일·모레 최대 30㎝ 이상 폭설…...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-07T22:54:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215087"
+     "title": "[날씨] 전국 겨울비 계속…오후부터 강원 산지 대설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934039?sid=103"
     },
     {
-     "title": "[오늘 날씨] 전국 곳곳 비…강원산지 오후 3~8cm 눈, 동해·남해 강풍 55...",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-07T22:54:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771952"
+     "title": "12월 08일 화요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-07T23:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251177"
     },
     {
      "title": "[모닝와이드 날씨] 목요일까지 가끔 비, 오늘 5~10mm..내일 낮 기온 주춤",
@@ -75,76 +43,115 @@
    ]
   },
   {
-   "keyword": "가능한 사랑 4개 부문 후보",
+   "keyword": "김민석 정청래와 회동",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 9,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T21:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'가능한 사랑' 전도연, 한국 배우 첫 골든글로브 여우주연상 후보",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-07T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981645?sid=103"
-    },
-    {
-     "title": "전도연, 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-07T22:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195277"
-    },
-    {
-     "title": "전도연, 美 골든글로브 노미 소감 “훌륭한 배우들과 나란히 후보…기쁘...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-07T22:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001308952"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석·정청래와 회동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 4,
+   "articles90": 17,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-07T21:38:00.000Z",
+   "firstArticleAt": "2026-12-07T21:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] \"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃은 사진...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-07T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410806?sid=100"
+    },
+    {
+     "title": "김민석·정청래 만난 李 대통령 \"당내 갈등 해소 역할해달라\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559277?sid=100"
+    },
     {
      "title": "李 대통령, 민주당 중진 만찬 \"국민 마음 모으자\"…金·鄭 별도 회동",
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-07T22:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000194830?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 최대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 12,
+   "firstArticleAt": "2026-12-07T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 전국 겨울비 계속…오후부터 강원 산지 대설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934039?sid=103"
     },
     {
-     "title": "李대통령, 김민석·정청래와 80분 별도 회동…민주당 내홍 봉합 당부",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-07T22:46:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891422"
+     "title": "[전국 주요 신문 사설](8일 조간)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-07T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016485405?sid=110"
     },
     {
-     "title": "李대통령, 김민석·정청래와 6시간 회동…만찬 후 80분 별도 대화",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-07T22:44:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307688"
+     "title": "[전국 주요 신문 톱뉴스](8일 조간)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-07T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016485407?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "박예승 허채민 1위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T22:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'우발라2', 10주 연속 월요 예능 1위 수성…박예승·김소연 등 TOP6 확정...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-07T23:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055506"
+    },
+    {
+     "title": "'우리들의 발라드2' 박예승·허채민 공동 1위…시청률 4.7%",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T22:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296136"
+    },
+    {
+     "title": "'우발라2', 박예승→허채민 톱6 확정…분당 최고 시청률 6.5%",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-07T22:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110259034506"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1855,
-  "matched": 976,
-  "avgLeadMin": 673,
+  "flagged": 1856,
+  "matched": 977,
+  "avgLeadMin": 672,
   "recent": [
+   {
+    "keyword": "테슬라 스페이스X 합병 무산",
+    "hitKeyword": "테슬라 스페이스X 합병 무산",
+    "hitAt": "2026-12-08T08:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "트럼프 백악관 대변인",
     "hitKeyword": "트럼프 셧다운 미군 철수 압박",
@@ -198,12 +205,6 @@
     "hitKeyword": "전도연 골든글로브 후보",
     "hitAt": "2026-12-08T06:00:00+09:00",
     "leadMin": 353
-   },
-   {
-    "keyword": "전도연 골든글로브 여우주연상 후보",
-    "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 343
    }
   ]
  }
