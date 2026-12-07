@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T15:27:02.948Z",
+ "builtAt": "2026-12-07T15:37:07.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,142 +8,176 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "전도연, 골든글로브 첫 후보",
+   "keyword": "가능한 사랑 골든글로브 4개 후보",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 18,
+   "articles90": 27,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T13:58:00.000Z",
+   "press": 26,
+   "firstArticleAt": "2026-12-07T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'가능한 사랑' 골든글로브 4개 부문 노미네이트…전도연 여우주연상 지...",
+     "press": "onews.tv",
+     "publishedAt": "2026-12-07T15:28:00.000Z",
+     "link": "https://www.onews.tv/news/articleView.html?idxno=293416"
+    },
+    {
+     "title": "‘가능한 사랑’ 전도연, 韓 최초 골든글로브 여우주연상 도전",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T15:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004181267"
+    },
     {
      "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 4개 부문",
      "press": "slist.kr",
      "publishedAt": "2026-12-07T15:14:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=787902"
-    },
-    {
-     "title": "'가능한 사랑', 골든글로브 4개 부문 후보...전도연 여우주연상 도전",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-07T15:10:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567643"
-    },
-    {
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…‘가능한 사랑’, 4개부문...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838333?sid=104"
     }
    ]
   },
   {
-   "keyword": "테슬라·스페이스X 합병 결렬",
+   "keyword": "테슬라·스페이스X 합병 무산",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T14:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T15:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485285?sid=104"
-    },
-    {
-     "title": "머스크의 꿈 무산되나… 테슬라·스페이스X 합병 불발",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-07T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889796?sid=101"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 12% 급락",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853139?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 조종사 시험 발언 논란",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 24,
+   "recent20": 7,
+   "press": 23,
    "firstArticleAt": "2026-12-07T14:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“조종사 합격” “실패” “시험 불참”…그때그때 다른 한준호",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T15:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570809?sid=100"
+     "title": "테슬라·스페이스X 합병 결국 무산…“독자적 전략에 집중”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-07T15:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838334?sid=102"
     },
     {
-     "title": "[사설] 이력·발언 줄줄이 거짓 한준호, 장관 자격 의문",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-07T15:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002701"
+     "title": "테슬라·스페이스X 초대형 합병 결렬 무산…세계 최고 부호 머스크의 선...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-07T15:36:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634249"
     },
     {
-     "title": "국민의힘, 한준호 학력·수상 경력 의혹 총공세…강금실엔 안보관·이해...",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-07T15:00:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404424"
+     "title": "뉴욕증시 혼조 출발… 스페이스X 합병 무산에 테슬라 급락",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210023?sid=104"
     }
    ]
   },
   {
-   "keyword": "이동경 2년 MVP",
+   "keyword": "울진 지진 발생",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T14:26:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[축구] 이동경, 2년 연속 K리그1 MVP… 감독상 김기동",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T15:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455525"
+     "title": "울진 앞바다 규모 2.8 지진…경북·강원 5곳 재난문자·유감신고 접수",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-07T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217827?sid=102"
     },
     {
-     "title": "2년 연속 '10-10'에 '도움왕'까지...유럽 러브콜 뒤로 하고 '2.66% 확률' 뚫...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-07T15:08:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004473241"
+     "title": "경북 울진 규모 2.8 지진…인근 지역 흔들림",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933982?sid=103"
     },
     {
-     "title": "V 트로피 없이 또 MVP 트로피",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
+     "title": "기상청 \"경북 울진 북북동쪽 인근 바다에서 규모 2.8 지진\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T15:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443469?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-07T14:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-07T15:12:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
+    },
+    {
+     "title": "[오늘의 날씨] 수도권 늦은 오후 비 그쳐…강원 높은 산지 최대 5cm 눈",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-12-07T15:06:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191916"
+    },
+    {
+     "title": "[오늘날씨] 전국 곳곳 겨울비 이어져…강원 산지엔 최대 100㎜ 이상, 밤부...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-07T15:06:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467533"
+    }
+   ]
+  },
+  {
+   "keyword": "서울중앙지법 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T14:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙지법 판사들도 “탄핵반대”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570820?sid=102"
+    },
+    {
+     "title": "[사설] 판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570814?sid=110"
+    },
+    {
+     "title": "조희대 탄핵 발의 땐 사법파동급 파장…반발 기류 고조",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-07T14:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889775?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1849,
-  "matched": 970,
-  "avgLeadMin": 693,
+  "flagged": 1850,
+  "matched": 969,
+  "avgLeadMin": 685,
   "recent": [
    {
     "keyword": "달러 환율",
