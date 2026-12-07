@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T04:35:36.546Z",
+ "builtAt": "2026-12-07T04:45:39.918Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,114 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "어벤져스 크리스 헴스워스",
+   "keyword": "대법원장 탄핵 대응 회의",
    "sources": [
     "nate"
    ],
-   "articles90": 94,
-   "recent20": 0,
-   "press": 29,
-   "firstArticleAt": "2026-12-07T03:08:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "［종합］‘어벤져스: 둠스데이’ 크리스 에반스X크리스 헴스워스 “꿈 ...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-07T04:14:00.000Z",
-     "link": "http://www.breaknews.com/1257295"
-    },
-    {
-     "title": "최초의 '어벤져스' 귀환…크리스 에반스X크리스 헴스워스 \"환상적인 걸...",
-     "press": "digitalchosun.dizzo.com",
-     "publishedAt": "2026-12-07T04:10:00.000Z",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/07/2026120780096.html"
-    },
-    {
-     "title": "'토르' 크리스 헴스워스, 친딸과 다시 한번 스크린 호흡",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T04:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000933770"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 대응해",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 8,
-   "press": 12,
+   "articles90": 29,
+   "recent20": 14,
+   "press": 19,
    "firstArticleAt": "2026-12-07T03:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵 추진에 서울중앙지법 판사들도 나섰다…단독·부장판사회의...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-07T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044345?sid=102"
+     "title": "서울중앙지법 부장판사회의 소집",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T04:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000743"
     },
     {
-     "title": "전국 최대 법원 단독판사들 회의 시작…'대법원장 탄핵 반대' 논의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009330624?sid=102"
+     "title": "서울중앙지법, 단독·부장판사 연쇄 판사회의",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T04:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000738"
     },
     {
-     "title": "[속보] 서울중앙지법 단독판사회의 시작…'조희대 탄핵 반대' 논의",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-07T04:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181027"
+     "title": "서울중앙지법 부장·단독판사회의 소집",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T04:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000742"
     }
    ]
   },
   {
-   "keyword": "외국인",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T03:17:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "화성특례시, '2026년 외국인복지센터 사업보고회' 개최",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-07T04:30:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=661208"
-    },
-    {
-     "title": "[장중시황] 코스피 5230선 약보합세⋯외국인 6400억원대 순매도",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-07T04:28:00.000Z",
-     "link": "https://www.viva100.com/article/20261207500127"
-    },
-    {
-     "title": "화성특례시, '2026년 화성시외국인복지센터 사업보고회'서 성과 공유",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-07T04:08:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027845"
-    }
-   ]
-  },
-  {
-   "keyword": "김도영, 일구대상 수상!",
+   "keyword": "일구대상 수상한 김도영",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 22,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-07T03:11:00.000Z",
+   "firstArticleAt": "2026-12-07T03:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,7 +70,7 @@
      "title": "2026 일구대상 영광의 얼굴들",
      "press": "newsis.com",
      "publishedAt": "2026-12-07T04:07:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014367662"
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014367663"
     }
    ]
   },
@@ -173,79 +108,15 @@
    ]
   },
   {
-   "keyword": "靑 범정부 국민안전활동",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T03:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "靑, ‘학교 안전 TF’ 가동…오늘부터 2주간 범정부 국민안전활동 돌입",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-07T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063145?sid=100"
-    },
-    {
-     "title": "靑, 학교 안전·마약범죄 대응 강화… 2주간 범정부 특별 안전점검",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-07T04:24:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=661206"
-    },
-    {
-     "title": "靑 \"오늘부터 2주간 범정부 국민안전활동 집중 전개\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-07T04:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750193.html"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 암호 해독 규제",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T03:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오픈AI·엔비디아·보안이슈 '삼각 악재'에 휘둘리는 AI",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-07T04:28:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367120"
-    },
-    {
-     "title": "美 NSA, AI 암호학 연구에 '빗장'…구글·오픈AI·앤트로픽 중단·보류",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-07T04:00:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721026"
-    },
-    {
-     "title": "\"중국에 뺏길라\"...美 정부, 빅테크 3사 암호학 연구 제동",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-07T03:14:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325118"
-    }
-   ]
-  },
-  {
    "keyword": "신의 구슬",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T03:11:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-07T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,75 +139,11 @@
      "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
     }
    ]
-  },
-  {
-   "keyword": "박진영",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T03:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박진영이 또…사비 털어 10억 기부 '누적 50억'",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-07T04:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004473063"
-    },
-    {
-     "title": "박진영이 5년간 낸 50억…900명 넘는 아이들 치료비 댔다",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933766?sid=102"
-    },
-    {
-     "title": "박진영, 취약계층 환아돕기에 10억 쾌척",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T03:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002838205"
-    }
-   ]
-  },
-  {
-   "keyword": "보증금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T03:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“중개사, 선순위 보증금 조사·설명해야”",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-07T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/611461?ref=naver"
-    },
-    {
-     "title": "LH, 임대주택 미개방 데이터 활용 확대…보증금·관리비 정보 제공",
-     "press": "betanews.net",
-     "publishedAt": "2026-12-07T03:44:00.000Z",
-     "link": "https://www.betanews.net/article/view/beta202612070081"
-    },
-    {
-     "title": "\"보증금 3600만 원·월세 15만 원\"...창원시, LG 기부채납 청년주택 첫 공...",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-07T03:31:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356615"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
+  "flagged": 1923,
   "matched": 986,
   "avgLeadMin": 696,
   "recent": [
