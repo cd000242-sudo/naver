@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T15:47:11.471Z",
+ "builtAt": "2026-12-07T15:57:15.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "가능한 사랑 골든글로브 4개 후보",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
+   "articles90": 20,
    "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-07T14:18:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-07T14:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'가능한 사랑' 골든글로브 외국어 작품상 등 4개 부문 후보",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408777?sid=104"
+    },
     {
      "title": "'가능한사랑' 美골든글로브 작품·주연·각본·비영어 '4개 후보' 지명(...",
      "press": "news.jtbc.co.kr",
@@ -34,12 +40,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-07T15:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004014000?sid=103"
-    },
-    {
-     "title": "'가능한 사랑' 골든글로브 4개 부문 노미네이트…전도연 여우주연상 지...",
-     "press": "onews.tv",
-     "publishedAt": "2026-12-07T15:28:00.000Z",
-     "link": "https://www.onews.tv/news/articleView.html?idxno=293416"
     }
    ]
   },
@@ -48,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 0,
+   "articles90": 15,
+   "recent20": 1,
    "press": 13,
    "firstArticleAt": "2026-12-07T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[종합] 울진 북북동쪽 해역서 규모 2.8 지진…한울원전 \"정상 운전\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T15:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261208000004"
+    },
     {
      "title": "울진 앞바다 규모 2.8 지진…경북·강원 5곳 재난문자·유감신고 접수",
      "press": "nocutnews.co.kr",
@@ -66,12 +72,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-07T15:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933982?sid=103"
-    },
-    {
-     "title": "기상청 \"경북 울진 북북동쪽 인근 바다에서 규모 2.8 지진\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-07T15:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443469?sid=102"
     }
    ]
   },
@@ -113,30 +113,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-07T14:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-07T15:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
+    },
+    {
+     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
+    },
+    {
      "title": "중앙지법 판사들도 “탄핵반대”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-07T15:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003570820?sid=102"
-    },
-    {
-     "title": "[사설] 판사들 잇따른 반대에도 대법원장 탄핵 강행하려는 여당",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570814?sid=110"
-    },
-    {
-     "title": "조희대 탄핵 발의 땐 사법파동급 파장…반발 기류 고조",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-07T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889775?sid=102"
     }
    ]
   }
