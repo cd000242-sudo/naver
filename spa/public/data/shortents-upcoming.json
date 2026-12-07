@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T20:28:53.914Z",
+ "builtAt": "2026-12-07T20:38:58.066Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -43,12 +43,13 @@
    ]
   },
   {
-   "keyword": "테슬라·스페이스X 합병 무산",
+   "keyword": "테슬라 스페이스X 합병 무산",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-07T19:11:00.000Z",
    "exclusive": false,
@@ -75,34 +76,35 @@
    ]
   },
   {
-   "keyword": "이동경 2년 연속 MVP",
+   "keyword": "가능한 사랑, 전도연 골든글로브 후보",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T19:35:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T19:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "울산 이동경, 비우승팀 선수 첫 두 시즌 연속 K리그1 MVP",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T20:05:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/081/0003706818"
+     "title": "전도연, 韓 배우 최초 골든글로브 후보 여우주연상 후보…\"특별한 순간...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-07T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275342?sid=104"
     },
     {
-     "title": "\"뽀뽀는 조금 더 커서 해도 된단다\"...2026 MVP 이동경의 작심 발언 \"아빠...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-07T19:59:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005650666"
+     "title": "전도연, 한국배우 최초 골든글로브 여우주연상 후보…'가능한 사랑' 4관...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T20:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000934004"
     },
     {
-     "title": "우승 없이도… 이동경, 2년 연속 ‘MVP 트로피’ 입맞춤",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T19:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/020/0003768117"
+     "title": "골든글로브 후보 전도연 \"특별한 순간...'최초' 수식어 부담\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T19:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443502?sid=104"
     }
    ]
   },
@@ -143,8 +145,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1859,
-  "matched": 966,
-  "avgLeadMin": 674,
+  "matched": 965,
+  "avgLeadMin": 675,
   "recent": [
    {
     "keyword": "달러 환율",
