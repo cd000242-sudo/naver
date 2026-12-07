@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T23:39:58.255Z",
+ "builtAt": "2026-12-07T23:50:01.900Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "테슬라·스페이스X 합병 무산",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 64,
-   "recent20": 13,
-   "press": 51,
-   "firstArticleAt": "2026-12-07T22:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 美 반도체 급락·테슬라 합병 무산에 약세 출발?",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-07T23:38:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317153"
-    },
-    {
-     "title": "테슬라·스페이스X 3.6조달러 합병 무산…기업가치 평가 이견",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-07T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363126?sid=101"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 무산…머스크 'AI 제국' 구상 차질",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-07T23:36:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261208500030"
-    }
-   ]
-  },
   {
    "keyword": "10월 경상수지 흑자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 9,
-   "press": 36,
+   "articles90": 49,
+   "recent20": 12,
+   "press": 45,
    "firstArticleAt": "2026-12-07T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "10월 경상수지 503억달러 흑자…수출 2배 늘며 상품수지 견인",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-07T23:38:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69088"
+     "title": "반도체·SSD 수출 2배 급증…10월 경상수지 503억6000만달러 흑자 '역대 ...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-07T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003494258?sid=101"
     },
     {
-     "title": "반도체 수출 257% 폭증에 10월 경상수지 503.6억달러 흑자",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-07T23:36:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88996"
+     "title": "반도체가 밀어 올린 경상수지…10월 503억달러 흑자",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559284?sid=101"
     },
     {
-     "title": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-07T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363122?sid=101"
+     "title": "반도체 호황에 10월 경상수지 흑자 503억달러···역대 2위",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-07T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487612?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "테슬라·스페이스X 합병 무산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 52,
+   "recent20": 8,
+   "press": 44,
+   "firstArticleAt": "2026-12-07T22:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "테슬라·스페이스X 합병 무산과 엔비디아 논란까지 이시각 주요뉴스",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448449"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬…머스크 ‘기업 제국’ 통합 제동",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-07T23:46:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612080015"
+    },
+    {
+     "title": "전기차·우주 M&A '전면 백지화'…테슬라 주가 10.4%↓",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-07T23:44:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230921"
     }
    ]
   },
@@ -80,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 14,
-   "press": 22,
-   "firstArticleAt": "2026-12-07T22:10:00.000Z",
+   "articles90": 34,
+   "recent20": 21,
+   "press": 31,
+   "firstArticleAt": "2026-12-07T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG엔솔 글로벌 셧다운의 청구서…英 재규어는 해킹 비용만 4천억대",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-07T23:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448441"
+     "title": "LG엔솔, 글로벌 공장 15곳 중 13곳 생산 재개…정부 핵심기술 유출 현장...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88997"
     },
     {
-     "title": "'해킹공격' LG엔솔, 생산시설 15곳 중 13곳 생산 재개",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-07T23:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448442"
+     "title": "LG엔솔, 글로벌 생산 복구 속도…15곳 중 13곳 가동 재개",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448622?sid=105"
     },
     {
-     "title": "LG엔솔, 사이버 공격 이틀 만에 생산시설 13곳 가동 재개...정상화 속도",
-     "press": "joongangenews.com",
+     "title": "LG엔솔 생산 정상화 속도…글로벌 생산시설 13곳 복구",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-07T23:46:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433129"
+    }
+   ]
+  },
+  {
+   "keyword": "양세찬 주식 -90%",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T23:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양세찬 ‘-90%’ 홍진경 ‘-97%’…개미는 웁니다 (옥문아)",
+     "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-07T23:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569531"
+     "link": "https://m.entertain.naver.com/article/144/0001153797"
+    },
+    {
+     "title": "양세찬, 주식 손실률 -90% “더 이상 탈 물도 없다” (‘옥문아’)",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T23:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005774696"
+    },
+    {
+     "title": "홍진경 어쩌나…돈방석 앉은 줄 알았더니 '주식 원금 97%' 날려→스님에...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-07T23:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787981"
     }
    ]
   },
@@ -113,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-07T23:02:00.000Z",
    "exclusive": false,
@@ -144,62 +175,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T23:26:00.000Z",
+   "articles90": 5,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T23:40:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "농협경제지주, 현장 AI 확산 속도…우수과제 11건 공개",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-07T23:34:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330350"
+     "title": "[경제일보] 연임 성공한 박창훈 신한카드 사장… 본업 수익성 개선 증명...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261208082813294"
     },
     {
-     "title": "원주시, 국비 9935억 확보·GTX-D 연결…경제·교통·문화 성장 기반 마...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-07T23:32:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261208025339952"
+     "title": "“기피시설에서 지역경제 성장동력으로”…양구 교정시설 유치 제안",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-07T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001236212?sid=102"
     },
     {
-     "title": "[오늘의 브릿지경제 1면] 안방 못줘 vs 올라타자⋯ AI 비서發 K-플랫폼 ...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-07T23:32:00.000Z",
-     "link": "https://www.viva100.com/article/20261207501009"
+     "title": "삼일PwC “내년 경제, 양호한 성장 이면의 ‘비대칭과 괴리’ 살펴야”",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-07T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395661?sid=101"
     }
    ]
   },
   {
-   "keyword": "박예승 파이널 확정",
+   "keyword": "이호재 배우 오늘 영면",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T22:32:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘우리들의 발라드2’ 결승 앞두고 최고 6.5%…TOP6 확정 [시청률 VS.]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-07T23:10:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796683912532215010"
-    },
-    {
-     "title": "'우리들의 발라드2' 박예승·허채민 공동 1위…시청률 4.7%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T22:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296136"
-    },
-    {
-     "title": "'우발라2', 박예승→허채민 톱6 확정…분당 최고 시청률 6.5%",
+     "title": "故 이호재, 오늘(8일) 발인…마지막까지 무대 오른 '거목'",
      "press": "stoo.com",
-     "publishedAt": "2026-12-07T22:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110259034506"
+     "publishedAt": "2026-12-07T23:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110259547723"
+    },
+    {
+     "title": "'김태리 할아버지' 故 이호재, 오늘(8일) 발인…별세 하루 전까지 불태...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-07T23:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787980"
+    },
+    {
+     "title": "60년 연기 외길…원로 배우 이호재, 오늘 영면",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T22:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005774681"
     }
    ]
   },
@@ -208,13 +239,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-07T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'신의 구슬' 안보현, 관음보주 호송 사투",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T23:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296207"
+    },
     {
      "title": "신의구슬, 영화급 전투",
      "press": "bntnews.co.kr",
@@ -226,12 +263,38 @@
      "press": "kstar.kbs.co.kr",
      "publishedAt": "2026-12-07T23:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/438/0000082600"
+    }
+   ]
+  },
+  {
+   "keyword": "일기예보",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T23:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“형이 거기서 왜 나와?”…크리스 헴스워스, ‘9시 뉴스’ 일기예보 깜...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-07T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001286170"
     },
     {
-     "title": "'신의 구슬', 2회 만에 4.5% 돌파, '문무' 턱밑 추격",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-07T22:50:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96518"
+     "title": "크리스 헴스워스, KBS 일기예보 기상캐스터 변신",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T23:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296162"
+    },
+    {
+     "title": "'토르' 크리스 헴스워스, 일기예보 깜짝 등장…'어벤져스5' 홍보 화제",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-07T23:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004131320"
     }
    ]
   }
@@ -239,8 +302,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1851,
-  "matched": 970,
-  "avgLeadMin": 659,
+  "matched": 968,
+  "avgLeadMin": 648,
   "recent": [
    {
     "keyword": "테슬라 스페이스X 합병 무산",
