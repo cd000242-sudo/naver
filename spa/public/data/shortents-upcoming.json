@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T20:59:05.071Z",
+ "builtAt": "2026-12-07T21:09:08.979Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 15,
  "candidates": [
   {
    "keyword": "미국 셧다운 예산 협상",
@@ -18,10 +18,16 @@
    "articles90": 13,
    "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-07T19:34:00.000Z",
+   "firstArticleAt": "2026-12-07T19:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “셧다운 시 해외 주둔 미군 철수”...글로벌 안보 지렛대 삼아...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T20:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706830?sid=104"
+    },
     {
      "title": "美 셧다운 D-4…이란전 돈줄 놓고 막판 줄다리기",
      "press": "biz.heraldcorp.com",
@@ -33,178 +39,107 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-07T20:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004217837?sid=104"
-    },
-    {
-     "title": "트럼프 \"민주, 셧다운 강행 땐 해외 미군 철수\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-07T20:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615666?sid=104"
     }
    ]
   },
   {
-   "keyword": "테슬라 스페이스X 합병 무산",
+   "keyword": "이호재 배우",
    "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T19:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "테슬라·스페이스X, 초대형 M&A 협상 결렬···머스크 기업 제국 무산",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-07T20:40:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42100"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 논의 결렬…“기업가치 평가 등 이견”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-07T20:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612080001"
-    },
-    {
-     "title": "“기업가치 평가 등 합의 실패”…테슬라·스페이스X 합병 불발",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706767?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "가능한 사랑, 전도연 골든글로브 후보",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T19:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 韓 배우 최초 골든글로브 여우주연상 후보 올라",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T20:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853148?sid=104"
-    },
-    {
-     "title": "이창동 '가능한 사랑', 골든글로브 4개 부문 후보…韓 작품 최다",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-07T20:40:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467138"
-    },
-    {
-     "title": "전도연, 韓 배우 최초 골든글로브 후보 여우주연상 후보…\"특별한 순간...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-07T20:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275342?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울비 강원 눈",
-   "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-07T20:03:00.000Z",
+   "firstArticleAt": "2026-12-07T20:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘 날씨] 전국 곳곳 겨울비 이어져-수도권 오후 비 그쳐⋯강원산지 ...",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-07T20:48:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448312"
+     "title": "'연극계 거목' 故이호재, 8일 발인…마지막까지 무대 지키고 영면",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009331724?sid=103"
     },
     {
-     "title": "전국 겨울비 계속…강원 산지 30㎝ 이상 폭설",
+     "title": "전무송·김태리까지 찾았다..‘미스터 션샤인’ 故이호재 별세, 오늘(8일...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-07T20:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815402"
+    },
+    {
+     "title": "'연극계 거목' 故 이호재 오늘 발인…문체부 장관 조문",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T20:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933994?sid=103"
-    },
-    {
-     "title": "포근하지만 궂은 화요일…전국 곳곳 비 이어져[오늘날씨]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421694?sid=102"
+     "publishedAt": "2026-12-07T20:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000934006"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1857,
-  "matched": 964,
-  "avgLeadMin": 676,
+  "flagged": 1858,
+  "matched": 980,
+  "avgLeadMin": 679,
   "recent": [
    {
-    "keyword": "달러 환율",
-    "hitKeyword": "원달러 환율 최저",
-    "hitAt": "2026-12-07T22:00:00+09:00",
-    "leadMin": 4919
+    "keyword": "감사",
+    "hitKeyword": "회계 감사 공무원 사망",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 9950
    },
    {
-    "keyword": "이호재 별세 애도 물결",
-    "hitKeyword": "이호재 별세 조문 행렬",
-    "hitAt": "2026-12-07T20:30:00+09:00",
-    "leadMin": 626
+    "keyword": "테슬라·스페이스X 합병 결렬",
+    "hitKeyword": "테슬라 스페이스X 합병 결렬",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 353
    },
    {
-    "keyword": "업체 대표 구속영장 기각",
-    "hitKeyword": "김세의 구속영장 요청",
-    "hitAt": "2026-12-07T20:00:00+09:00",
-    "leadMin": 4024
+    "keyword": "전도연, 골든글로브 첫 후보",
+    "hitKeyword": "전도연 골든글로브 후보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 353
    },
    {
-    "keyword": "최병찬 37라운드 MVP",
-    "hitKeyword": "이동경 MVP 수상",
-    "hitAt": "2026-12-07T19:00:00+09:00",
-    "leadMin": 8977
+    "keyword": "전도연 골든글로브 여우주연상 후보",
+    "hitKeyword": "전도연 골든글로브 후보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 343
    },
    {
-    "keyword": "하현승 고교 MVP 수상",
-    "hitKeyword": "이동경 MVP 수상",
-    "hitAt": "2026-12-07T19:00:00+09:00",
-    "leadMin": 395
+    "keyword": "테슬라·스페이스X 합병 무산",
+    "hitKeyword": "테슬라 스페이스X 합병 결렬",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 343
    },
    {
-    "keyword": "하현승, 일구상 MVP 수상",
-    "hitKeyword": "이동경 MVP 수상",
-    "hitAt": "2026-12-07T19:00:00+09:00",
-    "leadMin": 375
+    "keyword": "가능한 사랑 골든글로브 4개 후보",
+    "hitKeyword": "전도연 골든글로브 후보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 323
    },
    {
-    "keyword": "골프",
-    "hitKeyword": "제주 골프공 우박 피해",
-    "hitAt": "2026-12-07T18:30:00+09:00",
-    "leadMin": 1610
+    "keyword": "전국 겨울비 강원 눈",
+    "hitKeyword": "전국 겨울비 예보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 323
    },
    {
-    "keyword": "일론 머스크",
-    "hitKeyword": "머스크 비트코인 낙관",
-    "hitAt": "2026-12-07T18:00:00+09:00",
-    "leadMin": 9149
+    "keyword": "테슬라 스페이스X 합병 결렬",
+    "hitKeyword": "테슬라 스페이스X 합병 결렬",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 262
    },
    {
-    "keyword": "박진영, 5년간 50억 기부",
-    "hitKeyword": "박진영 환아 치료비 기부",
-    "hitAt": "2026-12-07T17:00:00+09:00",
-    "leadMin": 476
+    "keyword": "사랑 골든글로브 4개 부문 후보",
+    "hitKeyword": "전도연 골든글로브 후보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 262
    },
    {
-    "keyword": "박진영 올해도 10억 기부",
-    "hitKeyword": "박진영 환아 치료비 기부",
-    "hitAt": "2026-12-07T17:00:00+09:00",
-    "leadMin": 446
+    "keyword": "영덕 저수지 제방 유실 주민 대피",
+    "hitKeyword": "영덕 저수지 주민 대피",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 262
    }
   ]
  }
