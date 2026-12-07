@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T21:09:08.979Z",
+ "builtAt": "2026-12-07T21:19:12.268Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,78 +8,78 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 15,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "미국 셧다운 예산 협상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T19:48:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-07T19:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “셧다운 시 해외 주둔 미군 철수”...글로벌 안보 지렛대 삼아...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T20:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706830?sid=104"
+     "title": "미 예산안 협상 난항에 셧다운 우려...트럼프, 아시아 미군 철수 가능성...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T21:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443521?sid=104"
     },
     {
-     "title": "美 셧다운 D-4…이란전 돈줄 놓고 막판 줄다리기",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-07T20:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733738?sid=104"
+     "title": "트럼프 \"정부 '셧다운' 강행하면 해외 미군 철수\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T21:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540585?sid=104"
     },
     {
-     "title": "트럼프 \"민주당, 셧다운 강행하면 아시아·유럽 해외 미군 이동\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T20:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217837?sid=104"
+     "title": "트럼프, 셧다운 땐 해외 주둔 미군 이동·대외 원조 중단 경고",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T21:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261208060622074"
     }
    ]
   },
   {
-   "keyword": "이호재 배우",
+   "keyword": "예금",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T20:26:00.000Z",
+   "articles90": 7,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-07T20:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'연극계 거목' 故이호재, 8일 발인…마지막까지 무대 지키고 영면",
-     "press": "news1.kr",
+     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입…결제 다음 날 대금 지급",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-07T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690401?sid=102"
+    },
+    {
+     "title": "서울시, 지자체 최초 예금토큰 도입 추진…가맹점 정산 단축",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009331724?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/001/0016485333?sid=102"
     },
     {
-     "title": "전무송·김태리까지 찾았다..‘미스터 션샤인’ 故이호재 별세, 오늘(8일...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-07T20:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815402"
-    },
-    {
-     "title": "'연극계 거목' 故 이호재 오늘 발인…문체부 장관 조문",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T20:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000934006"
+     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T21:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207001149"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
-  "matched": 980,
-  "avgLeadMin": 679,
+  "flagged": 1856,
+  "matched": 978,
+  "avgLeadMin": 677,
   "recent": [
    {
     "keyword": "감사",
