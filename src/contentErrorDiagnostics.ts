@@ -1,3 +1,5 @@
+import { isTruncatedFinishReason } from './content/outputTruncation.js';
+
 export function normalizeErrorMessage(error: unknown): string {
   if (error instanceof Error) return error.message || '';
   return String(error || '');
@@ -274,6 +276,25 @@ function getOpenAiFailureGuidance(kind: OpenAiFailureKind): { reason: string; so
   }
 }
 
+/**
+ * [2026-12-08] An empty body that stopped on the output limit ("finish_reason=length"): a reasoning model spent
+ * the whole limit on reasoning. Told apart from a generic empty response by the finish reason in the message.
+ */
+function isCappedEmptyResponse(failure: OpenAiFailureClassification): boolean {
+  if (failure.kind !== 'EMPTY_RESPONSE') return false;
+  return isTruncatedFinishReason('openai', /finish_reason=([a-z_]+)/i.exec(failure.providerMessage)?.[1]);
+}
+
+function getCappedEmptyGuidance(automaticRetryCount: number): { reason: string; solution: string } {
+  const retried = automaticRetryCount > 0
+    ? ` 출력 한도를 올려 같은 모델로 ${automaticRetryCount}회 다시 불렀지만 같은 결과였습니다.`
+    : '';
+  return {
+    reason: `모델이 생각(추론)에 출력 분량을 모두 써서 본문이 한 글자도 나오지 않았습니다.${retried} API 키 문제가 아닙니다.`,
+    solution: '같은 글을 다시 시도하거나, 설정에서 다른 모델을 골라 다시 실행하세요. 앱은 다른 모델로 자동 전환하지 않습니다.',
+  };
+}
+
 export function buildOpenAiGenerationFailureMessage(
   error: unknown,
   modelName: string,
@@ -282,7 +303,8 @@ export function buildOpenAiGenerationFailureMessage(
   const failure = classifyOpenAiFailure(error);
   const requestCount = Math.max(1, Math.floor(policy.requestCount ?? 1));
   const automaticRetryCount = Math.max(0, Math.floor(policy.automaticRetryCount ?? 0));
-  const guidance = getOpenAiFailureGuidance(failure.kind);
+  const cappedEmpty = isCappedEmptyResponse(failure);
+  const guidance = cappedEmpty ? getCappedEmptyGuidance(automaticRetryCount) : getOpenAiFailureGuidance(failure.kind);
   const responseParts = [
     failure.status ? `HTTP ${failure.status}` : 'HTTP 응답 없음',
     failure.code ? `code=${failure.code}` : '',
@@ -300,7 +322,9 @@ export function buildOpenAiGenerationFailureMessage(
       'RATE_LIMIT',
       'INVALID_REQUEST',
     ].includes(failure.kind);
-  const billingNote = definitelyPreResponse
+  const billingNote = cappedEmpty
+    ? '추론에 쓴 토큰도 출력 토큰으로 계산되므로 사용량이 잡혔을 수 있습니다. 최종 사용량은 OpenAI 대시보드가 기준입니다.'
+    : definitelyPreResponse
     ? 'OpenAI의 HTTP 응답을 받기 전 실패라 일반적으로 토큰 사용량이 기록되지 않지만, 최종 사용량은 OpenAI 대시보드가 기준입니다.'
     : providerRejectedBeforeGeneration
       ? 'OpenAI가 생성 전에 오류로 거절한 요청은 일반적으로 생성 토큰이 기록되지 않지만, 최종 사용량은 OpenAI 대시보드가 기준입니다.'

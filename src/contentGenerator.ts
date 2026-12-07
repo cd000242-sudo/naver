@@ -462,6 +462,7 @@ import {
   withActiveRun,
 } from './quality/generationRunStore.js';
 import { OutputTruncatedError, isTruncatedFinishReason, raisedOutputBudget } from './content/outputTruncation.js';
+import { OpenAiEmptyTruncationError, finalizeOpenAiTruncation, isOpenAiEmptyTruncation, isQuotaExceededMessage } from './content/openaiEmptyTruncation.js';
 import { contentTextOf, recordPostProcessStep } from './content/postProcessTrace.js';
 import { buildAttributionEvidence } from './content/attributionEvidence.js';
 import { prepareSourceMaterial, formatResearchStatsLine } from './content/sourcePipeline.js';
@@ -4681,7 +4682,7 @@ async function callPerplexity(
 }
 
 // ✅ [2026-01-25] callOpenAI 함수 - 기존 OpenAI API 호출 로직
-async function callOpenAI(
+export async function callOpenAI(
   prompt: string,
   temperature: number = 0.9,
   minChars: number = 2000,
@@ -4779,8 +4780,11 @@ async function callOpenAI(
   let lastError: Error | null = null;
   // [v2.11.136] gpt-5.x는 reasoning 토큰을 이 예산에서 함께 소비하므로 헤드룸을
   // 더한 예산이 필요하다. modelsToTry 중 하나라도 reasoning 계열이면 헤드룸 적용.
-  const usesReasoningModel = modelsToTry.some((m) => String(m).startsWith('gpt-5'));
-  let maxCompletionTokens = getOpenAiMaxCompletionTokens(minChars, { reasoningModel: usesReasoningModel });
+  // [2026-12-08] Shared family check: the old gpt-5 name-prefix test missed every gpt-6.x model (4080 limit, empty body).
+  const usesReasoningModel = modelsToTry.some((m) => isOpenAiReasoningModel(m));
+  // Call spacing is planned from the plain output budget; the reasoning headroom only widens the request limit.
+  const maxCompletionTokens = getOpenAiMaxCompletionTokens(minChars);
+  let maxCompletionTokensRequested = getOpenAiMaxCompletionTokens(minChars, { reasoningModel: usesReasoningModel });
   // [2026-09-22 audit P0] finish_reason=length on a non-empty body: one retry with a raised budget.
   const OPENAI_MAX_COMPLETION_CEILING = 32000;
   let truncationRetryUsed = false;
@@ -4816,7 +4820,7 @@ async function callOpenAI(
             ...(oaiSystem ? [{ role: 'system' as const, content: oaiSystem }] : []),
             { role: 'user' as const, content: oaiUser },
           ],
-          max_completion_tokens: maxCompletionTokens,
+          max_completion_tokens: maxCompletionTokensRequested,
           };
         if (!isSearchModel) {
           const activeProfile = resolveTextModelProfile(modelName);
@@ -4836,7 +4840,7 @@ async function callOpenAI(
               model: modelName,
               system: oaiSystem,
               user: oaiUser,
-              maxOutputTokens: maxCompletionTokens,
+              maxOutputTokens: maxCompletionTokensRequested,
             }),
             timeoutMs,
             signal,
@@ -4918,6 +4922,8 @@ async function callOpenAI(
           emptyResponseError.code = 'empty_response';
           emptyResponseError.type = 'empty_model_output';
           emptyResponseError.response = { status: 200 };
+          // [2026-12-08] Reasoning ate the output limit: take the same-model raised-limit retry below, not a generic failure.
+          if (isOpenAiEmptyTruncation(text, finishReason, isSearchModel ? String(response?.incomplete_details?.reason || '') : undefined)) throw new OpenAiEmptyTruncationError(modelName, finishReason, oaiUsage.outputTokens, emptyResponseError);
           throw emptyResponseError;
         }
 
@@ -4942,14 +4948,14 @@ async function callOpenAI(
         if (error instanceof OutputTruncatedError) {
           if (!truncationRetryUsed && !options.submissionMode?.toString().includes('strict')) {
             truncationRetryUsed = true;
-            const raised = raisedOutputBudget(maxCompletionTokens, OPENAI_MAX_COMPLETION_CEILING);
-            console.warn(`[OpenAI] ✂️ OUTPUT_TRUNCATED (${error.finishReason}, ${error.partialText.length}자) → max_completion_tokens ${maxCompletionTokens} → ${raised} 로 1회 재호출`);
-            maxCompletionTokens = raised;
+            const raised = raisedOutputBudget(maxCompletionTokensRequested, OPENAI_MAX_COMPLETION_CEILING);
+            console.warn(`[OpenAI] ✂️ OUTPUT_TRUNCATED (${error.finishReason}, ${error.partialText.length}자) → max_completion_tokens ${maxCompletionTokensRequested} → ${raised} 로 1회 재호출`);
+            maxCompletionTokensRequested = raised;
             retry -= 1; // the budget fix gets its own slot even in single-submission mode
             continue;
           }
           console.error(`[OpenAI] ❌ OUTPUT_TRUNCATED — 잘린 응답을 성공으로 처리하지 않습니다 (${error.message})`);
-          throw error;
+          throw finalizeOpenAiTruncation(error, modelName, truncationRetryUsed);
         }
         const errorMessage = (error as Error).message?.toLowerCase() || '';
         const failure = classifyOpenAiFailure(error);
@@ -7212,7 +7218,7 @@ async function generateStructuredContentInternal(
         // ✅ [2026-04-11 FIX] 할당량 초과(429) — 타 엔진 자동 폴백 제거
         // callGemini 내부에서 이미 모델별 429 재시도 + 순환을 처리하므로,
         // 여기까지 올라온 429는 모든 모델이 소진된 상태. 즉시 throw.
-        if (errorMsg.includes('429') || errorMsg.includes('quota') || errorMsg.includes('limit: 0') || errorMsg.includes('사용량 초과')) {
+        if (isQuotaExceededMessage(apiError, errorMsg)) {
           console.warn(`[ContentGenerator] ${provider} 할당량 초과 — 모든 내부 모델 소진. 즉시 실패 처리.`);
         }
 
@@ -7746,7 +7752,7 @@ async function generateStructuredContentInternal(
               const patch = await generateTitleOnlyPatch(
                 source,
                 'homefeed',
-                source.categoryHint,
+                resolvePromptCategoryHint(source, 'homefeed'),
                 provider,
                 options.agentProductPolicyContext,
               );

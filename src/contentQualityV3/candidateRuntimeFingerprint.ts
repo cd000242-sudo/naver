@@ -280,6 +280,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/neoHookTitles.ts',
   'src/content/numericGroundingCheck.ts',
   'src/content/officialExposureRubric.ts',
+  'src/content/openaiEmptyTruncation.ts',
   'src/content/outputTruncation.ts',
   'src/content/paraphraseSourceAnalysis.ts',
   'src/content/paraphraseUpgradeBlock.ts',
