@@ -4937,6 +4937,7 @@ import { attachBlogPerformance, attachBlogProfile, findProfileAccount, snapshotB
 import { blogPerformanceStoreAt, blogProfileStoreAt } from './account/blogProfileRuntime.js';
 import { resolveRunContentSource } from './account/runContentSource.js';
 import { generateWithHomefeedReview, titleReviewGrounding } from './content/homefeedTitleReview.js';
+import { guardTitleSwap } from './content/homefeedTitleSwapGuard.js';
 import { agentHarmonyApplies, resolveAgentHarmonyFlag } from './content/agentHarmony/harmonyRuntime.js';
 import { harmonyModeLabel } from './content/agentHarmony/harmonyModes.js';
 import { dailySourceFingerprints } from './main/services/dailyPublishingExecutor.js';
@@ -5985,7 +5986,8 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
               const auditJobId = dailyContext?.jobId || `multi|${accountId}|${new Date().toISOString()}`;
               generated = await generateReviewedDailyHomefeedArticle({ source, editorial, signal: reviewSignal }, {
                 generate,
-                review: article => reviewDailyPublishingTitle(titleInput(article), { callText: caller.complete, timeoutMs: caller.timeoutMs, tournament: true }),
+                // [2026-12-08] Same guard as the manual path: a reviewed title replaces the first one only when it is not weaker.
+                review: async article => guardTitleSwap(await reviewDailyPublishingTitle(titleInput(article), { callText: caller.complete, timeoutMs: caller.timeoutMs, tournament: true }), article.selectedTitle, { body: article.bodyPlain, log: message => sendLog(`   ${message}`) }),
                 validate: article => validateDailyPublishingTitle(titleInput(article), { callText: caller.complete, timeoutMs: caller.timeoutMs }),
                 audit: audit => writeDailyEditorialAudit(path.join(app.getPath('userData'), 'daily-editorial-reviews'), auditJobId, {
                   ...audit, sourceUrl: dailyContext?.source.value || String(contentSource.value || ''), editorial, accountId,
@@ -7040,10 +7042,11 @@ ipcMain.handle(
         console.log(`[Main] ✨ 후킹 1문장 전달: "${hookHint.trim().substring(0, 40)}"`);
       }
 
-      const manualTitleOverride = String((payload.assembly as any).manualTitleOverride || '').trim();
+      // Same normalization as finalizeStructuredContent: the daily pipeline compares the locked title to the final one verbatim.
+      const manualTitleOverride = normalizeManualTitleOverride((payload.assembly as any).manualTitleOverride);
       if (manualTitleOverride) {
-        source.manualTitleOverride = manualTitleOverride.slice(0, 120);
-        console.log(`[Main] 📌 사용자 지정 제목 고정: "${source.manualTitleOverride.substring(0, 40)}"`);
+        source.manualTitleOverride = manualTitleOverride;
+        console.log(`[Main] 📌 사용자 지정 제목 고정: "${manualTitleOverride.substring(0, 40)}"`);
       }
 
       // ✅ [2026-02-24] 키워드를 제목으로 그대로 사용 옵션 전달

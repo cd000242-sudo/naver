@@ -17,7 +17,7 @@ declare let automationRunning: boolean;
 declare function appendLog(message: string, targetId?: string): void;
 declare function getUnifiedUrls(): string[];
 declare function saveFullAutoContentRetryCache(formData: unknown, structuredContent: unknown): void;
-declare function readManualTitleOverrideForPublish(contentMode?: string): string | undefined;
+declare function readManualTitleOverrideForPublish(contentMode?: string, fromUrlTab?: boolean): string | undefined;
 declare function resolveAffiliateLink(...links: Array<string | undefined>): string | undefined;
 declare function isShoppingConnectModeActive(): boolean;
 
@@ -259,7 +259,7 @@ function fullAutoStopResumeSeedDom(inputs: FullAutoStopResumeInputs, article: un
     generator: UnifiedDOMCache.getGenerator(),
     toneStyle: UnifiedDOMCache.getToneStyle(),
     contentMode,
-    manualTitleOverride: typeof readManualTitleOverrideForPublish === 'function' ? readManualTitleOverrideForPublish(contentMode) : undefined,
+    manualTitleOverride: typeof readManualTitleOverrideForPublish === 'function' ? readManualTitleOverrideForPublish(contentMode, urls.length > 0) : undefined,
     categoryName: UnifiedDOMCache.getRealCategoryName?.(),
     keywordAsTitle: (document.getElementById('fullauto-keyword-as-title') as HTMLInputElement | null)?.checked || false,
     keywordTitlePrefix: (document.getElementById('fullauto-keyword-title-prefix') as HTMLInputElement | null)?.checked || false,
