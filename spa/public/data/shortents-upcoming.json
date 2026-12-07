@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T00:14:07.730Z",
+ "builtAt": "2026-12-07T00:24:10.800Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "수출의 탑 수상 기업들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 67,
+   "recent20": 28,
+   "press": 44,
+   "firstArticleAt": "2026-12-06T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070915208930169"
+    },
+    {
+     "title": "삼천당제약, 6번째 수출의 탑…바이오시밀러·점안제 쌍끌이",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=87758"
+    },
+    {
+     "title": "KT&G, '9억불 수출의 탑' 수상…수출액 9억5315만달러",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102722"
+    }
+   ]
+  },
   {
    "keyword": "NHN클라우드 해킹",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
+   "articles90": 27,
    "recent20": 12,
-   "press": 23,
-   "firstArticleAt": "2026-12-06T22:53:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-06T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출 미확인”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690040?sid=105"
+     "title": "광주 국가AI 데이터센터 해킹 사고",
+     "press": "gjdream.com",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=674929"
     },
     {
-     "title": "국가 AI데이터센터도 무방비...NHN클라우드 광주 데이터센터 해킹, 정보...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-07T00:10:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207299"
+     "title": "NHN클라우드, 광주 데이터센터 해킹 발생···개인정보 유출 여부 조사...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161647"
     },
     {
-     "title": "NHN클라우드 광주 데이터센터 뚫렸다…추가 피해 여부 조사",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-07T00:09:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090576"
+     "title": "NHN클라우드 광주센터 해킹 피해…엔비디아 GPU 보안 취약점 뚫렸다",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-07T00:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850560"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T22:50:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T23:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 오늘 부장·단독판사 회의…'조희대 탄핵 반대' 논의",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163205?sid=102"
+     "title": "서울중앙지법 단독판사회의.부장판사회의 잇따라 개최...대법원장 탄핵...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-07T00:22:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123082"
     },
     {
-     "title": "서울중앙지법 오늘 판사회의... '대법원장 탄핵' 네 번째 집단 입장 나오...",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-12-07T00:02:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61627"
+     "title": "서울중앙지법 오늘 연쇄 판사회의…'조희대 탄핵' 규탄 입장 낼까",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408576?sid=102"
     },
     {
-     "title": "법원장 46명에 “법복 벗어라”… 與, 대법원장 탄핵 넘어 사법부 전방...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-07T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087617?sid=100"
+     "title": "서울중앙지법 판사들, 오늘 연쇄 회의… 조희대 '탄핵 반대' 입장 낼 듯",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194710?sid=100"
     }
    ]
   },
@@ -80,30 +112,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 14,
+   "recent20": 5,
+   "press": 13,
    "firstArticleAt": "2026-12-06T23:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘신의 구슬’ 시청률 최고 5.7% 껑충…안보현 방패 꿰뚫은 화살 [TV핫스...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-07T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000762972"
+     "title": "'신의 구슬' 안보현, 최광록 화살에 방패 뚫렸다…난전 속 충격 엔딩",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-07T00:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330368"
     },
     {
-     "title": "'신의 구슬' 안보현, 최광록 화살에 위기… 호송대 전멸 오보에 수현 충...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T00:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455191"
+     "title": "수현, 안보현 호송대 전멸 오보에 충격…'신의 구슬' 2회만 4.5% 상승",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-07T00:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004131060"
     },
     {
-     "title": "안보현X이성민 ‘신의 구슬’ 2회만 4.5% 기세 올랐다 [차트IS]",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-06T23:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545529"
+     "title": "'신의구슬' 하윤경, 사투리부터 액션까지",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-07T00:18:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612070148"
     }
    ]
   },
@@ -112,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-06T22:52:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-06T22:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,13 +172,13 @@
    ]
   },
   {
-   "keyword": "이호재 별세 연극계 추모",
+   "keyword": "이호재 별세 애도 물결",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
    "firstArticleAt": "2026-12-06T23:35:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -164,43 +196,10 @@
      "link": "https://www.ajunews.com/view/20261207083415295"
     },
     {
-     "title": "故 이호재, 연극계 큰 별 지다…李 대통령도 조화로 애도",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-06T23:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133013"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑이 온다",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-06T22:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박은빈X김재원, 궁중 로맨스 온다..'궁에는 개꽃이 산다' 캐스팅 [공식]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-06T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493601"
-    },
-    {
-     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-06T22:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
-    },
-    {
-     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-06T22:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330352"
+     "title": "\"벌써 그 목소리 그립다\"…마지막까지 무대 지킨 이호재 추모 물결",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-06T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615069?sid=103"
     }
    ]
   }
