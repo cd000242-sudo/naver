@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T15:16:59.265Z",
+ "builtAt": "2026-12-07T15:27:02.948Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "전도연 골든글로브 여우주연상 후보",
+   "keyword": "전도연, 골든글로브 첫 후보",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 5,
-   "press": 38,
-   "firstArticleAt": "2026-12-07T13:47:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-07T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,7 +29,7 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=787902"
     },
     {
-     "title": "'가능한 사랑', 골든글로브 4개 부문 후보…한국 작품 최다",
+     "title": "'가능한 사랑', 골든글로브 4개 부문 후보...전도연 여우주연상 도전",
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-07T15:10:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567643"
@@ -43,66 +43,34 @@
    ]
   },
   {
-   "keyword": "테슬라·스페이스X 합병 무산",
+   "keyword": "테슬라·스페이스X 합병 결렬",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 18,
    "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-07T13:50:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-07T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-07T15:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016485285?sid=104"
+    },
+    {
+     "title": "머스크의 꿈 무산되나… 테슬라·스페이스X 합병 불발",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-07T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889796?sid=101"
+    },
     {
      "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 12% 급락",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-07T15:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005853139?sid=104"
-    },
-    {
-     "title": "스페이스X(SPCX), 테슬라 합병 계획 철회…독자 경영 체제 유지",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-07T15:10:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850730"
-    },
-    {
-     "title": "테슬라-스페이스X 합병 논의 중단…테슬라 “기업가치 평가 합의 안 돼...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559259?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이동경 K리그 MVP",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T13:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[축구] 이동경, 2년 연속 K리그1 MVP… 감독상 김기동",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T15:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455525"
-    },
-    {
-     "title": "V 트로피 없이 또 MVP 트로피",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
-    },
-    {
-     "title": "[사진] K리그 대상 시상식…이동경 MVP 2연패",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003570761"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-07T14:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“조종사 합격” “실패” “시험 불참”…그때그때 다른 한준호",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T15:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570809?sid=100"
+    },
     {
      "title": "[사설] 이력·발언 줄줄이 거짓 한준호, 장관 자격 의문",
      "press": "asiatoday.co.kr",
@@ -129,44 +103,38 @@
      "press": "fntoday.co.kr",
      "publishedAt": "2026-12-07T15:00:00.000Z",
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404424"
-    },
-    {
-     "title": "“서사 조작·리플리 증후군” 한준호 과거 이력 전방위 파묘",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-07T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889776?sid=100"
     }
    ]
   },
   {
-   "keyword": "세종로컬푸드 개인정보 유출",
+   "keyword": "이동경 2년 MVP",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-07T13:53:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-07T14:40:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574"
+     "title": "[축구] 이동경, 2년 연속 K리그1 MVP… 감독상 김기동",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T15:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455525"
     },
     {
-     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-07T14:24:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028573"
+     "title": "2년 연속 '10-10'에 '도움왕'까지...유럽 러브콜 뒤로 하고 '2.66% 확률' 뚫...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-07T15:08:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004473241"
     },
     {
-     "title": "세종로컬푸드 '싱싱장터' 서버 침해…개인정보 유출 정황",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T13:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933962?sid=102"
+     "title": "V 트로피 없이 또 MVP 트로피",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-07T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
     }
    ]
   }
