@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T16:57:37.204Z",
+ "builtAt": "2026-12-07T17:07:41.366Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "테슬라 스페이스X 합병 결렬",
+   "keyword": "전도연 골든글로브 후보",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T15:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-07T16:56:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
-    },
-    {
-     "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-07T16:20:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448402"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 협상 결렬에 나스닥 급락…S&P 500 0.7% 하락",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-07T16:10:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775087"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑 골든글로브 4개 부문 후보",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T15:28:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-07T15:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +43,78 @@
    ]
   },
   {
-   "keyword": "영덕 저수지 제방 유실 주민 대피",
+   "keyword": "미국 셧다운 예산 협상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T15:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 의회, 연말 셧다운 시한 코앞…'이란전쟁 자금' 뇌관에 협상 난항",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009331673?sid=104"
+    },
+    {
+     "title": "미국 셧다운 시한 임박…“이란전 예산 최대쟁점, 합의시간 부족”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308629?sid=104"
+    },
+    {
+     "title": "미국 셧다운 시한 임박‥\"이란전 예산 최대쟁점, 합의시간 부족\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540574?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "테슬라 스페이스X 합병 무산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T16:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-07T16:56:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
+    },
+    {
+     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014368970?sid=104"
+    },
+    {
+     "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T16:20:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448402"
+    }
+   ]
+  },
+  {
+   "keyword": "영덕 회동저수지 주민 대피",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T15:37:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-07T15:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,38 +135,6 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-07T15:48:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261208500006"
-    }
-   ]
-  },
-  {
-   "keyword": "부장판사들도 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T15:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T15:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
-    },
-    {
-     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
-    },
-    {
-     "title": "서울중앙지법 판사들도 \"부당한 탄핵 반대\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540569?sid=102"
     }
    ]
   },
@@ -169,11 +169,44 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775072"
     }
    ]
+  },
+  {
+   "keyword": "부장판사들도 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T15:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-07T15:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
+    },
+    {
+     "title": "서울중앙지법 판사들도 \"부당한 탄핵 반대\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540569?sid=102"
+    },
+    {
+     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1851,
+  "flagged": 1855,
   "matched": 967,
   "avgLeadMin": 674,
   "recent": [
