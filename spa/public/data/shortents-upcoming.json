@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T05:05:46.924Z",
+ "builtAt": "2026-12-07T15:06:55.937Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,359 +11,231 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "LG CNS 클라우드PC 접속 차단",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 53,
-   "recent20": 10,
-   "press": 51,
-   "firstArticleAt": "2026-12-07T03:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG CNS \"계열사 클라우드서 사이버 침해 의심 정황\"",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-07T05:04:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758031"
-    },
-    {
-     "title": "LG CNS, 계열사 클라우드PC 접속 차단… 침해 의심 정황에 비상 대응",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-07T05:04:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191893"
-    },
-    {
-     "title": "LG CNS, LG엔솔 해킹에 비상 대응···계열사 클라우드PC 접속 차단",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-07T05:02:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161708"
-    }
-   ]
-  },
-  {
-   "keyword": "서울중앙지법 탄핵 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 64,
-   "recent20": 15,
-   "press": 32,
-   "firstArticleAt": "2026-12-07T03:46:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 서울중앙지법 단독판사회의 개의…대법원장 탄핵 등 논의",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110151?sid=102"
-    },
-    {
-     "title": "전국 최대 규모 법원에서도 '조희대 탄핵' 입장 논의 시작",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217618?sid=102"
-    },
-    {
-     "title": "서울중앙지법 단독판사회의 개의…曺 대법원장 탄핵 대응 논의",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-07T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001209907?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "CU 생크림빵 식중독균",
+   "keyword": "테슬라·스페이스X 합병 결렬",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 10,
-   "press": 30,
-   "firstArticleAt": "2026-12-07T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "CU '연세우유 생크림빵'서 식중독균 검출…판매 중단",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-07T05:04:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092149"
-    },
-    {
-     "title": "CU ‘연세우유 우유생크림빵’서 식중독균 검출...“전량 회수 조치”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-07T05:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2657735"
-    },
-    {
-     "title": "1억개 팔린 CU 연세우유빵서 식중독균 나왔다...판매 중단",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-07T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451694?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 대응 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 45,
-   "recent20": 17,
-   "press": 25,
-   "firstArticleAt": "2026-12-07T03:46:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 최대 규모 법원에서도 '조희대 탄핵' 입장 논의 시작",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217618?sid=102"
-    },
-    {
-     "title": "서울중앙지법 단독판사회의 돌입…'탄핵 대응' 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933790?sid=102"
-    },
-    {
-     "title": "서울중앙지법 단독판사회의 시작 … '조희대 탄핵 반대' 공동 입장 논의",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-07T04:58:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750208.html"
-    }
-   ]
-  },
-  {
-   "keyword": "한미 대북 정보공유",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
+   "articles90": 21,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-07T03:39:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-07T13:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑 \"한·미, 대북정보 공유제한 상당부분 해소⋯인사교체 영향 아냐\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-07T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081745?sid=100"
-    },
-    {
-     "title": "靑 \"美 대북정보 공유 제한 상당 부분 해제…외교안보라인 교체와 무관...",
+     "title": "[뉴욕증시]테슬라·스페이스X 합병 협상 결렬…나스닥 1.2% ↓",
      "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852940?sid=100"
+     "publishedAt": "2026-12-07T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853138?sid=104"
     },
     {
-     "title": "'자주파' 퇴진하자 한미 관계 해소?…G20 계기 고위급 소통에 주목",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009330659?sid=100"
+     "title": "4600조원 '세기의 합병' 무산…테슬라·스페이스X 협상 결렬",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-07T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063674?sid=101"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-07T14:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448618?sid=103"
     }
    ]
   },
   {
-   "keyword": "김도영, 일구대상 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T03:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KIA 김도영, 2026 일구대상 수상…45홈런·타격 2관왕으로 화려한 부활",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-07T04:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787817"
-    },
-    {
-     "title": "KIA 김도영, 일구대상까지 품었다…구자욱·곽빈은 최고 타자·투수상",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-07T04:52:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436406"
-    },
-    {
-     "title": "[프로야구] 2026 일구대상 김도영 수상, 최고 투타상에 각각 곽빈·구자...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T04:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000728"
-    }
-   ]
-  },
-  {
-   "keyword": "크리스 헴스워스와 딸 출연",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T03:36:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“이번엔 웃음기 뺀 토르”…첫 공식 내한 크리스 헴스워스가 예고한 '...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-07T04:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003494026"
-    },
-    {
-     "title": "［종합］‘어벤져스: 둠스데이’ 크리스 에반스X크리스 헴스워스 “꿈 ...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-07T04:14:00.000Z",
-     "link": "http://www.breaknews.com/1257295"
-    },
-    {
-     "title": "'토르' 크리스 헴스워스, 친딸과 다시 한번 스크린 호흡",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T04:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000933770"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 아이젠코트 연정 시한",
+   "keyword": "전도연, 골든글로브 첫 후보",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T04:00:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-07T13:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 아이젠코트 '47석 소수 연정' 구성, 네타냐후 실각 초읽기 : 네...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-07T04:46:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262704"
+     "title": "[문화 단신] 전도연, 골든글로브 한국 첫 여우주연상 후보 外",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570757?sid=103"
     },
     {
-     "title": "아이젠코트 정부, 아랍계 19석 외곽 지원 속 신임 표결…61석 아닌 단순...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-07T04:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181029"
+     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-07T14:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002835812?sid=103"
     },
     {
-     "title": "네타냐후 19년 집권 실각 가시화…아이젠코트 \"정부 구성 완료\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-07T04:32:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027886"
+     "title": "이창동 감독 ‘가능한 사랑’, 골든글로브 4개 부문 후보",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-07T14:52:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261207234606394a"
     }
    ]
   },
   {
-   "keyword": "경찰청장 내란특수본 방문",
+   "keyword": "한준호 조종사 시험 발언 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T14:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 이력·발언 줄줄이 거짓 한준호, 장관 자격 의문",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-07T15:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002701"
+    },
+    {
+     "title": "국민의힘, 한준호 학력·수상 경력 의혹 총공세…강금실엔 안보관·이해...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-07T15:00:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404424"
+    },
+    {
+     "title": "“서사 조작·리플리 증후군” 한준호 과거 이력 전방위 파묘",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-07T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889776?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이동경 2년 MVP",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-07T03:48:00.000Z",
+   "firstArticleAt": "2026-12-07T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰청장 “李대통령 내란 특수본 방문, 격려 차원... 수사 독립성 문제...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013882?sid=102"
+     "title": "V 트로피 없이 또 MVP 트로피",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-07T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
     },
     {
-     "title": "김종철 경찰청장 \"대통령 특수본 방문에도 중립성 지키겠다\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-07T04:22:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774416"
+     "title": "울산 이동경, 2년 연속 '최고의 선수'…서울 김기동 감독상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T14:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000933975"
     },
     {
-     "title": "김종철 경찰청장 \"내란특수본 수사 보고 안 받아\"…수사인력 순증도 추...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-07T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615293?sid=102"
+     "title": "이동경 2년 연속 ‘최고의 별’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T14:44:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/022/0004181256"
+    }
+   ]
+  },
+  {
+   "keyword": "세종로컬푸드 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-07T13:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-07T14:40:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574"
+    },
+    {
+     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-07T14:24:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028573"
+    },
+    {
+     "title": "세종로컬푸드 '싱싱장터' 서버 침해…개인정보 유출 정황",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T13:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933962?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1920,
-  "matched": 984,
-  "avgLeadMin": 695,
+  "flagged": 1848,
+  "matched": 971,
+  "avgLeadMin": 698,
   "recent": [
    {
-    "keyword": "신의 구슬",
-    "hitKeyword": "신의 구슬 방패 관통",
-    "hitAt": "2026-12-07T14:00:00+09:00",
-    "leadMin": 346
+    "keyword": "달러 환율",
+    "hitKeyword": "원달러 환율 최저",
+    "hitAt": "2026-12-07T22:00:00+09:00",
+    "leadMin": 4919
    },
    {
-    "keyword": "대설",
-    "hitKeyword": "대설 절기 겨울비",
-    "hitAt": "2026-12-07T13:30:00+09:00",
-    "leadMin": 35
+    "keyword": "이호재 별세 애도 물결",
+    "hitKeyword": "이호재 별세 조문 행렬",
+    "hitAt": "2026-12-07T20:30:00+09:00",
+    "leadMin": 626
    },
    {
-    "keyword": "홍진경, 10년째 -97% 손실",
-    "hitKeyword": "홍진경 주식 손실 고백",
-    "hitAt": "2026-12-07T12:30:00+09:00",
-    "leadMin": 1480
+    "keyword": "업체 대표 구속영장 기각",
+    "hitKeyword": "김세의 구속영장 요청",
+    "hitAt": "2026-12-07T20:00:00+09:00",
+    "leadMin": 4024
    },
    {
-    "keyword": "멕시코 규모 6.8 지진",
-    "hitKeyword": "멕시코 소녀 생일촬영",
-    "hitAt": "2026-12-07T12:00:00+09:00",
-    "leadMin": 9322
+    "keyword": "최병찬 37라운드 MVP",
+    "hitKeyword": "이동경 MVP 수상",
+    "hitAt": "2026-12-07T19:00:00+09:00",
+    "leadMin": 8977
    },
    {
-    "keyword": "기상",
-    "hitKeyword": "김혜윤 3년 연속 인기상",
-    "hitAt": "2026-12-07T12:00:00+09:00",
-    "leadMin": 4178
+    "keyword": "하현승 고교 MVP 수상",
+    "hitKeyword": "이동경 MVP 수상",
+    "hitAt": "2026-12-07T19:00:00+09:00",
+    "leadMin": 395
    },
    {
-    "keyword": "이강인 시즌 도움 2호",
-    "hitKeyword": "이강인 시즌 2호 도움",
-    "hitAt": "2026-12-07T12:00:00+09:00",
-    "leadMin": 55
+    "keyword": "하현승, 일구상 MVP 수상",
+    "hitKeyword": "이동경 MVP 수상",
+    "hitAt": "2026-12-07T19:00:00+09:00",
+    "leadMin": 375
    },
    {
-    "keyword": "서울 베스트11 7명 배출",
-    "hitKeyword": "서울 베스트11 7명",
-    "hitAt": "2026-12-07T12:00:00+09:00",
-    "leadMin": 15
+    "keyword": "골프",
+    "hitKeyword": "제주 골프공 우박 피해",
+    "hitAt": "2026-12-07T18:30:00+09:00",
+    "leadMin": 1610
    },
    {
-    "keyword": "대설 절기",
-    "hitKeyword": "대설 절기 겨울비",
-    "hitAt": "2026-12-07T11:30:00+09:00",
-    "leadMin": 116
+    "keyword": "일론 머스크",
+    "hitKeyword": "머스크 비트코인 낙관",
+    "hitAt": "2026-12-07T18:00:00+09:00",
+    "leadMin": 9149
    },
    {
-    "keyword": "학교",
-    "hitKeyword": "학교 비상벨 설치",
-    "hitAt": "2026-12-07T11:30:00+09:00",
-    "leadMin": 25
+    "keyword": "박진영, 5년간 50억 기부",
+    "hitKeyword": "박진영 환아 치료비 기부",
+    "hitAt": "2026-12-07T17:00:00+09:00",
+    "leadMin": 476
    },
    {
-    "keyword": "조진웅 제외한 두번째 시그널 공개",
-    "hitKeyword": "두번째 시그널 첫 방송",
-    "hitAt": "2026-12-07T11:00:00+09:00",
-    "leadMin": 5753
+    "keyword": "박진영 올해도 10억 기부",
+    "hitKeyword": "박진영 환아 치료비 기부",
+    "hitAt": "2026-12-07T17:00:00+09:00",
+    "leadMin": 446
    }
   ]
  }
