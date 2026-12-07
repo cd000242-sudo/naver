@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T19:08:25.322Z",
+ "builtAt": "2026-12-07T19:18:28.660Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,41 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
- "candidates": [
-  {
-   "keyword": "테슬라·스페이스X 합병 무산",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T17:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T18:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408785?sid=104"
-    },
-    {
-     "title": "'합병 무산' 테슬라, 10%대 폭락…기업가치 이견·규제 우려에 포기",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-07T18:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615655?sid=101"
-    },
-    {
-     "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-07T17:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363080?sid=104"
-    }
-   ]
-  }
- ],
+ "measured": 10,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1856,
