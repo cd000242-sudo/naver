@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T00:44:20.134Z",
+ "builtAt": "2026-12-07T00:54:23.337Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "수출의 탑 수상",
+   "keyword": "수출의 탑 수상 기업들",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 78,
-   "recent20": 41,
-   "press": 55,
-   "firstArticleAt": "2026-12-07T00:04:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 79,
+   "recent20": 21,
+   "press": 56,
+   "firstArticleAt": "2026-12-06T23:55:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "(주)엔에스브이, 제63회 무역의 날 '500만불 수출의 탑' 수상",
-     "press": "kmecnews.co.kr",
-     "publishedAt": "2026-12-07T00:42:00.000Z",
-     "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53144"
+     "title": "안랩, '2000만불 수출의 탑' 수상…AI 앞세워 해외 영토 확장",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-07T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615138?sid=105"
     },
     {
-     "title": "영풍, 무역의 날 '6억불 수출의 탑' 수상",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558862?sid=101"
+     "title": "영풍, '제63회 무역의 날' 기념식서 '6억불 수출의 탑' 수상",
+     "press": "epnc.co.kr",
+     "publishedAt": "2026-12-07T00:50:00.000Z",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410797"
     },
     {
-     "title": "안랩, '2천만불 수출의 탑' 수상…무역의날 2관왕 달성",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-07T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251171?sid=105"
+     "title": "영풍, 무역의 날 '6억불 수출의 탑' 수상 ... 고난도 원료 처리 기술 확...",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-07T00:50:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134575"
     }
    ]
   },
@@ -48,30 +48,62 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 34,
+   "articles90": 36,
    "recent20": 7,
-   "press": 34,
-   "firstArticleAt": "2026-12-06T23:24:00.000Z",
+   "press": 35,
+   "firstArticleAt": "2026-12-06T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹...고객사 정보 유출 가능성",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-07T00:42:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83005"
+     "title": "[특징주] 잇따르는 해킹 사고에…보안주 급등",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209829?sid=101"
     },
     {
-     "title": "NHN클라우드, 광주 데이터센터 해킹 당해…\"외부인 비인가 접근\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-07T00:40:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889736"
+     "title": "NHN클라우드 광주 데이터센터 해킹…첫 침입 시도 6일 뒤 피해 확인",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-07T00:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657569"
     },
     {
-     "title": "NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無”",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-07T00:38:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750060.html"
+     "title": "NHN클라우드, 외부 해킹에 보안 침해사고…피해 범위 조사 중",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-07T00:48:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173664"
+    }
+   ]
+  },
+  {
+   "keyword": "지지율 35.3% 국힘",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-06T23:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[리얼미터] 李 대통령 지지율 35.3%…민주 32.2% 국힘 42.7%",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-07T00:46:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173657"
+    },
+    {
+     "title": "李 지지율 35.3%‥민주 32.2%·국힘 42.7% 4주 연속 오차 밖 [리얼미터]",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540383?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 35.3% 두 주째 하락…흔들리는 호남 민심, 과반 붕괴",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-07T00:30:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090580"
     }
    ]
   },
@@ -80,30 +112,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T23:20:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T23:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "서울중앙지법 단독·부장판사회의...'탄핵' 반발 확산할까",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443014?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵' 반발 확산 주목…이 시각 대법원",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443017?sid=100"
+    },
     {
      "title": "서영교 \"민주당, 김민석 중심 뭉쳐야…조희대 탄핵 연내 처리\"",
      "press": "ajunews.com",
      "publishedAt": "2026-12-07T00:38:00.000Z",
      "link": "https://www.ajunews.com/view/20261207091351438"
-    },
-    {
-     "title": "서울중앙지법 오늘 판사회의‥'사법 독립' 논의",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540386?sid=102"
-    },
-    {
-     "title": "조희대, '탄핵 강행' 질문에 묵묵부답…중앙지법 등 릴레이 판사회의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329811?sid=102"
     }
    ]
   },
@@ -112,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-06T23:15:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-06T23:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-07T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여수 오천산단 식품공장 화재…소방장비 21대 동원해 진화 총력",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-07T00:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850562"
+    },
     {
      "title": "여수 육류가공 공장서 불…소방 대응 1단계 발령",
      "press": "news.kbs.co.kr",
@@ -162,12 +200,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-07T00:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487368?sid=102"
-    },
-    {
-     "title": "여수 식품가공 공장서 불…소방 진화 중",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329797?sid=102"
     }
    ]
   },
@@ -178,12 +210,18 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-06T23:18:00.000Z",
+   "firstArticleAt": "2026-12-06T23:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘신의 구슬’ 강말금, 강인한 고려 여인 완벽 변신…이성민과 애틋한 ...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-07T00:46:00.000Z",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065572691373228"
+    },
     {
      "title": "'신의 구슬' 안보현, 최광록 화살에 방패 뚫렸다…난전 속 충격 엔딩",
      "press": "enews.imbc.com",
@@ -195,12 +233,6 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-07T00:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004131060"
-    },
-    {
-     "title": "'신의구슬' 하윤경, 사투리부터 액션까지",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-07T00:18:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612070148"
     }
    ]
   },
@@ -213,10 +245,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T23:16:00.000Z",
+   "firstArticleAt": "2026-12-06T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대상펫라이프 닥터뉴토, 코스트코서 반려견 영양식·영양제 선봬",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-07T00:48:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612070901205310204ead0791_12"
+    },
     {
      "title": "정주용 대전 중구의원, '반려견 순찰대 지원 조례' 제정",
      "press": "newstnt.com",
@@ -228,12 +266,6 @@
      "press": "newsfreezone.co.kr",
      "publishedAt": "2026-12-07T00:20:00.000Z",
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723111"
-    },
-    {
-     "title": "반려견이 갑자기 뛰면…리드줄, 손가락에 감지 마세요[일터일침]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-06T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690025?sid=103"
     }
    ]
   },
@@ -272,9 +304,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1926,
-  "matched": 987,
-  "avgLeadMin": 672,
+  "flagged": 1925,
+  "matched": 986,
+  "avgLeadMin": 673,
   "recent": [
    {
     "keyword": "부문 대상 수상",
