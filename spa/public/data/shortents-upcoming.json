@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T19:48:39.798Z",
+ "builtAt": "2026-12-07T19:58:43.080Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "테슬라·스페이스X 합병 무산",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-07T19:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768102?sid=101"
+     "title": "[美증시 특징주] 테슬라·스페이스X 합병 전격 결렬…테슬라 폭락",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-07T19:52:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1143081"
     },
     {
-     "title": "무산된 테슬라·스페이스X 메가딜…좌초된 배경은?",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T19:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548086?sid=101"
+     "title": "테슬라·스페이스X 합병 무산…기업가치 이견·규제 장벽에 발목(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T19:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853144?sid=104"
     },
     {
-     "title": "테슬라·스페이스X 합병 무산…\"기업가치 평가서 이견\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T19:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548085?sid=101"
+     "title": "테슬라·스페이스X 합병 무산에 주가 급락…국내 우주항공주는?",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-07T19:48:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511869"
     }
    ]
   }
