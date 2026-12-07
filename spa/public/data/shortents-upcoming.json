@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-06T23:54:00.938Z",
+ "builtAt": "2026-12-07T00:04:04.590Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "이스라엘 아이젠코트 연정 시한",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-06T22:28:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "네타냐후 19년 집권 막 내리나…이스라엘 야권, 새 정부 구성 완료",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215483?sid=104"
-    },
-    {
-     "title": "이스라엘 야권 아이젠코트, 정부 구성 통보...네타냐후 실각 갈림길",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-06T23:52:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569228"
-    },
-    {
-     "title": "네타냐후 실각 가시화…아이젠코트, '소수 정부' 선언",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-06T23:46:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546171"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연, LA 주연상 수상",
+   "keyword": "NHN클라우드 해킹",
    "sources": [
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-06T22:26:00.000Z",
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-06T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕 휩쓴 전도연, LA비평가협회 주연상 쾌거",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-06T23:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285819"
+     "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-07T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487365?sid=101"
     },
     {
-     "title": "'가능한 사랑', LA비평가협회서도 2관왕…전도연 주연상",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-06T23:44:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106970"
+     "title": "NHN클라우드 전남광주 데이터센터 해킹…고객사 서비스 외부 노출",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852684?sid=105"
     },
     {
-     "title": "전도연, 美 LA비평가협회 주연상…미국 3대 비평가협회상 2관왕",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-06T23:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006421086"
+     "title": "NHN클라우드 광주 데이터센터 해킹…현재까지 개인정보 유출 미확인",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009329726?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "국힘 35.3% 지지율",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-12-06T22:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 지지율 2주 연속 하락한 35.3%…국힘, 민주당에 10% 넘게 앞서 [리얼...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209794?sid=100"
+    },
+    {
+     "title": "李대통령 지지율, 2주 연속↓...국힘, 與에 10%p 이상 앞서",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-07T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275218?sid=100"
+    },
+    {
+     "title": "이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% 4주연속 오차 밖[리얼미...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-06T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410624?sid=100"
     }
    ]
   },
@@ -79,30 +79,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-06T22:29:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-06T22:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "서울중앙지법 오늘 판사회의... '대법원장 탄핵' 네 번째 집단 입장 나오...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-07T00:02:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61627"
+    },
+    {
+     "title": "법원장 46명에 “법복 벗어라”… 與, 대법원장 탄핵 넘어 사법부 전방...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087617?sid=100"
+    },
     {
      "title": "민주당, 조희대 탄핵 절차 본격화...국민의힘 저지 총력",
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-06T23:52:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49544"
+    }
+   ]
+  },
+  {
+   "keyword": "박진영, 5년간 50억 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-06T23:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박진영, 올해도 사재 10억원 내놔…5년간 50억원",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362616?sid=102"
     },
     {
-     "title": "'조희대 탄핵' 관련 법원 판사회의 잇따라 … 서울중앙지법, 오늘 다 모...",
-     "press": "newdaily.co.kr",
+     "title": "박진영, 올해도 10억 통큰 기부…5년 누적 50억",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-06T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153625"
+    },
+    {
+     "title": "박진영, 올해도 사재 10억 출연…취약 계층 환아 위해 5년간 50억 기부 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-06T23:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087663"
+    }
+   ]
+  },
+  {
+   "keyword": "이란",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-06T22:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백악관 새 대변인 왈츠 “北·이란 맞선 투사처럼 언론 상대할 것”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-07T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733282?sid=104"
+    },
+    {
+     "title": "미 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-06T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933664?sid=104"
+    },
+    {
+     "title": "'호르무즈 추락' 美F-16의 굴욕…이란 아닌 아군이 격추했다",
+     "press": "imaeil.com",
      "publishedAt": "2026-12-06T23:48:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750026.html"
-    },
-    {
-     "title": "서울중앙지법 오늘 잇따라 판사회의··· ‘조희대 탄핵’ 관련 입장 논...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-06T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487364?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/088/0001044290?sid=104"
     }
    ]
   },
@@ -113,7 +177,7 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-06T23:01:00.000Z",
    "exclusive": false,
@@ -140,34 +204,34 @@
    ]
   },
   {
-   "keyword": "6곳 적자 운용사 순익 급감",
+   "keyword": "북한 태권도 유네스코 등재",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T22:30:00.000Z",
-   "exclusive": false,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-06T22:51:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "증시 조정에 자산운용사 3분기 순익 1740억 원…93.5% 급감",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-06T23:44:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612070014"
+     "title": "北, 태권도 유네스코 등재 보도…\"평양택견이 뿌리\"",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-06T23:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163233?sid=100"
     },
     {
-     "title": "증시 조정에 자산운용사 3분기 순익 90% 넘게 급감",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442985?sid=101"
+     "title": "태권도 유네스코 등재 소식 전한 北…\"인민 넋 깃들어\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-06T23:50:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091931"
     },
     {
-     "title": "자산운용사, 3분기 순익 94% 급감…10곳 중 6곳 적자",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-06T23:38:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=730847"
+     "title": "태권도 유네스코 단독 등재한 북한 “평양택견이 뿌리”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-06T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774093?sid=100"
     }
    ]
   },
@@ -176,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T22:30:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-06T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백악관 새 대변인 왈츠 “北·이란 맞선 투사처럼 언론 상대할 것”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-07T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733282?sid=104"
+    },
     {
      "title": "백악관 새 대변인 왈츠 \"트럼프, 對언론 '투사' 원해\"",
      "press": "gokorea.kr",
@@ -194,87 +264,93 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-06T23:12:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090556"
-    },
-    {
-     "title": "여전히 젠슨 황 감싸는 트럼프 행정부...의회, 책임 추궁 본격화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-06T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002442975?sid=104"
     }
    ]
   },
   {
-   "keyword": "리트 출제 위원 해고 정당",
+   "keyword": "이호재 별세 연극계 추모",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-06T22:36:00.000Z",
+   "firstArticleAt": "2026-12-06T23:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리트 출제 문제 담긴 USB 방치하고 상사에 폭언…“해고 정당”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-06T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570568?sid=102"
+     "title": "김태리도 빈소 찾아 애도…‘연극 거목’ 故 이호재 별세에 추모 물결",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005774105"
     },
     {
-     "title": "리트 문항 담긴 USB 보안 소홀·상급자 폭언…법원 \"해고 정당\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-06T22:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215479?sid=102"
+     "title": "\"쩌렁쩌렁한 목소리 그립다\"…故 이호재 별세에 연극계 추모 물결",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-06T23:42:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207083415295"
     },
     {
-     "title": "리트 출제 담당자가 USB 보안 소홀…법원 \"해고 정당\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-06T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275211?sid=102"
+     "title": "故 이호재, 연극계 큰 별 지다…李 대통령도 조화로 애도",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-06T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133013"
     }
    ]
   },
   {
-   "keyword": "손흥민",
+   "keyword": "사랑이 온다",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-06T22:35:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-06T22:48:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"LAFC에서 손흥민의 쇠퇴\" 이런 표현까지 등장하다니...'31경기 7골'에 美...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-06T23:28:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005650256"
+     "title": "박은빈X김재원, 궁중 로맨스 온다..'궁에는 개꽃이 산다' 캐스팅 [공식]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-06T23:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003493601"
     },
     {
-     "title": "손흥민 나가고 이런 적 없었다…토트넘 북런던 더비 압도, 앙리조차 \"아...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-06T23:23:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091034"
+     "title": "'사랑이 온다' 시청률 17.8% 자체 최고…안희연, 한결 되찾을까",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-06T22:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295112"
     },
     {
-     "title": "[오피셜] \"손흥민은 내가 만난 사람 중 가장 순수하고 재미있는 사람\"이...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-06T22:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227766"
+     "title": "'사랑이 온다' 배윤규, 다섯 명 구하고 의식 잃었다…정보민 \"존경해\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-06T22:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330352"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1926,
-  "matched": 989,
-  "avgLeadMin": 662,
+  "flagged": 1930,
+  "matched": 991,
+  "avgLeadMin": 661,
   "recent": [
+   {
+    "keyword": "젠슨 황 조사 뉴스",
+    "hitKeyword": "젠슨 황 스캔들 조사",
+    "hitAt": "2026-12-07T09:00:00+09:00",
+    "leadMin": 76
+   },
+   {
+    "keyword": "리트 출제 위원 해고 정당",
+    "hitKeyword": "리트 출제위원 해고",
+    "hitAt": "2026-12-07T09:00:00+09:00",
+    "leadMin": 16
+   },
    {
     "keyword": "죽음",
     "hitKeyword": "충주 물고기 떼죽음",
@@ -322,18 +398,6 @@
     "hitKeyword": "네타냐후 실각 가시화",
     "hitAt": "2026-12-07T06:30:00+09:00",
     "leadMin": 8186
-   },
-   {
-    "keyword": "차민지 결혼 발표",
-    "hitKeyword": "햄지 결혼 발표",
-    "hitAt": "2026-12-07T06:30:00+09:00",
-    "leadMin": 1816
-   },
-   {
-    "keyword": "차민지, 다음 주 결혼 발표",
-    "hitKeyword": "햄지 결혼 발표",
-    "hitAt": "2026-12-07T06:30:00+09:00",
-    "leadMin": 1746
    }
   ]
  }
