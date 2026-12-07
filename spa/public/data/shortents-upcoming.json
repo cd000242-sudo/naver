@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T03:15:09.102Z",
+ "builtAt": "2026-12-07T03:25:12.349Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "김민석 대표 발언",
+   "keyword": "수출의 탑 수상 기업",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 42,
+   "articles90": 63,
    "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-07T01:47:00.000Z",
+   "press": 51,
+   "firstArticleAt": "2026-12-07T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"분열적 언어 금물\"…오늘 저녁 청와대 만찬",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408623?sid=100"
+     "title": "부산 향토기업 삼진식품, 300만 달러 수출탑···어묵 세계화 성과",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-07T03:24:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261207113129542137f21df127_1"
     },
     {
-     "title": "김민석은 \"독선·분란 삼가야\" … 친청계는 金 면전서 또 책임론 제기",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-07T03:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750166.html"
+     "title": "롯데인프라셀·롯데패키징솔루션즈, 나란히 수출의 탑 수상",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-07T03:20:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93338"
     },
     {
-     "title": "김민석 “대법원장 탄핵 향해 흔들림 없이 전진할 것”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-07T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004181082?sid=100"
+     "title": "KT&G, '9억불 수출의 탑' 수상",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-07T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/108/0003493631?sid=004"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
+   "articles90": 30,
    "recent20": 2,
-   "press": 27,
+   "press": 28,
    "firstArticleAt": "2026-12-07T02:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "靑, 세종 중학교 흉기 사건에 '학교 안전TF' 가동…2주간 범정부 안전활...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-07T03:21:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750127"
+    },
     {
      "title": "청와대, 세종 중학교 흉기난동에 학교안전 TF 가동…범정부 안전점검",
      "press": "ppss.kr",
@@ -65,12 +71,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-07T02:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002443114?sid=100"
-    },
-    {
-     "title": "靑 \"무거운 책임감\"…세종 흉기사건에 범정부 '국민안전활동' 2주간 가동",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197594"
     }
    ]
   },
@@ -79,30 +79,95 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-07T01:55:00.000Z",
+   "articles90": 33,
+   "recent20": 5,
+   "press": 25,
+   "firstArticleAt": "2026-12-07T01:56:00.000Z",
    "exclusive": true,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "이기인 \"내 단식 말리지 말고 대법원장 탄핵 철회하라\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-07T03:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774359"
+    },
+    {
+     "title": "김은혜 \"조희대 탄핵, 내용물은 '개딸 부흥회'…법관 반발 막기 어려울...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009330459?sid=100"
+    },
     {
      "title": "개혁신당 이기인, 단식 8일째…장동혁에 '조희대 탄핵 저지' 연대 촉구",
      "press": "ppss.kr",
      "publishedAt": "2026-12-07T03:11:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=325197"
+    }
+   ]
+  },
+  {
+   "keyword": "크리스 헴스워스 딸, 토르로 등장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-07T02:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스' 크리스 헴스워스 \"친딸, 토르 딸로 출연…감회 새로워\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T03:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006421278"
     },
     {
-     "title": "‘조희대 탄핵 인용확률 0%’라면서도 속도 내는 민주",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838193?sid=100"
+     "title": "크리스 에반스·크리스 헴스워스 내한, 어벤져스가 쓸 새로운 전설 [SQ현...",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-07T03:12:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501211"
     },
     {
-     "title": "이석연 “대법원장 탄핵의결 땐 국민 인내심 한계”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838192?sid=102"
+     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-07T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016484064?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "야구",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 22,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-07T02:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김도영, '308억' 구자욱 제치고 일구대상…고교야구 MVP는 하현승",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-07T03:20:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944877"
+    },
+    {
+     "title": "더스티 베이커-브루스 보치, 미국 야구 명예의 전당 입성 [공식발표]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T03:19:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/410/0001149424"
+    },
+    {
+     "title": "[MLB] SF 전성기 이끈 베이커·보치 전 감독, 美 야구 명예의 전당 만장...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T03:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000620"
     }
    ]
   },
@@ -111,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-07T01:48:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,47 +204,15 @@
    ]
   },
   {
-   "keyword": "야구",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LGU+, AWS 리인벤트서 AI 개발·서비스 성과 공개...야구 방송 중계에 5G...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-07T03:10:00.000Z",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400208"
-    },
-    {
-     "title": "LG유플러스, 인파 밀집한 야구장서 '5G 네트워크 슬라이싱 기술' 검증",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-07T03:10:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105451"
-    },
-    {
-     "title": "더스티 베이커·브루스 보치 전 감독, 만장일치로 미국 야구 명예의 전...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-07T03:04:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436401"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 후보자 출근 중",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-07T01:46:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-07T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,35 +237,162 @@
    ]
   },
   {
-   "keyword": "데이터 센터",
+   "keyword": "게임",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T02:16:00.000Z",
+   "articles90": 10,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-07T02:46:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "창립 80돌 현대건설, 해외수주 새판 짠다 … 원전·데이터센터 집중",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-07T03:00:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750167.html"
+     "title": "쇼핑몰이 거대한 추리 게임장으로… KT, 자체 AI 모델 오프라인 체험 무...",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-07T03:24:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159824"
     },
     {
-     "title": "NHN클라우드, 외부 해킹으로 광주 데이터센터 뚫려",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-07T02:56:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629897"
+     "title": "울산 삼호동, 동네 운영 시뮬레이션 게임 개발",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367592?sid=102"
     },
     {
-     "title": "타임X AI, 삼성동 제2 데이터센터 공동사업 참여 검토 나서",
-     "press": "hellot.net",
-     "publishedAt": "2026-12-07T02:42:00.000Z",
-     "link": "https://www.hellot.net/news/article.html?no=116959"
+     "title": "스마일게이트, '비버롹스 2026' 참가... 인디게임 창작 생태계 조명",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-07T03:16:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204569"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-07T01:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘신의 구슬’ 수현, 안보현과 애틋한 멜로 서사 포문…냉정함 이면의 ...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-07T03:16:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
+    },
+    {
+     "title": "이성민, 안보현과 제대로 붙었다…백전노장의 위엄 (신의 구슬)",
+     "press": "atstar1.com",
+     "publishedAt": "2026-12-07T03:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/415/0000054570"
+    },
+    {
+     "title": "‘신의 구슬’ 수현, 애틋한 로맨스·냉정한 절연 '입체적 열연'",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-07T02:52:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306320"
+    }
+   ]
+  },
+  {
+   "keyword": "하현승 고교 MVP 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T02:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "MVP 김도영, 트로피 추가요…일구상 받고 \"더 좋은 선수로 성장하라는 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-07T03:22:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000642762"
+    },
+    {
+     "title": "김도영, '308억' 구자욱 제치고 일구대상…고교야구 MVP는 하현승",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-07T03:20:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944877"
+    },
+    {
+     "title": "[사진]곽빈, 일구상 최고 투수상",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-07T03:11:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650394"
+    }
+   ]
+  },
+  {
+   "keyword": "김 여사 배웅 속 첫 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T01:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 김혜경 여사 배웅 속 청와대 관저서 첫 출근",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-07T03:14:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239376"
+    },
+    {
+     "title": "李대통령, 靑 관저서 첫 출근…김혜경 여사 배웅",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-07T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003493936?sid=100"
+    },
+    {
+     "title": "이 대통령, 김 여사 배웅 속 ‘직주일치’ 1일차 [지금뉴스]",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308021?sid=121"
+    }
+   ]
+  },
+  {
+   "keyword": "청년 커리어 페어",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T02:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2026 청년 커리어 페어, 채용공고게시판 살피는 청년들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367457?sid=101"
+    },
+    {
+     "title": "2026 청년 커리어 페어 교육 정보 살펴보는 청년들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367454?sid=101"
+    },
+    {
+     "title": "2026 청년 커리어 페어 찾은 청년들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367462?sid=101"
     }
    ]
   },
@@ -267,11 +427,43 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=850583"
     }
    ]
+  },
+  {
+   "keyword": "KERI 2027년 기자간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-07T01:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'KERI 2027년 경제전망' 기자간담회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367304?sid=101"
+    },
+    {
+     "title": "2027년 경제성장률 3.9%라는데…반도체 빼면 1.6%, 청년 고용도 ‘먹구름...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181049?sid=101"
+    },
+    {
+     "title": "'KERI 2027년 겅제전망' 기자간담회, 환영사 하는 정철 원장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367254?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1897,
+  "flagged": 1903,
   "matched": 984,
   "avgLeadMin": 696,
   "recent": [
