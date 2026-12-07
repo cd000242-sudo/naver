@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T04:15:29.700Z",
+ "builtAt": "2026-12-07T04:25:32.830Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,6 +11,70 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "어벤져스 크리스 헴스워스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 94,
+   "recent20": 4,
+   "press": 29,
+   "firstArticleAt": "2026-12-07T03:08:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "［종합］‘어벤져스: 둠스데이’ 크리스 에반스X크리스 헴스워스 “꿈 ...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-07T04:14:00.000Z",
+     "link": "http://www.breaknews.com/1257295"
+    },
+    {
+     "title": "최초의 '어벤져스' 귀환…크리스 에반스X크리스 헴스워스 \"환상적인 걸...",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-07T04:10:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/07/2026120780096.html"
+    },
+    {
+     "title": "'토르' 크리스 헴스워스, 친딸과 다시 한번 스크린 호흡",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T04:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000933770"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 행안부 후보 출근",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-07T02:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"걸어온 길 당당히 밝혔어야\"…한준호, 학력 논란·과거 발언 사과",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-07T04:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092137"
+    },
+    {
+     "title": "한준호 \"학벌 시선서 자유롭지 못했다\"…학력 부풀리기 논란에 고개 숙...",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-07T04:22:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467097"
+    },
+    {
+     "title": "한준호 \"학벌 평가 시선서 자유롭지 못했다\"…학력 누락 사과",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-07T04:10:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758018"
+    }
+   ]
+  },
+  {
    "keyword": "경찰청장 세종 흉기 사건",
    "sources": [
     "signal.bz"
@@ -18,10 +82,16 @@
    "articles90": 17,
    "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-07T02:54:00.000Z",
+   "firstArticleAt": "2026-12-07T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰청장, 세종 중학교 흉기사건에 “경찰 단계에서 미흡한 부분 없었다...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570635?sid=102"
+    },
     {
      "title": "김종철 경찰청장 \"내란특수본 수사 보고 안 받아\"…수사인력 순증도 추...",
      "press": "fnnews.com",
@@ -33,44 +103,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-07T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004217589?sid=102"
-    },
-    {
-     "title": "흉기난동으로 드러난 취약한 학교 안전망…'경찰 출동' 비상벨 설치된다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-07T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143759?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 행안부 후보 출근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 \"학벌 평가 시선서 자유롭지 못했다\"…학력 누락 사과",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-07T04:10:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758018"
-    },
-    {
-     "title": "한준호, 학력·인종차별 논란 사과",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-07T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/611467?ref=naver"
-    },
-    {
-     "title": "靑, 한준호 논란에 \"인사청문준비단서 소명 기대…특별한 입장 없어\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-07T03:58:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905801"
     }
    ]
   },
@@ -80,30 +112,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-07T03:30:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T03:38:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "‘평택 공원 집단난투’ 외국인 10명 송치…해외 출국 등 6명 추적",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570634?sid=102"
+     "title": "중구, 다산·약수어린이집 통학로 '아이이음길' 조성",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-07T04:22:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368559"
     },
     {
-     "title": "[기고] 방문재활, ‘집에서 받는 치료’를 넘어서려면",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-07T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611376?ref=naver"
+     "title": "풍자 깠으면서..‘또간집’ 또 뒤통수 맞았다, “단골손님들 불편할까 ...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-07T04:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815375"
     },
     {
-     "title": "어린이집 통학로 현장 목소리 담아",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-07T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611479?ref=naver"
+     "title": "김해시의회, 어린이집 자발적 감속 '병아리존' 조례 제정",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367674?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표의 발언",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T02:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈, 한준호 옹호한 김민석에 \"또 명언 남겨…코미디 하나\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421302?sid=100"
+    },
+    {
+     "title": "김민석, '희대의 사법부'라고 비판한 이유",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-07T04:20:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239377"
+    },
+    {
+     "title": "李대통령·김민석·정청래 110일 만에 한자리에…與 계파갈등 봉합 분수...",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-07T04:00:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891156"
     }
    ]
   },
@@ -112,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T02:52:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T02:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청와대 \"대북정보 제한 상당 부분 해제…인사 교체 영향은 아니다\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-07T04:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774413"
+    },
     {
      "title": "靑 \"미국 대북정보 공유 제한 상당 부분 해제...인사 때문 아냐\"",
      "press": "joongangenews.com",
@@ -130,76 +200,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-12-07T03:50:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634076"
-    },
-    {
-     "title": "靑 “한·미 대북정보 공유 제한 상당 부분 풀려… 외교안보라인 교체 ...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T03:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013876?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표의 발언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령·김민석·정청래 110일 만에 한자리에…與 계파갈등 봉합 분수...",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-07T04:00:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891156"
-    },
-    {
-     "title": "조희대 탄핵 전선에 선 김민석 셈법",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-07T03:54:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108665"
-    },
-    {
-     "title": "[포토] 김민석 “민주당, 대법원장 탄핵 향해 흔들림 없이 전진”",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-07T03:36:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259420"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T02:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현, '신의 구슬' 백결 여운 잇는다...한복 화보 공개",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-07T03:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787806"
-    },
-    {
-     "title": "‘신의 구슬’ 하윤경, 사극・사투리→액션 다 된다",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-07T03:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285884"
-    },
-    {
-     "title": "‘신의 구슬’ 수현, 안보현과 애틋한 멜로 서사 포문…냉정함 이면의 ...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-07T03:16:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
     }
    ]
   },
@@ -208,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-07T02:49:00.000Z",
+   "firstArticleAt": "2026-12-07T02:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,12 +236,44 @@
    ]
   },
   {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T03:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안보현, '신의 구슬' 백결 여운 잇는다...한복 화보 공개",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-07T03:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787806"
+    },
+    {
+     "title": "‘신의 구슬’ 하윤경, 사극・사투리→액션 다 된다",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-07T03:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285884"
+    },
+    {
+     "title": "‘신의 구슬’ 수현, 안보현과 애틋한 멜로 서사 포문…냉정함 이면의 ...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-07T03:16:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
+    }
+   ]
+  },
+  {
    "keyword": "AI 암호 해독 규제",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-07T03:07:00.000Z",
    "exclusive": false,
@@ -270,7 +302,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1913,
+  "flagged": 1914,
   "matched": 985,
   "avgLeadMin": 697,
   "recent": [
