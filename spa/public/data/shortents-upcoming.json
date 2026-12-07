@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T03:35:16.239Z",
+ "builtAt": "2026-12-07T03:45:19.142Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "크리스 헴스워스 딸, 토르로 등장",
+   "keyword": "한준호 행안부 후보 출근",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 1,
-   "press": 25,
-   "firstArticleAt": "2026-12-07T02:06:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-07T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "돌아온 크리스 에반스·로다주, 엑스맨까지…‘둠스데이’로 집결한 마...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T03:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003163385"
+     "title": "경찰, 한준호 수사 중인데… “이해충돌 우려 없을 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-07T03:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001209891?sid=102"
     },
     {
-     "title": "'어벤져스' 크리스 헴스워스 \"친딸, 토르 딸로 출연…감회 새로워\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T03:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006421278"
+     "title": "“한준호, 주민등록법 위반하며 미스터리한 대학 생활”",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-07T03:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181001"
     },
     {
-     "title": "크리스 에반스·크리스 헴스워스 내한, 어벤져스가 쓸 새로운 전설 [SQ현...",
-     "press": "newsq.co.kr",
-     "publishedAt": "2026-12-07T03:12:00.000Z",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501211"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표의 발언",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-07T02:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈 \"김민석, '한준호 감싸기'…전국 난리 났는데 코미디\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-07T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081712?sid=100"
-    },
-    {
-     "title": "김민석 \"분열적 언어 금물\"…7일 저녁 청와대 만찬",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408623?sid=100"
-    },
-    {
-     "title": "김민석은 \"독선·분란 삼가야\" … 친청계는 金 면전서 또 책임론 제기",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-07T03:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750166.html"
+     "title": "한준호 ‘학력 누락’ 등 사과...국힘 \"더 추악한 꼴 보이지 말고 사퇴...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-07T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395604?sid=100"
     }
    ]
   },
@@ -80,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T02:08:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-07T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "흉기난동으로 드러난 취약한 학교 안전망…'경찰 출동' 비상벨 설치된다",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-07T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143759?sid=102"
+    },
     {
      "title": "경찰청장 \"세종 중학교 흉기 난동, 경찰 단계 미흡한 부분 없었다\"",
      "press": "mbn.mk.co.kr",
@@ -98,12 +71,39 @@
      "press": "00news.co.kr",
      "publishedAt": "2026-12-07T03:28:00.000Z",
      "link": "http://www.00news.co.kr/news/articleView.html?idxno=108671"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표의 발언",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T02:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 김민석 “민주당, 대법원장 탄핵 향해 흔들림 없이 전진”",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-07T03:36:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259420"
     },
     {
-     "title": "靑, 세종 중학교 흉기 사건에 '학교 안전TF' 가동…2주간 범정부 안전활...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-07T03:21:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750127"
+     "title": "한동훈 \"김민석, '한준호 감싸기'…전국 난리 났는데 코미디\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-07T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081712?sid=100"
+    },
+    {
+     "title": "김민석 \"분열적 언어 금물\"…7일 저녁 청와대 만찬",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408623?sid=100"
     }
    ]
   },
@@ -114,29 +114,29 @@
     "google"
    ],
    "articles90": 23,
-   "recent20": 5,
+   "recent20": 4,
    "press": 14,
-   "firstArticleAt": "2026-12-07T02:24:00.000Z",
+   "firstArticleAt": "2026-12-07T02:39:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고교야구 지도자상 수상한 정윤진 덕수고 감독",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T03:28:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009330490"
+     "title": "배드키즈 출신 연지♥前 야구선수 강동연, 웨딩 사진 공개…벌써부터 '...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-07T03:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496717"
+    },
+    {
+     "title": "“이런 야구부 감독 어디 없나요” 김우빈, 실제 야구장에 떴다…덕천고...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-07T03:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001285885"
     },
     {
      "title": "정재훈 두산 베어스 코치, 프로야구 지도자상 수상",
      "press": "news1.kr",
      "publishedAt": "2026-12-07T03:28:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/421/0009330485"
-    },
-    {
-     "title": "김도영, '308억' 구자욱 제치고 일구대상…고교야구 MVP는 하현승",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-07T03:20:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944877"
     }
    ]
   },
@@ -146,13 +146,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-07T03:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "GS네오텍, AWS '게임데이' 보안·에이전틱 AI 부문 입상",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-07T03:42:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634069"
+    },
     {
      "title": "KT, 자체 AI 모델로 '방탈출' 게임 구현",
      "press": "news1.kr",
@@ -164,149 +170,45 @@
      "press": "koreaittimes.com",
      "publishedAt": "2026-12-07T03:24:00.000Z",
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159824"
-    },
-    {
-     "title": "울산 삼호동, 동네 운영 시뮬레이션 게임 개발",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014367592?sid=102"
     }
    ]
   },
   {
-   "keyword": "한준호 후보자 출근 중",
+   "keyword": "하현승, 일구상 MVP 수상",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T02:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "그때그때 달라요... 한준호의 그 발언도 거짓말?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-07T03:12:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180991"
-    },
-    {
-     "title": "한준호 수사 중인 경찰 \"이해충돌 우려 없을 것\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421275?sid=102"
-    },
-    {
-     "title": "靑, 한준호 무더기 의혹에 \"특별한 입장 없어 … 청문준비단이 소명\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-07T03:06:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750174.html"
-    }
-   ]
-  },
-  {
-   "keyword": "하현승 고교 MVP 수상",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 3,
+   "articles90": 25,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-07T02:39:00.000Z",
+   "firstArticleAt": "2026-12-07T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사진]구자욱, 일구상 최고타자상",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-07T03:41:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650406"
+    },
+    {
+     "title": "2026 일구상 시상식 영광의 주역들",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T03:38:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009330523"
+    },
     {
      "title": "'트로피 수집' 김도영, 일구대상 수상…'SSG 이적' 구자욱 최고타자상",
      "press": "news1.kr",
      "publishedAt": "2026-12-07T03:25:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/421/0009330461"
-    },
-    {
-     "title": "MVP 김도영, 트로피 추가요…일구상 받고 \"더 좋은 선수로 성장하라는 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-07T03:22:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000642762"
-    },
-    {
-     "title": "김도영, '308억' 구자욱 제치고 일구대상…고교야구 MVP는 하현승",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-07T03:20:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944877"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T02:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘신의 구슬’ 수현, 안보현과 애틋한 멜로 서사 포문…냉정함 이면의 ...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-07T03:16:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
-    },
-    {
-     "title": "이성민, 안보현과 제대로 붙었다…백전노장의 위엄 (신의 구슬)",
-     "press": "atstar1.com",
-     "publishedAt": "2026-12-07T03:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/415/0000054570"
-    },
-    {
-     "title": "‘신의 구슬’ 수현, 애틋한 로맨스·냉정한 절연 '입체적 열연'",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-07T02:52:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306320"
-    }
-   ]
-  },
-  {
-   "keyword": "산업은행 고객정보 유출 가능성",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448318"
-    },
-    {
-     "title": "산은, 해킹에 주민번호·계좌번호까지 유출…13개 항목 피해 확인",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-07T02:52:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83013"
-    },
-    {
-     "title": "산업은행 해킹에 금융정보 무더기 노출…주민번호·계좌정보까지 유출",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-07T02:14:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850583"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1905,
+  "flagged": 1907,
   "matched": 985,
   "avgLeadMin": 697,
   "recent": [
