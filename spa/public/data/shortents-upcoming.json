@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T16:17:22.821Z",
+ "builtAt": "2026-12-07T16:27:26.604Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "가능한 사랑 골든글로브 4개 후보",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-07T14:50:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-07T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전도연, 골든글로브 여우주연상 후보…한국 여배우 최초",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-07T16:20:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306346"
+    },
     {
      "title": "'가능한 사랑', 골든글로브 4개 부문 후보…전도연 韓 최초 여우주연상...",
      "press": "stoo.com",
@@ -33,12 +39,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-07T16:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016485293?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
     },
     {
-     "title": "'가능한 사랑' 골든글로브 외국어 작품상 등 4개 부문 후보",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408777?sid=104"
+     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
+    },
+    {
+     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-07T15:12:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 7,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T14:48:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-07T14:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,38 +103,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-07T15:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000933982?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울비 강원 눈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T14:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
-    },
-    {
-     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
-    },
-    {
-     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-07T15:12:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
     }
    ]
   },
