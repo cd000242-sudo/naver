@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T19:18:28.660Z",
+ "builtAt": "2026-12-07T19:28:32.127Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,76 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [],
+ "measured": 18,
+ "candidates": [
+  {
+   "keyword": "테슬라·스페이스X 합병 무산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T18:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무산된 테슬라·스페이스X 메가딜…좌초된 배경은?",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-07T19:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548086?sid=101"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 무산…\"기업가치 평가서 이견\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-07T19:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548085?sid=101"
+    },
+    {
+     "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T18:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408785?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "영덕 주민 대피",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-07T18:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'12월 장마'에 영덕 저수지 제방 유실...주민 150여 명 대피",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T19:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443499?sid=102"
+    },
+    {
+     "title": "겨울비에 영덕 저수지 제방 유실...주민 150여 명 대피",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T18:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443498?sid=102"
+    },
+    {
+     "title": "행안 장관, 경북 영덕 저수지 범람 우려에 “주민 신속히 대피시켜야”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T18:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421683?sid=102"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1856,
+  "flagged": 1857,
   "matched": 967,
   "avgLeadMin": 674,
   "recent": [
