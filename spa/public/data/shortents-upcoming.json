@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T21:39:18.844Z",
+ "builtAt": "2026-12-07T21:49:21.728Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "트럼프 셧다운 미군 이동",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 5,
+   "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-07T20:19:00.000Z",
+   "firstArticleAt": "2026-12-07T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"미군 뺀다\" vs 민주 \"전쟁 돈줄 죈다\"…셧다운 벼랑끝 대치(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T21:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009331772?sid=104"
+    },
     {
      "title": "트럼프 \"셧다운 땐 해외 미군 재배치\" … 주한미군도 영향권 거론",
      "press": "newdaily.co.kr",
@@ -33,44 +39,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-07T21:36:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2657945"
-    },
-    {
-     "title": "트럼프, 민주당과 예산 대치에 “해외 미군 철수할 수도” 벼랑 끝 전술",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-07T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001889859?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 정청래와 대화했어요",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'김민석과 활~짝' 사진 공개되자 정청래 뿔났다 \"하도 찍자 해서 못 뿌리...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-07T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044517?sid=100"
-    },
-    {
-     "title": "李대통령, 김민석·정청래에 당내 갈등 해소 주문… '반·분·신' 사과 요...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T21:28:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455540"
-    },
-    {
-     "title": "‘심야 중재’ 나선 李…4시간 반 만찬 뒤 김민석·정청래와 따로 만났...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690409?sid=100"
     }
    ]
   },
@@ -79,24 +47,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-12-07T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "철도 운영자가 종사자 음주·약물 사용 신고 않으면 500만 원 이하 과태...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-07T21:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163343?sid=101"
+    },
+    {
      "title": "철도시설 긴급점검 시 타인 토지 출입 허용…음주·약물 미신고 제재 강...",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-07T21:02:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2657880"
-    },
-    {
-     "title": "코레일이 약물·음주 기관사 신고 안 하면 과태료 부과받는다",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-07T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210037?sid=101"
     },
     {
      "title": "철도종사자 음주 근무 숨기면 과태료… 17일부터 신고 의무화",
@@ -112,13 +80,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-07T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울시, 지자체 최초 예금토큰 도입 실증… 소상공인 정산기간 단축",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-07T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838353?sid=102"
+    },
     {
      "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입…결제 다음 날 대금 지급",
      "press": "sedaily.com",
@@ -130,21 +104,79 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-07T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014369028?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 4선 만찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T20:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 만찬에도 좁혀지지 않은 '명청 갈등'…결국은 총선 공천권 싸움?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-07T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044516?sid=100"
     },
     {
-     "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
-     "press": "newspim.com",
+     "title": "이 대통령, 민주당 중진과 만찬…\"흑백논리 탈피해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934020?sid=100"
+    },
+    {
+     "title": "‘심야 중재’ 나선 李…4시간 반 만찬 뒤 김민석·정청래와 따로 만났...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-07T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690409?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이동경 2년 MVP",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T20:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"해낸다면 대대손손 기뻐할 일\"...이동경 'MVP 2연패' 소원 이뤄진 날",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-07T21:32:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944931"
+    },
+    {
+     "title": "2년 연속 '최고의 별' 이동경, 'K리그 전설' 이동국과 어깨 나란히",
+     "press": "newsis.com",
      "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207001149"
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014369050"
+    },
+    {
+     "title": "감독상·영플레이어는 '우승팀', MVP는 '기록 제조기'…제대로 갈린 2026...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-07T21:00:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944932"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1859,
-  "matched": 978,
-  "avgLeadMin": 677,
+  "flagged": 1855,
+  "matched": 976,
+  "avgLeadMin": 678,
   "recent": [
    {
     "keyword": "감사",
