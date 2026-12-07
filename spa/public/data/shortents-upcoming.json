@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T20:18:50.667Z",
+ "builtAt": "2026-12-07T20:28:53.914Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,16 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "미국 셧다운 예산 협상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T19:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"셧다운 발생 시 해외 주둔 미군 이동\"…예산 놓고 여·야 대치",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853146?sid=104"
+    },
+    {
+     "title": "트럼프 “민주당, 셧다운 강행시 아시아·유럽 미군 이동”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-07T20:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014037?sid=104"
+    },
+    {
+     "title": "트럼프 \"민주당 때문에 셧다운되면 아시아 포함 해외주둔 미군 철수\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T20:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009331704?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "테슬라·스페이스X 합병 무산",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-07T19:11:00.000Z",
    "exclusive": false,
@@ -49,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-07T19:35:00.000Z",
    "exclusive": false,
@@ -72,6 +103,39 @@
      "press": "donga.com",
      "publishedAt": "2026-12-07T19:35:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/020/0003768117"
+    }
+   ]
+  },
+  {
+   "keyword": "영덕 주민 대피",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-07T19:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한 총리, '영덕 저수지 거주민 대피' 긴급지시",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T20:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934007?sid=100"
+    },
+    {
+     "title": "경북 영덕 회동저수지 제방 유실 우려…주민 대피",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T20:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934005?sid=102"
+    },
+    {
+     "title": "'12월 장마'에 영덕 저수지 제방 유실...주민 150여 명 대피",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T19:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443499?sid=102"
     }
    ]
   }
