@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T02:34:55.276Z",
+ "builtAt": "2026-12-07T02:44:58.450Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,71 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "수출의 탑 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 73,
-   "recent20": 22,
+   "articles90": 72,
+   "recent20": 15,
    "press": 58,
-   "firstArticleAt": "2026-12-07T01:36:00.000Z",
+   "firstArticleAt": "2026-12-07T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "에버스핀, SW 원천기술로 '300만불 수출의 탑' 수상",
-     "press": "ezyeconomy.com",
-     "publishedAt": "2026-12-07T02:32:00.000Z",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242553"
+     "title": "KT&G, 글로벌 사업 성장세…'9억불 수출의 탑' 수상",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559002?sid=101"
     },
     {
-     "title": "효성 계열사, 무역의 날 수출의 탑 및 석탑산업훈장 동반 수상",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-07T02:30:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105440"
+     "title": "비마이프렌즈, '700만불 수출의 탑' 수상…전년 대비 916% 성장",
+     "press": "nc.press",
+     "publishedAt": "2026-12-07T02:36:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632804"
     },
     {
-     "title": "비마이프렌즈, 700만불 수출의 탑 수상",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-07T02:30:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890980"
+     "title": "청호나이스, '5천만불 수출의 탑' 수상…美시장 성장",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852888?sid=101"
     }
    ]
   },
   {
    "keyword": "한준호 장관 후보자",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 73,
-   "recent20": 33,
-   "press": 50,
-   "firstArticleAt": "2026-12-07T01:55:00.000Z",
+   "articles90": 77,
+   "recent20": 36,
+   "press": 51,
+   "firstArticleAt": "2026-12-07T02:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 후보자의 어설픈 해명…사퇴 여부에는 '묵묵부답'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421246?sid=102"
+     "title": "與, 허위 이력 논란 한준호 엄호‥\"삶의 과정 객관적 평가돼야\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540414?sid=100"
     },
     {
-     "title": "국힘, 한준호 사과에 \"위기 모면 위한 사과쇼…즉각 사퇴해야\"",
+     "title": "靑, 한준호 논란에 \"인사청문준비단서 소명…특별한 입장 없어\"",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558985?sid=100"
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558996?sid=100"
     },
     {
-     "title": "靑, 한준호 지명 철회 여부에 “아직까지 특별한 입장 갖고 있지 않다”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706561?sid=100"
+     "title": "정점식 “한준호, 거짓말을 학벌주의 탓으로…위기 모면용 사과쇼”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308053?sid=100"
     }
    ]
   },
@@ -82,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 56,
+   "articles90": 53,
    "recent20": 6,
-   "press": 50,
-   "firstArticleAt": "2026-12-07T01:06:00.000Z",
+   "press": 49,
+   "firstArticleAt": "2026-12-07T01:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 청와대 관저 입주 후 첫 출근… 김혜경 여사 배웅",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-07T02:44:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261207114247777b3279dfb36_12"
+    },
     {
      "title": "[사진] 이 대통령 청와대 관저 입주 후 첫 출근 모습",
      "press": "ohmynews.com",
@@ -100,12 +104,6 @@
      "press": "busan.com",
      "publishedAt": "2026-12-07T02:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/082/0001410653?sid=100"
-    },
-    {
-     "title": "이 대통령, 청와대 관저 입주 뒤 첫 출근…김 여사 배웅",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-07T02:26:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546206"
     }
    ]
   },
@@ -114,30 +112,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 6,
-   "press": 40,
-   "firstArticleAt": "2026-12-07T01:05:00.000Z",
+   "articles90": 40,
+   "recent20": 4,
+   "press": 37,
+   "firstArticleAt": "2026-12-07T01:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 \"조희대 탄핵 흔들림 없이 전진\"…9일 의총서 탄핵안 보고",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-07T02:42:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905786"
+    },
+    {
+     "title": "‘曺 탄핵 정국’ 이번주 최대 분수령",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-07T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733496?sid=100"
+    },
     {
      "title": "김민석, 정청래 지도부 비판에 \"분열적 언어·태도 금물\"",
      "press": "newscj.com",
      "publishedAt": "2026-12-07T02:26:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3455276"
+    }
+   ]
+  },
+  {
+   "keyword": "크리스 헴스워스 토르 딸 출연",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 13,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T02:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방패를 내려놓은 스티브, 아버지가 된 토르…'어벤져스: 둠스데이'로 돌...",
+     "press": "withinnews.co.kr",
+     "publishedAt": "2026-12-07T02:44:00.000Z",
+     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41195"
     },
     {
-     "title": "민주 \"조희대 탄핵·청문회 슈퍼위크…黨 단일대오 필요\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558976?sid=100"
+     "title": "[종합] '어벤져스: 둠스데이', 크리스 에반스·헴스워스 귀환…마블 흥...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T02:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207112022146"
     },
     {
-     "title": "김민석 \"분열적 언어·태도 금물\"…정청래 비판 정조준",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-07T02:24:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092021"
+     "title": "'둠스데이'로 내한한 캡아·토르..'마블민국' 부활 조짐 \"韓 팬덤 중요\"...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-07T02:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003493627"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T01:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 \"대출 총량규제 근거 없어…청년·실수요자 보호장치 만들 것\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009330336?sid=100"
+    },
+    {
+     "title": "[포토] 장동혁 \"헌법질서 파괴하는 민주당이 내란정당\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-07T02:32:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750144.html"
+    },
+    {
+     "title": "장동혁 대표, 대출 총량규제 관련 발언",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T02:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000576"
     }
    ]
   },
@@ -147,30 +209,158 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T01:10:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-07T01:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스쿨존 4번 위반에 \"난폭운전\" 비판한 강유정…정작 본인은 8번 적발",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-07T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044328?sid=100"
+     "title": "'후원금 1억5000만원 전별금 지급' 강유정, 경찰 수사 착수",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-07T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143752?sid=102"
     },
     {
-     "title": "강유정 후보자 ‘1억5000만 원 전별금’ 사건 종로서 배당",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003767859?sid=102"
+     "title": "'스쿨존 난폭운전' 맹비판 했던 강유정, 본인은 스쿨존서 8차례 적발",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-07T02:40:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750152.html"
     },
     {
-     "title": "경찰, ‘정치자금법 위반 혐의’ 강유정 장관 후보자 사건 수사 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690122?sid=102"
+     "title": "\"스쿨존 난폭 운전\" 박장범 비판 강유정, 본인도 '8차례 위반'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014367444?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 베스트11 7명 배출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-07T01:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "K리그1 우승 FC서울, 베스트11 7명 배출…수비진 전원 석권",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T02:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295294"
+    },
+    {
+     "title": "K리그 시상식, 득점왕·도움왕은 울산 야고·이동경…우승팀 서울은 베...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-07T02:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180984"
+    },
+    {
+     "title": "10년 만의 K리그1 우승 서울, 베스트11 7명 배출…수비수 싹쓸이",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-07T02:32:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016483934"
+    }
+   ]
+  },
+  {
+   "keyword": "KERI 2027년 경제 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-07T01:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국경제 내년에도 3%대 후반 성장 전망…반도체 외 제조업은 정체",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-07T02:22:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261207112014190de3f0aa1be_7"
+    },
+    {
+     "title": "한경연 \"내년 한국경제 3.9% 성장\" … 반도체 호황이 견인, 산업 간 온도...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-07T02:22:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93334"
+    },
+    {
+     "title": "한국경제연구원, 내년 韓경제 3.9% 성장 전망⋯\"수출·설비투자가 견인...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-07T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217551?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T01:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시작부터 파격 19금 편성…안보현·이성민 ‘신의 구슬’, ‘문무’ 턱...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-07T02:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545605"
+    },
+    {
+     "title": "JTBC 토일드라마 '신의 구슬' 주연 안보현, 에스콰이어 한복 화보 공개",
+     "press": "esquirekorea.co.kr",
+     "publishedAt": "2026-12-07T02:36:00.000Z",
+     "link": "https://www.esquirekorea.co.kr/article/1914437"
+    },
+    {
+     "title": "[리뷰M] 첫 회부터 노출 공세…'문무' 맞대결 '신의 구슬' 출사표★★★...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-07T02:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330420"
+    }
+   ]
+  },
+  {
+   "keyword": "일본 엔",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T01:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본 엔화 환율 800원대 위협...원달러 환율 1310원대, 엔저 어디까지",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-07T02:28:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379117"
+    },
+    {
+     "title": "일본 증시, 강세 출발…닛케이 1%대 상승",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T02:16:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448305"
+    },
+    {
+     "title": "엔저에 갇힌 일본, 825조 돈 푸는 한국 … 엇갈린 경제 경고등",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-07T01:56:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750120.html"
     }
    ]
   },
@@ -179,10 +369,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T01:10:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-07T01:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -209,9 +399,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1901,
-  "matched": 984,
-  "avgLeadMin": 683,
+  "flagged": 1897,
+  "matched": 982,
+  "avgLeadMin": 684,
   "recent": [
    {
     "keyword": "대설 절기",
