@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T15:06:55.937Z",
+ "builtAt": "2026-12-07T15:16:59.265Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "테슬라·스페이스X 합병 결렬",
+   "keyword": "전도연 골든글로브 여우주연상 후보",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T13:40:00.000Z",
+   "articles90": 44,
+   "recent20": 5,
+   "press": 38,
+   "firstArticleAt": "2026-12-07T13:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴욕증시]테슬라·스페이스X 합병 협상 결렬…나스닥 1.2% ↓",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853138?sid=104"
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 4개 부문",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-07T15:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787902"
     },
     {
-     "title": "4600조원 '세기의 합병' 무산…테슬라·스페이스X 협상 결렬",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-07T14:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063674?sid=101"
+     "title": "'가능한 사랑', 골든글로브 4개 부문 후보…한국 작품 최다",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-07T15:10:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567643"
     },
     {
-     "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-07T14:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448618?sid=103"
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…‘가능한 사랑’, 4개부문...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-07T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838333?sid=104"
     }
    ]
   },
   {
-   "keyword": "전도연, 골든글로브 첫 후보",
+   "keyword": "테슬라·스페이스X 합병 무산",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 18,
+   "articles90": 22,
    "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T13:38:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-07T13:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[문화 단신] 전도연, 골든글로브 한국 첫 여우주연상 후보 外",
+     "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 12% 급락",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853139?sid=104"
+    },
+    {
+     "title": "스페이스X(SPCX), 테슬라 합병 계획 철회…독자 경영 체제 유지",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-07T15:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850730"
+    },
+    {
+     "title": "테슬라-스페이스X 합병 논의 중단…테슬라 “기업가치 평가 합의 안 돼...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559259?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이동경 K리그 MVP",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-07T13:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[축구] 이동경, 2년 연속 K리그1 MVP… 감독상 김기동",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T15:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455525"
+    },
+    {
+     "title": "V 트로피 없이 또 MVP 트로피",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-07T15:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
+    },
+    {
+     "title": "[사진] K리그 대상 시상식…이동경 MVP 2연패",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570757?sid=103"
-    },
-    {
-     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-07T14:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835812?sid=103"
-    },
-    {
-     "title": "이창동 감독 ‘가능한 사랑’, 골든글로브 4개 부문 후보",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-07T14:52:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261207234606394a"
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003570761"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-07T14:08:00.000Z",
    "exclusive": false,
@@ -103,38 +135,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-07T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001889776?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이동경 2년 MVP",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T14:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "V 트로피 없이 또 MVP 트로피",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-07T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001153763"
-    },
-    {
-     "title": "울산 이동경, 2년 연속 '최고의 선수'…서울 김기동 감독상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T14:51:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000933975"
-    },
-    {
-     "title": "이동경 2년 연속 ‘최고의 별’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-07T14:44:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/022/0004181256"
     }
    ]
   },
@@ -173,9 +173,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1848,
-  "matched": 971,
-  "avgLeadMin": 698,
+  "flagged": 1849,
+  "matched": 970,
+  "avgLeadMin": 693,
   "recent": [
    {
     "keyword": "달러 환율",
