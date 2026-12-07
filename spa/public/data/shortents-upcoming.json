@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T03:45:19.142Z",
+ "builtAt": "2026-12-07T03:55:22.297Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,145 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "크리스 헴스워스 딸, 토르 딸 출연",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 26,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-07T02:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] \"로다주=빌런\"…크리스 에반스·헴스워스, '어벤져스: 둠스데이...",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-07T03:36:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503326"
+    },
+    {
+     "title": "돌아온 크리스 에반스·로다주, 엑스맨까지…‘둠스데이’로 집결한 마...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-07T03:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003163385"
+    },
+    {
+     "title": "방패 내려놓은 캡틴·아버지 된 토르, 빌런 로다주와 격돌…'둠스데이'...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-07T03:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000787850"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 39,
+   "recent20": 9,
+   "press": 21,
+   "firstArticleAt": "2026-12-07T03:10:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "빌런 된 로다주→'원조 캡아' 귀환…'어벤져스:둠스데이', '마블민국'이...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-07T03:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642764"
+    },
+    {
+     "title": "\"어벤져스X엑스맨, 감동이었죠\"…'둠스데이', 마블의 승부수 (간담회)",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-07T03:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133032"
+    },
+    {
+     "title": "'둠스데이' 헴스워스 \"친딸과 부녀호흡, 세계관 공존 좋았다\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-07T03:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524295"
+    }
+   ]
+  },
+  {
+   "keyword": "집",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T03:01:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "'아이언맨'은 어떻게 빌런 '둠'이 됐나…마블 수장 \"로다주 집 찾아가 설...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-07T03:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328536"
+    },
+    {
+     "title": "서충주청소년문화의집 청소년·주민 참여 정책제안 행사 성료",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-12-07T03:40:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=940974"
+    },
+    {
+     "title": "집을 지으면 뜨개 인형이 이사 온다, 건설 샌드박스 ‘디거데일’ 공개",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-07T03:40:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228647"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰청장 세종 흉기 사건",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T02:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중학교 흉기 피습 이후…세종경찰, 학교·통학로 순찰 강화",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-07T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217589?sid=102"
+    },
+    {
+     "title": "흉기난동으로 드러난 취약한 학교 안전망…'경찰 출동' 비상벨 설치된다",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-07T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143759?sid=102"
+    },
+    {
+     "title": "경찰청장 \"세종 중학교 흉기 난동, 경찰 단계 미흡한 부분 없었다\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-07T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981537?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "한준호 행안부 후보 출근",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T02:18:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-07T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +171,35 @@
    ]
   },
   {
-   "keyword": "경찰청장 세종 흉기 사건",
+   "keyword": "게임",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T02:20:00.000Z",
+   "articles90": 15,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-07T03:02:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "흉기난동으로 드러난 취약한 학교 안전망…'경찰 출동' 비상벨 설치된다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-07T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143759?sid=102"
+     "title": "중고교이스포츠대회 폐막, 포천고·은메고·게임과학고 '최강' 학교 등극",
+     "press": "dailyesports.com",
+     "publishedAt": "2026-12-07T03:47:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/347/0000196964"
     },
     {
-     "title": "경찰청장 \"세종 중학교 흉기 난동, 경찰 단계 미흡한 부분 없었다\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-07T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981537?sid=102"
+     "title": "'한일 드림 플레이어즈 게임 2026', 고척돔서 6대6 무승부…김태균 MVP",
+     "press": "nextdaily.co.kr",
+     "publishedAt": "2026-12-07T03:46:00.000Z",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255761"
     },
     {
-     "title": "세종 흉기 난동이 깨운 경고...학교 안팎 범죄 차단령",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-07T03:28:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108671"
+     "title": "보드게임 애호가를 위한 상설 공간, 코리아보드게임즈 플래그십 스토어...",
+     "press": "game.dailyesports.com",
+     "publishedAt": "2026-12-07T03:46:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/347/0000196962"
     }
    ]
   },
@@ -80,13 +209,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-07T02:16:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-07T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 전선에 선 김민석 셈법",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-07T03:54:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108665"
+    },
     {
      "title": "[포토] 김민석 “민주당, 대법원장 탄핵 향해 흔들림 없이 전진”",
      "press": "ilyosisa.co.kr",
@@ -98,12 +233,6 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-07T03:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001081712?sid=100"
-    },
-    {
-     "title": "김민석 \"분열적 언어 금물\"…7일 저녁 청와대 만찬",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408623?sid=100"
     }
    ]
   },
@@ -113,10 +242,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-07T02:39:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T02:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -141,74 +270,105 @@
    ]
   },
   {
-   "keyword": "게임",
+   "keyword": "데이터 센터",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
+   "articles90": 11,
+   "recent20": 4,
    "press": 11,
-   "firstArticleAt": "2026-12-07T03:00:00.000Z",
+   "firstArticleAt": "2026-12-07T02:36:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "GS네오텍, AWS '게임데이' 보안·에이전틱 AI 부문 입상",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-07T03:42:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634069"
+     "title": "파네시아, 김병수 전 KETI 센터장 CPO 영입",
+     "press": "thelec.kr",
+     "publishedAt": "2026-12-07T03:50:00.000Z",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=66435"
     },
     {
-     "title": "KT, 자체 AI 모델로 '방탈출' 게임 구현",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009330495?sid=105"
+     "title": "LH, 임대주택 미개방 데이터 활용 확대…보증금·관리비 정보 제공",
+     "press": "betanews.net",
+     "publishedAt": "2026-12-07T03:44:00.000Z",
+     "link": "https://www.betanews.net/article/view/beta202612070081"
     },
     {
-     "title": "쇼핑몰이 거대한 추리 게임장으로… KT, 자체 AI 모델 오프라인 체험 무...",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-07T03:24:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159824"
+     "title": "국립산림품종관리센터 찾아가는 규제혁신 현장지원센터 운영",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-12-07T03:38:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=940983"
     }
    ]
   },
   {
-   "keyword": "하현승, 일구상 MVP 수상",
+   "keyword": "대설",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 25,
+   "articles90": 15,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T02:36:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-07T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사진]구자욱, 일구상 최고타자상",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-07T03:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650406"
+     "title": "[포토] 대설에도 이어지는 겨울 장마",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T03:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455311"
     },
     {
-     "title": "2026 일구상 시상식 영광의 주역들",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T03:38:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009330523"
+     "title": "[날씨] 절기 '대설' 눈 대신 비…전국에 강풍",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T03:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408633?sid=103"
+    },
+    {
+     "title": "[날씨] 절기 대설, 눈 대신 전국 비…남부 벼락·우박 동반",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933757?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "하현승 고교 MVP 수상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T02:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진]일구상 시상식, 한 자리에 모인 수상자들",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-07T03:54:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/109/0005650411"
     },
     {
      "title": "'트로피 수집' 김도영, 일구대상 수상…'SSG 이적' 구자욱 최고타자상",
      "press": "news1.kr",
      "publishedAt": "2026-12-07T03:25:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/421/0009330461"
+    },
+    {
+     "title": "MVP 김도영, 트로피 추가요…일구상 받고 \"더 좋은 선수로 성장하라는 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-07T03:22:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000642762"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1907,
+  "flagged": 1911,
   "matched": 985,
   "avgLeadMin": 697,
   "recent": [
