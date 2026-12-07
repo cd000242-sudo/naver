@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T01:24:32.847Z",
+ "builtAt": "2026-12-07T01:34:36.301Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,29 +17,61 @@
     "nate"
    ],
    "articles90": 75,
-   "recent20": 14,
-   "press": 64,
-   "firstArticleAt": "2026-12-07T00:30:00.000Z",
+   "recent20": 20,
+   "press": 65,
+   "firstArticleAt": "2026-12-07T00:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "코스맥스 '3억불 수출의 탑'…이경수 회장 금탑산업훈장",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547932?sid=101"
+     "title": "영풍, 해외 판로 넓혀 '6억불 수출의 탑' 영예",
+     "press": "ikld.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=345520"
     },
     {
-     "title": "삼천당제약, 3000만달러 수출의 탑 수상...상반기 해외 매출 2.5배↑",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-07T01:18:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321662"
+     "title": "영풍, 무역의 날 ‘6억불 수출의 탑’ 수상…아시아 판로 다변화·유럽...",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065576650845100"
     },
     {
-     "title": "삼진식품, '300만불 수출의 탑' 수상",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-07T01:18:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317065"
+     "title": "KBI코스모링크 '5천만불 수출의 탑'·KBI동국실업 '2억불 수출의 탑' 수...",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889750"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 하락 전환",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 35,
+   "recent20": 6,
+   "press": 33,
+   "firstArticleAt": "2026-12-07T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2% 오르더니 돌연 ‘빨간불’ 켠 삼전닉스…코스피 5200 깨졌다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706520?sid=101"
+    },
+    {
+     "title": "코스피 '미 AI주 위축'에 장중 5230선 약보합, 코스닥은 710선 강보합",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-07T01:24:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453813"
+    },
+    {
+     "title": "코스피, 상승 출발했지만…다시 하락 전환",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933698?sid=101"
     }
    ]
   },
@@ -48,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
+   "articles90": 33,
    "recent20": 5,
-   "press": 33,
-   "firstArticleAt": "2026-12-06T23:56:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-07T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹…GPU 특화 AI 전용 시설",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-07T01:22:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070958119900182"
+     "title": "NHN클라우드 국가 AI DC 해킹…\"개인정보 유출 미확인\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091945"
     },
     {
-     "title": "NHN클라우드도 털렸다···광주 데이터센터 해킹 당해",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-07T01:17:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645086"
+     "title": "NHN클라우드 광주리전 해킹 피해...엔비디아 GPU 취약점 노린 악성코드...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325130"
     },
     {
-     "title": "해킹 위협에 보안주 강세…휴네시온·인스피언 ‘上’ [이런국장 저런주...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-07T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690085?sid=101"
+     "title": "NHN클라우드 광주 리전 해킹… 일부 고객 서버 외부 통신 확인",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-07T01:26:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305316"
     }
    ]
   },
@@ -80,30 +112,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 14,
-   "press": 23,
+   "articles90": 41,
+   "recent20": 8,
+   "press": 25,
    "firstArticleAt": "2026-12-07T00:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"李 정부 성공 위해 단결…조희대 탄핵 흔들림 없이 전진\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-07T01:22:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173670"
+     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558904?sid=100"
     },
     {
-     "title": "김민석 \"조희대 '법원 시련' 발언은 유체이탈…흔들림 없이 탄핵 추진\"",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-07T01:22:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307649"
+     "title": "장동혁 \"조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615194?sid=100"
     },
     {
-     "title": "김민석 “조희대 탄핵 흔들림 없이 전진”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706514?sid=100"
+     "title": "김민석, 조희대 '법원 시련' 발언에 \"희대의 유체이탈 화법\"…탄핵 의지...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-07T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123038?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 이재명 대통령",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 15,
+   "press": 23,
+   "firstArticleAt": "2026-12-07T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[정부家] 이재명 대통령 ㊸ㅣ 4년 212일 만에 청와대 완전 복귀…자본시...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633955"
+    },
+    {
+     "title": "李대통령, 청와대 관저서 첫 출근…김혜경 여사 배웅",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-07T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163269?sid=100"
+    },
+    {
+     "title": "이 대통령, 빗속 '청와대 관저'에서 첫 출근…김 여사가 배웅",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408597?sid=100"
     }
    ]
   },
@@ -112,63 +177,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
+   "articles90": 35,
    "recent20": 4,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-07T00:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 \"한준호, 장관은커녕 의원직도 내려놔야\"",
+     "title": "장동혁 \"한준호, 법카 의혹까지…이재명이 인생 모델인 모양\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558907?sid=100"
+    },
+    {
+     "title": "장동혁 \"조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야\"",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-07T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615176?sid=100"
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615194?sid=100"
     },
     {
-     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-07T01:14:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173665"
-    },
-    {
-     "title": "장동혁 “조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-07T01:14:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142789"
+     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558904?sid=100"
     }
    ]
   },
   {
-   "keyword": "박진영 10억 기부",
+   "keyword": "황민현, 에이스팩토리 전속계약",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T23:58:00.000Z",
-   "exclusive": false,
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-07T00:14:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "올해도 사재 10억 내놨다…박진영, 5년간 50억 기부",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774153?sid=103"
+     "title": "황민현, 14년만 이별하더니 이종석X이준혁과 한솥밥…에이스팩토리에 새...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815357"
     },
     {
-     "title": "JYP 박진영, 취약계층 환아 치료 지원에 10억원 기부",
-     "press": "kado.net",
-     "publishedAt": "2026-12-07T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215497?sid=102"
+     "title": "황민현 플레디스 떠나 새 둥지서 2막",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-07T00:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085754"
     },
     {
-     "title": "박진영, 올해도 사재 10억원 기부..5년간 누적 50억원 ‘통 큰 나눔’",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-07T01:14:00.000Z",
-     "link": "http://www.breaknews.com/1257221"
+     "title": "황민현, 이준혁·이종석과 한솥밥…에이스팩토리에 새둥지 [공식]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-07T00:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021564"
     }
    ]
   },
@@ -178,7 +242,7 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-07T00:28:00.000Z",
    "exclusive": false,
@@ -236,137 +300,73 @@
      "link": "https://m.entertain.naver.com/article/408/0000330368"
     }
    ]
-  },
-  {
-   "keyword": "의약품 부작용 피해구제 교육",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"부작용 피해, 국가가 보상합니다\"…의사들이 직접 알린다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-07T01:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261207100923741"
-    },
-    {
-     "title": "의약품 부작용 피해구제 제도 의사 필수연수 교육에 포함",
-     "press": "ggmedinews.com",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7108"
-    },
-    {
-     "title": "의사 연수교육 '의약품 부작용 피해구제' 포함",
-     "press": "bosa.co.kr",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018188"
-    }
-   ]
-  },
-  {
-   "keyword": "이호재 별세 애도 물결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연극 거목 故 이호재 추모 물결-손녀 역 김태리도 조문",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-07T00:56:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96482"
-    },
-    {
-     "title": "김태리, '미스터 션샤인' 할아버지 故 이호재 빈소 조문…연극계 추모 ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-07T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001410873"
-    },
-    {
-     "title": "김태리도 빈소 찾아 애도…‘연극 거목’ 故 이호재 별세에 추모 물결",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005774105"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1920,
-  "matched": 983,
-  "avgLeadMin": 679,
+  "matched": 993,
+  "avgLeadMin": 685,
   "recent": [
    {
-    "keyword": "양주 아동학대 치사 선고",
-    "hitKeyword": "어린이집 아동학대 수사",
-    "hitAt": "2026-12-07T10:00:00+09:00",
-    "leadMin": 8275
+    "keyword": "김시우, 히어로 챌린지 공동 5위",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 2881
    },
    {
-    "keyword": "전도연, LA 주연상 수상",
-    "hitKeyword": "전도연 LA 주연상",
-    "hitAt": "2026-12-07T10:00:00+09:00",
-    "leadMin": 86
+    "keyword": "김시우, 히어로 공동 5위",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 2861
    },
    {
-    "keyword": "광주 데이터센터 해킹",
-    "hitKeyword": "광주 AI센터 해킹",
-    "hitAt": "2026-12-07T10:00:00+09:00",
-    "leadMin": 26
+    "keyword": "김시우, 히어로 3R 공동 6위",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 1421
    },
    {
-    "keyword": "부문 대상 수상",
-    "hitKeyword": "고윤정 대상 수상",
-    "hitAt": "2026-12-07T09:30:00+09:00",
-    "leadMin": 9182
+    "keyword": "김시우 히어로 6위 도전",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 1400
    },
    {
-    "keyword": "이호재 별세 연극계 추모",
-    "hitKeyword": "이호재 별세 추모",
-    "hitAt": "2026-12-07T09:30:00+09:00",
-    "leadMin": 26
+    "keyword": "김시우 3R 공동 6위",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 1380
    },
    {
-    "keyword": "이호재 별세 애도 물결",
-    "hitKeyword": "이호재 별세 추모",
-    "hitAt": "2026-12-07T09:30:00+09:00",
-    "leadMin": 6
+    "keyword": "김시우, 히어로 챌린지 6위",
+    "hitKeyword": "김시우 첫 출전 3위",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 1360
    },
    {
-    "keyword": "젠슨 황 조사 뉴스",
-    "hitKeyword": "젠슨 황 스캔들 조사",
-    "hitAt": "2026-12-07T09:00:00+09:00",
-    "leadMin": 76
+    "keyword": "이스라엘 아이젠코트 정부 구성",
+    "hitKeyword": "이스라엘 야권 정부 구성",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 237
    },
    {
-    "keyword": "리트 출제 위원 해고 정당",
-    "hitKeyword": "리트 출제위원 해고",
-    "hitAt": "2026-12-07T09:00:00+09:00",
-    "leadMin": 16
+    "keyword": "이스라엘 아이젠코트, 새 정부 구성",
+    "hitKeyword": "이스라엘 야권 정부 구성",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 207
    },
    {
-    "keyword": "죽음",
-    "hitKeyword": "충주 물고기 떼죽음",
-    "hitAt": "2026-12-07T08:30:00+09:00",
-    "leadMin": 5462
+    "keyword": "이스라엘 정부 구성 완료",
+    "hitKeyword": "이스라엘 야권 정부 구성",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 176
    },
    {
-    "keyword": "이강인 2호 도움!",
-    "hitKeyword": "이강인 득점 취소",
-    "hitAt": "2026-12-07T08:30:00+09:00",
-    "leadMin": 26
+    "keyword": "이스라엘 아이젠코트 연정 시한",
+    "hitKeyword": "이스라엘 야권 정부 구성",
+    "hitAt": "2026-12-07T10:30:00+09:00",
+    "leadMin": 116
    }
   ]
  }
