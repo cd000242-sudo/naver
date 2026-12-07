@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T20:49:01.765Z",
+ "builtAt": "2026-12-07T20:59:05.071Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "미국 셧다운 예산 협상",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 3,
+   "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-07T19:22:00.000Z",
+   "firstArticleAt": "2026-12-07T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 셧다운 D-4…이란전 돈줄 놓고 막판 줄다리기",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-07T20:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733738?sid=104"
+    },
     {
      "title": "트럼프 \"민주당, 셧다운 강행하면 아시아·유럽 해외 미군 이동\"",
      "press": "nocutnews.co.kr",
@@ -33,12 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-07T20:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005615666?sid=104"
-    },
-    {
-     "title": "트럼프, 민주당 압박에 “셧다운 발생 땐 아시아·유럽서 미군 빼야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T20:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570845?sid=104"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-07T19:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전도연, 韓 배우 최초 골든글로브 여우주연상 후보 올라",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T20:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853148?sid=104"
+    },
     {
      "title": "이창동 '가능한 사랑', 골든글로브 4개 부문 후보…韓 작품 최다",
      "press": "goodnews1.com",
@@ -98,12 +104,6 @@
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-07T20:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001275342?sid=104"
-    },
-    {
-     "title": "전도연, 한국배우 최초 골든글로브 여우주연상 후보…'가능한 사랑' 4관...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T20:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000934004"
     }
    ]
   },
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
+  "flagged": 1857,
   "matched": 964,
   "avgLeadMin": 676,
   "recent": [
