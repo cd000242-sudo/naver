@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T20:38:58.066Z",
+ "builtAt": "2026-12-07T20:49:01.765Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "미국 셧다운 예산 협상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-07T19:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"셧다운 발생 시 해외 주둔 미군 이동\"…예산 놓고 여·야 대치",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853146?sid=104"
+     "title": "트럼프 \"민주당, 셧다운 강행하면 아시아·유럽 해외 미군 이동\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-07T20:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217837?sid=104"
     },
     {
-     "title": "트럼프 “민주당, 셧다운 강행시 아시아·유럽 미군 이동”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014037?sid=104"
+     "title": "트럼프 \"민주, 셧다운 강행 땐 해외 미군 철수\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-07T20:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615666?sid=104"
     },
     {
-     "title": "트럼프 \"민주당 때문에 셧다운되면 아시아 포함 해외주둔 미군 철수\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T20:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009331704?sid=104"
+     "title": "트럼프, 민주당 압박에 “셧다운 발생 땐 아시아·유럽서 미군 빼야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T20:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570845?sid=104"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
+   "articles90": 7,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-07T19:11:00.000Z",
+   "firstArticleAt": "2026-12-07T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "테슬라·스페이스X, 초대형 M&A 협상 결렬···머스크 기업 제국 무산",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-07T20:40:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42100"
+    },
     {
      "title": "테슬라·스페이스X 합병 논의 결렬…“기업가치 평가 등 이견”",
      "press": "kukinews.com",
@@ -66,28 +72,27 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-07T20:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003706767?sid=104"
-    },
-    {
-     "title": "[美증시 특징주] 테슬라·스페이스X 합병 전격 결렬…테슬라 폭락",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-07T19:52:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143081"
     }
    ]
   },
   {
    "keyword": "가능한 사랑, 전도연 골든글로브 후보",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-07T19:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이창동 '가능한 사랑', 골든글로브 4개 부문 후보…韓 작품 최다",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-07T20:40:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467138"
+    },
     {
      "title": "전도연, 韓 배우 최초 골든글로브 후보 여우주연상 후보…\"특별한 순간...",
      "press": "wowtv.co.kr",
@@ -99,54 +104,47 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-07T20:25:00.000Z",
      "link": "https://m.entertain.naver.com/article/422/0000934004"
-    },
-    {
-     "title": "골든글로브 후보 전도연 \"특별한 순간...'최초' 수식어 부담\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-07T19:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443502?sid=104"
     }
    ]
   },
   {
-   "keyword": "영덕 주민 대피",
+   "keyword": "전국 겨울비 강원 눈",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-07T19:15:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T20:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한 총리, '영덕 저수지 거주민 대피' 긴급지시",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T20:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934007?sid=100"
+     "title": "[오늘 날씨] 전국 곳곳 겨울비 이어져-수도권 오후 비 그쳐⋯강원산지 ...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-07T20:48:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448312"
     },
     {
-     "title": "경북 영덕 회동저수지 제방 유실 우려…주민 대피",
+     "title": "전국 겨울비 계속…강원 산지 30㎝ 이상 폭설",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T20:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934005?sid=102"
+     "publishedAt": "2026-12-07T20:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933994?sid=103"
     },
     {
-     "title": "'12월 장마'에 영덕 저수지 제방 유실...주민 150여 명 대피",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-07T19:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443499?sid=102"
+     "title": "포근하지만 궂은 화요일…전국 곳곳 비 이어져[오늘날씨]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421694?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1859,
-  "matched": 965,
-  "avgLeadMin": 675,
+  "flagged": 1858,
+  "matched": 964,
+  "avgLeadMin": 676,
   "recent": [
    {
     "keyword": "달러 환율",
