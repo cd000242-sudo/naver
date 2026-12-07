@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T02:24:51.772Z",
+ "builtAt": "2026-12-07T02:34:55.276Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,68 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "한준호 장관 후보자",
+   "keyword": "수출의 탑 수상",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 75,
-   "recent20": 34,
-   "press": 54,
-   "firstArticleAt": "2026-12-07T01:48:00.000Z",
+   "articles90": 73,
+   "recent20": 22,
+   "press": 58,
+   "firstArticleAt": "2026-12-07T01:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에버스핀, SW 원천기술로 '300만불 수출의 탑' 수상",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-07T02:32:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242553"
+    },
+    {
+     "title": "효성 계열사, 무역의 날 수출의 탑 및 석탑산업훈장 동반 수상",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-07T02:30:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105440"
+    },
+    {
+     "title": "비마이프렌즈, 700만불 수출의 탑 수상",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-07T02:30:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890980"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 후보자",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 73,
+   "recent20": 33,
+   "press": 50,
+   "firstArticleAt": "2026-12-07T01:55:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 한준호에 \"삶 자체가 가식·거짓\"…낙마 총공세",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-07T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981528?sid=100"
+     "title": "한준호 후보자의 어설픈 해명…사퇴 여부에는 '묵묵부답'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421246?sid=102"
     },
     {
-     "title": "한준호 애널리스트 논란…명함보다 중요한 실제 업무",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T02:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295270"
+     "title": "국힘, 한준호 사과에 \"위기 모면 위한 사과쇼…즉각 사퇴해야\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558985?sid=100"
     },
     {
-     "title": "김민석 \"한준호, 잘못한 건 사과하고 의혹은 소명하길\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-07T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538575?sid=100"
+     "title": "靑, 한준호 지명 철회 여부에 “아직까지 특별한 입장 갖고 있지 않다”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706561?sid=100"
     }
    ]
   },
@@ -48,171 +82,149 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 55,
+   "articles90": 56,
    "recent20": 6,
-   "press": 46,
-   "firstArticleAt": "2026-12-07T00:57:00.000Z",
+   "press": 50,
+   "firstArticleAt": "2026-12-07T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 청와대 관저 첫 출근…계엄 불명예 '한남동 시대' 막 내려",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-07T02:12:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317077"
+     "title": "[사진] 이 대통령 청와대 관저 입주 후 첫 출근 모습",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-07T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538579?sid=100"
     },
     {
-     "title": "이 대통령 지지율, 직업별로 분석해봤더니...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-07T02:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180976"
+     "title": "이 대통령, 청와대 관저서 첫 출근… 김혜경 여사와 다정한 모습 보이기...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-07T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410653?sid=100"
     },
     {
-     "title": "李대통령, 靑 관저서 첫 출근…김혜경 여사 배웅",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-07T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493936?sid=100"
+     "title": "이 대통령, 청와대 관저 입주 뒤 첫 출근…김 여사 배웅",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-07T02:26:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546206"
     }
    ]
   },
   {
-   "keyword": "학교",
+   "keyword": "김민석 조희대 탄핵",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 44,
+   "recent20": 6,
+   "press": 40,
+   "firstArticleAt": "2026-12-07T01:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석, 정청래 지도부 비판에 \"분열적 언어·태도 금물\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T02:26:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455276"
+    },
+    {
+     "title": "민주 \"조희대 탄핵·청문회 슈퍼위크…黨 단일대오 필요\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-07T02:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558976?sid=100"
+    },
+    {
+     "title": "김민석 \"분열적 언어·태도 금물\"…정청래 비판 정조준",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-07T02:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092021"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 14,
-   "recent20": 14,
-   "press": 14,
-   "firstArticleAt": "2026-12-07T02:12:00.000Z",
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "양산시 학교 밖 청소년지원센터 우수기관 선정",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-07T02:22:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2021529"
+     "title": "스쿨존 4번 위반에 \"난폭운전\" 비판한 강유정…정작 본인은 8번 적발",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-07T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044328?sid=100"
     },
     {
-     "title": "경기 학교 조리종사자 460명 늘린다…1인당 급식인원 부담 완화",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-07T02:20:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338730"
+     "title": "강유정 후보자 ‘1억5000만 원 전별금’ 사건 종로서 배당",
+     "press": "donga.com",
+     "publishedAt": "2026-12-07T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003767859?sid=102"
     },
     {
-     "title": "‘충남학교 안전 취약’…교원 90.8% ‘외부인 확인없이 건물안까지 출...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014367358?sid=102"
+     "title": "경찰, ‘정치자금법 위반 혐의’ 강유정 장관 후보자 사건 수사 착수",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-07T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690122?sid=102"
     }
    ]
   },
   {
-   "keyword": "이강인 시즌 도움 2호",
+   "keyword": "산업은행 고객정보 유출 가능성",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T01:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오현규, 후반 교체 투입돼 2골 1도움 ‘폭발’…베식타시는 6-2 대승",
-     "press": "donga.com",
-     "publishedAt": "2026-12-07T02:09:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/020/0003767856"
-    },
-    {
-     "title": "이럴 수가! 이강인 시즌 2호 도움에도 西 매체 냉정 평가…\"기대하는 만...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-07T02:03:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004131094"
-    },
-    {
-     "title": "이강인 리그 2호 도움 폭발+환상적인 오버헤드킥 득점은 취소...아틀레티...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-07T01:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/477/0000642711"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T01:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 안보현 방패, 최강록 화살에 뚫렸다..충격의 엔딩",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-07T02:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650339"
-    },
-    {
-     "title": "강말금, 이성민과 애틋한 부부 호흡…'신의 구슬' 합류",
-     "press": "atstar1.com",
-     "publishedAt": "2026-12-07T02:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/415/0000054558"
-    },
-    {
-     "title": "'신의 구슬' 수현, 안보현에 절연 통보",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-07T02:06:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612070197"
-    }
-   ]
-  },
-  {
-   "keyword": "샘 올트먼",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-07T01:19:00.000Z",
+   "firstArticleAt": "2026-12-07T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "샘 올트먼 \"AI 특이점 임박\"…암호 취약점 발견, 개발 제한 논의",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T02:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16295269"
-    },
-    {
-     "title": "샘 올트먼 오픈AI CEO \"AI 특이점 눈앞\"…1,000년 과학 발전 1년으로 압축...",
+     "title": "산업은행 해킹에 금융정보 무더기 노출…주민번호·계좌정보까지 유출",
      "press": "jemin.com",
-     "publishedAt": "2026-12-07T01:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850569"
+     "publishedAt": "2026-12-07T02:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850583"
     },
     {
-     "title": "올트먼 \"美정부가 AI 암호 연구 주도…공개 시점·검증 방식도 결정\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009330159?sid=101"
+     "title": "산업은행 해커에 고객 주민번호·계좌번호·직장주소까지 털렸다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421189?sid=101"
+    },
+    {
+     "title": "산업은행 해킹에 주민번호·계좌번호까지 유출…13개 항목 피해 확인",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-07T01:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163268?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1903,
+  "flagged": 1901,
   "matched": 984,
   "avgLeadMin": 683,
   "recent": [
+   {
+    "keyword": "대설 절기",
+    "hitKeyword": "대설 절기 겨울비",
+    "hitAt": "2026-12-07T11:30:00+09:00",
+    "leadMin": 116
+   },
+   {
+    "keyword": "학교",
+    "hitKeyword": "학교 비상벨 설치",
+    "hitAt": "2026-12-07T11:30:00+09:00",
+    "leadMin": 25
+   },
    {
     "keyword": "조진웅 제외한 두번째 시그널 공개",
     "hitKeyword": "두번째 시그널 첫 방송",
@@ -260,18 +272,6 @@
     "hitKeyword": "김시우 첫 출전 3위",
     "hitAt": "2026-12-07T10:30:00+09:00",
     "leadMin": 1380
-   },
-   {
-    "keyword": "김시우, 히어로 챌린지 6위",
-    "hitKeyword": "김시우 첫 출전 3위",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 1360
-   },
-   {
-    "keyword": "이스라엘 아이젠코트 정부 구성",
-    "hitKeyword": "이스라엘 야권 정부 구성",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 237
    }
   ]
  }
