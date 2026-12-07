@@ -29,9 +29,9 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "가능한 사랑 골든글로브 4개 부문 후보",
-          "title": "가능한 사랑 골든글로브 4개 부문 후보",
-          "rawKeyword": "가능한 사랑 골든글로브 4개 부문 후보",
+          "keyword": "가능한 사랑 골든글로브 4개 후보",
+          "title": "가능한 사랑 골든글로브 4개 후보",
+          "rawKeyword": "가능한 사랑 골든글로브 4개 후보",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
@@ -50,23 +50,23 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "영덕 주민 대피",
-          "title": "영덕 주민 대피",
-          "rawKeyword": "영덕 주민 대피",
+          "keyword": "미국 셧다운 예산 협상",
+          "title": "미국 셧다운 예산 협상",
+          "rawKeyword": "미국 셧다운 예산 협상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "영덕 날씨",
-            "영덕 가볼만한곳",
-            "영덕 맛집",
-            "영덕 파나크",
-            "영덕 숙소",
-            "영덕 소노벨",
-            "영덕군청",
-            "영덕 펜션"
+            "미국 셧다운",
+            "미국 셧다운 기간",
+            "미국 환율",
+            "미국증시",
+            "미국시간",
+            "미국구글",
+            "미국 금리",
+            "미국 이란 전쟁"
           ],
-          "expansionSeed": "영덕"
+          "expansionSeed": "미국"
         },
         {
           "id": "naver-4",
@@ -92,32 +92,74 @@
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "한준호 학력 부풀리기 사과",
-          "title": "한준호 학력 부풀리기 사과",
-          "rawKeyword": "한준호 학력 부풀리기 사과",
+          "keyword": "계약결혼",
+          "title": "계약결혼",
+          "rawKeyword": "계약결혼",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "한준호 학력",
+            "계약결혼 출연진",
+            "계약결혼 편성표",
+            "계약결혼 상철",
+            "계약결혼 여자",
+            "계약결혼 영철",
+            "계약결혼 ott",
+            "계약결혼 상철 직업",
+            "계약결혼 mc"
+          ],
+          "expansionSeed": "계약결혼"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "한준호 제보 의혹 제기",
+          "title": "한준호 제보 의혹 제기",
+          "rawKeyword": "한준호 제보 의혹 제기",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
             "한준호 나무위키",
             "한준호의원",
             "행안부장관 한준호",
             "한준호 아나운서",
             "한준호 국회의원",
+            "한준호 학력",
             "한준호 프로필",
             "한준호 행안부장관"
           ],
           "expansionSeed": "한준호"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "우리들의 발라드2",
+          "title": "우리들의 발라드2",
+          "rawKeyword": "우리들의 발라드2",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "우리들의 발라드2 재방송",
+            "우리들의 발라드2 방청",
+            "우리들의 발라드2 박진서",
+            "우리들의 발라드2 김소연",
+            "우리들의 발라드2 출연진",
+            "우리들의 발라드2 세미파이널",
+            "우리들의 발라드2 탑6",
+            "우리들의 발라드2 박예승"
+          ],
+          "expansionSeed": "우리들의 발라드2"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "울진 지진 발생",
           "title": "울진 지진 발생",
           "rawKeyword": "울진 지진 발생",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "울진 날씨",
@@ -132,88 +174,46 @@
           "expansionSeed": "울진"
         },
         {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "LF몰 개인정보 유출",
-          "title": "LF몰 개인정보 유출",
-          "rawKeyword": "LF몰 개인정보 유출",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "개인정보유출",
-            "유출 뜻",
-            "기무세딘 유출",
-            "정보유출",
-            "트로스트 유출",
-            "우체국 유출",
-            "우체국 정보유출",
-            "유출병"
-          ],
-          "expansionSeed": "LF몰"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "조진웅과 시그널 포스터",
-          "title": "조진웅과 시그널 포스터",
-          "rawKeyword": "조진웅과 시그널 포스터",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "인테리어포스터",
-            "포스터디자인",
-            "패브릭포스터",
-            "포스터만들기",
-            "포스터그리기",
-            "포스터제작",
-            "방탄포스터",
-            "시그널 시즌2"
-          ],
-          "expansionSeed": "포스터"
-        },
-        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "미국 셧다운 예산 협상",
-          "title": "미국 셧다운 예산 협상",
-          "rawKeyword": "미국 셧다운 예산 협상",
+          "keyword": "코로나 바이러스",
+          "title": "코로나 바이러스",
+          "rawKeyword": "코로나 바이러스",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "미국 셧다운",
-            "미국 셧다운 기간",
-            "미국 환율",
-            "미국증시",
-            "미국시간",
-            "미국구글",
-            "미국 금리",
-            "미국 이란 전쟁"
+            "코로나 바이러스 종류",
+            "고양이 코로나바이러스",
+            "코로나바이러스 기원",
+            "코로나바이러스 격리",
+            "코로나바이러스사멸기간",
+            "코로나바이러스생존기간",
+            "코로나바이러스감염증-19",
+            "코로나바이러스 크기"
           ],
-          "expansionSeed": "미국"
+          "expansionSeed": "코로나 바이러스"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "이동경 2년 연속 MVP",
-          "title": "이동경 2년 연속 MVP",
-          "rawKeyword": "이동경 2년 연속 MVP",
+          "keyword": "신의 구슬",
+          "title": "신의 구슬",
+          "rawKeyword": "신의 구슬",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "이동경 와이프",
-            "이동경 나무위키",
-            "이동경 박예린",
-            "이동경 연봉",
-            "이동경 이적",
-            "이동경작명소",
-            "공룡의 이동경로",
-            "이동경로 타임라인"
+            "신의 구슬 ott",
+            "신의 구슬 몇부작",
+            "신의 구슬 등장인물",
+            "신의 구슬 나무위키",
+            "신의 구슬 재방송",
+            "신의 구슬 원작",
+            "신의 구슬 넷플릭스",
+            "신의 구슬 시청률"
           ],
-          "expansionSeed": "이동경"
+          "expansionSeed": "신의 구슬"
         }
       ]
     },
@@ -431,23 +431,16 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "여전히 찬란하게 시사회",
-          "title": "여전히 찬란하게 시사회",
-          "rawKeyword": "여전히 찬란하게 시사회",
+          "keyword": "김혜경 여사",
+          "title": "김혜경 여사",
+          "rawKeyword": "김혜경 여사",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "여전히 찬란하게",
-            "여전히 찬란하게 ott",
-            "여전히 찬란하게 예매",
-            "여전히 찬란하게 영화",
-            "여전히 찬란하게 결말",
-            "찬란하게 강렬하게",
-            "천천히 찬란하게",
-            "영화 찬란하게"
+            "김혜경여사"
           ],
-          "expansionSeed": "찬란하게"
+          "expansionSeed": "김혜경 여사"
         },
         {
           "id": "nate-2",
@@ -473,32 +466,11 @@
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "우리은행 5연승 박지수",
-          "title": "우리은행 5연승 박지수",
-          "rawKeyword": "우리은행 5연승 박지수",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "박지수 농구",
-            "박지수 축구선수",
-            "박지수헤어",
-            "농구 박지수",
-            "농구선수 박지수",
-            "이노하스 박지수",
-            "우리은행 고객센터",
-            "우리은행 atm"
-          ],
-          "expansionSeed": "박지수"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
           "keyword": "용인 기흥구 1단계",
           "title": "용인 기흥구 1단계",
           "rawKeyword": "용인 기흥구 1단계",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "nate",
           "expansions": [
             "용인 날씨",
@@ -513,24 +485,46 @@
           "expansionSeed": "용인"
         },
         {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "은퇴 조진웅",
+          "title": "은퇴 조진웅",
+          "rawKeyword": "은퇴 조진웅",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "조진웅 소년범",
+            "조진웅 근황",
+            "조진웅 이슈",
+            "조진웅 시그널2",
+            "조진웅 나무위키",
+            "조진웅 복귀",
+            "조진웅 죄",
+            "시그널2 조진웅"
+          ],
+          "expansionSeed": "조진웅"
+        },
+        {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "탄핵 반대",
-          "title": "탄핵 반대",
-          "rawKeyword": "탄핵 반대",
+          "keyword": "이호재",
+          "title": "이호재",
+          "rawKeyword": "이호재",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "탄핵 반대 청원",
-            "탄핵 반대 집회",
-            "탄핵 반대 뜻",
-            "탄핵 반대 시위",
-            "탄핵 반대 투표",
-            "탄핵반대의뜻",
-            "탄핵반대시위장소"
+            "이호재 배우",
+            "배우 이호재",
+            "이호재 감독",
+            "이호재 별세",
+            "이호재 축구선수",
+            "이호재 나무위키",
+            "원로배우 이호재",
+            "배우 이호재 별세"
           ],
-          "expansionSeed": "탄핵 반대"
+          "expansionSeed": "이호재"
         }
       ]
     },
@@ -2045,11 +2039,185 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+          "title": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+          "rawKeyword": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+          "description": "스타뉴스 최신 기사 · '암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120722033250780",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "투병 뜻",
+            "김우빈 투병",
+            "윤도현 투병",
+            "정연주 투병",
+            "임현식 투병",
+            "투병부부",
+            "암투병",
+            "투병일기"
+          ],
+          "expansionSeed": "투병",
+          "ago": "8분 전",
+          "agoMinutes": 8,
+          "publishedLabel": "2026-12-07T21:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120722033250780_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격' 최신 이슈와 핵심 내용 정리",
+              "home": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격', '암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격' 관련 확인할 점",
+              "topic": "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/08/2026120722033250780",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120722033250780_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'암 투병' 아내에 '커피 관장' 제안→\"환자 코스프레\" 막말..오은영도 '충격'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-07T21:09:34.875Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+          "title": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+          "rawKeyword": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+          "description": "스타뉴스 최신 기사 · '16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/08/2026120800285244338",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "시달려서뜻",
+            "안티팬 뜻",
+            "안티팬 영어로",
+            "안티팬과결혼했다",
+            "안티팬 웹툰",
+            "안티팬클럽",
+            "안티패닉 뜻",
+            "안티팬 드라마"
+          ],
+          "expansionSeed": "안티팬",
+          "ago": "28분 전",
+          "agoMinutes": 28,
+          "publishedLabel": "2026-12-07T20:40:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120800285244338_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\" 최신 이슈와 핵심 내용 정리",
+              "home": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\", '16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\" 관련 확인할 점",
+              "topic": "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/08/2026120800285244338",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120800285244338_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'16세 데뷔' 간미연, 안티팬에 시달려 \"성인만 데뷔했으면\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-07T21:09:34.875Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+          "title": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+          "rawKeyword": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+          "description": "스타뉴스 최신 기사 · '라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/08/2026120800255458013",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "유연석 나무위키",
+            "유연석 드라마",
+            "유연석 서현진",
+            "유연석 채수빈",
+            "유연석 문가영",
+            "유연석 라이어",
+            "라이어 유연석",
+            "유연석 프로필"
+          ],
+          "expansionSeed": "유연석",
+          "ago": "38분 전",
+          "agoMinutes": 38,
+          "publishedLabel": "2026-12-07T20:30:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120800255458013_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\" 최신 이슈와 핵심 내용 정리",
+              "home": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\", '라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\" 관련 확인할 점",
+              "topic": "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/08/2026120800255458013",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120800255458013_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'라이어' 유연석, 성범죄자 연기 심경 \"심리적으로 힘들어..쉽지 않았다\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-07T21:09:34.875Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "'신민아♥' 김우빈, 외박 제안 거절 \"결혼해서 어려워\"",
           "title": "'신민아♥' 김우빈, 외박 제안 거절 \"결혼해서 어려워\"",
           "rawKeyword": "'신민아♥' 김우빈, 외박 제안 거절 \"결혼해서 어려워\"",
           "description": "스타뉴스 최신 기사 · '신민아♥' 김우빈, 외박 제안 거절 \"결혼해서 어려워\"",
-          "priority": 100,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/08/2026120723513645595",
           "sourceLabel": "스타뉴스",
@@ -2064,8 +2232,8 @@
             "김우빈 신민아"
           ],
           "expansionSeed": "신민아",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-07T15:28:33.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120723513645595_1.jpg",
           "insight": {
@@ -2101,13 +2269,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡",
           "title": "'소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡",
           "rawKeyword": "'소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡",
           "description": "스타뉴스 최신 기사 · '소년범 전력' 조진웅, 1·2회 내내 맹활약..김혜수x이제훈x안재홍과 연기 호흡",
-          "priority": 99,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/08/2026120722544765675",
           "sourceLabel": "스타뉴스",
@@ -2122,8 +2290,8 @@
             "호흡기"
           ],
           "expansionSeed": "조진웅",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-07T15:19:02.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120722544765675_1.jpg",
           "insight": {
@@ -2159,13 +2327,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'재혼' 김새롬, 혼인신고 후 \"임산부 대비해 논알코올 시음\"..2세 준비 돌입",
           "title": "'재혼' 김새롬, 혼인신고 후 \"임산부 대비해 논알코올 시음\"..2세 준비 돌입",
           "rawKeyword": "'재혼' 김새롬, 혼인신고 후 \"임산부 대비해 논알코올 시음\"..2세 준비 돌입",
           "description": "스타뉴스 최신 기사 · '재혼' 김새롬, 혼인신고 후 \"임산부 대비해 논알코올 시음\"..2세 준비 돌입",
-          "priority": 98,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120723303692477",
           "sourceLabel": "스타뉴스",
@@ -2216,13 +2384,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "'환연3' 최창진♥이유정, 재결합 후 불거진 결별설 종결..볼 맞대고 '다정'",
           "title": "'환연3' 최창진♥이유정, 재결합 후 불거진 결별설 종결..볼 맞대고 '다정'",
           "rawKeyword": "'환연3' 최창진♥이유정, 재결합 후 불거진 결별설 종결..볼 맞대고 '다정'",
           "description": "스타뉴스 최신 기사 · '환연3' 최창진♥이유정, 재결합 후 불거진 결별설 종결..볼 맞대고 '다정'",
-          "priority": 97,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/07/2026120723191618858",
           "sourceLabel": "스타뉴스",
@@ -2273,13 +2441,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "김영희, 300만원으로 결혼 \"청년 대출로 전셋집..가구 하나 못 사\"",
           "title": "김영희, 300만원으로 결혼 \"청년 대출로 전셋집..가구 하나 못 사\"",
           "rawKeyword": "김영희, 300만원으로 결혼 \"청년 대출로 전셋집..가구 하나 못 사\"",
           "description": "스타뉴스 최신 기사 · 김영희, 300만원으로 결혼 \"청년 대출로 전셋집..가구 하나 못 사\"",
-          "priority": 96,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120722500331085",
           "sourceLabel": "스타뉴스",
@@ -2330,13 +2498,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "조진웅 무편집 등장→김혜수는 '쓰레기 검사'로..뒤바뀐 세 사람 운명",
           "title": "조진웅 무편집 등장→김혜수는 '쓰레기 검사'로..뒤바뀐 세 사람 운명",
           "rawKeyword": "조진웅 무편집 등장→김혜수는 '쓰레기 검사'로..뒤바뀐 세 사람 운명",
           "description": "스타뉴스 최신 기사 · 조진웅 무편집 등장→김혜수는 '쓰레기 검사'로..뒤바뀐 세 사람 운명",
-          "priority": 95,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/07/2026120721581192922",
           "sourceLabel": "스타뉴스",
@@ -2387,13 +2555,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'말자쇼' 세 아이 아빠, 얼마나 동안이길래?..쏟아진 중매 제안",
           "title": "'말자쇼' 세 아이 아빠, 얼마나 동안이길래?..쏟아진 중매 제안",
           "rawKeyword": "'말자쇼' 세 아이 아빠, 얼마나 동안이길래?..쏟아진 중매 제안",
           "description": "스타뉴스 최신 기사 · '말자쇼' 세 아이 아빠, 얼마나 동안이길래?..쏟아진 중매 제안",
-          "priority": 94,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120722182963927",
           "sourceLabel": "스타뉴스",
@@ -2442,180 +2610,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-07T20:09:39.441Z"
           }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-          "title": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-          "rawKeyword": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-          "description": "스타뉴스 최신 기사 · '소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/07/2026120721531259410",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "무전 레시피",
-            "무전기",
-            "무전취식",
-            "업무용 무전기",
-            "모토로라 무전기",
-            "무전기메카",
-            "생활무전기",
-            "더좋은무전기"
-          ],
-          "expansionSeed": "조진웅",
-          "ago": "2026.12.07 ・ 22:36",
-          "publishedLabel": "2026-12-07T13:36:55.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120721531259410_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전 최신 이슈와 핵심 내용 정리",
-              "home": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전, '소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전 관련 확인할 점",
-              "topic": "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/07/2026120721531259410",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120721531259410_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'소년범 전력' 조진웅, 통편집 없었다..안재홍과 첫 무전"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-07T20:09:39.441Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-          "title": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-          "rawKeyword": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-          "description": "스타뉴스 최신 기사 · '결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120722065823384",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "16년생 나이",
-            "16년생 띠",
-            "16년생",
-            "발베니 16년",
-            "라가불린 16년",
-            "몰트락 16년",
-            "글렌모렌지 16년",
-            "글렌피딕 16년"
-          ],
-          "expansionSeed": "결혼",
-          "ago": "2026.12.07 ・ 22:19",
-          "publishedLabel": "2026-12-07T13:19:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120722065823384_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\" 최신 이슈와 핵심 내용 정리",
-              "home": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\", '결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\" 관련 확인할 점",
-              "topic": "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120722065823384",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120722065823384_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'결혼 16년 차' 민영기♥이현경, 외출할 때마다 뽀뽀 \"우리의 루틴\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-07T20:09:39.441Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-          "title": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-          "rawKeyword": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-          "description": "스타뉴스 최신 기사 · 박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120721022729933",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "박중훈 배우",
-            "박중훈 나무위키",
-            "박중훈 노래",
-            "박중훈 영화",
-            "안성기 박중훈",
-            "박중훈 안성기",
-            "박중훈 정유미",
-            "안성기 박중훈 영화"
-          ],
-          "expansionSeed": "박중훈",
-          "ago": "2026.12.07 ・ 22:12",
-          "publishedLabel": "2026-12-07T13:12:02.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120721022729933_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\" 최신 이슈와 핵심 내용 정리",
-              "home": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\", 박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\" 관련 확인할 점",
-              "topic": "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/07/2026120721022729933",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026120721022729933_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "박중훈 \"故 안성기, 내 지적에 '예민하지 말 것' 쪽지..6개월 간직해\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-07T20:09:39.441Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-07T20:11:52.776Z"
+  "updatedAt": "2026-12-07T21:11:28.865Z"
 }
