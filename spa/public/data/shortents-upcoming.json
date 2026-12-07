@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T01:04:26.821Z",
+ "builtAt": "2026-12-07T01:14:29.753Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "수출의 탑 수상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 79,
-   "recent20": 25,
-   "press": 63,
-   "firstArticleAt": "2026-12-07T00:18:00.000Z",
+   "articles90": 80,
+   "recent20": 20,
+   "press": 64,
+   "firstArticleAt": "2026-12-07T00:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "손창환 하나에어로 대표, '무역의 날' 산업부장관표창 수상",
+     "title": "부산 어묵의 세계화… 삼진식품, 무역의 날 '300만불 수출의 탑' 수상",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005852786?sid=102"
+    },
+    {
+     "title": "지슨, 122만 달러 수출… '100만 달러 수출의 탑' 수상",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-07T01:10:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328918"
+    },
+    {
+     "title": "삼천당제약, 3000만불 '수출의 탑'…\"공급망 확대\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-07T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366889?sid=101"
-    },
-    {
-     "title": "안랩, 무역의 날 '2000만불 수출의 탑' 수상…ICT '특별탑'까지 2관왕",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-07T01:02:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261207500100"
-    },
-    {
-     "title": "KT&G, 9년 만에 수출 기록 경신…'9억불 수출의 탑' 수상",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-07T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003493879?sid=103"
+     "publishedAt": "2026-12-07T01:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014366928?sid=102"
     }
    ]
   },
@@ -47,62 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-06T23:36:00.000Z",
+   "articles90": 35,
+   "recent20": 6,
+   "press": 33,
+   "firstArticleAt": "2026-12-06T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "NHN클라우드, 광주 데이터센터 해킹…\"개인정보 유출 확인 안 돼\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-07T01:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027734"
+     "title": "해킹 위협에 보안주 강세…휴네시온·인스피언 ‘上’ [이런국장 저런주...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-07T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690085?sid=101"
     },
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹…개인정보 유출은 미확인",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-07T01:00:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197545"
+     "title": "전남광주 국가 AI 데이터센터 해킹 사실 확인…市, 직접 피해 없어",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-07T01:06:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931485"
     },
     {
-     "title": "NHN클라우드 광주 데이터센터 해킹 사고 발생, GPU 취약점 악용",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-07T00:56:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453802"
+     "title": "NHN클라우드 광주 데이터센터 해킹…고객 서버 외부 통신 흔적 포착",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-07T01:06:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126312"
     }
    ]
   },
   {
-   "keyword": "박진영 10억 기부",
+   "keyword": "지지율 35.3% 국힘",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 19,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-06T23:40:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-06T23:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박진영, 이단 논란 속 올해도 10억 기부…‘5년간 50억’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-07T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733362?sid=103"
-    },
-    {
-     "title": "박진영, 취약계층 환아에 10억원 쾌척…5년간 누적 50억원",
-     "press": "yna.co.kr",
+     "title": "李대통령 지지율, 1.0%p 하락 35.3%…민주 32.2%·국힘 42.7%",
+     "press": "goodkyung.com",
      "publishedAt": "2026-12-07T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016483550?sid=103"
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294247"
     },
     {
-     "title": "박진영, 올해도 사재 10억 냈다..5년간 50억 통 큰 기부",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-07T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650274"
+     "title": "李대통령 지지율, 1.0%p 하락 35.3%···민주 32.2%·국힘 42.7% 4주연속...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-07T00:56:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161662"
+    },
+    {
+     "title": "국힘 42.7% 민주 32.2%...李 지지율 1.0%p 하락 35.3%",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-07T00:54:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732570"
+    }
+   ]
+  },
+  {
+   "keyword": "황민현, 에이스팩토리 전속계약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-06T23:45:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황민현, 14년만 이별하더니 이종석X이준혁과 한솥밥…에이스팩토리에 새...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815357"
+    },
+    {
+     "title": "황민현 플레디스 떠나 새 둥지서 2막",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-07T00:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085754"
+    },
+    {
+     "title": "황민현, 이준혁·이종석과 한솥밥…에이스팩토리에 새둥지 [공식]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-07T00:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021564"
     }
    ]
   },
@@ -111,30 +143,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 8,
-   "press": 10,
-   "firstArticleAt": "2026-12-06T23:36:00.000Z",
+   "articles90": 27,
+   "recent20": 9,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T00:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"좋은 아침입니다\" 李대통령, 靑관저서 첫 출근…金여사, 빗속 배웅(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009329984?sid=100"
+     "title": "‘직주근접’ 李대통령, 靑관저서 첫 밤 보내고 여민관으로 출근",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706507?sid=100"
     },
     {
-     "title": "[현장연결] 이 대통령, 청와대 관저 입주 뒤 첫 출근길",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933683?sid=100"
+     "title": "[전격시사] 서영교 더불어민주당 의원 - ““이재명 정부 성공 위해, 친...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012307918?sid=100"
     },
     {
-     "title": "이 대통령, 靑 관저서 첫 출근...김혜경 여사 배웅",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-07T00:57:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501272"
+     "title": "李대통령, 靑 관저→집무실 첫 출근…손 꼭 잡은 김혜경 여사, 우산 속 ...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451541?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박진영 10억 기부",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-06T23:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "5년간 누적 50억원…취약계층 환아에 10억 기부한 박진영",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774151?sid=102"
+    },
+    {
+     "title": "박진영, 취약계층 환아에 10억 기부…\"아이들 도울 수 있어 감사해\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-07T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133024"
+    },
+    {
+     "title": "JYP 박진영, 올해도 사제 10억 기부…취약계층 환아 위해 5년간 총 50억 ...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-07T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815356"
     }
    ]
   },
@@ -144,10 +208,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-06T23:44:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-06T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 5,
+   "articles90": 19,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-07T00:11:00.000Z",
+   "firstArticleAt": "2026-12-07T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,14 +268,46 @@
    ]
   },
   {
+   "keyword": "의약품 부작용 피해구제 교육",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-06T23:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "의사 연수교육 '의약품 부작용 피해구제' 포함",
+     "press": "bosa.co.kr",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018188"
+    },
+    {
+     "title": "의약품 부작용 피해구제 제도 의사 필수연수 교육에 포함",
+     "press": "ggmedinews.com",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7108"
+    },
+    {
+     "title": "식약처, 의약품 부작용 피해구제, 의사 필수연수 교육에 포함",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T00:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000267"
+    }
+   ]
+  },
+  {
    "keyword": "이호재 별세 애도 물결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-06T23:35:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -234,45 +330,13 @@
      "link": "https://m.entertain.naver.com/article/009/0005774105"
     }
    ]
-  },
-  {
-   "keyword": "의약품 부작용 피해구제 교육",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-06T23:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "식약처, 의약품 부작용 피해구제, 의사 필수연수 교육에 포함",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T00:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000267"
-    },
-    {
-     "title": "의사 필수연수 교육에 '의약품 부작용 피해구제' 과정 신설",
-     "press": "medicaltimes.com",
-     "publishedAt": "2026-12-07T00:40:00.000Z",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172384&ref=naverpc"
-    },
-    {
-     "title": "의사 필수연수에 피해구제 제도 교육 포함",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-07T00:30:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085742"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1928,
-  "matched": 988,
-  "avgLeadMin": 680,
+  "flagged": 1921,
+  "matched": 984,
+  "avgLeadMin": 683,
   "recent": [
    {
     "keyword": "양주 아동학대 치사 선고",
