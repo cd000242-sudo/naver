@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T17:17:44.887Z",
+ "builtAt": "2026-12-07T17:27:48.132Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "테슬라 스페이스X 합병 무산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T16:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T17:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261208000002"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-07T16:56:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
+    },
+    {
+     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014368970?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "미국 셧다운 예산 협상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T15:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-07T16:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,16 +61,16 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009331673?sid=104"
     },
     {
-     "title": "미국 셧다운 시한 임박‥\"이란전 예산 최대쟁점, 합의시간 부족\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540574?sid=104"
-    },
-    {
      "title": "미국 셧다운 시한 임박…“이란전 예산 최대쟁점, 합의시간 부족”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-07T16:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012308629?sid=104"
+    },
+    {
+     "title": "미국 셧다운 시한 임박‥\"이란전 예산 최대쟁점, 합의시간 부족\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540574?sid=104"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T15:51:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-07T16:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,99 +107,34 @@
    ]
   },
   {
-   "keyword": "테슬라 스페이스X 합병 무산",
+   "keyword": "전국 겨울비 강원 눈",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2026-12-07T16:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-07T16:56:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
+     "title": "'이례적 겨울비' 이번 주도 계속...수요일 강원 산간 폭설",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T17:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443488?sid=103"
     },
     {
-     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T16:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014368970?sid=104"
+     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
     },
     {
-     "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-07T16:20:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448402"
-    }
-   ]
-  },
-  {
-   "keyword": "영덕 회동저수지 주민 대피",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T15:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[종합] '겨울 폭우' 영덕 회동저수지 방수로 벽체 붕괴…주민 115명 대피...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T16:13:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000006"
-    },
-    {
-     "title": "때아닌 겨울 폭우에 곳곳 몸살… 영덕·포항 주민 대피",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455509"
-    },
-    {
-     "title": "겨울비에 영덕 회동저수지 방수로 전도…대피 주민 115명 귀가",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-07T15:48:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261208500006"
-    }
-   ]
-  },
-  {
-   "keyword": "부장판사들도 탄핵 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T15:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T15:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
-    },
-    {
-     "title": "서울중앙지법 판사들도 \"부당한 탄핵 반대\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540569?sid=102"
-    },
-    {
-     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
+     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
     }
    ]
   }
