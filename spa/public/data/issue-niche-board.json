@@ -1,20 +1,158 @@
 {
-  "publishedAt": "2026-12-07T09:28:00.685Z",
+  "publishedAt": "2026-12-07T21:34:29.001Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 17,
-    "candidates": 204,
+    "issues": 18,
+    "candidates": 240,
     "niche": 0,
-    "preemption": 17,
+    "preemption": 13,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "신의 구슬 최강록",
+      "issue": "신의 구슬",
+      "topic": "신의 구슬",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 57,
+      "documentCountMeasured": true,
+      "searchVolume": 20,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 20",
+        "문서수 57",
+        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "'신의 구슬' 안보현 방패 뚫린 충격 엔딩, 2회 시청률 4.5%",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "신의 구슬 최강록 화살에 안보현 방패 뚫린 2회 엔딩",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "신의 구슬 최강록 재방송 보려고 OTT 다 켜봤는데 이상하게 안 보이네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "신의 구슬 등장인물",
+          "searchVolume": 56510,
+          "frame": "generic"
+        },
+        {
+          "keyword": "신의 구슬 ott",
+          "searchVolume": 45260,
+          "frame": "generic"
+        },
+        {
+          "keyword": "신의 구슬 재방송",
+          "searchVolume": 30510,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "신의 구슬 등장인물",
+          "searchVolume": 56510,
+          "documentCount": 19309,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 ott",
+          "searchVolume": 45260,
+          "documentCount": 3655,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 재방송",
+          "searchVolume": 30510,
+          "documentCount": 809,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 몇부작",
+          "searchVolume": 22390,
+          "documentCount": 3431,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 시청률",
+          "searchVolume": 18240,
+          "documentCount": 3562,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 출연진",
+          "searchVolume": 2520,
+          "documentCount": 8453,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 다시보기",
+          "searchVolume": 1410,
+          "documentCount": 160747,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 안보현",
+          "searchVolume": 230,
+          "documentCount": 5549,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "신의 구슬 결말",
+          "searchVolume": 170,
+          "documentCount": 7805,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "서브 로보틱스 종토방",
       "issue": "서브 로보틱스",
@@ -29,7 +167,7 @@
       "serp": null,
       "documentCount": 15,
       "documentCountMeasured": true,
-      "searchVolume": 30,
+      "searchVolume": 20,
       "searchVolumeLt10": true,
       "hasLiveDemand": false,
       "demandStatus": "unknown",
@@ -39,7 +177,7 @@
       "frontalDocCount": 0,
       "freshFrontalCount": 0,
       "reasons": [
-        "검색량 30",
+        "검색량 20",
         "문서수 15",
         "선점 후보 — 경쟁 문서 15건, 수요 미검출"
       ],
@@ -53,18 +191,861 @@
           "text": "정면으로 다룬 글 0건 (최근 0건)"
         }
       ],
-      "whySearch": null,
+      "whySearch": {
+        "text": "서브 로보틱스 배달로봇 AI 공개, 혼잡구간 속도 50% 향상",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
       "intentLabel": "분류 안 됨",
       "adsenseFit": null,
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
+      "titles": {
+        "seo": {
+          "text": "서브 로보틱스 종토방 주가 전망과 우버 결별·그럽허브 반응",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "서브 로보틱스 종토방 주가 얘기에 갑자기 사람들이 몰려든 이유가 궁금하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "서브 로보틱스 주가",
+          "searchVolume": 3120,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서브 로보틱스 주식",
+          "searchVolume": 270,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "서브 로보틱스 주가",
+          "searchVolume": 3120,
+          "documentCount": 6397,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서브 로보틱스 주식",
+          "searchVolume": 270,
+          "documentCount": 10701,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "LGU+ 로빙 방법",
+      "issue": "LGU+",
+      "topic": "LGU+",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 8,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 8",
+        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LGU+, AWS 리인벤트서 AI 개발·배포 60% 단축 성과 공개",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "LGU+ 로빙 방법 처음 해도 막히지 않는 순서",
+          "frame": "howto",
+          "basis": "검색 질문 'LGU+ 로빙 방법' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
+        },
+        "home": {
+          "text": "LGU+ 로빙 방법 찾다가 설정 화면만 몇 번을 다시 열었는지 몰라요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "서브 로보틱스 그럽허브",
+      "issue": "서브 로보틱스",
+      "topic": "서브 로보틱스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 15,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 15",
+        "선점 후보 — 경쟁 문서 15건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "서브 로보틱스 배달로봇 AI 공개, 혼잡구간 속도 50% 향상",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "서브 로보틱스 그럽허브 제휴, 우버 결별 뒤 배달 전망",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "서브 로보틱스 그럽허브랑 손잡았다는데 주가는 왜 꿈쩍도 안 하는지 찾아봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "서브 로보틱스 주가",
+          "searchVolume": 3120,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서브 로보틱스 주식",
+          "searchVolume": 270,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "서브 로보틱스 주가",
+          "searchVolume": 3120,
+          "documentCount": 6397,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서브 로보틱스 주식",
+          "searchVolume": 270,
+          "documentCount": 10701,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "익시 심플로우 기능",
+      "issue": "익시 심플로우",
+      "topic": "익시 심플로우",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 30,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LG유플러스 '익시 심플로우' 구축, AI 개발·배포 60% 단축",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "익시 심플로우 기능, AWS로 AI 개발 60% 줄인 구조",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "익시 심플로우 기능 뜯어보니 AI 개발 60% 단축이 여기서 갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
       "subKeywords": null,
       "keywordPool": null,
       "trend": null,
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "kisa 어학학원 비용",
+      "issue": "KISA",
+      "topic": "KISA",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 30,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "kisa 어학학원 비용 실제로 드는 금액",
+          "frame": "price",
+          "basis": "검색 질문 'kisa 어학학원 비용' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
+        },
+        "home": {
+          "text": "kisa 어학학원 비용 상담받고 돌아오는 길에 계속 생각나더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 104,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "플리토 초봉",
+      "issue": "플리토",
+      "topic": "플리토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 26,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 26",
+        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "플리토, 미국에 100% 자회사 설립해 AI 데이터·통번역 사업 확대",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "플리토 초봉 신입 연봉 수준과 채용 조건 확인",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "플리토 초봉 채용 공고 보다가 연봉이 궁금해서 결국 다시 찾아봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "플리토 주가",
+          "searchVolume": 5380,
+          "frame": "generic"
+        },
+        {
+          "keyword": "플리토 채용",
+          "searchVolume": 110,
+          "frame": "generic"
+        },
+        {
+          "keyword": "플리토 연봉",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "플리토 주가",
+          "searchVolume": 5380,
+          "documentCount": 14848,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "플리토 채용",
+          "searchVolume": 110,
+          "documentCount": 1146,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "플리토 연봉",
+          "searchVolume": 10,
+          "documentCount": 317,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "플리토 면접",
+          "searchVolume": 10,
+          "documentCount": 318,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "플리토 매출",
+          "searchVolume": 10,
+          "documentCount": 9411,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "익시 심플로우",
+      "issue": "익시 심플로우",
+      "topic": "익시 심플로우",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 33,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 2,
+      "reasons": [
+        "문서수 33",
+        "선점 후보 — 경쟁 문서 33건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 2건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LG유플러스 '익시 심플로우' 구축, AI 개발·배포 60% 단축",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "익시 심플로우 AI 개발 기간 60% 단축한 LGU+ 플랫폼",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "익시 심플로우 나오고 LGU+ AI 개발 기간이 60% 줄었다는 게 이거였네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "kisa nyc",
+      "issue": "KISA",
+      "topic": "KISA",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 60,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 60",
+        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "kisa nyc 이상중 원장 해임 효력 정지 결정 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "kisa nyc 이상중 원장 해임이 효력 정지된 진짜 배경 많이들 모르더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "KISA 아카데미-교육포털",
+      "issue": "KISA",
+      "topic": "KISA",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 183,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 183",
+        "선점 후보 — 경쟁 문서 183건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "KISA 아카데미-교육포털 로그인부터 수료증 발급까지 신청 순서",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "KISA 아카데미 교육포털 수료증 발급할 때 의외로 여기서 막히더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 62,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "kisa new york",
+      "issue": "KISA",
+      "topic": "KISA",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 217,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 217",
+        "선점 후보 — 경쟁 문서 217건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "kisa new york 이상중 원장 해임 효력 정지 결정 쟁점",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "kisa new york 전 원장 해임이 효력 정지된 대목 다시 봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 18,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "LGU+ 맘카 설치비용",
+      "issue": "LGU+",
+      "topic": "LGU+",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 194,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 194",
+        "선점 후보 — 경쟁 문서 194건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LGU+, AWS 리인벤트서 AI 개발·배포 60% 단축 성과 공개",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "LGU+ 맘카 설치비용 요금제별 약정·위약금까지 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "LGU+ 맘카 설치비용 받아보고 계약서를 두 번 읽었네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 11,
+      "kinTop": [
+        {
+          "title": "LG U+ 인터넷 해지 위약금 관련 도와주세요!",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=107020103&docId=278106392&answerNo=1",
+          "views": 897,
+          "answers": 1
+        },
+        {
+          "title": "LG유플러스(LGU+) 초기 계약내용과 다른 것에 대해 민원신청어....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=248651172&answerNo=0",
+          "views": 31,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "kisa 아카데미 후기",
+      "issue": "KISA",
+      "topic": "KISA",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 264,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 264",
+        "선점 후보 — 경쟁 문서 264건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "구매 검토",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "kisa 아카데미 후기 온라인 수강과 수료증 발급 과정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "kisa 아카데미 후기만 보다 수료증 발급 조건에서 다들 헤매더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 6,
+      "kinTop": [
+        {
+          "title": "CC아카데미 수료증 IT업계에서 인정 해주나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40608&docId=151223116&answerNo=1",
+          "views": 1352,
+          "answers": 2
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-07T21:29:25.334Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -122,70 +1103,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "LGU+ 로빙 방법",
-      "issue": "LGU+",
-      "topic": "LGU+",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 8,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 8",
-        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "LGU+ 로빙 방법 처음 해도 막히지 않는 순서",
-          "frame": "howto",
-          "basis": "검색 질문 'LGU+ 로빙 방법' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        },
-        "home": {
-          "text": "LGU+ 로빙 방법, 어렵게 할 필요 없습니다",
-          "frame": "howto",
-          "basis": "검색 질문 'LGU+ 로빙 방법' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "무어스레드 티커",
@@ -237,55 +1156,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "익시 심플로우",
-      "issue": "익시 심플로우",
-      "topic": "익시 심플로우",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 25,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 25",
-        "선점 후보 — 경쟁 문서 25건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "무어스레드 루산",
@@ -337,122 +1209,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "kisa 어학학원 비용",
-      "issue": "KISA",
-      "topic": "KISA",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 30,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 30",
-        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "kisa 어학학원 비용 실제로 드는 금액",
-          "frame": "price",
-          "basis": "검색 질문 'kisa 어학학원 비용' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        },
-        "home": {
-          "text": "kisa 어학학원 비용, 미리 알면 다릅니다",
-          "frame": "price",
-          "basis": "검색 질문 'kisa 어학학원 비용' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 104,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "플리토 초봉",
-      "issue": "플리토",
-      "topic": "플리토",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 26,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 26",
-        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "무어스레드 mtt s80",
@@ -504,59 +1262,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "kisa nyc",
-      "issue": "KISA",
-      "topic": "KISA",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 60,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 60",
-        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "플리토 리스닝",
@@ -615,59 +1322,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "KISA 아카데미-교육포털",
-      "issue": "KISA",
-      "topic": "KISA",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 183,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 183",
-        "선점 후보 — 경쟁 문서 183건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 62,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "플리토 사원수",
@@ -719,7 +1375,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "무어스레드 그래픽카드",
@@ -771,205 +1428,8 @@
       "monetize": null,
       "measuredAt": "2026-12-07T09:26:56.147Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "kisa new york",
-      "issue": "KISA",
-      "topic": "KISA",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 217,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 217",
-        "선점 후보 — 경쟁 문서 217건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 18,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "LGU+ 맘카 설치비용",
-      "issue": "LGU+",
-      "topic": "LGU+",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 194,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 194",
-        "선점 후보 — 경쟁 문서 194건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "LGU+ 맘카 설치비용 실제로 드는 금액",
-          "frame": "price",
-          "basis": "검색 질문 'LGU+ 맘카 설치비용' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        },
-        "home": {
-          "text": "LGU+ 맘카 설치비용, 미리 알면 다릅니다",
-          "frame": "price",
-          "basis": "검색 질문 'LGU+ 맘카 설치비용' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 11,
-      "kinTop": [
-        {
-          "title": "LG U+ 인터넷 해지 위약금 관련 도와주세요!",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=107020103&docId=278106392&answerNo=1",
-          "views": 895,
-          "answers": 1
-        },
-        {
-          "title": "LG유플러스(LGU+) 초기 계약내용과 다른 것에 대해 민원신청어....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=248651172&answerNo=0",
-          "views": 29,
-          "answers": null
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "kisa 아카데미 후기",
-      "issue": "KISA",
-      "topic": "KISA",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 264,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 3,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 264",
-        "선점 후보 — 경쟁 문서 264건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 3건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "kisa 아카데미 후기 경험담을 판단할 기준",
-          "frame": "review",
-          "basis": "검색 질문 'kisa 아카데미 후기' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        },
-        "home": {
-          "text": "kisa 아카데미 후기 누구에게 맞는지 먼저 살펴보세요",
-          "frame": "review",
-          "basis": "검색 질문 'kisa 아카데미 후기' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 6,
-      "kinTop": [
-        {
-          "title": "CC아카데미 수료증 IT업계에서 인정 해주나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40608&docId=151223116&answerNo=1",
-          "views": 1344,
-          "answers": 2
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-07T09:26:56.147Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강유정 프로 키",
@@ -1646,61 +2106,1092 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "미니맥스 h3 로컬",
-      "issue": "미니맥스",
-      "topic": "미니맥스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 121,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 121",
-        "선점 후보 — 경쟁 문서 121건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-05T09:37:27.461Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
-  "issues": []
+  "issues": [
+    {
+      "issue": "테슬라 스페이스X 합병",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "합병 협상 결렬로 가치산정 합의 못 찾아 테슬라 주가 9% 급락",
+      "headlines": [
+        {
+          "title": "테슬라·스페이스X, 합병 협상 종료…\"기업가치 평가 합의 안돼\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-07T12:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485236?sid=104"
+        },
+        {
+          "title": "4천조 테슬라·스페이스X 합병 무산…'머스크 제국' 제동",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-07T18:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001408785?sid=104"
+        },
+        {
+          "title": "테슬라와 스페이스X, 합병안 포기…가치산정 합의점 못찾아",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-07T12:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014368896?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "테슬라",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "테슬라 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "가능한 사랑",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "declining",
+      "isHot": true,
+      "why": "영화 '가능한 사랑' 골든글로브 작품상 등 4개 부문 후보 지명",
+      "headlines": [
+        {
+          "title": "'가능한 사랑' 골든글로브 외국어 작품상 등 4개 부문 후보",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-07T15:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001408777?sid=104"
+        },
+        {
+          "title": "'가능한 사랑', 美 골든글로브 작품상·전도연 여우주연상 등 4개 후보 ...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-07T14:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009331649?sid=103"
+        },
+        {
+          "title": "‘가능한 사랑’ 골든글로브 작품상 등 4개 부문 후보에…한국작품 역대...",
+          "press": "donga.com",
+          "publishedAt": "2026-12-07T13:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003767997?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "가능한 사랑 해석",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "영화 가능한 사랑",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 수위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 줄거리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 조유리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 평점",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 결말",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "가능한 사랑 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "가능한 사랑 재개봉",
+          "reason": "수상 뒤 재상영",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "미국 셧다운 예산",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "셧다운 시한 임박, 이란전 예산 쟁점에 트럼프 미군 철수 경고",
+      "headlines": [
+        {
+          "title": "美셧다운 시한 임박…\"이란전 예산 최대쟁점, 합의시간 부족\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-07T15:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485288?sid=104"
+        },
+        {
+          "title": "트럼프 \"민주, 셧다운 강행 땐 해외 미군 철수\"",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-07T20:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005615666?sid=104"
+        },
+        {
+          "title": "트럼프 \"민주당, 셧다운 강행하면 아시아·유럽 해외 미군 이동\"",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-07T20:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004217837?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "전국 겨울비 강원",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "대설 절기 전국 겨울비, 강원 산지 밤부터 최대 100mm 폭설",
+      "headlines": [
+        {
+          "title": "전국 겨울비 계속…강원산지 밤부터 많은 눈[내일날씨]",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-07T08:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014368636?sid=102"
+        },
+        {
+          "title": "[날씨]'대설'인데 전국 겨울비…강원 최대 100㎜ 이상",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-06T22:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005852605?sid=103"
+        },
+        {
+          "title": "화요일도 전국에 겨울비…수도권은 늦은 오후 '일단' 그쳐",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-07T08:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485075?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "계약결혼",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "'계약결혼' 정환, 부산 집 알아봤다며 한국행 암시",
+      "headlines": [
+        {
+          "title": "계약결혼, 정환 한국행 암시",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-06T23:06:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612070071"
+        },
+        {
+          "title": "'계약결혼' 정환 \"부산 기장에 집까지 알아봤다\"…한국行 암시?",
+          "press": "enews.imbc.com",
+          "publishedAt": "2026-12-07T00:49:00.000Z",
+          "link": "https://m.entertain.naver.com/article/408/0000330383"
+        },
+        {
+          "title": "16기 상철, ♥22기 영숙과 재혼 위해 시애틀 떠나 부산으로? 집값 검색 ...",
+          "press": "xportsnews.com",
+          "publishedAt": "2026-12-07T00:29:00.000Z",
+          "link": "https://m.entertain.naver.com/article/311/0002087671"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "계약결혼 출연진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 편성표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 상철",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 여자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 영철",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 ott",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 상철 직업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "계약결혼 mc",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "정환 한국행",
+          "reason": "실제 이주 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "한준호 제보 의혹",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "무속 비판 한준호, 총선 앞두고 무속인과 지역구 상의 단독",
+      "headlines": [
+        {
+          "title": "[단독] '김건희 무속' 비판 한준호, 총선 앞두고 무속인과 지역구 상의",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-07T15:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000559264?sid=100"
+        },
+        {
+          "title": "조국혁신당, '한준호 의혹 배후설' 반박…\"전혀 사실 아냐\"",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-07T06:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006421384?sid=100"
+        },
+        {
+          "title": "한준호 논란에 강대규 \"총선마저 위태\" vs 노영희 \"사퇴할 사안 아냐\"",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-06T22:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002443091?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "우리들의 발라드2",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "'우리들의 발라드2' TOP6 결정, 전국투어 1월 서울 포문",
+      "headlines": [
+        {
+          "title": "‘우리들의 발라드2’ 오늘 TOP6 결정…전국투어 예매 시작",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-07T07:01:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005774392"
+        },
+        {
+          "title": "‘우리들의 발라드2’ TOP6, 방송 끝나면 전국으로…2027 투어 시동",
+          "press": "sportsseoul.com",
+          "publishedAt": "2026-12-07T09:06:00.000Z",
+          "link": "https://m.entertain.naver.com/article/468/0001286081"
+        },
+        {
+          "title": "‘우리들의 발라드 2’ 전국투어 개최…1월 15일 서울서 포문",
+          "press": "munhwa.com",
+          "publishedAt": "2026-12-07T06:11:00.000Z",
+          "link": "https://m.entertain.naver.com/article/021/0002838248"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "우리들의 발라드2 재방송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 방청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 박진서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 김소연",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 출연진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 세미파이널",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 탑6",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 박예승",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "울진 지진 발생",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "경북 울진 앞바다 규모 2.8 지진, 창문 흔들려 유감신고 접수",
+      "headlines": [
+        {
+          "title": "경북 울진 북북동쪽 3㎞ 해역 규모 2.8 지진…\"인근 지진동 느껴\"",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-07T15:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009331656?sid=103"
+        },
+        {
+          "title": "경북 울진 앞바다서 규모 2.8 지진…\"창문 흔들릴 정도\"",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-07T14:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005451954?sid=102"
+        },
+        {
+          "title": "기상청 \"경북 울진 북북동쪽 인근 바다서 규모 2.8 지진 발생\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-07T14:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485278?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "코로나 바이러스",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "코로나19 변이 '페리조브' 북미서 전염력 높게 확산",
+      "headlines": [
+        {
+          "title": "북미서 코로나19 변이 바이러스 페리조브 확산…\"전염력 높아\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-05T00:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016481978?sid=104"
+        },
+        {
+          "title": "“전염성 높다” 북미서 코로나19 변이 바이러스 ‘페리조브’ 확산",
+          "press": "joongang.co.kr",
+          "publishedAt": "2026-12-05T11:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/025/0003570332?sid=104"
+        },
+        {
+          "title": "북미서 코로나19 변이 바이러스, 페리조브 확산",
+          "press": "inews24.com",
+          "publishedAt": "2026-12-05T12:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001081497?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "코로나 바이러스 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "고양이 코로나바이러스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코로나바이러스 기원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코로나바이러스 격리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코로나바이러스 크기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코로나바이러스 19",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "신의 구슬",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "'신의 구슬' 안보현 방패 뚫린 충격 엔딩, 2회 시청률 4.5%",
+      "headlines": [
+        {
+          "title": "신의구슬, 시청률·OTT·몇부작",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-06T23:06:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612070070"
+        },
+        {
+          "title": "'신의 구슬' 안보현, 유튜브 홍보 박차…성시경·김숙·유연석 만난다",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2026-12-07T12:16:00.000Z",
+          "link": "https://m.entertain.naver.com/article/437/0000524386"
+        },
+        {
+          "title": "'신의 구슬' 안보현 방패, 최강록 화살에 뚫렸다..충격의 엔딩",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-07T02:20:00.000Z",
+          "link": "https://m.entertain.naver.com/article/109/0005650339"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "신의 구슬 ott",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 몇부작",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 등장인물",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 재방송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 원작",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 넷플릭스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신의 구슬 시청률",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "AWS·앤트로픽 협력 확대, 고객 데이터센터서 클로드 구동 지원",
+      "headlines": [
+        {
+          "title": "AWS·앤트로픽 동맹 확대⋯\"고객 데이터센터서 클로드 지원\"",
+          "press": "inews24.com",
+          "publishedAt": "2026-12-07T03:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001081711?sid=105"
+        },
+        {
+          "title": "AWS, 앤트로픽과 협력 확대…자체 서버서 클로드 구동",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-07T05:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005615359?sid=105"
+        },
+        {
+          "title": "AWS·앤트로픽, 클로드 기업 데이터센터에 심는다… 온프레미스 AI 협력...",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-07T07:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001209964?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 모네",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코워크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 리만가설",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 난제 해결",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 토큰 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "클로드 요금",
+          "reason": "기업 도입 비용",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "클로드 성능",
+          "reason": "경쟁모델 비교",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "KISA",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "법원, 이상중 전 KISA 원장 해임 효력 정지 결정",
+      "headlines": [
+        {
+          "title": "법원, 이상중 전 KISA 원장 해임 효력 정지",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-07T08:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005451860?sid=102"
+        },
+        {
+          "title": "법원, 이상중 전 인터넷진흥원 원장 해임 효력 정지",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-07T12:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485228?sid=102"
+        },
+        {
+          "title": "이상중 전 KISA 원장 해임 효력 정지",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-07T06:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002448571?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "kisa 보호나라",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 국제학교",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 118",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 아카데미",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 신고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa whois",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "kisa 스팸 해제방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "서브 로보틱스",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "서브 로보틱스 배달로봇 AI 공개, 혼잡구간 속도 50% 향상",
+      "headlines": [
+        {
+          "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-07T07:18:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218159"
+        },
+        {
+          "title": "美 서브로보틱스, 보행자 의도 파악하는 로봇 AI 파운데이션 모델 공개",
+          "press": "irobotnews.com",
+          "publishedAt": "2026-12-03T14:48:00.000Z",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=49938"
+        },
+        {
+          "title": "[AWS 리인벤트 2026] 매스로보틱스·AWS·엔비디아 \"피지컬 AI 펠로우십 ...",
+          "press": "econovill.com",
+          "publishedAt": "2026-11-30T23:00:00.000Z",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=758979"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "서브 로보틱스 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브 로보틱스 종토방",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브로보틱스 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브로보틱스 상폐",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브로보틱스 실적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브로보틱스 per",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서브로보틱스 로봇",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "애플",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "애플, 가죽 대신 버섯 유래 신소재 아이폰 케이스 검토",
+      "headlines": [
+        {
+          "title": "'환경 보호' 위해 가죽 버린 애플…이젠 버섯으로 아이폰 케이스 만들까",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-07T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014369053?sid=105"
+        },
+        {
+          "title": "애플, 가죽 닮은 신소재 개발 검토 중…이번엔 버섯?",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-07T01:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002448505?sid=105"
+        },
+        {
+          "title": "시리가 읽어주는 조선일보 뉴스? 애플과 계약 더 많아질까",
+          "press": "journalist.or.kr",
+          "publishedAt": "2026-12-07T08:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/127/0000040171?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "애플 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 서비스센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 환불",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 정품 확인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "(주)애플",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 맥",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "무어스레드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "中 무어스레드 단일 AI 클러스터에 자체 GPU 2만장 공급",
+      "headlines": [
+        {
+          "title": "中 무어스레드, GPU 2만개 공급 완료…AI 연산망 상용화 확대",
+          "press": "g-enews.com",
+          "publishedAt": "2026-12-06T19:00:00.000Z",
+          "link": "https://www.g-enews.com/view.php?ud=2026120622585783109a1f309431_1"
+        },
+        {
+          "title": "中 무어스레드, 단일 AI 클러스터에 GPU 2만장 납품…中 독자 AI 훈련 가...",
+          "press": "ddaily.co.kr",
+          "publishedAt": "2026-12-06T23:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/138/0002251151?sid=105"
+        },
+        {
+          "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-07T08:26:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218193"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "무어스레드 디시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 루산",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 티커",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "무어스레드 그래픽카드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "익시 심플로우",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "LG유플러스 '익시 심플로우' 구축, AI 개발·배포 60% 단축",
+      "headlines": [
+        {
+          "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-07T14:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002448615?sid=105"
+        },
+        {
+          "title": "LG유플러스, '익시 심플로우' 구축…AI 서비스 운영 효율 강화",
+          "press": "daily.hankooki.com",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432697"
+        },
+        {
+          "title": "LGU+, AWS서 AI 개발 혁신 공개…출시 기간 60% 단축",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014366598?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "익시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "LGU+",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "LGU+, AWS 리인벤트서 AI 개발·배포 60% 단축 성과 공개",
+      "headlines": [
+        {
+          "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-07T14:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002448615?sid=105"
+        },
+        {
+          "title": "LGU+, AWS서 AI 개발 혁신 공개…출시 기간 60% 단축",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-07T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014366598?sid=105"
+        },
+        {
+          "title": "LGU+ \"AI개발부터 서비스까지 60% 단축\"",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-07T09:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005615569?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "lg u+ 고객센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 대리점",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 알뜰폰",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 협박",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 인터넷",
+          "searchVolume": 4420,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 1억",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lgu+ 이전방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "플리토",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "플리토, 미국에 100% 자회사 설립해 AI 데이터·통번역 사업 확대",
+      "headlines": [
+        {
+          "title": "플리토, 미국 법인 설립…AI 사업 확장",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-07T01:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006421184?sid=105"
+        },
+        {
+          "title": "플리토, 美 현지 법인 설립… 글로벌 사업 확장 본격화",
+          "press": "bloter.net",
+          "publishedAt": "2026-12-07T02:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/293/0000094371?sid=105"
+        },
+        {
+          "title": "플리토, 미국에 100% 자회사 설립…AI 데이터·통번역 사업 확대",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-07T05:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002448534?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "플리토 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 부업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 번역",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 포인트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 실적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 포인트사용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플리토 후기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    }
+  ]
 }
