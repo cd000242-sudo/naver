@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T17:57:58.977Z",
+ "builtAt": "2026-12-07T18:08:03.326Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "테슬라·스페이스X 합병 무산",
@@ -19,10 +19,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-07T16:37:00.000Z",
+   "firstArticleAt": "2026-12-07T16:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'합병 무산' 테슬라, 10%대 폭락…기업가치 이견·규제 우려에 포기",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-07T18:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615655?sid=101"
+    },
     {
      "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리...",
      "press": "hankyung.com",
@@ -34,12 +40,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-07T17:19:00.000Z",
      "link": "https://www.newspim.com/news/view/20261208000002"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 무산…머스크 통합 구상 제동",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-07T16:56:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
     }
    ]
   }
