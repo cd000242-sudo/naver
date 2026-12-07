@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T02:55:01.803Z",
+ "builtAt": "2026-12-07T03:05:05.565Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,146 +8,177 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "수출의 탑 수상",
+   "keyword": "한준호 후보자 출근",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 72,
-   "recent20": 13,
-   "press": 57,
-   "firstArticleAt": "2026-12-07T01:48:00.000Z",
+   "articles90": 92,
+   "recent20": 11,
+   "press": 64,
+   "firstArticleAt": "2026-12-07T01:43:00.000Z",
    "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "일동바이오사이언스, 무역의 날 '700만불 수출의 탑' 달성",
-     "press": "medipana.com",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=423525"
-    },
-    {
-     "title": "원텍, '7천만불 수출의 탑' 수상…\"1억 달러 수출 도전\"",
-     "press": "rapportian.com",
-     "publishedAt": "2026-12-07T02:52:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=243346"
-    },
-    {
-     "title": "KT&G, 9억달러 수출탑 수상… 해외사업 성장이 원동력",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-07T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838157?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 후보자",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 79,
-   "recent20": 28,
-   "press": 51,
-   "firstArticleAt": "2026-12-07T02:12:00.000Z",
-   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 8년 전 “조종훈련생 합격했다”…이듬해엔 “시험 떨어져”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004013870?sid=100"
+     "title": "국힘 \"사과는 면죄부 아니다\"…한준호 '학벌사회' 해명에 사퇴 공세",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-07T03:02:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905796"
     },
     {
-     "title": "청와대 “한준호 후보자 관련 의혹, 인청준비단서 소명 기대”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012308059?sid=100"
+     "title": "한준호 엄호하려 오세훈 소환한 민주당…서울시 \"물타기 하지 말라\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-07T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063653?sid=100"
     },
     {
-     "title": "한준호 “학벌사회 시선서 자유롭지 못했다”…학력 부풀리기 사과",
-     "press": "segye.com",
-     "publishedAt": "2026-12-07T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004181079?sid=102"
+     "title": "한준호 “학벌로 사람 평가하는 사회서 자유롭지 못했다”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-07T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838173?sid=100"
     }
    ]
   },
   {
-   "keyword": "출근하는 이재명 대통령",
+   "keyword": "수출의 탑 수상 기업",
    "sources": [
-    "signal.bz",
+    "signal.bz"
+   ],
+   "articles90": 71,
+   "recent20": 16,
+   "press": 56,
+   "firstArticleAt": "2026-12-07T01:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "휴온스그룹 팬젠·휴온스바이오파마, 무역의 날 '수출의 탑' 수상",
+     "press": "medipana.com",
+     "publishedAt": "2026-12-07T03:02:00.000Z",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=423527"
+    },
+    {
+     "title": "KT&G, 무역의 날 '9억 달러 수출의 탑' 수상",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194739?sid=101"
+    },
+    {
+     "title": "부스터스, ‘5000만불 수출의 탑’ 수상… 이퀄베리 성장 견인",
+     "press": "fashionbiz.co.kr",
+     "publishedAt": "2026-12-07T03:00:00.000Z",
+     "link": "https://www.fashionbiz.co.kr/article/231652"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 발언",
+   "sources": [
     "nate"
    ],
    "articles90": 43,
-   "recent20": 3,
-   "press": 41,
-   "firstArticleAt": "2026-12-07T01:31:00.000Z",
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-07T01:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 靑관저서 첫 출근…빗속 金여사 배웅받아",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217565?sid=100"
+     "title": "김민석은 \"독선·분란 삼가야\" … 친청계는 金 면전서 또 책임론 제기",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-07T03:04:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750166.html"
     },
     {
-     "title": "李대통령, 빗속 '靑 관저' 첫출근…靑 \"정비·이사비용 51억\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016483975?sid=100"
+     "title": "김민석 “대법원장 탄핵 향해 흔들림 없이 전진할 것”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181082?sid=100"
     },
     {
-     "title": "李대통령, 청와대 관저 입주 후 첫 출근… 김혜경 여사 배웅",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-07T02:44:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261207114247777b3279dfb36_12"
+     "title": "김민석, 정청래에 반격…\"분열적 언어·태도는 금물\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-07T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469233?sid=100"
     }
    ]
   },
   {
-   "keyword": "김민석 조희대 탄핵",
+   "keyword": "범정부 국민안전활동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 30,
-   "firstArticleAt": "2026-12-07T01:33:00.000Z",
+   "articles90": 28,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-07T02:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"조희대 탄핵 흔들림 없이 전진\"…9일 의총서 탄핵안 보고",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-07T02:42:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905786"
+     "title": "청와대 \"오늘부터 범정부 '국민안전활동'...2주간 현장 방문\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443114?sid=100"
     },
     {
-     "title": "‘曺 탄핵 정국’ 이번주 최대 분수령",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-07T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733496?sid=100"
+     "title": "靑 \"무거운 책임감\"…세종 흉기사건에 범정부 '국민안전활동' 2주간 가동",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-07T02:54:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197594"
     },
     {
-     "title": "김민석, 정청래 지도부 비판에 \"분열적 언어·태도 금물\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-07T02:26:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455276"
+     "title": "靑 \"학교 안전 반드시 지키겠다\"…오늘부터 2주간 범정부 집중 점검",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005362721?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원 조희대 대법원장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-07T01:39:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "장동혁 \"대법원장 억지 탄핵 기각되면 민주당 해체해야\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194741?sid=100"
+    },
+    {
+     "title": "김민석 “대법원장 탄핵 향해 흔들림 없이 전진할 것”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181082?sid=100"
+    },
+    {
+     "title": "[포토] '대법원장 탄핵 저지 단식 8일 차' 이기인 비대위원장 기자회견",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-07T02:46:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368549"
     }
    ]
   },
   {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-07T01:30:00.000Z",
+   "articles90": 23,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-07T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,35 +203,68 @@
    ]
   },
   {
-   "keyword": "강유정",
+   "keyword": "야구",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 17,
+   "articles90": 20,
    "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-07T01:30:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-07T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "후원금 1억5천 보좌진에게 나눠준 강유정, 경찰 '정치자금법 위반' 수사",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-07T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524288?sid=100"
+     "title": "더스티 베이커·브루스 보치 전 감독, 만장일치로 미국 야구 명예의 전...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-07T03:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436401"
     },
     {
-     "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540415?sid=100"
+     "title": "[사진]두산 정재훈 코치, 프로야구 지도자상",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-07T03:02:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005650386"
     },
     {
-     "title": "'후원금 1억5000만원 전별금 지급' 강유정, 경찰 수사 착수",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-07T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000143752?sid=102"
+     "title": "고교야구MVP 수상한 부산고 하현승",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T02:57:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014367499"
+    }
+   ]
+  },
+  {
+   "keyword": "데이터 센터",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T02:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "창립 80돌 현대건설, 해외수주 새판 짠다 … 원전·데이터센터 집중",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-07T03:00:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750167.html"
+    },
+    {
+     "title": "NHN클라우드, 외부 해킹으로 광주 데이터센터 뚫려",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-07T02:56:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629897"
+    },
+    {
+     "title": "타임X AI, 삼성동 제2 데이터센터 공동사업 참여 검토 나서",
+     "press": "hellot.net",
+     "publishedAt": "2026-12-07T02:42:00.000Z",
+     "link": "https://www.hellot.net/news/article.html?no=116959"
     }
    ]
   },
@@ -209,10 +273,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T01:29:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-07T02:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,10 +303,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1891,
-  "matched": 980,
-  "avgLeadMin": 685,
+  "flagged": 1897,
+  "matched": 984,
+  "avgLeadMin": 696,
   "recent": [
+   {
+    "keyword": "멕시코 규모 6.8 지진",
+    "hitKeyword": "멕시코 소녀 생일촬영",
+    "hitAt": "2026-12-07T12:00:00+09:00",
+    "leadMin": 9322
+   },
+   {
+    "keyword": "기상",
+    "hitKeyword": "김혜윤 3년 연속 인기상",
+    "hitAt": "2026-12-07T12:00:00+09:00",
+    "leadMin": 4178
+   },
+   {
+    "keyword": "이강인 시즌 도움 2호",
+    "hitKeyword": "이강인 시즌 2호 도움",
+    "hitAt": "2026-12-07T12:00:00+09:00",
+    "leadMin": 55
+   },
+   {
+    "keyword": "서울 베스트11 7명 배출",
+    "hitKeyword": "서울 베스트11 7명",
+    "hitAt": "2026-12-07T12:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "대설 절기",
     "hitKeyword": "대설 절기 겨울비",
@@ -278,30 +366,6 @@
     "hitKeyword": "김시우 첫 출전 3위",
     "hitAt": "2026-12-07T10:30:00+09:00",
     "leadMin": 2881
-   },
-   {
-    "keyword": "김시우, 히어로 공동 5위",
-    "hitKeyword": "김시우 첫 출전 3위",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 2861
-   },
-   {
-    "keyword": "김시우, 히어로 3R 공동 6위",
-    "hitKeyword": "김시우 첫 출전 3위",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 1421
-   },
-   {
-    "keyword": "김시우 히어로 6위 도전",
-    "hitKeyword": "김시우 첫 출전 3위",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 1400
-   },
-   {
-    "keyword": "김시우 3R 공동 6위",
-    "hitKeyword": "김시우 첫 출전 3위",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 1380
    }
   ]
  }
