@@ -19,7 +19,14 @@ describe('renderer wiring for the thumbnail director', () => {
   it('baked text and real photos are only offered on the image tab slot of the bound article', () => {
     expect(wrapper).toMatch(/const imageTabSlot = canUseStructuredContext && String\(items\[0\]\?\.heading \|\| ''\)\.trim\(\) === THUMB_DIRECTOR_SLOT;/);
     expect(wrapper).toMatch(/allowBakedText: imageTabSlot/);
-    expect(wrapper).toMatch(/realImages: imageTabSlot \? readThumbDirectorRealImages\(\) : \[\]/);
+    expect(wrapper).toMatch(/realImages: offerPlacedPhotos \? readThumbDirectorRealImages\(\) : \[\]/);
+  });
+
+  // [2026-12-05 owner] "썸네일 재생성하니까 … 수집한 이미지를 가지고 생성하네?" — log of that day: two presses of [재생성]
+  //   with the OpenAI engine both returned the same collected photo of another heading in 0.5 s; the engine never ran.
+  it('[재생성] on the thumbnail lets the picked engine draw: photos of other slots are not offered', () => {
+    expect(wrapper).toMatch(/const offerPlacedPhotos = imageTabSlot && options\?\.regenerate !== true;/);
+    expect(wrapper).not.toMatch(/realImages: imageTabSlot \?/);
   });
 
   it('the manual thumbnail editors never opt in (their own background prompt stays)', () => {
