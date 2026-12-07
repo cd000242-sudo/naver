@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T04:45:39.918Z",
+ "builtAt": "2026-12-07T04:55:42.973Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 대응 회의",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 14,
-   "press": 19,
+   "articles90": 42,
+   "recent20": 21,
+   "press": 23,
    "firstArticleAt": "2026-12-07T03:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 부장판사회의 소집",
+     "title": "[속보] 서울중앙지법 단독판사회의 시작…‘조희대 탄핵 대응’ 논의",
+     "press": "segye.com",
+     "publishedAt": "2026-12-07T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181104?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵' 대응 위한 단독판사회의 시작",
      "press": "newspim.com",
-     "publishedAt": "2026-12-07T04:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000743"
+     "publishedAt": "2026-12-07T04:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000762"
     },
     {
-     "title": "서울중앙지법, 단독·부장판사 연쇄 판사회의",
+     "title": "서울중앙지법 단독판사회의 시작",
      "press": "newspim.com",
-     "publishedAt": "2026-12-07T04:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000738"
-    },
-    {
-     "title": "서울중앙지법 부장·단독판사회의 소집",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T04:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000742"
-    }
-   ]
-  },
-  {
-   "keyword": "일구대상 수상한 김도영",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-07T03:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대상' 김도영 보다 'SSG 구자욱' 관심 집중 → \"도영아, 미안하다\" [청...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-07T04:28:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/076/0004473068"
-    },
-    {
-     "title": "김도영, 일구대상까지 품었다…2026년 트로피 행진 이어가",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-07T04:10:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090742"
-    },
-    {
-     "title": "2026 일구대상 영광의 얼굴들",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T04:07:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014367663"
+     "publishedAt": "2026-12-07T04:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261207000764"
     }
    ]
   },
@@ -80,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-07T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "논산시, 생활폐기물 불법투기 집중단속 실시",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-07T04:54:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115899"
+    },
     {
      "title": "충남도, 수도권 생활폐기물 반입 폐기물 처리 업체 점검",
      "press": "news.lghellovision.net",
@@ -98,54 +72,15 @@
      "press": "theopiniontimes.news",
      "publishedAt": "2026-12-07T04:07:00.000Z",
      "link": "https://theopiniontimes.news/%ed%99%94%ec%84%b1-%ec%9d%b4%ec%96%b4-%ec%97%b0%ec%b2%9c-%eb%86%8d%ec%a7%80%ea%b9%8c%ec%a7%80-%ed%8f%90%ea%b8%b0%eb%ac%bc-%eb%b6%88%eb%b2%95-%eb%a7%a4%eb%a6%bd-%ec%9d%bc%eb%8b%b9-8%eb%aa%85/"
-    },
-    {
-     "title": "경기 화성·연천 농지에 폐기물 2만6600톤 불법 매립 적발",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-07T04:06:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248290"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현, '신의 구슬' 백결 여운 잇는다...한복 화보 공개",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-07T03:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=787806"
-    },
-    {
-     "title": "‘신의 구슬’ 하윤경, 사극・사투리→액션 다 된다",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-07T03:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001285884"
-    },
-    {
-     "title": "‘신의 구슬’ 수현, 안보현과 애틋한 멜로 서사 포문…냉정함 이면의 ...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-07T03:16:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065579711350796"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1923,
-  "matched": 986,
-  "avgLeadMin": 696,
+  "flagged": 1916,
+  "matched": 984,
+  "avgLeadMin": 695,
   "recent": [
    {
     "keyword": "대설",
