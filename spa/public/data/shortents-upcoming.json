@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T23:09:48.351Z",
+ "builtAt": "2026-12-07T23:19:51.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "김민석 정청래와 회동",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T22:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"협력 마음 나눠\" 정청래 \"하도 찍자고 해서\"…靑 만찬 '온도차'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421775?sid=100"
+    },
+    {
+     "title": "李 '6시간 중재'...정청래 “반·분·신 사과해야” 김민석 “적극 수용...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-07T23:16:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327675/?sc=Naver"
+    },
+    {
+     "title": "김민석 \"어제 기점으로 힘 합쳐 민생으로 나가는 것이 저희 책무\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-07T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853200?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "날씨",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-07T21:42:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-07T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘날씨] 전국 여전히 빗방울 뚝뚝⋯아침 출근길도 '최저 영하 7도'",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-07T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001081982?sid=103"
+    },
     {
      "title": "[날씨] 전국 겨울비 계속…오후부터 강원 산지 대설",
      "press": "yonhapnewstv.co.kr",
@@ -33,118 +72,15 @@
      "press": "sisunnews.co.kr",
      "publishedAt": "2026-12-07T23:00:00.000Z",
      "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251177"
-    },
-    {
-     "title": "[모닝와이드 날씨] 목요일까지 가끔 비, 오늘 5~10mm..내일 낮 기온 주춤",
-     "press": "news.knn.co.kr",
-     "publishedAt": "2026-12-07T22:54:00.000Z",
-     "link": "https://news.knn.co.kr/news/article/195488"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 정청래와 회동",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-07T21:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] \"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃은 사진...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-07T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001410806?sid=100"
-    },
-    {
-     "title": "김민석·정청래 만난 李 대통령 \"당내 갈등 해소 역할해달라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559277?sid=100"
-    },
-    {
-     "title": "李 대통령, 민주당 중진 만찬 \"국민 마음 모으자\"…金·鄭 별도 회동",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-07T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194830?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 최대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-07T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 전국 겨울비 계속…오후부터 강원 산지 대설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934039?sid=103"
-    },
-    {
-     "title": "[전국 주요 신문 사설](8일 조간)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485405?sid=110"
-    },
-    {
-     "title": "[전국 주요 신문 톱뉴스](8일 조간)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485407?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "박예승 허채민 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T22:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'우발라2', 10주 연속 월요 예능 1위 수성…박예승·김소연 등 TOP6 확정...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-07T23:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055506"
-    },
-    {
-     "title": "'우리들의 발라드2' 박예승·허채민 공동 1위…시청률 4.7%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T22:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296136"
-    },
-    {
-     "title": "'우발라2', 박예승→허채민 톱6 확정…분당 최고 시청률 6.5%",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-07T22:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110259034506"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1856,
-  "matched": 977,
-  "avgLeadMin": 672,
+  "flagged": 1852,
+  "matched": 974,
+  "avgLeadMin": 662,
   "recent": [
    {
     "keyword": "테슬라 스페이스X 합병 무산",
@@ -189,12 +125,6 @@
     "leadMin": 1014
    },
    {
-    "keyword": "감사",
-    "hitKeyword": "회계 감사 공무원 사망",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 9950
-   },
-   {
     "keyword": "테슬라·스페이스X 합병 결렬",
     "hitKeyword": "테슬라 스페이스X 합병 결렬",
     "hitAt": "2026-12-08T06:00:00+09:00",
@@ -205,6 +135,12 @@
     "hitKeyword": "전도연 골든글로브 후보",
     "hitAt": "2026-12-08T06:00:00+09:00",
     "leadMin": 353
+   },
+   {
+    "keyword": "전도연 골든글로브 여우주연상 후보",
+    "hitKeyword": "전도연 골든글로브 후보",
+    "hitAt": "2026-12-08T06:00:00+09:00",
+    "leadMin": 343
    }
   ]
  }
