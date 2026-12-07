@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T23:19:51.818Z",
+ "builtAt": "2026-12-07T23:29:54.668Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,16 +13,21 @@
   {
    "keyword": "김민석 정청래와 회동",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 17,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-12-07T22:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정청래, 김민석과 손잡고 활짝...\"하도 찍자고 해서 찍었는데 유출돼 유...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-07T23:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/585199"
+    },
     {
      "title": "김민석 \"협력 마음 나눠\" 정청래 \"하도 찍자고 해서\"…靑 만찬 '온도차'",
      "press": "edaily.co.kr",
@@ -34,12 +39,6 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-07T23:16:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327675/?sc=Naver"
-    },
-    {
-     "title": "김민석 \"어제 기점으로 힘 합쳐 민생으로 나가는 것이 저희 책무\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853200?sid=100"
     }
    ]
   },
@@ -49,38 +48,38 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 4,
    "press": 17,
-   "firstArticleAt": "2026-12-07T21:56:00.000Z",
+   "firstArticleAt": "2026-12-07T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘날씨] 전국 여전히 빗방울 뚝뚝⋯아침 출근길도 '최저 영하 7도'",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-07T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001081982?sid=103"
+     "title": "[날씨] 연일 동해안에 많은 비 집중…내일 강원 산지 폭설",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-07T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981660?sid=102"
     },
     {
-     "title": "[날씨] 전국 겨울비 계속…오후부터 강원 산지 대설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934039?sid=103"
+     "title": "[오늘 날씨] 전국 대체로 흐리고 비",
+     "press": "newspost.kr",
+     "publishedAt": "2026-12-07T23:24:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228185"
     },
     {
-     "title": "12월 08일 화요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-07T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251177"
+     "title": "토르가 전하는 한국 날씨…'어벤져스: 둠스데이' 크리스 헴스워스, 깜짝...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-07T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002087921"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1852,
-  "matched": 974,
-  "avgLeadMin": 662,
+  "flagged": 1848,
+  "matched": 972,
+  "avgLeadMin": 658,
   "recent": [
    {
     "keyword": "테슬라 스페이스X 합병 무산",
