@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T17:07:41.366Z",
+ "builtAt": "2026-12-07T17:17:44.887Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "미국 셧다운 예산 협상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T15:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 의회, 연말 셧다운 시한 코앞…'이란전쟁 자금' 뇌관에 협상 난항",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009331673?sid=104"
+    },
+    {
+     "title": "미국 셧다운 시한 임박‥\"이란전 예산 최대쟁점, 합의시간 부족\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-07T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540574?sid=104"
+    },
+    {
+     "title": "미국 셧다운 시한 임박…“이란전 예산 최대쟁점, 합의시간 부족”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308629?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "전도연 골든글로브 후보",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T15:44:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T15:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,44 +75,12 @@
    ]
   },
   {
-   "keyword": "미국 셧다운 예산 협상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T15:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 의회, 연말 셧다운 시한 코앞…'이란전쟁 자금' 뇌관에 협상 난항",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-07T16:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009331673?sid=104"
-    },
-    {
-     "title": "미국 셧다운 시한 임박…“이란전 예산 최대쟁점, 합의시간 부족”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-07T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012308629?sid=104"
-    },
-    {
-     "title": "미국 셧다운 시한 임박‥\"이란전 예산 최대쟁점, 합의시간 부족\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-07T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540574?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "테슬라 스페이스X 합병 무산",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-07T16:02:00.000Z",
    "exclusive": false,
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T15:42:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-07T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,38 +135,6 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-07T15:48:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261208500006"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 조종사 시험 발언 논란",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T15:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로그래머? 애널리스트? 조종사 시험? 父 직업까지…한준호 끝없는 이...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-07T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063675?sid=100"
-    },
-    {
-     "title": "한준호, 고개 숙였지만… 당 경선 때도 ‘연세대(서울) 수학’ 허위 기...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014021?sid=100"
-    },
-    {
-     "title": "한준호 조종사 시험 합격 발언 엇갈려…청문준비단은 필기 합격 해명",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-07T15:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775072"
     }
    ]
   },
