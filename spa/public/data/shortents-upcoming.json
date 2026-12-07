@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T15:57:15.029Z",
+ "builtAt": "2026-12-07T16:07:19.322Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "가능한 사랑 골든글로브 4개 후보",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T14:29:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T14:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-12-07T14:46:00.000Z",
    "exclusive": false,
@@ -80,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-07T14:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
+    },
+    {
+     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
+    },
+    {
      "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
      "press": "news-s.kr",
      "publishedAt": "2026-12-07T15:12:00.000Z",
      "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
-    },
-    {
-     "title": "[오늘날씨] 전국 곳곳 겨울비 이어져…강원 산지엔 최대 100㎜ 이상, 밤부...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-07T15:06:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467533"
-    },
-    {
-     "title": "[오늘의 날씨] 수도권 늦은 오후 비 그쳐…강원 높은 산지 최대 5cm 눈",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-07T15:06:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191916"
     }
    ]
   },
@@ -113,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T14:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-07T14:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,11 +138,43 @@
      "link": "https://n.news.naver.com/mnews/article/025/0003570820?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "김기동 K리그1 감독상 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T14:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[축구] 이동경, 2년 연속 K리그1 MVP… 감독상 김기동",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T15:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455525"
+    },
+    {
+     "title": "“구단주님, 많은 투자 부탁드립니다” 감독상 영예 김기동, 서울과 장...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-07T15:02:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001286134"
+    },
+    {
+     "title": "울산 이동경, 2년 연속 '최고의 선수'…서울 김기동 감독상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T14:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000933975"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1849,
+  "flagged": 1850,
   "matched": 968,
   "avgLeadMin": 676,
   "recent": [
