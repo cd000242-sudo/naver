@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T01:54:42.290Z",
+ "builtAt": "2026-12-07T02:04:45.958Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "수출의 탑 수상",
+   "keyword": "한준호 장관 후보자",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 71,
-   "recent20": 21,
-   "press": 63,
-   "firstArticleAt": "2026-12-07T00:50:00.000Z",
-   "exclusive": false,
+   "articles90": 83,
+   "recent20": 56,
+   "press": 56,
+   "firstArticleAt": "2026-12-07T01:37:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "청호나이스, 무역의 날 '5천만불 수출의 탑' 수상…미국·싱가포르 성장...",
-     "press": "newsdream.kr",
-     "publishedAt": "2026-12-07T01:50:00.000Z",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=123782"
+     "title": "'있는 그대로 말했어야'…고개 숙인 한준호, 남은 해명은 청문회로",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-07T02:04:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321661"
     },
     {
-     "title": "안랩, 1년 만에 수출 실적 두 배 달성…무역의 날 '2000만불 수출의 탑'...",
-     "press": "widedaily.com",
-     "publishedAt": "2026-12-07T01:48:00.000Z",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305764"
+     "title": "한준호, 학력 부풀리기·싱가포르 비하 사과…사퇴 질문엔 침묵",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-07T02:04:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612070059"
     },
     {
-     "title": "청호나이스, 제63회 무역의 날 ‘5천만불 수출의 탑’ 수상",
-     "press": "betanews.net",
-     "publishedAt": "2026-12-07T01:48:00.000Z",
-     "link": "https://www.betanews.net/article/view/beta202612070068"
+     "title": "한준호, 학력 누락 사과…\"학벌 평가 시선서 자유롭지 못했다\" (종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-07T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009330218?sid=102"
     }
    ]
   },
@@ -48,222 +48,128 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 14,
-   "press": 37,
-   "firstArticleAt": "2026-12-07T00:27:00.000Z",
+   "articles90": 59,
+   "recent20": 13,
+   "press": 41,
+   "firstArticleAt": "2026-12-07T00:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 김혜경 여사 손 잡고 靑 관저서 첫 출근",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092034"
+     "title": "청와대 관저 입주 이 대통령 첫 출근... \"직주일치, 일할 시간 확보 기뻐...",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-07T02:02:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251130"
     },
     {
-     "title": "이재명 대통령, 청와대 관저에서 첫 출근…김 여사가 배웅",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142821"
+     "title": "이 대통령, 청와대 관저에서 집무실로 첫 출근…김 여사 배웅",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-07T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524273?sid=100"
     },
     {
-     "title": "李대통령 靑 관저에서 집무실로 첫 출근…金여사가 배웅",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-07T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000547942?sid=101"
+     "title": "이 대통령, 김 여사 배웅 속 ‘직주일치’ 1일차 [지금뉴스]",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-07T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308021?sid=121"
     }
    ]
   },
   {
-   "keyword": "코스피 하락 전환",
+   "keyword": "학교",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 35,
-   "recent20": 0,
-   "press": 33,
-   "firstArticleAt": "2026-12-07T00:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘증시] 코스피 5000선 위태위태…오픈AI·엔비디아 '겹악재'",
-     "press": "startuptoday.co.kr",
-     "publishedAt": "2026-12-07T01:34:00.000Z",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821062"
-    },
-    {
-     "title": "코스피, 상승폭 반납 5100선 밀려…삼전·닉스도 2%대 약세",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-07T01:34:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612071024375550923c501012_1"
-    },
-    {
-     "title": "2% 오르더니 돌연 ‘빨간불’ 켠 삼전닉스…코스피 5200 깨졌다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706520?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "NHN클라우드 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-07T00:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[핫스탁] 해킹이 배터리 공장을 멈춰 세웠다 … 보안주 테마 8% 급등",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-07T01:48:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750117.html"
-    },
-    {
-     "title": "NHN클라우드 광주 데이터센터 해킹…엔비디아 GPU 취약점 악용",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706523?sid=101"
-    },
-    {
-     "title": "NHN클라우드 광주 데이터센터서 해킹 사고…\"개인정보 유출 확인 안 돼...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163278?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 장동혁 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T00:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "단식 8일째 이기인, 장동혁에 공동투쟁 호소…국민의힘은 '각자 투쟁'에...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325196"
-    },
-    {
-     "title": "「M포토」 최고위서 발언하는 장동혁 대표",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74066"
-    },
-    {
-     "title": "박충권 “한동훈 복귀는 분란의 씨앗…당원들 차기 당대표 용납 않을 것...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-07T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733410?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 최고위원회의",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
    "articles90": 19,
-   "recent20": 8,
-   "press": 9,
-   "firstArticleAt": "2026-12-07T00:44:00.000Z",
+   "recent20": 19,
+   "press": 16,
+   "firstArticleAt": "2026-12-07T01:51:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "단식 8일째 이기인, 장동혁에 공동투쟁 호소…국민의힘은 '각자 투쟁'에...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325196"
+     "title": "'교직원 흉기 피습' 세종 중학교 수업 재개",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-07T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981522?sid=102"
     },
     {
-     "title": "\"허언증 장관에 전국민 분노\"…국민의힘, 한준호 각종 의혹에 맹폭격",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163291?sid=100"
+     "title": "학교 비상벨 누르면 경찰 즉시 출동…‘안전망’ 강화",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-07T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000369862?sid=102"
     },
     {
-     "title": "국민의힘 최고위원회의",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163281?sid=100"
+     "title": "세종시교육청, 학교현장 살피며 구성원 보호 약속",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-12-07T02:02:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=364568"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 대법원 입장",
+   "keyword": "이강인 시즌 도움 2호",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-07T00:42:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조국혁신당 \"10일 曺탄핵안 처리하자…與, 탄핵 추진 관련 입장 후퇴\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T01:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014367201?sid=100"
+     "title": "이럴 수가! 이강인 시즌 2호 도움에도 西 매체 냉정 평가…\"기대하는 만...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-07T02:03:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004131094"
     },
     {
-     "title": "이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-07T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063115?sid=100"
+     "title": "이강인 리그 2호 도움 폭발+환상적인 오버헤드킥 득점은 취소...아틀레티...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-07T01:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/477/0000642711"
     },
     {
-     "title": "조희대, '탄핵 강행' 질문에 묵묵부답…말없이 출근",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-07T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000655740?sid=102"
+     "title": "오현규 후반만 뛰고도 2골 1도움...이강인·조규성 도움",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-07T01:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/052/0002443057"
     }
    ]
   },
   {
-   "keyword": "황민현 에이스팩토리와 전속계약",
+   "keyword": "신의 구슬",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T00:32:00.000Z",
-   "exclusive": true,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T00:46:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "황민현, 에이스팩토리 전속계약…이종석·이준혁 한솥밥",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-07T01:46:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1142771"
+     "title": "'신의 구슬' 안보현·이성민 갈등 고조…최고 시청률 5.7%",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-07T01:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2657647"
     },
     {
-     "title": "황민현, 에이스팩토리와 전속계약 체결…이종석·이준혁과 한솥밥",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-07T01:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328520"
+     "title": "안보현의 끝없는 변신, '신의 구슬'로 꺼낸 또 다른 얼굴",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-07T01:38:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501208"
     },
     {
-     "title": "황민현, 14년만 이별하더니 이종석X이준혁과 한솥밥…에이스팩토리에 새...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815357"
+     "title": "안보현·이성민, 목숨 건 여정의 시작…‘신의 구슬’ 최고 5.7% [MK★TV시...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T01:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149381"
     }
    ]
   },
@@ -299,47 +205,32 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004013856?sid=105"
     }
    ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T00:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현의 끝없는 변신, '신의 구슬'로 꺼낸 또 다른 얼굴",
-     "press": "newsq.co.kr",
-     "publishedAt": "2026-12-07T01:38:00.000Z",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501208"
-    },
-    {
-     "title": "안보현·이성민, 목숨 건 여정의 시작…‘신의 구슬’ 최고 5.7% [MK★TV시...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T01:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149381"
-    },
-    {
-     "title": "‘신의 구슬’ 강말금, 강인한 고려 여인 완벽 변신…이성민과 애틋한 ...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-07T00:46:00.000Z",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065572691373228"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1911,
-  "matched": 984,
-  "avgLeadMin": 679,
+  "flagged": 1912,
+  "matched": 986,
+  "avgLeadMin": 683,
   "recent": [
+   {
+    "keyword": "조진웅 제외한 두번째 시그널 공개",
+    "hitKeyword": "두번째 시그널 첫 방송",
+    "hitAt": "2026-12-07T11:00:00+09:00",
+    "leadMin": 5753
+   },
+   {
+    "keyword": "여수 공장 화재",
+    "hitKeyword": "여수 오천동 화재",
+    "hitAt": "2026-12-07T11:00:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "코스피 하락 전환",
+    "hitKeyword": "코스피 장중 하락",
+    "hitAt": "2026-12-07T11:00:00+09:00",
+    "leadMin": 25
+   },
    {
     "keyword": "김시우, 히어로 챌린지 공동 5위",
     "hitKeyword": "김시우 첫 출전 3위",
@@ -381,24 +272,6 @@
     "hitKeyword": "이스라엘 야권 정부 구성",
     "hitAt": "2026-12-07T10:30:00+09:00",
     "leadMin": 237
-   },
-   {
-    "keyword": "이스라엘 아이젠코트, 새 정부 구성",
-    "hitKeyword": "이스라엘 야권 정부 구성",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 207
-   },
-   {
-    "keyword": "이스라엘 정부 구성 완료",
-    "hitKeyword": "이스라엘 야권 정부 구성",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 176
-   },
-   {
-    "keyword": "이스라엘 아이젠코트 연정 시한",
-    "hitKeyword": "이스라엘 야권 정부 구성",
-    "hitAt": "2026-12-07T10:30:00+09:00",
-    "leadMin": 116
    }
   ]
  }
