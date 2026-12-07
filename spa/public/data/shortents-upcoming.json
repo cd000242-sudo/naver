@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T16:37:30.299Z",
+ "builtAt": "2026-12-07T16:47:33.817Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "테슬라 스페이스X 합병 결렬",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-07T15:12:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -46,13 +45,12 @@
   {
    "keyword": "사랑 골든글로브 4개 부문 후보",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T15:10:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T15:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,13 +77,12 @@
   {
    "keyword": "영덕 저수지 제방 유실 주민 대피",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T15:08:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-07T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,75 +169,11 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775072"
     }
    ]
-  },
-  {
-   "keyword": "서울중앙지법 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T15:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙지법 재판장들도 “부당 탄핵 반대” 與는 내일 ‘曺 탄핵’ 본회의...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T15:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014030?sid=102"
-    },
-    {
-     "title": "전국 최대 법원도 \"부당한 탄핵 시도 반대\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408776?sid=102"
-    },
-    {
-     "title": "중앙지법 판사들도 “탄핵반대”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-07T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570820?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 겨울비 강원 눈",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T15:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
-    },
-    {
-     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
-    },
-    {
-     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-07T15:12:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1851,
+  "flagged": 1850,
   "matched": 967,
   "avgLeadMin": 674,
   "recent": [
