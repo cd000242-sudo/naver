@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T23:29:54.668Z",
+ "builtAt": "2026-12-07T23:39:58.255Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,78 +8,239 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "김민석 정청래와 회동",
+   "keyword": "테슬라·스페이스X 합병 무산",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T22:04:00.000Z",
+   "articles90": 64,
+   "recent20": 13,
+   "press": 51,
+   "firstArticleAt": "2026-12-07T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정청래, 김민석과 손잡고 활짝...\"하도 찍자고 해서 찍었는데 유출돼 유...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-07T23:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/585199"
+     "title": "코스피, 美 반도체 급락·테슬라 합병 무산에 약세 출발?",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-07T23:38:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317153"
     },
     {
-     "title": "김민석 \"협력 마음 나눠\" 정청래 \"하도 찍자고 해서\"…靑 만찬 '온도차'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421775?sid=100"
+     "title": "테슬라·스페이스X 3.6조달러 합병 무산…기업가치 평가 이견",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363126?sid=101"
     },
     {
-     "title": "李 '6시간 중재'...정청래 “반·분·신 사과해야” 김민석 “적극 수용...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-07T23:16:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327675/?sc=Naver"
+     "title": "테슬라·스페이스X 합병 무산…머스크 'AI 제국' 구상 차질",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-07T23:36:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261208500030"
     }
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "10월 경상수지 흑자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-07T22:01:00.000Z",
+   "articles90": 40,
+   "recent20": 9,
+   "press": 36,
+   "firstArticleAt": "2026-12-07T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 연일 동해안에 많은 비 집중…내일 강원 산지 폭설",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-07T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981660?sid=102"
+     "title": "10월 경상수지 503억달러 흑자…수출 2배 늘며 상품수지 견인",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-07T23:38:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69088"
     },
     {
-     "title": "[오늘 날씨] 전국 대체로 흐리고 비",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-07T23:24:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228185"
+     "title": "반도체 수출 257% 폭증에 10월 경상수지 503.6억달러 흑자",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-07T23:36:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88996"
     },
     {
-     "title": "토르가 전하는 한국 날씨…'어벤져스: 둠스데이' 크리스 헴스워스, 깜짝...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-07T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002087921"
+     "title": "반도체 '257% 수출 급증', 경상흑자 503억달러…역대 두 번째",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363122?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "LG엔솔 사이버 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 14,
+   "press": 22,
+   "firstArticleAt": "2026-12-07T22:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG엔솔 글로벌 셧다운의 청구서…英 재규어는 해킹 비용만 4천억대",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T23:38:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448441"
+    },
+    {
+     "title": "'해킹공격' LG엔솔, 생산시설 15곳 중 13곳 생산 재개",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T23:38:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448442"
+    },
+    {
+     "title": "LG엔솔, 사이버 공격 이틀 만에 생산시설 13곳 가동 재개...정상화 속도",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-07T23:36:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569531"
+    }
+   ]
+  },
+  {
+   "keyword": "파르나스호텔 고객정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'강남 호텔' 예약 정보까지 털렸다...파르나스호텔 해킹 피해",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-07T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275364?sid=102"
+    },
+    {
+     "title": "파르나스호텔앤리조트, 해킹으로 예약정보 등 고객 개인정보 유출",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-07T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774695?sid=105"
+    },
+    {
+     "title": "파르나스호텔 식음 예약 고객 개인정보 유출…이름·연락처 등 포함",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-07T23:26:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102791"
+    }
+   ]
+  },
+  {
+   "keyword": "경제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T23:26:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "농협경제지주, 현장 AI 확산 속도…우수과제 11건 공개",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-07T23:34:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330350"
+    },
+    {
+     "title": "원주시, 국비 9935억 확보·GTX-D 연결…경제·교통·문화 성장 기반 마...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-07T23:32:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261208025339952"
+    },
+    {
+     "title": "[오늘의 브릿지경제 1면] 안방 못줘 vs 올라타자⋯ AI 비서發 K-플랫폼 ...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-07T23:32:00.000Z",
+     "link": "https://www.viva100.com/article/20261207501009"
+    }
+   ]
+  },
+  {
+   "keyword": "박예승 파이널 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T22:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘우리들의 발라드2’ 결승 앞두고 최고 6.5%…TOP6 확정 [시청률 VS.]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-07T23:10:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796683912532215010"
+    },
+    {
+     "title": "'우리들의 발라드2' 박예승·허채민 공동 1위…시청률 4.7%",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T22:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296136"
+    },
+    {
+     "title": "'우발라2', 박예승→허채민 톱6 확정…분당 최고 시청률 6.5%",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-07T22:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110259034506"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신의구슬, 영화급 전투",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-07T23:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612080085"
+    },
+    {
+     "title": "경화공주 수현을 보라, JTBC ‘신의 구슬’",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-07T23:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082600"
+    },
+    {
+     "title": "'신의 구슬', 2회 만에 4.5% 돌파, '문무' 턱밑 추격",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-07T22:50:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96518"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1848,
-  "matched": 972,
-  "avgLeadMin": 658,
+  "flagged": 1851,
+  "matched": 970,
+  "avgLeadMin": 659,
   "recent": [
    {
     "keyword": "테슬라 스페이스X 합병 무산",
