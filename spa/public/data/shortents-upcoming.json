@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T22:49:41.154Z",
+ "builtAt": "2026-12-07T22:59:44.183Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "테슬라 스페이스X 합병 무산",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 65,
-   "recent20": 7,
+   "articles90": 67,
+   "recent20": 13,
    "press": 50,
-   "firstArticleAt": "2026-12-07T21:22:00.000Z",
+   "firstArticleAt": "2026-12-07T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "테슬라·스페이스X 초대형 합병 무산...머스크 ‘AI 기업 제국’ 구상 제...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-07T22:48:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74097"
+     "title": "테슬라·스페이스X 합병 무산 일론 머스크는 어쩌나",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-07T22:58:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261208502477?OutUrl=naver"
     },
     {
-     "title": "스페이스X, 2.9% 하락…테슬라 합병 불발에 일론 머스크 통합 구상 제동",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-07T22:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850739"
+     "title": "테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421755?sid=101"
     },
     {
-     "title": "테슬라 주가가 너무 올랐다… 4600조원 ‘머스크 제국’ 통합에 제동",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-07T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014045?sid=101"
+     "title": "스페이스X+테슬라 합병 무산 충격, AI 관련 주식 폭락: 슬로우레터 12월...",
+     "press": "slownews.kr",
+     "publishedAt": "2026-12-07T22:54:00.000Z",
+     "link": "https://slownews.kr/170823"
     }
    ]
   },
   {
-   "keyword": "두 번째 시그널",
+   "keyword": "날씨",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T21:23:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-07T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'은퇴' 조진웅 그대로 등장한 '두번째 시그널', 4.6% 아쉬운 첫 발걸음",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-07T22:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004473278"
+     "title": "[오늘 전국 날씨예보] 8일, 강원 산지 내일·모레 최대 30㎝ 이상 폭설…...",
+     "press": "lecturernews.com",
+     "publishedAt": "2026-12-07T22:54:00.000Z",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215087"
     },
     {
-     "title": "“흐린눈 불가능”…‘두 번째 시그널’ 조진웅 등장에 몰입 와장창, 시...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T22:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005774679"
+     "title": "[오늘 날씨] 전국 곳곳 비…강원산지 오후 3~8cm 눈, 동해·남해 강풍 55...",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-07T22:54:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771952"
     },
     {
-     "title": "소년범 조진웅 등장한 ‘두번째 시그널’ 이름값 못한 첫방송 시청률",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-07T22:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195276"
+     "title": "[모닝와이드 날씨] 목요일까지 가끔 비, 오늘 5~10mm..내일 낮 기온 주춤",
+     "press": "news.knn.co.kr",
+     "publishedAt": "2026-12-07T22:54:00.000Z",
+     "link": "https://news.knn.co.kr/news/article/195488"
     }
    ]
   },
@@ -80,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-07T21:21:00.000Z",
+   "articles90": 19,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-07T21:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'가능한 사랑' 골든글로브 4개 부문 후보... 전도연 여우주연상 노미네...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-12-07T22:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082598"
+     "title": "'가능한 사랑' 전도연, 한국 배우 첫 골든글로브 여우주연상 후보",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-07T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981645?sid=103"
     },
     {
-     "title": "영화 '가능한 사랑', 골든 글로브 4개 부문 후보…한국 영화 최다 기록",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-07T22:42:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604118"
+     "title": "전도연, 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-07T22:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195277"
     },
     {
-     "title": "전도연, 골든 글로브 여우주연상 후보… \"팀 모두와 함께 기뻐할 수 있...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-07T22:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496874"
+     "title": "전도연, 美 골든글로브 노미 소감 “훌륭한 배우들과 나란히 후보…기쁘...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-07T22:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001308952"
     }
    ]
   },
@@ -113,12 +112,18 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T21:28:00.000Z",
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-07T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 민주당 중진 만찬 \"국민 마음 모으자\"…金·鄭 별도 회동",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194830?sid=100"
+    },
     {
      "title": "李대통령, 김민석·정청래와 80분 별도 회동…민주당 내홍 봉합 당부",
      "press": "hansbiz.co.kr",
@@ -130,52 +135,14 @@
      "press": "hg-times.com",
      "publishedAt": "2026-12-07T22:44:00.000Z",
      "link": "https://www.hg-times.com/news/articleView.html?idxno=307688"
-    },
-    {
-     "title": "[이슈 직썰] 이재명, 김민석·정청래와 6시간 회동⋯\"작은 차이 넘어 소...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-07T22:42:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156117"
-    }
-   ]
-  },
-  {
-   "keyword": "클라라 새치 검은콩차",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T22:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이혼 1년' 클라라, 부쩍 늘어난 새치 고백…\"항상 외롭다\" 눈물",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T22:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014369103"
-    },
-    {
-     "title": "41세 클라라 새치 늘어, 이혼 후 변화-검은콩 차 마셔",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-07T22:32:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96514"
-    },
-    {
-     "title": "41세 ‘시구 여신’ 클라라, 눈뜨자마자 검은콩차 “새치는 모여서 생기...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T22:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149489"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
-  "matched": 979,
+  "flagged": 1855,
+  "matched": 976,
   "avgLeadMin": 673,
   "recent": [
    {
