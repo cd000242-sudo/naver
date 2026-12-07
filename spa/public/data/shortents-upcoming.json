@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T21:19:12.268Z",
+ "builtAt": "2026-12-07T21:29:15.585Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "미국 셧다운 예산 협상",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 4,
+   "recent20": 5,
    "press": 15,
-   "firstArticleAt": "2026-12-07T19:58:00.000Z",
+   "firstArticleAt": "2026-12-07T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 셧다운 임박…\"외국 주둔 미군 이동시켜야\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T21:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408793?sid=104"
+    },
     {
      "title": "미 예산안 협상 난항에 셧다운 우려...트럼프, 아시아 미군 철수 가능성...",
      "press": "ytn.co.kr",
@@ -33,12 +39,38 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-07T21:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540585?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 정청래와 대화했어요",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-07T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 김민석·정청래에 당내 갈등 해소 주문… '반·분·신' 사과 요...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T21:28:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455540"
     },
     {
-     "title": "트럼프, 셧다운 땐 해외 주둔 미군 이동·대외 원조 중단 경고",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-07T21:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261208060622074"
+     "title": "‘심야 중재’ 나선 李…4시간 반 만찬 뒤 김민석·정청래와 따로 만났...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-07T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690409?sid=100"
+    },
+    {
+     "title": "이 대통령, 김민석·정청래에 \"작은 차이 넘어 역사적 소명의식 가져야...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-07T21:18:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090963"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 5,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-07T20:05:00.000Z",
    "exclusive": false,
@@ -61,23 +93,87 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004690401?sid=102"
     },
     {
-     "title": "서울시, 지자체 최초 예금토큰 도입 추진…가맹점 정산 단축",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-07T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485333?sid=102"
-    },
-    {
      "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
      "press": "newspim.com",
      "publishedAt": "2026-12-07T21:00:00.000Z",
      "link": "https://www.newspim.com/news/view/20261207001149"
+    },
+    {
+     "title": "서울시, 지자체 최초 지역사랑상품권 정산에 예금토큰 적용",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-07T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014369028?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "배당",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK㈜, 에코플랜트 배당 파이 키워 투자금 회수…2.3조 들여 내년 2월 완...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-07T21:10:00.000Z",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769926"
+    },
+    {
+     "title": "스톰테크, 제28기 배당 기준일 12월 31일…배당 여부 미정",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-07T21:08:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=418341"
+    },
+    {
+     "title": "“매년 배당금 2배 올려준다…코스피 폭락 질렸다면 이게 딱”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-07T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570830?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조윤희",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-07T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조윤희, 10살 딸 입담이 신동엽급..\"날 보고 '꽤 큰데?'라고, 부끄럽다\"...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-07T21:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004473262"
+    },
+    {
+     "title": "조윤희, 이동건과 이혼 6년만 “남편 내조하며 살고 싶었다‥꿈이 현모...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-07T21:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195264"
+    },
+    {
+     "title": "조윤희, 딸 남친 칭찬했다가 “아빠는 안 그랬나 봐?” 이동건 소환에 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-07T21:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195263"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1856,
+  "flagged": 1858,
   "matched": 978,
   "avgLeadMin": 677,
   "recent": [
