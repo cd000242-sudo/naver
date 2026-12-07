@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T16:27:26.604Z",
+ "builtAt": "2026-12-07T16:37:30.299Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,51 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "가능한 사랑 골든글로브 4개 후보",
+   "keyword": "테슬라 스페이스X 합병 결렬",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T14:58:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-07T15:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "머스크 원했는데 왜 깨졌나…테슬라-스페이스X 메가딜 좌초 결정타",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-07T16:20:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448402"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬에 나스닥 급락…S&P 500 0.7% 하락",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-07T16:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775087"
+    },
+    {
+     "title": "\"머스크 빅딜 무산\"...테슬라(TSLA), 개장 전 11% 폭락",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "http://coinreaders.com/276748"
+    }
+   ]
+  },
+  {
+   "keyword": "사랑 골든글로브 4개 부문 후보",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-07T15:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +77,35 @@
    ]
   },
   {
-   "keyword": "전국 겨울비 강원 눈",
+   "keyword": "영덕 저수지 제방 유실 주민 대피",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 8,
    "recent20": 0,
    "press": 8,
-   "firstArticleAt": "2026-12-07T15:00:00.000Z",
+   "firstArticleAt": "2026-12-07T15:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
+     "title": "[종합] '겨울 폭우' 영덕 회동저수지 방수로 벽체 붕괴…주민 115명 대피...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-07T16:13:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261208000006"
     },
     {
-     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-07T16:02:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
+     "title": "때아닌 겨울 폭우에 곳곳 몸살… 영덕·포항 주민 대피",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455509"
     },
     {
-     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-07T15:12:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
+     "title": "겨울비에 영덕 회동저수지 방수로 전도…대피 주민 115명 귀가",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-07T15:48:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261208500006"
     }
    ]
   },
@@ -79,10 +114,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-07T14:59:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-07T15:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,9 +142,40 @@
    ]
   },
   {
+   "keyword": "한준호 조종사 시험 발언 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T15:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로그래머? 애널리스트? 조종사 시험? 父 직업까지…한준호 끝없는 이...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-07T16:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063675?sid=100"
+    },
+    {
+     "title": "한준호, 고개 숙였지만… 당 경선 때도 ‘연세대(서울) 수학’ 허위 기...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-07T15:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014021?sid=100"
+    },
+    {
+     "title": "한준호 조종사 시험 합격 발언 엇갈려…청문준비단은 필기 합격 해명",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-07T15:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775072"
+    }
+   ]
+  },
+  {
    "keyword": "서울중앙지법 탄핵 반대",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -138,11 +204,43 @@
      "link": "https://n.news.naver.com/mnews/article/025/0003570820?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "전국 겨울비 강원 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T15:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "<오늘의 날씨> 전국 곳곳 겨울비⋯강원 산지 많은 눈",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259440"
+    },
+    {
+     "title": "[날씨] 당분간 겨울비 이어져…수요일 강원 산지 폭설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-07T16:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000933984?sid=103"
+    },
+    {
+     "title": "[오늘의 날씨] 화요일 전국 흐리고 겨울비… 수도권 늦은 오후까지 비·...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-07T15:12:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612080006550a0e"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1848,
+  "flagged": 1851,
   "matched": 967,
   "avgLeadMin": 674,
   "recent": [
