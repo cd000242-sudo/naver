@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T17:37:52.069Z",
+ "builtAt": "2026-12-07T17:47:55.718Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "테슬라·스페이스X 합병 무산",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-07T16:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-07T17:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363080?sid=104"
+    },
     {
      "title": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
      "press": "newspim.com",
@@ -34,45 +40,6 @@
      "press": "cwn.kr",
      "publishedAt": "2026-12-07T16:56:00.000Z",
      "link": "https://www.cwn.kr/news/articleView.html?idxno=63622"
-    },
-    {
-     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T16:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014368970?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "사랑 골든글로브 4개 후보",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T16:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘가능한 사랑’ 일내나…전도연, 韓최초 골든글로브 여우주연상 후보",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-07T16:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/005/0001889824"
-    },
-    {
-     "title": "전도연, 골든글로브 여우주연상 후보…한국 여배우 최초",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-07T16:20:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306346"
-    },
-    {
-     "title": "'가능한 사랑', 골든글로브 4개 부문 후보…전도연 韓 최초 여우주연상...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-07T16:12:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110258919738"
     }
    ]
   }
