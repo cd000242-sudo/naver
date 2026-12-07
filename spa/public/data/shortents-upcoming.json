@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T01:14:29.753Z",
+ "builtAt": "2026-12-07T01:24:32.847Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "수출의 탑 수상",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 80,
-   "recent20": 20,
+   "articles90": 75,
+   "recent20": 14,
    "press": 64,
-   "firstArticleAt": "2026-12-07T00:24:00.000Z",
+   "firstArticleAt": "2026-12-07T00:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "부산 어묵의 세계화… 삼진식품, 무역의 날 '300만불 수출의 탑' 수상",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-07T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005852786?sid=102"
+     "title": "코스맥스 '3억불 수출의 탑'…이경수 회장 금탑산업훈장",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-07T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000547932?sid=101"
     },
     {
-     "title": "지슨, 122만 달러 수출… '100만 달러 수출의 탑' 수상",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-07T01:10:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328918"
+     "title": "삼천당제약, 3000만달러 수출의 탑 수상...상반기 해외 매출 2.5배↑",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-07T01:18:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321662"
     },
     {
-     "title": "삼천당제약, 3000만불 '수출의 탑'…\"공급망 확대\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014366928?sid=102"
+     "title": "삼진식품, '300만불 수출의 탑' 수상",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-07T01:18:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317065"
     }
    ]
   },
@@ -48,157 +49,158 @@
     "signal.bz"
    ],
    "articles90": 35,
-   "recent20": 6,
+   "recent20": 5,
    "press": 33,
-   "firstArticleAt": "2026-12-06T23:50:00.000Z",
+   "firstArticleAt": "2026-12-06T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "NHN클라우드 광주 데이터센터 해킹…GPU 특화 AI 전용 시설",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-07T01:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070958119900182"
+    },
+    {
+     "title": "NHN클라우드도 털렸다···광주 데이터센터 해킹 당해",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-07T01:17:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645086"
+    },
     {
      "title": "해킹 위협에 보안주 강세…휴네시온·인스피언 ‘上’ [이런국장 저런주...",
      "press": "sedaily.com",
      "publishedAt": "2026-12-07T01:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004690085?sid=101"
-    },
-    {
-     "title": "전남광주 국가 AI 데이터센터 해킹 사실 확인…市, 직접 피해 없어",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-07T01:06:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931485"
-    },
-    {
-     "title": "NHN클라우드 광주 데이터센터 해킹…고객 서버 외부 통신 흔적 포착",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-07T01:06:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126312"
     }
    ]
   },
   {
-   "keyword": "지지율 35.3% 국힘",
+   "keyword": "대법원 조희대 대법원장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-06T23:45:00.000Z",
+   "articles90": 38,
+   "recent20": 14,
+   "press": 23,
+   "firstArticleAt": "2026-12-07T00:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 지지율, 1.0%p 하락 35.3%…민주 32.2%·국힘 42.7%",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-07T01:00:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294247"
+     "title": "김민석 \"李 정부 성공 위해 단결…조희대 탄핵 흔들림 없이 전진\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-07T01:22:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173670"
     },
     {
-     "title": "李대통령 지지율, 1.0%p 하락 35.3%···민주 32.2%·국힘 42.7% 4주연속...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-07T00:56:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161662"
+     "title": "김민석 \"조희대 '법원 시련' 발언은 유체이탈…흔들림 없이 탄핵 추진\"",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-07T01:22:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307649"
     },
     {
-     "title": "국힘 42.7% 민주 32.2%...李 지지율 1.0%p 하락 35.3%",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-07T00:54:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732570"
-    }
-   ]
-  },
-  {
-   "keyword": "황민현, 에이스팩토리 전속계약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-06T23:45:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황민현, 14년만 이별하더니 이종석X이준혁과 한솥밥…에이스팩토리에 새...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815357"
-    },
-    {
-     "title": "황민현 플레디스 떠나 새 둥지서 2막",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-07T00:48:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085754"
-    },
-    {
-     "title": "황민현, 이준혁·이종석과 한솥밥…에이스팩토리에 새둥지 [공식]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-07T00:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021564"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 이재명 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 9,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T00:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘직주근접’ 李대통령, 靑관저서 첫 밤 보내고 여민관으로 출근",
+     "title": "김민석 “조희대 탄핵 흔들림 없이 전진”",
      "press": "seoul.co.kr",
-     "publishedAt": "2026-12-07T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706507?sid=100"
+     "publishedAt": "2026-12-07T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706514?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-07T00:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 \"한준호, 장관은커녕 의원직도 내려놔야\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-07T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615176?sid=100"
     },
     {
-     "title": "[전격시사] 서영교 더불어민주당 의원 - ““이재명 정부 성공 위해, 친...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012307918?sid=100"
+     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-07T01:14:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173665"
     },
     {
-     "title": "李대통령, 靑 관저→집무실 첫 출근…손 꼭 잡은 김혜경 여사, 우산 속 ...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005451541?sid=100"
+     "title": "장동혁 “조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-07T01:14:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1142789"
     }
    ]
   },
   {
    "keyword": "박진영 10억 기부",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 13,
    "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-06T23:47:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-06T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5년간 누적 50억원…취약계층 환아에 10억 기부한 박진영",
+     "title": "올해도 사재 10억 내놨다…박진영, 5년간 50억 기부",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774151?sid=102"
+     "publishedAt": "2026-12-07T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005774153?sid=103"
     },
     {
-     "title": "박진영, 취약계층 환아에 10억 기부…\"아이들 도울 수 있어 감사해\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-07T01:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133024"
+     "title": "JYP 박진영, 취약계층 환아 치료 지원에 10억원 기부",
+     "press": "kado.net",
+     "publishedAt": "2026-12-07T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215497?sid=102"
     },
     {
-     "title": "JYP 박진영, 올해도 사제 10억 기부…취약계층 환아 위해 5년간 총 50억 ...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-07T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815356"
+     "title": "박진영, 올해도 사재 10억원 기부..5년간 누적 50억원 ‘통 큰 나눔’",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-07T01:14:00.000Z",
+     "link": "http://www.breaknews.com/1257221"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 최고위원회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-07T00:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 국민의힘 최고위원회의",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-07T01:18:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002462"
+    },
+    {
+     "title": "국민의힘, 청문회 앞서 강금실·한준호 장외 공세 강화... \"후보자들 논...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-07T01:14:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612071011409531b3279dfb36_12"
+    },
+    {
+     "title": "[포토]최고위원회의, '모두발언하는 정점식'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421163?sid=100"
     }
    ]
   },
@@ -208,10 +210,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-06T23:51:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-07T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,54 +238,22 @@
    ]
   },
   {
-   "keyword": "국민의힘 최고위원회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]최고위원회의, '모두발언하는 정점식'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421163?sid=100"
-    },
-    {
-     "title": "국민의힘 최고위원회의",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217473?sid=100"
-    },
-    {
-     "title": "최고위원회의 주재하는 장동혁 대표",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-07T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217469?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "의약품 부작용 피해구제 교육",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-06T23:51:00.000Z",
+   "firstArticleAt": "2026-12-07T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "의사 연수교육 '의약품 부작용 피해구제' 포함",
-     "press": "bosa.co.kr",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018188"
+     "title": "\"부작용 피해, 국가가 보상합니다\"…의사들이 직접 알린다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T01:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207100923741"
     },
     {
      "title": "의약품 부작용 피해구제 제도 의사 필수연수 교육에 포함",
@@ -292,10 +262,10 @@
      "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7108"
     },
     {
-     "title": "식약처, 의약품 부작용 피해구제, 의사 필수연수 교육에 포함",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-07T00:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261207000267"
+     "title": "의사 연수교육 '의약품 부작용 피해구제' 포함",
+     "press": "bosa.co.kr",
+     "publishedAt": "2026-12-07T01:08:00.000Z",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018188"
     }
    ]
   },
@@ -305,7 +275,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-07T00:00:00.000Z",
    "exclusive": false,
@@ -334,9 +304,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1921,
-  "matched": 984,
-  "avgLeadMin": 683,
+  "flagged": 1920,
+  "matched": 983,
+  "avgLeadMin": 679,
   "recent": [
    {
     "keyword": "양주 아동학대 치사 선고",
