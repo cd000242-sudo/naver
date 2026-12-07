@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-07T01:34:36.301Z",
+ "builtAt": "2026-12-07T01:44:39.252Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,64 @@
   {
    "keyword": "수출의 탑 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 20,
-   "press": 65,
-   "firstArticleAt": "2026-12-07T00:36:00.000Z",
+   "articles90": 73,
+   "recent20": 23,
+   "press": 63,
+   "firstArticleAt": "2026-12-07T00:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "영풍, 해외 판로 넓혀 '6억불 수출의 탑' 영예",
-     "press": "ikld.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=345520"
+     "title": "KBI코스모링크, '5000만불 수출탑' 수상…美 태양광 시장 162% 성장",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-07T01:42:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242548"
     },
     {
-     "title": "영풍, 무역의 날 ‘6억불 수출의 탑’ 수상…아시아 판로 다변화·유럽...",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065576650845100"
+     "title": "영풍, '6억불 수출의 탑' 수상…유럽 판로 확대하고 고부가 제품 강화",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-07T01:42:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90943"
     },
     {
-     "title": "KBI코스모링크 '5천만불 수출의 탑'·KBI동국실업 '2억불 수출의 탑' 수...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889750"
+     "title": "점안제에 바이오시밀러 날개 달았다…삼천당제약, '3천만불 수출의 탑'...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-07T01:40:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96758"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 후보자",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 79,
+   "recent20": 79,
+   "press": 37,
+   "firstArticleAt": "2026-12-07T01:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주진우 \"한준호 '1100대 1' 합격 스토리까지 거짓말…즉각 사퇴하라\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194718?sid=100"
+    },
+    {
+     "title": "한준호, 학력 누락·싱가포르 비하 발언 사과…“학벌 서열화에서 저 역...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706525?sid=102"
+    },
+    {
+     "title": "[SHOT+]한준호 행안부 장관 후보자, 학벌누락-싱가포르 비하 사과…취재...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-07T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421199?sid=100"
     }
    ]
   },
@@ -49,93 +80,29 @@
     "signal.bz"
    ],
    "articles90": 35,
-   "recent20": 6,
+   "recent20": 3,
    "press": 33,
-   "firstArticleAt": "2026-12-07T00:06:00.000Z",
+   "firstArticleAt": "2026-12-07T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피, 상승폭 반납 5100선 밀려…삼전·닉스도 2%대 약세",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-07T01:34:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612071024375550923c501012_1"
+    },
+    {
+     "title": "[오늘증시] 코스피 5000선 위태위태…오픈AI·엔비디아 '겹악재'",
+     "press": "startuptoday.co.kr",
+     "publishedAt": "2026-12-07T01:34:00.000Z",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821062"
+    },
     {
      "title": "2% 오르더니 돌연 ‘빨간불’ 켠 삼전닉스…코스피 5200 깨졌다",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-07T01:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003706520?sid=101"
-    },
-    {
-     "title": "코스피 '미 AI주 위축'에 장중 5230선 약보합, 코스닥은 710선 강보합",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-07T01:24:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453813"
-    },
-    {
-     "title": "코스피, 상승 출발했지만…다시 하락 전환",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-07T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000933698?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "NHN클라우드 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-07T00:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NHN클라우드 국가 AI DC 해킹…\"개인정보 유출 미확인\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091945"
-    },
-    {
-     "title": "NHN클라우드 광주리전 해킹 피해...엔비디아 GPU 취약점 노린 악성코드...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325130"
-    },
-    {
-     "title": "NHN클라우드 광주 리전 해킹… 일부 고객 서버 외부 통신 확인",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-07T01:26:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305316"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원 조희대 대법원장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-07T00:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558904?sid=100"
-    },
-    {
-     "title": "장동혁 \"조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615194?sid=100"
-    },
-    {
-     "title": "김민석, 조희대 '법원 시련' 발언에 \"희대의 유체이탈 화법\"…탄핵 의지...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-07T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123038?sid=100"
     }
    ]
   },
@@ -145,94 +112,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 15,
-   "press": 23,
-   "firstArticleAt": "2026-12-07T00:18:00.000Z",
+   "articles90": 50,
+   "recent20": 14,
+   "press": 32,
+   "firstArticleAt": "2026-12-07T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[정부家] 이재명 대통령 ㊸ㅣ 4년 212일 만에 청와대 완전 복귀…자본시...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633955"
+     "title": "이 대통령, 靑 관저에서 첫 출근… 김혜경 여사 빗속 배웅",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-07T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194717?sid=100"
     },
     {
-     "title": "李대통령, 청와대 관저서 첫 출근…김혜경 여사 배웅",
+     "title": "李대통령 취임 1년 6개월 만에 여민관 첫 출근",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-07T01:42:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261207022479614"
+    },
+    {
+     "title": "李대통령, 靑 관저서 첫 출근…김혜경 여사 '빗속 배웅'",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-07T01:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261207102921839"
+    }
+   ]
+  },
+  {
+   "keyword": "NHN클라우드 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 28,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-07T00:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NHN클라우드 광주 데이터센터 해킹…엔비디아 GPU 취약점 악용",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-07T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706523?sid=101"
+    },
+    {
+     "title": "NHN클라우드 광주 데이터센터서 해킹 사고…\"개인정보 유출 확인 안 돼...",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-07T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163269?sid=100"
+     "publishedAt": "2026-12-07T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163278?sid=105"
     },
     {
-     "title": "이 대통령, 빗속 '청와대 관저'에서 첫 출근…김 여사가 배웅",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408597?sid=100"
+     "title": "NHN클라우드 광주 데이터센터 해킹 피해…\"원인 철저히 조사\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-07T01:36:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321669"
     }
    ]
   },
   {
-   "keyword": "발언하는 장동혁 대표",
+   "keyword": "조희대 대법원장 대법원 입장",
    "sources": [
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-07T00:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 \"한준호, 법카 의혹까지…이재명이 인생 모델인 모양\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558907?sid=100"
-    },
-    {
-     "title": "장동혁 \"조희대 탄핵 기각되면 헌재 아닌 민주당 해체해야\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615194?sid=100"
-    },
-    {
-     "title": "장동혁 \"대법원장 탄핵 기각되면 민주당 해체해야\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-07T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000558904?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "황민현, 에이스팩토리 전속계약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-07T00:14:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T00:15:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "황민현, 14년만 이별하더니 이종석X이준혁과 한솥밥…에이스팩토리에 새...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-07T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815357"
+     "title": "이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-07T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063115?sid=100"
     },
     {
-     "title": "황민현 플레디스 떠나 새 둥지서 2막",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-07T00:48:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085754"
+     "title": "서울중앙지법 연쇄 판사회의…'탄핵 규탄' 입장 내나",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-07T01:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546195"
     },
     {
-     "title": "황민현, 이준혁·이종석과 한솥밥…에이스팩토리에 새둥지 [공식]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-07T00:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021564"
+     "title": "김민석 \"李 정부 성공 위해 단결…조희대 탄핵 흔들림 없이 전진\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-07T01:22:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173670"
     }
    ]
   },
@@ -241,30 +208,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T00:28:00.000Z",
+   "articles90": 19,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-07T00:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 국민의힘 최고위원회의",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-07T01:18:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002462"
+     "title": "국민의힘 최고위원회의",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-07T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163281?sid=100"
     },
     {
-     "title": "국민의힘, 청문회 앞서 강금실·한준호 장외 공세 강화... \"후보자들 논...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-07T01:14:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612071011409531b3279dfb36_12"
+     "title": "발언하는 정점식 국민의힘 원내대표",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-07T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163277?sid=100"
     },
     {
-     "title": "[포토]최고위원회의, '모두발언하는 정점식'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421163?sid=100"
+     "title": "국민의힘, 한준호 사퇴 압박…강금실 안보관도 집중 공세",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-07T01:39:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090651"
     }
    ]
   },
@@ -274,13 +241,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-07T00:06:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-07T00:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "안보현의 끝없는 변신, '신의 구슬'로 꺼낸 또 다른 얼굴",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-07T01:38:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501208"
+    },
     {
      "title": "안보현·이성민, 목숨 건 여정의 시작…‘신의 구슬’ 최고 5.7% [MK★TV시...",
      "press": "mk.co.kr",
@@ -292,21 +265,15 @@
      "press": "swtvnews.com",
      "publishedAt": "2026-12-07T00:46:00.000Z",
      "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065572691373228"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 최광록 화살에 방패 뚫렸다…난전 속 충격 엔딩",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-07T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330368"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1920,
-  "matched": 993,
-  "avgLeadMin": 685,
+  "flagged": 1912,
+  "matched": 986,
+  "avgLeadMin": 677,
   "recent": [
    {
     "keyword": "김시우, 히어로 챌린지 공동 5위",
