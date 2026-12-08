@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T02:51:19.010Z",
+ "builtAt": "2026-12-08T03:01:22.192Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "촉법소년 연령 하향",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 89,
-   "recent20": 8,
-   "press": 79,
-   "firstArticleAt": "2026-12-08T01:23:00.000Z",
+   "articles90": 83,
+   "recent20": 11,
+   "press": 73,
+   "firstArticleAt": "2026-12-08T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "촉법소년 기준 '만 14세→13세 미만' 하향된다…李대통령 \"일단 시행해 ...",
-     "press": "nextdaily.co.kr",
-     "publishedAt": "2026-12-08T02:50:00.000Z",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255799"
+     "title": "촉법소년 기준 연령 '14세→13세'로 줄인다... \"국민 불안 감안\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-08T03:00:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889934"
     },
     {
-     "title": "李 대통령 \"촉법소년 연령 한 살 하향, 일단 시행해 보자\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-08T02:48:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658205"
+     "title": "촉법소년 나이 낮추면 끝?…실형 안 받는 99%에 고심",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006421987?sid=102"
     },
     {
-     "title": "촉법소년 연령 기준 14→13살 하향…73년 만에 변화",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-08T02:46:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123394"
+     "title": "촉법소년 기준 '14세→13세' 하향…\"형법·소년법 개정 신속히 추진\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-08T02:58:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95517"
     }
    ]
   },
@@ -49,30 +48,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 49,
+   "articles90": 47,
    "recent20": 8,
-   "press": 36,
-   "firstArticleAt": "2026-12-08T01:39:00.000Z",
+   "press": 37,
+   "firstArticleAt": "2026-12-08T01:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"감당 못 할 빚은 파산 정리\"…전국 금융복지 조직 검토 지시",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T02:48:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448528"
+     "title": "李대통령 \"수익률 8.6% 모태펀드는 필요 없다\"…연기금도 참여 제안(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332612?sid=100"
     },
     {
-     "title": "李대통령 \"벤처 투자 활성화 위한 제도적 유인책 설계\"",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-08T02:46:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95516"
+     "title": "李대통령 “개인 부채도 복지 차원서 접근해야”...벤처 모험투자 활성...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-08T02:58:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74127"
     },
     {
-     "title": "李 대통령 \"빚 문제, 복지 정책으로 다뤄야…전국 상담 조직 검토\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-08T02:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658204"
+     "title": "李대통령 \"2년 연속 예산안 법정 시한 내 처리…내년 밑그림 완성\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-08T02:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261208111725157"
+    }
+   ]
+  },
+  {
+   "keyword": "OECD 가입 30년 분석",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 3,
+   "press": 33,
+   "firstArticleAt": "2026-12-08T01:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국, OECD 가입 30년… 1인당 GDP는 2.6배 늘고 출산율은 반토막",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-08T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142447?sid=101"
+    },
+    {
+     "title": "한국 경제 30년 새 성장했지만 출산율은 반토막",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-08T02:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455636"
+    },
+    {
+     "title": "수출 신기록 K-반도체, 노동생산성은 OECD 평균 81%",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-08T02:52:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123698"
     }
    ]
   },
@@ -81,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-08T01:23:00.000Z",
+   "articles90": 31,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-08T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[이슈] '호남·40대 급락' 李, 김민석-정청래 갈등 중재…'조희대 탄핵'...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-08T02:58:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750225"
+    },
     {
      "title": "사법부 반대 정면 반박 나선 與…‘조희대 지키기 집단행동’ 비판",
      "press": "asiatime.co.kr",
@@ -99,121 +136,18 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-08T02:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009332518?sid=100"
-    },
-    {
-     "title": "민주당 오늘 '조희대 탄핵안' 의총 생중계 \"국민이 직접 듣고 판단해 달...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-08T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139168?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "OECD 가입 30년 분석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 30,
-   "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2026-12-08T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OECD 가입 30년…“규제·노동 개혁 지속해야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734028?sid=101"
-    },
-    {
-     "title": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-08T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194848?sid=101"
-    },
-    {
-     "title": "OECD 가입 후 한국경제의 명과 암…R&D '2위'·출산율 '꼴찌'",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-08T02:30:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759960"
-    }
-   ]
-  },
-  {
-   "keyword": "두 번째 시그널",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-08T01:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'조진웅 논란' 속 4%대 출발…안재홍, '두 번째 시그널' 판 바꾸나",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-08T02:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004131435"
-    },
-    {
-     "title": "‘소년범 논란’ 조진웅, ‘두번째 시그널’ 무삭제 등장",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-08T02:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002838473"
-    },
-    {
-     "title": "조진웅 논란 속 베일 벗은 '두번째 시그널'-4%대",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-08T02:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96531"
-    }
-   ]
-  },
-  {
-   "keyword": "국토부 절연레일 전수점검",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국토부, 절연레일 5만여 곳 전수점검... 철도 안전관리 강화",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-08T02:48:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925535"
-    },
-    {
-     "title": "2주마다 눈으로 보고도 놓쳤다…절연레일 5만 곳 전수점검",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217978?sid=101"
-    },
-    {
-     "title": "국토부, 첨단 기술 활용해 열차 탈선사고 발생 막는다",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-08T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163358?sid=101"
     }
    ]
   },
   {
    "keyword": "흑백요리사3 1월 5일 공개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T01:26:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-08T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -242,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T01:24:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -270,34 +204,66 @@
    ]
   },
   {
-   "keyword": "인플루언서",
+   "keyword": "이혜영",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T02:02:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "가수 겸 인플루언서 문송희, 패션·현대미술 협업 '에레우노' 패션쇼 포...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-08T02:40:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888550"
+     "title": "이혜영, 이혼 21년 만에 이상민 공개 소환 \"사과 한마디면 좋은 친구\" (...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-08T02:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000496948"
     },
     {
-     "title": "“3년간 물 안마셨다”…팔로워 1770만 유명 인플루언서 사망, 향년 23세",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-08T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774842?sid=104"
+     "title": "\"미안해 한마디면 친구도 될 수 있어\"...이혜영, 전남편 이상민에 눈물...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-08T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615858?sid=103"
     },
     {
-     "title": "인플루언서 진실·김재우·주서방이 선택한 '웰메이드' 연말 선물은?",
-     "press": "fashionbiz.co.kr",
-     "publishedAt": "2026-12-08T02:02:00.000Z",
-     "link": "https://www.fashionbiz.co.kr/article/231682"
+     "title": "\"미안해 한마디면 돼\"…이혜영, '누드화보 공방' 전남편 이상민에 눈물...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-08T01:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000642887"
+    }
+   ]
+  },
+  {
+   "keyword": "정비사업 활성화 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경실련 \"정비사업 활성화 정책 원점재검토 촉구\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486047?sid=101"
+    },
+    {
+     "title": "\"서울시 정비사업지 68.3%가 세입자\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332392?sid=102"
+    },
+    {
+     "title": "경실련 \"서울시 정비사업 원점 재겸토하라\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332383?sid=102"
     }
    ]
   }
