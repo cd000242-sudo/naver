@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T22:16:46.137Z",
+ "builtAt": "2026-12-08T22:26:49.358Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,81 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "한준호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T20:49:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전북체전 우승·육아휴직 유학 의혹까지…野, 한준호 ‘낙마 1순위’ 총...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690879?sid=100"
-    },
-    {
-     "title": "주진우 “한준호, 육아휴직수당 허위 수령은 범죄”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-08T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838660?sid=100"
-    },
-    {
-     "title": "한준호 과거 저서에 “식단·성관계 방식으로 자녀 성별 선택”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571163?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강원 폭설 70㎝",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-08T20:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원도엔 70㎝ 이상 눈…서울서도 이례적인 날씨 이어진다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-08T22:04:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181552"
-    },
-    {
-     "title": "[날씨] 서울 12월 최장 강수…강원 산지 70㎝ 폭설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934390?sid=103"
-    },
-    {
-     "title": "강원 산간 대설특보, 향로봉 43.1㎝·설악산 31.4㎝...모레까지 70㎝ 이상...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-08T21:54:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327771/?sc=Naver"
-    }
-   ]
-  },
   {
    "keyword": "유엔 특별보고관 조희대 탄핵 우려",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T20:54:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-08T21:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,16 +29,16 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001981808?sid=102"
     },
     {
+     "title": "민주당, 탄핵 반대 판사들에 \"징계·처벌해야\"…법관들 \"사법부 겁박\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656171?sid=100"
+    },
+    {
      "title": "유엔 특별보고관 \"조희대 탄핵, 사법부 독립 위협\".. 진중권 \"이게 무슨...",
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-08T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087746?sid=100"
-    },
-    {
-     "title": "외교부, 유엔 ‘조희대 탄핵 우려’에 “행정부가 입장 낼 사안 아냐”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734331?sid=100"
     }
    ]
   },
@@ -145,12 +81,18 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-08T20:50:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T21:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-08T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094461?sid=110"
+    },
     {
      "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파...",
      "press": "g-enews.com",
@@ -162,21 +104,15 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-08T21:16:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612082211249490c8c1c064d_1"
-    },
-    {
-     "title": "[르포] 춤추던 휴머노이드, 이젠 공장·매장으로… 두바이서 펼쳐진 로...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-08T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210303?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1642,
-  "matched": 868,
-  "avgLeadMin": 581,
+  "flagged": 1640,
+  "matched": 866,
+  "avgLeadMin": 582,
   "recent": [
    {
     "keyword": "촉법소년 연령 하향",
