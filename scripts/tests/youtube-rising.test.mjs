@@ -142,7 +142,7 @@ function fakeClient({ search = {}, gone = [] } = {}) {
 }
 
 test('genre table is one data list; refresh 6 h, window 7 days, genre cap 50, board cap 1000', () => {
-  assert.deepEqual(GENRES.map((g) => g.id), ['ent', 'ent-long', 'variety', 'web-ent', 'drama', 'web-drama', 'comedy', 'prank', 'house']);
+  assert.deepEqual(GENRES.map((g) => g.id), ['ent', 'ent-long', 'variety', 'web-ent', 'drama', 'web-drama', 'comedy', 'prank', 'house', 'house-world']);
   assert.ok(GENRES.every((g) => /[가-힣]/.test(g.name) && (g.q || g.categoryId)), 'every row says what to search for');
   assert.equal(GENRES[3].q, '웹예능');
   assert.deepEqual([SEARCH_REFRESH_MS, SEARCH_WINDOW_MS, GENRE_CAP, BOARD_MAX_ITEMS], [6 * HOUR, 7 * 24 * HOUR, 50, 1000]);

@@ -5,8 +5,8 @@
  *
  * Time: the chart and the genre searches run one after another; the channel uploads calls and the videos.list calls go out
  * 6 at a time (youtube-rising-pool.mjs). Each call has its own timeout (REQUEST_TIMEOUT_MS) and all of them share one run
- * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 9 search + 71 uploads + up to 81
- * videos.list calls (~175 requests, ~49 one after another x 0.3-0.5 s = 15-25 s); when the budget is spent the remaining
+ * budget (RUN_BUDGET_MS = 100 s, previous-board read included). Typical run = 14 chart + 10 search + 71 uploads + up to 82
+ * videos.list calls (~177 requests, ~50 one after another x 0.3-0.5 s = 15-25 s); when the budget is spent the remaining
  * calls are skipped, so the script always ends inside the workflow's `timeout 120`.
  */
 import { normalizeVideo } from './youtube-rising-core.mjs';

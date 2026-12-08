@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { MIN_REBUILD_MS, boardItems, buildRisingBoard } from '../lib/youtube-rising-core.mjs';
-import { BOARD_MAX_ITEMS, GENRES, GENRES_KEY, GENRE_CAP, GENRE_FLOOR, SEARCH_REFRESH_MS, genresKeyOf, normalizeGenres } from '../lib/youtube-rising-genres.mjs';
+import { BOARD_MAX_ITEMS, GENRES, GENRES_KEY, GENRE_CAP, GENRE_FLOOR, SEARCH_REFRESH_MS, genresKeyOf, normalizeGenres, HOUSE_GENRE_IDS } from '../lib/youtube-rising-genres.mjs';
 import { boardOptionsOf, carriedEntries, gatherSearchItems, planSearch } from '../lib/youtube-rising-search.mjs';
 import { RUN_BUDGET_MS, createBudget, createYoutubeClient } from '../lib/youtube-rising-fetch.mjs';
 import { CHANNELS, CHANNEL_CAP, UPLOADS_PAGE } from '../lib/youtube-rising-channels.mjs';
@@ -33,20 +33,31 @@ const EXPECTED = [
   { id: 'web-drama', name: '웹드라마', q: '웹드라마', duration: 'medium' },
   { id: 'comedy', name: '개그·코미디', q: '개그 코미디', duration: 'medium' },
   { id: 'prank', name: '몰래카메라', q: '몰래카메라', duration: 'medium' },
-  { id: 'house', name: '집·건축', q: '집 인테리어 #shorts', duration: 'short' },
+  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어', duration: 'short' },
+  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse', duration: 'short' },
 ];
 /** Rows dropped on 2026-11-29 (owner: originals only; re-edits of other people's videos and news stay off the board). */
 const DROPPED = ['ent-issue', 'drama-long', 'movie', 'movie-long', 'issue', 'case', 'funny', 'story'];
 
-test('genre table: 9 rows, exact ids / names / search fields in this order, unique ids, frozen; the re-edit and news rows are gone', () => {
-  assert.equal(GENRES.length, 9);
+test('genre table: 10 rows, exact ids / names / search fields in this order, unique ids, frozen; the re-edit and news rows are gone', () => {
+  assert.equal(GENRES.length, 10);
   assert.deepEqual(GENRES, EXPECTED);
   for (const id of DROPPED) assert.ok(!GENRES.some((g) => g.id === id), `${id} is no longer searched`);
   assert.equal(new Set(GENRES.map((g) => g.id)).size, GENRES.length);
   assert.ok(GENRES.every((g) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(g.id) && /[가-힣]/.test(g.name)));
   assert.ok(Object.isFrozen(GENRES) && GENRES.every((g) => Object.isFrozen(g)));
   assert.ok(!GENRES.some((g) => g.categoryId === '17' || /축구|야구/.test(g.q || '')), 'no sports row (owner decision 2026-11-27)');
-  assert.deepEqual(GENRES.at(-1), { id: 'house', name: '집·건축', q: '집 인테리어 #shorts', duration: 'short' }, 'house stays as it was, and last');
+  // Owner, 2026-12-08 ("3D 건축 쇼츠도 만들면 반응 오는 초특급 소재를 찾아 줄 수 있게"): the old phrase found 50 shorts of which 8 were gaining views (fastest 945 an hour),
+  // so the house row asks for any of the house words and a world row is added. The id `house` stays (another screen reads it) and the two rows are last.
+  assert.deepEqual(GENRES.slice(-2).map((g) => g.id), ['house', 'house-world']);
+  assert.deepEqual(HOUSE_GENRE_IDS, ['house', 'house-world']);
+  for (const row of GENRES.slice(-2)) {
+    assert.equal(row.duration, 'short');
+    const words = row.q.split('|');
+    assert.ok(words.length >= 5 && words.every((word) => word && !/\s/.test(word)), `${row.id}: single words joined by | (search.list reads | as OR)`);
+    assert.ok(!row.q.includes('#shorts'), `${row.id}: the duration filter already keeps it short`);
+  }
+  assert.notEqual(byId('house').q, '집 인테리어 #shorts');
 });
 
 test('table validation: a broken row throws a clear error naming the row; a good row gets duration "short" by default', () => {
@@ -108,8 +119,9 @@ test('search request: a row with both q and categoryId sends both', async () => 
   assert.deepEqual(await searchParamsOf(both), { ...BASE, videoDuration: 'long', videoCategoryId: '24', q: '웹예능' });
 });
 
-test('search request: house is exactly what it was (short, #shorts query); a row without duration still means short', async () => {
-  assert.deepEqual(await searchParamsOf(byId('house')), { ...BASE, videoDuration: 'short', q: '집 인테리어 #shorts' });
+test('search request: the house rows send their OR words as they are (short); a row without duration still means short', async () => {
+  assert.deepEqual(await searchParamsOf(byId('house')), { ...BASE, videoDuration: 'short', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어' });
+  assert.deepEqual(await searchParamsOf(byId('house-world')), { ...BASE, videoDuration: 'short', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse' });
   assert.deepEqual(await searchParamsOf({ id: 'old', name: '옛 행', q: '꿀팁 #shorts' }), { ...BASE, videoDuration: 'short', q: '꿀팁 #shorts' });
 });
 
@@ -128,6 +140,7 @@ test('genresKey: short, stable, follows ids + q + categoryId + duration (and the
   assert.equal(genresKeyOf([{ id: 'a', name: '다른 이름', q: 'b' }]), 'd4ed044163b4', 'name is not part of it; a missing duration reads as short');
   assert.notEqual(GENRES_KEY, '3b009c2ed2b3', 'the table changed (2026-11-28), so the key moved off the 13-row table\'s key');
   assert.notEqual(GENRES_KEY, '5d54f33ed4ec', 'the table changed again (2026-11-29, 15 rows -> 9), so the live board is searched at once');
+  assert.notEqual(GENRES_KEY, '865d25e8075e', 'the table changed again (2026-12-08, house words + a world house row), so the live board is searched at once');
   const patched = (index, patch) => GENRES.map((genre, n) => (n === index ? { ...genre, ...patch } : genre));
   const changed = [
     patched(0, { id: 'ent-2' }), patched(0, { q: '연예 뉴스' }), patched(1, { categoryId: '25' }), patched(1, { q: '예능' }),
@@ -210,7 +223,7 @@ test('entries of genres that are no longer in the table are not carried over, no
   assert.deepEqual(out.items.map((item) => item.genre), ['house', 'web-ent', 'drama']);
 });
 
-test('board room: every genre search result (9 x 50 = 450) fits in the 1000 slots, and a big popular chart cannot push any of it out', () => {
+test('board room: every genre search result (10 x 50 = 500) fits in the 1000 slots, and a big popular chart cannot push any of it out', () => {
   assert.equal(GENRE_FLOOR, GENRE_CAP, 'the floor is the cap: what a genre search found stays');
   assert.ok(GENRES.length * GENRE_CAP <= BOARD_MAX_ITEMS, `${GENRES.length} x ${GENRE_CAP} <= ${BOARD_MAX_ITEMS}`);
   const raw = GENRES.flatMap((genre, g) => Array.from({ length: GENRE_CAP }, (_, n) => ({
@@ -251,7 +264,7 @@ test('quota note: every number in it follows from the tables (search round = row
   const fmt = (n) => n.toLocaleString('en-US');
   const facts = quotaFacts();
   const { searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay } = facts;
-  assert.deepEqual([searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay], [900, 142, 1042, 4, 14, 9, 15, 38, 2166, 6334, 7376]);
+  assert.deepEqual([searchRound, channelRound, round, roundsPerDay, chartCalls, idCalls, keptIdCalls, rebuild, listing, worstDay, changeDay], [1000, 142, 1142, 4, 14, 10, 15, 39, 2223, 6791, 7933]);
   assert.equal(CHANNELS.length, 71);
   assert.ok(worstDay < 8_000 && changeDay < 8_000, 'even the day of the change leaves 2,000 of the 10,000 units to the other features');
   for (const text of [`${GENRES.length} genres`, `${CHANNELS.length} channels`, fmt(searchRound), fmt(channelRound), fmt(round), fmt(round * roundsPerDay), `${chartCalls} chart calls`, `${idCalls} search-id calls`, `${keptIdCalls} channel-id calls`, `${rebuild} units`, fmt(listing), fmt(worstDay), fmt(changeDay), `about ${fmt(10_000 - changeDay)} units`]) {
@@ -259,6 +272,7 @@ test('quota note: every number in it follows from the tables (search round = row
   }
   assert.ok(changeDay < 10_000, 'even the day of the change stays under the 10,000 shared units');
   assert.doesNotMatch(note, /1,100|4,400|5,800|25 units|11 search-id|11 genres/, 'no number of the old 11-row table is left');
+  assert.doesNotMatch(note, /1,042|4,168|6,334|7,376|38 units|[^\d]9 search-id|[^\d]9 genres|2,166|about 2,624|~4,300/, 'no number of the 9-row table is left');
   assert.doesNotMatch(note, /1,300|5,200|6,739|8,039|1,539|27 units|13 search-id|13 genres|1,960|5,300/, 'no number of the old 13-row table is left');
   assert.doesNotMatch(note, /1,500|6,000|7,653|9,153|15 genres|15 search-id|about 847/, 'no number of the old 15-row table is left');
   assert.doesNotMatch(note, /17 channels|\b934\b|3,736|5,389|6,323|6 channel-id calls|about 3,677|~3,800/, 'no number of the 17-channel table is left');
@@ -267,7 +281,7 @@ test('quota note: every number in it follows from the tables (search round = row
 
 test('time note: youtube-rising-fetch.mjs counts the same requests as the tables do', () => {
   const { chartCalls, idCalls, channelIdCalls, requests, waves } = quotaFacts();
-  assert.deepEqual([requests, waves], [175, 49]);
+  assert.deepEqual([requests, waves], [177, 50]);
   const seconds = `${Math.round(waves * 0.3)}-${Math.round(waves * 0.5)} s`;
   assert.ok(flat('../lib/youtube-rising-fetch.mjs').includes(`${chartCalls} chart + ${GENRES.length} search + ${CHANNELS.length} uploads + up to ${idCalls + channelIdCalls + 1} videos.list calls (~${requests} requests, ~${waves} one after another x 0.3-0.5 s = ${seconds})`), 'the time note counts the same requests');
   assert.ok(waves * 500 <= RUN_BUDGET_MS / 4, `${waves} calls one after another at 0.5 s stay inside a quarter of the ${RUN_BUDGET_MS / 1000} s budget`);

@@ -11,6 +11,7 @@
  * "콩트", "웹드라마", "웹예능", "형사" are NOT rework words.
  */
 import { channelById } from './youtube-rising-channels.mjs';
+import { HOUSE_GENRE_IDS } from './youtube-rising-genres.mjs';
 
 /** YouTube category "뉴스·정치". */
 const NEWS_CATEGORY = '25';
@@ -60,11 +61,11 @@ const OTHER_CHANNEL = re(['k-?pop', 'epik\\s?high', 'rescene', 'cortis', 'a2o\\s
 /**
  * 'news' (news category, a news / issue channel, news or gossip words) | 'rework' (title or channel name says it re-tells, collects,
  * reviews or reacts) | 'other' (a category above that is no drama / entertainment content) | ''. A video of a table channel
- * (`original: true`, or its channel number is in the table) is never judged, and neither is the house genre (another screen of the
+ * (`original: true`, or its channel number is in the table) is never judged, and neither are the house genres (another screen of the
  * app reads it). News wins over rework, rework over other.
  */
 export function reworkKind(item) {
-  if (!item || typeof item !== 'object' || item.original === true || channelById(item.channelId) || item.genre === 'house') return '';
+  if (!item || typeof item !== 'object' || item.original === true || channelById(item.channelId) || HOUSE_GENRE_IDS.includes(item.genre)) return '';
   const title = typeof item.title === 'string' ? item.title : '';
   const channel = String(item.channel ?? '');
   const category = String(item.categoryId ?? '');

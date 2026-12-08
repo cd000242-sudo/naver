@@ -2,7 +2,8 @@
  * Genre table and limits for the per-genre search of the "떡상 영상 보드" (2026-11-10; rows reworked 2026-11-27 toward
  * entertainment / issue / funny / drama / movie videos that are longer than a Short; 2026-11-28: movie and comedy search
  * by Korean text instead of a category number, two long rows added, everything a search found is kept, board 1,000;
- * 2026-11-29: re-edit and news rows dropped, web drama / web entertainment rows added = 9 rows; originals come from the channel table).
+ * 2026-11-29: re-edit and news rows dropped, web drama / web entertainment rows added = 9 rows; originals come from the channel table;
+ * 2026-12-08: the house row searches the house words people watch instead of one interior phrase, and a world house row is added = 10 rows).
  * One data list: add, rename or drop a genre here only — the search, the board header (genres, genresKey) and the
  * per-genre cap all read this table.
  *
@@ -11,15 +12,15 @@
  * defaults to 'short'. A row needs q or categoryId or both. The table is validated once, when this module loads.
  *
  * Quota (YouTube Data API, 10,000 units/day shared with other features): search.list costs 100 units, so one genre
- * search = 9 genres x 100 = 900. The original-channel table (youtube-rising-channels.mjs) is collected in the same round:
+ * search = 10 genres x 100 = 1,000. The original-channel table (youtube-rising-channels.mjs) is collected in the same round:
  * playlistItems.list is 1 unit a channel and the newest 50 uploads of a channel are one videos.list call, so
- * 71 channels x 2 = 142. One round = 1,042 units. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
- * 4,168 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 9 search-id calls
- * (9 genres x 50 ids = 450 ids) + at most 15 channel-id calls (71 channels x 10 videos = 710 ids) = 38 units, and a
- * rebuild needs a previous board older than 25 minutes (<= 57 a day) -> at most 2,166 units.
- * Worst case 6,334 units/day (4,168 + 2,166); a normal day with a handful of deploys is ~4,300.
- * A changed table (genresKey) searches at once: one extra round, +1,042 units on the day of the change, so that
- * day's worst case is 7,376 — under 8,000, and it leaves about 2,624 units for the other features.
+ * 71 channels x 2 = 142. One round = 1,142 units. A round runs at most once per SEARCH_REFRESH_MS (6 h) = at most 4 a day =
+ * 4,568 units. videos.list costs 1 unit per call (50 ids): a rebuild is 14 chart calls + at most 10 search-id calls
+ * (10 genres x 50 ids = 500 ids) + at most 15 channel-id calls (71 channels x 10 videos = 710 ids) = 39 units, and a
+ * rebuild needs a previous board older than 25 minutes (<= 57 a day) -> at most 2,223 units.
+ * Worst case 6,791 units/day (4,568 + 2,223); a normal day with a handful of deploys is ~4,800.
+ * A changed table (genresKey) searches at once: one extra round, +1,142 units on the day of the change, so that
+ * day's worst case is 7,933 — under 8,000, and it leaves about 2,067 units for the other features.
  */
 import { createHash } from 'node:crypto';
 
@@ -73,9 +74,15 @@ export const GENRES = Object.freeze(normalizeGenres([
   { id: 'web-drama', name: '웹드라마', q: '웹드라마', duration: 'medium' },
   { id: 'comedy', name: '개그·코미디', q: '개그 코미디', duration: 'medium' },
   { id: 'prank', name: '몰래카메라', q: '몰래카메라', duration: 'medium' },
-  /* Unchanged on purpose: another screen of the app takes its house topics from this row. */
-  { id: 'house', name: '집·건축', q: '집 인테리어 #shorts', duration: 'short' },
+  /* Another screen of the app (LDB 3D 건축 쇼츠 [소재 추천]) takes its house topics from these two rows, by the word in the title. 2026-12-08 (owner: "만들면 반응 오는
+     초특급 소재"): the old phrase '집 인테리어 #shorts' found 50 shorts of which 8 were gaining views (fastest 945 an hour, half under 1,400 views in all), so the row
+     now asks for any of the house words (q takes `|` as OR, search.list) and a second row asks the same of the world's house shorts. The ids stay `house*`. */
+  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어', duration: 'short' },
+  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse', duration: 'short' },
 ]));
+
+/** The house rows: read by another screen as they are found, so the re-edit / news filter leaves them alone (youtube-rising-rework.mjs). */
+export const HOUSE_GENRE_IDS = Object.freeze(GENRES.filter((genre) => genre.id === 'house' || genre.id.startsWith('house-')).map((genre) => genre.id));
 
 /** Short stable fingerprint of what the table searches (ids + q + categoryId + duration, in order; not the shown name). */
 export function genresKeyOf(genres) {

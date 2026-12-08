@@ -101,7 +101,7 @@ test("other: K-pop / music acts, trailers, vlogs, food shows and ASMR are 'other
   assert.equal(kindOf('먹방 콩트 EP.1', { channelId: CHANNELS[0].id }), '', 'a table channel stays');
 });
 
-test('other: news and re-edit win over other; a table channel and the house genre are never judged', () => {
+test('other: news and re-edit win over other; a table channel and the house genres are never judged', () => {
   assert.equal(kindOf('평범한 제목', { categoryId: '25' }), 'news');
   assert.equal(kindOf('[속보] 오늘 발표', { categoryId: '20' }), 'news', 'a news word beats a game category');
   assert.equal(kindOf('영화 리뷰 결말포함', { categoryId: '20' }), 'rework', 'a re-edit word beats a game category');
@@ -109,6 +109,8 @@ test('other: news and re-edit win over other; a table channel and the house genr
   assert.equal(kindOf('평범한 제목', { categoryId: '20', original: true }), '');
   assert.equal(kindOf('집 인테리어 팁', { categoryId: '26', genre: 'house' }), '', 'the house genre is left as it was');
   assert.equal(kindOf('[속보] 집 인테리어', { categoryId: '25', genre: 'house' }), '');
+  assert.equal(kindOf('Tiny house tour vlog', { categoryId: '26', genre: 'house-world' }), '', 'the world house row too (2026-12-08): a how-to category or the word vlog does not cut it');
+  assert.equal(kindOf('Tiny house tour vlog', { categoryId: '26', genre: 'variety' }), 'other', 'the same video under another genre is judged as before');
 });
 
 test('board: "other" items sit behind the clean ones and are cut first when the reserved items do not fit', () => {
