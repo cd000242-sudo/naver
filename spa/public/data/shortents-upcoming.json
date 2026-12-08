@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T21:46:35.865Z",
+ "builtAt": "2026-12-08T21:56:39.138Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
@@ -17,11 +17,17 @@
    ],
    "articles90": 13,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-08T20:23:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-08T20:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"메가스피드 임원진 다수, 中 정보기관 접촉\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934383?sid=104"
+    },
     {
      "title": "미국 법무부, 엔비디아 GPU서버 '중국 밀반출' 혐의 3명 기소",
      "press": "gametoc.co.kr",
@@ -33,12 +39,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-08T21:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005452625?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "위성락 방미 핵잠 추진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방미 위성락 “핵잠, 농축·재처리 추동력 만들 것…한반도 상황 공유”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-08T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690869?sid=104"
     },
     {
-     "title": "앨리스 황 외 임직원도 中정보기관 접촉 의혹…美정보당국 조사",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-08T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548319?sid=101"
+     "title": "방미 위성락 “핵잠 등 현안 추동력 만들 것”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309494?sid=104"
+    },
+    {
+     "title": "방미 위성락 \"핵잠·핵연료 농축·재처리, 1년간 제자리걸음\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T21:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656160?sid=100"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-08T20:40:00.000Z",
    "exclusive": false,
@@ -79,39 +111,39 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-08T20:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김민석, 조희대 탄핵 신속 처리에 \"헌재 인용될 것이란 확신에 기초\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656166?sid=100"
+    },
+    {
+     "title": "국내 법관들 이어 유엔 특별보고관까지…\"조희대 탄핵, 사법부 독립 위...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T21:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656165?sid=100"
+    },
+    {
      "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개...",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-08T21:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012309490?sid=100"
-    },
-    {
-     "title": "유엔 특별보고관, 조희대 탄핵 추진에 우려...\"사법부 독립과 법치주의...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T21:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000007"
-    },
-    {
-     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T20:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656157?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1643,
-  "matched": 869,
-  "avgLeadMin": 585,
+  "flagged": 1641,
+  "matched": 867,
+  "avgLeadMin": 586,
   "recent": [
    {
     "keyword": "트럼프 셧다운 미군 이동",
