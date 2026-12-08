@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T02:31:10.465Z",
+ "builtAt": "2026-12-08T02:41:15.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,134 +8,166 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "촉법소년 연령 하향",
+   "keyword": "법무부 촉법소년 연령 13세 하향",
    "sources": [
-    "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 85,
-   "recent20": 13,
-   "press": 75,
-   "firstArticleAt": "2026-12-08T01:21:00.000Z",
+   "articles90": 88,
+   "recent20": 9,
+   "press": 79,
+   "firstArticleAt": "2026-12-08T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 촉법소년 13세 미만으로 하향…李대통령 “일단 시행해보는 게...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-08T02:30:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261208507596?OutUrl=naver"
+     "title": "법무부 촉법소년 14→13세 하향 추진",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-08T02:38:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261208021380209"
     },
     {
-     "title": "촉법소년 '13세 미만'으로 낮아진다…이 대통령 \"일단 시행\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-08T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981696?sid=102"
+     "title": "촉법소년 연령 13세로 하향 추진",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-08T02:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296393"
     },
     {
-     "title": "촉법소년 연령 14세 미만→13세 미만 하향 추진",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-08T02:26:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320168"
+     "title": "촉법소년 연령, '모든 범죄'에 1년 하향... 이 대통령 \"일단 시행\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-08T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002538728?sid=100"
     }
    ]
   },
   {
    "keyword": "발언하는 이재명 대통령",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 48,
-   "recent20": 10,
-   "press": 34,
-   "firstArticleAt": "2026-12-08T01:33:00.000Z",
+   "recent20": 11,
+   "press": 36,
+   "firstArticleAt": "2026-12-08T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 촉법소년 13세 미만으로 하향…李대통령 “일단 시행해보는 게...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-08T02:30:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261208507596?OutUrl=naver"
+     "title": "이 대통령 \"정파적 선동·극단적 주장에 시간 허비할 수 없어\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-08T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143843?sid=100"
     },
     {
-     "title": "이 대통령 \"정파적 선동이나 극단적 주장에 시간 허비말아야\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-08T02:29:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091139"
+     "title": "대통령의 '내란 특수본' 방문 속내는?···해명 나선 경찰청장",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-08T02:38:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027077"
     },
     {
-     "title": "李대통령 \"정파적 선동에 시간 허비 안 돼…여야, 민생에 힘 모아야“",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-08T02:28:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261208111924423a"
+     "title": "[속보]李대통령 “연기금도 벤처 모태펀드 참여…벤처는 위험 투자해야...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-08T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838462?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 셧다운 미군 이동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-08T01:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"美 셧다운 시 한국·일본에 지원할 돈 없을 것\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-08T02:26:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173738"
-    },
-    {
-     "title": "美셧다운 시한 임박…주한미군에도 불똥 튀나?",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-08T02:24:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028348"
-    },
-    {
-     "title": "[오늘 트럼프는]\"셧다운 땐 우크라 등 지원 중단…韓·日에도 영향\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332448?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성, FA 원태인 계약",
+   "keyword": "조희대 탄핵안 생중계",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 16,
-   "firstArticleAt": "2026-12-08T01:20:00.000Z",
-   "exclusive": true,
+   "articles90": 35,
+   "recent20": 3,
+   "press": 32,
+   "firstArticleAt": "2026-12-08T01:14:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[엔터家] 프로야구 ㉘ㅣ FA 대형 계약부터 따뜻한 나눔까지…뜨거운 스...",
-     "press": "cbci.co.kr",
+     "title": "與, 빨라진 ‘曺 탄핵시계’…10일 탄핵안 표결 추진",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734026?sid=102"
+    },
+    {
+     "title": "\"본인이 루이 14세도 아니고\"… 민주당, 조희대 탄핵 사유 오늘 생중계...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970111?sid=100"
+    },
+    {
+     "title": "與 \"오늘 의총서 조희대 탄핵 추진…사법부, 자성없는 집단행동\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332469?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "OECD 가입 30년 분석",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 31,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-08T01:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OECD 가입 30년…“규제·노동 개혁 지속해야”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734028?sid=101"
+    },
+    {
+     "title": "OECD 30년 한국, 경제·혁신 역량 17위→7위… 노동생산성 25위",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-08T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194848?sid=101"
+    },
+    {
+     "title": "OECD 가입 후 한국경제의 명과 암…R&D '2위'·출산율 '꼴찌'",
+     "press": "econovill.com",
      "publishedAt": "2026-12-08T02:30:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634361"
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759960"
+    }
+   ]
+  },
+  {
+   "keyword": "두번째 시그널 조진웅",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-08T01:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T02:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/015/0005363244"
     },
     {
-     "title": "[프로야구] 전병우, 삼성 잔류…4년 최대 총액 14억원 FA 계약",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T02:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000549"
+     "title": "[이슈] 10년 기다린 '시그널2', '편집 불가' 조진웅이 숙제",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-08T02:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524468"
     },
     {
-     "title": "[오피셜] 구자욱 놓쳤지만…삼성, 원태인 이어 전병우도 붙잡았다 \"4년 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-08T02:25:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000496960"
+     "title": "'두번째 시그널', 조진웅 리스크 안고 10년 만에 첫 방송 [ST이슈]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-08T02:22:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110261896460"
     }
    ]
   },
@@ -145,72 +177,148 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-08T01:05:00.000Z",
-   "exclusive": true,
+   "press": 17,
+   "firstArticleAt": "2026-12-08T01:12:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'흑백요리사3', 2027년 1월 5일 공개...개인전 끝내고 식당 대결로",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-08T02:40:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325459"
+    },
+    {
+     "title": "'흑백요리사3' 내년 1월 5일 공개",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T02:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/015/0005363245"
+    },
     {
      "title": "개인전에서 식당 대항전으로…'흑백요리사' 시즌3 내년 1월 5일 공개",
      "press": "imaeil.com",
      "publishedAt": "2026-12-08T02:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001044568?sid=103"
-    },
-    {
-     "title": "셰프 개인전서 식당 대항전으로…'흑백요리사3' 내년 1월 공개",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T02:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003060"
-    },
-    {
-     "title": "'흑백요리사' 시즌3, 티저 포스터·예고편 나왔다…내년 1월 5일 공개",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T02:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000397"
     }
    ]
   },
   {
-   "keyword": "출근하는 조희대 대법원장",
+   "keyword": "코스피 급락 출발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-08T01:18:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-08T01:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, 오늘 '조희대 탄핵안' 의원총회 생중계 결정...\"국민이 직접 듣...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T01:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000414"
+     "title": "5100선 찍고 5300선 턱밑…코스피 상승 전환",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-08T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548197?sid=101"
     },
     {
-     "title": "차량에서 내리는 조희대 대법원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332253?sid=102"
+     "title": "급락 출발한 코스피, 장 중 상승 전환…코스닥은 낙폭 축소",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-08T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275398?sid=101"
     },
     {
-     "title": "출근하는 조희대 대법원장",
+     "title": "코스피, 2%대 하락 딛고 상승 전환…기관·기타법인 4천700억 순매수",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-08T02:24:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448520"
+    }
+   ]
+  },
+  {
+   "keyword": "박인비, 박세리 이어 전당 입성",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T01:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘골프 여제’ 박인비, 세계 골프 명예의 전당 헌액 영예",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-08T02:39:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/666/0000135596"
+    },
+    {
+     "title": "박세리 이어… 박인비 ‘세계 골프 명예의 전당’ 올랐다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-08T02:21:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/021/0002838445"
+    },
+    {
+     "title": "'골프여제' 박인비, 세계 골프 명예의 전당 입성",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T01:27:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/015/0005363216"
+    }
+   ]
+  },
+  {
+   "keyword": "정비사업 활성화 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경실련 \"정비사업 활성화 정책 원점재검토 촉구\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486051?sid=101"
+    },
+    {
+     "title": "경실련 \"서울시 정비사업, 세입자 주거불안 야기\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-08T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332250?sid=102"
+     "publishedAt": "2026-12-08T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332385?sid=102"
+    },
+    {
+     "title": "경실련, 서울시 정비사업 활성화 정책 원전 재검토 촉구 기자회견",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332390?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1847,
-  "matched": 961,
-  "avgLeadMin": 599,
+  "flagged": 1853,
+  "matched": 963,
+  "avgLeadMin": 597,
   "recent": [
+   {
+    "keyword": "트럼프 셧다운 미군 이동",
+    "hitKeyword": "트럼프 네타냐후 거리두기",
+    "hitAt": "2026-12-08T11:30:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "삼성, FA 원태인 계약",
+    "hitKeyword": "김태군 KIA FA 계약",
+    "hitAt": "2026-12-08T11:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "대전 강도살인 신상공개",
     "hitKeyword": "지성오 강도살인 신상공개",
@@ -258,18 +366,6 @@
     "hitKeyword": "클라라 새치",
     "hitAt": "2026-12-08T10:30:00+09:00",
     "leadMin": 160
-   },
-   {
-    "keyword": "흑백요리사3 1월 5일 공개",
-    "hitKeyword": "흑백요리사3 식당 대결",
-    "hitAt": "2026-12-08T10:30:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "이동경 K리그 MVP",
-    "hitKeyword": "벤투 K리그 부임설",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 583
    }
   ]
  }
