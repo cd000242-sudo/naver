@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:54:38.346Z",
+ "builtAt": "2026-12-08T16:04:42.096Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
-  {
-   "keyword": "장현성",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T14:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'동상이몽2'양희정, 장현성 연애 때 '의부증' 고백…공연 20번 넘게 봐",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-08T15:34:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630324"
-    },
-    {
-     "title": "장현성, 갱년기 겪는 ♥아내와 갑작스러운 위기 “벌레 같은 삶 살아”",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T15:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005651153"
-    },
-    {
-     "title": "'♥장현성' 양희정 \"과거 의부증 있어…내가 남편을 더 좋아해\" (동상이...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-08T15:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330614"
-    }
-   ]
-  },
   {
    "keyword": "조희대 탄핵안 발의",
    "sources": [
-    "nate"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-08T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "6가지 탄핵 사유 생중계…오늘 탄핵안 발의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T15:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409067?sid=100"
+     "title": "국민의힘, 오늘 비상 의원총회 소집…‘대법원장 탄핵안 발의’ 대응",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T16:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309465?sid=100"
     },
     {
-     "title": "조경태 “조희대, 내란 입장 표명 안 한다면 자격 없어…자진 사퇴해야...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571131?sid=100"
+     "title": "민주당, 오늘 ‘조희대 탄핵안’ 발의…의총서 본회의 처리 시점 논의",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T16:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309466?sid=100"
     },
     {
-     "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+     "title": "與, 조희대 탄핵안 이번주 처리… 심판할 헌재 숙원 법안도 통과",
      "press": "chosun.com",
-     "publishedAt": "2026-12-08T15:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014190?sid=110"
+     "publishedAt": "2026-12-08T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014262?sid=100"
     }
    ]
   },
   {
-   "keyword": "현대카드 가맹점주 정보 유출",
+   "keyword": "현대카드 가맹점주 80만 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T14:28:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-08T14:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,67 +76,34 @@
    ]
   },
   {
-   "keyword": "공무원시험",
+   "keyword": "장현성 연애 의부증 고백",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T14:32:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T14:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울시 공무원 시험도 AI?",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-08T15:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014244?sid=102"
+     "title": "'동상이몽2'양희정, 장현성 연애 때 '의부증' 고백…공연 20번 넘게 봐",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-08T15:34:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630324"
     },
     {
-     "title": "올해 서울시 공무원시험 고득점자 급증…AI 부정행위 검증 촉구",
-     "press": "cwn.kr",
-     "publishedAt": "2026-12-08T15:20:00.000Z",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=63740"
+     "title": "'♥장현성' 양희정 \"과거 의부증 있어…내가 남편을 더 좋아해\" (동상이...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-08T15:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330614"
     },
     {
-     "title": "서울시, 7급 공무원 시험 고득점자 급증 지적에 \"이례적 수준 아냐\"",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-08T14:32:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197900"
-    }
-   ]
-  },
-  {
-   "keyword": "교통",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T14:48:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "3년간 교통사고 640건·사상자 2,005명⋯겨울철 강원 고속도로 ‘비상’",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-08T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236536?sid=102"
-    },
-    {
-     "title": "울산 교통망 확충에도 수도권 쏠림은 여전",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-08T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074718"
-    },
-    {
-     "title": "강원특별자치도, 광역교통시행계획 사상 첫 이름 올려…초광역망 길 열...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-08T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236444?sid=100"
+     "title": "장현성 아내, 과거 의부증 고백 “너무 좋아해서 의심까지”",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-08T14:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005651140"
     }
    ]
   }
@@ -176,8 +111,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1649,
-  "matched": 883,
-  "avgLeadMin": 594,
+  "matched": 881,
+  "avgLeadMin": 592,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
