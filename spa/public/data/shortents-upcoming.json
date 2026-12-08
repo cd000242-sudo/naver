@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T22:46:56.291Z",
+ "builtAt": "2026-12-08T22:56:59.552Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
+   "articles90": 11,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-08T21:18:00.000Z",
+   "firstArticleAt": "2026-12-08T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“앨리스 황 한명이 아니었어”…메가스피드 임원진들이 한 짓",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-08T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005775213?sid=104"
+    },
     {
      "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍",
      "press": "etnews.com",
@@ -33,12 +39,6 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-08T22:34:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950028.html"
-    },
-    {
-     "title": "“앨리스 황 외에 메가스피드 전·현직 임직원들도 中 정보기관과 접촉...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-08T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210315?sid=104"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
+   "articles90": 12,
+   "recent20": 4,
    "press": 9,
    "firstArticleAt": "2026-12-08T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "與, '曺 탄핵안' 본회의 직행·금주 처리…유엔 특별보고관 \"사법 독립 ...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656174?sid=100"
+    },
     {
      "title": "‘조희대 탄핵’ 유엔특별보고관 우려에 민주당 “재판 결론·내용 탄핵...",
      "press": "khan.co.kr",
@@ -65,12 +71,6 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-08T22:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003063524?sid=100"
-    },
-    {
-     "title": "유엔 특별보고관, 조희대 탄핵 추진에 “사법부 독립 훼손 우려”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-08T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370096?sid=100"
     }
    ]
   },
@@ -82,10 +82,16 @@
    "articles90": 9,
    "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-08T21:24:00.000Z",
+   "firstArticleAt": "2026-12-08T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "방미 위성락 \"핵잠·핵연료 진전 추동력 만들 것\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934398?sid=104"
+    },
     {
      "title": "위성락 안보실장 방미...핵잠·핵연료 농축·재처리 협의 속도 낸다",
      "press": "m-economynews.com",
@@ -97,12 +103,6 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-08T22:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000370095?sid=100"
-    },
-    {
-     "title": "위성락 방미 \"핵잠·핵연료 협의 추동력 만들 것\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-08T22:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091344"
     }
    ]
   }
