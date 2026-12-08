@@ -52,6 +52,34 @@ describe('homefeed title swap guard — judgement', () => {
   });
 });
 
+// [2026-12-08] The first word of the original title is the "subject" only when it is a name. Opening words (time,
+// connective, evaluation, generic labels) are mentioned in most bodies, so they used to block better swaps.
+describe('homefeed title swap guard — opening words are not the subject', () => {
+  const better = '2년 만에 김도영 MVP 2회, 이승엽 기록보다 19일 빨랐다';
+  const bodyAbout = (word: string): string => `${word} 시즌 김도영은 MVP를 받았다. ${word}에도 김도영의 수비는 좋았다. ${word} 기록은 이승엽보다 19일 빨랐다.`;
+
+  it('lets a better swap through when the original starts with "이번 주말 …"', () => {
+    const verdict = judgeHomefeedTitleSwap('이번 주말 김도영 MVP 2회 이승엽보다 19일 빠르다', better, bodyAbout('이번'));
+    expect(verdict.accept).toBe(true);
+    expect(verdict.reason).not.toContain('버림');
+  });
+
+  it.each(['이번', '올해', '지금', '결국', '단독', '오늘', '최근', '드디어', '논란의', '지금은', '이게'])(
+    'does not treat the opening word "%s" as the subject the replacement must keep', (word) => {
+      const verdict = judgeHomefeedTitleSwap(`${word} 김도영 MVP 2회 이승엽보다 19일 빠르다`, better, bodyAbout(word.replace(/[은는의]$/u, '')));
+      expect(verdict.reason).not.toContain('버림');
+      expect(verdict.accept).toBe(true);
+    });
+
+  it.each(['김도영', '손예진', '변우석', '카리나', '렉스턴'])(
+    'still rejects a swap that drops the name "%s" the original starts with', (name) => {
+      const body = `${name}은 화제였다. ${name}의 소식이 이어졌다. ${name}도 입장을 밝혔다.`;
+      const verdict = judgeHomefeedTitleSwap(`${name}이 MVP를 차지했다`, '2년 만에 이승엽 기록보다 19일 빨랐던 MVP 2회, 이번엔 달랐다', body);
+      expect(verdict.accept).toBe(false);
+      expect(verdict.reason).toContain(`${name}을(를) 버림`);
+    });
+});
+
 describe('guardTitleSwap — what the review callback returns', () => {
   const swapped = { title: '카리나 맞춤 산타복이 일반 판매까지 이어진 까닭', originalTitle: '카리나 산타의상 예약판매, 실착품 아닌 같은 디자인에 17만원', candidates: [] as unknown[] };
 

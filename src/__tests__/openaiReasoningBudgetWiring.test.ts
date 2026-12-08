@@ -45,6 +45,7 @@ import {
   isQuotaExceededMessage,
 } from '../content/openaiEmptyTruncation';
 import { OPENAI_TEXT_MODELS } from '../runtime/textModelConstants';
+import { setActiveGenerationRun } from '../quality/generationRunStore';
 
 const ROOT = path.resolve(__dirname, '..');
 const generatorSrc = fs.readFileSync(path.join(ROOT, 'contentGenerator.ts'), 'utf-8');
@@ -103,6 +104,24 @@ describe('callOpenAI — reasoning budget and capped-empty recovery (stubbed fet
     expect(sentBodies()[0].max_completion_tokens).toBeGreaterThanOrEqual(16_000);
   });
 
+  // [2026-12-08 review] The run was flagged truncated before the raised-limit retry, so an article the retry recovered
+  // still went to manual review. Only a truncation nothing recovered may flag the run.
+  it('a cut-off body the raised-limit retry recovers does not flag the run; a second cut-off does', async () => {
+    const CUT: Reply = { content: '{"selectedTitle":"잘린', finish: 'length', completion: 16080, reasoning: 300 };
+    const updateMeta = vi.fn();
+    const fakeRun = { meta: {}, updateMeta, recordModel: vi.fn(), writeModelOutput: vi.fn() } as never;
+    setActiveGenerationRun(fakeRun);
+    try {
+      replies = [CUT, GOOD];
+      await expect(callOpenAI('p', 0.7, 2400, undefined, { modelOverride: OPENAI_TEXT_MODELS.TERRA })).resolves.toBe(GOOD.content);
+      expect(updateMeta).not.toHaveBeenCalledWith(expect.objectContaining({ outputTruncated: true }));
+      replies = [CUT, CUT];
+      await callOpenAI('p', 0.7, 2400, undefined, { modelOverride: OPENAI_TEXT_MODELS.TERRA }).catch(() => undefined);
+      expect(updateMeta).toHaveBeenCalledWith(expect.objectContaining({ outputTruncated: true }));
+    } finally {
+      setActiveGenerationRun(null);
+    }
+  });
   it('keeps the plain 4080 limit for a non-reasoning model', async () => {
     replies = [GOOD];
     await callOpenAI('p', 0.7, 2400, undefined, { modelOverride: 'gpt-4o' });

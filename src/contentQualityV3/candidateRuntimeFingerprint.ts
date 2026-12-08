@@ -225,6 +225,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/celebrityAssertionSanitizer.ts',
   'src/content/chainCache.ts',
   'src/content/chainedGeneration.ts',
+  'src/content/claudeEffortRequest.ts',
   'src/content/credentialClearIntent.ts',
   'src/content/crossSectionRepetition.ts',
   'src/content/ctrCombat.ts',
