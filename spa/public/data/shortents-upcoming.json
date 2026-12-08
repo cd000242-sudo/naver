@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T05:11:10.152Z",
+ "builtAt": "2026-12-08T05:21:14.851Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "NHN페이코 개인정보 유출",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 41,
+   "recent20": 27,
+   "press": 36,
+   "firstArticleAt": "2026-12-08T04:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NHN페이코 해킹으로 개인정보 570만건 유출…“계좌·주민번호 포함”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-08T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838537?sid=101"
+    },
+    {
+     "title": "NHN페이코, 606만 회원 개인정보 유출⋯“결제정보는 미유출”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-08T05:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261208500792"
+    },
+    {
+     "title": "NHN페이코서 회원정보 606만건 유출…\"결제정보 미포함\"(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853525?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "철도노조 총파업 결의대회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 35,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-08T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "한국철도공사 노사교섭...같은 시각 노조는 결의대회 [포토]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-08T05:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658273"
+    },
+    {
+     "title": "총파업 '이틀 앞'…코레일, SR 통합으로 운행차질 커질 듯",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-08T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548234?sid=103"
+    },
+    {
      "title": "철도노조, 10일 총파업 예고…\"교섭 진전 없으면 예정대로\"",
      "press": "m-i.kr",
      "publishedAt": "2026-12-08T05:02:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2028431"
+    }
+   ]
+  },
+  {
+   "keyword": "두 번째 시그널",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-08T04:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이제훈 표 '두번째 시그널', 승산 있습니다",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-08T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003493908"
     },
     {
-     "title": "철도 총파업 D-2…승진제도·안전인력 충원 놓고 노사 막판 교섭",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163898?sid=101"
+     "title": "10년 만에 돌아온 '시그널'…'두번째 시그널' 4.8%로 첫발",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-08T05:12:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567653"
     },
     {
-     "title": "구호 외치는 철도노조 노조원들",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332789?sid=102"
+     "title": "‘소년범 논란’ 조진웅 덜어냈다더니 ‘시그널’서 존재감 여전…“복...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-08T05:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153876"
     }
    ]
   },
@@ -49,12 +113,18 @@
     "nate"
    ],
    "articles90": 24,
-   "recent20": 0,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-08T03:50:00.000Z",
+   "firstArticleAt": "2026-12-08T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선양소주, 640㎖ ‘착한소주 1990’ 출시",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-08T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690592?sid=102"
+    },
     {
      "title": "[포토] 산소같이 가벼운 가격…선양, '착한소주 1990' 출시",
      "press": "hankyung.com",
@@ -66,12 +136,70 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-08T04:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005363261?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "주식",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T04:52:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-08T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452296?sid=101"
     },
     {
-     "title": "선양소주 '착한소주 1990' 동네슈퍼 공급…640㎖ 1천990원, 최대 29% 저렴",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-08T04:42:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517874"
+     "title": "젠슨 황, 10조원대 세금 회피 시도?…\"34조원 주식 편법증여\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218040?sid=104"
+    },
+    {
+     "title": "케이피항공산업 “무상증자 결정…유통주식수 확대·주주친화 본격화”",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-08T05:04:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612080159"
+    }
+   ]
+  },
+  {
+   "keyword": "패션 브랜드",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T04:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"내가 선택한 의상\"..에이티즈 최산, 인종차별 논란 터진 패션쇼 의상 해...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-08T05:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005650847"
+    },
+    {
+     "title": "최산, 인종차별 오해받은 패션쇼 사진…“내가 선택한 의상” (라디오스...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-08T05:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309100"
+    },
+    {
+     "title": "이탈리아 패션 브랜드 에레우노, 서울서 2027 봄 컬렉션 패션쇼 개최",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-08T05:08:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604189"
     }
    ]
   },
@@ -80,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T03:42:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +236,34 @@
    ]
   },
   {
-   "keyword": "비트코인 급락, 거래대금 증가",
+   "keyword": "카리나",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T04:25:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T04:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘물타기일까’···비트코인 급락→거래대금 급증, ‘김치프리미엄’...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-08T05:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487668?sid=101"
+     "title": "\"카리나가 안 입어도 예쁠까? 산타복, 17만원대 결국 정식 판매 [Oh!쎈 이...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-08T05:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005650846"
     },
     {
-     "title": "국내 코인 거래대금 2.3배 급증, 김치프리미엄도 연중 최고",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215799?sid=101"
+     "title": "[ST포토] 정은혜 아나운서, 미모 돋보이는 '서울대 카리나'",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-08T05:06:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110266591071"
     },
     {
-     "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332828?sid=101"
+     "title": "[ST포토] 정은혜 아나운서, 골든글러브 준비하는 서울대 카리나",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-08T05:02:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110266483308"
     }
    ]
   },
@@ -145,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-08T04:12:00.000Z",
    "exclusive": false,
@@ -172,70 +300,6 @@
    ]
   },
   {
-   "keyword": "K-DEX 2026 방문한 강신철",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[K-DEX 2026] KAI, 유무인 복합전력 공개…무인기 수출시장 정조준",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-12-08T05:10:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51918"
-    },
-    {
-     "title": "K-DEX에 등장한 구본상 LIG 회장 \"대한민국 지켜주는 분들과 같이 가야\"",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-08T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251342?sid=101"
-    },
-    {
-     "title": "강신철 국방, 'K-DEX 2026' 방문",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-08T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016486443?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "교섭장 향하는 강철 위원장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T04:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "교섭장 향하는 강철 철도노조 위원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332889?sid=102"
-    },
-    {
-     "title": "노사 교섭장 향하는 강철 위원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332887?sid=102"
-    },
-    {
-     "title": "교섭장 향하는 강철 전국철도노동조합 위원장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-08T04:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014370083?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "논문",
    "sources": [
     "signal.bz",
@@ -249,22 +313,54 @@
    "capped": false,
    "samples": [
     {
-     "title": "KETI·고려대, 전고체전지 성능 극대화 기술 연구 논문 '네이처에너지'...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-08T04:36:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453932"
-    },
-    {
      "title": "노타, 로봇 AI 매개변수 30.5% 줄이고 작업 성공률 유지…AAAI 논문 3편 채...",
      "press": "kdfnews.com",
      "publishedAt": "2026-12-08T04:36:00.000Z",
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191945"
     },
     {
+     "title": "KETI·고려대, 전고체전지 성능 극대화 기술 연구 논문 '네이처에너지'...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-08T04:36:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453932"
+    },
+    {
      "title": "노타 연구진 참여 논문 3편, 국제 AI 학술대회 ‘AAAI 2027’ 채택",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-08T04:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001210166?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "스테픈 커리",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "커리는 건재했다…26일 만에 복귀전서 3점슛 9개에 47점 맹활약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T04:49:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/421/0009332846"
+    },
+    {
+     "title": "커리, 복귀전서 3점슛 9개 포함 47점 원맨쇼…골든스테이트도 1점 차 진...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-08T04:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110266116418"
+    },
+    {
+     "title": "복귀전서 3점슛 9개·47점 폭발…스테픈 커리의 뉴올리언스 침공",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-08T04:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612080103"
     }
    ]
   },
@@ -290,7 +386,7 @@
      "title": "롯데 임직원들이 버무리는 사랑의 김치",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332704?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009332701?sid=102"
     },
     {
      "title": "롯데 부산 임직원, 사랑의 김장",
@@ -303,9 +399,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1818,
-  "matched": 952,
-  "avgLeadMin": 575,
+  "flagged": 1823,
+  "matched": 951,
+  "avgLeadMin": 576,
   "recent": [
    {
     "keyword": "나솔",
