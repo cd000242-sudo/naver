@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T04:51:02.262Z",
+ "builtAt": "2026-12-08T05:01:06.108Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-08T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 셧다운 코앞에 주한미군 카드…공화 상하원 '엇박자'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T04:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422040?sid=104"
+    },
     {
      "title": "민주당 압박 일환?…트럼프 \"셧다운 시 한국에도 영향 줄 것\"",
      "press": "news.tf.co.kr",
@@ -33,12 +39,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-08T04:40:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1181374"
+    }
+   ]
+  },
+  {
+   "keyword": "KDI AI 인프라 경기 확장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KDI \"AI 투자로 경기 확장\"…소비 부진에 청년 고용까지 '한파'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-08T04:56:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230945"
     },
     {
-     "title": "트럼프 \"연방정부 셧다운 땐 한국·일본도 영향받을 것\"",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-08T04:40:00.000Z",
-     "link": "http://www.breaknews.com/1257751"
+     "title": "KDI \"AI 인프라 중심 경기 확장…소비 회복세는 약화\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408900?sid=101"
+    },
+    {
+     "title": "AI 투자 훈풍에 생산·설비투자 호조…소비는 부진",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-08T04:38:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092674"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T03:28:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-08T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,66 +107,34 @@
    ]
   },
   {
-   "keyword": "KDI AI 인프라 경기 확장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI 투자 훈풍에 생산·설비투자 호조…소비는 부진",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-08T04:38:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092674"
-    },
-    {
-     "title": "KDI \"소비 개선세 약화...관련 업종 생산·고용으로 파급\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443725?sid=101"
-    },
-    {
-     "title": "KDI “AI 중심 경기 확장 이어가나 부문별 격차 지속”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-08T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706971?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "선관위 특검 압수수색",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T03:24:00.000Z",
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "특검, 중앙선관위 추가 압수수색 … '보안 보고서 허위 작성' 정황 포착",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-08T04:44:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850179.html"
+     "title": "선관위특검, 중앙선관위 압수수색…보안보고서 허위 작성 의혹",
+     "press": "kado.net",
+     "publishedAt": "2026-12-08T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215800?sid=102"
     },
     {
-     "title": "선관위 특검, '전산보안 허위 보고' 정황 포착…중앙선관위 등 압수수색",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-08T04:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261208132108488"
+     "title": "선관위 특검, 중앙선관위 추가 압수수색… 허위공문서작성 혐의",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-08T04:54:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230774"
     },
     {
-     "title": "선관위 특검, '보안 보고서 허위 작성 의혹' 중앙선관위 압수수색",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T04:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408893?sid=102"
+     "title": "특검, '보안보고서 허위작성' 중앙선관위 추가 압수수색",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934160?sid=102"
     }
    ]
   },
@@ -176,50 +176,44 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-08T03:23:00.000Z",
+   "firstArticleAt": "2026-12-08T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피, 장 초반 급락 딛고 1%대 상승 전환…5200선 회복",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422042?sid=101"
+    },
+    {
+     "title": "[食전食후]코스피, 기관 등판에 상승 전환…이차전지 중심으로 매수 유...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-08T04:56:00.000Z",
+     "link": "https://www.ajunews.com/view/20261208132618495"
+    },
     {
      "title": "코스피, 2%대 급락 출발 후 상승 반전…이차전지株 강세에 5250선 회복",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-08T04:16:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2658230"
-    },
-    {
-     "title": "코스피 2%대 급락 출발...서동주 주식 -50% 손실 고백·노무라 증권 목표...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-08T03:34:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379157"
-    },
-    {
-     "title": "[개장 시황] 코스피, 2.11% 급락 출발 후 5,260선 회복…외국인 5,100억원...",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-08T03:26:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283160"
     }
    ]
   },
   {
-   "keyword": "대한민국 국제지상군방위산업전",
+   "keyword": "K-DEX 2026 방문한 강신철",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T04:22:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "기아 '국제지상군방위산업전' 참가, 타스만 활용한 군용차 4종 최초 전시",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-08T04:40:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453950"
-    },
     {
      "title": "K-DEX에 등장한 구본상 LIG 회장 \"대한민국 지켜주는 분들과 같이 가야\"",
      "press": "ddaily.co.kr",
@@ -227,42 +221,48 @@
      "link": "https://n.news.naver.com/mnews/article/138/0002251342?sid=101"
     },
     {
-     "title": "[포토] 2026 대한민국 국제지상군방위산업전 개막",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-08T04:36:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850191.html"
+     "title": "강신철 국방, 'K-DEX 2026' 방문",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486443?sid=102"
+    },
+    {
+     "title": "K2 바라보는 강신철 국방장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332735?sid=100"
     }
    ]
   },
   {
-   "keyword": "이용철 법무부 장관",
+   "keyword": "교섭장 향하는 강철 위원장",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-08T03:24:00.000Z",
+   "firstArticleAt": "2026-12-08T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연인 사이 폭력에 가정폭력처벌법 적용하나…이용철 “전향적 검토”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570921?sid=100"
+     "title": "교섭장 향하는 강철 철도노조 위원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332889?sid=102"
     },
     {
-     "title": "인사 나누는 이용철 장관-서영교 위원장 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559443?sid=100"
+     "title": "노사 교섭장 향하는 강철 위원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332887?sid=102"
     },
     {
-     "title": "의원 질의에 답하는 이용철 법무부 장관 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559442?sid=100"
+     "title": "교섭장 향하는 강철 전국철도노동조합 위원장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-08T04:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014370083?sid=102"
     }
    ]
   }
@@ -270,8 +270,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1823,
-  "matched": 958,
-  "avgLeadMin": 582,
+  "matched": 957,
+  "avgLeadMin": 583,
   "recent": [
    {
     "keyword": "이호재 배우",
