@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:04:21.434Z",
+ "builtAt": "2026-12-08T15:14:24.436Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "조희대 대법원장 탄핵",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-08T13:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 알맹이 없는 曺 탄핵안…여론전 편다고 명분 생기나",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690823?sid=110"
-    },
-    {
-     "title": "[사설] 曺탄핵 강행하는 與… 사법독립 훼손 무리수",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T15:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003260"
-    },
-    {
-     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422348?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "촉법소년 연령 하향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 14,
+   "recent20": 9,
+   "press": 12,
    "firstArticleAt": "2026-12-08T14:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"13세로 낮춘다고 소년범죄 안 줄어\"…촉법소년 연령 하향에 반발",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559694?sid=102"
+     "title": "[사설] 73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970255?sid=110"
     },
     {
-     "title": "[사설] \"촉법소년 13세로\"…청소년 범죄 억제 기대",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T15:00:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003146"
+     "title": "촉법소년 범죄 연 400명대… 만 13세도 형사처벌 받는다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-08T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215962?sid=102"
     },
     {
-     "title": "시민단체, 촉법소년 연령 하향 추진에 \"국제기준 역행\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009333964?sid=102"
+     "title": "촉법소년 13세 미만으로 연령 낮춘다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571120?sid=102"
     }
    ]
   },
@@ -109,9 +77,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1655,
-  "matched": 892,
-  "avgLeadMin": 607,
+  "flagged": 1651,
+  "matched": 891,
+  "avgLeadMin": 608,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
