@@ -27,6 +27,14 @@ vi.mock('../apiUsageTracker', async (importOriginal) => {
   return { ...actual, trackApiUsage: vi.fn() };
 });
 
+// The real config must not decide this test: a machine without a saved OpenAI key (the macOS / CI runner) stopped at
+// "API key not set" before any request, and a developer PC would have handed its real key to the stubbed fetch.
+const TEST_OPENAI_KEY = 'sk-test-0123456789abcdef0123456789abcdef';
+vi.mock('../configManager.js', async (importOriginal) => ({
+  ...(await importOriginal<Record<string, unknown>>()),
+  loadConfig: async () => ({ openaiApiKey: 'sk-test-0123456789abcdef0123456789abcdef' }),
+  applyConfigToEnv: () => undefined,
+}));
 import { callOpenAI } from '../contentGenerator';
 import { openaiRpmThrottler } from '../utils/openaiRpmThrottler';
 import { OutputTruncatedError } from '../content/outputTruncation';
@@ -91,6 +99,7 @@ describe('callOpenAI — reasoning budget and capped-empty recovery (stubbed fet
   it('sends the reasoning headroom for gpt-6.x (the old gpt-5 prefix check dropped it)', async () => {
     replies = [GOOD];
     await callOpenAI('p', 0.7, 2400, undefined, { modelOverride: OPENAI_TEXT_MODELS.TERRA });
+    expect(JSON.stringify((fetchMock.mock.calls[0][1] as any).headers)).toContain(TEST_OPENAI_KEY); // the stubbed config key, never a real one
     expect(sentBodies()[0].max_completion_tokens).toBeGreaterThanOrEqual(16_000);
   });
 
