@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T01:30:42.663Z",
+ "builtAt": "2026-12-08T01:40:52.194Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "지성오 신상공개",
+   "keyword": "코스피 하락 출발",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 78,
-   "recent20": 4,
-   "press": 65,
-   "firstArticleAt": "2026-12-08T00:01:00.000Z",
+   "articles90": 92,
+   "recent20": 6,
+   "press": 69,
+   "firstArticleAt": "2026-12-08T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전 주택가 강도살해범 신상공개…32살 지성오",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-08T01:28:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107023"
+     "title": "코스피 5200선 밑으로 밀렸지만… 지주사·금융주는 ‘빨간불’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-08T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181385?sid=101"
     },
-    {
-     "title": "대전 도심 강도살해 피의자 32세 지성오",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-08T01:22:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818137"
-    },
-    {
-     "title": "'대전 강도살인' 피의자 신상 공개…32살 지성오",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408855?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 급락 출발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 65,
-   "recent20": 11,
-   "press": 63,
-   "firstArticleAt": "2026-12-08T00:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "삼성전자·SK하이닉스 동반 약세… 코스피 5150선 후퇴",
      "press": "m-economynews.com",
@@ -65,108 +39,103 @@
      "press": "straightnews.co.kr",
      "publishedAt": "2026-12-08T01:28:00.000Z",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317171"
-    },
-    {
-     "title": "미 반도체주 약세에 하락 출발 코스피, 5100선에서 약보합세",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217918?sid=101"
     }
    ]
   },
   {
-   "keyword": "두 번째 시그널",
+   "keyword": "지성오",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 39,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-08T00:06:00.000Z",
+   "articles90": 59,
+   "recent20": 3,
+   "press": 55,
+   "firstArticleAt": "2026-12-08T00:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "press": "yna.co.kr",
+     "title": "대전서 30대女 61만원 빼앗고 흉기 살해한 피의자 신상공개...32세 지성오",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-08T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615823?sid=102"
+    },
+    {
+     "title": "대전 주택가 강도살해범 신상공개…32살 지성오",
+     "press": "tjb.co.kr",
      "publishedAt": "2026-12-08T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016485859?sid=103"
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107023"
     },
     {
-     "title": "10년 만에 돌아온 '시그널'…조진웅 향한 여론은 여전히 싸늘",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T01:26:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003010"
-    },
-    {
-     "title": "\"몰입 안 되네\"…10년 기다린 '두번째 시그널', 조진웅 여파 컸나→4.8% ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-08T01:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411030"
+     "title": "대전 도심 강도살해 피의자 32세 지성오",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-12-08T01:22:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818137"
     }
    ]
   },
   {
-   "keyword": "흑백요리사3 1월 5일 공개",
+   "keyword": "AI 도입 현황",
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 30,
-   "firstArticleAt": "2026-12-08T00:04:00.000Z",
-   "exclusive": true,
+   "articles90": 26,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-08T00:18:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'흑백요리사3' 공개일 확정...출연 식당 라인업 보니",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-08T01:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775372"
+     "title": "김포시, AI·데이터 기반 행정혁신 본격화…시민 맞춤형 플랫폼 공개",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559359?sid=102"
     },
     {
-     "title": "‘흑백요리사3’, ‘요리하는 돌아이’ 윤남노 다시 보나…이연복 ‘목...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T01:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650752"
+     "title": "한화생명, 보험설계사 'AI 비서' 도입…영업 경쟁력 강화",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-08T01:36:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=759934"
     },
     {
-     "title": "이번엔 식당 간판 내걸었다..'흑백요리사3' 1월 5일 공개",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-08T01:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004473322"
+     "title": "사흘 새 30% 빠진 비트코인…AI 해독설의 실체는",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163770?sid=101"
     }
    ]
   },
   {
    "keyword": "기후변화",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 28,
-   "recent20": 7,
-   "press": 27,
-   "firstArticleAt": "2026-12-08T00:32:00.000Z",
+   "articles90": 26,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-08T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼양사, CDP 기후변화 평가 3년 연속 최고 등급…ESG 경영 성과",
-     "press": "dailysmart.co.kr",
-     "publishedAt": "2026-12-08T01:28:00.000Z",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133776"
+     "title": "현대위아, CDP 기후변화 대응평가 3년 연속 'A등급'…온실가스 배출 16% ...",
+     "press": "updownnews.co.kr",
+     "publishedAt": "2026-12-08T01:36:00.000Z",
+     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319926"
     },
     {
-     "title": "삼성화재, 기후변화에 달라지는 보험 위험관리…대재해 보장부터 탄소배...",
-     "press": "e-science.co.kr",
-     "publishedAt": "2026-12-08T01:26:00.000Z",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141717"
+     "title": "GC녹십자, 기후변화 대응 A등급...지속가능성 평가 상위 15%",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-08T01:36:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274932"
     },
     {
-     "title": "현대위아, CDP 기후변화 대응 평가 3년 연속 최고 등급...\"탄소 감축 성...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-08T01:24:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288887"
+     "title": "GC녹십자, 기후변화 대응 최고 등급…글로벌 기관 잇단 호평",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217921?sid=101"
     }
    ]
   },
@@ -176,7 +145,7 @@
     "nate"
    ],
    "articles90": 24,
-   "recent20": 2,
+   "recent20": 1,
    "press": 14,
    "firstArticleAt": "2026-12-08T00:18:00.000Z",
    "exclusive": false,
@@ -203,108 +172,45 @@
    ]
   },
   {
-   "keyword": "한양대 논술 부정행위 구속",
+   "keyword": "이상대 4.462 애버리지",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'AI 입시 부정행위' 20대 구속 송치…세무사 시험 수법 모방",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-08T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615786?sid=102"
-    },
-    {
-     "title": "경찰, '한양대 논술시험 전자기기 이용 부정행위' 20대 남성 공소청 송...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-08T00:54:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245419"
-    },
-    {
-     "title": "경찰, ‘한양대 논술 부정행위’ 20대 남성 구속 송치",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-08T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487618?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "10월 흑자 503억달러 2위",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T00:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "10월 경상수지 503억 달러 흑자…\"외국인 주식 188억 달러 매도\"",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371499"
-    },
-    {
-     "title": "반도체·비IT 수출 동반 호조…10월 경상수지 503억달러 흑자 \"역대 2위...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-08T01:16:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467566"
-    },
-    {
-     "title": "[위클리오늘] 반도체 수출 급증…10월 경상수지 503억달러 흑자, 역대 2...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-08T01:04:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804883"
-    }
-   ]
-  },
-  {
-   "keyword": "나는 solo",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-08T00:36:00.000Z",
+   "firstArticleAt": "2026-12-08T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "34기 영철, 영자·옥순 사이 갈등…\"배우자 매력 vs 본능적 끌림\"(나는 ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-08T01:24:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436449"
+     "title": "'에버리지 4.462점 실화냐?' 이상대, PBA 역대 3위 맹폭…역대 1, 2위는 외...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T01:35:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/079/0004217924"
     },
     {
-     "title": "'나는 SOLO' 34기 영철, 영자냐 옥순이냐 \"갑자기 우심실이 생긴 느낌\"",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-08T01:06:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569522603441"
+     "title": "이상대, 애버리지 4.462 폭발-PBA 역대 3위 기록으로 64강 진출",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-08T01:10:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96525"
     },
     {
-     "title": "'나는 SOLO' 34기 영자 \"이 남자, 왜 이렇게 나를 괴롭게 하지\"",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-08T00:52:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065571589695583"
+     "title": "'감각 미쳤다' 이상대, 애버리지 4.462+퍼펙트큐까지... 정수빈 김가영 ...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-08T01:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/108/0003493831"
     }
    ]
   },
   {
    "keyword": "출근하는 조희대 대법원장",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 17,
-   "recent20": 4,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-08T00:26:00.000Z",
    "exclusive": false,
@@ -326,17 +232,29 @@
      "title": "조희대 대법원장 출근길",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332244?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009332248?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1847,
+  "flagged": 1849,
   "matched": 961,
-  "avgLeadMin": 613,
+  "avgLeadMin": 605,
   "recent": [
+   {
+    "keyword": "클라라 새치 검은콩차",
+    "hitKeyword": "클라라 새치",
+    "hitAt": "2026-12-08T10:30:00+09:00",
+    "leadMin": 160
+   },
+   {
+    "keyword": "흑백요리사3 1월 5일 공개",
+    "hitKeyword": "흑백요리사3 식당 대결",
+    "hitAt": "2026-12-08T10:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "이동경 K리그 MVP",
     "hitKeyword": "벤투 K리그 부임설",
@@ -384,18 +302,6 @@
     "hitKeyword": "테슬라 스페이스X 합병 무산",
     "hitAt": "2026-12-08T09:30:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "계약결혼",
-    "hitKeyword": "계약결혼 영수 국화",
-    "hitAt": "2026-12-08T09:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "김도영, 일구대상 수상!",
-    "hitKeyword": "김도영 홍창기 영입 구애",
-    "hitAt": "2026-12-08T09:00:00+09:00",
-    "leadMin": 1164
    }
   ]
  }
