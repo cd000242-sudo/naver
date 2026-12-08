@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T04:40:58.792Z",
+ "builtAt": "2026-12-08T04:51:02.262Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 12,
    "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-08T03:13:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-08T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주당 압박 일환?…트럼프 \"셧다운 시 한국에도 영향 줄 것\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559467?sid=104"
+    },
     {
      "title": "트럼프, 11일 셧다운 땐 아시아·유럽 주둔 미군 이동하고 대외 원조 끊...",
      "press": "wikitree.co.kr",
@@ -33,45 +39,38 @@
      "press": "breaknews.com",
      "publishedAt": "2026-12-08T04:40:00.000Z",
      "link": "http://www.breaknews.com/1257751"
-    },
-    {
-     "title": "트럼프 \"예산안 무산돼 셧다운되면 해외 미군 이동\"",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-08T04:32:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55651"
     }
    ]
   },
   {
    "keyword": "착한소주 1990 출시에요.",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 9,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T03:18:00.000Z",
+   "articles90": 27,
+   "recent20": 8,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 선양소주, 대용량 ‘착한소주 1990’ 출시",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063380?sid=101"
+     "title": "[포토] 산소같이 가벼운 가격…선양, '착한소주 1990' 출시",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363262?sid=103"
     },
     {
-     "title": "[포토] 선양소주, 640ml ‘착한소주 1990’ 출시",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063379?sid=101"
+     "title": "선양소주, 640㎖ ‘착한소주 1990’ 출시…동네슈퍼 공급 확대",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363261?sid=101"
     },
     {
-     "title": "[포토] 선양소주, ‘착한소주 1990’ 출시",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063378?sid=101"
+     "title": "선양소주 '착한소주 1990' 동네슈퍼 공급…640㎖ 1천990원, 최대 29% 저렴",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-08T04:42:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1517874"
     }
    ]
   },
@@ -81,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-08T03:46:00.000Z",
    "exclusive": false,
@@ -108,50 +107,23 @@
    ]
   },
   {
-   "keyword": "정가네 류승룡, 송아지와 우유 연기",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T03:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[현장] 30년 말 끊은 형제, 송아지 한 마리에 다시 손잡다…영화 '정가네...",
-     "press": "withinnews.co.kr",
-     "publishedAt": "2026-12-08T04:24:00.000Z",
-     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41212"
-    },
-    {
-     "title": "배우 류승룡이 송아지에게서 찾은 만수의 얼굴…“우직하고 정이 가는 ...",
-     "press": "withinnews.co.kr",
-     "publishedAt": "2026-12-08T04:24:00.000Z",
-     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41213"
-    },
-    {
-     "title": "천만 배우 류승룡·박해준과 ‘연기 천재’ 송아지의 만남…한겨울 녹일...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-08T04:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153866"
-    }
-   ]
-  },
-  {
    "keyword": "선관위 특검 압수수색",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-08T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, 중앙선관위 추가 압수수색 … '보안 보고서 허위 작성' 정황 포착",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-08T04:44:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850179.html"
+    },
     {
      "title": "선관위 특검, '전산보안 허위 보고' 정황 포착…중앙선관위 등 압수수색",
      "press": "ajunews.com",
@@ -163,12 +135,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T04:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001408893?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "정가네 류승룡, 송아지와 우유 연기",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T03:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'정가는' 류승룡X박해준X이상희X옹성우+소까지 연기 천재…가족 스펙터...",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-08T04:44:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/08/2026120880080.html"
     },
     {
-     "title": "선관위 특검, '보안 보고서 허위 작성' 압수수색",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T03:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443705?sid=102"
+     "title": "[현장] 30년 말 끊은 형제, 송아지 한 마리에 다시 손잡다…영화 '정가네...",
+     "press": "withinnews.co.kr",
+     "publishedAt": "2026-12-08T04:24:00.000Z",
+     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41212"
+    },
+    {
+     "title": "배우 류승룡이 송아지에게서 찾은 만수의 얼굴…“우직하고 정이 가는 ...",
+     "press": "withinnews.co.kr",
+     "publishedAt": "2026-12-08T04:24:00.000Z",
+     "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41213"
     }
    ]
   },
@@ -203,13 +201,77 @@
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283160"
     }
    ]
+  },
+  {
+   "keyword": "대한민국 국제지상군방위산업전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기아 '국제지상군방위산업전' 참가, 타스만 활용한 군용차 4종 최초 전시",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-08T04:40:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453950"
+    },
+    {
+     "title": "K-DEX에 등장한 구본상 LIG 회장 \"대한민국 지켜주는 분들과 같이 가야\"",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-08T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251342?sid=101"
+    },
+    {
+     "title": "[포토] 2026 대한민국 국제지상군방위산업전 개막",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T04:36:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850191.html"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 법무부 장관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T03:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연인 사이 폭력에 가정폭력처벌법 적용하나…이용철 “전향적 검토”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T03:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570921?sid=100"
+    },
+    {
+     "title": "인사 나누는 이용철 장관-서영교 위원장 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559443?sid=100"
+    },
+    {
+     "title": "의원 질의에 답하는 이용철 법무부 장관 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559442?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1825,
-  "matched": 960,
-  "avgLeadMin": 583,
+  "flagged": 1823,
+  "matched": 958,
+  "avgLeadMin": 582,
   "recent": [
    {
     "keyword": "이호재 배우",
