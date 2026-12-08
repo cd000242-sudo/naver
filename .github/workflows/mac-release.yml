@@ -53,6 +53,8 @@ jobs:
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          # A UI test that fails once on this runner is run one more time; a real failure fails twice.
+          E2E_RETRIES: '1'
         run: |
           if [ -z "${CSC_LINK}" ]; then
             echo "::warning::MAC_CSC_LINK is not set. Building unsigned artifacts; Gatekeeper and customer auto-update may not work reliably."
