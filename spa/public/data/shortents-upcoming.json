@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:04:42.096Z",
+ "builtAt": "2026-12-08T16:14:45.518Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵안 발의",
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T14:40:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,45 +74,13 @@
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121158"
     }
    ]
-  },
-  {
-   "keyword": "장현성 연애 의부증 고백",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T14:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'동상이몽2'양희정, 장현성 연애 때 '의부증' 고백…공연 20번 넘게 봐",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-08T15:34:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630324"
-    },
-    {
-     "title": "'♥장현성' 양희정 \"과거 의부증 있어…내가 남편을 더 좋아해\" (동상이...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-08T15:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330614"
-    },
-    {
-     "title": "장현성 아내, 과거 의부증 고백 “너무 좋아해서 의심까지”",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T14:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005651140"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1649,
-  "matched": 881,
-  "avgLeadMin": 592,
+  "flagged": 1647,
+  "matched": 879,
+  "avgLeadMin": 588,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
