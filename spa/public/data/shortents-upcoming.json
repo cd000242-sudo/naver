@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T21:36:32.892Z",
+ "builtAt": "2026-12-08T21:46:35.865Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-08T20:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 법무부, 엔비디아 GPU서버 '중국 밀반출' 혐의 3명 기소",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-08T21:44:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113858"
+    },
     {
      "title": "\"메가스피드, 엔비디아 칩 '유출창구'\"…美 법무부, 中 사업가 추가 기...",
      "press": "mt.co.kr",
@@ -33,20 +39,45 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-08T21:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000548319?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "현대카드 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T20:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409097?sid=101"
     },
     {
-     "title": "\"앨리스 황 회사 전·현직 임원들, 중국 정보기관 접촉\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409091?sid=104"
+     "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309504?sid=101"
+    },
+    {
+     "title": "페이코 600만 명 정보 유출‥카드사도 뚫렸다",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540846?sid=102"
     }
    ]
   },
   {
    "keyword": "유엔, 조희대 탄핵 우려",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -56,16 +87,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "유엔 특별보고관, 조희대 탄핵 추진에 우려...\"사법부 독립과 법치주의...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T21:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000007"
-    },
-    {
      "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개...",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-08T21:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012309490?sid=100"
+    },
+    {
+     "title": "유엔 특별보고관, 조희대 탄핵 추진에 우려...\"사법부 독립과 법치주의...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-08T21:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000007"
     },
     {
      "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
@@ -74,45 +105,13 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000656157?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "현대카드 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T20:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "페이코 600만 명 정보 유출‥카드사도 뚫렸다",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540846?sid=102"
-    },
-    {
-     "title": "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출 정황",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-08T21:00:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325601"
-    },
-    {
-     "title": "현대카드, 가맹점주 개인정보 유출…80만건 규모 정황",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-08T20:40:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092841"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1650,
-  "matched": 874,
-  "avgLeadMin": 583,
+  "flagged": 1643,
+  "matched": 869,
+  "avgLeadMin": 585,
   "recent": [
    {
     "keyword": "트럼프 셧다운 미군 이동",
