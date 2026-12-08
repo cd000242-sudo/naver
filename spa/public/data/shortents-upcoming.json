@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T00:00:08.557Z",
+ "builtAt": "2026-12-08T00:10:13.150Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "10월 경상수지 흑자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 10,
-   "press": 49,
+   "articles90": 57,
+   "recent20": 8,
+   "press": 51,
    "firstArticleAt": "2026-12-07T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반도체 수출 '폭증'에 10월 경상수지 503억달러 흑자…역대 두 번째 규모",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-07T23:58:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230924"
+     "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-08T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615727?sid=101"
     },
     {
-     "title": "[그래픽] 10월 경상수지 503억 달러 '역대 2위'…반도체 257%↑",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-07T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014369183?sid=101"
+     "title": "10월 경상흑자 503억 6천만 달러‥월간 역대 2위",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540632?sid=101"
     },
     {
-     "title": "10월 경상수지 503억 6천만 달러 흑자…역대 2위",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-07T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981664?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "테슬라·스페이스X 합병 무산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 51,
-   "recent20": 8,
-   "press": 46,
-   "firstArticleAt": "2026-12-07T22:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 테슬라·스페이스X 합병 무산 여파, 코스피 하락 전망",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-07T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000106850?sid=101"
-    },
-    {
-     "title": "테슬라 10.4% 급락…스페이스X 합병 무산에 시장 기대 흔들",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-07T23:58:00.000Z",
-     "link": "http://www.metroseoul.co.kr/article/20261208500001"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 협상 결렬…4천조원대 '일론 제국' 구상 제동",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-07T23:54:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107014"
+     "title": "10월 경상수지 흑자 503억6000만달러…역대 2위 또 경신",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261208500026"
     }
    ]
   },
@@ -79,30 +47,126 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 18,
-   "press": 41,
-   "firstArticleAt": "2026-12-07T22:34:00.000Z",
+   "articles90": 54,
+   "recent20": 22,
+   "press": 49,
+   "firstArticleAt": "2026-12-07T22:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG엔솔, 글로벌 생산시설 15곳 중 13곳 가동 재개",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-07T23:56:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645196"
+     "title": "LG엔솔 공장 15곳 중 13곳 생산 재개…해킹 공격 이틀 만",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970075?sid=101"
     },
     {
-     "title": "LG엔솔, 사이버공격 32시간만 일부 공장 재가동…전체 정상화는 미정",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-07T23:56:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327683/?sc=Naver"
+     "title": "LG엔솔, 생산시설 13곳 가동 재개…이르면 9일 전체 정상화",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-08T00:08:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156132"
     },
     {
-     "title": "해킹 공격 당한 LG엔솔, 생산 재개 속 피해 조사 주목",
-     "press": "press9.kr",
+     "title": "LG엔솔, 사이버공격에 생산 차질…\"최악의 경우에도 4분기 흑자\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-08T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005615732?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "테슬라와 스페이스X 합병 결렬",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 8,
+   "press": 30,
+   "firstArticleAt": "2026-12-07T22:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "머스크의 3조달러 제국 구상 좌초…테슬라·스페이스X 합병 무산",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-08T00:06:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306664"
+    },
+    {
+     "title": "스페이스X, 테슬라 합병 대신 통신사업 확장?…T모바일 인수 가능성 주...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-08T00:06:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120808390992669a1f309431_1"
+    },
+    {
+     "title": "[월드앤이슈] 美 셧다운 시한 임박…테슬라·스페이스X 합병 결렬",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934054?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가 하락",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-07T22:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중동 수출 증가 따른 공급 과잉 전망에 유가 하락",
+     "press": "e-platform.net",
+     "publishedAt": "2026-12-08T00:08:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107680"
+    },
+    {
+     "title": "뉴욕증시, 기술주 약세에 일제히 하락...국제유가도 내려",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-07T23:52:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891469"
+    },
+    {
+     "title": "미국 예산안 협상에 국제유가 출렁…대한항공·제주항공 수혜 기대 커지...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-07T23:48:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511933"
+    }
+   ]
+  },
+  {
+   "keyword": "안세영 BWF 여자 단식 4연패",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-07T22:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'배드민턴 새 역사, 또 썼다' 안세영, '올해의 선수' 사상 첫 4연패",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934055?sid=104"
+    },
+    {
+     "title": "‘배드민턴 여제’ 안세영, BWF 올해의 여자 선수 수상…사상 첫 4연패",
+     "press": "kukinews.com",
      "publishedAt": "2026-12-07T23:56:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=87853"
+     "link": "https://www.kukinews.com/article/view/kuk202612080010"
+    },
+    {
+     "title": "‘사상 첫 올해의 선수 4연패’ 안세영, ‘파이널스 우승→시즌 12승’...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-07T23:55:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/382/0001308977"
     }
    ]
   },
@@ -139,12 +203,76 @@
    ]
   },
   {
-   "keyword": "이혜영, 이상민에 미안해 한마디",
+   "keyword": "신의 구슬",
    "sources": [
-    "signal.bz"
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-07T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의 구슬' 액션 사극 스케일 넓혔다",
+     "press": "nc.press",
+     "publishedAt": "2026-12-07T23:56:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=632860"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 관음보주 호송 사투",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T23:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296207"
+    },
+    {
+     "title": "신의구슬, 영화급 전투",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-07T23:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612080085"
+    }
+   ]
+  },
+  {
+   "keyword": "故이호재, 배우로서 마지막까지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-07T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'63년 연기 인생' 故 이호재, 오늘(8일) 발인…마지막 무대는 별세 하루...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-08T00:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411018"
+    },
+    {
+     "title": "故이호재, 마지막까지 배우였다…63년 연기 인생 마침표",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-07T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330493"
+    },
+    {
+     "title": "故 이호재, 오늘(8일) 발인…마지막까지 무대 오른 '거목'",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-07T23:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110259547723"
+    }
+   ]
+  },
+  {
+   "keyword": "이혜영, 이상민에 미안해",
+   "sources": [
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-07T22:50:00.000Z",
    "exclusive": false,
@@ -169,14 +297,103 @@
      "link": "https://m.entertain.naver.com/article/022/0004181345"
     }
    ]
+  },
+  {
+   "keyword": "10억",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T23:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배터리도 연료탱크도 없는데 10억원…배트맨 타던 오토바이의 가치",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853264?sid=104"
+    },
+    {
+     "title": "JYP 대표 프로듀서 박진영, 취약계층 환아 위해 10억 기부",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-07T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408829?sid=103"
+    },
+    {
+     "title": "LS일렉트릭-LS머트리얼즈 '10억불 수출탑' 수상...美 AIDC용 UC 출하 본격...",
+     "press": "wsobi.com",
+     "publishedAt": "2026-12-07T23:08:00.000Z",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400238"
+    }
+   ]
+  },
+  {
+   "keyword": "계약결혼",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-07T23:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘계약결혼’ 국화, 32기 영수와 ‘현커’ 불발 “성향·가치관 차이”...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-07T23:42:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796686805532217006"
+    },
+    {
+     "title": "'계약결혼' 정현-민현, 연장 서명할까",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-07T23:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296181"
+    },
+    {
+     "title": "‘계약결혼’ 국화, ‘몰카 논란’ 32기 영수와 관계 정리…“성향·가...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-07T23:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003545735"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1851,
-  "matched": 968,
-  "avgLeadMin": 648,
+  "flagged": 1858,
+  "matched": 972,
+  "avgLeadMin": 649,
   "recent": [
+   {
+    "keyword": "김도영, 일구대상 수상!",
+    "hitKeyword": "김도영 홍창기 영입 구애",
+    "hitAt": "2026-12-08T09:00:00+09:00",
+    "leadMin": 1164
+   },
+   {
+    "keyword": "일구대상 수상한 김도영",
+    "hitKeyword": "김도영 홍창기 영입 구애",
+    "hitAt": "2026-12-08T09:00:00+09:00",
+    "leadMin": 1154
+   },
+   {
+    "keyword": "김도영, 일구대상 수상",
+    "hitKeyword": "김도영 홍창기 영입 구애",
+    "hitAt": "2026-12-08T09:00:00+09:00",
+    "leadMin": 1134
+   },
+   {
+    "keyword": "테슬라·스페이스X 합병 무산",
+    "hitKeyword": "테슬라 합병 무산",
+    "hitAt": "2026-12-08T09:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "테슬라 스페이스X 합병 무산",
     "hitKeyword": "테슬라 스페이스X 합병 무산",
@@ -212,30 +429,6 @@
     "hitKeyword": "전국 겨울비 지속",
     "hitAt": "2026-12-08T07:30:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "이스라엘 아이젠코트 연정 시한",
-    "hitKeyword": "이스라엘 새 정부 선언",
-    "hitAt": "2026-12-08T07:00:00+09:00",
-    "leadMin": 1014
-   },
-   {
-    "keyword": "테슬라·스페이스X 합병 결렬",
-    "hitKeyword": "테슬라 스페이스X 합병 결렬",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 353
-   },
-   {
-    "keyword": "전도연, 골든글로브 첫 후보",
-    "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 353
-   },
-   {
-    "keyword": "전도연 골든글로브 여우주연상 후보",
-    "hitKeyword": "전도연 골든글로브 후보",
-    "hitAt": "2026-12-08T06:00:00+09:00",
-    "leadMin": 343
    }
   ]
  }
