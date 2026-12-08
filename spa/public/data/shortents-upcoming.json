@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T20:46:16.428Z",
+ "builtAt": "2026-12-08T20:56:19.186Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
@@ -16,23 +16,23 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 3,
    "press": 8,
    "firstArticleAt": "2026-12-08T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“앨리스 황 외 메가스피드 전·현직 임원도 中 정보기관 접촉”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571156?sid=104"
-    },
-    {
      "title": "\"앨리스 황 외 메가스피드 임원진 다수, 중국 정보기관 접촉\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-08T20:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002444073?sid=104"
+    },
+    {
+     "title": "“앨리스 황 외 메가스피드 전·현직 임원도 中 정보기관 접촉”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571156?sid=104"
     },
     {
      "title": "\"메가스피드 전·현직 임원 다수 中정보기관 접촉\"…엔비디아 스캔들 확...",
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-08T19:25:00.000Z",
+   "firstArticleAt": "2026-12-08T19:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,6 +71,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T19:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409079?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "촉법소년 연령 13세 하향",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T19:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "흉폭해지는 소년 범죄…70년 만에 촉법 기준 하향",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T20:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934365?sid=102"
+    },
+    {
+     "title": "촉법소년 연령 14세→ 13세 미만으로 낮춘다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707149?sid=100"
+    },
+    {
+     "title": "73년 만에 '촉법소년 연령' 하향…그간 입법 논의 살펴보니",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218270?sid=100"
     }
    ]
   }
