@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:24:27.837Z",
+ "builtAt": "2026-12-08T15:34:31.699Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,57 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "촉법소년 연령 하향",
+   "keyword": "장현성",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 14,
+   "articles90": 26,
    "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T14:22:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-08T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970255?sid=110"
+     "title": "장현성, 갱년기 겪는 ♥아내와 갑작스러운 위기 “벌레 같은 삶 살아”",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-08T15:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005651153"
     },
     {
-     "title": "촉법소년 13세 미만으로 연령 낮춘다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571120?sid=102"
+     "title": "'♥장현성' 양희정 \"과거 의부증 있어…내가 남편을 더 좋아해\" (동상이...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-08T15:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330614"
     },
     {
-     "title": "촉법소년 범죄 연 400명대… 만 13세도 형사처벌 받는다",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215962?sid=102"
+     "title": "장현성 子 준우, 그대로 컸다…명문대생 루틴에 \"캠페인 영상 아냐?\" ('동...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-08T15:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411136"
     }
    ]
   },
   {
-   "keyword": "현대카드서도 개인정보 유출",
+   "keyword": "현대카드 가맹점주 정보 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-08T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409063?sid=101"
+    },
     {
      "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황",
      "press": "businessplus.kr",
@@ -65,20 +73,46 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-08T15:18:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630320"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵안 발의 예정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T14:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조경태 “조희대, 내란 입장 표명 안 한다면 자격 없어…자진 사퇴해야...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571131?sid=100"
     },
     {
-     "title": "현대카드 해킹…가맹점주 80만명 개인정보 유출",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-08T14:40:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91082"
+     "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T15:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444033?sid=100"
+    },
+    {
+     "title": "민주 '曺 탄핵안' 오늘 발의…\"이번 주 지체없이 추진\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934350?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1649,
-  "matched": 889,
+  "flagged": 1651,
+  "matched": 888,
   "avgLeadMin": 606,
   "recent": [
    {
