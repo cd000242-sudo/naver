@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T01:40:52.194Z",
+ "builtAt": "2026-12-08T01:50:55.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "코스피 하락 출발",
+   "keyword": "코스피 급락 출발",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 92,
-   "recent20": 6,
-   "press": 69,
-   "firstArticleAt": "2026-12-08T00:15:00.000Z",
+   "articles90": 55,
+   "recent20": 1,
+   "press": 54,
+   "firstArticleAt": "2026-12-08T00:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,66 +43,34 @@
    ]
   },
   {
-   "keyword": "지성오",
+   "keyword": "대전 강도살인 피의자 지성오",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 59,
+   "articles90": 43,
    "recent20": 3,
-   "press": 55,
-   "firstArticleAt": "2026-12-08T00:11:00.000Z",
+   "press": 42,
+   "firstArticleAt": "2026-12-08T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대전 강도살인 피의자 지성오 신상공개…내년 1월 7일까지",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-08T01:42:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=922874"
+    },
+    {
+     "title": "대전 도안동 강도살인 혐의 지성오 신상공개",
+     "press": "ccnnews.co.kr",
+     "publishedAt": "2026-12-08T01:42:00.000Z",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419107"
+    },
     {
      "title": "대전서 30대女 61만원 빼앗고 흉기 살해한 피의자 신상공개...32세 지성오",
      "press": "fnnews.com",
      "publishedAt": "2026-12-08T01:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005615823?sid=102"
-    },
-    {
-     "title": "대전 주택가 강도살해범 신상공개…32살 지성오",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-08T01:28:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107023"
-    },
-    {
-     "title": "대전 도심 강도살해 피의자 32세 지성오",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-08T01:22:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818137"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 도입 현황",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-08T00:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김포시, AI·데이터 기반 행정혁신 본격화…시민 맞춤형 플랫폼 공개",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559359?sid=102"
-    },
-    {
-     "title": "한화생명, 보험설계사 'AI 비서' 도입…영업 경쟁력 강화",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-08T01:36:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=759934"
-    },
-    {
-     "title": "사흘 새 30% 빠진 비트코인…AI 해독설의 실체는",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163770?sid=101"
     }
    ]
   },
@@ -112,30 +80,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 26,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-08T00:40:00.000Z",
+   "articles90": 28,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-08T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대위아, CDP 기후변화 대응평가 3년 연속 'A등급'…온실가스 배출 16% ...",
-     "press": "updownnews.co.kr",
-     "publishedAt": "2026-12-08T01:36:00.000Z",
-     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=319926"
+     "title": "한·중·일, 기후변화발 감염병 공동 대응 맞손…'원헬스' 협력 강화 공...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-08T01:50:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305906"
     },
     {
-     "title": "GC녹십자, 기후변화 대응 A등급...지속가능성 평가 상위 15%",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-08T01:36:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274932"
+     "title": "삼양사·세아상역·아모레퍼시픽·롯데칠성, CDP 기후변화 평가 최고등...",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-08T01:48:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261208500115"
     },
     {
-     "title": "GC녹십자, 기후변화 대응 최고 등급…글로벌 기관 잇단 호평",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004217921?sid=101"
+     "title": "현대위아, 글로벌 기후변화 대응평가 3년 연속 최고등급",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-08T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167127?sid=102"
     }
    ]
   },
@@ -144,62 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T00:18:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-08T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"거짓말로 창조한 리플리 세계 붕괴\"…정점식, 한준호 '의원직 사퇴'까...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163764?sid=100"
+     "title": "정점식 “한준호, 경력만 보면 환생한 ‘다빈치’…유권자 속인 대가 치...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-08T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181393?sid=100"
     },
     {
-     "title": "정점식, “조희대 탄핵은 엉터리...대국민 보고서 제작 추진할 것”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-08T01:16:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143192"
+     "title": "정점식 \"대법원장 부당 탄핵 대국민 보고서 제작 추진할 것\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559365?sid=100"
     },
     {
-     "title": "정점식 “한준호, 조작-날조로 유권자 속여…의원직도 사퇴하라”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768137?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이상대 4.462 애버리지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'에버리지 4.462점 실화냐?' 이상대, PBA 역대 3위 맹폭…역대 1, 2위는 외...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T01:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/079/0004217924"
-    },
-    {
-     "title": "이상대, 애버리지 4.462 폭발-PBA 역대 3위 기록으로 64강 진출",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-08T01:10:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96525"
-    },
-    {
-     "title": "'감각 미쳤다' 이상대, 애버리지 4.462+퍼펙트큐까지... 정수빈 김가영 ...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-08T01:01:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/108/0003493831"
+     "title": "정점식 \"민주, 착란성 집단사고\"...'엉터리 탄핵 고발' 보고서 추진",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443623?sid=100"
     }
    ]
   },
@@ -209,38 +145,38 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 0,
+   "articles90": 18,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-08T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "민주당, 오늘 '조희대 탄핵안' 의원총회 생중계 결정...\"국민이 직접 듣...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-08T01:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261208000414"
+    },
+    {
      "title": "차량에서 내리는 조희대 대법원장",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332252?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009332253?sid=102"
     },
     {
      "title": "출근하는 조희대 대법원장",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T01:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009332250?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 출근길",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332248?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1849,
-  "matched": 961,
+  "flagged": 1847,
+  "matched": 959,
   "avgLeadMin": 605,
   "recent": [
    {
