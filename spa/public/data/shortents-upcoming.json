@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T22:56:59.552Z",
+ "builtAt": "2026-12-08T23:07:03.313Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,111 +8,215 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "메가스피드 중국 정보기관",
+   "keyword": "뉴욕증시 기술주 강세로 상승",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-08T21:30:00.000Z",
+   "articles90": 43,
+   "recent20": 7,
+   "press": 39,
+   "firstArticleAt": "2026-12-08T21:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“앨리스 황 한명이 아니었어”…메가스피드 임원진들이 한 짓",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-08T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005775213?sid=104"
+     "title": "[마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016487811?sid=101"
     },
     {
-     "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-08T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003494724?sid=105"
+     "title": "뉴욕증시, 반도체주 부진에도 반등⋯SW·보안주 약진",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-08T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001082342?sid=104"
     },
     {
-     "title": "美정보당국 \"메가스피드 임원들도 中정보기관 접촉\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-08T22:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950028.html"
+     "title": "[속보] 뉴욕증시, 소프트웨어 반등에 날개 … 반도체 주춤, 삼전닉스 프...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T23:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950030.html"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 위협",
+   "keyword": "날씨",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-08T21:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 서울 닷새째 12월 최장 겨울비…강원 폭설 주의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934409?sid=103"
+    },
+    {
+     "title": "12월 09일 수요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-08T23:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251258"
+    },
+    {
+     "title": "[출근길 날씨] 전국 비, 강원 산지 폭설…모레까지 70cm↑",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309541?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "강원 70㎝ 폭설 예상",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-08T21:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 흐리고 곳곳 비·눈…강원 산간 70㎝ 폭설",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-08T23:04:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261209500026"
+    },
+    {
+     "title": "서울 12월 최장 닷새째 비…강원산지엔 시간당 3㎝ 무거운 눈",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-08T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014371464?sid=102"
+    },
+    {
+     "title": "눈·비 이어지는 수요일…강원 산지에 최고 70㎝ 폭설 예보",
+     "press": "kado.net",
+     "publishedAt": "2026-12-08T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216003?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "유엔, 조희대 탄핵 우려",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 9,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-08T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…정부에 우려...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-08T23:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612090011?mtm_campaign=naver"
+    },
+    {
+     "title": "UN 특별보고관 \"법관 탄핵, 사법 독립 위협\" 공개 비판",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-08T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524620?sid=100"
+    },
+    {
      "title": "與, '曺 탄핵안' 본회의 직행·금주 처리…유엔 특별보고관 \"사법 독립 ...",
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-08T22:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000656174?sid=100"
-    },
-    {
-     "title": "‘조희대 탄핵’ 유엔특별보고관 우려에 민주당 “재판 결론·내용 탄핵...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-08T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487861?sid=100"
-    },
-    {
-     "title": "[속보] 유엔 특별보고관까지 “재판대응용 대법원장 탄핵, 사법독립 위...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T22:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063524?sid=100"
     }
    ]
   },
   {
-   "keyword": "위성락 방미 안보 협의",
+   "keyword": "미국 셧다운 임시예산안",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T21:30:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "방미 위성락 \"핵잠·핵연료 진전 추동력 만들 것\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934398?sid=104"
-    },
-    {
-     "title": "위성락 안보실장 방미...핵잠·핵연료 농축·재처리 협의 속도 낸다",
+     "title": "美 셧다운 위기 재점화...하원, 내년 3월까지 임시예산안 추진",
      "press": "m-economynews.com",
-     "publishedAt": "2026-12-08T22:40:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74157"
+     "publishedAt": "2026-12-08T22:56:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74160"
     },
     {
-     "title": "‘방미’ 위성락 “핵잠·재처리 진전 추동력 만들것”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-08T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370095?sid=100"
+     "title": "\"내년 3월까지\" 美 하원, '셧다운 방지' 임시예산안 마련…9일 표결",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-08T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452635?sid=104"
+    },
+    {
+     "title": "美연방정부 4번째 셧다운 위기에 미 하원, 임시예산안 승부수",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734337?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "현대카드 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대카드, 가맹점주 개인정보 약 80만 건 유출 정황 확인···당국 신고",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-08T23:06:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42127"
+    },
+    {
+     "title": "카드사도 뚫렸다…현대카드, 가맹점주 개인정보 80여만건 유출",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-08T22:56:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321801"
+    },
+    {
+     "title": "NHN페이코 600만명 개인 정보 유출…동시다발 해킹 피해 '비상'",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T22:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656176?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1637,
-  "matched": 863,
-  "avgLeadMin": 584,
+  "flagged": 1634,
+  "matched": 859,
+  "avgLeadMin": 580,
   "recent": [
+   {
+    "keyword": "메가스피드 중국 정보기관",
+    "hitKeyword": "메가스피드 칩 유출 의혹",
+    "hitAt": "2026-12-09T08:00:00+09:00",
+    "leadMin": 23
+   },
    {
     "keyword": "촉법소년 연령 하향",
     "hitKeyword": "촉법소년 기준 하향",
@@ -166,12 +270,6 @@
     "hitKeyword": "최산 인종차별 의혹 해명",
     "hitAt": "2026-12-08T20:30:00+09:00",
     "leadMin": 3020
-   },
-   {
-    "keyword": "산업은행 고객정보 유출 가능성",
-    "hitKeyword": "뉴진스 4인 완전체 가능성",
-    "hitAt": "2026-12-08T18:30:00+09:00",
-    "leadMin": 1855
    }
   ]
  }
