@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T03:01:22.192Z",
+ "builtAt": "2026-12-08T03:30:28.782Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 5,
  "candidates": [
   {
-   "keyword": "촉법소년 연령 하향",
+   "keyword": "법무부 촉법소년 연령 13세 하향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 83,
-   "recent20": 11,
-   "press": 73,
-   "firstArticleAt": "2026-12-08T01:32:00.000Z",
+   "articles90": 54,
+   "recent20": 8,
+   "press": 48,
+   "firstArticleAt": "2026-12-08T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "촉법소년 기준 연령 '14세→13세'로 줄인다... \"국민 불안 감안\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-08T03:00:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889934"
+     "title": "촉법소년 기준 연령 14세→13세 하향…정부, 형사책임 강화 추진",
+     "press": "wemakenews.co.kr",
+     "publishedAt": "2026-12-08T03:28:00.000Z",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27035"
     },
     {
-     "title": "촉법소년 나이 낮추면 끝?…실형 안 받는 99%에 고심",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421987?sid=102"
+     "title": "촉법소년 기준 연령 '14세→13세'로 낮춘다…이 대통령 \"일단 그렇게 시...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-08T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001410842?sid=102"
     },
     {
-     "title": "촉법소년 기준 '14세→13세' 하향…\"형법·소년법 개정 신속히 추진\"",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-08T02:58:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95517"
+     "title": "촉법소년 '기준 연령' 한 살 낮춘다…'14세→13세'로",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408881?sid=100"
     }
    ]
   },
@@ -48,232 +48,146 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 8,
-   "press": 37,
-   "firstArticleAt": "2026-12-08T01:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"수익률 8.6% 모태펀드는 필요 없다\"…연기금도 참여 제안(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332612?sid=100"
-    },
-    {
-     "title": "李대통령 “개인 부채도 복지 차원서 접근해야”...벤처 모험투자 활성...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-08T02:58:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74127"
-    },
-    {
-     "title": "李대통령 \"2년 연속 예산안 법정 시한 내 처리…내년 밑그림 완성\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-08T02:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261208111725157"
-    }
-   ]
-  },
-  {
-   "keyword": "OECD 가입 30년 분석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 3,
-   "press": 33,
-   "firstArticleAt": "2026-12-08T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국, OECD 가입 30년… 1인당 GDP는 2.6배 늘고 출산율은 반토막",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-08T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142447?sid=101"
-    },
-    {
-     "title": "한국 경제 30년 새 성장했지만 출산율은 반토막",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-08T02:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455636"
-    },
-    {
-     "title": "수출 신기록 K-반도체, 노동생산성은 OECD 평균 81%",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-08T02:52:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123698"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵안 생중계",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 31,
-   "recent20": 3,
+   "articles90": 35,
+   "recent20": 4,
    "press": 28,
-   "firstArticleAt": "2026-12-08T01:32:00.000Z",
+   "firstArticleAt": "2026-12-08T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[이슈] '호남·40대 급락' 李, 김민석-정청래 갈등 중재…'조희대 탄핵'...",
+     "title": "李 대통령 \"분식회계 느낌 … 수익률 8.6% 모태펀드 필요 없다\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-08T03:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850163.html"
+    },
+    {
+     "title": "[이슈] 李대통령 만찬 뒤 金 \"민생으로 가자\" 鄭 \"할 말 다 했다\"…'석청...",
      "press": "polinews.co.kr",
-     "publishedAt": "2026-12-08T02:58:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750225"
+     "publishedAt": "2026-12-08T03:12:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750227"
     },
     {
-     "title": "사법부 반대 정면 반박 나선 與…‘조희대 지키기 집단행동’ 비판",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-08T02:50:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261208500179"
-    },
-    {
-     "title": "與 \"조희대 탄핵안 보고 생중계\" vs 野 \"부당 탄핵 대국민 보고서 제작\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332518?sid=100"
+     "title": "“이렇게 자식 데리고 집단적으로 죽어버리면...” 이 대통령, 제주 일...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-08T03:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181339"
     }
    ]
   },
   {
-   "keyword": "흑백요리사3 1월 5일 공개",
+   "keyword": "선관위 특검 압수수색",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T01:32:00.000Z",
+   "articles90": 29,
+   "recent20": 1,
+   "press": 26,
+   "firstArticleAt": "2026-12-08T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'흑백요리사3' 내년 1월 5일 공개",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-08T02:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/015/0005363245"
+     "title": "선관위 특검, 중앙선관위 압수수색…'보안 보고서 허위 작성' 정황 포착",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-08T03:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732781"
     },
     {
-     "title": "'흑백요리사3', 2027년 1월 5일 공개...개인전 끝내고 식당 대결로",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-08T02:40:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325459"
+     "title": "'전산 보안' 허위보고서 정황…특검, 중앙선관위 압수수색",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-08T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981702?sid=100"
     },
     {
-     "title": "개인전에서 식당 대항전으로…'흑백요리사' 시즌3 내년 1월 5일 공개",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-08T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044568?sid=103"
+     "title": "선관위 특검, 중앙선관위 압수수색…\"전산 보안 보고서 허위 작성\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217987?sid=102"
     }
    ]
   },
   {
-   "keyword": "코스피 급락 출발",
+   "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T01:40:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-08T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5100선 찍고 5300선 턱밑…코스피 상승 전환",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-08T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548197?sid=101"
+     "title": "트럼프, 셧다운 재차 경고…“일본·한국에도 영향 줄 것”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012308923?sid=104"
     },
     {
-     "title": "급락 출발한 코스피, 장 중 상승 전환…코스닥은 낙폭 축소",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-08T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275398?sid=101"
+     "title": "트럼프 \"셧다운 땐 아시아·유럽서 미군 철수\"…주한미군도 불똥 튀나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163872?sid=104"
     },
     {
-     "title": "코스피, 2%대 하락 딛고 상승 전환…기관·기타법인 4천700억 순매수",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T02:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448520"
-    }
-   ]
-  },
-  {
-   "keyword": "이혜영",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이혜영, 이혼 21년 만에 이상민 공개 소환 \"사과 한마디면 좋은 친구\" (...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-08T02:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000496948"
-    },
-    {
-     "title": "\"미안해 한마디면 친구도 될 수 있어\"...이혜영, 전남편 이상민에 눈물...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-08T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615858?sid=103"
-    },
-    {
-     "title": "\"미안해 한마디면 돼\"…이혜영, '누드화보 공방' 전남편 이상민에 눈물...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-08T01:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000642887"
-    }
-   ]
-  },
-  {
-   "keyword": "정비사업 활성화 촉구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경실련 \"정비사업 활성화 정책 원점재검토 촉구\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-08T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016486047?sid=101"
-    },
-    {
-     "title": "\"서울시 정비사업지 68.3%가 세입자\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332392?sid=102"
-    },
-    {
-     "title": "경실련 \"서울시 정비사업 원점 재겸토하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332383?sid=102"
+     "title": "미군 철수 거론하더니‥\"셧다운 땐 한국도 영향\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540690?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1850,
+  "flagged": 1840,
   "matched": 960,
-  "avgLeadMin": 593,
+  "avgLeadMin": 592,
   "recent": [
+   {
+    "keyword": "두 번째 시그널",
+    "hitKeyword": "두번째 시그널 시청률",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 250
+   },
+   {
+    "keyword": "두번째 시그널 4% 출발",
+    "hitKeyword": "두번째 시그널 시청률",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 119
+   },
+   {
+    "keyword": "두번째 시그널 4%로 출발",
+    "hitKeyword": "두번째 시그널 시청률",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "이상대 PBA 64강행",
+    "hitKeyword": "이상대 PBA 역대 3위",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "이상대 4.462 애버리지",
+    "hitKeyword": "이상대 PBA 역대 3위",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "두번째 시그널 조진웅",
+    "hitKeyword": "두번째 시그널 시청률",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "박인비, 박세리 이어 전당 입성",
+    "hitKeyword": "박인비 명예의전당 헌액",
+    "hitAt": "2026-12-08T12:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "트럼프 셧다운 미군 이동",
     "hitKeyword": "트럼프 네타냐후 거리두기",
@@ -291,48 +205,6 @@
     "hitKeyword": "지성오 강도살인 신상공개",
     "hitAt": "2026-12-08T11:00:00+09:00",
     "leadMin": 80
-   },
-   {
-    "keyword": "코스피 급락 출발",
-    "hitKeyword": "코스피 반도체주 하락",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "대전 강도살인 지성오 신상 공개",
-    "hitKeyword": "지성오 강도살인 신상공개",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "지성오 신상공개",
-    "hitKeyword": "지성오 강도살인 신상공개",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "코스피 하락 출발",
-    "hitKeyword": "코스피 반도체주 하락",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "지성오",
-    "hitKeyword": "지성오 강도살인 신상공개",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "대전 강도살인 피의자 지성오",
-    "hitKeyword": "지성오 강도살인 신상공개",
-    "hitAt": "2026-12-08T11:00:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "클라라 새치 검은콩차",
-    "hitKeyword": "클라라 새치",
-    "hitAt": "2026-12-08T10:30:00+09:00",
-    "leadMin": 160
    }
   ]
  }
