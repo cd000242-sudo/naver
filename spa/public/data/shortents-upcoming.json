@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T21:06:22.926Z",
+ "builtAt": "2026-12-08T21:16:26.054Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-08T19:46:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T19:38:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T20:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"이란 대공황 상태\"‥임시 휴업에 '히잡 단속'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540843?sid=104"
+    },
     {
      "title": "미 재무 \"이란 경제붕괴 '대공황'…미 공격하면 파괴적 대응\"",
      "press": "mbn.mk.co.kr",
@@ -65,12 +71,38 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-08T20:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006422381?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국 정부",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘1억달러서 1조달러로’ 대한민국 수출 62년, 기념우표로 남다[우정 이...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-08T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053917?sid=101"
     },
     {
-     "title": "美 재무 \"이란, 보복 공격 시 파괴적 대응 직면할 것\"",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-08T20:38:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467206"
+     "title": "유엔특별보고관 “한국 조희대 탄핵 추진 타이밍이…” 탄식, 정부에 우...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707238?sid=104"
+    },
+    {
+     "title": "[르포]재개발로 신천지 된 상하이 골목…100년 전 임시정부 청사 남겼다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-08T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452608?sid=102"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T19:39:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-08T20:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,13 +137,109 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000656155?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "유엔 특별보고관, 조희대 탄핵 우려",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T20:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유엔 특별보고관, 조희대 탄핵 추진에 우려...\"사법부 독립과 법치주의...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-08T21:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000007"
+    },
+    {
+     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T20:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656157?sid=102"
+    },
+    {
+     "title": "유엔특별보고관 “한국 조희대 탄핵 추진 타이밍이…” 탄식, 정부에 우...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707238?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴진스 해린 혜인 컴백",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T19:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'거의 해체수순'…뉴진스 2인 컴백에 엇갈린 반응",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-08T21:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612090007"
+    },
+    {
+     "title": "뉴진스, 해린·혜인 2인 체제로 내년 상반기 복귀…민지 배우·하니 솔로...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T20:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000934359"
+    },
+    {
+     "title": "뉴진스, 해린·혜인 유닛 앨범으로 컴백… 민지는 배우로, 하니는 솔로...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-08T19:50:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945023"
+    }
+   ]
+  },
+  {
+   "keyword": "바르셀로나",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-08T20:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[바르셀로나 맨시티] 로페스의 선제골",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T20:58:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776370"
+    },
+    {
+     "title": "[바르셀로나 맨시티] 아데예미, '공중에 붕'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T20:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776369"
+    },
+    {
+     "title": "[바르셀로나 맨시티] 주장 완장 찬 라피냐",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T20:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776368"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1647,
-  "matched": 875,
-  "avgLeadMin": 591,
+  "flagged": 1649,
+  "matched": 873,
+  "avgLeadMin": 590,
   "recent": [
    {
     "keyword": "철도노조 총파업 결의대회",
