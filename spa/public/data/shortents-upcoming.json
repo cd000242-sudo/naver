@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T02:00:59.295Z",
+ "builtAt": "2026-12-08T02:11:03.087Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "코스피 급락 출발",
+   "keyword": "촉법소년 연령 하향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 1,
-   "press": 42,
-   "firstArticleAt": "2026-12-08T00:31:00.000Z",
+   "articles90": 70,
+   "recent20": 26,
+   "press": 63,
+   "firstArticleAt": "2026-12-08T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘증시] 美 기술주 급락에 코스피 5100선…FOMC 앞두고 긴장감",
-     "press": "startuptoday.co.kr",
-     "publishedAt": "2026-12-08T01:56:00.000Z",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821170"
+     "title": "정부, 촉법소년 기준 '14세 미만'에서 '13세 미만'으로 낮춘다",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-08T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163356?sid=100"
     },
     {
-     "title": "코스피 5200선 밑으로 밀렸지만… 지주사·금융주는 ‘빨간불’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-08T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004181385?sid=101"
+     "title": "법무부, 촉법소년 연령 14세→13세 하향...모든 범죄에 적용",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-08T02:08:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195944"
     },
     {
-     "title": "삼성전자·SK하이닉스 동반 약세… 코스피 5150선 후퇴",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-08T01:30:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74110"
-    }
-   ]
-  },
-  {
-   "keyword": "대전 강도살인 피의자 지성오",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-08T00:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 강도살인 피의자…지성오 머그샷",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-08T01:56:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612080159"
-    },
-    {
-     "title": "대전 도심 강도살인 피의자 신상 공개, 32살 지성오",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540666?sid=102"
-    },
-    {
-     "title": "대전 강도살인 피의자 지성오 신상공개…내년 1월 7일까지",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-08T01:42:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922874"
+     "title": "정부, 촉법소년 '14세 미만→13세 미만' 추진…李 \"그렇게 시행\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332404?sid=100"
     }
    ]
   },
@@ -80,63 +47,191 @@
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 20,
-   "press": 27,
-   "firstArticleAt": "2026-12-08T01:20:00.000Z",
+   "articles90": 47,
+   "recent20": 17,
+   "press": 31,
+   "firstArticleAt": "2026-12-08T01:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이준석, 이 대통령에 \"아픈 손가락이라도 일벌백계\"…한준호 겨냥",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-08T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395676?sid=100"
+     "title": "이 대통령 \"정파적 선동에 시간·자원 허비할 수 없어\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970102?sid=100"
     },
     {
-     "title": "[성기노의 뉴스 피처링] 이재명은 중재, 김민석은 수용…정청래는 무엇...",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-08T02:00:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131459"
+     "title": "[뉴스포커스] 이 대통령, 6시간 '중재만찬'…갈등 봉합 됐을까",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934104?sid=100"
     },
     {
-     "title": "이 대통령 \"국민 삶 무관한 정파적 선동·극단적 주장 시간 허비 말아야...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215773?sid=100"
+     "title": "발언하는 서정민 법무부 차관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486026?sid=100"
     }
    ]
   },
   {
    "keyword": "기후변화",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 27,
-   "firstArticleAt": "2026-12-08T00:52:00.000Z",
+   "articles90": 28,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-08T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "글로벌세아 세아상역, CDP 기후변화 대응 평가 최고등급 'A-List' 영예",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-08T01:58:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065578174652668"
+     "title": "이군수 성남시의원, 기후변화 반영 동계 체육시설 운영 개선 촉구",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-08T02:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092549"
     },
     {
-     "title": "대설에도 잠 못 이루게 하는 모기…기후변화가 바꾼 모기 생태계",
-     "press": "sentv.co.kr",
+     "title": "한·중·일, 기후변화 감염병 공동 대응…원헬스 협력 강화",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332373?sid=105"
+    },
+    {
+     "title": "삼양사, CDP 기후변화 평가서 A등급 획득…2050 탄소중립 달성 목표",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-08T02:00:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433255"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 셧다운 미군 이동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-08T00:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"연방정부 셧다운 시 줄 돈 없어…한국·일본에도 영향 줄 것\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853415?sid=104"
+    },
+    {
+     "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-08T02:04:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448513"
+    },
+    {
+     "title": "美국방 “셧다운 땐 우크라 지원 끊고 유럽 미군 철수”…민주당 압박",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733948?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "흑백요리사3 1월 5일 공개",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-08T00:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'흑백요리사' 시즌3, 티저 포스터·예고편 나왔다…내년 1월 5일 공개",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-08T02:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261208000397"
+    },
+    {
+     "title": "'흑백요리사3' 내년 1월 5일 출격…이연복·이준, 식당의 명예 건 승부",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-08T02:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850761"
+    },
+    {
+     "title": "'흑백요리사3' 내년 1월 5일 공개…식당 간 대결",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934096?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 도입 소식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T00:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[경제소식] 카카오뱅크, AI 활용해 신용관리 서비스 강화",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-08T02:10:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123672"
+    },
+    {
+     "title": "[카드뉴스] 롤러코스터 증시부터 'AI 커닝' 쇼크까지... 2026년 되돌아보...",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-08T02:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251150"
+    },
+    {
+     "title": "[굿모닝! 8일 식품업계 소식] CJ제일제당·대상·풀무원·삼립·동서식품...",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-08T01:46:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294293"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 의원직 사퇴 압박",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T00:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "野 \"한준호, 거짓말로 만든 리플리 세계 붕괴\"…장관 후보·의원직 동반...",
+     "press": "pennmike.com",
      "publishedAt": "2026-12-08T01:54:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612080097"
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133772"
     },
     {
-     "title": "GC녹십자, CDP 기후변화 A등급·에코바디스 실버 획득",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-08T01:52:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306701"
+     "title": "자고나면 새 의혹…野 “여의도 전청조” 한준호 맹공",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733906?sid=100"
+    },
+    {
+     "title": "\"거짓말로 창조한 리플리 세계 붕괴\"…정점식, 한준호 '의원직 사퇴'까...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163764?sid=100"
     }
    ]
   },
@@ -145,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T00:31:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T00:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -162,7 +257,7 @@
      "title": "차량에서 내리는 조희대 대법원장",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332252?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009332253?sid=102"
     },
     {
      "title": "출근하는 조희대 대법원장",
@@ -175,10 +270,52 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1847,
-  "matched": 959,
-  "avgLeadMin": 605,
+  "flagged": 1851,
+  "matched": 965,
+  "avgLeadMin": 601,
   "recent": [
+   {
+    "keyword": "대전 강도살인 신상공개",
+    "hitKeyword": "지성오 강도살인 신상공개",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "코스피 급락 출발",
+    "hitKeyword": "코스피 반도체주 하락",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "대전 강도살인 지성오 신상 공개",
+    "hitKeyword": "지성오 강도살인 신상공개",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "지성오 신상공개",
+    "hitKeyword": "지성오 강도살인 신상공개",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "코스피 하락 출발",
+    "hitKeyword": "코스피 반도체주 하락",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "지성오",
+    "hitKeyword": "지성오 강도살인 신상공개",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "대전 강도살인 피의자 지성오",
+    "hitKeyword": "지성오 강도살인 신상공개",
+    "hitAt": "2026-12-08T11:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "클라라 새치 검은콩차",
     "hitKeyword": "클라라 새치",
@@ -196,48 +333,6 @@
     "hitKeyword": "벤투 K리그 부임설",
     "hitAt": "2026-12-08T10:00:00+09:00",
     "leadMin": 583
-   },
-   {
-    "keyword": "LG엔솔 사이버 공격",
-    "hitKeyword": "LG엔솔 공장 재가동",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "안세영 BWF 여자 단식 4연패",
-    "hitKeyword": "안세영 BWF 4연패",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "LG엔솔 15곳 중 13곳 가동 재개",
-    "hitKeyword": "LG엔솔 공장 재가동",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "안세영, 올해 선수 4연패!",
-    "hitKeyword": "안세영 BWF 4연패",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "LG엔솔 공장 13곳 가동",
-    "hitKeyword": "LG엔솔 공장 재가동",
-    "hitAt": "2026-12-08T10:00:00+09:00",
-    "leadMin": 10
-   },
-   {
-    "keyword": "10월 경상수지 흑자",
-    "hitKeyword": "10월 경상수지 흑자",
-    "hitAt": "2026-12-08T09:30:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "테슬라와 스페이스X 합병 결렬",
-    "hitKeyword": "테슬라 스페이스X 합병 무산",
-    "hitAt": "2026-12-08T09:30:00+09:00",
-    "leadMin": 20
    }
   ]
  }
