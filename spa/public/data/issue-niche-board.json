@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-08T04:05:20.434Z",
+  "publishedAt": "2026-12-08T09:30:46.558Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 18,
-    "candidates": 190,
+    "issues": 17,
+    "candidates": 214,
     "niche": 0,
-    "preemption": 20,
+    "preemption": 19,
     "pending": 0
   },
   "freeSample": {
@@ -15,6 +15,1463 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "이기혁 특례 승인",
+      "issue": "이기혁",
+      "topic": "이기혁",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "서류 심사 결과",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 48,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 48",
+        "선점 후보 — 경쟁 문서 48건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 서류 심사 결과"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "군 면제 외친 이기혁이 금메달 두 달 만에 병역특례 서류를 제출했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "이기혁 특례 승인 금메달 두 달 만에 병역특례 서류 제출 상황",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "이기혁 특례 승인 앞두고 금메달 때 그 인터뷰 다시 보니 느낌이 다르네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "이기혁 프로필",
+          "searchVolume": 650,
+          "frame": "generic"
+        },
+        {
+          "keyword": "이기혁 인터뷰",
+          "searchVolume": 30,
+          "frame": "generic"
+        },
+        {
+          "keyword": "이기혁 논란",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "이기혁 프로필",
+          "searchVolume": 650,
+          "documentCount": 956,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이기혁 인터뷰",
+          "searchVolume": 30,
+          "documentCount": 4138,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이기혁 논란",
+          "searchVolume": 10,
+          "documentCount": 5667,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "이노션 초봉",
+      "issue": "이노션",
+      "topic": "이노션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 141,
+      "documentCountMeasured": true,
+      "searchVolume": 10,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 10",
+        "문서수 141",
+        "선점 후보 — 경쟁 문서 141건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "이노션이 AI 검색 최적화(GEO) 전담 조직을 신설하고 영업익이 36.6% 늘었다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "이노션 초봉 연봉 테이블로 보는 신입 실수령액 수준",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "이노션 초봉 궁금해서 연봉 테이블 찾아봤더니 많이들 착각하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 23,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 이직",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "앤스로픽 합류 화제",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 11,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 11",
+        "선점 후보 — 경쟁 문서 11건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 앤스로픽 합류 화제"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 이직 앤스로픽行, 테슬라·오픈AI 다음 행선지는",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 이직 후 클로드로 7시간 만에 만든 그 작업 보고 다시 봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 앤스로픽",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 15,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 15",
+        "선점 후보 — 경쟁 문서 15건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 앤스로픽 합류 후 클로드로 7시간 만에 만든 데이터 지도",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 앤스로픽 가서 클로드로 7시간 만에 만들었다는 게 뭐냐면",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 카레",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 22,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 22",
+        "선점 후보 — 경쟁 문서 22건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 카레, 클로드로 7시간 만에 미국 지도 만든 과정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시가 유튜브 추천에 질려 만든 대안 2시간 만이라는데",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "토마토와 카르파시",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 30,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "토마토와 카르파시 앤스로픽行·클로드로 7시간 데이터지도 제작",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "토마토와 카르파시가 유튜브 추천 질려서 2시간 만에 만든 게 이거라니",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 코딩 지침",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "지침 내용 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 28,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 28",
+        "선점 후보 — 경쟁 문서 28건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 지침 내용 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 코딩 지침, 프롬프트에서 루프 시대로 바뀐 이유",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 코딩 지침 보다 보면 루프 시대라는 말 왜 나왔는지 알겠어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 스킬",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 43,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 43",
+        "선점 후보 — 경쟁 문서 43건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 스킬 클로드로 7시간 만에 데이터 지도 제작",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 스킬로 7시간 만에 지도까지, 많이들 다르게 알고 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 15,
+      "kinTop": [
+        {
+          "title": "메이플 33 스트라이커 스킬,사냥터,퀘스트",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011406&docId=46106096&answerNo=1",
+          "views": 1896,
+          "answers": 1
+        },
+        {
+          "title": "메이플 아란 30 템이랑2차스킬, 스텟(메데르)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=201140207&docId=46425338&answerNo=2",
+          "views": 62,
+          "answers": 3
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "안드레 카르파시",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 42,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 42",
+        "선점 후보 — 경쟁 문서 42건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오퍼스 5.5 임의변경",
+      "issue": "오퍼스 5.5",
+      "topic": "오퍼스 5.5",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 41,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 41",
+        "선점 후보 — 경쟁 문서 41건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "오퍼스 5.5가 기업 업무 지시의 42.8%를 임의 변경해 타사 평균 7배였다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "home": {
+          "text": "오퍼스 5.5 임의변경 겪고 나서 그 많던 설정을 다시 들여다봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 11,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 데이터 지도",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 45,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 45",
+        "선점 후보 — 경쟁 문서 45건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 데이터 지도 클로드로 7시간 만에 만든 과정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 데이터 지도 클로드로 7시간 만에 만든 거 보고 다시 들여다봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 11,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 루프",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 70,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 4,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 70",
+        "선점 후보 — 경쟁 문서 70건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 4건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김준현 무대 갈증",
+      "issue": "김준현 무대 갈증",
+      "topic": "김준현 무대 갈증",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 98,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 98",
+        "선점 후보 — 경쟁 문서 98건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김준현이 개콘 이후 무대 갈증에 뮤지컬 닥터 두리틀에 도전했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김준현 무대 갈증, 개콘 이후 첫 뮤지컬 닥터 두리틀 정보",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김준현 무대 갈증 얘기에 뮤지컬 제안받고 한참을 고민했다는데요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "김준현 뮤지컬",
+          "searchVolume": 230,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "김준현 뮤지컬",
+          "searchVolume": 230,
+          "documentCount": 12753,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "수노 리믹스 뜻",
+      "issue": "수노",
+      "topic": "수노",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 92,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 92",
+        "선점 후보 — 경쟁 문서 92건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "AI 음악 플랫폼 수노가 '인간 창작' 배지를 도입해 수익화 제한에 대응한다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "수노 리믹스 뜻 커버와 뭐가 다른지 저작권까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "수노 리믹스 뜻 모르고 썼다가 저작권에서 막히는 분들 많더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "수노 요금제",
+          "searchVolume": 1710,
+          "frame": "generic"
+        },
+        {
+          "keyword": "수노 사용법",
+          "searchVolume": 900,
+          "frame": "howto"
+        },
+        {
+          "keyword": "수노 저작권",
+          "searchVolume": 710,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "수노 요금제",
+          "searchVolume": 1710,
+          "documentCount": 2895,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 사용법",
+          "searchVolume": 900,
+          "documentCount": 15053,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 저작권",
+          "searchVolume": 710,
+          "documentCount": 7542,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 가격",
+          "searchVolume": 230,
+          "documentCount": 3558,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 크레딧",
+          "searchVolume": 180,
+          "documentCount": 2698,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 AI 사용법",
+          "searchVolume": 170,
+          "documentCount": 13951,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 한국어",
+          "searchVolume": 70,
+          "documentCount": 3804,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 커버",
+          "searchVolume": 30,
+          "documentCount": 1723,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 리믹스 방법",
+          "searchVolume": 10,
+          "documentCount": 368,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 상업적 이용",
+          "searchVolume": 10,
+          "documentCount": 3312,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "검색 의도: '수노 리믹스 뜻'은 '뜻'을 묻는 정의형 질의다. 검색자는 '리믹스가 기존 곡을 재가공하는 기능'이라는 한 줄 정의만 손에 넣으면 끝난다. 도구 URL도, 구매처도, 긴 절차도 필요 없다. 바로 옆 검색어 '수노 리믹스 방법(월 10)'이 방법론 수요가 사실상 없음을 보여주므로, '뜻' 검색자가 깊이 들어갈 동기도 약하다."
+          },
+          {
+            "text": "광고 클릭 상태: 정의를 확인하러 온 사람은 '정보 소비 모드'지 '구매·결제 모드'가 아니다. 돈 뜨는 각도인 '수노 요금제(월 1710)', '수노 가격(월 230)', '수노 크레딧(월 180)' 같은 결제 직전 검색어와 달리, '뜻'에는 구독·결제 유도 광고가 붙어도 전환 의지가 없다. 떠봐야 범용 AI/음악 서비스 디스플레이 광고 수준이다."
+          },
+          {
+            "text": "체류 시간: '뜻'은 한 줄 얻고 나가는 bounce 검색이다. 읽어야 풀리는 '수노 저작권(월 710)'이나 '수노 상업적 이용(월 10)'처럼 조건·예외를 따져가며 머무는 질의가 아니라, 정의 한 문장 확인 후 이탈한다. 스크롤·체류·광고 노출 시간이 모두 짧다."
+          },
+          {
+            "text": "볼륨 자체: 이 키워드는 리믹스 계열(방법 월 10, 커버 월 30) 즉 전체에서 가장 작은 군집에 속한다. 트래픽 엔진은 '수노 요금제(월 1710)', '수노 사용법(월 900)', '수노 저작권(월 710)' 쪽이지 리믹스 쪽이 아니다. 작은 볼륨 × 낮은 전환 × 짧은 체류 = 광고 수익 기대값이 바닥이다."
+          }
+        ],
+        "angle": "단독 글로는 쓰지 마라. 대신 '수노 리믹스 뜻'을 '수노 커버(월 30)·리믹스 방법(월 10)'과 묶은 기능 설명 섹션으로 소화하고, 그 글의 진짜 목적지는 '수노 저작권(월 710)·상업적 이용(월 10)'(리믹스 결과물을 상업적으로 써도 되나)과 '수노 요금제(월 1710)·크레딧(월 180)'(리믹스하려면 어떤 플랜/크레딧이 드나)로 내부 링크를"
+      },
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 클로드",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 152,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 152",
+        "선점 후보 — 경쟁 문서 152건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 클로드로 7시간 만에 미국 데이터 지도 만든 과정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 클로드로 7시간 만에 미국 데이터 지도 만들면서 다들 놓친 게 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 12,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 바이브코딩",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 178,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 178",
+        "선점 후보 — 경쟁 문서 178건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 바이브코딩 뜻과 클로드·커서 툴 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시가 클로드로 코딩했다는데 바이브코딩이 의외로 이런 거였네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 프롬프트",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 149,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 149",
+        "선점 후보 — 경쟁 문서 149건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 프롬프트 활용법, 클로드로 7시간 만에 데이터 지도 제작",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 프롬프트 이렇게 쓰니까 7시간 만에 지도가 나오더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "카르파시 AI 코딩",
+      "issue": "카르파시",
+      "topic": "카르파시",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 244,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 244",
+        "선점 후보 — 경쟁 문서 244건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "카르파시 AI 코딩 지침, 바이브 코딩과 어떻게 다를까",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "카르파시 AI 코딩이 7시간 만에 미국 지도 뽑는다는데 많이들 놓치는 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 11,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "수노 결제 국가",
+      "issue": "수노",
+      "topic": "수노",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 274,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 274",
+        "선점 후보 — 경쟁 문서 274건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "AI 음악 플랫폼 수노가 '인간 창작' 배지를 도입해 수익화 제한에 대응한다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "수노 결제 국가 설정과 프로 요금제 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "수노 결제 국가 잘못 잡으면 요금제가 이상하게 결제돼서 영수증 다시 봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "수노 요금제",
+          "searchVolume": 1710,
+          "frame": "generic"
+        },
+        {
+          "keyword": "수노 저작권",
+          "searchVolume": 710,
+          "frame": "generic"
+        },
+        {
+          "keyword": "수노 구독 취소",
+          "searchVolume": 650,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "수노 요금제",
+          "searchVolume": 1710,
+          "documentCount": 2895,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 저작권",
+          "searchVolume": 710,
+          "documentCount": 7542,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 구독 취소",
+          "searchVolume": 650,
+          "documentCount": 567,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 환불",
+          "searchVolume": 370,
+          "documentCount": 795,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 무료",
+          "searchVolume": 260,
+          "documentCount": 7205,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 가격",
+          "searchVolume": 230,
+          "documentCount": 3558,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 프로 가격",
+          "searchVolume": 50,
+          "documentCount": 665,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 결제 방법",
+          "searchVolume": 10,
+          "documentCount": 2486,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수노 상업적 이용",
+          "searchVolume": 10,
+          "documentCount": 3312,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 6,
+      "kinTop": [
+        {
+          "title": "수노 AI로 만든 음원, 어린이집 유치원 교육 활용 관련",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60205&docId=488888817&answerNo=3",
+          "views": 606,
+          "answers": 3
+        },
+        {
+          "title": "수노ai 로 노래를 만들어서 유튜브에 올리려합니다.",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10905&docId=492122237&answerNo=2",
+          "views": 537,
+          "answers": 2
+        },
+        {
+          "title": "수노가 작곡한 곡 발매",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=477081353&answerNo=2",
+          "views": 522,
+          "answers": 2
+        },
+        {
+          "title": "수노(Suno) 유료 구독으로 만든 노래의 소유권과 유튜브 사용 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10905&docId=494535842&answerNo=5",
+          "views": 271,
+          "answers": 5
+        },
+        {
+          "title": "AI 수노로 만든 음악을 음악플랫폼에 등록 할 수 있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=490869447&answerNo=3",
+          "views": 171,
+          "answers": 3
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-08T09:23:53.429Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "코오롱베니트 초봉",
       "issue": "코오롱베니트",
@@ -115,7 +1572,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "엑시드 혜린",
@@ -177,7 +1635,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메가존클라우드 머라키",
@@ -232,7 +1691,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "엑시드 하니 결혼",
@@ -312,7 +1772,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 인턴 전환율",
@@ -419,7 +1880,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 정년",
@@ -532,7 +1994,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱 베니트 근속기간",
@@ -598,7 +2061,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 대졸초임",
@@ -711,7 +2175,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 코드번호",
@@ -812,7 +2277,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 창립기념일",
@@ -925,7 +2391,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "엑시드 더 펜듈럼",
@@ -986,7 +2453,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 코딩테스트",
@@ -1076,7 +2544,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 단점",
@@ -1183,7 +2652,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메가존클라우드 초봉",
@@ -1296,7 +2766,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 전화번호",
@@ -1409,7 +2880,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "리벨서버 SKT",
@@ -1471,7 +2943,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱베니트 사업자번호",
@@ -1584,7 +3057,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "총수일가 미등기임원 30%",
@@ -1650,7 +3124,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "코오롱 베니트 근무지",
@@ -1716,7 +3191,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메가존클라우드 주식수",
@@ -1817,7 +3293,8 @@
       "monetize": null,
       "measuredAt": "2026-12-08T03:59:04.008Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "신의 구슬 최강록",
@@ -3632,98 +5109,67 @@
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "발언하는 이재명 대통령",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "이재명 대통령이 김민석·정청래와 심야 회동해 중재에 나섰다.",
-      "headlines": [
-        {
-          "title": "李대통령, 김민석·정청래와 6시간 심야 회동",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-07T17:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005774663?sid=100"
-        },
-        {
-          "title": "李 “실현되지 않은 성공 발굴해야”…연기금 벤처투자 확대 주문(종합...",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-08T02:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006421972?sid=100"
-        },
-        {
-          "title": "촉법소년 연령, '모든 범죄'에 1년 하향... 이 대통령 \"일단 시행\"",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-08T02:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002538728?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "법무부 촉법소년 13세",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "법무부가 촉법소년 연령을 14세에서 13세로 하향 추진한다.",
-      "headlines": [
-        {
-          "title": "법무부, 촉법소년 '13세' 미만으로 내린다…\"범죄 60% 이상 차지\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-08T02:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014369653?sid=102"
-        },
-        {
-          "title": "촉법소년 14세→13세로 하향... 법무부 “법 신속 개정”",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-08T01:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004014068?sid=100"
-        },
-        {
-          "title": "법무부 \"촉법소년 기준 연령 13세로 하향\"‥소년법 개정 추진",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-08T01:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001540659?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "법무부",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "선관위 특검 압수수색",
+      "issue": "조희대 탄핵안 발의",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "선관위 특검이 보안보고서 허위작성 정황으로 중앙선관위를 압수수색했다.",
+      "why": "여당이 9일 오전 조희대 대법원장 탄핵안을 6가지 사유로 발의한다",
       "headlines": [
         {
-          "title": "'전산 보안' 허위보고서 정황…특검, 중앙선관위 압수수색",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-08T02:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001981702?sid=100"
+          "title": "與, 9일 조희대 대법원장 탄핵안 발의…처리 방식은 당일 의총서 결정",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-08T06:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014370719?sid=100"
         },
         {
-          "title": "[속보] 선관위 특검, 중앙선관위 추가 압수수색…\"보안보고서 허위작성...",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-08T02:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001408872?sid=102"
+          "title": "민주 조희대 탄핵안 내일 발의",
+          "press": "weekly.khan.co.kr",
+          "publishedAt": "2026-12-08T06:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/033/0000053902?sid=100"
         },
         {
-          "title": "선관위 특검, 중앙선관위 압수수색…\"전산 보안 보고서 허위 작성\"",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-08T02:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004217987?sid=102"
+          "title": "與, 조희대 탄핵안 9일 오전 발의...10~12일 표결 전망",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-08T07:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005452394?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "조희대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "예탁원 해킹 주소",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "예탁원 증권대행 홈페이지 해킹으로 개인주주 주소 유출 정황이 나왔다",
+      "headlines": [
+        {
+          "title": "예탁원 증권대행 홈페이지 해킹…\"일부 개인주주 주소 유출 정황\"(종합...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-08T07:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014370943?sid=101"
+        },
+        {
+          "title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009333586?sid=101"
+        },
+        {
+          "title": "증권사 넘어 예탁원까지…해킹에 주주 주소 유출 정황",
+          "press": "sentv.co.kr",
+          "publishedAt": "2026-12-08T08:20:00.000Z",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612080250"
         }
       ],
       "concentrated": [],
@@ -3731,35 +5177,80 @@
       "rowCount": 0
     },
     {
-      "issue": "KDI AI 인프라",
+      "issue": "세무사 합격 취소",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "unknown",
+      "issueStatus": "dead",
       "isHot": true,
-      "why": "KDI가 AI 인프라 투자로 경기 확장되나 소비·20대 고용은 악화됐다고 평가했다.",
+      "why": "AI 부정행위로 세무사 수석 합격이 취소되고 5년 응시 제한됐다",
       "headlines": [
         {
-          "title": "KDI \"AI 인프라 투자로 경기 확장…소비 둔화에 20대 고용은 악화\"",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-08T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009332637?sid=101"
-        },
-        {
-          "title": "KDI \"AI 인프라 중심 경기 확장…소비 회복세는 약화\"",
+          "title": "AI 부정행위 세무사 수석 합격 취소…추가 합격자 없어(종합)",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-08T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016486285?sid=101"
+          "publishedAt": "2026-12-08T07:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016487270?sid=101"
         },
         {
-          "title": "KDI “소비 회복세 둔화되고 20대 고용 악화”",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-08T03:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001210159?sid=101"
+          "title": "AI 커닝으로 수석한 ‘세무냥이’, 세무사 합격 취소",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-08T07:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004014143?sid=101"
+        },
+        {
+          "title": "[속보] 국세청, '세무냥이' 세무사 합격 취소 결정",
+          "press": "mediatoday.co.kr",
+          "publishedAt": "2026-12-08T08:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/006/0000139175?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "KDI",
+          "keyword": "세무사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "세무사 합격취소 소송",
+          "reason": "불복·법적대응 가능성",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "강민호 골든포토상 수상",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "강민호가 2026 KBO 골든포토상을 두 번째로 수상했다",
+      "headlines": [
+        {
+          "title": "강민호, KBO 골든포토상 수상",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-08T08:13:00.000Z",
+          "link": "https://m.sports.naver.com/kbaseball/article/001/0016487330"
+        },
+        {
+          "title": "골든포토상 수상한 강민호",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-08T08:14:00.000Z",
+          "link": "https://m.sports.naver.com/kbaseball/article/003/0014370982"
+        },
+        {
+          "title": "강민호, 2026 골든포토상 수상",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-08T08:15:00.000Z",
+          "link": "https://m.sports.naver.com/kbaseball/article/421/0009333621"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "강민호",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3768,40 +5259,847 @@
       "rowCount": 0
     },
     {
-      "issue": "삼성 전병우 4년",
+      "issue": "이기혁",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "unknown",
+      "issueStatus": "rising",
       "isHot": true,
-      "why": "삼성이 내부 FA 전병우와 4년 최대 14억원에 재계약했다.",
+      "why": "군 면제 외친 이기혁이 금메달 두 달 만에 병역특례 서류를 제출했다",
       "headlines": [
         {
-          "title": "프로야구 삼성, FA 내야수 전병우와 4년 최대 총액 14억원 계약",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-08T01:46:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/001/0016485933"
+          "title": "[단독] '군 면제' 외친 이기혁, 병역특례 서류 제출",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-08T02:35:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000559408?sid=100"
         },
         {
-          "title": "프로야구 삼성 전병우, 4년 최대 14억원에 잔류",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-08T01:42:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/023/0004014074"
+          "title": "\"군대 안가요\" 웃던 이기혁…금메달 두달만 병역특례 서류 제출",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-08T05:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005452336?sid=102"
         },
         {
-          "title": "원태인 이어 전병우도 삼성 잔류…4년 최대 14억 원",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-08T02:21:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/056/0012308860"
+          "title": "“군대 안 간다” 외쳤던 이기혁, 오늘(8일) 다시 한번 술렁일 소식 전...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-08T04:46:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1181353"
         }
       ],
       "concentrated": [
         {
-          "keyword": "삼성",
+          "keyword": "이기혁 인스타",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 군대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 근황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "축구선수 이기혁",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 논란",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이기혁 선수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "이기혁 특례 승인",
+          "reason": "서류 심사 결과",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "이기혁 여론",
+          "reason": "논란 반응 추이",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "세종 중학교 흉기",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "세종 중학교 흉기살인 김건학이 구속적부심을 청구해 9일 심문한다",
+      "headlines": [
+        {
+          "title": "세종 중학교 흉기살인 김건학 \"범행 중 다쳤다\"…구속적부심 청구",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-08T08:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009333656?sid=102"
+        },
+        {
+          "title": "[속보] '세종 중학교 흉기살인' 김건학, 구속적부심 청구…9일 심문",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-08T07:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016487182?sid=102"
+        },
+        {
+          "title": "[속보] '세종 중학교 흉기난동' 김건학 \"스토킹 피해자 살해하려 했다\"...",
+          "press": "kado.net",
+          "publishedAt": "2026-12-08T09:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/654/0000215880?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "김준현 무대 갈증",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "김준현이 개콘 이후 무대 갈증에 뮤지컬 닥터 두리틀에 도전했다",
+      "headlines": [
+        {
+          "title": "'닥터 두리틀' 김준현 \"'개콘' 이후 무대 갈증 많아…뮤지컬 '맛' 깨달았...",
+          "press": "tvdaily.co.kr",
+          "publishedAt": "2026-12-08T06:52:00.000Z",
+          "link": "https://m.entertain.naver.com/article/440/0000055620"
+        },
+        {
+          "title": "'닥터 두리틀' 김준현 \"무대 갈증 있었다⋯첫 연습에 눈물 쏟기도\"",
+          "press": "joynews24.com",
+          "publishedAt": "2026-12-08T06:24:00.000Z",
+          "link": "http://www.joynews24.com/view/2035165"
+        },
+        {
+          "title": "'닥터 두리틀' 김준현 \"'개콘' 떠난 뒤 무대에 갈증 있었다\" [ST현장]",
+          "press": "stoo.com",
+          "publishedAt": "2026-12-08T07:04:00.000Z",
+          "link": "http://www.stoo.com/article.php?aid=110268565499"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "김준현",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "대미투자 76억달러 송금",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "정부가 대미투자 1호에 76억달러 추가 송금을 검토해 총 100억달러다",
+      "headlines": [
+        {
+          "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-08T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016487106?sid=101"
+        },
+        {
+          "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-08T07:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004014142?sid=101"
+        },
+        {
+          "title": "정부, 대미투자 1호에 76억 달러 추가 송금 검토…총 100억 달러 규모",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-08T07:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012309060?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한성숙 총리 국가통계위원회",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "한성숙 총리 주재 국가통계위가 물가지수에 마라탕·구독료를 반영한다",
+      "headlines": [
+        {
+          "title": "정부, 물가지수에 마라탕·구독료 넣는다…소비 변화 반영",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-08T07:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014370934?sid=101"
+        },
+        {
+          "title": "국가통계위원회 본회의 주재하는 한성숙 국무총리",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-08T06:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016486881?sid=100"
+        },
+        {
+          "title": "한성숙 총리, 국가통계위원회 본회의 모두발언",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-08T06:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009333394?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한성숙",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한성숙 총리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "인간 창작",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "유튜브가 100% AI 음악을 수익 배분에서 제외해 인간 창작자를 보호한다",
+      "headlines": [
+        {
+          "title": "\"이게 창작인가?\"…유튜브, AI 음악에 \"수익 창출 불가\" 선언",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-06T05:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001981403?sid=103"
+        },
+        {
+          "title": "유튜브, ‘100% AI 음악’ 구독 수익 배분서 제외…인간 창작자 보호",
+          "press": "kyeonggi.com",
+          "publishedAt": "2026-12-06T07:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/666/0000135333?sid=101"
+        },
+        {
+          "title": "\"이게 창작이냐\" 1위 휩쓴 AI 음악…\"돈 안주겠다\" 유튜브 파격 선언[IT썰...",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-06T00:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005451237?sid=105"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [
+        {
+          "keyword": "인간 창작 배지",
+          "reason": "플랫폼별 대응책",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "수노",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "AI 음악 플랫폼 수노가 '인간 창작' 배지를 도입해 수익화 제한에 대응한다",
+      "headlines": [
+        {
+          "title": "AI 음악 플랫폼 수노…'인간 창작' 배지로 차별화",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-08T02:14:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721349"
+        },
+        {
+          "title": "수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-08T08:04:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218227"
+        },
+        {
+          "title": "\"이게 창작이냐\" 1위 휩쓴 AI 음악…\"돈 안주겠다\" 유튜브 파격 선언[IT썰...",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-06T00:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005451237?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "수노 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 저작권",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 사용법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 작곡 잘하는법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 리믹스 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 버전 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수노 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "수노 배지 신청",
+          "reason": "인증 받는 절차",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "수노 수익 가능",
+          "reason": "제한 후 수익 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "AI 음악 플랫폼",
+          "reason": "대체 서비스 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "수노 저작권",
+          "reason": "배지와 권리 관계",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "캘리포니아",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "캘리포니아가 새해부터 AI 상담원 대신 인간 상담원 연결을 의무화한다",
+      "headlines": [
+        {
+          "title": "제주도 면적 태운 美캘리포니아 방화범에 '사실상 종신형'",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-08T07:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009333507?sid=104"
+        },
+        {
+          "title": "미국 캘리포니아, 새해부터 인간 상담원 연결 의무화",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-06T04:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001540279?sid=104"
+        },
+        {
+          "title": "\"AI 상담원 답답했죠?\"…美캘리포니아, 인간 상담원 연결 의무화",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-06T01:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016482501?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "캘리포니아 시간",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 홍수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 지진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미국 캘리포니아",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 호텔",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 지도",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "캘리포니아 대학교",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "자기진화 AI",
+          "reason": "개발 중단 쟁점",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "이노션",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "이노션이 AI 검색 최적화(GEO) 전담 조직을 신설하고 영업익이 36.6% 늘었다",
+      "headlines": [
+        {
+          "title": "이노션, AI 검색 최적화 조직 신설…매출에 본격 반영",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016485488?sid=101"
+        },
+        {
+          "title": "이노션, GEO 전담 조직 신설해 사업 확대",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-08T05:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005615939?sid=101"
+        },
+        {
+          "title": "이노션, '생성형 AI 검색 최적화' 전담 조직 신설…사업 본격 확대",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-08T07:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005363360?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이노션 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "현대 이노션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 배당",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 광고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 배당금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이노션 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "이노션 3분기 실적",
+          "reason": "실적 구체 수치",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "메타",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "메타가 데이터센터 비밀계약 관행을 폐지하고 건립 투명성을 높인다",
+      "headlines": [
+        {
+          "title": "[단독] 메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지 공개...",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-08T06:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005363295?sid=105"
+        },
+        {
+          "title": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-08T05:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014370226?sid=104"
+        },
+        {
+          "title": "[단독] G마켓, 메타와도 손잡는다… ‘뮤즈’ 국내 파트너 참여 추진",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-08T05:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005774901?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "메타 ai 글라스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 AI",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 뮤즈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 인스타",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 안경",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 글래스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "메타 AI 광고",
+          "reason": "뮤즈 AI 광고 확산",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "네이버",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "네이버 노조가 계열사 통합교섭 기각에 불복해 중노위 재심을 청구했다",
+      "headlines": [
+        {
+          "title": "[단독] 번역 협력망 뚫렸나…'외모지상주의' 유출자 쫓는 네이버웹툰",
+          "press": "sisajournal.com",
+          "publishedAt": "2026-12-08T08:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/586/0000143889?sid=102"
+        },
+        {
+          "title": "하이닉스보다 여기가 더 좋다고?…'꿈의 직장' 1위 뒤집혔다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-08T01:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005363218?sid=105"
+        },
+        {
+          "title": "네이버 노조, 계열사 통합교섭 요구…중앙노동위원회 재심 청구",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-07T05:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005852973?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "네이버 시계",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 길찾기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 맞춤법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 예약 확인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 사전",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 환율",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "네이버 파업",
+          "reason": "교섭 불발 시 쟁의",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "네이버 노조 쟁점",
+          "reason": "교섭 요구 내용",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "카르파시",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "카르파시가 '클로드'로 7시간 만에 미국 데이터 지도를 제작했다",
+      "headlines": [
+        {
+          "title": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-08T06:02:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218222"
+        },
+        {
+          "title": "[AI 브리핑] 구글 'AI 에이전트 전면화'…카르파시는 앤스로픽行",
+          "press": "ajunews.com",
+          "publishedAt": "2026-05-20T05:34:00.000Z",
+          "link": "https://www.ajunews.com/view/20260520143128745"
+        },
+        {
+          "title": "카르파시, 유튜브 추천에 질려 AI로 대안 개발…\"2시간 만에 완성\"",
+          "press": "aitimes.com",
+          "publishedAt": "2026-11-03T08:54:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=216956"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "카르파시 스킬",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "카르파시 카레",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "안드레 카르파시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "안드레이 카르파시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "토마토와 카르파시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "카르파시 이직",
+          "reason": "앤스로픽 합류 화제",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "카르파시 코딩 지침",
+          "reason": "지침 내용 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "카르파시 스킬",
+          "reason": "활용 노하우",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오퍼스 5.5",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "오퍼스 5.5가 기업 업무 지시의 42.8%를 임의 변경해 타사 평균 7배였다",
+      "headlines": [
+        {
+          "title": "오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-08T05:32:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218217"
+        },
+        {
+          "title": "“덜 똑똑해도 빠르게 여러 번”…AWS AI모델 ‘에르고’ 허깅페이스 1위",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-03T18:43:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006419982?sid=105"
+        },
+        {
+          "title": "[AWS 리인벤트 2026] 에르고, 월 로제 무너트리다",
+          "press": "econovill.com",
+          "publishedAt": "2026-12-03T18:50:00.000Z",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=759563"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 오퍼스 5.5",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오퍼스 5.5 쓰는법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오퍼스 5.5 구독비용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오퍼스 5.5 성능비교",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오퍼스5.5 중간 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오퍼스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오퍼스 5.5 단점",
+          "reason": "약점 집중 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -3831,379 +6129,10 @@
           "link": "https://n.news.naver.com/mnews/article/014/0005615900?sid=101"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "총수일가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "트럼프 셧다운 미군",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "트럼프가 셧다운 강행 시 한국·일본 등 해외 미군을 이동시키겠다고 압박했다.",
-      "headlines": [
-        {
-          "title": "美 셧다운 우려 고조…트럼프 \"아시아 등 미군 이동할수도\"(종합)",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-07T23:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014369124?sid=104"
-        },
-        {
-          "title": "트럼프 \"셧다운시 해외 주둔 미군 철수\"…민주당 압박",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2026-12-07T22:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000655911?sid=104"
-        },
-        {
-          "title": "트럼프 \"셧다운 땐 아시아·유럽 미군 이동\"…예산 협상 압박",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-07T22:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005363108?sid=104"
-        }
-      ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "정가네 박해준",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "박해준이 '정가네'가 맞는 옷이라며 폭싹 관식 역을 언급했다.",
-      "headlines": [
-        {
-          "title": "'정가네' 박해준 \"'폭싹' 양관식, 나랑 맞지 않는 옷이었다\" [N현장]",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-08T02:51:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009332597"
-        },
-        {
-          "title": "[포토] 류승룡-박해준, '정가네' 형제",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-08T02:38:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003545797"
-        },
-        {
-          "title": "박해준 \"'폭싹' 관식은 내 몸에 맞지 않는 옷, '정가네'가 진짜\"",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-08T03:05:00.000Z",
-          "link": "https://m.entertain.naver.com/article/437/0000524477"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "정가네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "ELS 손실 설명",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "내년부터 ELS 판매 시 수익보다 손실 위험을 먼저 설명하도록 바뀐다.",
-      "headlines": [
-        {
-          "title": "내년부터 ELS 팔 때 손실 먼저 설명…위험 커지면 즉시 통지",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-08T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005452225?sid=101"
-        },
-        {
-          "title": "\"ELS 팔 때 손실부터 설명\"…내년 1분기 시행",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-08T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001275402?sid=101"
-        },
-        {
-          "title": "ELS 손실, 설명서 맨 앞에…투자상품 판매 관행 바뀐다",
-          "press": "joseilbo.com",
-          "publishedAt": "2026-12-08T03:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/123/0002395682?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 급락 출발",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "미국 AI주 급락 영향에 코스피가 하락 출발했다.",
-      "headlines": [
-        {
-          "title": "코스피, 美 AI주 급락 영향에 하락 출발…삼전닉스 1%대 약세(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-08T00:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016485563?sid=101"
-        },
-        {
-          "title": "코스피, 미 AI주 급락 영향에 하락 출발…삼전닉스 1%대 약세",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-08T00:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001408845?sid=101"
-        },
-        {
-          "title": "코스피, 2%대 급락 출발 후 낙폭 축소…5200선 회복",
-          "press": "etoday.co.kr",
-          "publishedAt": "2026-12-08T00:24:00.000Z",
-          "link": "https://www.etoday.co.kr/news/view/2658067"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "Ai2",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "Ai2가 학습 과정까지 개방한 오픈소스 AI 모델·연구도구 4종을 공개했다.",
-      "headlines": [
-        {
-          "title": "Ai2, 오픈소스 AI 모델·연구 도구 4종 공개...학습 과정까지 개방",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-08T03:10:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218158"
-        },
-        {
-          "title": "Ai2 study finds scientists want checks on AI research agents",
-          "press": "econotimes.com",
-          "publishedAt": "2026-11-25T20:42:00.000Z",
-          "link": "https://econotimes.com/Ai2-study-finds-scientists-want-checks-on-AI-research-agents-1780651"
-        },
-        {
-          "title": "AI 전문모델 하나로..학습부터 '병합 궁합' 맞춘다",
-          "press": "4th.kr",
-          "publishedAt": "2026-12-07T01:04:00.000Z",
-          "link": "http://www.4th.kr/news/articleView.html?idxno=2123571"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "AI2 국가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai2 셋탑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "Ai2 스피커",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai2 폴드8케이스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "Ai2 다운로드",
-          "reason": "공개 뒤 사용법 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "Ai2 라이선스",
-          "reason": "개방 조건 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "Ai2 올모",
-          "reason": "대표 모델 탐색",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "구글이 제미나이 코딩 모델 API 가격을 2배 인상했다.",
-      "headlines": [
-        {
-          "title": "中에 넘어 갔다간 '대형사고'…美, 30년 만에 전쟁 돌입",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-07T08:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005362928?sid=105"
-        },
-        {
-          "title": "\"앤트로픽·구글도 중단\" 美안보국 'AI 암호 연구' 제동…中 웃고 있다?",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-07T20:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005451985?sid=105"
-        },
-        {
-          "title": "구글, 제미나이 코딩 모델 API 가격 2배 인상…개발자 비용 부담 가중",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-08T02:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002448673?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 환불 신청",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "제미나이 코딩",
-          "reason": "모델 성능 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "스파크랩",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "스파크랩이 AI 네이티브 창업 프로그램 '스파크클로' 2기를 모집한다.",
-      "headlines": [
-        {
-          "title": "스파크랩, AI 창업 프로그램 '스파크클로' 2기 모집",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-08T00:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005853292?sid=101"
-        },
-        {
-          "title": "스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집",
-          "press": "datanet.co.kr",
-          "publishedAt": "2026-12-08T00:30:00.000Z",
-          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300986"
-        },
-        {
-          "title": "스파크랩, 개발자 없는 창업가도 AI와 팀을 이룬다…‘스파크클로’ 2기...",
-          "press": "venturesquare.net",
-          "publishedAt": "2026-12-08T00:49:00.000Z",
-          "link": "https://www.venturesquare.net/1135011/"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "스파크랩 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 평균 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 비용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 투자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 김유진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 홍성진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "스파크랩 데모데이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "스파크랩 투자",
-          "reason": "지원 혜택 탐색",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "리벨서버",
@@ -4249,101 +6178,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "SKT",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "SKT가 토큰 비용을 줄이려 국산 NPU 리벨서버 40대를 도입했다.",
-      "headlines": [
-        {
-          "title": "SKT, 국산 NPU 탑재한 AI 추론 ‘리벨서버’ 도입",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-08T01:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001275392?sid=101"
-        },
-        {
-          "title": "SKT, 국산 NPU 리벨서버 40대 도입…풀스택 소버린 AI 강화",
-          "press": "etoday.co.kr",
-          "publishedAt": "2026-12-08T00:04:00.000Z",
-          "link": "https://www.etoday.co.kr/news/view/2658030"
-        },
-        {
-          "title": "SKT, 국산 NPU로 토큰 비용 줄인다",
-          "press": "ebn.co.kr",
-          "publishedAt": "2026-12-08T00:52:00.000Z",
-          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734157"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "skt 고객센터",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 대리점",
-          "searchVolume": 16370,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 요금제",
-          "searchVolume": 24310,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 인터넷",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 로밍",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 로밍 하는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "skt 요금제 추천",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "SKT AI전략",
-          "reason": "도입 뒤 방향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "SKT 데이터센터",
-          "reason": "적용 인프라 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "토큰 비용",
-          "reason": "절감 효과 탐색",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "엑시드",
@@ -4437,7 +6273,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "코오롱베니트",
@@ -4517,7 +6354,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "메가존클라우드",
@@ -4588,16 +6426,9 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [
-        {
-          "keyword": "AI 에이전트",
-          "reason": "도입 흐름 탐색",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "신의 구슬",
