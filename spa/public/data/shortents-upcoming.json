@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T23:47:18.729Z",
+ "builtAt": "2026-12-08T23:57:21.392Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "삼성전자 모덱서스 인수",
@@ -17,30 +17,30 @@
     "nate",
     "daum"
    ],
-   "articles90": 92,
-   "recent20": 44,
-   "press": 85,
-   "firstArticleAt": "2026-12-08T23:09:00.000Z",
+   "articles90": 98,
+   "recent20": 34,
+   "press": 87,
+   "firstArticleAt": "2026-12-08T23:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성, 美 냉각 업체 '모덱서스' 19조에 품었다…역대 최대 M&A",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559718?sid=101"
+     "title": "삼성, 美 데이터센터 냉각업체 19조에 인수…인수설 전 주가의 2.5배",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-08T23:56:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230975"
     },
     {
-     "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수…역대 최대...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-08T23:46:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569804"
+     "title": "삼성전자, 美 모덱서스 19조에 인수…AI 냉각시장서 '북미·유럽' 양 날...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-08T23:56:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906013"
     },
     {
-     "title": "삼성전자, 美 AIDC 냉각기업 모덱서스 19조원에 인수",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-08T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448784?sid=105"
+     "title": "삼성전자, 美 AI데이터센터 냉각사업 선두주자 '모덱서스' 19조원에 품는...",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-08T23:56:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91097"
     }
    ]
   },
@@ -49,30 +49,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 7,
-   "press": 33,
+   "articles90": 36,
+   "recent20": 5,
+   "press": 35,
    "firstArticleAt": "2026-12-08T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "3분기 GDP 성장률 상향…가계는 뒷걸음",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-08T23:54:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297016"
+    },
+    {
+     "title": "3분기 명목GDP 29.7% 껑충…47년만 최고",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-08T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063534?sid=101"
+    },
+    {
      "title": "3분기 명목 GDP 29.7%↑…‘반도체 호황’ 47년 만에 최대",
      "press": "ddaily.co.kr",
      "publishedAt": "2026-12-08T23:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/138/0002251403?sid=101"
-    },
-    {
-     "title": "3분기 성장률 1.1%로 상향…명목GDP 29.7%↑'47년 만에 최대'",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-08T23:42:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102868"
-    },
-    {
-     "title": "3Q 명목 GDP 29.7%↑…47년 만에 최고",
-     "press": "kfenews.co.kr",
-     "publishedAt": "2026-12-08T23:38:00.000Z",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669664"
     }
    ]
   },
@@ -81,30 +81,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
+   "articles90": 37,
    "recent20": 5,
    "press": 29,
-   "firstArticleAt": "2026-12-08T22:19:00.000Z",
+   "firstArticleAt": "2026-12-08T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시 3거래일 만에 반등…MS 3.99%↑·엔비디아 0.72%↓",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-08T23:44:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1796773271694923276"
+     "title": "[마켓무버]뉴욕증시, FOMC 앞두고 일제히 상승…사이버보안·소프트웨어...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422495?sid=101"
     },
     {
-     "title": "[굿모닝 마켓] 뉴욕증시 3거래일 만에 반등…기술주 저가 매력 부각",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-08T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548350?sid=101"
+     "title": "뉴욕증시, 3거래일 만에 반등…보안·기술주 강세에 나스닥 0.84%↑",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-08T23:54:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612090016"
     },
     {
-     "title": "[해외시황] 뉴욕증시, 소프트웨어·사이버 보안株 저가 매수세에 '반등...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-08T23:36:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758343"
+     "title": "소프트웨어 강세에 사흘 만에 반등한 뉴욕증시…나스닥 0.84% 상승 마감",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T23:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776470"
     }
    ]
   },
@@ -113,13 +113,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-08T22:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 셧다운 임시예산안…민주당도 지지, 상원 변수는?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-08T23:48:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297009"
+    },
     {
      "title": "美하원, 셧다운 방지용 임시예산안 마련…“내년 3월까지 연장”",
      "press": "koreatimes.com",
@@ -131,12 +137,6 @@
      "press": "fntoday.co.kr",
      "publishedAt": "2026-12-08T23:12:00.000Z",
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404887"
-    },
-    {
-     "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-08T23:10:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092871"
     }
    ]
   },
@@ -145,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-08T22:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 학력부터 육아휴직까지…검증할수록 늘어나는 의혹",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-08T23:54:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102870"
+    },
     {
      "title": "한준호, 행안부 장관 청문회 D-1...의혹과 해명은? [뉴스UP]",
      "press": "ytn.co.kr",
@@ -163,12 +169,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-08T23:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005452644?sid=100"
-    },
-    {
-     "title": "한준호 '육아휴직 중 유학' 사과…\"급여 반납 등 신속 조치\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934402?sid=102"
     }
    ]
   },
@@ -207,7 +207,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1619,
+  "flagged": 1618,
   "matched": 846,
   "avgLeadMin": 583,
   "recent": [
