@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T19:45:55.751Z",
+ "builtAt": "2026-12-08T19:55:59.065Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "미국 이란 경제 제재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T18:23:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,41 +43,73 @@
    ]
   },
   {
-   "keyword": "촉법소년 연령 하향 추진",
+   "keyword": "촉법소년 연령 13세 하향",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 6,
    "recent20": 2,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-08T18:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "촉법소년 기준 연령 14세→13세로 낮춘다",
+     "title": "촉법소년 기준 獨-日 14세, 英-호주는 10세",
      "press": "donga.com",
-     "publishedAt": "2026-12-08T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768387?sid=102"
+     "publishedAt": "2026-12-08T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768393?sid=102"
+    },
+    {
+     "title": "2017년 ‘부산 여중생 집단폭행’ 계기로 촉법연령 하향 논의",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768392?sid=102"
     },
     {
      "title": "범행 촉법소년 절반이 13세… 법 개정땐 형사처벌 대상된다",
      "press": "donga.com",
      "publishedAt": "2026-12-08T19:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003768391?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-08T19:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쏟아지는 한준호 의혹에 與서도 “심각한 수준”… 사퇴 요구는 머뭇",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768400?sid=100"
     },
     {
-     "title": "\"난 촉법, 감옥 안 가\" 공분 산 조롱...촉법 14세→13세 하향",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-08T18:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452584?sid=102"
+     "title": "한준호, ‘李대통령 시계’ 차고 청문회 준비",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768390?sid=100"
+    },
+    {
+     "title": "편입이 문제가 아닌데… 한준호 '학벌사회 탓'에 \"민심 악화에 기름\" 당...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T19:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970278?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1647,
+  "flagged": 1648,
   "matched": 876,
   "avgLeadMin": 590,
   "recent": [
