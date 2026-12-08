@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T00:10:13.150Z",
+ "builtAt": "2026-12-08T00:20:16.684Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "10월 경상수지 흑자",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 57,
-   "recent20": 8,
-   "press": 51,
-   "firstArticleAt": "2026-12-07T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-08T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615727?sid=101"
-    },
-    {
-     "title": "10월 경상흑자 503억 6천만 달러‥월간 역대 2위",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540632?sid=101"
-    },
-    {
-     "title": "10월 경상수지 흑자 503억6000만달러…역대 2위 또 경신",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-08T00:00:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261208500026"
-    }
-   ]
-  },
   {
    "keyword": "LG엔솔 사이버 공격",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 22,
-   "press": 49,
-   "firstArticleAt": "2026-12-07T22:49:00.000Z",
+   "articles90": 63,
+   "recent20": 21,
+   "press": 57,
+   "firstArticleAt": "2026-12-07T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG엔솔 공장 15곳 중 13곳 생산 재개…해킹 공격 이틀 만",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970075?sid=101"
+     "title": "[오늘의 사설] \"LG엔솔 글로벌 생산중단...'사이버 안보' 새로 짜야\"",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-08T00:18:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97753"
     },
     {
-     "title": "LG엔솔, 생산시설 13곳 가동 재개…이르면 9일 전체 정상화",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-08T00:08:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156132"
+     "title": "LG엔솔 \"글로벌 생산시설 15곳 가운데 13곳 생산 재개\"",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-08T00:16:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197735"
     },
     {
-     "title": "LG엔솔, 사이버공격에 생산 차질…\"최악의 경우에도 4분기 흑자\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-08T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005615732?sid=101"
+     "title": "LG엔솔, 멈췄던 공장 재가동…이르면 9일 전면 정상화",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363163?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "10월 경상수지 흑자",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 60,
+   "recent20": 5,
+   "press": 54,
+   "firstArticleAt": "2026-12-07T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10월 경상수지 503억6000만 달러…9월 이어 '역대 2위'",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-08T00:18:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173719"
+    },
+    {
+     "title": "역대급 경상흑자에도 외국인은 ‘셀 코리아’…서학개미도 대폭 증가",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-08T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889878?sid=101"
+    },
+    {
+     "title": "10월 경상수지 503억 달러 흑자 … 역대 두 번째 규모",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T00:10:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850039.html"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 8,
-   "press": 30,
-   "firstArticleAt": "2026-12-07T22:43:00.000Z",
+   "articles90": 28,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-07T22:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1조달러 빅딜 끝내 무산…테슬라·스페이스X, 가치평가 이견",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-08T00:15:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091007"
+    },
     {
      "title": "머스크의 3조달러 제국 구상 좌초…테슬라·스페이스X 합병 무산",
      "press": "newsquest.co.kr",
@@ -97,12 +103,6 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-08T00:06:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=2026120808390992669a1f309431_1"
-    },
-    {
-     "title": "[월드앤이슈] 美 셧다운 시한 임박…테슬라·스페이스X 합병 결렬",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934054?sid=104"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
+   "articles90": 22,
    "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-07T22:42:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-07T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국제유가 3거래일 연속 하락…중동 유조선 피격에도 공급 과잉 전망",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-08T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395663?sid=101"
+    },
     {
      "title": "중동 수출 증가 따른 공급 과잉 전망에 유가 하락",
      "press": "e-platform.net",
@@ -129,12 +135,38 @@
      "press": "hansbiz.co.kr",
      "publishedAt": "2026-12-07T23:52:00.000Z",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891469"
+    }
+   ]
+  },
+  {
+   "keyword": "파르나스호텔 고객정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-07T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파르나스호텔, 두 달 만에 또 개인정보 유출 … 식음 예약 시스템 해킹",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T00:16:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850043.html"
     },
     {
-     "title": "미국 예산안 협상에 국제유가 출렁…대한항공·제주항공 수혜 기대 커지...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-07T23:48:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511933"
+     "title": "파르나스호텔, 고객 정보 유출 정황…비인가 접근 경로 차단",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163691?sid=101"
+    },
+    {
+     "title": "파르나스호텔, 두 달여 만에 또 해킹…보안 점검에도 고객 개인정보 유...",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-08T00:10:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326677"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-07T22:42:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -169,206 +201,13 @@
      "link": "https://m.sports.naver.com/general/article/382/0001308977"
     }
    ]
-  },
-  {
-   "keyword": "파르나스호텔 고객정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-07T23:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파르나스호텔앤리조트 고객 개인정보 유출…이름·연락처·예약정보 포...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-07T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421803?sid=101"
-    },
-    {
-     "title": "'강남 호텔' 예약 정보까지 털렸다...파르나스호텔 해킹 피해",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-07T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275364?sid=102"
-    },
-    {
-     "title": "파르나스호텔앤리조트, 해킹으로 예약정보 등 고객 개인정보 유출",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-07T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005774695?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신의 구슬' 액션 사극 스케일 넓혔다",
-     "press": "nc.press",
-     "publishedAt": "2026-12-07T23:56:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632860"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 관음보주 호송 사투",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T23:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296207"
-    },
-    {
-     "title": "신의구슬, 영화급 전투",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-07T23:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612080085"
-    }
-   ]
-  },
-  {
-   "keyword": "故이호재, 배우로서 마지막까지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'63년 연기 인생' 故 이호재, 오늘(8일) 발인…마지막 무대는 별세 하루...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-08T00:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411018"
-    },
-    {
-     "title": "故이호재, 마지막까지 배우였다…63년 연기 인생 마침표",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-07T23:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330493"
-    },
-    {
-     "title": "故 이호재, 오늘(8일) 발인…마지막까지 무대 오른 '거목'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-07T23:34:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110259547723"
-    }
-   ]
-  },
-  {
-   "keyword": "이혜영, 이상민에 미안해",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이헤영, 전남편 이상민에 \"미안해\" 한마디",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T23:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296218"
-    },
-    {
-     "title": "“이혼 후 빚더미” 고백하더니…이혜영, 이상민에 눈물의 편지 “미안...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-07T23:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286171"
-    },
-    {
-     "title": "이혜영, 전남편 이상민에 “미안해 한마디면 친구 될 수 있어” 눈물",
-     "press": "segye.com",
-     "publishedAt": "2026-12-07T22:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004181345"
-    }
-   ]
-  },
-  {
-   "keyword": "10억",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T23:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배터리도 연료탱크도 없는데 10억원…배트맨 타던 오토바이의 가치",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-08T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853264?sid=104"
-    },
-    {
-     "title": "JYP 대표 프로듀서 박진영, 취약계층 환아 위해 10억 기부",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-07T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408829?sid=103"
-    },
-    {
-     "title": "LS일렉트릭-LS머트리얼즈 '10억불 수출탑' 수상...美 AIDC용 UC 출하 본격...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-07T23:08:00.000Z",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400238"
-    }
-   ]
-  },
-  {
-   "keyword": "계약결혼",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-07T23:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘계약결혼’ 국화, 32기 영수와 ‘현커’ 불발 “성향·가치관 차이”...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-07T23:42:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796686805532217006"
-    },
-    {
-     "title": "'계약결혼' 정현-민현, 연장 서명할까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-07T23:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296181"
-    },
-    {
-     "title": "‘계약결혼’ 국화, ‘몰카 논란’ 32기 영수와 관계 정리…“성향·가...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-07T23:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003545735"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1858,
-  "matched": 972,
-  "avgLeadMin": 649,
+  "flagged": 1851,
+  "matched": 966,
+  "avgLeadMin": 635,
   "recent": [
    {
     "keyword": "김도영, 일구대상 수상!",
