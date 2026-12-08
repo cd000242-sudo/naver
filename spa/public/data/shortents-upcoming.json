@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T01:20:39.602Z",
+ "builtAt": "2026-12-08T01:30:42.663Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "대전 강도살인 신상공개",
+   "keyword": "지성오 신상공개",
    "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 75,
-   "recent20": 6,
-   "press": 64,
-   "firstArticleAt": "2026-12-08T00:00:00.000Z",
+   "articles90": 78,
+   "recent20": 4,
+   "press": 65,
+   "firstArticleAt": "2026-12-08T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대전 주택가 강도살해범 신상공개…32살 지성오",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-08T01:28:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107023"
+    },
+    {
+     "title": "대전 도심 강도살해 피의자 32세 지성오",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-12-08T01:22:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818137"
+    },
     {
      "title": "'대전 강도살인' 피의자 신상 공개…32살 지성오",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T01:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001408855?sid=102"
-    },
-    {
-     "title": "[자막뉴스] 대전 도심 강도살인 피의자 신상공개…32살 지성오",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408854?sid=102"
-    },
-    {
-     "title": "대전서 여성 강도살인 피의자 신상 공개…32살 지성오",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-08T01:10:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123334"
     }
    ]
   },
@@ -48,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 12,
-   "press": 57,
+   "articles90": 65,
+   "recent20": 11,
+   "press": 63,
    "firstArticleAt": "2026-12-08T00:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 美 반도체주 급락 여파에 약세…5200선 공방",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732752"
+     "title": "삼성전자·SK하이닉스 동반 약세… 코스피 5150선 후퇴",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-08T01:30:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74110"
     },
     {
-     "title": "코스피, 미국 AI주 급락 여파에 하락…삼성전자·SK하이닉스 약세",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-08T01:17:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091062"
+     "title": "코스피, 외국인 매도에 0.56%↓…5190선 약세",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-08T01:28:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317171"
     },
     {
-     "title": "AI 불안·메모리 고점론…코스피 반등 시도 꺾였다",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-08T01:14:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200721"
+     "title": "미 반도체주 약세에 하락 출발 코스피, 5100선에서 약보합세",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004217918?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "두 번째 시그널",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 39,
+   "recent20": 7,
+   "press": 31,
+   "firstArticleAt": "2026-12-08T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016485859?sid=103"
+    },
+    {
+     "title": "10년 만에 돌아온 '시그널'…조진웅 향한 여론은 여전히 싸늘",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T01:26:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003010"
+    },
+    {
+     "title": "\"몰입 안 되네\"…10년 기다린 '두번째 시그널', 조진웅 여파 컸나→4.8% ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-08T01:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411030"
     }
    ]
   },
@@ -80,30 +111,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 28,
+   "articles90": 33,
+   "recent20": 5,
+   "press": 30,
    "firstArticleAt": "2026-12-08T00:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'흑백요리사 3', 1월 5일 공개…\"이연복→윤남노·이원일\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-08T01:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133064"
+     "title": "'흑백요리사3' 공개일 확정...출연 식당 라인업 보니",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T01:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775372"
     },
     {
-     "title": "[공식] '와인 바꿔치기 논란' 안성재 품는다..'흑백요리사3' 내년 1월 공...",
+     "title": "‘흑백요리사3’, ‘요리하는 돌아이’ 윤남노 다시 보나…이연복 ‘목...",
      "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T01:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650746"
+     "publishedAt": "2026-12-08T01:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005650752"
     },
     {
-     "title": "'흑백요리사3', 출연진·식당 라인업 공개",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-08T01:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296275"
+     "title": "이번엔 식당 간판 내걸었다..'흑백요리사3' 1월 5일 공개",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-08T01:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004473322"
+    }
+   ]
+  },
+  {
+   "keyword": "기후변화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 28,
+   "recent20": 7,
+   "press": 27,
+   "firstArticleAt": "2026-12-08T00:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼양사, CDP 기후변화 평가 3년 연속 최고 등급…ESG 경영 성과",
+     "press": "dailysmart.co.kr",
+     "publishedAt": "2026-12-08T01:28:00.000Z",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133776"
+    },
+    {
+     "title": "삼성화재, 기후변화에 달라지는 보험 위험관리…대재해 보장부터 탄소배...",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-08T01:26:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141717"
+    },
+    {
+     "title": "현대위아, CDP 기후변화 대응 평가 3년 연속 최고 등급...\"탄소 감축 성...",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-08T01:24:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=288887"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 정점식 원내대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-08T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"거짓말로 창조한 리플리 세계 붕괴\"…정점식, 한준호 '의원직 사퇴'까...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003163764?sid=100"
+    },
+    {
+     "title": "정점식, “조희대 탄핵은 엉터리...대국민 보고서 제작 추진할 것”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-08T01:16:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1143192"
+    },
+    {
+     "title": "정점식 “한준호, 조작-날조로 유권자 속여…의원직도 사퇴하라”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768137?sid=100"
     }
    ]
   },
@@ -112,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 12,
    "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-12-07T23:51:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-08T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-07T23:56:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,17 +267,55 @@
    ]
   },
   {
+   "keyword": "나는 solo",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T00:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "34기 영철, 영자·옥순 사이 갈등…\"배우자 매력 vs 본능적 끌림\"(나는 ...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-08T01:24:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436449"
+    },
+    {
+     "title": "'나는 SOLO' 34기 영철, 영자냐 옥순이냐 \"갑자기 우심실이 생긴 느낌\"",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-08T01:06:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569522603441"
+    },
+    {
+     "title": "'나는 SOLO' 34기 영자 \"이 남자, 왜 이렇게 나를 괴롭게 하지\"",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-08T00:52:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065571589695583"
+    }
+   ]
+  },
+  {
    "keyword": "출근하는 조희대 대법원장",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 17,
+   "recent20": 4,
    "press": 6,
    "firstArticleAt": "2026-12-08T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "차량에서 내리는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332252?sid=102"
+    },
     {
      "title": "출근하는 조희대 대법원장",
      "press": "news1.kr",
@@ -193,21 +326,15 @@
      "title": "조희대 대법원장 출근길",
      "press": "news1.kr",
      "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332248?sid=102"
-    },
-    {
-     "title": "청사 향하는 조희대 대법원장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332246?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009332244?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1850,
-  "matched": 964,
+  "flagged": 1847,
+  "matched": 961,
   "avgLeadMin": 613,
   "recent": [
    {
