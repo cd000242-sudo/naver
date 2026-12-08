@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T17:15:06.139Z",
+ "builtAt": "2026-12-08T17:25:09.602Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "위성락 방미 안보 협의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T15:48:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T15:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +39,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-08T16:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016487688?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "유엔 특별보고관 탄핵 우려",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T15:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법 독립 위협… 깊은 우려\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-08T16:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455846"
-    },
-    {
-     "title": "민주당, 조희대 대법원장 탄핵안 처리 앞두고… UN 특별보고관 “깊은 ...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-08T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524611?sid=100"
-    },
-    {
-     "title": "與, 6가지 탄핵 사유 공개… 유엔 특별보고관 “사법부 독립 위협”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-08T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014259?sid=100"
     }
    ]
   }
