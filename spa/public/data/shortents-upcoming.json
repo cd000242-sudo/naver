@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T20:56:19.186Z",
+ "builtAt": "2026-12-08T21:06:22.926Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 11,
    "recent20": 3,
-   "press": 8,
+   "press": 11,
    "firstArticleAt": "2026-12-08T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"앨리스 황 외 메가스피드 임원진 다수, 중국 정보기관 접촉\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444073?sid=104"
+     "title": "\"젠슨 황 불륜 상대 앨리스 황의 남편도 중국 정보원\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218280?sid=104"
     },
     {
-     "title": "“앨리스 황 외 메가스피드 전·현직 임원도 中 정보기관 접촉”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571156?sid=104"
+     "title": "\"앨리스 황 외 메가스피드 임원진들도 中정보기관 접촉\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934378?sid=104"
     },
     {
-     "title": "\"메가스피드 전·현직 임원 다수 中정보기관 접촉\"…엔비디아 스캔들 확...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-08T20:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853732?sid=104"
+     "title": "앨리스 황 말고 더 있다…“메가스피드 전현직 임직원, 中정보기관 접촉...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T20:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734308?sid=104"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-08T19:27:00.000Z",
+   "firstArticleAt": "2026-12-08T19:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 재무 \"이란 경제붕괴 '대공황'…미 공격하면 파괴적 대응\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-08T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981803?sid=104"
+    },
     {
      "title": "美재무 \"이란 경제, 붕괴 가속 단계…다음 100일은 심판\"",
      "press": "edaily.co.kr",
@@ -65,54 +71,60 @@
      "press": "goodnews1.com",
      "publishedAt": "2026-12-08T20:38:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=467206"
-    },
-    {
-     "title": "이란, 여성 오토바이 허용 이틀 만에 '히잡 착용' 집중 단속",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T19:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409079?sid=104"
     }
    ]
   },
   {
-   "keyword": "촉법소년 연령 13세 하향",
+   "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-08T19:31:00.000Z",
+   "firstArticleAt": "2026-12-08T19:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "흉폭해지는 소년 범죄…70년 만에 촉법 기준 하향",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T20:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934365?sid=102"
+     "title": "미 하원, 셧다운 방지용 임시예산안 마련...\"내년 3월까지 연장\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444074?sid=104"
     },
     {
-     "title": "촉법소년 연령 14세→ 13세 미만으로 낮춘다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-08T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707149?sid=100"
+     "title": "미국 하원, 셧다운 방지용 임시예산안 마련…“내년 3월까지 연장”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309485?sid=104"
     },
     {
-     "title": "73년 만에 '촉법소년 연령' 하향…그간 입법 논의 살펴보니",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218270?sid=100"
+     "title": "\"트럼프 행정부, 정부 셧다운시 우크라 지원 중단 계획\" <AP>",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656155?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1648,
-  "matched": 874,
+  "flagged": 1647,
+  "matched": 875,
   "avgLeadMin": 591,
   "recent": [
+   {
+    "keyword": "철도노조 총파업 결의대회",
+    "hitKeyword": "철도노조 총파업 예고",
+    "hitAt": "2026-12-09T06:00:00+09:00",
+    "leadMin": 949
+   },
+   {
+    "keyword": "촉법소년 연령 13세 하향",
+    "hitKeyword": "촉법연령 13세 하향",
+    "hitAt": "2026-12-09T06:00:00+09:00",
+    "leadMin": 64
+   },
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
     "hitKeyword": "아이스크림 매출 증가",
@@ -160,18 +172,6 @@
     "hitKeyword": "청년 결혼 부채 증가",
     "hitAt": "2026-12-08T16:00:00+09:00",
     "leadMin": 4178
-   },
-   {
-    "keyword": "남대문 크리스마스 시장",
-    "hitKeyword": "남대문 스카프 장사 비결",
-    "hitAt": "2026-12-08T16:00:00+09:00",
-    "leadMin": 2951
-   },
-   {
-    "keyword": "조세호, 과거 DC 요구 사과",
-    "hitKeyword": "이혜영 이상민 사과 요구",
-    "hitAt": "2026-12-08T15:30:00+09:00",
-    "leadMin": 6256
    }
   ]
  }
