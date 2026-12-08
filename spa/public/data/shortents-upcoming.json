@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T19:55:59.065Z",
+ "builtAt": "2026-12-08T20:06:03.733Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,79 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "한준호",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T19:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 “한중 FTA 직접 협상” 허언 논란… 육아휴직 중엔 유학",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707154?sid=100"
+    },
+    {
+     "title": "[사설] '가짜 인생' 한준호 장관 임명 강행 시 조기 레임덕뿐",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-08T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044769?sid=110"
+    },
+    {
+     "title": "[단독] 한준호 행안장관 후보자, '뇌물수수' 혐의로도 고발",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218265?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "촉법소년 연령 13세 하향",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T18:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "촉법소년 연령 14세→ 13세 미만으로 낮춘다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707149?sid=100"
+    },
+    {
+     "title": "73년 만에 '촉법소년 연령' 하향…그간 입법 논의 살펴보니",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218270?sid=100"
+    },
+    {
+     "title": "촉법소년 기준 獨-日 14세, 英-호주는 10세",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768393?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "미국 이란 경제 제재",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-08T19:07:00.000Z",
    "exclusive": false,
@@ -43,73 +107,42 @@
    ]
   },
   {
-   "keyword": "촉법소년 연령 13세 하향",
+   "keyword": "조희대 탄핵안 이번 주 처리",
    "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T18:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "촉법소년 기준 獨-日 14세, 英-호주는 10세",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768393?sid=102"
-    },
-    {
-     "title": "2017년 ‘부산 여중생 집단폭행’ 계기로 촉법연령 하향 논의",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768392?sid=102"
-    },
-    {
-     "title": "범행 촉법소년 절반이 13세… 법 개정땐 형사처벌 대상된다",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768391?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호",
-   "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-08T19:32:00.000Z",
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T19:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쏟아지는 한준호 의혹에 與서도 “심각한 수준”… 사퇴 요구는 머뭇",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768400?sid=100"
+     "title": "초유의 대법원장 탄핵 이번주 처리",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-08T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707148?sid=100"
     },
     {
-     "title": "한준호, ‘李대통령 시계’ 차고 청문회 준비",
+     "title": "민주, 曺 탄핵안 오늘 보고…초유의 대법원장 탄핵심판 초읽기",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218267?sid=100"
+    },
+    {
+     "title": "與, ‘조희대 탄핵안’ 이번주 처리 강행",
      "press": "donga.com",
      "publishedAt": "2026-12-08T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768390?sid=100"
-    },
-    {
-     "title": "편입이 문제가 아닌데… 한준호 '학벌사회 탓'에 \"민심 악화에 기름\" 당...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T19:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970278?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/020/0003768389?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1648,
+  "flagged": 1649,
   "matched": 876,
   "avgLeadMin": 590,
   "recent": [
