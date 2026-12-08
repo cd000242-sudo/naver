@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T01:10:36.387Z",
+ "builtAt": "2026-12-08T01:20:39.602Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "대전 강도살인 지성오 신상 공개",
+   "keyword": "대전 강도살인 신상공개",
    "sources": [
-    "nate"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 73,
-   "recent20": 9,
+   "articles90": 75,
+   "recent20": 6,
    "press": 64,
    "firstArticleAt": "2026-12-08T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] ‘대전 30대 여성 강도 살인’ 32세 지성오 신상공개",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063321?sid=102"
+     "title": "'대전 강도살인' 피의자 신상 공개…32살 지성오",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408855?sid=102"
     },
     {
-     "title": "32세 지성오 신상 공개...대전 길거리 '칼부림 강도살인' 피의자",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-08T01:06:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195930"
+     "title": "[자막뉴스] 대전 도심 강도살인 피의자 신상공개…32살 지성오",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408854?sid=102"
     },
     {
-     "title": "[속보] 대전서 일면식 없는 30대 여성 돈 빼앗고 살해한 피의자는 32세 ...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-08T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236218?sid=102"
+     "title": "대전서 여성 강도살인 피의자 신상 공개…32살 지성오",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-08T01:10:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123334"
     }
    ]
   },
@@ -47,30 +48,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 11,
-   "press": 54,
-   "firstArticleAt": "2026-12-07T23:44:00.000Z",
+   "articles90": 59,
+   "recent20": 12,
+   "press": 57,
+   "firstArticleAt": "2026-12-08T00:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[증시 프리즘] 코스피, 美 AI·반도체 급락 여파에 장 초반 2%대 급락 후...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-08T01:07:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9321"
+     "title": "코스피, 美 반도체주 급락 여파에 약세…5200선 공방",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-08T01:18:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732752"
     },
     {
-     "title": "美반도체주 급락에도 버티는 코스피…2%대 하락 출발 후 보합권 등락[투...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733890?sid=101"
-    },
-    {
-     "title": "코스피, 美 AI주 급락 여파에 하락 출발…장 초반 5150선 후퇴",
+     "title": "코스피, 미국 AI주 급락 여파에 하락…삼성전자·SK하이닉스 약세",
      "press": "jnilbo.com",
-     "publishedAt": "2026-12-08T01:06:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091050"
+     "publishedAt": "2026-12-08T01:17:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091062"
+    },
+    {
+     "title": "AI 불안·메모리 고점론…코스피 반등 시도 꺾였다",
+     "press": "mstoday.co.kr",
+     "publishedAt": "2026-12-08T01:14:00.000Z",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200721"
+    }
+   ]
+  },
+  {
+   "keyword": "흑백요리사3 1월 5일 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-08T00:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'흑백요리사 3', 1월 5일 공개…\"이연복→윤남노·이원일\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-08T01:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133064"
+    },
+    {
+     "title": "[공식] '와인 바꿔치기 논란' 안성재 품는다..'흑백요리사3' 내년 1월 공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-08T01:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005650746"
+    },
+    {
+     "title": "'흑백요리사3', 출연진·식당 라인업 공개",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-08T01:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296275"
     }
    ]
   },
@@ -79,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T23:44:00.000Z",
+   "articles90": 18,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-12-07T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,98 +140,34 @@
    ]
   },
   {
-   "keyword": "발언하는 정점식 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T00:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 “한준호, 장관 후보자는 물론 의원직도 사퇴하라”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-08T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768137?sid=100"
-    },
-    {
-     "title": "「M포토」 발언하는 정점식 국민의힘 원내대표",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-08T01:02:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74108"
-    },
-    {
-     "title": "정점식 \"與, 착란성 집단사고…'曺 탄핵' 폭주 열차 멈춰야\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T01:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448484"
-    }
-   ]
-  },
-  {
    "keyword": "10월 흑자 503억달러 2위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-07T23:47:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-07T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "10월 경상수지 503억 달러 흑자…\"외국인 주식 188억 달러 매도\"",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-08T01:18:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371499"
+    },
+    {
+     "title": "반도체·비IT 수출 동반 호조…10월 경상수지 503억달러 흑자 \"역대 2위...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-08T01:16:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467566"
+    },
     {
      "title": "[위클리오늘] 반도체 수출 급증…10월 경상수지 503억달러 흑자, 역대 2...",
      "press": "weeklytoday.com",
      "publishedAt": "2026-12-08T01:04:00.000Z",
      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804883"
-    },
-    {
-     "title": "반도체 수출 두 배 급증…10월 경상수지 503억달러 흑자",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-08T01:00:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320037"
-    },
-    {
-     "title": "10월 경상흑자 503억달러, 반도체 수출 호황에 연간 5천억 달성하나",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-08T01:00:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888517"
-    }
-   ]
-  },
-  {
-   "keyword": "두번째 시그널 4%로 출발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-07T23:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'두번째 시그널', 4%대 시청률로 조용한 출발…조진웅 편집 없이 등장",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-08T00:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002443600"
-    },
-    {
-     "title": "'두번째 시그널', 조진웅 떡하니 박고 시작…엇갈린 반응",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-08T00:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021578"
-    },
-    {
-     "title": "'크래시2', 방송 시간 5분 앞당겼다…'두번째 시그널' 견제?",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-08T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330507"
     }
    ]
   },
@@ -210,68 +179,36 @@
    "articles90": 16,
    "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-08T00:22:00.000Z",
+   "firstArticleAt": "2026-12-08T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 대법으로 향하는 조희대 대법원장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-08T00:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455570"
+     "title": "출근하는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332250?sid=102"
     },
     {
-     "title": "[포토] 대법 향하는 조희대 대법원장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-08T00:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455569"
+     "title": "조희대 대법원장 출근길",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332248?sid=102"
     },
     {
-     "title": "[포토] 출근하는 조희대 대법원장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-08T00:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455564"
-    }
-   ]
-  },
-  {
-   "keyword": "이상대 PBA 64강행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-07T23:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이상대, 애버리지 4.462로 64강행…여자부 정수빈 김보미 16강 순항",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-08T00:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/028/0002835839"
-    },
-    {
-     "title": "이상대, 애버리지 4.462 폭발…PBA 역대 3위",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T00:31:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/016/0002733841"
-    },
-    {
-     "title": "이상대, 애버리지 4.462로 PBA 64강행…강동궁·조재호 합류",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-08T00:01:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016485499"
+     "title": "청사 향하는 조희대 대법원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332246?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1854,
-  "matched": 968,
-  "avgLeadMin": 621,
+  "flagged": 1850,
+  "matched": 964,
+  "avgLeadMin": 613,
   "recent": [
    {
     "keyword": "이동경 K리그 MVP",
