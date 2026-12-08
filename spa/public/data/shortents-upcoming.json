@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T23:27:09.375Z",
+ "builtAt": "2026-12-08T23:37:12.934Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,134 +8,135 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "뉴욕증시 기술주 강세로 상승",
+   "keyword": "삼성전자 모덱서스 인수",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 43,
-   "recent20": 5,
-   "press": 37,
-   "firstArticleAt": "2026-12-08T21:59:00.000Z",
+   "articles90": 88,
+   "recent20": 53,
+   "press": 76,
+   "firstArticleAt": "2026-12-08T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, 美 모덱서스 19조원에 인수 … 데이터센터 냉각 사업 확대",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T23:36:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950048.html"
+    },
+    {
+     "title": "삼성전자, 19조원 규모 역대 최대 M&A…美 모덱서스 인수",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-08T23:36:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120908143761736"
+    },
+    {
+     "title": "삼성전자, 美 모덱서스 145억달러에 인수…AI데이터센터 냉각시장 '선점...",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-08T23:36:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82449"
+    }
+   ]
+  },
+  {
+   "keyword": "기술주 반등 나스닥 상승",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-08T22:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴욕증시] 보안·기술주 강세…나스닥 0.8%↑",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-08T23:32:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261209503006?OutUrl=naver"
+    },
+    {
+     "title": "MS 주도 기술주 반등…하이닉스 제외 반도체 약세",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-08T23:28:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55690"
+    },
     {
      "title": "[증시전망대] FOMC 앞둔 코스피, '빅 이벤트' 경계 속 추가 상승 vs 차익...",
      "press": "newsroad.co.kr",
      "publishedAt": "2026-12-08T23:22:00.000Z",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69162"
-    },
-    {
-     "title": "[굿모닝! 글로벌 뉴욕증시] FOMC 결과 발표 앞두고 일부 반도체 및 소프...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-08T23:18:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306742"
-    },
-    {
-     "title": "소프트웨어·보안주 강세에 3일 만에 반등...나스닥 0.84%↑ [뉴욕증시]",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-08T23:14:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028735"
     }
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "3분기 GDP 성장률 상향",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-08T22:02:00.000Z",
+   "articles90": 31,
+   "recent20": 11,
+   "press": 30,
+   "firstArticleAt": "2026-12-08T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'KBS 날씨 여신' 박소연, 결혼 17일 만 웨딩사진 공개…남편 옆모습부터...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-08T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004473662"
+     "title": "한국 경제,1인당 국민소득 4만 달러 시대 연다 …3분기 성장률 1.1%",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-08T23:36:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69168"
     },
     {
-     "title": "[날씨] 오늘도 전국 곳곳 비‥강원 산지 최대 70cm이상 폭설",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T23:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540887?sid=103"
+     "title": "3분기 韓 명목성장률, 전년동기比 30% 육박…47년 만에 최대(상보)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T23:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853830?sid=101"
     },
     {
-     "title": "[오늘 날씨] 대구·경북 춥고 '비·눈'...최대 80㎜",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-08T23:16:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545151"
+     "title": "3분기 경제성장률 다시 1%대…수출·투자 늘고 소비 줄어",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-08T23:32:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305768"
     }
    ]
   },
   {
-   "keyword": "강원 70㎝ 폭설 예상",
+   "keyword": "위성락 한미 핵잠 추동력",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-08T22:04:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-08T22:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국에 겨울비, 강원산지 최대 70㎝ 폭설…산사태·시설물 붕괴 주의 [날...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-08T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395733?sid=102"
+     "title": "위성락 “핵잠·농축·재처리 등 한미 안보 현안 추동력 만들 것”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422450?sid=100"
     },
     {
-     "title": "전국 흐리고 곳곳 비·눈…강원 산간 70㎝ 폭설",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-08T23:04:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261209500026"
+     "title": "G20 앞두고 위성락 방미...\"핵잠수함 추동력 만들 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444103?sid=104"
     },
     {
-     "title": "서울 12월 최장 닷새째 비…강원산지엔 시간당 3㎝ 무거운 눈",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-08T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014371464?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "유엔, 조희대 탄핵 우려",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T22:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…정부에 우려...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-08T23:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612090011?mtm_campaign=naver"
-    },
-    {
-     "title": "UN 특별보고관 \"법관 탄핵, 사법 독립 위협\" 공개 비판",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-08T22:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524620?sid=100"
-    },
-    {
-     "title": "與, '曺 탄핵안' 본회의 직행·금주 처리…유엔 특별보고관 \"사법 독립 ...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656174?sid=100"
+     "title": "'방미' 위성락 \"재처리·핵잠 진전 추동력 만들 것\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-08T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970287?sid=104"
     }
    ]
   },
@@ -144,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T21:58:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,46 +171,20 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092871"
     }
    ]
-  },
-  {
-   "keyword": "현대카드 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대카드, 가맹점주 개인정보 80여만건 유출",
-     "press": "dailybrief.co.kr",
-     "publishedAt": "2026-12-08T23:17:00.000Z",
-     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7536"
-    },
-    {
-     "title": "카드사 중 첫 해킹 피해…현대카드 가맹점주 개인정보 80만건 유출",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-08T23:08:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367252"
-    },
-    {
-     "title": "현대카드, 가맹점주 개인정보 약 80만 건 유출 정황 확인···당국 신고",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-08T23:06:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42127"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1626,
-  "matched": 855,
-  "avgLeadMin": 582,
+  "flagged": 1624,
+  "matched": 851,
+  "avgLeadMin": 591,
   "recent": [
+   {
+    "keyword": "김민재 뮌헨 풀타임 승리",
+    "hitKeyword": "김민재 실점 빌미",
+    "hitAt": "2026-12-09T08:30:00+09:00",
+    "leadMin": 5570
+   },
    {
     "keyword": "메가스피드 중국 정보기관",
     "hitKeyword": "메가스피드 칩 유출 의혹",
@@ -263,12 +238,6 @@
     "hitKeyword": "아이스크림 매출 증가",
     "hitAt": "2026-12-08T23:00:00+09:00",
     "leadMin": 3833
-   },
-   {
-    "keyword": "한준호 인종차별 사과",
-    "hitKeyword": "최산 인종차별 의혹 해명",
-    "hitAt": "2026-12-08T20:30:00+09:00",
-    "leadMin": 3020
    }
   ]
  }
