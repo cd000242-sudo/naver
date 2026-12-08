@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T05:21:14.851Z",
+ "builtAt": "2026-12-08T15:04:21.434Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,460 +8,170 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 13,
  "candidates": [
   {
-   "keyword": "NHN페이코 개인정보 유출",
+   "keyword": "조희대 대법원장 탄핵",
    "sources": [
-    "daum"
-   ],
-   "articles90": 41,
-   "recent20": 27,
-   "press": 36,
-   "firstArticleAt": "2026-12-08T04:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NHN페이코 해킹으로 개인정보 570만건 유출…“계좌·주민번호 포함”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-08T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838537?sid=101"
-    },
-    {
-     "title": "NHN페이코, 606만 회원 개인정보 유출⋯“결제정보는 미유출”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-08T05:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261208500792"
-    },
-    {
-     "title": "NHN페이코서 회원정보 606만건 유출…\"결제정보 미포함\"(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-08T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853525?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "철도노조 총파업 결의대회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 35,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T04:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국철도공사 노사교섭...같은 시각 노조는 결의대회 [포토]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-08T05:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658273"
-    },
-    {
-     "title": "총파업 '이틀 앞'…코레일, SR 통합으로 운행차질 커질 듯",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-08T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548234?sid=103"
-    },
-    {
-     "title": "철도노조, 10일 총파업 예고…\"교섭 진전 없으면 예정대로\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-08T05:02:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028431"
-    }
-   ]
-  },
-  {
-   "keyword": "두 번째 시그널",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T04:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이제훈 표 '두번째 시그널', 승산 있습니다",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-08T05:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493908"
-    },
-    {
-     "title": "10년 만에 돌아온 '시그널'…'두번째 시그널' 4.8%로 첫발",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-08T05:12:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567653"
-    },
-    {
-     "title": "‘소년범 논란’ 조진웅 덜어냈다더니 ‘시그널’서 존재감 여전…“복...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-08T05:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001153876"
-    }
-   ]
-  },
-  {
-   "keyword": "착한소주 1990 출시",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T03:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선양소주, 640㎖ ‘착한소주 1990’ 출시",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690592?sid=102"
-    },
-    {
-     "title": "[포토] 산소같이 가벼운 가격…선양, '착한소주 1990' 출시",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-08T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363262?sid=103"
-    },
-    {
-     "title": "선양소주, 640㎖ ‘착한소주 1990’ 출시…동네슈퍼 공급 확대",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-08T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363261?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "주식",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T04:52:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-08T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452296?sid=101"
-    },
-    {
-     "title": "젠슨 황, 10조원대 세금 회피 시도?…\"34조원 주식 편법증여\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218040?sid=104"
-    },
-    {
-     "title": "케이피항공산업 “무상증자 결정…유통주식수 확대·주주친화 본격화”",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-08T05:04:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612080159"
-    }
-   ]
-  },
-  {
-   "keyword": "패션 브랜드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
+   "articles90": 29,
    "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T04:39:00.000Z",
-   "exclusive": false,
+   "press": 27,
+   "firstArticleAt": "2026-12-08T13:35:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"내가 선택한 의상\"..에이티즈 최산, 인종차별 논란 터진 패션쇼 의상 해...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T05:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650847"
+     "title": "[사설] 알맹이 없는 曺 탄핵안…여론전 편다고 명분 생기나",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-08T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690823?sid=110"
     },
     {
-     "title": "최산, 인종차별 오해받은 패션쇼 사진…“내가 선택한 의상” (라디오스...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-08T05:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001309100"
+     "title": "[사설] 曺탄핵 강행하는 與… 사법독립 훼손 무리수",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T15:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003260"
     },
     {
-     "title": "이탈리아 패션 브랜드 에레우노, 서울서 2027 봄 컬렉션 패션쇼 개최",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-08T05:08:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604189"
+     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422348?sid=104"
     }
    ]
   },
   {
-   "keyword": "선관위 특검 압수수색",
+   "keyword": "촉법소년 연령 하향",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T04:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특검, 중앙선관위 추가 압수수색…‘전산 보안 허위 보고’ 정황 포착",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-08T05:04:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612080113"
-    },
-    {
-     "title": "선관위특검, 중앙선관위 압수수색…보안보고서 허위 작성 의혹",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215800?sid=102"
-    },
-    {
-     "title": "선관위 특검, 중앙선관위 추가 압수수색… 허위공문서작성 혐의",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-08T04:54:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230774"
-    }
-   ]
-  },
-  {
-   "keyword": "카리나",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
    "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T04:17:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-08T14:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"카리나가 안 입어도 예쁠까? 산타복, 17만원대 결국 정식 판매 [Oh!쎈 이...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-08T05:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005650846"
+     "title": "\"13세로 낮춘다고 소년범죄 안 줄어\"…촉법소년 연령 하향에 반발",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559694?sid=102"
     },
     {
-     "title": "[ST포토] 정은혜 아나운서, 미모 돋보이는 '서울대 카리나'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-08T05:06:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110266591071"
+     "title": "[사설] \"촉법소년 13세로\"…청소년 범죄 억제 기대",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T15:00:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003146"
     },
     {
-     "title": "[ST포토] 정은혜 아나운서, 골든글러브 준비하는 서울대 카리나",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-08T05:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110266483308"
+     "title": "시민단체, 촉법소년 연령 하향 추진에 \"국제기준 역행\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009333964?sid=102"
     }
    ]
   },
   {
-   "keyword": "정가네 류승룡 송아지와의 소감",
+   "keyword": "현대카드서도 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-08T04:12:00.000Z",
+   "firstArticleAt": "2026-12-08T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'소와 함께'..류승룡X박해준 '천만' 형제의 '정가네'..\"흥행 기대\" [종합...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-08T05:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493905"
+     "title": "현대카드 해킹…가맹점주 80만명 개인정보 유출",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-08T14:40:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91082"
     },
     {
-     "title": "‘정가네’ 옹성우 “바가지 머리+사투리 연기 첫 도전‥순수한 도화지...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-08T05:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195421"
+     "title": "카드업계도 해킹 피해...현대카드, 가맹점주 정보 80만건 유출 정황",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-08T14:30:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230917"
     },
     {
-     "title": "옹성우, '정가네'서 첫 사투리 연기 도전…녹음·청취로 억양 연습",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-08T04:56:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251246"
-    }
-   ]
-  },
-  {
-   "keyword": "논문",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "노타, 로봇 AI 매개변수 30.5% 줄이고 작업 성공률 유지…AAAI 논문 3편 채...",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-08T04:36:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191945"
-    },
-    {
-     "title": "KETI·고려대, 전고체전지 성능 극대화 기술 연구 논문 '네이처에너지'...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-08T04:36:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453932"
-    },
-    {
-     "title": "노타 연구진 참여 논문 3편, 국제 AI 학술대회 ‘AAAI 2027’ 채택",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-08T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210166?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "스테픈 커리",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T04:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "커리는 건재했다…26일 만에 복귀전서 3점슛 9개에 47점 맹활약",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:49:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009332846"
-    },
-    {
-     "title": "커리, 복귀전서 3점슛 9개 포함 47점 원맨쇼…골든스테이트도 1점 차 진...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-08T04:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110266116418"
-    },
-    {
-     "title": "복귀전서 3점슛 9개·47점 폭발…스테픈 커리의 뉴올리언스 침공",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-08T04:22:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612080103"
-    }
-   ]
-  },
-  {
-   "keyword": "롯데 임직원 사랑의 김장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-08T04:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[부산] '롯데 사랑의 만 포기 김장'...16년째 행사",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443737?sid=102"
-    },
-    {
-     "title": "롯데 임직원들이 버무리는 사랑의 김치",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332701?sid=102"
-    },
-    {
-     "title": "롯데 부산 임직원, 사랑의 김장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332703?sid=102"
+     "title": "현대카드도 해킹에 뚫렸다…가맹점주 개인정보 80만건 유출",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-08T14:08:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758327"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1823,
-  "matched": 951,
-  "avgLeadMin": 576,
+  "flagged": 1655,
+  "matched": 892,
+  "avgLeadMin": 607,
   "recent": [
    {
-    "keyword": "나솔",
-    "hitKeyword": "나솔사계 국화 근황",
-    "hitAt": "2026-12-08T14:00:00+09:00",
-    "leadMin": 6135
+    "keyword": "이마트 에브리데이 통합 매출 증가",
+    "hitKeyword": "아이스크림 매출 증가",
+    "hitAt": "2026-12-08T23:00:00+09:00",
+    "leadMin": 3833
    },
    {
-    "keyword": "트럼프 셧다운 미군 이동",
-    "hitKeyword": "트럼프 셧다운 미군 압박",
-    "hitAt": "2026-12-08T14:00:00+09:00",
-    "leadMin": 90
+    "keyword": "한준호 인종차별 사과",
+    "hitKeyword": "최산 인종차별 의혹 해명",
+    "hitAt": "2026-12-08T20:30:00+09:00",
+    "leadMin": 3020
    },
    {
-    "keyword": "이호재 배우",
-    "hitKeyword": "이호재 별세 발인",
-    "hitAt": "2026-12-08T13:30:00+09:00",
-    "leadMin": 441
+    "keyword": "산업은행 고객정보 유출 가능성",
+    "hitKeyword": "뉴진스 4인 완전체 가능성",
+    "hitAt": "2026-12-08T18:30:00+09:00",
+    "leadMin": 1855
    },
    {
-    "keyword": "이호재 배우 오늘 영면",
-    "hitKeyword": "이호재 별세 발인",
-    "hitAt": "2026-12-08T13:30:00+09:00",
-    "leadMin": 280
+    "keyword": "코스피 급락 출발",
+    "hitKeyword": "코스피 5300선 회복",
+    "hitAt": "2026-12-08T18:30:00+09:00",
+    "leadMin": 409
    },
    {
-    "keyword": "일기예보",
-    "hitKeyword": "헴스워스 일기예보 출연",
-    "hitAt": "2026-12-08T13:30:00+09:00",
-    "leadMin": 280
+    "keyword": "김기동 K리그1 감독상 수상",
+    "hitKeyword": "상무 K리그1 승격 불가",
+    "hitAt": "2026-12-08T18:00:00+09:00",
+    "leadMin": 1013
    },
    {
-    "keyword": "故 이호재 마지막 무대 발인",
-    "hitKeyword": "이호재 별세 발인",
-    "hitAt": "2026-12-08T13:30:00+09:00",
-    "leadMin": 240
+    "keyword": "언차일드 히키, 6개월 만에 활동 재개",
+    "hitKeyword": "뉴진스 2인 활동 재개",
+    "hitAt": "2026-12-08T17:00:00+09:00",
+    "leadMin": 4630
    },
    {
-    "keyword": "리센느 미나미 MC 확정",
-    "hitKeyword": "SBS 연기대상 MC 확정",
-    "hitAt": "2026-12-08T13:00:00+09:00",
-    "leadMin": 7393
+    "keyword": "엔비디아",
+    "hitKeyword": "엔비디아 테터 증언",
+    "hitAt": "2026-12-08T16:30:00+09:00",
+    "leadMin": 2007
    },
    {
-    "keyword": "연기대상 팬미팅 개최",
-    "hitKeyword": "SBS 연기대상 MC 확정",
-    "hitAt": "2026-12-08T13:00:00+09:00",
-    "leadMin": 2970
+    "keyword": "청년",
+    "hitKeyword": "청년 결혼 부채 증가",
+    "hitAt": "2026-12-08T16:00:00+09:00",
+    "leadMin": 4178
    },
    {
-    "keyword": "이혜영, 이상민에 미안해 한마디",
-    "hitKeyword": "이혜영 이상민 영상편지",
-    "hitAt": "2026-12-08T12:30:00+09:00",
-    "leadMin": 210
+    "keyword": "남대문 크리스마스 시장",
+    "hitKeyword": "남대문 스카프 장사 비결",
+    "hitAt": "2026-12-08T16:00:00+09:00",
+    "leadMin": 2951
    },
    {
-    "keyword": "이혜영, 이상민에 미안해",
-    "hitKeyword": "이혜영 이상민 영상편지",
-    "hitAt": "2026-12-08T12:30:00+09:00",
-    "leadMin": 200
+    "keyword": "조세호, 과거 DC 요구 사과",
+    "hitKeyword": "이혜영 이상민 사과 요구",
+    "hitAt": "2026-12-08T15:30:00+09:00",
+    "leadMin": 6256
    }
   ]
  }
