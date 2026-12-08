@@ -17,8 +17,9 @@ describe('homefeed base.prompt — lead with the strongest fact already in the m
     expect(titleBlock).toContain('원문에 없으면 쓰지 않는다');
   });
 
-  it('wants at least one of the three candidates to be written this way', () => {
-    expect(titleBlock).toMatch(/후보 3개 중 하나 이상/);
+  // [2026-12-08] The homefeed body call asks for five candidates now (was three).
+  it('wants at least one of the five candidates to be written this way', () => {
+    expect(titleBlock).toMatch(/후보 5개 중 하나 이상/);
   });
 
   it('shows the strong number and hands only "why / how" to the body, without deleting numbers to hide the answer', () => {

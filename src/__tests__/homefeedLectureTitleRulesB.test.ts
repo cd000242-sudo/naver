@@ -75,17 +75,21 @@ describe('T5 약속 미이행 재생성 — 자료에 답이 없으면 그 약�
   });
 });
 
-describe('T8 배치 — 앞쪽에 이름과 사건, 뒤쪽에 이야기', () => {
+// [2026-12-08] Owner: "titles are still bad". The 12-01 order "name and event first, story last" was replaced by
+//   "strongest material first, name and event after" (homefeedTitleHookRules.ts rule 1). Same two files, same checks.
+describe('T8 배치 — 가장 센 재료가 맨 앞, 이름과 사건은 그 뒤', () => {
   it('base.prompt 에서 "맨 앞에 강제로 옮기지 않는다" 를 강의 문장으로 바꿨다', () => {
     const base = read('prompts/homefeed/base.prompt');
     expect(base).not.toContain('맨 앞에 강제로 옮기지 않는다');
-    expect(base).toContain('앞쪽에 이름과 사건, 뒤쪽에 이야기');
+    expect(base).not.toContain('앞쪽에 이름과 사건, 뒤쪽에 이야기');
+    expect(base).toContain('가장 센 재료(숫자·당사자 발언·뒤집힌 결과)가 맨 앞이고 이름과 사건은 그 뒤다');
   });
 
   it('홈판 제목 계약에서 "억지로 앞으로 끌어오지 마라" 를 강의 문장으로 바꿨다', () => {
     const contract = buildSituationTitleContract('homefeed', {});
     expect(contract).not.toContain('키워드를 억지로 앞으로 끌어오지 마라');
-    expect(contract).toContain('앞쪽에 이름과 사건, 뒤쪽에 이야기');
+    expect(contract).not.toContain('앞쪽에 이름과 사건, 뒤쪽에 이야기');
+    expect(contract).toContain('가장 센 재료(숫자·당사자 발언·뒤집힌 결과)가 맨 앞이고 이름과 사건은 그 뒤다');
     expect(contract).toContain('홈판용·검색용 제목을 따로 짓지 않는다');
     // SEO 계약은 건드리지 않는다.
     expect(buildSituationTitleContract('seo', {})).toContain('키워드를 뒤로 밀어내면서까지 상황을 앞세우지 마라');

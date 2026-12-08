@@ -11,6 +11,12 @@
 // This module is pure so the policy can be tested without a model call.
 
 import { isWithinTitleLength, type TitleLengthMode } from './titleLengthPolicy.js';
+import {
+  compareHomefeedTitleRank,
+  differsInStructure,
+  isClearlyBetterRank,
+  rankHomefeedTitle,
+} from './homefeedTitleRank.js';
 
 export interface TitleCandidateLike {
   readonly text?: unknown;
@@ -26,6 +32,11 @@ export interface TitleSelectionInput {
   readonly keyword?: string;
   /** Quality score for a title, 0-100. Injected so this module stays free of app imports. */
   readonly scoreTitle: (title: string) => number;
+  /**
+   * Uncapped quality score. Homefeed only: the 0-100 score tops out at 100, so titles that all clear the cap cannot
+   * be told apart; the homefeed picks by gate issues, then hook devices, then this raw score. Falls back to scoreTitle.
+   */
+  readonly scoreTitleRaw?: (title: string) => number;
   /** Content mode, for the length contract. Omitted → the widest range, so nothing is forced. */
   readonly mode?: TitleLengthMode;
   /**
@@ -40,6 +51,12 @@ export interface TitleSelectionInput {
    * (4/4) moved off the body's axis; throughline miss 2/3 on swapped vs 1/6 on unswapped.
    */
   readonly preservePromise?: boolean;
+  /**
+   * Homefeed only. False for a title whose double-quoted text is in neither the source nor the body. Such a candidate
+   * is never picked (an invented quote is not a hook), and a selectedTitle that fails it is replaced by a grounded
+   * candidate when one exists. Omitted → no grounding check.
+   */
+  readonly isQuoteGrounded?: (title: string) => boolean;
 }
 
 export interface TitleSelectionResult {
@@ -47,7 +64,7 @@ export interface TitleSelectionResult {
   readonly changed: boolean;
   readonly fromScore: number;
   readonly toScore: number;
-  readonly reason: 'keyword-echo' | 'higher-score' | 'length-contract' | 'kept';
+  readonly reason: 'keyword-echo' | 'higher-score' | 'hook-rank' | 'length-contract' | 'quote-ungrounded' | 'kept';
 }
 
 /** Swap only on a clear win, so normal titles are not churned by scoring noise. */
@@ -118,8 +135,21 @@ function reasonedPool(entries: readonly ReadCandidate[], mode: TitleLengthMode |
 export function selectBestTitleCandidate(input: TitleSelectionInput): TitleSelectionResult {
   const selected = normalize(input.selectedTitle);
   const keyword = normalize(input.keyword);
+  // Homefeed picks by structure first (gate issues, hook devices, raw score); every other mode by the 0-100 score.
+  const homefeed = input.mode === 'homefeed';
+  // A throwing grounding check cannot block a title: it counts as grounded.
+  const grounded = (title: string): boolean => {
+    if (!homefeed || typeof input.isQuoteGrounded !== 'function') return true;
+    try {
+      return input.isQuoteGrounded(title) !== false;
+    } catch {
+      return true;
+    }
+  };
   const candidates = reasonedPool(
-    readCandidateEntries(input.candidates).filter((entry) => comparisonKey(entry.text) !== comparisonKey(selected)),
+    readCandidateEntries(input.candidates).filter(
+      (entry) => comparisonKey(entry.text) !== comparisonKey(selected) && grounded(entry.text),
+    ),
     input.mode,
   );
 
@@ -150,15 +180,28 @@ export function selectBestTitleCandidate(input: TitleSelectionInput): TitleSelec
     : candidates;
   if (usable.length === 0) return kept;
 
-  let best = usable[0];
-  let bestScore = score(best);
-  for (const candidate of usable.slice(1)) {
-    const candidateScore = score(candidate);
-    if (candidateScore > bestScore) {
-      best = candidate;
-      bestScore = candidateScore;
+  const rankOf = (title: string) => rankHomefeedTitle(title, keyword, rawScoreOf(title));
+  const rawScoreOf = (title: string): number => {
+    try {
+      const value = (input.scoreTitleRaw ?? input.scoreTitle)(title);
+      return Number.isFinite(value) ? value : 0;
+    } catch {
+      return 0;
     }
-  }
+  };
+  const pickBest = (pool: readonly string[]): string => {
+    let top = pool[0];
+    for (const candidate of pool.slice(1)) {
+      const better = homefeed
+        ? compareHomefeedTitleRank(rankOf(candidate), rankOf(top)) > 0
+        : score(candidate) > score(top);
+      if (better) top = candidate;
+    }
+    return top;
+  };
+
+  const best = pickBest(usable);
+  const bestScore = score(best);
 
   if (echo) {
     return { title: best, changed: true, fromScore: selectedScore, toScore: bestScore, reason: 'keyword-echo' };
@@ -177,20 +220,12 @@ export function selectBestTitleCandidate(input: TitleSelectionInput): TitleSelec
   if (!isWithinTitleLength(selected, input.mode)) {
     const fitting = usable.filter((text) => isWithinTitleLength(text, input.mode));
     if (fitting.length > 0) {
-      let pick = fitting[0];
-      let pickScore = score(pick);
-      for (const candidate of fitting.slice(1)) {
-        const candidateScore = score(candidate);
-        if (candidateScore > pickScore) {
-          pick = candidate;
-          pickScore = candidateScore;
-        }
-      }
+      const pick = pickBest(fitting);
       return {
         title: pick,
         changed: true,
         fromScore: selectedScore,
-        toScore: pickScore,
+        toScore: score(pick),
         reason: 'length-contract',
       };
     }
@@ -199,6 +234,18 @@ export function selectBestTitleCandidate(input: TitleSelectionInput): TitleSelec
     return { title: best, changed: true, fromScore: 0, toScore: bestScore, reason: 'higher-score' };
   }
   if (input.preservePromise) return kept;
+  if (!grounded(selected)) {
+    // The model's own pick quotes something nobody said: any grounded candidate beats keeping it.
+    return { title: best, changed: true, fromScore: selectedScore, toScore: bestScore, reason: 'quote-ungrounded' };
+  }
+  if (homefeed) {
+    // Ties (same gate issues and devices, raw score within the swap gap) keep the model's selectedTitle.
+    const bestRank = rankOf(best);
+    const selectedRank = rankOf(selected);
+    if (!isClearlyBetterRank(bestRank, selectedRank)) return kept;
+    const reason = differsInStructure(bestRank, selectedRank) ? 'hook-rank' : 'higher-score';
+    return { title: best, changed: true, fromScore: selectedScore, toScore: bestScore, reason };
+  }
   if (bestScore - selectedScore >= TITLE_SWAP_MIN_GAIN) {
     return { title: best, changed: true, fromScore: selectedScore, toScore: bestScore, reason: 'higher-score' };
   }

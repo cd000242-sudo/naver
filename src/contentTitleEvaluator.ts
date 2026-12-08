@@ -1,9 +1,10 @@
 import { scoreSearchMatch, scorePurchaseAxis, scoreOptionNoise, scoreSearchPhraseIntact, scoreDanglingEnding } from './content/titleModeObjective.js';
-import { measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
+import { HOMEFEED_QUOTE_HOOK_MAX_WIDTH, isHomefeedTitleOverLength, measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
 
 // [2026-11-16] 홈판 제목 길이는 titleLengthPolicy 단일 출처에서 읽는다(지침 v5.2: 25~40).
 const HOMEFEED_TITLE_RANGE = resolveTitleLengthRange('homefeed');
-import { countHomefeedTitleHookSignals } from './content/homefeedTitleHookFloor.js';
+import { countHomefeedTitleHookSignals, hasDoubleQuote, stripHomefeedQuotedText } from './content/homefeedTitleHookFloor.js';
+import { computeHomefeedCtrBonus } from './content/homefeedTitleCtrBonus.js';
 /**
  * [Phase 3-9/v2.10.147] contentGenerator god file decomposition — evaluateTitleQuality.
  *
@@ -11,7 +12,7 @@ import { countHomefeedTitleHookSignals } from './content/homefeedTitleHookFloor.
  *   - PromptMode (promptLoader)
  *   - getRecentPeriods (titleSelector)
  *   - CATEGORY_BONUSES (contentTitleQuality)
- *   - dynamic require: content/ctrCombat.js, content/neoHookTitles.js (same src/ dir)
+ *   - content/homefeedTitleCtrBonus (dynamic require of ctrCombat.js, neoHookTitles.js)
  */
 
 import type { PromptMode } from './promptLoader.js';
@@ -19,7 +20,15 @@ import { resolveCategory, HOMEFEED_ISSUE_STORY_CATEGORIES } from './promptLoader
 import { getRecentPeriods } from './titleSelector.js';
 import { CATEGORY_BONUSES } from './contentTitleQuality';
 
+/** `score`: 0-100, read by other code. `rawScore`: the unclamped score plus the homefeed hook-device bonus (ranking only). */
+export interface TitleQualityDetail { score: number; rawScore: number; issues: string[] }
+
 export function evaluateTitleQuality(title: string, keyword: string, mode: PromptMode, categoryHint?: string, articleType?: string): { score: number; issues: string[] } {
+  const { score, issues } = evaluateTitleQualityDetailed(title, keyword, mode, categoryHint, articleType);
+  return { score, issues };
+}
+
+export function evaluateTitleQualityDetailed(title: string, keyword: string, mode: PromptMode, categoryHint?: string, articleType?: string): TitleQualityDetail {
   let score = 100;
   const issues: string[] = [];
   const t = String(title || '').trim();
@@ -27,7 +36,7 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
   const titleWidth = measureTitleWidth(t);
   const kw = String(keyword || '').trim().toLowerCase();
 
-  if (!t) return { score: 0, issues: ['빈 제목'] };
+  if (!t) return { score: 0, rawScore: 0, issues: ['빈 제목'] };
 
   // [2026-08-05] 이슈픽(homefeed + 연예/시사) 조합 판정.
   //   issue-story 골격(실측 승자, 60021a64)의 제목 3공식이 이 채점기에서 죽고 있었다 —
@@ -43,7 +52,7 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
   const normalizedKeyword = kw.replace(/[\s\-–—:|·•.,!?]/g, '');
   if (normalizedKeyword && normalizedTitle === normalizedKeyword) {
     console.log('[TitleQuality] ❌ 키워드 그대로 사용 → 0점');
-    return { score: 0, issues: ['키워드 그대로 사용'] };
+    return { score: 0, rawScore: 0, issues: ['키워드 그대로 사용'] };
   }
 
   // ✅ [v1.4.57] shopping_expert_review 전용 — 후기/체험 표현 강력 감점
@@ -68,7 +77,8 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
   }
 
   // ✅ [2026-02-09 강화] 중복 단어 감지 — 같은 2자 이상 한글 단어가 2회 이상 등장
-  const koreanWords = t.match(/[가-힣]{2,}/g) || [];
+  // [2026-12-08] Homefeed: words inside quotes are not counted as repeats (a quote hook echoes a word on purpose).
+  const koreanWords = (mode === 'homefeed' ? stripHomefeedQuotedText(t) : t).match(/[가-힣]{2,}/g) || [];
   const wordFreq = new Map<string, number>();
   for (const w of koreanWords) {
     wordFreq.set(w, (wordFreq.get(w) || 0) + 1);
@@ -119,7 +129,8 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     //   숫자가 섞인 제목이 실제보다 길게 계산돼 억울하게 걸렸다(사장님 지적).
     { condition: mode === 'seo' && titleWidth > 42, points: 30, reason: 'SEO: 42폭 초과 (검색 잘림)' },
     // [2026-09-17] 길이 자체가 아니라 '후킹 없이 긴 것'이 문제다. 장치 3개 이상이면 면제.
-    { condition: mode === 'homefeed' && titleWidth > HOMEFEED_TITLE_RANGE.max && countHomefeedTitleHookSignals(t) < 3, points: 60, reason: `홈피드: ${HOMEFEED_TITLE_RANGE.max}폭 초과 + 후킹 장치 3개 미만` },
+    //   [2026-12-08] A quote hook may run to width 45 — isHomefeedTitleOverLength is the single source of the width policy.
+    { condition: mode === 'homefeed' && isHomefeedTitleOverLength(t), points: 60, reason: `홈피드: ${HOMEFEED_TITLE_RANGE.max}폭 초과 + 후킹 장치 3개 미만` },
     { condition: t.length > 65, points: 40, reason: '65자 초과 (심각한 잘림)' },
     // 길이 부족
     { condition: t.length < 15, points: 20, reason: '15자 미만 (정보 부족)' },
@@ -129,7 +140,7 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     //   원인: 기존 5개만으로는 AI 생성 제목의 90%를 못 잡음
     //   [2026-08-05] '진짜 이유·반전'은 이슈픽 정체숨김·추측형(골격 2·3공식) 어휘라 이슈픽에서만 허용.
     //   [2026-12-01] '알고보니·알고 보니'는 뺐다 — 사장님이 강의에서 21편 연속으로 쓴 제목 틀이고, 그 틀로 하루 2,396건이 들어왔다.
-    { condition: mode === 'homefeed' && (/(충격|경악|눈물바다|소름|난리|대박 공개|충격적|경악적|폭로|진실 공개|이게 가능|실화)/.test(t) || (!usesIssueStorySkeleton && /(진짜 이유|반전)/.test(t))), points: 40, reason: '홈판: 뻔한 AI티 표현' },
+    { condition: mode === 'homefeed' && (/(충격|경악|눈물바다|소름|난리|대박 공개|충격적|경악적|폭로|진실 공개|이게 가능|실화)/.test(t) || (!usesIssueStorySkeleton && countHomefeedTitleHookSignals(t) < 2 && /(진짜 이유|반전)/.test(t))), points: 40, reason: '홈판: 뻔한 AI티 표현' },
     // [2026-08-20] 홈판: 요약 명사 종결 — 보도자료·AI 요약 문형이라 클릭 사유가 없다.
     //   위 -35(템플릿 종결어)는 서브키워드 +10과 길이 +5 가점에 상쇄돼 75점 게이트를
     //   통과해 왔다(발행 실측: "~재개일 정리", "~재고 현황", "~관전 포인트"). 상쇄 불가한 -50.
@@ -213,7 +224,7 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     { condition: mode !== 'homefeed' && mode !== 'affiliate' && /(솔직히|사실|실제로|진짜)/.test(t), points: 3, reason: '솔직한 표현 (신뢰)' },
     { condition: mode === 'seo' && titleWidth >= 22 && titleWidth <= 40, points: 5, reason: 'SEO 이상적 길이 (22~40폭)' },
     // ✅ [v3] 홈피드 전용 보너스
-    { condition: mode === 'homefeed' && titleWidth >= HOMEFEED_TITLE_RANGE.min && titleWidth <= HOMEFEED_TITLE_RANGE.max, points: 5, reason: `홈피드 이상적 길이 (${HOMEFEED_TITLE_RANGE.min}~${HOMEFEED_TITLE_RANGE.max}폭)` },
+    { condition: mode === 'homefeed' && titleWidth >= HOMEFEED_TITLE_RANGE.min && (titleWidth <= HOMEFEED_TITLE_RANGE.max || (hasDoubleQuote(t) && titleWidth <= HOMEFEED_QUOTE_HOOK_MAX_WIDTH)), points: 5, reason: `홈피드 이상적 길이 (${HOMEFEED_TITLE_RANGE.min}~${HOMEFEED_TITLE_RANGE.max}폭)` },
     // 홈피드 외 모드에서만 변화/비포애프터 가점
     { condition: mode !== 'homefeed' && mode !== 'affiliate' && /(전|후|변화|달라)/.test(t), points: 3, reason: '변화/비포애프터 요소' },
   ];
@@ -276,33 +287,11 @@ export function evaluateTitleQuality(title: string, keyword: string, mode: Promp
     }
   }
 
-  // ✅ [v1.8.1 LDF Phase 2] 홈판 모드 전용 CTR 예측 점수 결합
-  // ✅ [v2.6.0 Neo-Hook] scoreNeoHookTitle로 "신박함" 축 추가 채점
-  if (mode === 'homefeed') {
-    try {
-      const { scoreTitleForHomefeed } = require('./content/ctrCombat.js');
-      const ctrResult = scoreTitleForHomefeed(t, categoryHint);
-      // [v2.6.0] Neo-Hook 채점 — 역설·감각·구어체 가산점 + 확장 블랙리스트 감점
-      try {
-        const { scoreNeoHookTitle } = require('./content/neoHookTitles.js');
-        const neo = scoreNeoHookTitle(t, { category: categoryHint, baseCTRScore: ctrResult.score });
-        // Neo-Hook 총점을 최종에 반영 (base CTR은 이미 포함된 상태)
-        const neoBonus = Math.round((neo.totalScore - 50) * 0.4); // 기존 CTR보다 약간 높은 가중
-        score += neoBonus;
-        if (neoBonus !== 0) {
-          console.log(`[TitleQuality] 🎯 Neo-Hook ${neo.totalScore}점 (${neo.verdict}) → ${neoBonus > 0 ? '+' : ''}${neoBonus}점`);
-          if (neo.noveltyMatches.length > 0) console.log(`[TitleQuality] 🌟 신박 매칭: ${neo.noveltyMatches.join(', ')}`);
-          if (neo.clicheHits.length > 0) console.log(`[TitleQuality] ⛔ B급 훅: ${neo.clicheHits.join(', ')}`);
-        }
-      } catch {
-        // Neo-Hook 실패 시 기존 CTR만
-        const ctrBonus = Math.round((ctrResult.score - 50) * 0.3);
-        score += ctrBonus;
-      }
-    } catch (err) {
-      // ctrCombat 로드 실패 시 기존 로직만 사용
-    }
-  }
+  // [v1.8.1 LDF Phase 2 · v2.6.0 Neo-Hook] Homefeed only: CTR prediction and the novelty axis (content/homefeedTitleCtrBonus).
+  if (mode === 'homefeed') score += computeHomefeedCtrBonus(t, categoryHint);
 
-  return { score: Math.max(0, Math.min(100, score)), issues };
+  // [2026-12-08] Hook devices (5 points each, at most 15) widen only rawScore, which ranks homefeed candidates that
+  // all sit at the 100 cap. The 0-100 score other code reads (75 threshold, swap gap) does not move.
+  const hookBonus = mode === 'homefeed' ? Math.min(countHomefeedTitleHookSignals(t), 3) * 5 : 0;
+  return { score: Math.max(0, Math.min(100, score)), rawScore: score + hookBonus, issues };
 }

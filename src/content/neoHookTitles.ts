@@ -13,6 +13,7 @@
 
 import type { CTRCategory } from './ctrCombat.js';
 import { resolveCTRCategory } from './ctrCombat.js';
+import { titleHasClicheWord } from './titleClicheMatch.js';
 
 // ═══════════════════════════════════════════════════════════════════
 // 1. Neo-Hook 9 패턴 카테고리 — 80+ 신박 틀
@@ -275,7 +276,8 @@ export function scoreNeoHookTitle(
   const clicheHits: string[] = [];
   let clicheDeduction = 0;
   for (const word of NEO_CLICHE_BLACKLIST) {
-    if (title.includes(word)) {
+    // [2026-12-08] 공개 · 반드시 · 필수 · 그래서 · 이래서 count only at a word boundary / in ad tone (titleClicheMatch).
+    if (titleHasClicheWord(title, word)) {
       clicheHits.push(word);
       clicheDeduction += 8;
     }

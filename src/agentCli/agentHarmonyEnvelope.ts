@@ -49,7 +49,8 @@ function buildSteps(parts: StepParts): string {
 function homefeedTitleReviewBlock(): string {
   return `[독립 제목 검수 기준 — 앱의 별도 제목 검수 단계가 쓰는 원문 그대로다. 마지막 줄의 "JSON"은 이 작업에서는 [작업 명세] 안의 자료 구간을 뜻한다]
 ${DAILY_TITLE_POLICY}
-${DAILY_TITLE_EVIDENCE_SUBMISSION}`;
+${DAILY_TITLE_EVIDENCE_SUBMISSION}
+[홈판 제목의 순위] 위 [홈판 제목 — 강후킹 규칙]은 ⑥ 의 문체·장치 권장보다 우선한다. 제목의 말투·훅 모양을 두고 [작업 명세]의 권장과 부딪히면 이 규칙을 따르고, ①~⑤(사실 근거·법적 안전·사용자 지시·본문 보상·형식 계약)는 이 규칙보다 위에 둔다.`;
 }
 
 function buildHeader(mode: HarmonyMode): string {

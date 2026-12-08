@@ -288,8 +288,10 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
   describe('[TitleSelect] keeps the session title under harmony', () => {
     // [2026-12-01] The quote itself is no longer penalized on the homefeed (lecture device ⑤ 인용), so the selected title now
     //   loses on its summary-noun ending ("정리", -50) instead. The swap / no-swap logic under test is unchanged.
-    const QUOTED = '"오래 전부터 하려던 일"이라는 말 뒤에 숨은 1억 원 기부 사연 정리';
-    const BETTER = '김모씨가 병원에 건넨 1억 원, 왜 하필 소아병동이었을까';
+    // [2026-12-08] Homefeed now picks by gate issues -> hook devices -> raw score (owner: the title must make people click), so the
+    //   pair is a summary-noun title against a quote-hook title built from the same facts. The swap / no-swap logic under test is unchanged.
+    const QUOTED = '김모씨 1억 원 기부, 소아병동 선택 배경과 전달 과정 정리';
+    const BETTER = '"오래 전부터 하려던 일"…김모씨가 소아병동에 1억 원을 건넨 날';
     const titled = (harmony: boolean, selectedTitle: string): Json => article({
       ...(harmony ? harmonyFields() : {}),
       selectedTitle,
@@ -300,7 +302,7 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
     it('flag OFF: a clearly higher-scoring candidate still replaces the selected title (unchanged behaviour)', async () => {
       const off = await run({ harmony: undefined, body: titled(false, QUOTED), env });
       expect(off.error).toBeUndefined();
-      expect(off.has(/\[TitleSelect\] 제목 교체\(higher-score/)).toBe(true);
+      expect(off.has(/\[TitleSelect\] 제목 교체\((?:higher-score|hook-rank)/)).toBe(true);
     });
 
     it('harmony ON: the same pair keeps the session title (no score-only swap)', async () => {
@@ -312,7 +314,7 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
     it('harmony ON without a packet: TitleSelect behaves as today (score swap allowed)', async () => {
       const on = await run({ harmony: true, body: titled(false, QUOTED), env });
       expect(on.error).toBeUndefined();
-      expect(on.has(/\[TitleSelect\] 제목 교체\(higher-score/)).toBe(true);
+      expect(on.has(/\[TitleSelect\] 제목 교체\((?:higher-score|hook-rank)/)).toBe(true);
     });
 
     it('harmony ON: an echo of the keyword is still replaced (only echo / length problems may swap)', async () => {

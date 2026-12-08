@@ -1,3 +1,4 @@
+import { isConcealedIdentityPhrase } from '../../content/homefeedTitleHookFloor.js';
 export interface DailyTitleInput {
   title: string;
   body: string;
@@ -71,12 +72,24 @@ function anchors(value: unknown, grounding: string): string[] {
     return exact;
   });
 }
+/**
+ * A single-quoted span is emphasis, not a quotation, only when it invents nothing: the words are in the source or the
+ * body verbatim, or the whole span is a concealed-identity word ("이것", "그 사람", "이 배우"). Length and word ending
+ * decide nothing — a short '불화설' or '은퇴 선언' is exactly as invented as a long sentence.
+ */
+function isGroundedEmphasis(rawQuote: string, normalizedQuote: string, source: string, body: string): boolean {
+  return source.includes(normalizedQuote) || body.includes(normalizedQuote) || isConcealedIdentityPhrase(rawQuote);
+}
 export function assertTitleGrounding(title: string, sourceAnchors: readonly string[], bodyAnchors: readonly string[]): void {
   if (title.length < 8 || title.length > 100 || /[\r\n]/u.test(title)) failTitle('DAILY_TITLE_CONTRACT', '제목 길이와 줄바꿈을 확인해 주세요.');
   const source = normalizeTitleEvidence(sourceAnchors.join(' ')), body = normalizeTitleEvidence(bodyAnchors.join(' '));
   for (const match of title.matchAll(/[“"‘']([^“”"‘’']{1,120})[”"’']/gu)) {
     const quote = normalizeTitleEvidence(match[1]);
-    if (!source.includes(quote) || !body.includes(quote)) failTitle('DAILY_TITLE_QUOTE', '실제 자료와 본문에서 확인되지 않는 인용 제목은 사용할 수 없습니다.');
+    if (!source.includes(quote) || !body.includes(quote)) {
+      // Single quotes mark emphasis only when the wrapped words are grounded or conceal an identity (2026-12-08).
+      if (/^['‘]/u.test(match[0]) && isGroundedEmphasis(match[1], quote, source, body)) continue;
+      failTitle('DAILY_TITLE_QUOTE', '실제 자료와 본문에서 확인되지 않는 인용 제목은 사용할 수 없습니다.');
+    }
   }
   const number = /\d+(?:[,.]\d+)*/gu;
   const sourceNumbers = new Set(source.match(number) || []), bodyNumbers = new Set(body.match(number) || []);
