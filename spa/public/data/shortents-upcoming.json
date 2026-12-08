@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T20:36:13.142Z",
+ "builtAt": "2026-12-08T20:46:16.428Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
    "firstArticleAt": "2026-12-08T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“앨리스 황 외 메가스피드 임원진 다수, 중국 정보기관 접촉”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T20:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309484?sid=104"
+     "title": "“앨리스 황 외 메가스피드 전·현직 임원도 中 정보기관 접촉”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571156?sid=104"
     },
     {
-     "title": "\"엔비디아 칩, 메가스피드 통해 中으로\"…美, 中기업인 기소",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T20:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422378?sid=101"
+     "title": "\"앨리스 황 외 메가스피드 임원진 다수, 중국 정보기관 접촉\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444073?sid=104"
     },
     {
-     "title": "미 법무부, 엔비디아 칩 서버 25억달러 중국 밀반출 공모 추가 기소…메...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T20:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003355"
+     "title": "\"메가스피드 전·현직 임원 다수 中정보기관 접촉\"…엔비디아 스캔들 확...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T20:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853732?sid=104"
     }
    ]
   },
@@ -48,38 +48,38 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T19:07:00.000Z",
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T19:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美재무 \"이란 경제, 붕괴 가속 단계…다음 100일은 심판\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T20:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422381?sid=104"
+    },
+    {
+     "title": "美 재무 \"이란, 보복 공격 시 파괴적 대응 직면할 것\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-08T20:38:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467206"
+    },
     {
      "title": "이란, 여성 오토바이 허용 이틀 만에 '히잡 착용' 집중 단속",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T19:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409079?sid=104"
-    },
-    {
-     "title": "이란, 공공장소 '히잡 위반' 단속...전쟁·경제난 속 내부 통제",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T19:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444061?sid=104"
-    },
-    {
-     "title": "美 재무장관 \"이란 경제 대공황 수준…보복 공격 때 파괴적 대응\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-08T19:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853729?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1649,
-  "matched": 875,
-  "avgLeadMin": 590,
+  "flagged": 1648,
+  "matched": 874,
+  "avgLeadMin": 591,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
