@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T04:30:55.649Z",
+ "builtAt": "2026-12-08T04:40:58.792Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 대통령 국무회의",
+   "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 11,
-   "press": 31,
-   "firstArticleAt": "2026-12-08T03:03:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-08T03:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 “연기금 벤처투자 참여 유도”…모험자본 활성화 주문",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-08T04:28:00.000Z",
-     "link": "https://www.viva100.com/article/20261208500696"
+     "title": "트럼프, 11일 셧다운 땐 아시아·유럽 주둔 미군 이동하고 대외 원조 끊...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-08T04:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181374"
     },
     {
-     "title": "李 대통령 \"모태펀드, 진짜 벤처 해야…빚 문제는 복지 정책으로\"[종합...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-08T04:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658234"
+     "title": "트럼프 \"연방정부 셧다운 땐 한국·일본도 영향받을 것\"",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-08T04:40:00.000Z",
+     "link": "http://www.breaknews.com/1257751"
     },
     {
-     "title": "'빚 때문?' 제주 일가족 3명 사망…이 대통령, 채무 지원 검토 당부",
-     "press": "jejusori.net",
-     "publishedAt": "2026-12-08T04:28:00.000Z",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509068"
+     "title": "트럼프 \"예산안 무산돼 셧다운되면 해외 미군 이동\"",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-08T04:32:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55651"
+    }
+   ]
+  },
+  {
+   "keyword": "착한소주 1990 출시에요.",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 9,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T03:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 선양소주, 대용량 ‘착한소주 1990’ 출시",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-08T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063380?sid=101"
+    },
+    {
+     "title": "[포토] 선양소주, 640ml ‘착한소주 1990’ 출시",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-08T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063379?sid=101"
+    },
+    {
+     "title": "[포토] 선양소주, ‘착한소주 1990’ 출시",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-08T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063378?sid=101"
     }
    ]
   },
@@ -47,74 +80,43 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-08T03:01:00.000Z",
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 투자 훈풍에 생산·설비투자 호조…소비는 부진",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-08T04:38:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092674"
+    },
+    {
+     "title": "KDI \"소비 개선세 약화...관련 업종 생산·고용으로 파급\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443725?sid=101"
+    },
     {
      "title": "KDI “AI 중심 경기 확장 이어가나 부문별 격차 지속”",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-08T04:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003706971?sid=101"
-    },
-    {
-     "title": "KDI “AI 호황에 경기 확장…소비 개선세는 약화”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690572?sid=101"
-    },
-    {
-     "title": "AI가 끌어올린 경기, 소비 회복세는 약화…20대 고용률 1.2%p 하락",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734093?sid=101"
     }
    ]
   },
   {
-   "keyword": "트럼프 셧다운 미군 이동",
+   "keyword": "정가네 류승룡, 송아지와 우유 연기",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-08T03:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"美국방, 셧다운 틈타 우크라 지원 끊고 유럽 미군 철수 추진\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163887?sid=104"
-    },
-    {
-     "title": "美국방 ‘셧다운 시 우크라 지원 중단, 유럽 미군 철수 검토’ 압박",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003570922?sid=104"
-    },
-    {
-     "title": "美, 연말 셧다운 임박…트럼프 \"해외 미군 철수\" 압박",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934143?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "정가네 류승룡 옹성우 추천",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T03:04:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-08T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -131,42 +133,10 @@
      "link": "http://withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41213"
     },
     {
-     "title": "류승룡·박해준의 원수 같은 형제애…새해 극장가 찾는 ‘정가네’ [현...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T04:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003163885"
-    }
-   ]
-  },
-  {
-   "keyword": "착한소주 1990 출시에요.",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 7,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T03:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘착한소주 1990‘ 소개하는 조웅래 선양소주 회장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690574?sid=101"
-    },
-    {
-     "title": "선양소주, ‘착한소주 1990‘ 출시",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-08T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004690573?sid=101"
-    },
-    {
-     "title": "'착한소주 1990' 소개하는 조웅래 선양소주 회장 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559462?sid=101"
+     "title": "천만 배우 류승룡·박해준과 ‘연기 천재’ 송아지의 만남…한겨울 녹일...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-08T04:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001153866"
     }
    ]
   },
@@ -175,13 +145,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-08T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, '전산보안 허위 보고' 정황 포착…중앙선관위 등 압수수색",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-08T04:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261208132108488"
+    },
     {
      "title": "선관위 특검, '보안 보고서 허위 작성 의혹' 중앙선관위 압수수색",
      "press": "news.sbs.co.kr",
@@ -193,12 +169,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-08T03:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002443705?sid=102"
-    },
-    {
-     "title": "특검, 중앙선관위 추가 압수수색…\"보안 보고서 허위작성\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559440?sid=102"
     }
    ]
   },
@@ -208,7 +178,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-08T03:23:00.000Z",
    "exclusive": false,
@@ -237,10 +207,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1829,
-  "matched": 959,
-  "avgLeadMin": 585,
+  "flagged": 1825,
+  "matched": 960,
+  "avgLeadMin": 583,
   "recent": [
+   {
+    "keyword": "이호재 배우",
+    "hitKeyword": "이호재 별세 발인",
+    "hitAt": "2026-12-08T13:30:00+09:00",
+    "leadMin": 441
+   },
+   {
+    "keyword": "이호재 배우 오늘 영면",
+    "hitKeyword": "이호재 별세 발인",
+    "hitAt": "2026-12-08T13:30:00+09:00",
+    "leadMin": 280
+   },
+   {
+    "keyword": "일기예보",
+    "hitKeyword": "헴스워스 일기예보 출연",
+    "hitAt": "2026-12-08T13:30:00+09:00",
+    "leadMin": 280
+   },
+   {
+    "keyword": "故 이호재 마지막 무대 발인",
+    "hitKeyword": "이호재 별세 발인",
+    "hitAt": "2026-12-08T13:30:00+09:00",
+    "leadMin": 240
+   },
    {
     "keyword": "리센느 미나미 MC 확정",
     "hitKeyword": "SBS 연기대상 MC 확정",
@@ -276,30 +270,6 @@
     "hitKeyword": "이혜영 이상민 영상편지",
     "hitAt": "2026-12-08T12:30:00+09:00",
     "leadMin": 29
-   },
-   {
-    "keyword": "두 번째 시그널",
-    "hitKeyword": "두번째 시그널 시청률",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 250
-   },
-   {
-    "keyword": "두번째 시그널 4% 출발",
-    "hitKeyword": "두번째 시그널 시청률",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 119
-   },
-   {
-    "keyword": "두번째 시그널 4%로 출발",
-    "hitKeyword": "두번째 시그널 시청률",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 109
-   },
-   {
-    "keyword": "이상대 PBA 64강행",
-    "hitKeyword": "이상대 PBA 역대 3위",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 109
    }
   ]
  }
