@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:44:35.321Z",
+ "builtAt": "2026-12-08T15:54:38.346Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "장현성",
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-08T14:16:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-08T14:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,13 +48,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T14:15:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-08T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "6가지 탄핵 사유 생중계…오늘 탄핵안 발의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T15:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409067?sid=100"
+    },
     {
      "title": "조경태 “조희대, 내란 입장 표명 안 한다면 자격 없어…자진 사퇴해야...",
      "press": "joongang.co.kr",
@@ -66,12 +72,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-08T15:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004014190?sid=110"
-    },
-    {
-     "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444033?sid=100"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-08T14:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-08T15:50:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158173"
+    },
     {
      "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
      "press": "news.sbs.co.kr",
@@ -98,20 +104,79 @@
      "press": "businessplus.kr",
      "publishedAt": "2026-12-08T15:20:00.000Z",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121158"
+    }
+   ]
+  },
+  {
+   "keyword": "공무원시험",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T14:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울시 공무원 시험도 AI?",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-08T15:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014244?sid=102"
     },
     {
-     "title": "현대카드 가맹점주 약 80만 명 정보 유출 정황…적립률 조회서 대량 조...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-08T15:18:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630320"
+     "title": "올해 서울시 공무원시험 고득점자 급증…AI 부정행위 검증 촉구",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-08T15:20:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=63740"
+    },
+    {
+     "title": "서울시, 7급 공무원 시험 고득점자 급증 지적에 \"이례적 수준 아냐\"",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-08T14:32:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197900"
+    }
+   ]
+  },
+  {
+   "keyword": "교통",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T14:48:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "3년간 교통사고 640건·사상자 2,005명⋯겨울철 강원 고속도로 ‘비상’",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-08T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001236536?sid=102"
+    },
+    {
+     "title": "울산 교통망 확충에도 수도권 쏠림은 여전",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-08T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074718"
+    },
+    {
+     "title": "강원특별자치도, 광역교통시행계획 사상 첫 이름 올려…초광역망 길 열...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-08T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001236444?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1648,
-  "matched": 884,
+  "flagged": 1649,
+  "matched": 883,
   "avgLeadMin": 594,
   "recent": [
    {
