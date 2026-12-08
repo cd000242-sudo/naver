@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T03:50:37.852Z",
+ "builtAt": "2026-12-08T04:00:44.450Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "이재명 대통령 국무회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 50,
-   "recent20": 3,
-   "press": 43,
-   "firstArticleAt": "2026-12-08T02:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"정파적 선동·극단적 주장에 시간 허비할 수 없어\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-08T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469424?sid=100"
-    },
-    {
-     "title": "이재명 대통령 \"정파적 선동에 시간 허비할 수 없어\"...여야에 민생 협...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-08T03:40:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325465"
-    },
-    {
-     "title": "이재명 대통령 \"일가족이 죽음 선택해야 할 만큼 갚을 수 없다면 빚 면...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-08T03:34:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245443"
-    }
-   ]
-  },
   {
    "keyword": "법무부 촉법소년 13세 하향",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 37,
+   "articles90": 32,
    "recent20": 2,
-   "press": 34,
-   "firstArticleAt": "2026-12-08T02:22:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-08T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'형사처벌 대신 보호처분' 촉법소년 한 살 줄인다…약 70년만",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486399?sid=102"
+    },
     {
      "title": "촉법소년 기준 연령 14세→13세 하향 추진",
      "press": "news.ebs.co.kr",
@@ -66,44 +40,6 @@
      "press": "fntoday.co.kr",
      "publishedAt": "2026-12-08T03:38:00.000Z",
      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404521"
-    },
-    {
-     "title": "정부, 촉법소년 상한 만 14세 미만→13세 미만 추진",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-12-08T03:30:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61652"
-    }
-   ]
-  },
-  {
-   "keyword": "선관위 특검 압수수색",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T02:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선관위 특검, '보안 보고서 허위 작성' 압수수색",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T03:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002443705?sid=102"
-    },
-    {
-     "title": "특검, 중앙선관위 추가 압수수색…\"보안 보고서 허위작성\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559440?sid=102"
-    },
-    {
-     "title": "선관위 특검, 중앙선관위 압수수색…'보안 보고서 허위 작성' 정황 포착",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-08T03:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732781"
     }
    ]
   },
@@ -112,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
+   "articles90": 19,
+   "recent20": 2,
+   "press": 19,
    "firstArticleAt": "2026-12-08T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "KDI \"韓 경제, AI 인프라 투자 중심 경기 확장 지속\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-08T03:58:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905934"
+    },
     {
      "title": "KDI \"경기 확장 국면\" 진단에도 \"소비 회복세 약화\"·양극화 뚜렷",
      "press": "gokorea.kr",
@@ -130,23 +72,49 @@
      "press": "taxtimes.co.kr",
      "publishedAt": "2026-12-08T03:04:00.000Z",
      "link": "https://www.taxtimes.co.kr/news/article.html?no=278149"
-    },
-    {
-     "title": "KDI \"AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T03:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448536"
     }
    ]
   },
   {
-   "keyword": "ELS 손실 설명",
+   "keyword": "발언하는 이재명 대통령",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
+   "articles90": 20,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-08T02:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령 \"정파적 선동에 시간 허비할 수 없어\"...여야에 민생 협...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-08T03:40:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325465"
+    },
+    {
+     "title": "李 대통령 \"분식회계 느낌 … 수익률 8.6% 모태펀드 필요 없다\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-08T03:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850163.html"
+    },
+    {
+     "title": "[이슈] 李대통령 만찬 뒤 金 \"민생으로 가자\" 鄭 \"할 말 다 했다\"…'석청...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-08T03:12:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750227"
+    }
+   ]
+  },
+  {
+   "keyword": "ELS 손실 설명 가이드라인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
    "firstArticleAt": "2026-12-08T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -158,16 +126,16 @@
      "link": "https://www.raonnews.com/news/article.html?no=63445"
     },
     {
+     "title": "금융당국, ‘투자성 상품 설명 가이드라인’ 마련… 복잡한 상품은 손실...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-08T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014085?sid=101"
+    },
+    {
      "title": "ELS·커버드콜 ETF, 수익보다 손실부터 설명한다",
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-08T03:02:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448535"
-    },
-    {
-     "title": "서명만 하면 끝? 앞으로 ELS 가입 땐 ‘손실 구조’ 퀴즈 푼다",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-08T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835864?sid=101"
     }
    ]
   },
@@ -204,66 +172,34 @@
    ]
   },
   {
-   "keyword": "박인비",
+   "keyword": "선관위 특검 압수수색",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-08T02:21:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-08T02:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박인비, 골프 명예의 전당 입회…박세리 이어 韓두 번째",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T03:47:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/016/0002734074"
+     "title": "선관위 특검, '보안 보고서 허위 작성' 압수수색",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T03:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443705?sid=102"
     },
     {
-     "title": "박인비, 세계 골프 명예의 전당 입회...\"마지막 소망 이뤘다\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-08T03:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261208000659"
-    },
-    {
-     "title": "‘골든 커리어 그랜드슬램’ 박인비, 세계 골프 명예의 전당 입회",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T03:40:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/056/0012308926"
-    }
-   ]
-  },
-  {
-   "keyword": "정가네 류승룡 옹성우 추천",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T02:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"30년 의절 형제, 소로 하나 되다\"...류승룡·박해준, 유쾌하고 따뜻한 ...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-08T03:48:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61912"
-    },
-    {
-     "title": "\"흥행 자신\"…'정가네', 류승룡·박해준이 그릴 뜨거운 가족애(종합)",
+     "title": "특검, 중앙선관위 추가 압수수색…\"보안 보고서 허위작성\"",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000559437"
+     "publishedAt": "2026-12-08T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559440?sid=102"
     },
     {
-     "title": "“따뜻한 영화”...류승룡 박해준 ‘정가네’로 새해 정조준 [현장 LIVE]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-08T03:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005774860"
+     "title": "선관위 특검, 중앙선관위 압수수색…'보안 보고서 허위 작성' 정황 포착",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-08T03:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732781"
     }
    ]
   },
@@ -272,30 +208,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 28,
+   "recent20": 5,
+   "press": 8,
    "firstArticleAt": "2026-12-08T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "선양소주, 소비자 부담 줄인 '착한소주 1990' 출시 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559444?sid=101"
+     "title": "[포토]선양소주, 착한소주 990 후속작 '착한소주1990' 출시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422014?sid=103"
     },
     {
-     "title": "[포토] 선양소주, 1990원짜리 640mL 페트 소주 출시",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-08T03:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261208122745357"
+     "title": "[포토]동네슈퍼 전용 착한소주 1990 출시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422015?sid=103"
     },
     {
-     "title": "[포토] 선양소주, 소비자 부담 줄인 '착한소주 1990' 출시",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-08T03:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261208121800345"
+     "title": "[포토]착한소주 1990 출시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T03:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422012?sid=103"
     }
    ]
   },
@@ -304,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T02:24:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T02:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -330,43 +266,11 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000934123?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "수학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T02:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국세청, 수학강사 정승제와 청년 대상 '세금수업' 개설",
-     "press": "intn.co.kr",
-     "publishedAt": "2026-12-08T02:34:00.000Z",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000802"
-    },
-    {
-     "title": "한준호 ‘수학경시대회 입상·투포환 1위’ 이력… “기록에 없어”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-08T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210148?sid=100"
-    },
-    {
-     "title": "“학사모 쓰고 수학여행도”…영등포구, 만학도 470명 모집",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-08T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706938?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1840,
+  "flagged": 1839,
   "matched": 960,
   "avgLeadMin": 591,
   "recent": [
