@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:34:31.699Z",
+ "builtAt": "2026-12-08T15:44:35.321Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 12,
  "candidates": [
   {
    "keyword": "장현성",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T14:07:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-08T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'동상이몽2'양희정, 장현성 연애 때 '의부증' 고백…공연 20번 넘게 봐",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-08T15:34:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630324"
+    },
     {
      "title": "장현성, 갱년기 겪는 ♥아내와 갑작스러운 위기 “벌레 같은 삶 살아”",
      "press": "osen.co.kr",
@@ -34,25 +40,50 @@
      "press": "enews.imbc.com",
      "publishedAt": "2026-12-08T15:24:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000330614"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵안 발의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T14:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조경태 “조희대, 내란 입장 표명 안 한다면 자격 없어…자진 사퇴해야...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571131?sid=100"
     },
     {
-     "title": "장현성 子 준우, 그대로 컸다…명문대생 루틴에 \"캠페인 영상 아냐?\" ('동...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-08T15:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411136"
+     "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-08T15:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014190?sid=110"
+    },
+    {
+     "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T15:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444033?sid=100"
     }
    ]
   },
   {
    "keyword": "현대카드 가맹점주 정보 유출",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T14:06:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T14:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,45 +106,13 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630320"
     }
    ]
-  },
-  {
-   "keyword": "조희대 탄핵안 발의 예정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T14:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조경태 “조희대, 내란 입장 표명 안 한다면 자격 없어…자진 사퇴해야...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-08T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571131?sid=100"
-    },
-    {
-     "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444033?sid=100"
-    },
-    {
-     "title": "민주 '曺 탄핵안' 오늘 발의…\"이번 주 지체없이 추진\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934350?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1651,
-  "matched": 888,
-  "avgLeadMin": 606,
+  "flagged": 1648,
+  "matched": 884,
+  "avgLeadMin": 594,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
