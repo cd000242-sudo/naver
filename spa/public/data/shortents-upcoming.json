@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T21:26:29.233Z",
+ "builtAt": "2026-12-08T21:36:32.892Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-08T20:02:00.000Z",
+   "firstArticleAt": "2026-12-08T20:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"메가스피드, 엔비디아 칩 '유출창구'\"…美 법무부, 中 사업가 추가 기...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-08T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452625?sid=104"
+    },
     {
      "title": "앨리스 황 외 임직원도 中정보기관 접촉 의혹…美정보당국 조사",
      "press": "biz.sbs.co.kr",
@@ -33,115 +39,14 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T21:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409091?sid=104"
-    },
-    {
-     "title": "\"젠슨 황 불륜 상대 앨리스 황의 남편도 중국 정보원\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218280?sid=104"
     }
    ]
   },
   {
-   "keyword": "트럼프 셧다운 미군 이동",
+   "keyword": "유엔, 조희대 탄핵 우려",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T20:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우크라 지원 끊겠다는 트럼프…젤렌스키 “러시아 압박해야”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-08T21:24:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612090011"
-    },
-    {
-     "title": "美 12일 셧다운 위기…하원, 예산 내년 3월까지 연장 추진",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-08T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548320?sid=101"
-    },
-    {
-     "title": "미 하원, 셧다운 방지용 임시예산안 마련...\"내년 3월까지 연장\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444074?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "위성락 핵잠 추동력 만들 것",
-   "sources": [
+    "signal.bz",
     "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T20:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "위성락 “핵잠 등 현안 추동력 만들 것…한반도 상황 공유해야”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309491?sid=104"
-    },
-    {
-     "title": "G20 앞 위성락 방미‥\"핵잠·전작권 추동력 만들 것\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540841?sid=100"
-    },
-    {
-     "title": "위성락 “1년간 지체된 핵잠·농축·재처리 논의 추동력 만들 것”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-08T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002835997?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 이란 경제 제재",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T20:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이란 대공황 상태\"‥임시 휴업에 '히잡 단속'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540843?sid=104"
-    },
-    {
-     "title": "미 재무 \"이란 경제붕괴 '대공황'…미 공격하면 파괴적 대응\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-08T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981803?sid=104"
-    },
-    {
-     "title": "美재무 \"이란 경제, 붕괴 가속 단계…다음 100일은 심판\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T20:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422381?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "유엔 특별보고관, 조희대 탄핵 우려",
-   "sources": [
-    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -151,16 +56,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309490?sid=100"
-    },
-    {
      "title": "유엔 특별보고관, 조희대 탄핵 추진에 우려...\"사법부 독립과 법치주의...",
      "press": "newspim.com",
      "publishedAt": "2026-12-08T21:05:00.000Z",
      "link": "https://www.newspim.com/news/view/20261209000007"
+    },
+    {
+     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309490?sid=100"
     },
     {
      "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"",
@@ -169,14 +74,58 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000656157?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "현대카드 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T20:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페이코 600만 명 정보 유출‥카드사도 뚫렸다",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540846?sid=102"
+    },
+    {
+     "title": "현대카드도 뚫렸다…가맹점주 80만명 개인정보 유출 정황",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-08T21:00:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325601"
+    },
+    {
+     "title": "현대카드, 가맹점주 개인정보 유출…80만건 규모 정황",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-08T20:40:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092841"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1650,
-  "matched": 873,
-  "avgLeadMin": 590,
+  "matched": 874,
+  "avgLeadMin": 583,
   "recent": [
+   {
+    "keyword": "트럼프 셧다운 미군 이동",
+    "hitKeyword": "트럼프 셧다운 경고",
+    "hitAt": "2026-12-09T06:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "뉴진스 해린 혜인 컴백",
+    "hitKeyword": "뉴진스 2인조 복귀",
+    "hitAt": "2026-12-09T06:30:00+09:00",
+    "leadMin": 14
+   },
    {
     "keyword": "철도노조 총파업 결의대회",
     "hitKeyword": "철도노조 총파업 예고",
@@ -224,18 +173,6 @@
     "hitKeyword": "뉴진스 2인 활동 재개",
     "hitAt": "2026-12-08T17:00:00+09:00",
     "leadMin": 4630
-   },
-   {
-    "keyword": "엔비디아",
-    "hitKeyword": "엔비디아 테터 증언",
-    "hitAt": "2026-12-08T16:30:00+09:00",
-    "leadMin": 2007
-   },
-   {
-    "keyword": "청년",
-    "hitKeyword": "청년 결혼 부채 증가",
-    "hitAt": "2026-12-08T16:00:00+09:00",
-    "leadMin": 4178
    }
   ]
  }
