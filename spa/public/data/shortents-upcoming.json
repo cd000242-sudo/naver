@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T20:26:09.972Z",
+ "builtAt": "2026-12-08T20:36:13.142Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "한준호",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T19:32:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “한중 FTA 직접 협상” 허언 논란… 육아휴직 중엔 유학",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-08T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707154?sid=100"
-    },
-    {
-     "title": "[단독] 한준호 행안장관 후보자, '뇌물수수' 혐의로도 고발",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218265?sid=102"
-    },
-    {
-     "title": "[사설] '가짜 인생' 한준호 장관 임명 강행 시 조기 레임덕뿐",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-08T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001044769?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵안 이번 주 처리",
+   "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-08T19:35:00.000Z",
+   "firstArticleAt": "2026-12-08T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, 조희대 대법원장 탄핵안 ‘이번 주 처리’ 방침",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063516?sid=100"
+     "title": "“앨리스 황 외 메가스피드 임원진 다수, 중국 정보기관 접촉”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T20:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309484?sid=104"
     },
     {
-     "title": "초유의 대법원장 탄핵 이번주 처리",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-08T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707148?sid=100"
+     "title": "\"엔비디아 칩, 메가스피드 통해 中으로\"…美, 中기업인 기소",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-08T20:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422378?sid=101"
     },
     {
-     "title": "민주, 曺 탄핵안 오늘 보고…초유의 대법원장 탄핵심판 초읽기",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-08T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218267?sid=100"
+     "title": "미 법무부, 엔비디아 칩 서버 25억달러 중국 밀반출 공모 추가 기소…메...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T20:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003355"
     }
    ]
   },
@@ -109,7 +77,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1648,
+  "flagged": 1649,
   "matched": 875,
   "avgLeadMin": 590,
   "recent": [
