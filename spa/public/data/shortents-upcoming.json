@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:34:52.862Z",
+ "builtAt": "2026-12-08T16:44:55.746Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -44,6 +44,38 @@
    ]
   },
   {
+   "keyword": "유엔 특별보고관 탄핵 우려",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T15:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법 독립 위협… 깊은 우려\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-08T16:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455846"
+    },
+    {
+     "title": "민주당, 조희대 대법원장 탄핵안 처리 앞두고… UN 특별보고관 “깊은 ...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-08T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524611?sid=100"
+    },
+    {
+     "title": "與, 6가지 탄핵 사유 공개… 유엔 특별보고관 “사법부 독립 위협”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-08T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014259?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "교통",
    "sources": [
     "signal.bz",
@@ -79,7 +111,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1646,
+  "flagged": 1647,
   "matched": 879,
   "avgLeadMin": 588,
   "recent": [
