@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T04:10:48.183Z",
+ "builtAt": "2026-12-08T04:20:52.515Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 16,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 대통령 국무회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-08T02:41:00.000Z",
+   "articles90": 31,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-08T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"빚 때문에 죽는 사람 너무 많아...부채 문제, 주요 과제로 다...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-08T04:06:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569661"
+     "title": "정치권 정쟁 격화에 \"대통령도 인내심 바닥\"",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-08T04:18:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315929"
     },
     {
-     "title": "이 대통령 \"일가족이 죽음 선택할 정도 빚이면 면책하는 게 맞아\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408890?sid=100"
+     "title": "李 대통령 \"일가족 죽음 선택할 정도의 빚이면 면책해야\"",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-08T04:16:00.000Z",
+     "link": "https://www.insight.co.kr/news/585270"
     },
     {
-     "title": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T04:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448545"
+     "title": "李대통령이 울컥한 이유…“빚 때문에 죽는 사람 너무 많아”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-08T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001889920?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 1,
-   "press": 20,
+   "press": 21,
    "firstArticleAt": "2026-12-08T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "KDI \"반도체 초호황에도 소비 약화, 내수 고용 악화\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-08T04:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240210"
+    },
     {
      "title": "KDI \"韓 경제, AI 인프라 투자 중심 경기 확장 지속\"",
      "press": "newsworks.co.kr",
@@ -65,12 +71,6 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-08T03:46:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888563"
-    },
-    {
-     "title": "KDI \"AI 인프라 투자 중심 경기 확장…부문별 격차는 지속\"",
-     "press": "taxtimes.co.kr",
-     "publishedAt": "2026-12-08T03:04:00.000Z",
-     "link": "https://www.taxtimes.co.kr/news/article.html?no=278149"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 4,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-08T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美국방 ‘셧다운 시 우크라 지원 중단, 유럽 미군 철수 검토’ 압박",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003570922?sid=104"
+    },
     {
      "title": "美, 연말 셧다운 임박…트럼프 \"해외 미군 철수\" 압박",
      "press": "yonhapnewstv.co.kr",
@@ -97,12 +103,6 @@
      "press": "naeil.com",
      "publishedAt": "2026-12-08T04:04:00.000Z",
      "link": "https://www.naeil.com/news/read/611587?ref=naver"
-    },
-    {
-     "title": "트럼프, 해외서 미군 뺀다더니 지시문까지 준비…주한미군 2만 8500명은...",
-     "press": "nownews.seoul.co.kr",
-     "publishedAt": "2026-12-08T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003706960?sid=104"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T02:46:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-08T03:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T02:41:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, '보안 보고서 허위 작성 의혹' 중앙선관위 압수수색",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T04:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408893?sid=102"
+    },
     {
      "title": "선관위 특검, '보안 보고서 허위 작성' 압수수색",
      "press": "ytn.co.kr",
@@ -161,76 +167,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-08T03:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000559440?sid=102"
-    },
-    {
-     "title": "선관위 특검, 중앙선관위 압수수색…'보안 보고서 허위 작성' 정황 포착",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-08T03:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732781"
-    }
-   ]
-  },
-  {
-   "keyword": "착한소주 1990 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 7,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T02:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]선양소주, 대용량 '착한소주 1990' 출시",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T04:06:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003097"
-    },
-    {
-     "title": "[포토]조웅래 회장, 동네수퍼 전용 '착한소주 1990' 선봬",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T04:04:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003096"
-    },
-    {
-     "title": "[포토]선양소주, 640ml 대용량 '착한소주 1990' 출시",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-08T04:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003095"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T03:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배정남 맞아? 도끼 들고 살벌한 눈빛…파격 비주얼로 첫 등장 ('신의 구...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-08T04:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788036"
-    },
-    {
-     "title": "‘문무’ 턱밑 추격 ‘신의 구슬’ 첫방부터 휘몰아치더니 이러다 일 내...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-08T03:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195414"
-    },
-    {
-     "title": "‘신의 구슬’ 메이킹 보니…안보현·수현 마주 보기만 해도 ‘얼굴합’...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-08T03:54:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181362"
     }
    ]
   },
@@ -239,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-08T03:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피, 2%대 급락 출발 후 상승 반전…이차전지株 강세에 5250선 회복",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-08T04:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658230"
+    },
     {
      "title": "코스피 2%대 급락 출발...서동주 주식 -50% 손실 고백·노무라 증권 목표...",
      "press": "christiantoday.co.kr",
@@ -257,12 +199,6 @@
      "press": "businesskorea.co.kr",
      "publishedAt": "2026-12-08T03:26:00.000Z",
      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283160"
-    },
-    {
-     "title": "코스피, 장중 5,200선 돌파…코스닥도 상승",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934123?sid=101"
     }
    ]
   },
@@ -271,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 3,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-08T02:46:00.000Z",
+   "firstArticleAt": "2026-12-08T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,7 +237,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1834,
+  "flagged": 1832,
   "matched": 960,
   "avgLeadMin": 594,
   "recent": [
