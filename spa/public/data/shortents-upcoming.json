@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:24:48.990Z",
+ "builtAt": "2026-12-08T16:34:52.862Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵안 발의",
+   "keyword": "현대카드 가맹점주 정보 유출",
    "sources": [
     "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당, 오늘 ‘조희대 탄핵안’ 발의…의총서 본회의 처리 시점 논의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309466?sid=100"
-    },
-    {
-     "title": "국민의힘, 오늘 비상 의원총회 소집…‘대법원장 탄핵안 발의’ 대응",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309465?sid=100"
-    },
-    {
-     "title": "與, 조희대 탄핵안 이번주 처리… 심판할 헌재 숙원 법안도 통과",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-08T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014262?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "현대카드 가맹점주 80만 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-08T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 페이코 570만 명·현대카드 가맹점주 정보 유출 수사",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T16:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776330"
+    },
     {
      "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
      "press": "techm.kr",
@@ -66,19 +40,46 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-08T15:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409063?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "교통",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T15:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "행정수도특별법, 국회 국토교통위원회 법안심사소위원회 다시 한 번 미...",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-08T16:30:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=733136"
     },
     {
-     "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-08T15:20:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121158"
+     "title": "경기도 광역교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-08T15:56:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=98188"
+    },
+    {
+     "title": "3년간 교통사고 640건·사상자 2,005명⋯겨울철 강원 고속도로 ‘비상’",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-08T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001236536?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1647,
+  "flagged": 1646,
   "matched": 879,
   "avgLeadMin": 588,
   "recent": [
