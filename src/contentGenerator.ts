@@ -96,6 +96,7 @@ import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './conte
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
 import { selectBestTitleCandidate } from './content/titleCandidateSelection.js';
+import { isHomefeedQuoteGrounded } from './content/homefeedTitleRank.js';
 import { normalizeSummaryRows, appendSummaryTable } from './content/summaryTable.js';
 import { stripSourceNoise } from './content/sourceNoiseFilter.js';
 import {
@@ -428,7 +429,7 @@ import {
   buildTitleRetryFeedback,
 } from './contentTitleQuality';
 // [Phase 3-9/v2.10.147] evaluateTitleQuality 추출
-import { evaluateTitleQuality } from './contentTitleEvaluator';
+import { evaluateTitleQuality, evaluateTitleQualityDetailed } from './contentTitleEvaluator';
 // [Phase 3-10~11/v2.10.148~149] review helper 5개 추출
 import {
   isReviewArticleType,
@@ -7364,6 +7365,13 @@ async function generateStructuredContentInternal(
                 source.categoryHint as string | undefined,
                 source.articleType,
               ).score,
+              // [2026-12-08] Homefeed picks by gate issues -> hook devices -> the uncapped score (the 0~100 score ties at 100).
+              scoreTitleRaw: (t) => evaluateTitleQualityDetailed(t, titleKeyword, mode, source.categoryHint as string | undefined, source.articleType).rawScore,
+              // [2026-12-08] A double-quoted fragment in a homefeed title must be in the collected source or the written body.
+              isQuoteGrounded: (t) => isHomefeedQuoteGrounded(t, [
+                source.rawText, source.title, parsed.introduction, parsed.bodyPlain, parsed.conclusion,
+                JSON.stringify(parsed.headings ?? '').replace(/\\[nrt]/g, ' '),
+              ]),
             });
             if (pick.changed) {
               console.log(

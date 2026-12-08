@@ -15,6 +15,7 @@
  */
 
 import { isWithinTitleLength, measureTitleWidth, resolveTitleLengthRange } from './titleLengthPolicy.js';
+import { titleHasClicheWord } from './titleClicheMatch.js';
 
 export type CTRCategory =
   | 'food'         // 맛집·카페·요리
@@ -411,7 +412,8 @@ export function scoreTitleForHomefeed(title: string, categoryHint?: string): {
 
   // 4. AI 뻔한 표현 감지 (강력 감점)
   const aiCliche = ['충격', '경악', '소름', '폭로', '반전 주의', '실화', '대박', '난리', '공개', '이럴 수가'];
-  const cliHits = aiCliche.filter(w => t.includes(w));
+  // [2026-12-08] '공개' counts only in its ad tone (전격 공개 · 대공개 · 공개!) — "…공개한 뒤" is an ordinary sentence.
+  const cliHits = aiCliche.filter(w => titleHasClicheWord(t, w));
   if (cliHits.length === 0) {
     breakdown['AI 클리셰 없음'] = 20;
   } else {

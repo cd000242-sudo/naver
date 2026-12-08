@@ -45,7 +45,10 @@ describe('homefeed base.prompt carries the guide rules', () => {
   it('title rules: two-part build, first 10 characters, reveal the twist, banned words', () => {
     expect(base).toContain('[후킹 장치] + [키워드·구체 정보] 2단');
     expect(base).toContain('앞 10자 안에');
-    expect(base).toMatch(/「알고 보니」[^\n]*제목 안에서 밝히고/);
+    // [2026-12-08] The "reveal the twist inside the title / no misreading-only title" line became "a flipped context is
+    //   allowed when the body makes it 'not wrong'; only a claim the body denies is banned" (homefeedTitleHookRules.ts rule 3, 6).
+    expect(base).toMatch(/「알고 보니」[^\n]*틀린 말은 아니네[^\n]*본문이 부정하는 단정만 쓰지 않는다/);
+    expect(base).not.toMatch(/「알고 보니」[^\n]*제목 안에서 밝히고/);
     expect(base).toMatch(/비하·조롱, 외모 낙인[^\n]*투자 권유[^\n]*제목에 쓰지 않는다/);
   });
 

@@ -48,7 +48,7 @@ export interface TitleLengthVerdict {
  *
  * 상한 숫자는 그대로 둔다 — 순한글 제목은 예전과 똑같이 걸리고, 섞인 제목에만 여유가 생긴다.
  */
-import { countHomefeedTitleHookSignals, STRONG_HOOK_SIGNALS } from './homefeedTitleHookFloor.js';
+import { countHomefeedTitleHookSignals, hasDoubleQuote, STRONG_HOOK_SIGNALS } from './homefeedTitleHookFloor.js';
 
 const NARROW_WIDTH = 0.5;
 
@@ -108,6 +108,22 @@ const RANGES: Record<string, TitleLengthRange> = {
   mate: { min: 25, max: 40 },
 };
 
+/** [2026-12-08 owner rule 7] A homefeed title that carries a quote hook may be written up to this width. */
+export const HOMEFEED_QUOTE_HOOK_MAX_WIDTH = 45;
+
+/**
+ * True when a homefeed title runs past the feed's cut-off without a hook strong enough to be worth it:
+ * wider than the range max, with fewer than STRONG_HOOK_SIGNALS devices, and not a quote hook within 45.
+ * One place for the three callers (evaluator, critical-issue validator, candidate re-selection).
+ */
+export function isHomefeedTitleOverLength(title: string | undefined): boolean {
+  const text = String(title || '').trim();
+  const width = measureTitleWidth(text);
+  if (width <= RANGES.homefeed.max) return false;
+  if (countHomefeedTitleHookSignals(text) >= STRONG_HOOK_SIGNALS) return false;
+  return !(hasDoubleQuote(text) && width <= HOMEFEED_QUOTE_HOOK_MAX_WIDTH);
+}
+
 export function resolveTitleLengthRange(mode: TitleLengthMode | undefined): TitleLengthRange {
   const key = String(mode || '').trim();
   return RANGES[key] || FALLBACK;
@@ -147,7 +163,7 @@ export function isWithinTitleLength(
     // 짧은 쪽은 무조건 탈락(0.69배). 긴 쪽은 후킹이 강하면 통과시킨다 —
     // 후보 재선정이 여기서 긴 후킹 제목을 짧은 것으로 되돌리면 상한 완화가 무의미해진다.
     if (status === 'under') return false;
-    if (status === 'over') return countHomefeedTitleHookSignals(String(title || '')) >= STRONG_HOOK_SIGNALS;
+    if (status === 'over') return !isHomefeedTitleOverLength(title);
     return true;
   }
   return status !== 'over';

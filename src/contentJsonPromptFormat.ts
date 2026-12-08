@@ -113,6 +113,26 @@ const SURPRISING_FACT_FIELD = JSON.stringify(
   + '자료에 있는 것만 쓰고, 훑어도 어긋남이 없으면 "자료 내 의외 지점 없음"이라 적는다',
 );
 
+/**
+ * [2026-12-08 owner] Homefeed asks for five title candidates (more hooks to pick the pressable one from); the title review
+ * chain accepts 3~5, and no validator or chip row caps the count. Every other mode stays at three.
+ */
+const HOMEFEED_TITLE_CANDIDATE_COUNT = 5;
+const DEFAULT_TITLE_CANDIDATE_COUNT = 3;
+
+function titleCandidateCountFor(mode: PromptMode): number {
+  return mode === 'homefeed' ? HOMEFEED_TITLE_CANDIDATE_COUNT : DEFAULT_TITLE_CANDIDATE_COUNT;
+}
+
+/** JSON example rows for titleCandidates: scores step down by 5 from 95; whyClick only where the mode asks for it. */
+function buildTitleCandidateRows(titleLength: string, count: number, withWhyClick: boolean): string {
+  const rows = Array.from({ length: count }, (_, index) => {
+    const whyClick = withWhyClick ? ', "whyClick": "이 제목을 본 사람이 클릭하는 이유 1문장"' : '';
+    return `    {"text": "제목 ${index + 1} (${titleLength})", "score": ${95 - index * 5}${whyClick}}`;
+  });
+  return `\n${rows.join(',\n')}`;
+}
+
 function buildPreWritingAnalysisSchema(mode: PromptMode, usesIssueStorySkeleton: boolean, todayLabel: string): string {
   const common = `
     "coreSubject": "입력 자료의 핵심을 1문장으로 (자료에 있는 것만)",
@@ -127,7 +147,7 @@ function buildPreWritingAnalysisSchema(mode: PromptMode, usesIssueStorySkeleton:
       "relativeExpressions": ["자료가 쓴 \\"오는 17일\\" \\"다음 달\\" \\"이번 주\\" 같은 상대 표현. 본문에는 이것을 그대로 옮기지 않고 절대 날짜로 바꿔 쓴다"]
     },`;
   const title = `
-    "titleRationale": "titleCandidates 3개가 각각 어떤 각도·어떤 근거를 쓰는지, 도입이 그 약속을 어떻게 갚는지 1~2문장"`;
+    "titleRationale": "titleCandidates ${titleCandidateCountFor(mode)}개가 각각 어떤 각도·어떤 근거를 쓰는지, 도입이 그 약속을 어떻게 갚는지 1~2문장"`;
   const image = `,
     "imageDirection": "글 전체 이미지 톤·소재 1문장 — 각 headings[].imagePrompt 는 그 소제목 본문의 구체 장면에서 도출한다"`;
 
@@ -168,9 +188,9 @@ function buildPreWritingAnalysisSchema(mode: PromptMode, usesIssueStorySkeleton:
 
 function buildPreWritingAnalysisDirective(mode: PromptMode, usesIssueStorySkeleton: boolean): string {
   const issueExtra = usesIssueStorySkeleton ? `
-- titleCandidates 3개는 preWritingAnalysis.curiosityGaps 에서 나와야 하며, 서로 다른 제목 공식을 쓴다.
+- titleCandidates ${titleCandidateCountFor(mode)}개는 preWritingAnalysis.curiosityGaps 에서 나와야 하며, 서로 다른 제목 공식을 쓴다.
 - unconfirmed 에 넣은 사안은 제목·도입의 궁금증 소재로 쓰지 않는다(홈판 실존 인물 안전 규율과 동일).` : `
-- titleCandidates 3개는 preWritingAnalysis 의 추론(독자 상황·핵심 질문)에서 나와야 하며, 서로 다른 각도를 쓴다.${mode === 'homefeed' ? `
+- titleCandidates ${titleCandidateCountFor(mode)}개는 preWritingAnalysis 의 추론(독자 상황·핵심 질문)에서 나와야 하며, 서로 다른 각도를 쓴다.${mode === 'homefeed' ? `
 - 홈판은 검색 결과가 아니라 피드 노출면이다 — 각 후보가 스크롤 중 어느 지점에서 멈춤을 만드는지 titleRationale 에 적는다.` : ''}`;
   const homefeedClickContract = mode === 'homefeed' ? `
 - [클릭 사유가 제목의 출발점] 모든 titleCandidates 는 preWritingAnalysis.clickReason 에서 출발한다.
@@ -449,13 +469,11 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
 
 {${buildPreWritingAnalysisSchema(mode, usesIssueStorySkeleton, todayLabel)}
   "selectedTitle": "제목 1 (${titleLength} — 넘기면 피드·검색에서 뒷부분이 잘려 안 보인다)",
-  "titleCandidates": [${(isHomefeed || mode === 'seo' || mode === 'affiliate' || mode === 'mate' || mode === 'business') ? `
-    {"text": "제목 1 (${titleLength})", "score": 95, "whyClick": "이 제목을 본 사람이 클릭하는 이유 1문장"},
-    {"text": "제목 2 (${titleLength})", "score": 90, "whyClick": "이 제목을 본 사람이 클릭하는 이유 1문장"},
-    {"text": "제목 3 (${titleLength})", "score": 85, "whyClick": "이 제목을 본 사람이 클릭하는 이유 1문장"}` : `
-    {"text": "제목 1 (${titleLength})", "score": 95},
-    {"text": "제목 2 (${titleLength})", "score": 90},
-    {"text": "제목 3 (${titleLength})", "score": 85}`}
+  "titleCandidates": [${buildTitleCandidateRows(
+    titleLength,
+    titleCandidateCountFor(mode),
+    isHomefeed || mode === 'seo' || mode === 'affiliate' || mode === 'mate' || mode === 'business',
+  )}
   ],
   "finalVerdict": "제목이 던진 질문(독자 상황)에 대한 필자의 판단 1~2문장. 자료에서 확인된 근거로 말하고, 조건에 따라 갈리면 어느 조건에서 어떻게 되는지까지 적는다. 이 판단이 글의 관점이다 — headings 는 이 판단을 향해 쌓고, conclusion 은 여기로 돌아와 필자의 말로 매듭짓는다(문장 복사가 아니다). 본문·conclusion 에 '판정:' 같은 라벨은 붙이지 않는다",
   ${buildHeadingsExample()},${skipSummaryTable ? '' : `
@@ -536,7 +554,7 @@ ${contentMode === 'mate' ? `
 7. 자료에 제도·서비스가 종료·중단·연장·개정됐다는 내용이 있으면 제목이나 도입 첫 3문장 안에 그 현재 상태를 쓴다. 옛 조건을 현재형으로 소개하지 않는다.` : ''}
 ${contentMode === 'homefeed' ? `
 ⚠️ [홈판 모드 제목 필수 조건]
-1. 제목 규칙의 정본은 system 의 [TITLE](HOMEFEED_TITLE_RULES) 하나다 — 길이(25~40, 장치 3개 이상이면 초과 허용)·장치·금지어·근거 조건은 그곳만 따른다.
+1. 제목 규칙은 system 의 [TITLE](HOMEFEED_TITLE_RULES) 과 [홈판 제목 — 강후킹 규칙] 을 따른다 — 길이(25~40, 장치 3개 이상이면 초과 허용)·장치·금지어·근거 조건은 그 두 곳만 따르고, 둘이 부딪히면 강후킹 규칙이 우선한다.
 2. 제목과 본문 주제가 1:1로 일치해야 하며, 주제 이탈 금지. 본문에 없는 주제를 제목에 걸면 홈피드 노출 자체가 막힌다.
 3. 제목이 만든 궁금증은 도입부가 즉시 갚는다 — 궁금증만 만들고 본문이 답하지 않으면 낚시다.` : ''}
 ${buildMetricsBlock(metrics)}

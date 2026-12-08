@@ -19,6 +19,7 @@ import * as path from 'path';
 import { app } from 'electron';
 import { hasValidPrice, formatPrice } from './services/priceNormalizer.js';
 import { buildHomefeedExposureSkeleton } from './content/homefeedExposurePattern.js';
+import { HOMEFEED_TITLE_HOOK_RULES } from './content/homefeedTitleHookRules.js';
 import { normalizeHookIntroLines } from './contentHookIntroPolicy.js';
 import { buildNeoHookPromptBlock } from './content/neoHookTitles.js';
 import { excludedBusinessAngleIds, type BusinessIndustry } from './content/businessIndustryDetector.js';
@@ -1454,6 +1455,9 @@ ${neoHookBlock ? '⚠️ [홈판 제목 제약]은 제목 보조 규칙이며, �
   //   여기 한 번 주입으로 모든 경로가 동일 골격을 따른다.
   if (mode === 'homefeed') {
     finalPrompt = `${finalPrompt}\n\n${buildHomefeedExposureSkeleton()}`;
+    // [2026-12-08 owner] Strong-hook title rules sit after everything above (issue-story skeleton included) so they are
+    // read last and win when title guidance conflicts. Homefeed only — seo/affiliate/mate/business never get them.
+    finalPrompt = `${finalPrompt}\n\n${HOMEFEED_TITLE_HOOK_RULES}`;
   }
 
   // 5. 원본 제목 활용 지침 — 사실과 검색 의도를 보존하되 고정 비율/후킹 공식을 강제하지 않는다.

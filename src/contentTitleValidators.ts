@@ -8,8 +8,8 @@
 
 import type { ContentSource } from './contentGenerator';
 import { classifyAffiliateEvidence } from './content/affiliateAuthenticity';
-import { measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
-import { countHomefeedTitleHookSignals, STRONG_HOOK_SIGNALS } from './content/homefeedTitleHookFloor.js';
+import { isHomefeedTitleOverLength, measureTitleWidth, resolveTitleLengthRange } from './content/titleLengthPolicy.js';
+import { countHomefeedTitleHookSignals, hasConcealedIdentity, stripHomefeedQuotedText, STRONG_HOOK_SIGNALS } from './content/homefeedTitleHookFloor.js';
 import { findIntroOpeningIssues } from './content/homefeedIntroOpening.js';
 import { buildSubjectRevealIssue, checkSubjectReveal, type SubjectRevealContext } from './content/subjectReveal.js';
 
@@ -110,7 +110,7 @@ export function computeHomefeedTitleCriticalIssues(title: string, primaryKeyword
    * 그것은 후킹 하한이 이미 잡는다. 그래서 길이 상한은 후킹이 약할 때만 건다.
    */
   const hookSignals = countHomefeedTitleHookSignals(t);
-  if (width > range.max && hookSignals < STRONG_HOOK_SIGNALS) {
+  if (isHomefeedTitleOverLength(t)) { // [2026-12-08] a quote hook may run to width 45 (single source of the width policy)
     issues.push(
       `제목 너무 김 (폭 ${width} > ${range.max}, 후킹 장치 ${hookSignals}개)`
       + ` — 장치 ${STRONG_HOOK_SIGNALS}개 이상이면 길이는 묻지 않는다`,
@@ -124,13 +124,14 @@ export function computeHomefeedTitleCriticalIssues(title: string, primaryKeyword
     const firstKwWord = kwWords[0] || kw;
 
     const kwIndex = t.indexOf(firstKwWord);
-    if (kwIndex < 0) {
+    // [2026-12-08] A concealed-identity title ("이 차", "이 선수") holds the name back on purpose; the prompt keeps one recognisable word.
+    if (kwIndex < 0 && !hasConcealedIdentity(t)) {
       issues.push(`키워드 미포함 (${firstKwWord})`);
     }
   }
 
-  // 키워드 중복 감지 — 같은 2자+ 단어 2회+ 등장하면 키워드 나열
-  const koreanWordsCheck = t.match(/[가-힣]{2,}/g) || [];
+  // 키워드 중복 감지 — 같은 2자+ 단어 2회+ 등장하면 키워드 나열. [2026-12-08] Words inside quotes are not counted (a quote hook echoes them on purpose).
+  const koreanWordsCheck = stripHomefeedQuotedText(t).match(/[가-힣]{2,}/g) || [];
   const wordFreqCheck = new Map<string, number>();
   for (const w of koreanWordsCheck) {
     wordFreqCheck.set(w, (wordFreqCheck.get(w) || 0) + 1);
@@ -165,8 +166,8 @@ export function computeHomefeedTitleCriticalIssues(title: string, primaryKeyword
   const forbiddenTitlePatterns = ['왜?', '왜일까?', '에 대해', '에 관한', '알아보겠습니다', '입니다', '합니다'];
   if (forbiddenTitlePatterns.some(p => t.includes(p))) issues.push('금지 표현 포함');
 
-  // 가운뎃점/세미콜론/작은따옴표 차단
-  if (/[·;']/.test(t)) issues.push('금지 특수문자 포함 (·;\' — 검색 매칭 실패)');
+  // 가운뎃점/세미콜론 차단. [2026-12-08] The single quote is no longer banned: the hook detector reads '이것' as a device.
+  if (/[·;]/.test(t)) issues.push('금지 특수문자 포함 (·; — 검색 매칭 실패)');
 
   return issues;
 }
