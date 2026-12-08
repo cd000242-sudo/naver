@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T23:37:12.934Z",
+ "builtAt": "2026-12-08T23:47:18.729Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,71 +8,39 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "삼성전자 모덱서스 인수",
    "sources": [
     "signal.bz",
+    "nate",
     "daum"
    ],
-   "articles90": 88,
-   "recent20": 53,
-   "press": 76,
-   "firstArticleAt": "2026-12-08T23:03:00.000Z",
+   "articles90": 92,
+   "recent20": 44,
+   "press": 85,
+   "firstArticleAt": "2026-12-08T23:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 美 모덱서스 19조원에 인수 … 데이터센터 냉각 사업 확대",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-08T23:36:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950048.html"
+     "title": "삼성, 美 냉각 업체 '모덱서스' 19조에 품었다…역대 최대 M&A",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559718?sid=101"
     },
     {
-     "title": "삼성전자, 19조원 규모 역대 최대 M&A…美 모덱서스 인수",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-08T23:36:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120908143761736"
+     "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수…역대 최대...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-08T23:46:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569804"
     },
     {
-     "title": "삼성전자, 美 모덱서스 145억달러에 인수…AI데이터센터 냉각시장 '선점...",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-08T23:36:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82449"
-    }
-   ]
-  },
-  {
-   "keyword": "기술주 반등 나스닥 상승",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-08T22:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴욕증시] 보안·기술주 강세…나스닥 0.8%↑",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-08T23:32:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261209503006?OutUrl=naver"
-    },
-    {
-     "title": "MS 주도 기술주 반등…하이닉스 제외 반도체 약세",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-08T23:28:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55690"
-    },
-    {
-     "title": "[증시전망대] FOMC 앞둔 코스피, '빅 이벤트' 경계 속 추가 상승 vs 차익...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-08T23:22:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69162"
+     "title": "삼성전자, 美 AIDC 냉각기업 모덱서스 19조원에 인수",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-08T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448784?sid=105"
     }
    ]
   },
@@ -81,62 +49,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 11,
-   "press": 30,
+   "articles90": 34,
+   "recent20": 7,
+   "press": 33,
    "firstArticleAt": "2026-12-08T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국 경제,1인당 국민소득 4만 달러 시대 연다 …3분기 성장률 1.1%",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-08T23:36:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69168"
+     "title": "3분기 명목 GDP 29.7%↑…‘반도체 호황’ 47년 만에 최대",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-08T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251403?sid=101"
     },
     {
-     "title": "3분기 韓 명목성장률, 전년동기比 30% 육박…47년 만에 최대(상보)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-08T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005853830?sid=101"
+     "title": "3분기 성장률 1.1%로 상향…명목GDP 29.7%↑'47년 만에 최대'",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-08T23:42:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102868"
     },
     {
-     "title": "3분기 경제성장률 다시 1%대…수출·투자 늘고 소비 줄어",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-08T23:32:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305768"
+     "title": "3Q 명목 GDP 29.7%↑…47년 만에 최고",
+     "press": "kfenews.co.kr",
+     "publishedAt": "2026-12-08T23:38:00.000Z",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669664"
     }
    ]
   },
   {
-   "keyword": "위성락 한미 핵잠 추동력",
+   "keyword": "기술주 반등 나스닥 상승",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-08T22:11:00.000Z",
+   "articles90": 38,
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-08T22:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "위성락 “핵잠·농축·재처리 등 한미 안보 현안 추동력 만들 것”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422450?sid=100"
+     "title": "뉴욕증시 3거래일 만에 반등…MS 3.99%↑·엔비디아 0.72%↓",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-08T23:44:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1796773271694923276"
     },
     {
-     "title": "G20 앞두고 위성락 방미...\"핵잠수함 추동력 만들 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T23:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444103?sid=104"
+     "title": "[굿모닝 마켓] 뉴욕증시 3거래일 만에 반등…기술주 저가 매력 부각",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-08T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548350?sid=101"
     },
     {
-     "title": "'방미' 위성락 \"재처리·핵잠 진전 추동력 만들 것\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970287?sid=104"
+     "title": "[해외시황] 뉴욕증시, 소프트웨어·사이버 보안株 저가 매수세에 '반등...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-08T23:36:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758343"
     }
    ]
   },
@@ -145,10 +113,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T22:14:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T22:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,13 +139,77 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092871"
     }
    ]
+  },
+  {
+   "keyword": "한준호 유학 인정 사과 조치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-08T22:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호, 행안부 장관 청문회 D-1...의혹과 해명은? [뉴스UP]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444111?sid=100"
+    },
+    {
+     "title": "육아휴직 중 유학 인정…한준호 \"취지와 다르게 사용 사과…반납 조치\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-08T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452644?sid=100"
+    },
+    {
+     "title": "한준호 '육아휴직 중 유학' 사과…\"급여 반납 등 신속 조치\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934402?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "아줌마가 구한 중학생",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-08T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"아줌마가 막아줄게\"…이혜숙, 성범죄 위기 중학생 구했다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-08T23:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/417/0001167233"
+    },
+    {
+     "title": "\"아줌마가 막아줄 테니 빨리 뛰어가\"...수상한 남성 따라붙은 여중생 구...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-08T23:06:00.000Z",
+     "link": "https://www.insight.co.kr/news/585341"
+    },
+    {
+     "title": "“아줌마가 막아줄게, 빨리 뛰어”…성범죄 위기 중학생 구한 이혜숙, ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-08T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005775207?sid=103"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1624,
-  "matched": 851,
-  "avgLeadMin": 591,
+  "flagged": 1619,
+  "matched": 846,
+  "avgLeadMin": 583,
   "recent": [
    {
     "keyword": "김민재 뮌헨 풀타임 승리",
