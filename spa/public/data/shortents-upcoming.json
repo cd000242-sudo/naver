@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T02:11:03.087Z",
+ "builtAt": "2026-12-08T02:21:06.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "촉법소년 연령 하향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 70,
-   "recent20": 26,
-   "press": 63,
+   "articles90": 81,
+   "recent20": 21,
+   "press": 71,
    "firstArticleAt": "2026-12-08T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, 촉법소년 기준 '14세 미만'에서 '13세 미만'으로 낮춘다",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-08T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163356?sid=100"
+     "title": "촉법소년 기준 연령 14세→13세…법무부, 형법·소년법 개정 추진",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-08T02:20:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173737"
     },
     {
-     "title": "법무부, 촉법소년 연령 14세→13세 하향...모든 범죄에 적용",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-08T02:08:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195944"
+     "title": "촉법소년 ‘만 13세 미만’으로…70년 만에 한살 낮춘다",
+     "press": "nongmin.com",
+     "publishedAt": "2026-12-08T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/662/0000110200?sid=102"
     },
     {
-     "title": "정부, 촉법소년 '14세 미만→13세 미만' 추진…李 \"그렇게 시행\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332404?sid=100"
+     "title": "촉법 범죄 60%가 13세…법무부, 촉법소년 연령 13세로 낮춘다 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-08T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002733974?sid=102"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 17,
+   "articles90": 46,
+   "recent20": 10,
    "press": 31,
-   "firstArticleAt": "2026-12-08T01:25:00.000Z",
+   "firstArticleAt": "2026-12-08T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"정파적 선동에 시간·자원 허비할 수 없어\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970102?sid=100"
+     "title": "이 대통령 \"정파적 선동·극단적 주장에 시간 허비할 수 없어\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-08T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194845?sid=100"
     },
     {
-     "title": "[뉴스포커스] 이 대통령, 6시간 '중재만찬'…갈등 봉합 됐을까",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934104?sid=100"
-    },
-    {
-     "title": "발언하는 서정민 법무부 차관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-08T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016486026?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "기후변화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 28,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-08T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이군수 성남시의원, 기후변화 반영 동계 체육시설 운영 개선 촉구",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-08T02:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092549"
-    },
-    {
-     "title": "한·중·일, 기후변화 감염병 공동 대응…원헬스 협력 강화",
+     "title": "국무회의 발언하는 이재명 대통령",
      "press": "news1.kr",
-     "publishedAt": "2026-12-08T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009332373?sid=105"
+     "publishedAt": "2026-12-08T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332423?sid=100"
     },
     {
-     "title": "삼양사, CDP 기후변화 평가서 A등급 획득…2050 탄소중립 달성 목표",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-08T02:00:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433255"
+     "title": "발언하는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-08T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014369657?sid=100"
     }
    ]
   },
@@ -112,29 +80,29 @@
     "signal.bz"
    ],
    "articles90": 23,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-08T00:45:00.000Z",
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-08T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘 트럼프는]\"셧다운 땐 우크라 등 지원 중단…韓·日에도 영향\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332448?sid=104"
+    },
+    {
+     "title": "트럼프 “셧다운 땐 한국·일본에도 영향…우크라 지원도 없어”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768156?sid=104"
+    },
     {
      "title": "트럼프 \"연방정부 셧다운 시 줄 돈 없어…한국·일본에도 영향 줄 것\"",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-08T02:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005853415?sid=104"
-    },
-    {
-     "title": "트럼프 \"셧다운 땐 한국·일본에도 영향\"(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T02:04:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448513"
-    },
-    {
-     "title": "美국방 “셧다운 땐 우크라 지원 끊고 유럽 미군 철수”…민주당 압박",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733948?sid=104"
     }
    ]
   },
@@ -144,94 +112,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 2,
+   "articles90": 21,
+   "recent20": 3,
    "press": 20,
-   "firstArticleAt": "2026-12-08T00:42:00.000Z",
+   "firstArticleAt": "2026-12-08T00:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "개인전에서 식당 대항전으로…'흑백요리사' 시즌3 내년 1월 5일 공개",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-08T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044568?sid=103"
+    },
+    {
+     "title": "셰프 개인전서 식당 대항전으로…'흑백요리사3' 내년 1월 공개",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T02:12:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003060"
+    },
     {
      "title": "'흑백요리사' 시즌3, 티저 포스터·예고편 나왔다…내년 1월 5일 공개",
      "press": "newspim.com",
      "publishedAt": "2026-12-08T02:05:00.000Z",
      "link": "https://www.newspim.com/news/view/20261208000397"
-    },
-    {
-     "title": "'흑백요리사3' 내년 1월 5일 출격…이연복·이준, 식당의 명예 건 승부",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-08T02:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850761"
-    },
-    {
-     "title": "'흑백요리사3' 내년 1월 5일 공개…식당 간 대결",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934096?sid=103"
     }
    ]
   },
   {
-   "keyword": "AI 도입 소식",
+   "keyword": "삼성, FA 원태인 계약",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T00:50:00.000Z",
-   "exclusive": false,
+   "articles90": 14,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-08T00:52:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[경제소식] 카카오뱅크, AI 활용해 신용관리 서비스 강화",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-08T02:10:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123672"
+     "title": "‘308억-195억 광풍’ 만약 김도영이 FA라면?…“어떤 느낌일지 궁금하...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-08T02:14:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/468/0001286222"
     },
     {
-     "title": "[카드뉴스] 롤러코스터 증시부터 'AI 커닝' 쇼크까지... 2026년 되돌아보...",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-08T02:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251150"
+     "title": "원태인 남았고 오러클린 돌아왔다, 다시 뭉친 '00즈'…우승까지 해서 더...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-08T02:12:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003545768"
     },
     {
-     "title": "[굿모닝! 8일 식품업계 소식] CJ제일제당·대상·풀무원·삼립·동서식품...",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-08T01:46:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294293"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 의원직 사퇴 압박",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T00:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "野 \"한준호, 거짓말로 만든 리플리 세계 붕괴\"…장관 후보·의원직 동반...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-08T01:54:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133772"
-    },
-    {
-     "title": "자고나면 새 의혹…野 “여의도 전청조” 한준호 맹공",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733906?sid=100"
-    },
-    {
-     "title": "\"거짓말로 창조한 리플리 세계 붕괴\"…정점식, 한준호 '의원직 사퇴'까...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163764?sid=100"
+     "title": "'195억 잭팟'에도 원태인은 울었다 \"힘든 부분 많아…이제 나 하나만 생...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-08T02:03:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000496943"
     }
    ]
   },
@@ -240,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T00:43:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-08T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -270,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1851,
-  "matched": 965,
-  "avgLeadMin": 601,
+  "flagged": 1850,
+  "matched": 964,
+  "avgLeadMin": 602,
   "recent": [
    {
     "keyword": "대전 강도살인 신상공개",
