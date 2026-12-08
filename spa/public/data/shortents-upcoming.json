@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T21:56:39.138Z",
+ "builtAt": "2026-12-08T22:06:42.974Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "메가스피드 중국 정보기관",
+   "keyword": "한준호",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-08T20:29:00.000Z",
-   "exclusive": false,
+   "articles90": 17,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-08T20:49:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"메가스피드 임원진 다수, 中 정보기관 접촉\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934383?sid=104"
+     "title": "[취재석] 한준호 이력 논란보다 떨어진 신뢰가 문제",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-08T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559707?sid=100"
     },
     {
-     "title": "미국 법무부, 엔비디아 GPU서버 '중국 밀반출' 혐의 3명 기소",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-08T21:44:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113858"
+     "title": "정옥임 \"한준호 사과? 확 식은 공갈빵…허세 혹은 허언증\"[한판승부]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-08T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218284?sid=100"
     },
     {
-     "title": "\"메가스피드, 엔비디아 칩 '유출창구'\"…美 법무부, 中 사업가 추가 기...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-08T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452625?sid=104"
+     "title": "한준호, 장관 지명 닷새 만에 버스전용차로 위반…과태료만 14건",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-08T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044778?sid=102"
     }
    ]
   },
   {
-   "keyword": "위성락 방미 핵잠 추진",
+   "keyword": "강원 폭설 70㎝",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T20:30:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-08T20:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강원도엔 70㎝ 이상 눈…서울서도 이례적인 날씨 이어진다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-08T22:04:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181552"
+    },
+    {
+     "title": "[날씨] 서울 12월 최장 강수…강원 산지 70㎝ 폭설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934390?sid=103"
+    },
+    {
+     "title": "강원 산간 대설특보, 향로봉 43.1㎝·설악산 31.4㎝...모레까지 70㎝ 이상...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-08T21:54:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327771/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "유엔 특별보고관 조희대 탄핵 우려",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T20:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與, 오늘 조희대 탄핵안 발의… 10~12일 본회의 표결 전망",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-08T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455862"
+    },
+    {
+     "title": "대법원장 탄핵 추진에 부장판사 “삼권분립 풍전등화”…UN 특별보고관...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-08T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004690876?sid=102"
+    },
+    {
+     "title": "[뉴스픽] 유엔 특별보고관 \"조희대 탄핵, 사법부 독립 위협\"‥정부에 우...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-08T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540865?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "위성락 핵잠 추동력 만들 것",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T20:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위성락 \"핵잠·핵연료 한미 현안 추동력 만들 것\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934385?sid=100"
+    },
     {
      "title": "방미 위성락 “핵잠, 농축·재처리 추동력 만들 것…한반도 상황 공유”",
      "press": "sedaily.com",
@@ -65,12 +135,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-08T21:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012309494?sid=104"
-    },
-    {
-     "title": "방미 위성락 \"핵잠·핵연료 농축·재처리, 1년간 제자리걸음\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T21:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656160?sid=100"
     }
    ]
   },
@@ -107,44 +171,63 @@
    ]
   },
   {
-   "keyword": "유엔, 조희대 탄핵 우려",
+   "keyword": "휴머노이드",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T20:54:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-08T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석, 조희대 탄핵 신속 처리에 \"헌재 인용될 것이란 확신에 기초\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656166?sid=100"
+     "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-08T21:36:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026120822195222410c8c1c064d_1"
     },
     {
-     "title": "국내 법관들 이어 유엔 특별보고관까지…\"조희대 탄핵, 사법부 독립 위...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656165?sid=100"
+     "title": "美·中 ‘휴머노이드 패권전’… 美 ‘엔비디아 칩 봉쇄’, 中 ‘부품 공...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-08T21:16:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612082211249490c8c1c064d_1"
     },
     {
-     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309490?sid=100"
+     "title": "[르포] 춤추던 휴머노이드, 이젠 공장·매장으로… 두바이서 펼쳐진 로...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-08T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210303?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1641,
-  "matched": 867,
-  "avgLeadMin": 586,
+  "flagged": 1643,
+  "matched": 869,
+  "avgLeadMin": 585,
   "recent": [
+   {
+    "keyword": "촉법소년 연령 하향",
+    "hitKeyword": "촉법소년 기준 하향",
+    "hitAt": "2026-12-09T07:00:00+09:00",
+    "leadMin": 416
+   },
+   {
+    "keyword": "촉법소년 연령 하향 추진",
+    "hitKeyword": "촉법소년 기준 하향",
+    "hitAt": "2026-12-09T07:00:00+09:00",
+    "leadMin": 134
+   },
+   {
+    "keyword": "메가스피드 중국 정보기관",
+    "hitKeyword": "메가스피드 칩 유출 기소",
+    "hitAt": "2026-12-09T07:00:00+09:00",
+    "leadMin": 84
+   },
    {
     "keyword": "트럼프 셧다운 미군 이동",
     "hitKeyword": "트럼프 셧다운 경고",
@@ -186,24 +269,6 @@
     "hitKeyword": "뉴진스 4인 완전체 가능성",
     "hitAt": "2026-12-08T18:30:00+09:00",
     "leadMin": 1855
-   },
-   {
-    "keyword": "코스피 급락 출발",
-    "hitKeyword": "코스피 5300선 회복",
-    "hitAt": "2026-12-08T18:30:00+09:00",
-    "leadMin": 409
-   },
-   {
-    "keyword": "김기동 K리그1 감독상 수상",
-    "hitKeyword": "상무 K리그1 승격 불가",
-    "hitAt": "2026-12-08T18:00:00+09:00",
-    "leadMin": 1013
-   },
-   {
-    "keyword": "언차일드 히키, 6개월 만에 활동 재개",
-    "hitKeyword": "뉴진스 2인 활동 재개",
-    "hitAt": "2026-12-08T17:00:00+09:00",
-    "leadMin": 4630
    }
   ]
  }
