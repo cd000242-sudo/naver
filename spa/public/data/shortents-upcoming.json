@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:14:45.518Z",
+ "builtAt": "2026-12-08T16:24:48.990Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "조희대 탄핵안 발의",
@@ -17,23 +17,23 @@
     "daum"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-08T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘, 오늘 비상 의원총회 소집…‘대법원장 탄핵안 발의’ 대응",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309465?sid=100"
-    },
-    {
      "title": "민주당, 오늘 ‘조희대 탄핵안’ 발의…의총서 본회의 처리 시점 논의",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-08T16:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012309466?sid=100"
+    },
+    {
+     "title": "국민의힘, 오늘 비상 의원총회 소집…‘대법원장 탄핵안 발의’ 대응",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-08T16:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309465?sid=100"
     },
     {
      "title": "與, 조희대 탄핵안 이번주 처리… 심판할 헌재 숙원 법안도 통과",
