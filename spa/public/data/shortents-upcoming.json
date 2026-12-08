@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:44:55.746Z",
+ "builtAt": "2026-12-08T16:54:59.016Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,39 +10,6 @@
  },
  "measured": 10,
  "candidates": [
-  {
-   "keyword": "현대카드 가맹점주 정보 유출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T15:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 페이코 570만 명·현대카드 가맹점주 정보 유출 수사",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-08T16:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776330"
-    },
-    {
-     "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-08T15:50:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158173"
-    },
-    {
-     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409063?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "유엔 특별보고관 탄핵 우려",
    "sources": [
@@ -76,44 +43,44 @@
    ]
   },
   {
-   "keyword": "교통",
+   "keyword": "현대카드 가맹점주 정보 유출",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-08T15:22:00.000Z",
+   "firstArticleAt": "2026-12-08T15:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "행정수도특별법, 국회 국토교통위원회 법안심사소위원회 다시 한 번 미...",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-08T16:30:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=733136"
+     "title": "경찰, 페이코 570만 명·현대카드 가맹점주 정보 유출 수사",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-08T16:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776330"
     },
     {
-     "title": "경기도 광역교통사업 30개 국가계획 반영…출퇴근길 획기적 개선 기대",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-08T15:56:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=98188"
+     "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-08T15:50:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158173"
     },
     {
-     "title": "3년간 교통사고 640건·사상자 2,005명⋯겨울철 강원 고속도로 ‘비상’",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-08T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236536?sid=102"
+     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409063?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1647,
-  "matched": 879,
-  "avgLeadMin": 588,
+  "flagged": 1645,
+  "matched": 877,
+  "avgLeadMin": 589,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
