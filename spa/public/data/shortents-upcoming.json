@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T22:36:53.042Z",
+ "builtAt": "2026-12-08T22:46:56.291Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 4,
+   "press": 11,
    "firstArticleAt": "2026-12-08T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-08T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003494724?sid=105"
+    },
     {
      "title": "美정보당국 \"메가스피드 임원들도 中정보기관 접촉\"",
      "press": "newdaily.co.kr",
@@ -33,12 +39,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-08T22:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001210315?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 위협",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-08T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘조희대 탄핵’ 유엔특별보고관 우려에 민주당 “재판 결론·내용 탄핵...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-08T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487861?sid=100"
     },
     {
-     "title": "\"앨리스 황 말고도 메가스피드 임원, 중국 정보기관 접촉\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-08T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167228?sid=104"
+     "title": "[속보] 유엔 특별보고관까지 “재판대응용 대법원장 탄핵, 사법독립 위...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-08T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063524?sid=100"
+    },
+    {
+     "title": "유엔 특별보고관, 조희대 탄핵 추진에 “사법부 독립 훼손 우려”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-08T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370096?sid=100"
     }
    ]
   },
@@ -49,11 +81,17 @@
    ],
    "articles90": 9,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T21:07:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-08T21:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "위성락 안보실장 방미...핵잠·핵연료 농축·재처리 협의 속도 낸다",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-08T22:40:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74157"
+    },
     {
      "title": "‘방미’ 위성락 “핵잠·재처리 진전 추동력 만들것”",
      "press": "ichannela.com",
@@ -65,87 +103,15 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-08T22:20:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091344"
-    },
-    {
-     "title": "방미 위성락 “핵잠·핵연료 재처리 진전 추동력 만들 ”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-08T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003487857?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 위협",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현직 판사 \"유신 전야 연상\"…유엔 특별보고관 \"사법부 독립 위협\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-08T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981808?sid=102"
-    },
-    {
-     "title": "민주당, 탄핵 반대 판사들에 \"징계·처벌해야\"…법관들 \"사법부 겁박\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656171?sid=100"
-    },
-    {
-     "title": "유엔 특별보고관 \"조희대 탄핵, 사법부 독립 위협\".. 진중권 \"이게 무슨...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-08T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087746?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 제주 과수원 경작 논란",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T21:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고양 사는 아내가 제주 감귤밭 396평 경작?…한준호 \"평균 30일 농사\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-08T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363574?sid=102"
-    },
-    {
-     "title": "고양시 교사가 제주 과수원 실경작?…한준호 \"평균 30일 참여\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-08T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981815?sid=100"
-    },
-    {
-     "title": "경기 고양에 살던 한준호, 제주 과수원 직접 경작?…“평균 30일 참여”...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-08T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005775198?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1642,
-  "matched": 866,
-  "avgLeadMin": 582,
+  "flagged": 1637,
+  "matched": 863,
+  "avgLeadMin": 584,
   "recent": [
    {
     "keyword": "촉법소년 연령 하향",
