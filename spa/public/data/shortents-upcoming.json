@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T00:40:26.110Z",
+ "builtAt": "2026-12-08T00:50:29.382Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "LG엔솔 15곳 중 13곳 가동 재개",
+   "keyword": "LG엔솔 공장 13곳 가동",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 12,
-   "press": 48,
-   "firstArticleAt": "2026-12-07T23:30:00.000Z",
+   "articles90": 60,
+   "recent20": 10,
+   "press": 55,
+   "firstArticleAt": "2026-12-07T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG에너지솔루션, '해킹 공격' 공장 15곳 중 13곳 재가동",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-08T00:36:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027065"
+     "title": "LG엔솔, 사이버 공격 여파 딛고 생산 정상화…9일 전 공장 재가동 전망",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-08T00:48:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320027"
     },
     {
-     "title": "'해킹에 생산중단' LG엔솔, 2곳 빼고 재가동…이르면 내일 정상화",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-08T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981670?sid=102"
+     "title": ") LG엔솔, 공글로벌 공장 15곳 중 13곳 정상 가동…3곳 추가 복구",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-08T00:48:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269535"
     },
     {
-     "title": "LG엔솔 셧다운 사태 정상화 수순…글로벌 생산망 보안 ‘시험대’ [비즈...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002733845?sid=101"
+     "title": "LG엔솔 공장 15곳 중 13곳 재가동…나머지도 점검 뒤 순차 복구",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123671"
     }
    ]
   },
@@ -48,64 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 18,
-   "press": 46,
+   "articles90": 60,
+   "recent20": 13,
+   "press": 52,
    "firstArticleAt": "2026-12-08T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, '대전 30대 여성 강도살인' 피의자 신상공개…32세 지성오",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163717?sid=102"
+     "title": "대전 강도살인 피의자 신상공개…32살 지성오",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934072?sid=102"
     },
     {
-     "title": "대전 30대 여성 살해범은 32세 지성오…머그샷 공개",
-     "press": "segye.com",
-     "publishedAt": "2026-12-08T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004181363?sid=102"
+     "title": "'대전 강도살인' 피의자 신상공개...32살 지성오",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002443588?sid=102"
     },
     {
-     "title": "'대전 30대 여성 강도살인' 피의자는 32세 지성오… 경찰, 신상 공개",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-08T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970077?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정청래 사진 유출 유감",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 39,
-   "recent20": 10,
-   "press": 37,
-   "firstArticleAt": "2026-12-07T23:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 \"반분신 정청래 지목 아냐\"…鄭 \"사진 유출 유감\" 온도차",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-08T00:38:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732740"
-    },
-    {
-     "title": "李 대통령, 만찬서 당 화합 주문…김민석은 환영·정청래는 신중",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-08T00:38:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173722"
-    },
-    {
-     "title": "김민석·정청래 靑만찬 후일담 온도차…가시지 않는 앙금",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-08T00:38:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612080020"
+     "title": "대전 강도살인 피의자 지성오 신상 공개",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925440"
     }
    ]
   },
@@ -114,110 +79,83 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 19,
-   "press": 36,
-   "firstArticleAt": "2026-12-07T23:16:00.000Z",
+   "articles90": 45,
+   "recent20": 15,
+   "press": 43,
+   "firstArticleAt": "2026-12-07T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 반도체 고점론 재점화에 1%대↓…5150선 후퇴",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-08T00:38:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612080047"
+     "title": "美증시 충격에도 코스피, 기관 매수에 5200선 낙폭만회 … 삼전닉스 1%↓",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-08T00:48:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850062.html"
     },
     {
-     "title": "코스피, 美 기술주 약세에 5100선 출발···'삼전·닉스' 동반 하락",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-08T00:35:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645206"
+     "title": "코스피, 2%대 하락 출발 후 보합권 회복",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323345&inflow=N"
     },
     {
-     "title": "코스피, 미국 기술주 급락 여파에 5100선 하락 출발",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-08T00:34:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161775"
+     "title": "코스피, 2%대 급락 딛고 상승 반전…5,220선 회복하며 반등",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-08T00:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850752"
     }
    ]
   },
   {
-   "keyword": "두 번째 시그널",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-07T23:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“조진웅 편집 없이 TV 나왔다”…‘시그널2’ 첫방 시청률은 4.8%",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T00:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002733854"
-    },
-    {
-     "title": "조진웅 통편집 없었다…'시그널2' 시청률 4.8%로 출발",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T00:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003163716"
-    },
-    {
-     "title": "'두번째 시그널' 이제훈, 돌아온 박해영 열연",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-08T00:26:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612080102"
-    }
-   ]
-  },
-  {
-   "keyword": "한양대 논술 부정행위 구속",
+   "keyword": "정청래 사진 유출 유감",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-07T23:23:00.000Z",
-   "exclusive": false,
+   "articles90": 39,
+   "recent20": 8,
+   "press": 37,
+   "firstArticleAt": "2026-12-07T23:24:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 한양대 등 논술 부정행위 20대 남성 구속 송치",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001408846?sid=102"
+     "title": "정청래 \"김민석과 찍은 사진 유출…유감\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-08T00:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546348"
     },
     {
-     "title": "\"세무냥이 따라했다\"…'한양대 논술 부정행위' 20대 구속송치",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006421842?sid=102"
+     "title": "김민석 “만찬 기점으로 힘 합쳐야”…정청래 “비공식 사진 유출 유감...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-08T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768134?sid=100"
     },
     {
-     "title": "경찰, 한양대 입학시험서 초소형카메라·AI 활용 부정행위 저지른 20대 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163708?sid=102"
+     "title": "李대통령 6시간 중재에도 온도차…金 \"적극 협력\" 鄭 \"사진 유출 유감\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-08T00:40:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905880"
     }
    ]
   },
   {
    "keyword": "안세영, 올해 선수 4연패!",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2026-12-07T23:16:00.000Z",
+   "firstArticleAt": "2026-12-07T23:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오피셜] \"또 세계 최초\" 안세영, '전설' 린단·리총웨이 넘었다…무려...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-08T00:47:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/445/0000496925"
+    },
     {
      "title": "'역시' 안세영이 다 가졌다, 71승 1패가 증명한 세계 최강… 올해의 선수...",
      "press": "spotvnews.co.kr",
@@ -229,12 +167,6 @@
      "press": "starnewsk.com",
      "publishedAt": "2026-12-08T00:26:00.000Z",
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=61903"
-    },
-    {
-     "title": "셔틀콕 황제 안세영, 사상 첫 '올해의 여자 선수' 4연패",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-08T00:22:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/047/0002538696"
     }
    ]
   },
@@ -244,71 +176,39 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 6,
+   "press": 5,
    "firstArticleAt": "2026-12-08T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'나는 SOLO' 34기 순자, 영호♥현숙 사이 소외감 토로",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-08T00:38:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065571975857334"
+     "title": "34기 영철, 영자 애태우더니 옥순에 흔들렸다 (나는 솔로)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-08T00:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309008"
+    },
+    {
+     "title": "34기 영철, 영자냐 옥순이냐…배우자로서 매력 VS 본능적 끌림 (나는 솔...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-08T00:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309007"
     },
     {
      "title": "'나는솔로' 34기 영철, 영자·옥순 사이 줄타기",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-08T00:38:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612080129"
-    },
-    {
-     "title": "34기 영철, 영자vs옥순 최종선택 누구? \"본능적 끌림 없다\"[나는 솔로]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-08T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003493822"
-    }
-   ]
-  },
-  {
-   "keyword": "故 이호재 마지막 무대 발인",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-07T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원로 배우 고(故) 이호재, 오늘 발인…데뷔·마지막 무대 명동예술극장...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-08T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003163698?sid=103"
-    },
-    {
-     "title": "'63년 연기 인생' 故 이호재, 오늘(8일) 발인…마지막 무대는 별세 하루...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-08T00:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411018"
-    },
-    {
-     "title": "故 이호재, 오늘(8일) 발인…마지막까지 무대 오른 '거목'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-07T23:34:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110259547723"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1855,
-  "matched": 965,
-  "avgLeadMin": 622,
+  "flagged": 1853,
+  "matched": 963,
+  "avgLeadMin": 623,
   "recent": [
    {
     "keyword": "10월 경상수지 흑자",
