@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T16:54:59.016Z",
+ "builtAt": "2026-12-08T17:05:02.874Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "위성락 방미 안보 협의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T15:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위성락 안보실장 방미 “핵잠·우라늄 농축 협의 추동력 만들 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-08T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571137?sid=100"
+    },
+    {
+     "title": "방미 위성락 \"핵잠·핵연료 추동력 만들 것…한반도 상황 공유\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016487688?sid=104"
+    },
+    {
+     "title": "위성락 \"핵잠·농축재처리·전작권 전환 추동력 만들 것\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T16:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934355?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "유엔 특별보고관 탄핵 우려",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T15:26:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-08T15:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,44 +73,11 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004014259?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "현대카드 가맹점주 정보 유출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T15:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 페이코 570만 명·현대카드 가맹점주 정보 유출 수사",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-08T16:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776330"
-    },
-    {
-     "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-08T15:50:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158173"
-    },
-    {
-     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409063?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1645,
+  "flagged": 1646,
   "matched": 877,
   "avgLeadMin": 589,
   "recent": [
