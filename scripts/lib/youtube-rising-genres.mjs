@@ -3,7 +3,8 @@
  * entertainment / issue / funny / drama / movie videos that are longer than a Short; 2026-11-28: movie and comedy search
  * by Korean text instead of a category number, two long rows added, everything a search found is kept, board 1,000;
  * 2026-11-29: re-edit and news rows dropped, web drama / web entertainment rows added = 9 rows; originals come from the channel table;
- * 2026-12-08: the house row searches the house words people watch instead of one interior phrase, and a world house row is added = 10 rows).
+ * 2026-12-08: the house row searches the house words people watch instead of one interior phrase, and a world house row is added = 10 rows;
+ * 2026-12-09: after the first real round the house row leaves 한옥마을 clips out and the world row drops hometour).
  * One data list: add, rename or drop a genre here only — the search, the board header (genres, genresKey) and the
  * per-genre cap all read this table.
  *
@@ -76,9 +77,11 @@ export const GENRES = Object.freeze(normalizeGenres([
   { id: 'prank', name: '몰래카메라', q: '몰래카메라', duration: 'medium' },
   /* Another screen of the app (LDB 3D 건축 쇼츠 [소재 추천]) takes its house topics from these two rows, by the word in the title. 2026-12-08 (owner: "만들면 반응 오는
      초특급 소재"): the old phrase '집 인테리어 #shorts' found 50 shorts of which 8 were gaining views (fastest 945 an hour, half under 1,400 views in all), so the row
-     now asks for any of the house words (q takes `|` as OR, search.list) and a second row asks the same of the world's house shorts. The ids stay `house*`. */
-  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어', duration: 'short' },
-  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse', duration: 'short' },
+     now asks for any of the house words (q takes `|` as OR, search.list) and a second row asks the same of the world's house shorts. The ids stay `house*`.
+     2026-12-09, read from the first round on the live board (house: median 36,517 views, fastest 3,835 an hour; world: median 626,420): 4 of the 50 house shorts
+     were 전주 한옥마을 trips and shows, so that word is excluded (q takes `-` as NOT); `hometour` brought vlog and song clips, so the world row drops it. */
+  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어 -한옥마을', duration: 'short' },
+  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|architecture|dreamhouse', duration: 'short' },
 ]));
 
 /** The house rows: read by another screen as they are found, so the re-edit / news filter leaves them alone (youtube-rising-rework.mjs). */

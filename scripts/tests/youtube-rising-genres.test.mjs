@@ -33,8 +33,8 @@ const EXPECTED = [
   { id: 'web-drama', name: '웹드라마', q: '웹드라마', duration: 'medium' },
   { id: 'comedy', name: '개그·코미디', q: '개그 코미디', duration: 'medium' },
   { id: 'prank', name: '몰래카메라', q: '몰래카메라', duration: 'medium' },
-  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어', duration: 'short' },
-  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse', duration: 'short' },
+  { id: 'house', name: '집·건축', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어 -한옥마을', duration: 'short' },
+  { id: 'house-world', name: '해외 집·건축', q: 'tinyhouse|housetour|architecture|dreamhouse', duration: 'short' },
 ];
 /** Rows dropped on 2026-11-29 (owner: originals only; re-edits of other people's videos and news stay off the board). */
 const DROPPED = ['ent-issue', 'drama-long', 'movie', 'movie-long', 'issue', 'case', 'funny', 'story'];
@@ -53,11 +53,15 @@ test('genre table: 10 rows, exact ids / names / search fields in this order, uni
   assert.deepEqual(HOUSE_GENRE_IDS, ['house', 'house-world']);
   for (const row of GENRES.slice(-2)) {
     assert.equal(row.duration, 'short');
-    const words = row.q.split('|');
-    assert.ok(words.length >= 5 && words.every((word) => word && !/\s/.test(word)), `${row.id}: single words joined by | (search.list reads | as OR)`);
+    const [any, ...excluded] = row.q.split(' ');   // 'a|b|c -x': any of the words, without the excluded ones (search.list reads | as OR and - as NOT)
+    const words = any.split('|');
+    assert.ok(words.length >= 4 && words.every((word) => word && !word.startsWith('-')), `${row.id}: single words joined by | (search.list reads | as OR)`);
+    assert.ok(excluded.every((word) => /^-[^\s|-]+$/.test(word)), `${row.id}: only excluded words (-word) may follow the OR words`);
     assert.ok(!row.q.includes('#shorts'), `${row.id}: the duration filter already keeps it short`);
   }
   assert.notEqual(byId('house').q, '집 인테리어 #shorts');
+  assert.ok(byId('house').q.endsWith(' -한옥마을'), 'house: 한옥마을 trips and shows are left out (first real round, 2026-12-09)');
+  assert.ok(!byId('house-world').q.includes('hometour'), 'house-world: hometour brought vlog and song clips');
 });
 
 test('table validation: a broken row throws a clear error naming the row; a good row gets duration "short" by default', () => {
@@ -120,8 +124,8 @@ test('search request: a row with both q and categoryId sends both', async () => 
 });
 
 test('search request: the house rows send their OR words as they are (short); a row without duration still means short', async () => {
-  assert.deepEqual(await searchParamsOf(byId('house')), { ...BASE, videoDuration: 'short', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어' });
-  assert.deepEqual(await searchParamsOf(byId('house-world')), { ...BASE, videoDuration: 'short', q: 'tinyhouse|housetour|hometour|architecture|dreamhouse' });
+  assert.deepEqual(await searchParamsOf(byId('house')), { ...BASE, videoDuration: 'short', q: '전원주택|단독주택|집짓기|협소주택|한옥|타이니하우스|집인테리어|셀프인테리어 -한옥마을' });
+  assert.deepEqual(await searchParamsOf(byId('house-world')), { ...BASE, videoDuration: 'short', q: 'tinyhouse|housetour|architecture|dreamhouse' });
   assert.deepEqual(await searchParamsOf({ id: 'old', name: '옛 행', q: '꿀팁 #shorts' }), { ...BASE, videoDuration: 'short', q: '꿀팁 #shorts' });
 });
 
@@ -141,6 +145,7 @@ test('genresKey: short, stable, follows ids + q + categoryId + duration (and the
   assert.notEqual(GENRES_KEY, '3b009c2ed2b3', 'the table changed (2026-11-28), so the key moved off the 13-row table\'s key');
   assert.notEqual(GENRES_KEY, '5d54f33ed4ec', 'the table changed again (2026-11-29, 15 rows -> 9), so the live board is searched at once');
   assert.notEqual(GENRES_KEY, '865d25e8075e', 'the table changed again (2026-12-08, house words + a world house row), so the live board is searched at once');
+  assert.notEqual(GENRES_KEY, '4f9d6376cf0c', 'and again (2026-12-09, 한옥마을 excluded, hometour dropped)');
   const patched = (index, patch) => GENRES.map((genre, n) => (n === index ? { ...genre, ...patch } : genre));
   const changed = [
     patched(0, { id: 'ent-2' }), patched(0, { q: '연예 뉴스' }), patched(1, { categoryId: '25' }), patched(1, { q: '예능' }),
