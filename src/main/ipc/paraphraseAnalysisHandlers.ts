@@ -20,6 +20,13 @@ import {
 import { isOpenAiReasoningModel } from '../../runtime/openaiReasoningFamily.js';
 import { buildGeminiModelChain } from '../../contentGeminiModelPolicy.js';
 import { describeClaudeReplyShape, pickClaudeAnswerText } from './claudeAnswerText.js';
+import {
+  claudeEffortField,
+  initialClaudeEffort,
+  isClaudeEffortRejection,
+  rememberClaudeEffortRejected,
+  type ClaudeEffort,
+} from '../../content/claudeEffortRequest.js';
 
 /**
  * Utility-tier models: cheap models for mechanical side work (paraphrase source
@@ -82,8 +89,14 @@ async function callOpenAi(prompt: string, apiKey: string, options?: AnalysisCall
   return data.choices?.[0]?.message?.content || '';
 }
 
+async function readErrorText(response: Response): Promise<string> {
+  try { return await response.text(); } catch { return ''; }
+}
+
 async function callClaude(prompt: string, apiKey: string, options?: AnalysisCallOptions, model: string = CLAUDE_ANALYSIS_MODEL): Promise<string> {
-  const response = await fetch('https://api.anthropic.com/v1/messages', {
+  // [2026-12-08] An adaptive-thinking model spends max_tokens on thinking and can return no text at all: low effort keeps the
+  //   budget for the answer. A server that refuses the field gets the same request once more without it (a 400 is not billed).
+  const send = (effort: ClaudeEffort | null): Promise<Response> => fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -93,10 +106,17 @@ async function callClaude(prompt: string, apiKey: string, options?: AnalysisCall
     body: JSON.stringify({
       model,
       max_tokens: resolveMaxTokens(options),
+      ...claudeEffortField(effort),
       messages: [{ role: 'user', content: prompt }],
     }),
     signal: options?.signal,
   });
+  const effort = initialClaudeEffort(model, 'low');
+  let response = await send(effort);
+  if (!response.ok && effort && isClaudeEffortRejection(response.status, await readErrorText(response))) {
+    rememberClaudeEffortRejected(model);
+    response = await send(null);
+  }
   if (!response.ok) throw new Error(`Claude ${response.status}`);
   // [2026-11-27] Every text block, wherever it sits (the first block is not always text). An empty answer is logged
   //   with the block types so the next empty reply names its cause.

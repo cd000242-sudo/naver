@@ -45,6 +45,7 @@ import {
 import JSON5 from 'json5';
 import { getGeminiModel } from './gemini.js';
 import { trackApiUsage } from './apiUsageTracker.js';
+import { claudeEffortField, describeClaudeResponse, effortAfterTruncation, finalizeClaudeTruncation, initialClaudeEffort, isClaudeEffortRejectionError, rememberClaudeEffortRejected } from './content/claudeEffortRequest.js';
 import {
   buildOpenAiSearchResponseParams,
   extractOpenAiResponseText,
@@ -4931,7 +4932,6 @@ export async function callOpenAI(
           ? String(response?.status === 'incomplete' ? (response?.incomplete_details?.reason || 'incomplete') : '')
           : String(response?.choices?.[0]?.finish_reason || '');
         if (isTruncatedFinishReason('openai', nonEmptyFinishReason)) {
-          withActiveRun((run) => run.updateMeta({ outputTruncated: true }));
           throw new OutputTruncatedError('openai', modelName, nonEmptyFinishReason, text, oaiUsage.outputTokens);
         }
 
@@ -4954,6 +4954,9 @@ export async function callOpenAI(
             retry -= 1; // the budget fix gets its own slot even in single-submission mode
             continue;
           }
+          // [2026-12-08] Marked here, not before the retry: a truncation the raised-limit retry recovered left the run flagged
+          //   truncated, and the finished article was sent to manual review.
+          withActiveRun((run) => run.updateMeta({ outputTruncated: true }));
           console.error(`[OpenAI] ❌ OUTPUT_TRUNCATED — 잘린 응답을 성공으로 처리하지 않습니다 (${error.message})`);
           throw finalizeOpenAiTruncation(error, modelName, truncationRetryUsed);
         }
@@ -5214,7 +5217,7 @@ async function callAgent(
   return result.text;
 }
 
-async function callClaude(
+export async function callClaude(
   prompt: string,
   temperature: number = 0.9,
   minChars: number = 2000,
@@ -5281,6 +5284,7 @@ async function callClaude(
     let rateLimitWaitedMs = 0;
     let rateLimitRetryCount = 0;
     let transientRetryCount = 0;
+    let claudeEffort = initialClaudeEffort(modelName, 'medium'); // null: not an adaptive-thinking model, or the server refused effort
 
     for (let retry = 0; retry < maxAttemptsPerModel; retry++) {
       try {
@@ -5329,6 +5333,7 @@ async function callClaude(
           model: modelName,
           max_tokens: usesAdaptiveThinking ? 16384 : 8192,
           ...(usesAdaptiveThinking ? {} : { temperature: temperature }),
+          ...claudeEffortField(claudeEffort),
           ...(claudeSystem
             ? {
                 system: withCache
@@ -5371,6 +5376,21 @@ async function callClaude(
 
         const responseTime = Date.now() - startTime;
         console.log(`[Claude] API 응답 수신: ${responseTime}ms`);
+        console.log(`[Claude] ${describeClaudeResponse(response, claudeEffort)}`);
+        // Count the call before any failure below: a reply cut at max_tokens was billed in full.
+        const claudeUsage = (response as any).usage;
+        const cacheCreate = claudeUsage?.cache_creation_input_tokens || 0;
+        const cacheRead = claudeUsage?.cache_read_input_tokens || 0;
+        // Anthropic usage fields are disjoint: input_tokens excludes cached
+        // segments. Pass cache counts separately so the tracker applies the
+        // 1.25x (write) / 0.1x (read) multipliers instead of full input price.
+        trackApiUsage('claude', {
+          inputTokens: claudeUsage?.input_tokens || 0,
+          outputTokens: claudeUsage?.output_tokens || 0,
+          cacheCreationTokens: cacheCreate,
+          cacheReadTokens: cacheRead,
+          model: modelName,
+        });
 
         // 텍스트 추출
         let text = (response.content as any[])
@@ -5388,22 +5408,20 @@ async function callClaude(
 
         console.log('[Claude] 응답 길이:', text.length, '자');
 
-        if (!text.trim()) {
+        // [2026-09-22 audit P0] stop_reason=max_tokens is OUTPUT_TRUNCATED, not success.
+        // [2026-12-08] An empty body that hit the cap is the same thing (thinking used the whole budget), so it takes the
+        //   one same-model lower-effort retry in the catch below. The run is marked truncated only when that path ends in failure.
+        const claudeStopReason = String((response as any)?.stop_reason || '');
+        const claudeTruncated = isTruncatedFinishReason('claude', claudeStopReason);
+        if (!text.trim() && !claudeTruncated) {
           throw new Error('Claude 응답이 비어 있습니다.');
         }
-        // [2026-09-22 audit P0] stop_reason=max_tokens on a non-empty body is OUTPUT_TRUNCATED, not success.
-        //   No paid auto-retry here (cost policy) — the error surfaces with the status and the integrity gate records it.
-        const claudeStopReason = String((response as any)?.stop_reason || '');
-        if (isTruncatedFinishReason('claude', claudeStopReason)) {
-          withActiveRun((run) => run.updateMeta({ outputTruncated: true }));
+        if (claudeTruncated) {
           console.error(`[Claude] ❌ OUTPUT_TRUNCATED (stop_reason=${claudeStopReason}, ${text.length}자) — 잘린 응답을 성공으로 처리하지 않습니다`);
           throw new OutputTruncatedError('claude', modelName, claudeStopReason, text, Number((response as any)?.usage?.output_tokens || 0));
         }
 
-        // ✅ [2026-03-19] 사용량 추적
-        const claudeUsage = (response as any).usage;
-        const cacheCreate = claudeUsage?.cache_creation_input_tokens || 0;
-        const cacheRead = claudeUsage?.cache_read_input_tokens || 0;
+        // ✅ [2026-03-19] 사용량 추적 (the tracker call itself runs right after the reply arrives, above)
         if (useSystemCache) {
           if (cacheRead > 0) {
             console.log(`[Claude] 💰 캐시 히트: ${cacheRead} 토큰 재사용 (0.1x 단가) — 절감 적용됨`);
@@ -5413,17 +5431,6 @@ async function callClaude(
             console.log(`[Claude] ⚠️ 캐시 미적용: 시스템 프롬프트가 1024 토큰 미만이거나 서버가 스킵`);
           }
         }
-        // Anthropic usage fields are disjoint: input_tokens excludes cached
-        // segments. Pass cache counts separately so the tracker applies the
-        // 1.25x (write) / 0.1x (read) multipliers instead of full input price.
-        trackApiUsage('claude', {
-          inputTokens: claudeUsage?.input_tokens || 0,
-          outputTokens: claudeUsage?.output_tokens || 0,
-          cacheCreationTokens: cacheCreate,
-          cacheReadTokens: cacheRead,
-          model: modelName,
-        });
-
         const elapsed = (Date.now() - startTime) / 1000;
         console.log(`✅ [Claude] 생성 완료: ${text.length}자, ${elapsed.toFixed(1)}초`);
         withActiveRun((run) => {
@@ -5434,7 +5441,24 @@ async function callClaude(
 
       } catch (error) {
         lastError = error as Error;
-        if (error instanceof OutputTruncatedError) throw error; // never retried as a transient error
+        if (error instanceof OutputTruncatedError) {
+          const lowered = effortAfterTruncation(claudeEffort); // medium -> low, once; null: nothing left to lower
+          if (!lowered) { // never retried as a transient error
+            withActiveRun((run) => run.updateMeta({ outputTruncated: true })); // only a truncation nothing recovered marks the run
+            throw finalizeClaudeTruncation(error, claudeEffort);
+          }
+          console.warn(`[Claude] ✂️ OUTPUT_TRUNCATED (${error.finishReason}, ${error.partialText.length}자) → effort ${claudeEffort} → ${lowered} 로 같은 모델 1회 재호출`);
+          claudeEffort = lowered;
+          retry -= 1; // the one same-model retry gets its own slot even in single-submission mode
+          continue;
+        }
+        if (claudeEffort && isClaudeEffortRejectionError(error)) { // an unbilled 400: repeat the same request once, minus effort
+          console.warn(`[Claude] ⚠️ ${modelName} 이 effort 설정을 받지 않아 빼고 같은 모델로 1회 재호출`);
+          rememberClaudeEffortRejected(modelName);
+          claudeEffort = null;
+          retry -= 1;
+          continue;
+        }
         const errorMessage = (error as Error).message?.toLowerCase() || '';
         const errorStr = safeStringifyError(error).toLowerCase();
         const statusText = String((error as any)?.status ?? (error as any)?.response?.status ?? '');
