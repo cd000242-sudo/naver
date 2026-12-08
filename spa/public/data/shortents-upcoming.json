@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T22:26:49.358Z",
+ "builtAt": "2026-12-08T22:36:53.042Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "유엔 특별보고관 조희대 탄핵 우려",
+   "keyword": "메가스피드 중국 정보기관",
    "sources": [
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T21:05:00.000Z",
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T21:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美정보당국 \"메가스피드 임원들도 中정보기관 접촉\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-08T22:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/09/2026120950028.html"
+    },
+    {
+     "title": "“앨리스 황 외에 메가스피드 전·현직 임직원들도 中 정보기관과 접촉...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-08T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210315?sid=104"
+    },
+    {
+     "title": "\"앨리스 황 말고도 메가스피드 임원, 중국 정보기관 접촉\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-08T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167228?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "위성락 방미 안보 협의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T21:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘방미’ 위성락 “핵잠·재처리 진전 추동력 만들것”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-08T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370095?sid=100"
+    },
+    {
+     "title": "위성락 방미 \"핵잠·핵연료 협의 추동력 만들 것\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-08T22:20:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091344"
+    },
+    {
+     "title": "방미 위성락 “핵잠·핵연료 재처리 진전 추동력 만들 ”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-08T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487857?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 위협",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,74 +108,42 @@
    ]
   },
   {
-   "keyword": "현대카드 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 유출",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-08T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409097?sid=101"
-    },
-    {
-     "title": "NHN페이코 606만 명 개인정보 유출…“NHN클라우드 해킹 여파”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309504?sid=101"
-    },
-    {
-     "title": "페이코 600만 명 정보 유출‥카드사도 뚫렸다",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-08T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540846?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "휴머노이드",
+   "keyword": "한준호 제주 과수원 경작 논란",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-08T21:01:00.000Z",
+   "firstArticleAt": "2026-12-08T21:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-08T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094461?sid=110"
+     "title": "고양 사는 아내가 제주 감귤밭 396평 경작?…한준호 \"평균 30일 농사\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-08T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363574?sid=102"
     },
     {
-     "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-08T21:36:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026120822195222410c8c1c064d_1"
+     "title": "고양시 교사가 제주 과수원 실경작?…한준호 \"평균 30일 참여\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-08T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001981815?sid=100"
     },
     {
-     "title": "美·中 ‘휴머노이드 패권전’… 美 ‘엔비디아 칩 봉쇄’, 中 ‘부품 공...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-08T21:16:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612082211249490c8c1c064d_1"
+     "title": "경기 고양에 살던 한준호, 제주 과수원 직접 경작?…“평균 30일 참여”...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-08T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005775198?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1640,
+  "flagged": 1642,
   "matched": 866,
   "avgLeadMin": 582,
   "recent": [
