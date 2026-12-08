@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T23:07:03.313Z",
+ "builtAt": "2026-12-08T23:17:06.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-12-08T21:39:00.000Z",
+   "articles90": 42,
+   "recent20": 5,
+   "press": 37,
+   "firstArticleAt": "2026-12-08T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "소프트웨어·보안주 강세에 3일 만에 반등...나스닥 0.84%↑ [뉴욕증시]",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-08T23:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028735"
+    },
+    {
+     "title": "뉴욕증시 다우지수 '반등'...IBM·MSFT·CRM '급등', 빅테크 '혼조'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-08T23:12:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173886"
+    },
     {
      "title": "[마켓뷰] 美 FOMC 발표 앞둔 코스피…추가 상승? vs 차익실현?",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-08T23:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016487811?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 반도체주 부진에도 반등⋯SW·보안주 약진",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-08T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001082342?sid=104"
-    },
-    {
-     "title": "[속보] 뉴욕증시, 소프트웨어 반등에 날개 … 반도체 주춤, 삼전닉스 프...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-08T23:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950030.html"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 21,
+   "articles90": 23,
    "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-08T21:44:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-08T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 서울 닷새째 12월 최장 겨울비…강원 폭설 주의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-08T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934409?sid=103"
+     "title": "[오늘 날씨] 대구·경북 춥고 '비·눈'...최대 80㎜",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-08T23:16:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545151"
     },
     {
-     "title": "12월 09일 수요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-08T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251258"
+     "title": "[날씨]전국 흐리고 눈·비…강원 산지 최대 70cm 폭설",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853796?sid=103"
     },
     {
-     "title": "[출근길 날씨] 전국 비, 강원 산지 폭설…모레까지 70cm↑",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309541?sid=103"
+     "title": "[오늘날씨] 전 지역 폭우 다시 시작⋯강원도는 최대 70㎝ '눈 폭탄'",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-08T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001082343?sid=103"
     }
    ]
   },
@@ -81,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
    "firstArticleAt": "2026-12-08T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국에 겨울비, 강원산지 최대 70㎝ 폭설…산사태·시설물 붕괴 주의 [날...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-08T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395733?sid=102"
+    },
     {
      "title": "전국 흐리고 곳곳 비·눈…강원 산간 70㎝ 폭설",
      "press": "metroseoul.co.kr",
@@ -99,12 +105,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-08T23:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014371464?sid=102"
-    },
-    {
-     "title": "눈·비 이어지는 수요일…강원 산지에 최고 70㎝ 폭설 예보",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216003?sid=103"
     }
    ]
   },
@@ -114,7 +114,7 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 1,
    "press": 13,
    "firstArticleAt": "2026-12-08T21:48:00.000Z",
    "exclusive": false,
@@ -145,30 +145,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-08T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "미 국방부, 셧다운 대비 우크라이나 지원 중단·유럽 주둔 미군 감축 검...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-08T23:12:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404887"
+    },
+    {
+     "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-08T23:10:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092871"
+    },
+    {
      "title": "美 셧다운 위기 재점화...하원, 내년 3월까지 임시예산안 추진",
      "press": "m-economynews.com",
      "publishedAt": "2026-12-08T22:56:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74160"
-    },
-    {
-     "title": "\"내년 3월까지\" 美 하원, '셧다운 방지' 임시예산안 마련…9일 표결",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-08T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452635?sid=104"
-    },
-    {
-     "title": "美연방정부 4번째 셧다운 위기에 미 하원, 임시예산안 승부수",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-08T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734337?sid=104"
     }
    ]
   },
@@ -177,13 +177,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-08T22:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "카드사 중 첫 해킹 피해…현대카드 가맹점주 개인정보 80만건 유출",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-08T23:08:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367252"
+    },
     {
      "title": "현대카드, 가맹점주 개인정보 약 80만 건 유출 정황 확인···당국 신고",
      "press": "globale.co.kr",
@@ -195,20 +201,14 @@
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-08T22:56:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321801"
-    },
-    {
-     "title": "NHN페이코 600만명 개인 정보 유출…동시다발 해킹 피해 '비상'",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-08T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656176?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1634,
-  "matched": 859,
+  "flagged": 1630,
+  "matched": 858,
   "avgLeadMin": 580,
   "recent": [
    {
