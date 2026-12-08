@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T19:25:48.401Z",
+ "builtAt": "2026-12-08T19:35:52.261Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,10 +9,43 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "미국 이란 경제 제재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-08T18:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 재무장관 \"이란 경제 대공황 수준…보복 공격 때 파괴적 대응\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-08T19:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853729?sid=104"
+    },
+    {
+     "title": "베선트 미국 재무장관 \"이란이 보복 공격한다면 파괴적 대응\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T19:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409075?sid=104"
+    },
+    {
+     "title": "미 재무 \"이란, 대공황 상태…美 공격 시 파괴적 대응\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-08T19:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548302?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1645,
+  "flagged": 1646,
   "matched": 876,
   "avgLeadMin": 590,
   "recent": [
