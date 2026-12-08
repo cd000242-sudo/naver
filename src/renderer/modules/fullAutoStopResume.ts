@@ -233,6 +233,8 @@ function fullAutoStopResumeRestoreDom(inputs: FullAutoStopResumeInputs): void {
   if (inputs.toneStyle) fullAutoStopResumeSetValue('unified-tone-style', inputs.toneStyle, 'change');
   fullAutoStopResumeSetValue('unified-keywords', inputs.keywords);
   fullAutoStopResumeSetValue('unified-title', inputs.title);
+  // The URL tab's "use this title" field. Nothing saved = leave it alone (it may hold what the owner just typed).
+  if (inputs.manualTitleOverride) fullAutoStopResumeSetValue('shopping-connect-manual-title', inputs.manualTitleOverride);
   const urlFields = Array.from(document.querySelectorAll('#unified-url-fields-container .unified-url-input')) as HTMLInputElement[];
   urlFields.forEach((field, index) => { field.value = inputs.urls[index] || ''; field.dispatchEvent(new Event('input', { bubbles: true })); });
   const affiliateField = document.getElementById('shopping-connect-affiliate-link') as HTMLInputElement | null;
