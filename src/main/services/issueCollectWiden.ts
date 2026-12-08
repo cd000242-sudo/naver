@@ -14,6 +14,7 @@ import { attemptedCount, buildRepairPlan, initialQueryHistory, REPAIR_PHASE_LIMI
 import { createYoutubeSceneSourceSession } from '../../crawler/issueHarness/sources/youtubeSceneSource.js';
 import { createInstagramSourceSession } from '../../crawler/issueHarness/sources/instagramSource.js';
 import { coverageWarning, mergeRequiredRepairs, requiredCoverage, type IssueRequiredCoverage } from './issueRequiredCoverage.js';
+import { applyCreditedFallback, createCreditedFallbackSink } from '../../crawler/issueHarness/creditedFallback.js';
 
 /**
  * The image tab's "AI 자동 수집" has one way of working (2026-12-01 사장님 "체크박스로 나눠서 넓게 좁게 하지 말고 통일"):
@@ -44,6 +45,7 @@ const WIDEN_BAND_HIGH = 94;
 export const widenNoticeLine = (count: number): string => `🔎 빈 소제목 ${count}개 — 블로그 · 커뮤니티 · 해외까지 넓혀 찾습니다`;
 export const widenResultLine = (filled: number, empty: number): string => `🔎 넓혀 찾기 결과: 빈 소제목 ${empty}개 중 ${filled}개를 채웠습니다`;
 export const widenStoppedLine = (reason: string): string => `⚠️ 넓혀 찾기를 멈췄습니다 — ${reason} (앞서 찾은 사진은 그대로 둡니다)`;
+export const creditedFallbackLine = (count: number): string => `🏷️ 깨끗한 사진이 없는 ${count}칸은 워터마크가 있는 사진을 출처와 함께 넣었습니다`;
 
 export function mapProgressBand(percent: number, low: number, high: number): number {
   const clamped = Math.min(100, Math.max(0, percent));
@@ -124,7 +126,9 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const registry = options.phashRegistry ?? deps.newRegistry();
   const shared = { phashRegistry: registry, visionBudget: options.visionBudget ?? { maxImages: 120, inspected: 0 },
     instagramSourceSession: options.instagramSourceSession ?? createInstagramSourceSession(),
-    attemptedUrlsByHeading: options.attemptedUrlsByHeading ?? new Map<string, Set<string>>() };
+    attemptedUrlsByHeading: options.attemptedUrlsByHeading ?? new Map<string, Set<string>>(),
+    // Overlay-only photos of every run land here; they are used once, in finish(), for headings that are still empty.
+    creditedFallbackSink: options.creditedFallbackSink ?? createCreditedFallbackSink() };
   const first = await deps.collect(payload, { ...options, ...shared, plan, visionInspectionLimit: 60,
     onProgress: info => emit(mapProgressBand(info.percent, 5, WIDEN_BAND_LOW), info.message) });
 
@@ -138,11 +142,15 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const notice = gaps.length ? `🔎 빈 소제목 ${empty.length}개 · 필수 자료 부족 ${gaps.length}칸 — 검색 전략을 바꿔 추적합니다` : widenNoticeLine(empty.length);
   emit(WIDEN_BAND_LOW, notice);
   const finish = (value: IssueHarnessResult, filledCount: number, lines: string[]): IssueCollectResult => {
+    // Last step, after every repair round: a heading no search could fill gets one credited (watermarked) photo, not a blank.
+    const credited = applyCreditedFallback(value, shared.creditedFallbackSink, payload.headings.map(heading => heading.title), registry.hashes);
+    const creditedNote = credited.count ? creditedFallbackLine(credited.count) : undefined;
+    if (creditedNote) emit(95, creditedNote);
     const finalCoverage = requiredCoverage(plan, value);
     const warning = coverageWarning(finalCoverage);
     if (warning) emit(95, warning);
-    return { ...value, ...(finalCoverage ? { coverage: finalCoverage } : {}), widen: {
-      emptyCount: empty.length, filledCount, lines: [...lines, ...(warning ? [warning] : [])],
+    return { ...credited.result, ...(finalCoverage ? { coverage: finalCoverage } : {}), widen: {
+      emptyCount: empty.length, filledCount, lines: [...lines, ...(creditedNote ? [creditedNote] : []), ...(warning ? [warning] : [])],
     } };
   };
   const history = initialQueryHistory(plan);

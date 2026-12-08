@@ -3,7 +3,7 @@
  * that route, and a stopped check answers with a structured failure the screen can branch on.
  * Network-free: electron, config, license and the harness are mocked.
  */
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({ handlers: new Map<string, (...args: unknown[]) => Promise<unknown>>(), collect: vi.fn(), planGenerators: [] as string[] }));
 const electronMock = vi.hoisted(() => ({
@@ -86,6 +86,34 @@ describe('issue:collectImages — photoCheckMode', () => {
   it('알 수 없는 값은 수집을 시작하지 않고 실패로 돌려준다', async () => {
     const { result } = await invoke({ photoCheckMode: 'gemini' });
     expect(result.success).toBe(false);
+    expect(mocks.collect).not.toHaveBeenCalled();
+  });
+});
+
+// [2026-12-05] The start window lets the owner pick a paid AI for the check while the text engine stays a subscription.
+describe('issue:collectImages — 유료 AI 검사를 고른 경우', () => {
+  afterEach(() => { vi.unstubAllEnvs(); });
+
+  it("'api-openai' 와 유료 동의가 같이 오면 글 엔진이 구독이어도 OpenAI 로 검사하고, 검색어 플랜은 글 엔진 그대로다", async () => {
+    vi.stubEnv('OPENAI_API_KEY', 'sk-test');
+    const { result, visionRoute } = await invoke({ photoCheckMode: 'api-openai', paidVisionCheck: true });
+    expect(result.success).toBe(true);
+    expect(visionRoute?.vendor).toBe('openai');
+    expect(mocks.planGenerators.at(-1)).toBe('agent-claude');
+    expect(logged()).toContain('API 비용이 발생합니다');
+  });
+
+  it('유료 동의 없이 값만 오면 유료 검사를 돌리지 않는다', async () => {
+    vi.stubEnv('OPENAI_API_KEY', 'sk-test');
+    const { visionRoute } = await invoke({ photoCheckMode: 'api-openai' });
+    expect(visionRoute).toBeNull();
+  });
+
+  it('고른 유료 AI 의 키가 없으면 수집을 시작하지 않고 실패로 알린다 (다른 엔진으로 넘기지 않는다)', async () => {
+    vi.stubEnv('OPENAI_API_KEY', '');
+    const { result } = await invoke({ photoCheckMode: 'api-openai', paidVisionCheck: true });
+    expect(result.success).toBe(false);
+    expect(String(result.message)).toContain('API 키');
     expect(mocks.collect).not.toHaveBeenCalled();
   });
 });

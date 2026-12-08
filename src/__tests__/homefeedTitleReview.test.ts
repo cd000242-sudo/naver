@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { generateWithHomefeedReview, titleReviewGrounding } from '../content/homefeedTitleReview.js';
+import { judgeHomefeedTitleSwap } from '../content/homefeedTitleSwapGuard.js';
 
 // 2026-10-21: 발행 화면 [글 생성] · 화면 다중계정 큐 · main 다중계정이 같은 홈판 제목 검수를 쓴다.
 const article = (title: string) => ({ selectedTitle: title, bodyPlain: `${title} 본문입니다. 촬영하는 날이면 직접 집 앞으로 데리러 왔다고 말했습니다.` });
@@ -104,6 +105,75 @@ ${tail}` };
     const noSource = await generateWithHomefeedReview({ contentMode: 'homefeed', source: { rawText: '' }, generate: async () => article('제목'), createCaller: async () => ({ complete: vi.fn(), timeoutMs: 1000 }), log });
     expect(noSource.titleReview).toBe('no-source');
     expect(log.mock.calls.map(c => c[0]).join(' ')).toMatch(/제목 검수를 하지 못했습니다/);
+  });
+
+  // 2026-12-08: the title-review chain swapped the model's own title for a weaker one and rewrote the whole body (+130 s).
+  //   The guard keeps the first title unless the replacement is better; keeping must not cost a second body generation.
+  describe('title swap guard', () => {
+    const ORIGINAL = '2년 만에 김도영 MVP 2회, 이승엽 기록보다 19일 빨랐다';
+    const WEAKER = 'MVP보다 만족한 건 수비상…김도영의 달라진 수비';
+    const callerDeps = { createCaller: async () => ({ complete: vi.fn(), timeoutMs: 1000 }) };
+    const regenerating = () => vi.fn(async (s: { manualTitleOverride?: string }) => article(s.manualTitleOverride || ORIGINAL));
+
+    it('a weaker winning title keeps the first title: one body generation, no title lock, audit says why', async () => {
+      const generate = regenerating();
+      const audit = vi.fn(async () => {});
+      const log = vi.fn();
+      const validate = vi.fn(async () => ({}));
+      const r = await generateWithHomefeedReview({ contentMode: 'homefeed', source, generate, audit, log, validate, ...callerDeps,
+        review: async () => ({ title: WEAKER, originalTitle: ORIGINAL }), swapGuard: judgeHomefeedTitleSwap });
+      expect(r.titleReview).toBe('reviewed');
+      expect(r.article.selectedTitle).toBe(ORIGINAL);
+      expect(generate).toHaveBeenCalledTimes(1);
+      expect((generate.mock.calls[0] as any)[0].manualTitleOverride).toBeUndefined();
+      expect((validate.mock.calls[0] as any)[0].title).toBe(ORIGINAL);
+      const record = (audit.mock.calls[0] as any)[0];
+      expect(record).toMatchObject({ originalTitle: ORIGINAL, finalTitle: ORIGINAL, regenerated: false });
+      expect(record.review.swapGuard).toMatchObject({ kept: true, proposedTitle: WEAKER });
+      expect(log.mock.calls.map(c => String(c[0])).find(m => m.includes('원래 제목 유지'))).toContain('미달 0건 → 2건 · 장치 2개 → 1개');
+    });
+
+    it('a really better title still replaces the first one (body regenerated once with that title)', async () => {
+      const generate = vi.fn(async (s: { manualTitleOverride?: string }) => article(s.manualTitleOverride || '김도영이 MVP 2회를 차지했다'));
+      const better = '2년 만에 김도영 MVP 2회, 이승엽 기록보다 19일 빨랐다';
+      const r = await generateWithHomefeedReview({ contentMode: 'homefeed', source, generate, validate: async () => ({}), ...callerDeps,
+        review: async () => ({ title: better }), swapGuard: judgeHomefeedTitleSwap });
+      expect(r.article.selectedTitle).toBe(better);
+      expect(generate).toHaveBeenCalledTimes(2);
+    });
+
+    it('a title the user typed is locked: neither the review nor the guard is consulted', async () => {
+      const locked = '사용자가 직접 정한 제목입니다';
+      const judge = vi.fn(() => ({ accept: false, reason: 'unused' }));
+      const review = vi.fn(async () => ({ title: WEAKER }));
+      const generate = vi.fn(async (s: { manualTitleOverride?: string }) => article(s.manualTitleOverride || '무시될 제목'));
+      const audit = vi.fn(async () => {});
+      const r = await generateWithHomefeedReview({ contentMode: 'homefeed', source: { ...source, manualTitleOverride: locked }, generate, audit,
+        validate: async () => ({}), ...callerDeps, review, swapGuard: judge });
+      expect(r.article.selectedTitle).toBe(locked);
+      expect(review).not.toHaveBeenCalled();
+      expect(judge).not.toHaveBeenCalled();
+      expect(generate).toHaveBeenCalledTimes(1);
+      expect((audit.mock.calls[0] as any)[0]).toMatchObject({ originalTitle: locked, finalTitle: locked, regenerated: false });
+    });
+
+    it('the real review path is guarded by default: a weaker critic pick keeps the first title and the body is written once', async () => {
+      const sentence = '촬영하는 날이면 직접 집 앞으로 데리러 왔다고 말했습니다.';
+      const candidate = (id: string, title: string) => ({ id, title, readerQuestion: `${id} 독자 질문`, expectedBelief: '예상', surprisingFact: '사실', clickReason: '이유',
+        sourceAnchors: [sentence], bodyAnchors: [sentence] });
+      const packet = { candidates: [candidate('c1', '촬영 날마다 집 앞으로 왔던 사연'), candidate('c2', '집 앞에서 기다린 동료의 하루'), candidate('c3', '데리러 온 사람이 남긴 말')] };
+      const verdict = (id: string) => ({ id, eligible: true, concreteSubject: true, specificCuriosity: true, realScene: true, faithful: true, payoff: true,
+        notRoutineAnnouncement: true, distinctQuestion: true, reason: '본문이 답한다', sourceAnchors: [sentence], bodyAnchors: [sentence] });
+      const critique = { selectedId: 'c1', reviews: ['c1', 'c2', 'c3'].map(verdict) };
+      const complete = vi.fn(async (_prompt: string, o: { stage: string }) => o.stage === 'candidates' ? JSON.stringify(packet) : o.stage === 'review' ? JSON.stringify(critique) : 'not-json');
+      const generate = regenerating();
+      const audit = vi.fn(async () => {});
+      const r = await generateWithHomefeedReview({ contentMode: 'homefeed', source, generate, audit, validate: async () => ({}),
+        createCaller: async () => ({ complete, timeoutMs: 1000 }) });
+      expect(r.article.selectedTitle).toBe(ORIGINAL);
+      expect(generate).toHaveBeenCalledTimes(1);
+      expect((audit.mock.calls[0] as any)[0].review.swapGuard).toMatchObject({ kept: true, proposedTitle: '촬영 날마다 집 앞으로 왔던 사연' });
+    });
   });
 
   // 2026-11-04 Release B Phase 1: the ~3 min 40 s title review left no log line at all (call() only logs failures).

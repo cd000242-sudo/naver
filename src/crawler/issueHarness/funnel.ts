@@ -11,6 +11,7 @@ import {
 } from './candidateFetcher.js';
 import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
 import { reserveArticleBodyCandidates } from './candidateAdmission.js';
+import { overlayOnlyCollector, type CreditedFallbackSink } from './creditedFallback.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
 import { isBroadcastSceneCandidate } from './sceneCaptureFiles.js';
@@ -145,6 +146,7 @@ export interface FunnelOptions {
   sceneTerms?: readonly string[];
   /** Shared download attempts for this heading, recorded before I/O even if a later vision call throws. */
   attemptedUrls?: Set<string>;
+  creditedFallbackSink?: CreditedFallbackSink; // overlay-only photos are stored here under subjectContext.heading
 }
 
 export interface FunnelResult {
@@ -239,6 +241,7 @@ export async function refineHeadingCandidates(
       options.subjectContext,
       cleanTarget,
       options.visionInspectionCeiling,
+      overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading),
     );
   } else {
     /*

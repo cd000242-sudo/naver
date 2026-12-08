@@ -84,11 +84,10 @@ export function getOpenAiContentTimeoutMs(
   const model = migrateRetiredApiTextModelId(String(modelName || '').trim().toLowerCase());
 
   // [2026-11-07] Astra (top tier) reasons longer than Sol, so it gets at least the Sol window.
-  if (model === OPENAI_TEXT_MODELS.SOL || model === OPENAI_TEXT_MODELS.ASTRA) {
+  // [2026-12-08] Terra joins them: with the reasoning headroom (~16K output tokens, raised again on a cap hit)
+  //   its single request can run past the former 180s window. Still below the renderer's 360s top-level budget.
+  if (model === OPENAI_TEXT_MODELS.SOL || model === OPENAI_TEXT_MODELS.ASTRA || model === OPENAI_TEXT_MODELS.TERRA) {
     return Math.max(baseTimeout, normalizedMinChars < 1000 ? 120_000 : 240_000);
-  }
-  if (model === OPENAI_TEXT_MODELS.TERRA) {
-    return Math.max(baseTimeout, normalizedMinChars < 1000 ? 120_000 : 180_000);
   }
   return baseTimeout;
 }

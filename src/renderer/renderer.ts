@@ -5282,7 +5282,7 @@ URL: ${firstUrl}
 
         // 여러 URL 중 첫 번째로 콘텐츠 생성
         const toneStyle = UnifiedDOMCache.getToneStyle();
-        await generateContentFromUrl(urls[0], undefined, toneStyle);
+        await generateContentFromUrl(urls[0], undefined, toneStyle, undefined, undefined, undefined, true);
 
         // ✅ 반자동 미리보기 섹션 강제 표시
         if (currentStructuredContent) {

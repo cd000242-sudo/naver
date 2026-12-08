@@ -17,9 +17,21 @@
 
 /** 연예 신호 — 작품·인물·방송 축. entertainment.prompt 스코프와 맞춘다. */
 const ENTERTAINMENT_SIGNALS: readonly RegExp[] = [
-  /예능|드라마|영화|방송|출연|시청률|촬영|제작진|편성|회차/,
-  /배우|가수|아이돌|연예인|개그맨|MC|소속사|연예기획사/,
-  /열애|결별|은퇴|복귀|캐스팅|섭외|하차|논란|해명|입장문/,
+  /예능|드라마|영화|방송|출연|시청률|촬영|제작진|편성|회차|팬미팅|컴백|포토월|시상식/,
+  /배우|가수|아이돌|연예인|개그맨|MC|소속사|연예기획사|멤버(?!십)|걸그룹|보이그룹/,
+  /열애|결별|은퇴|복귀|캐스팅|섭외|하차|논란|해명|입장문|의상/,
+];
+
+/**
+ * 스포츠 신호 — 경기·리그 / 선수·직책 / 기록·성적 축. [2026-12-08] 스포츠 글은 신호가 하나도 없어 general 이 되었다.
+ * Deliberately NOT here: 경기 · 감독 · 코치 · 연봉 · 골 (경기도, 금융감독원, 연봉 협상, 골프 …) and bare 이닝 (트레이닝).
+ * 무대 · 콘서트 are also left out of the entertainment list: a Jeju festival post carries both, and the app's own
+ * "소속사 입장에 따르면" note in the material supplies the second group — 7 saved runs flipped to 연예 when tried.
+ */
+const SPORTS_SIGNALS: readonly RegExp[] = [
+  /이적|재계약|트레이드|드래프트|우승|결승|득점|선제골|결승골|동점골|리그|KBO|MLB|KBL|EPL|프로야구|프로축구|프로농구|프로배구|올림픽|월드컵|WBC|한국시리즈|정규시즌|포스트시즌/,
+  /선수(?!금|촌)|구단|투수|타자|포수|내야수|외야수|골키퍼|공격수|수비수|미드필더|국가대표|대표팀|MVP|신인왕/,
+  /타율|홈런|타점|출루율|방어율|평균자책|어시스트|득점왕|금메달|은메달|동메달|병역 ?특례|\d+이닝|삼진|도루/,
 ];
 
 /** 사회 신호 — 정책·사건·제도 축. society.prompt 스코프와 맞춘다. */
@@ -68,6 +80,16 @@ export function resolveHomefeedIssueHint(
 
   const entertainment = countSignals(haystack, ENTERTAINMENT_SIGNALS);
   const society = countSignals(haystack, SOCIETY_SIGNALS);
+  const sports = countSignals(haystack, SPORTS_SIGNALS);
+
+  // Sports wins over society, and over entertainment on a tie ('스포츠' resolves to the entertainment prompts + sports overlay).
+  if (sports >= MIN_SIGNALS && sports >= entertainment) {
+    return {
+      hint: '스포츠',
+      upgraded: true,
+      reason: `카테고리 미선택 + 이슈 신호(연예 ${entertainment}, 스포츠 ${sports}, 사회 ${society}) → 스포츠 로 보정`,
+    };
+  }
 
   if (entertainment < MIN_SIGNALS && society < MIN_SIGNALS) {
     return keep(`이슈 신호 부족(연예 ${entertainment}, 사회 ${society} / 기준 ${MIN_SIGNALS})`);

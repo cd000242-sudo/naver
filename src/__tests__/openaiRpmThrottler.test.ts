@@ -19,6 +19,8 @@ import {
   isOpenAiRateLimitError,
   parseOpenAiRateLimitDelayMs,
 } from '../utils/openaiRpmThrottler.js';
+import { isOpenAiReasoningModel } from '../runtime/openaiReasoningFamily';
+import { OPENAI_TEXT_MODELS } from '../runtime/textModelConstants';
 
 describe('getQuotaBackoffMs — 누진 backoff 시퀀스', () => {
   it('30s → 60s → 90s → 120s 순서로 증가한다', () => {
@@ -102,6 +104,51 @@ describe('OpenAI low-tier token budget helpers', () => {
     expect(getOpenAiMinIntervalMs('gpt-4.1-mini', 4500)).toBeLessThan(
       getOpenAiMinIntervalMs('gpt-4.1', 4500),
     );
+  });
+});
+
+// [2026-12-08] gpt-6.x 로 이름이 바뀐 뒤 `startsWith('gpt-5')` 판정이 빗나가 추론 헤드룸이 빠졌다
+// (finish_reason=length, output_tokens=4080, reasoning_tokens=4080 → 본문 0자). 모델별 표로 고정한다.
+describe('OpenAI reasoning budget by model name', () => {
+  const REASONING_MODELS = [
+    OPENAI_TEXT_MODELS.TERRA, // gpt-6.1-terra
+    OPENAI_TEXT_MODELS.LUNA, // gpt-6-luna
+    OPENAI_TEXT_MODELS.SOL, // gpt-6.1-sol
+    OPENAI_TEXT_MODELS.ASTRA, // gpt-6-astra
+    'gpt-5.6-terra', // retired id that saved settings may still carry
+  ];
+  const PLAIN_MODELS = ['gpt-4o', 'gpt-4.1', 'gpt-4.1-mini', 'gpt-3.5-turbo'];
+
+  it.each(REASONING_MODELS)('%s is a reasoning model and gets the headroom', (model) => {
+    expect(isOpenAiReasoningModel(model)).toBe(true);
+    expect(getOpenAiMaxCompletionTokens(2400, { reasoningModel: true })).toBeGreaterThanOrEqual(16_000);
+  });
+
+  it.each(PLAIN_MODELS)('%s is not a reasoning model and keeps 4080', (model) => {
+    expect(isOpenAiReasoningModel(model)).toBe(false);
+    expect(getOpenAiMaxCompletionTokens(2400, { reasoningModel: isOpenAiReasoningModel(model) })).toBe(4080);
+  });
+});
+
+// The headroom widens the request limit only. If it were fed into the interval table, every helper call
+// (a 450-char title, a short rewrite) would be scheduled 20s apart.
+describe('OpenAI call spacing ignores the reasoning headroom', () => {
+  afterEach(() => {
+    delete process.env.OPENAI_MIN_INTERVAL_MS;
+  });
+
+  it('body call keeps its existing spacing when the plain output budget is used', () => {
+    delete process.env.OPENAI_MIN_INTERVAL_MS;
+    const plain = getOpenAiMaxCompletionTokens(2400);
+    expect(getOpenAiMinIntervalMs(OPENAI_TEXT_MODELS.TERRA, plain)).toBe(15_000);
+  });
+
+  it('small helper calls stay in the short slot only on the plain budget', () => {
+    delete process.env.OPENAI_MIN_INTERVAL_MS;
+    const plain = getOpenAiMaxCompletionTokens(450);
+    const padded = getOpenAiMaxCompletionTokens(450, { reasoningModel: true });
+    expect(getOpenAiMinIntervalMs(OPENAI_TEXT_MODELS.TERRA, plain)).toBe(8_000);
+    expect(getOpenAiMinIntervalMs(OPENAI_TEXT_MODELS.TERRA, padded)).toBe(20_000); // why the plain value must be passed
   });
 });
 

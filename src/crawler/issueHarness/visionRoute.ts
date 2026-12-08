@@ -17,9 +17,9 @@ import { routeTextToVision, isAgentTextProvider } from '../../runtime/modelRegis
 import { CLAUDE_MODELS, OPENAI_TEXT_MODELS } from '../../runtime/textModelConstants.js';
 import { GEMINI_TEXT_MODELS } from '../../runtime/geminiTextModelNormalization.js';
 
-import { normalizePhotoCheckMode } from './photoCheckMode.js';
+import { isPaidPhotoCheckMode, normalizePhotoCheckMode, type PaidPhotoCheckMode } from './photoCheckMode.js';
 
-export { isPhotoCheckMode, normalizePhotoCheckMode, type PhotoCheckMode } from './photoCheckMode.js';
+export { isPaidPhotoCheckMode, isPhotoCheckMode, normalizePhotoCheckMode, type PhotoCheckMode } from './photoCheckMode.js';
 
 export type VisionJudgeVendor ='gemini' | 'openai' | 'claude' | 'agent-claude' | 'agent-codex';
 
@@ -104,14 +104,28 @@ function subscriptionVisionRoute(vendor: 'agent-claude' | 'agent-codex'): IssueV
 }
 
 /**
+ * [2026-12-05] The paid AI the owner picked for the check: that vendor's key and its cheapest vision model.
+ * No key means null — the caller reports it; it never moves to another vendor or to a subscription.
+ */
+function paidVisionRoute(mode: PaidPhotoCheckMode, config: unknown): IssueVisionRoute | null {
+  const vendor = mode === 'api-openai' ? 'openai' : mode === 'api-claude' ? 'claude' : 'gemini';
+  const apiKey = resolveVendorKey((config ?? {}) as Record<string, unknown>, vendor);
+  if (!apiKey) return null;
+  const model = cheapestVisionModelFor(vendor, '');
+  return { vendor, model, apiKey, label: `${vendor} · ${model}`, free: false, fellBack: false };
+}
+
+/**
  * [2026-11-15] Route for the check mode the owner picked when the collection was stopped and run again.
  *   agent-claude / agent-codex — that subscription, whatever the text engine is.
+ *   api-gemini / api-openai / api-claude — that vendor's paid API, whatever the text engine is.
  *   caption — null: the collector falls to its free caption judgement.
  *   selected (or anything unknown) — the text engine decides, as before.
  */
 export function resolveVisionRouteForMode(mode: unknown, config: unknown): IssueVisionRoute | null {
   const chosen = normalizePhotoCheckMode(mode);
   if (chosen === 'agent-claude' || chosen === 'agent-codex') return subscriptionVisionRoute(chosen);
+  if (isPaidPhotoCheckMode(chosen)) return paidVisionRoute(chosen, config);
   if (chosen === 'caption') return null;
   return resolveIssueVisionRoute(config);
 }

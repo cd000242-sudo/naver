@@ -196,10 +196,13 @@ function buildThumbDirectorRequest(options: any, structured: any, canUseStructur
   // Only the image tab's thumbnail slot keeps the returned flags (takeThumbnailDirectorMeta), so only
   // there may a number card be baked in or a real photo be composed.
   const imageTabSlot = canUseStructuredContext && String(items[0]?.heading || '').trim() === THUMB_DIRECTOR_SLOT;
+  // [2026-12-05 owner] [재생성] asks the picked engine to draw again. Offering the photos placed in other slots made the
+  //   director hand back the same collected photo on every press, and the engine never ran.
+  const offerPlacedPhotos = imageTabSlot && options?.regenerate !== true;
   return {
     cardPromise: cardPromise || undefined,
     allowBakedText: imageTabSlot,
-    realImages: imageTabSlot ? readThumbDirectorRealImages() : [],
+    realImages: offerPlacedPhotos ? readThumbDirectorRealImages() : [],
     ...(imageTabSlot ? { textMode: readThumbDirectorTextMode() } : {}),
     ...(thumbDirectorKeepsPrompt(options, String(items[0]?.heading || '').trim()) ? { keepPrompt: true } : {}),
   };

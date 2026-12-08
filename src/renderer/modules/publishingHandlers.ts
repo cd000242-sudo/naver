@@ -83,7 +83,7 @@ declare function getProgressModal(): any;
 declare function applyPresetThumbnailIfExists(...args: any[]): any;
 declare function fillSemiAutoFields(content: any): void;
 declare function getUnifiedUrls(): string[];
-declare function generateContentFromUrl(url: string, title?: string, tone?: string, suppressModal?: boolean): Promise<void>;
+declare function generateContentFromUrl(url: string, title?: string, tone?: string, suppressModal?: boolean, contentMode?: string, articleType?: string, useUrlTabTitle?: boolean): Promise<void>;
 declare function generateContentFromKeywords(title?: string, keywords?: string, tone?: string, suppressModal?: boolean): Promise<void>;
 declare function setKeywordTitleOptionsFromItem(keyword: string, asTitle: boolean, prefix: boolean): void;
 declare function saveCollectedShoppingImagesToLocal(images: any[], title: string, options?: any): Promise<{ images: any[]; savedCount: number; folderPath?: string }>;
@@ -177,9 +177,10 @@ function parsePublishHashtagsWithManualPriority(manualSource: any, ...fallbackSo
   return parsePublishHashtags(...fallbackSources);
 }
 
-function readManualTitleOverrideForPublish(contentMode?: string): string | undefined {
-  const isAffiliate = String(contentMode || '').trim() === 'affiliate' || isShoppingConnectModeActive();
-  const ids = isAffiliate
+/** Same rule as readManualTitleOverrideForContent: fromUrlTab = the run is URL-based (urls typed on the URL tab). */
+export function readManualTitleOverrideForPublish(contentMode?: string, fromUrlTab = false): string | undefined {
+  const readsTitleField = fromUrlTab || String(contentMode || '').trim() === 'affiliate' || isShoppingConnectModeActive();
+  const ids = readsTitleField
     ? ['shopping-connect-manual-title', 'unified-manual-title']
     : ['unified-manual-title'];
 
@@ -474,7 +475,7 @@ export async function handleFullAutoPublish(): Promise<void> {
     );
     const selectedContentModeForPublish = String((document.getElementById('unified-content-mode') as HTMLInputElement)?.value || 'seo').trim() || 'seo';
     const resolvedContentModeForPublish = (earlyAffiliateLink || isShoppingConnectModeActive()) ? 'affiliate' : selectedContentModeForPublish;
-    const manualTitleOverride = readManualTitleOverrideForPublish(resolvedContentModeForPublish);
+    const manualTitleOverride = readManualTitleOverrideForPublish(resolvedContentModeForPublish, urls.length > 0);
     const contentReuseSeed = {
       urls,
       title,
@@ -516,7 +517,7 @@ export async function handleFullAutoPublish(): Promise<void> {
           if (urls.length > 0) {
             appendLog(`🔄 ${urls.length}개 URL 기반 콘텐츠 생성 (첫 번째 URL 사용)`);
             modal.addLog(`📎 URL: ${urls[0].substring(0, 50)}...`);
-            await generateContentFromUrl(urls[0], undefined, toneStyle, true);
+            await generateContentFromUrl(urls[0], undefined, toneStyle, true, undefined, undefined, true);
           } else {
             appendLog('✏️ 키워드/제목 기반 콘텐츠 생성');
             modal.addLog(`📝 키워드: ${keywords || title}`);

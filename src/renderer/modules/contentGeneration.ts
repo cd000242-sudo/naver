@@ -193,9 +193,13 @@ function appendContentGenerationRetryNotice(activeModal?: any): void {
   if (activeModal?.addLog) activeModal.addLog(`🔁 ${CONTENT_GENERATION_RETRY_NOTICE}`);
 }
 
-function readManualTitleOverrideForContent(contentMode?: string): string | undefined {
-  const isAffiliate = String(contentMode || '').trim() === 'affiliate' || isShoppingConnectModeActive();
-  const ids = isAffiliate
+/**
+ * The title field shows in every mode and its value stays on screen, so only a generation pressed on the URL tab
+ * (fromUrlTab) or a shopping-connect run reads it; keyword / continuous / multi-account generations must not.
+ */
+export function readManualTitleOverrideForContent(contentMode?: string, fromUrlTab = false): string | undefined {
+  const readsTitleField = fromUrlTab || String(contentMode || '').trim() === 'affiliate' || isShoppingConnectModeActive();
+  const ids = readsTitleField
     ? ['shopping-connect-manual-title', 'unified-manual-title']
     : ['unified-manual-title'];
 
@@ -668,7 +672,8 @@ export async function generateContentFromUrl(
   toneOverride?: string,
   suppressModal?: boolean,
   contentModeOverride?: string,
-  articleTypeOverride?: string
+  articleTypeOverride?: string,
+  useUrlTabTitle?: boolean // true = pressed on the URL tab: read its title field in every content mode
 ): Promise<void> {
   // ✅ 기존 콘텐츠 및 이미지 완전 초기화 (이전 글 데이터 충돌 방지)
   clearSemiAutoFieldsBeforeGeneration(); // 화면 입력칸도 함께 비운다 (이전 글 잔존 방지)
@@ -756,7 +761,8 @@ export async function generateContentFromUrl(
   // A slug missing from the map yields '', which leaves source.categoryHint as
   // sourceAssembler's keywords[0] fallback (main.ts:5776 guards with `if`).
   const categoryHint = resolveArticleTypeHint(articleType);
-  const manualTitleOverride = readManualTitleOverrideForContent(contentMode);
+  const manualTitleOverride = readManualTitleOverrideForContent(contentMode, useUrlTabTitle);
+  if (manualTitleOverride) appendLog(`📌 입력한 제목으로 고정합니다: ${manualTitleOverride}`);
   const businessInfo = withBusinessAngle(collectBusinessInfo(contentMode), keywordList);
   // [2026-08-05] SEO·홈판에도 경험 메모를 연다(선택형).
   //   13개 카테고리 프롬프트가 "사용자 메모가 있을 때만 1인칭"을 계약하는데,

@@ -31,6 +31,7 @@ export interface VisionVerdict {
   qualityScore?: number;
   verifiedRoles?: EditorialImageRole[];
   evidenceLevel?: EditorialEvidenceLevel;
+  overlayOnly?: boolean; // rejected ONLY for a watermark / text overlay (credited fallback); clean is unaffected
 }
 
 export interface VisionGateBudget {
@@ -182,11 +183,13 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       const verifiedRoles = parseEditorialRoles(match.verifiedRoles);
       const evidenceLevel = match.verifiedRoles !== undefined && !verifiedRoles ? undefined : parseEditorialEvidence(match.evidenceLevel);
       const rejectedOverlay = options.allowBroadcastOverlay !== true && (match.watermark === true || match.textOverlay === true);
+      const overlayOnly = rejectedOverlay && relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && validScores && match.lowQuality !== true;
       const reasonFallback = !relevant ? 'irrelevant' : !sectionRelevant ? 'section-irrelevant' : !(isPhoto || isPrimaryMaterial) ? 'not-photo' : !validScores ? 'invalid-scores' : rejectedOverlay ? 'watermark-or-overlay' : '';
       return {
         clean: relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && cleanFlags && validScores && !rejectedOverlay && match.lowQuality !== true,
         reason: String(match.reason || reasonFallback),
         soloSubject: match.soloSubject === true,
+        ...(overlayOnly ? { overlayOnly: true } : {}),
         ...(validScore(match.relevanceScore) ? { relevanceScore: match.relevanceScore } : {}),
         ...(validScore(match.qualityScore) ? { qualityScore: match.qualityScore } : {}),
         ...(verifiedRoles ? { verifiedRoles } : {}),
@@ -226,6 +229,7 @@ async function judgeBatch(
  * - A failed batch call rejects that batch (fail-closed, never fail-open).
  * - Exception: a usage limit / lost login / refused key throws VisionEngineUnavailableError at the first failure
  *   (the check cannot run at all — see visionEngineError.ts), so no further batch is sent.
+ * - onOverlayOnly gets each photo rejected ONLY for a watermark / text overlay (with its scores); the result is unchanged.
  */
 export async function runVisionGate(
   items: FetchedCandidate[],
@@ -234,6 +238,7 @@ export async function runVisionGate(
   ctx: VisionSubjectContext,
   earlyExitAt?: number,
   inspectionCeiling?: number,
+  onOverlayOnly?: (item: FetchedCandidate) => void,
 ): Promise<FetchedCandidate[]> {
   if (items.length === 0) return [];
   // 주체가 없으면 관련성을 판정할 기준이 없다 → 전량 탈락(빈 슬롯).
@@ -267,6 +272,7 @@ export async function runVisionGate(
             relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
             verifiedRoles: verdicts[idx].verifiedRoles, evidenceLevel: verdicts[idx].evidenceLevel });
         } else {
+          if (verdicts[idx]?.overlayOnly) onOverlayOnly?.({ ...item, relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore });
           console.log(
             `${LOG} 🚫 탈락 (${verdicts[idx]?.reason || '?'}): ${item.candidate.url.slice(0, 70)}`,
           );
