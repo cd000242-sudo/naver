@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T04:00:44.450Z",
+ "builtAt": "2026-12-08T04:10:48.183Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 16,
  "candidates": [
   {
-   "keyword": "법무부 촉법소년 13세 하향",
+   "keyword": "이재명 대통령 국무회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-12-08T02:31:00.000Z",
+   "articles90": 36,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-08T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'형사처벌 대신 보호처분' 촉법소년 한 살 줄인다…약 70년만",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-08T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016486399?sid=102"
+     "title": "李대통령 \"빚 때문에 죽는 사람 너무 많아...부채 문제, 주요 과제로 다...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-08T04:06:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569661"
     },
     {
-     "title": "촉법소년 기준 연령 14세→13세 하향 추진",
-     "press": "news.ebs.co.kr",
-     "publishedAt": "2026-12-08T03:44:00.000Z",
-     "link": "http://news.ebs.co.kr/ebsnews/allView/60798494/N"
+     "title": "이 대통령 \"일가족이 죽음 선택할 정도 빚이면 면책하는 게 맞아\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-08T04:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001408890?sid=100"
     },
     {
-     "title": "촉법소년 연령 기준 '14세 미만'서 '13세 미만'으로…정부 개정 추진",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-08T03:38:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404521"
+     "title": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-08T04:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448545"
     }
    ]
   },
@@ -48,9 +47,9 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
    "firstArticleAt": "2026-12-08T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -76,98 +75,66 @@
    ]
   },
   {
-   "keyword": "발언하는 이재명 대통령",
+   "keyword": "트럼프 셧다운 미군 이동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-08T02:31:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"정파적 선동에 시간 허비할 수 없어\"...여야에 민생 협...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-08T03:40:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325465"
+     "title": "美, 연말 셧다운 임박…트럼프 \"해외 미군 철수\" 압박",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934143?sid=104"
     },
     {
-     "title": "李 대통령 \"분식회계 느낌 … 수익률 8.6% 모태펀드 필요 없다\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-08T03:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850163.html"
+     "title": "트럼프, 셧다운 위기에 해외미군 이동 압박",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-08T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/611587?ref=naver"
     },
     {
-     "title": "[이슈] 李대통령 만찬 뒤 金 \"민생으로 가자\" 鄭 \"할 말 다 했다\"…'석청...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-08T03:12:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750227"
+     "title": "트럼프, 해외서 미군 뺀다더니 지시문까지 준비…주한미군 2만 8500명은...",
+     "press": "nownews.seoul.co.kr",
+     "publishedAt": "2026-12-08T04:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003706960?sid=104"
     }
    ]
   },
   {
-   "keyword": "ELS 손실 설명 가이드라인",
+   "keyword": "정가네 류승룡 옹성우 추천",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-08T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "ELS 다시 살 때 직전 상품과 위험 비교…은행 투자자 95%가 재가입",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-08T03:40:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=63445"
-    },
-    {
-     "title": "금융당국, ‘투자성 상품 설명 가이드라인’ 마련… 복잡한 상품은 손실...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-08T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014085?sid=101"
-    },
-    {
-     "title": "ELS·커버드콜 ETF, 수익보다 손실부터 설명한다",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-08T03:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448535"
-    }
-   ]
-  },
-  {
-   "keyword": "총수일가 미등기임원 30%",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
+   "articles90": 11,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-08T03:00:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-08T02:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대기업 상장사 30% 총수일가 미등기임원·KG·셀트리온 비율 상위권",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-08T03:46:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888565"
+     "title": "류승룡·박해준의 원수 같은 형제애…새해 극장가 찾는 ‘정가네’ [현...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-08T04:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003163885"
     },
     {
-     "title": "상장사 30% '총수일가 미등기임원'…이사회 안건 99.5% 원안 가결",
+     "title": "\"30년 의절 형제, 소로 하나 되다\"...류승룡·박해준, 유쾌하고 따뜻한 ...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-08T03:48:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61912"
+    },
+    {
+     "title": "\"흥행 자신\"…'정가네', 류승룡·박해준이 그릴 뜨거운 가족애(종합)",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-08T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559429?sid=101"
-    },
-    {
-     "title": "“총수일가 책임회피 더 늘어…이사회는 ‘거수기’”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-08T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012308917?sid=101"
+     "publishedAt": "2026-12-08T03:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000559437"
     }
    ]
   },
@@ -176,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T02:33:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-08T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,30 +175,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 5,
+   "articles90": 27,
+   "recent20": 7,
    "press": 8,
-   "firstArticleAt": "2026-12-08T02:38:00.000Z",
+   "firstArticleAt": "2026-12-08T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토]선양소주, 착한소주 990 후속작 '착한소주1990' 출시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422014?sid=103"
+     "title": "[포토]선양소주, 대용량 '착한소주 1990' 출시",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T04:06:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003097"
     },
     {
-     "title": "[포토]동네슈퍼 전용 착한소주 1990 출시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422015?sid=103"
+     "title": "[포토]조웅래 회장, 동네수퍼 전용 '착한소주 1990' 선봬",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T04:04:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003096"
     },
     {
-     "title": "[포토]착한소주 1990 출시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422012?sid=103"
+     "title": "[포토]선양소주, 640ml 대용량 '착한소주 1990' 출시",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-08T04:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003095"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배정남 맞아? 도끼 들고 살벌한 눈빛…파격 비주얼로 첫 등장 ('신의 구...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-08T04:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788036"
+    },
+    {
+     "title": "‘문무’ 턱밑 추격 ‘신의 구슬’ 첫방부터 휘몰아치더니 이러다 일 내...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-08T03:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195414"
+    },
+    {
+     "title": "‘신의 구슬’ 메이킹 보니…안보현·수현 마주 보기만 해도 ‘얼굴합’...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-08T03:54:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181362"
     }
    ]
   },
@@ -240,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-08T02:35:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-08T03:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -266,14 +265,58 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000934123?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "이용철 법무부 장관 답변",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-08T02:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철, 교제폭력 포괄하는 가정폭력처벌법 개정에 \"전향적 검토\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-08T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009332655?sid=102"
+    },
+    {
+     "title": "답변하는 헌재 사무처장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486258?sid=100"
+    },
+    {
+     "title": "물 마시는 이용철 법무부 장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-08T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016486259?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1839,
+  "flagged": 1834,
   "matched": 960,
-  "avgLeadMin": 591,
+  "avgLeadMin": 594,
   "recent": [
+   {
+    "keyword": "리센느 미나미 MC 확정",
+    "hitKeyword": "SBS 연기대상 MC 확정",
+    "hitAt": "2026-12-08T13:00:00+09:00",
+    "leadMin": 7393
+   },
+   {
+    "keyword": "연기대상 팬미팅 개최",
+    "hitKeyword": "SBS 연기대상 MC 확정",
+    "hitAt": "2026-12-08T13:00:00+09:00",
+    "leadMin": 2970
+   },
    {
     "keyword": "이혜영, 이상민에 미안해 한마디",
     "hitKeyword": "이혜영 이상민 영상편지",
@@ -321,18 +364,6 @@
     "hitKeyword": "이상대 PBA 역대 3위",
     "hitAt": "2026-12-08T12:00:00+09:00",
     "leadMin": 109
-   },
-   {
-    "keyword": "이상대 4.462 애버리지",
-    "hitKeyword": "이상대 PBA 역대 3위",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "두번째 시그널 조진웅",
-    "hitKeyword": "두번째 시그널 시청률",
-    "hitAt": "2026-12-08T12:00:00+09:00",
-    "leadMin": 19
    }
   ]
  }
