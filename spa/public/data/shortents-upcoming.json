@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T15:14:24.436Z",
+ "builtAt": "2026-12-08T15:24:27.837Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 9,
+   "recent20": 4,
    "press": 12,
    "firstArticleAt": "2026-12-08T14:22:00.000Z",
    "exclusive": false,
@@ -29,16 +29,16 @@
      "link": "https://n.news.naver.com/mnews/article/469/0000970255?sid=110"
     },
     {
-     "title": "촉법소년 범죄 연 400명대… 만 13세도 형사처벌 받는다",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000215962?sid=102"
-    },
-    {
      "title": "촉법소년 13세 미만으로 연령 낮춘다",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-08T15:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003571120?sid=102"
+    },
+    {
+     "title": "촉법소년 범죄 연 400명대… 만 13세도 형사처벌 받는다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-08T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000215962?sid=102"
     }
    ]
   },
@@ -47,39 +47,39 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-08T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-08T15:20:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121158"
+    },
+    {
+     "title": "현대카드 가맹점주 약 80만 명 정보 유출 정황…적립률 조회서 대량 조...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-08T15:18:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630320"
+    },
+    {
      "title": "현대카드 해킹…가맹점주 80만명 개인정보 유출",
      "press": "industrynews.co.kr",
      "publishedAt": "2026-12-08T14:40:00.000Z",
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91082"
-    },
-    {
-     "title": "카드업계도 해킹 피해...현대카드, 가맹점주 정보 80만건 유출 정황",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-08T14:30:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230917"
-    },
-    {
-     "title": "현대카드도 해킹에 뚫렸다…가맹점주 개인정보 80만건 유출",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-08T14:08:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758327"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1651,
-  "matched": 891,
-  "avgLeadMin": 608,
+  "flagged": 1649,
+  "matched": 889,
+  "avgLeadMin": 606,
   "recent": [
    {
     "keyword": "이마트 에브리데이 통합 매출 증가",
