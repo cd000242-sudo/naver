@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T01:07:43.639Z",
+ "builtAt": "2026-12-09T01:17:46.605Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "3분기 명목 GDP 29.7%↑ 최고 기록",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-08T23:38:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-08T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[인사이트 뉴스] 반도체가 끌어올린 한국 경제…명목 GDP 47년 만에 최고...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-09T01:00:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9350"
+     "title": "반도체 호황에 명목 GDP 29.7% 증가…민간소비는 뒷걸음",
+     "press": "mediaus.co.kr",
+     "publishedAt": "2026-12-09T01:16:00.000Z",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319468"
     },
     {
-     "title": "3분기 실질 GDP 성장률 1.1%…\"1인당 국민소득 4만5천불 가능\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014371729?sid=101"
+     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑…47년 만 '최고'",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-09T01:14:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758370"
     },
     {
-     "title": "3분기 성장률 1.1%...명목 GDP, 47년 만에 최고 상승",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444161?sid=101"
+     "title": "한은 \"3분기 실질 GDP 성장률 1.1%\" 올해 1인당 국민소득 4만5000弗 전망",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-09T01:14:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367258"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-08T23:39:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-12-08T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,98 +75,34 @@
    ]
   },
   {
-   "keyword": "조희대 대법원장 출근",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 57,
-   "recent20": 8,
-   "press": 20,
-   "firstArticleAt": "2026-12-09T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "탄핵안 발의 앞둔 조희대 대법원장, 출근길 묵묵부답",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-09T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012309598?sid=102"
-    },
-    {
-     "title": "조희대 대법원장, 탄핵소추안 발의 앞두고 침묵 출근",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-09T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014295?sid=102"
-    },
-    {
-     "title": "오늘 탄핵소추안 발의 앞둔 조희대… '묵묵부답' 출근",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-09T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000194962?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김민재, 프라하에 3-5 패배",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-08T23:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최저 평점 굴욕! 김민재 어쩌나…5실점 대참사→\"완전히 컨디션 잃은 듯...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-09T01:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000227897"
-    },
-    {
-     "title": "\"김민재 북한에 넘겨라\" 폭탄 발언! 현지팬 도 넘은 인신공격…\"배다른...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-09T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004473700"
-    },
-    {
-     "title": "나와야 할 땐 머뭇, 지켜야 할 땐 튀어 나가! '5실점 희생양' 김민재, 판...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-09T01:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/436/0000115693"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 고액후원자 논란",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-08T23:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'논란투성' 한준호 청문회 하루 앞으로…학력·경력·육휴까지 쟁점은?",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452726?sid=100"
+     "title": "한준호에 등 돌린 민심…임명 반대 53.9%·찬성 24.5%",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559784?sid=100"
     },
     {
-     "title": "파도 파도 끝이 없어...한준호 청문회 D-1 '스펙냥이' 소명될까? [이슈톺...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444143?sid=100"
+     "title": "학력은 고쳤지만 의혹은 더 늘었다…한준호, '청문회 리스크' 눈덩이",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009334563?sid=102"
     },
     {
-     "title": "한준호가 5000만원 빌려주고 7년째 이자조차 안 받는 사람의 정체",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-09T00:24:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181606"
+     "title": "한준호, 육아휴직 중 '나홀로 싱가폴 유학' 인정·사과…급여 반납도 검...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-09T01:10:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133853"
     }
    ]
   },
@@ -175,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-08T23:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-08T23:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -205,9 +141,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1605,
-  "matched": 839,
-  "avgLeadMin": 589,
+  "flagged": 1603,
+  "matched": 837,
+  "avgLeadMin": 584,
   "recent": [
    {
     "keyword": "강원 산간 폭설",
