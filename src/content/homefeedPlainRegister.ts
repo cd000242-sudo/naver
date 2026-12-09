@@ -5,7 +5,12 @@
  * endings ("~다"), with polite endings banned. Health / fashion / beauty / living keep the polite
  * "~요" register. This module decides which register a post uses and holds the prompt blocks that
  * replace the polite-register rules. It has no imports so promptLoader can use it without a cycle.
+ *
+ * [2026-12-09] Switched off: the owner's R16 prompt writes every homefeed topic in a friendly polite blog voice
+ * (see homefeedR16Rules.ts), and a measured comparison showed the forced "~다" endings read like the old style.
+ * Every caller already treats a null kind as "polite register", so the module stays in place behind this flag.
  */
+export const HOMEFEED_PLAIN_REGISTER_ENABLED = false;
 
 export type HomefeedPlainKind = 'broadcast' | 'sports' | 'tech';
 
@@ -22,7 +27,7 @@ export function resolveHomefeedPlainKind(
   category: string | undefined,
   categoryHint: string | undefined,
 ): HomefeedPlainKind | null {
-  if (mode !== 'homefeed') return null;
+  if (mode !== 'homefeed' || !HOMEFEED_PLAIN_REGISTER_ENABLED) return null;
   const hint = String(categoryHint ?? '');
   if (category === 'entertainment') return SPORTS_HINT.test(hint) ? 'sports' : 'broadcast';
   if (category === 'it' || CAR_HINT.test(hint)) return 'tech';

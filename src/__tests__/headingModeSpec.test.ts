@@ -36,10 +36,11 @@ describe('소제목 스펙 파일', () => {
     expect(seo).toContain('정체 숨김');
   });
 
-  it('홈판 스펙은 소제목을 흐름 표지로 정의하고 검색어 접두를 금지한다', () => {
+  // [2026-12-09 R16] 홈판 소제목은 흐름 표지(명사 딱지)가 아니라 반전·새 사실이 담긴 문장 한 줄이다.
+  it('홈판 스펙은 소제목을 반전·새 사실이 담긴 문장으로 정의하고 검색어 접두를 금지한다', () => {
     expect(homefeed).toContain('[HEADINGS: 홈판]');
-    expect(homefeed).toContain('흐름 표지');
-    expect(homefeed).toContain('상황 → 갈림길 → 판단');
+    expect(homefeed).toContain('반전·새 사실이 담긴 읽히는 한 줄');
+    expect(homefeed).toContain('명사 딱지');
     expect(homefeed).toContain('검색어를 소제목 앞에 접두로 붙이지 않는다');
   });
 
@@ -121,7 +122,7 @@ describe('에이전트 모드 자기비평', () => {
   it('홈판 에이전트는 검색어 접두 소제목을 스스로 잡는다', () => {
     const wrapped = wrapAsAgenticTask('[작업 명세 본문]', 'homefeed');
     expect(wrapped).toContain('검색어를 앞에 접두로 박은 소제목이 0건인가');
-    expect(wrapped).toContain('상황 → 갈림길 → 판단');
+    expect(wrapped).toContain('반전·새 사실이 담긴 문장인가');
   });
 
   it('SEO 에이전트는 질의 축 분배와 목차성을 스스로 잡는다', () => {
@@ -131,7 +132,7 @@ describe('에이전트 모드 자기비평', () => {
   });
 
   it('모드별 소제목 기준이 서로 섞이지 않는다', () => {
-    expect(wrapAsAgenticTask('x', 'seo')).not.toContain('상황 → 갈림길 → 판단');
+    expect(wrapAsAgenticTask('x', 'seo')).not.toContain('반전·새 사실이 담긴 문장인가');
     expect(wrapAsAgenticTask('x', 'homefeed')).not.toContain('그 검색어의 목차가 되는가');
   });
 });

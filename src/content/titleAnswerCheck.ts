@@ -22,6 +22,7 @@
 // 경고 전용 — 발행을 막지 않는다.
 
 import { extractTitlePromise } from './titlePayoffCheck';
+import { TITLE_ANSWER_RETRY_FLOOR_HOMEFEED } from './titleAnswerRetry';
 
 /** 이보다 약속이 적으면 판단하지 않는다 — 낱말 하나로 글을 나무라지 않는다. */
 const MIN_PROMISE_TOKENS = 2;
@@ -32,6 +33,8 @@ const MIN_ECHO_TO_WARN = 2;
 export interface TitleAnswerInput {
   readonly title: string;
   readonly primaryKeyword?: string;
+  /** Content mode; homefeed gets its own retry floor (see titleAnswerRetry). */
+  readonly mode?: string;
   /** 도입부 — 제목을 되뇌는 자리. */
   readonly introduction: string;
   /** 소제목과 본문, 마무리 — 실제로 답해야 하는 자리. */
@@ -47,6 +50,8 @@ export interface TitleAnswerResult {
   /** 본문이 다룬 비율 0~1. */
   readonly answerRate: number;
   readonly message: string;
+  /** Mode-specific floor for the regeneration decision; absent = the default floor. */
+  readonly retryFloor?: number;
 }
 
 const EMPTY: TitleAnswerResult = {
@@ -88,6 +93,7 @@ export function checkTitleAnswer(input: TitleAnswerInput): TitleAnswerResult {
       promised,
       echoedOnly,
       answerRate,
+      ...(input?.mode === 'homefeed' ? { retryFloor: TITLE_ANSWER_RETRY_FLOOR_HOMEFEED } : {}),
       message: echoedOnly.length >= MIN_ECHO_TO_WARN
         ? `제목이 꺼낸 "${echoedOnly.join('", "')}" 을(를) 도입부만 되뇌고 본문이 다루지 않았다`
         : `제목의 약속 ${promised.length}개 중 ${answered.length}개를 본문이 다뤘다`,
