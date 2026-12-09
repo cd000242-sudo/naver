@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T22:36:48.096Z",
+ "builtAt": "2026-12-09T22:46:52.058Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,18 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "철도 총파업 유보",
+   "keyword": "철도 노사, 총파업 유보",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-09T21:07:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-09T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "철도 총파업 9시간 앞두고 극적 타결…KTX·수도권전철 정상 운행",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-09T22:42:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245634"
+    },
     {
      "title": "[이슈 직썰] \"교통대란 피했다\"…철도 노사 극적 타결, 총파업 유보",
      "press": "ziksir.com",
@@ -34,44 +39,6 @@
      "press": "mediagunpo.co.kr",
      "publishedAt": "2026-12-09T22:32:00.000Z",
      "link": "http://www.mediagunpo.co.kr/22229"
-    },
-    {
-     "title": "철도노조·코레일, 총파업 9시간 앞두고 극적 타결 … 열차 정상 운행",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-09T22:20:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467709"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 미사일 발사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T21:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북, 어제 발사한 단거리탄도미사일 관련 보도 안 해",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014374102?sid=100"
-    },
-    {
-     "title": "[천지일보 이슈종합] 출입국자 첫 1억명·철도노조 총파업 유보·북한 미...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-09T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456193"
-    },
-    {
-     "title": "北, 단거리 탄도미사일 발사 관련 보도 없어",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T21:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490221?sid=100"
     }
    ]
   },
@@ -81,30 +48,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-09T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "34기 광수 결국 눈물…영식♥영숙, 영호♥현숙 최종 커플 (나는 솔로)",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-09T22:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546115"
+    },
+    {
+     "title": "‘나는 솔로’ 34기, 두 커플 탄생…영식♥영숙·영호♥현숙 최종 선택",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-09T22:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005775838"
+    },
+    {
      "title": "‘나는 솔로’ 34기 최종 두 커플 나왔는데 모두 결별 “현커 없다”",
      "press": "newsen.com",
      "publishedAt": "2026-12-09T22:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001195888"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 미사일 발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-09T21:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한 ‘단거리’ 탄도미사일 800km 넘게 날았다…한미 NCG 끝나자마자 동...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-09T22:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181937"
     },
     {
-     "title": "\"나 너무 찌질하지\"..34기 눈물바다, 영식♥영숙·영호♥현숙 최커[나는...",
-     "press": "starnewskorea.com",
+     "title": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-09T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934786?sid=100"
+    },
+    {
+     "title": "북, 어제 발사한 단거리탄도미사일 관련 보도 안 해",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374102?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 진행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-09T21:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최강욱 \"한준호 내 후배 아니었어?\"…학적자료 보고 '갸우뚱'",
+     "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-09T22:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494350"
+     "link": "https://n.news.naver.com/mnews/article/057/0001981987?sid=100"
     },
     {
-     "title": "나는솔로 34기, 현커無",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-09T22:20:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612100028"
+     "title": "\"낙마 관철\" vs \"무차별 낙인\"…한준호·임웅순 인사청문회 여야 격돌",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-09T22:25:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091813"
+    },
+    {
+     "title": "‘육아휴직 중 유학’ 한준호…노동부에 “급여 반환해야” 신고 접수돼",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-09T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370229?sid=100"
     }
    ]
   },
@@ -114,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-09T21:18:00.000Z",
    "exclusive": false,
@@ -144,7 +175,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1366,
-  "matched": 698,
+  "matched": 696,
   "avgLeadMin": 571,
   "recent": [
    {
