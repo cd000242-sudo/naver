@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T23:47:13.067Z",
+ "builtAt": "2026-12-09T23:57:16.711Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T22:23:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T22:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 이틀째 조희대 대법원장 탄핵 결사 저지 연좌농성",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490320?sid=100"
+     "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336693?sid=100"
     },
     {
-     "title": "장동혁 대표, 대법원장 탄핵저지 철야 농성",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218792?sid=100"
+     "title": "장동혁, 로텐더홀서 밤새 연좌농성…‘조희대 탄핵안 저지’ 총력",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-09T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
     },
     {
-     "title": "조희대 대법원장 탄핵 저지 연좌농성장하는 장동혁 대표",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218790?sid=100"
+     "title": "국민의힘 “대법원장 탄핵은 의회 쿠데타”…필버·규탄",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-09T23:48:00.000Z",
+     "link": "http://www.breaknews.com/1258434"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-09T22:25:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-09T22:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,14 +76,46 @@
    ]
   },
   {
+   "keyword": "한준호 청문회 여야 격돌",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T23:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "학력·경력에 후원자 채용까지…한준호 오늘 청문회",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-09T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617025?sid=100"
+    },
+    {
+     "title": "학력부터 육아휴직까지...한준호 청문회 여야 격돌 예고",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453315?sid=100"
+    },
+    {
+     "title": "여야, 한준호 청문회서 격돌 예고…임웅순 외교 검증도 주목",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-09T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854398?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "희귀질환 의료비 지원 확대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T22:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-09T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,44 +138,12 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091822"
     }
    ]
-  },
-  {
-   "keyword": "한준호 청문회 여야 격돌",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T22:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "학력부터 육아휴직까지...한준호 청문회 여야 격돌 예고",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453315?sid=100"
-    },
-    {
-     "title": "여야, 한준호 청문회서 격돌 예고…임웅순 외교 검증도 주목",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-09T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005854398?sid=100"
-    },
-    {
-     "title": "\"낙마 관철\" vs \"무차별 낙인\"…한준호·임웅순 인사청문회 여야 격돌",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-09T22:25:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091813"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1361,
-  "matched": 690,
+  "flagged": 1360,
+  "matched": 689,
   "avgLeadMin": 584,
   "recent": [
    {
