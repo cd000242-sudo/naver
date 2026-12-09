@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T04:49:09.989Z",
+ "builtAt": "2026-12-09T04:59:13.291Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵안 제출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 11,
-   "press": 27,
-   "firstArticleAt": "2026-12-09T03:20:00.000Z",
+   "articles90": 30,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-09T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與, 조희대 탄핵안 발의…野 \"입법부 폭동\" 필버 맞불",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934531?sid=100"
+     "title": "국민의힘, 조희대 탄핵 저지 총력전…철야농성·필리버스터 검토",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-09T04:56:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892092"
     },
     {
-     "title": "민주, 범여권과 조희대 탄핵안 발의...국힘 \"모든 수단 동원해 저지\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444297?sid=100"
+     "title": "대법원장 직무정지 땐 전원합의체 11명...재판·인사 영향은",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-09T04:56:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569901"
     },
     {
-     "title": "\"더 이상 다른 대안 없다\" 조희대 탄핵안 제출한 5개 정당",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218487?sid=100"
+     "title": "조희대 대법원장 탄핵안 발의...국민의힘, 전면 필리버스터 맞불",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-09T04:50:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74183"
     }
    ]
   },
   {
    "keyword": "먹는 임신중지약 허가",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-09T03:26:00.000Z",
+   "articles90": 27,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-09T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "먹는 임신중지약 첫 품목허가",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-09T04:48:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367271"
+     "title": "임신중지약 '미프진' 국내 첫 허가…낙태죄 헌법불합치 7년만",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-09T04:58:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261209500313"
     },
     {
-     "title": "낙태죄 헌법불합치 7년 만…'먹는 임신중지약' 허가 \"임신 9주까지 가능...",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-09T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167290?sid=102"
+     "title": "먹는 임신중지약 '미프지미소', 내년 1분기 실제 처방 전망...이상사례 ...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-09T04:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788439"
     },
     {
-     "title": "먹는 임신중지약 도입에 의료계 \"입법 공백…환자 안전 우려\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-09T04:36:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091594"
+     "title": "李대통령, 임신중지약 허가에 \"주장·고집만으로 다다르기 어려운 지점...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009335314?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "철도노조 10일 파업 예고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 10,
+   "press": 12,
+   "firstArticleAt": "2026-12-09T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도노조 10일 무기한 파업 예고…코레일 막판 교섭에 열차 운행 촉각",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T04:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850931"
+    },
+    {
+     "title": "철도노조 총파업 초읽기",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-09T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218499?sid=102"
+    },
+    {
+     "title": "철도 노조 '총파업 D-1'",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-09T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218498?sid=102"
     }
    ]
   },
@@ -80,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-09T03:20:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-09T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,98 +139,34 @@
    ]
   },
   {
-   "keyword": "철도노조 총파업",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 15,
-   "press": 14,
-   "firstArticleAt": "2026-12-09T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울시, 철도노조 파업 대비 지하철·버스 비상수송대책",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-09T04:48:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546511"
-    },
-    {
-     "title": "철도노조, 총파업 D-1",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218495?sid=102"
-    },
-    {
-     "title": "철도노조 총파업 D-1",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218496?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사관학교 폐교 저지 규탄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-09T03:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘, 육·해·공군 사관학교 통합 반대...“각군 사관학교 존치해...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-09T04:30:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74182"
-    },
-    {
-     "title": "[포토] 육해공 3군 사관학교 폐교저지 범국민 규탄대회",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-09T04:26:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368690"
-    },
-    {
-     "title": "「M포토」 국힘·개혁신당 ‘사관학교 폐교 입법 저지’",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-09T04:16:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74181"
-    }
-   ]
-  },
-  {
    "keyword": "6G 시장 점유율 20%",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
    "firstArticleAt": "2026-12-09T03:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "CDMA 성공신화 30년…배경훈 \"6G로 통신산업 재도약\"[TF현장]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-09T04:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559953?sid=105"
+     "title": "배경훈 부총리 “AI시대가 요구하는 새로운 길 6G, 2030년까지 글로벌 점...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-09T04:52:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950228.html"
     },
     {
-     "title": "배경훈 부총리 \"2030년 글로벌 6G·AI 네트워크 시장점유율 20% 도전\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452856?sid=105"
+     "title": "배경훈 \"6G가 피지컬 AI 시대 주도…2030년 시장점유율 20%\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016488980?sid=105"
     },
     {
-     "title": "배경훈 부총리 \"글로벌 6G 네트워크 시장 점유율 20% 목표…과감한 투자...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-09T04:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261209113702426"
+     "title": "배경훈 \"2030년 6G 네트워크 점유율 20% 도전…기술 투자 늘려달라\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-09T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854135?sid=105"
     }
    ]
   }
