@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T22:56:55.998Z",
+ "builtAt": "2026-12-09T23:06:59.245Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "철도 총파업 유보",
+   "keyword": "기준금리 0.25%P 인상",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-09T21:29:00.000Z",
+   "articles90": 65,
+   "recent20": 14,
+   "press": 56,
+   "firstArticleAt": "2026-12-09T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백악관 압박에도 기준금리 인상…트럼프 \"연준이 경제 죽이려 해\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-09T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982005?sid=104"
+    },
+    {
+     "title": "“연준, 美경제 파괴하려 한다”… 트럼프, 금리인상 맹비난",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-09T23:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890381?sid=104"
+    },
+    {
+     "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444713?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 의혹",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 8,
+   "press": 20,
+   "firstArticleAt": "2026-12-09T21:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박지원 \"한준호, 잘생겨서 자기도취\" 두둔.. 박원석 \"원로·중진의 부재...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-09T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087809?sid=100"
+    },
+    {
+     "title": "‘양치기 소년’ 한준호, 인사청문회 버틸 수 있을까: 슬로우레터 12월...",
+     "press": "slownews.kr",
+     "publishedAt": "2026-12-09T22:54:00.000Z",
+     "link": "https://slownews.kr/170962"
+    },
+    {
+     "title": "한준호 청문회 D-day…與 \"낙인찍기 중단\" vs 野 \"사과쇼, 사퇴하라\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-09T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395825?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "노사 총파업 유보",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-09T21:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도노사, 총파업 9시간 앞두고 극적 합의…열차 정상 운행",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-09T23:02:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261210502948?OutUrl=naver"
+    },
     {
      "title": "철도노조 파업 유보…KTX·지하철 정상 운행, 철회는 언제?",
      "press": "topstarnews.net",
@@ -33,119 +103,67 @@
      "press": "tjb.co.kr",
      "publishedAt": "2026-12-09T22:52:00.000Z",
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107101"
-    },
-    {
-     "title": "철도 파업 9시간 전 극적 타결…오늘 KTX·전철 모두 정상 운행",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-09T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656417?sid=102"
     }
    ]
   },
   {
-   "keyword": "나는 솔로",
+   "keyword": "날씨",
    "sources": [
     "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-12-09T22:14:00.000Z",
+   "articles90": 18,
+   "recent20": 7,
+   "press": 15,
+   "firstArticleAt": "2026-12-09T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'나는 솔로' 광수, \"나 찌질하지?\" 오열…정숙 끝내 선택 포기 [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-09T22:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021619"
+     "title": "제주, 6일째 비 날씨··오후부터 점차 그쳐요",
+     "press": "jejumbc.com",
+     "publishedAt": "2026-12-09T23:04:00.000Z",
+     "link": "https://jejumbc.com/NewsArticle/878063"
     },
     {
-     "title": "'연예인인 줄'…나는솔로 34기 영철, 라이브 외모에 술렁",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-09T22:52:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612100048"
+     "title": "[오늘날씨] 강원 산지 최대 20cm 눈…시간당 3cm '무거운 눈'에 대설특보",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-09T23:02:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888763"
     },
     {
-     "title": "34기 광수, 정숙 앞에서 눈물 왈칵…“나 너무 찌질하지?” (나는 솔로)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-09T22:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001309448"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 미사일 발사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-09T21:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 단거리 탄도미사일 발사 관련 보도 없어",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-09T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310398?sid=100"
-    },
-    {
-     "title": "북한 ‘단거리’ 탄도미사일 800km 넘게 날았다…한미 NCG 끝나자마자 동...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-09T22:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181937"
-    },
-    {
-     "title": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934786?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "희귀질환 의료비 지원 확대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T21:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "희귀질환자 의료비 지원 문턱 낮춘다…2029년 부양의무자 소득·재산 기...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-09T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182003?sid=103"
-    },
-    {
-     "title": "희귀질환 의료비 부양의무자 기준, 2029년 완전 폐지…대상 76개 확대",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-09T22:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091822"
-    },
-    {
-     "title": "희귀질환 76종 의료비 지원 추가…부양의무자 기준 2029년 폐지",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-09T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548566?sid=101"
+     "title": "12월 10일 목요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽]",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-09T23:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251341"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1366,
-  "matched": 696,
-  "avgLeadMin": 571,
+  "flagged": 1364,
+  "matched": 695,
+  "avgLeadMin": 576,
   "recent": [
+   {
+    "keyword": "한준호 조종사 시험 발언 논란",
+    "hitKeyword": "세종 흉기살해 발언 논란",
+    "hitAt": "2026-12-10T08:00:00+09:00",
+    "leadMin": 3353
+   },
+   {
+    "keyword": "나는 솔로",
+    "hitKeyword": "나는솔로 34기 최종선택",
+    "hitAt": "2026-12-10T08:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "철도 노사, 총파업 유보",
+    "hitKeyword": "철도 노사 잠정 합의",
+    "hitAt": "2026-12-10T08:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "가능한 사랑 4개 부문 후보",
     "hitKeyword": "오바마 가능한 사랑 추천",
@@ -187,24 +205,6 @@
     "hitKeyword": "RM 중국계 남성 추모",
     "hitAt": "2026-12-09T19:00:00+09:00",
     "leadMin": 5738
-   },
-   {
-    "keyword": "이동경 2년 MVP",
-    "hitKeyword": "엄원상 최종전 MVP",
-    "hitAt": "2026-12-09T18:30:00+09:00",
-    "leadMin": 2543
-   },
-   {
-    "keyword": "이동경 2년 연속 MVP",
-    "hitKeyword": "엄원상 최종전 MVP",
-    "hitAt": "2026-12-09T18:30:00+09:00",
-    "leadMin": 2231
-   },
-   {
-    "keyword": "철도노조 총파업 예고",
-    "hitKeyword": "철도노조 파업 협상",
-    "hitAt": "2026-12-09T17:30:00+09:00",
-    "leadMin": 301
    }
   ]
  }
