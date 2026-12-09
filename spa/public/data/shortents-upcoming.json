@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T16:11:04.455Z",
+ "builtAt": "2026-12-09T16:21:09.041Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "철도노조 총파업 예고",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 52,
-   "recent20": 5,
+   "recent20": 0,
    "press": 43,
    "firstArticleAt": "2026-12-09T14:52:00.000Z",
    "exclusive": false,
@@ -35,106 +35,42 @@
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906165"
     },
     {
-     "title": "철도노조·코레일 협상 타결…10일 총파업 철회·열차 정상 운행(종합)",
-     "press": "news1.kr",
+     "title": "코레일 노사 잠정 합의안 극적 타결…총파업 철회",
+     "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-09T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336404?sid=101"
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093368"
     }
    ]
   },
   {
-   "keyword": "철도 본교섭 재개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-09T14:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T15:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014373967?sid=101"
-    },
-    {
-     "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490125?sid=102"
-    },
-    {
-     "title": "철도 노사, 막판 극적 합의…10일 총파업 유보·열차 정상 운행",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-09T15:54:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906165"
-    }
-   ]
-  },
-  {
-   "keyword": "후티 사우디 킹덤타워 공습",
+   "keyword": "전도연, 여성영화인상 수상",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 9,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-09T14:46:00.000Z",
+   "firstArticleAt": "2026-12-09T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "예멘 후티, 사우디 랜드마크 '킹덤타워' 등 5곳 보복 타격…13명 부상",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-09T15:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005616945?sid=104"
+     "title": "\"눈물 펑펑\"..전도연, 올해의 여성영화인상 수상 [종합]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-09T16:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494321"
     },
     {
-     "title": "후티 반군 “사우디 리야드 킹덤타워 등 5곳 보복 타격”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-09T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310313?sid=104"
+     "title": "[ET포토] 염혜란, '올해의 연기상 수상'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T15:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495234"
     },
     {
-     "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934728?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 UTJ 연정 합류",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T14:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘 15년 권력 붕괴 초읽기…핵심 우군까지 야권연정 합류",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453223?sid=104"
-    },
-    {
-     "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444640?sid=104"
-    },
-    {
-     "title": "'네타냐후 축출' 가시화…아이젠코트, 초정통파 유대 정당과 연정 합의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T14:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934729?sid=104"
+     "title": "[ET포토] 전도연, '분위기를 즐기며'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T15:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495233"
     }
    ]
   },
@@ -143,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T14:46:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-09T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,38 +103,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-09T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003571412?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연, 여성영화인상 수상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[ET포토] 염혜란, '올해의 연기상 수상'",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495234"
-    },
-    {
-     "title": "[ET포토] 전도연, '분위기를 즐기며'",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495233"
-    },
-    {
-     "title": "[ET포토] 전도연, '붉어지는 눈시울'",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495232"
     }
    ]
   }
