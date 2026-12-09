@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T16:21:09.041Z",
+ "builtAt": "2026-12-09T16:31:12.879Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 0,
+   "articles90": 50,
+   "recent20": 1,
    "press": 43,
-   "firstArticleAt": "2026-12-09T14:52:00.000Z",
+   "firstArticleAt": "2026-12-09T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "철도노조, 총파업 9시간 앞두고 극적 합의…교통대란 피했다",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-09T16:26:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733151"
+    },
     {
      "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
      "press": "yna.co.kr",
@@ -33,12 +39,6 @@
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-09T15:54:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906165"
-    },
-    {
-     "title": "코레일 노사 잠정 합의안 극적 타결…총파업 철회",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-09T15:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093368"
     }
    ]
   },
@@ -71,6 +71,38 @@
      "press": "etnews.com",
      "publishedAt": "2026-12-09T15:32:00.000Z",
      "link": "https://m.entertain.naver.com/article/030/0003495233"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 중단 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T15:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 대법원장 탄핵안 국회 보고…사법부 수장 헌정사 첫 탄핵심판 기...",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-09T16:26:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760237"
+    },
+    {
+     "title": "정기국회 종료·필리버스터도 끝…헌정사 첫 대법원장 탄핵 가결 초읽기...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T15:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336401?sid=100"
+    },
+    {
+     "title": "국회 정기회 종료…국힘 필리버스터 중단, 조희대 탄핵안 처리 수순",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T15:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453221?sid=100"
     }
    ]
   },
@@ -110,7 +142,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1386,
-  "matched": 718,
+  "matched": 717,
   "avgLeadMin": 576,
   "recent": [
    {
