@@ -436,10 +436,15 @@ export function isSentenceStyleHeadingTitle(title: string): boolean {
  *
  * 자연스러운 끊김 위치(공백/쉼표) 찾기 + 끝 부분 조사 정리 + fallback (5자 미만 시 원본 앞부분).
  */
-export function truncateHeadingTitles(content: StructuredContent, maxLength: number = 30): StructuredContent {
+export function truncateHeadingTitles(
+  content: StructuredContent,
+  maxLength: number = 30,
+  options: { readonly allowSentenceStyle?: boolean } = {},
+): StructuredContent {
   if (!content || !content.headings) return content;
 
-  const sentenceStyleTitles = content.headings
+  // [2026-12-09 R16] Homefeed headings are sentences on purpose, so they are not a contract violation there.
+  const sentenceStyleTitles = options.allowSentenceStyle === true ? [] : content.headings
     .map((h) => String(h?.title || '').trim())
     .filter((t) => t.length > 0 && isSentenceStyleHeadingTitle(t));
   if (sentenceStyleTitles.length > 0) {

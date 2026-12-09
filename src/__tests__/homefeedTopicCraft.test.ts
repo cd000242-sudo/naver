@@ -52,12 +52,14 @@ describe('homefeed topic craft - prompt wiring', () => {
     expect(prompt.indexOf('[주제 장치 — ', at + 1)).toBe(-1);
   });
 
-  it('keeps the plain-register rule last for plain topics', () => {
+  // [2026-12-09 R16] The plain-register rule is switched off; the R16 body rules are what closes the prompt now.
+  it('keeps the R16 body rules after the topic craft block', () => {
     const prompt = buildFullPrompt('homefeed', '스포츠', false, 'friendly');
     const craft = prompt.indexOf('[주제 장치 — 스포츠');
-    const plain = prompt.indexOf('[말투 최종 규칙 — 평서체');
+    const final = prompt.indexOf('[홈판 본문 최종 규칙');
     expect(craft).toBeGreaterThan(0);
-    expect(plain).toBeGreaterThan(craft);
+    expect(final).toBeGreaterThan(craft);
+    expect(prompt).not.toContain('[말투 최종 규칙 — 평서체');
   });
 
   it('leaves other modes and uncovered topics without a block', () => {

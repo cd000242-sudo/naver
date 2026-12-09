@@ -51,7 +51,7 @@ describe('배치 4b 공통 — 형식·우선 선언·안전 골격', () => {
 
 describe('배치 4b — life 고유 계약', () => {
   it('멈춤 훅과 구매 분기 날조 앵커', () => {
-    expect(life).toMatch(/"나도 이거 헷갈렸는데 \/\s*이 지출 아까웠는데"/);
+    expect(life).toMatch(/"나도 이거 놓쳤는데 \/\s*이 지출 아까웠는데"/);
     expect(life).toMatch(/입력에 있는 조건에서 맞는 대상과 맞지 않는 조건을/);
     expect(life).toMatch(/맞지 않는 조건은 형식상 만들지 않고\s*입력에 근거가 있을 때만 쓴다\./);
   });

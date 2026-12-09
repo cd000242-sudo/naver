@@ -4,7 +4,7 @@
  * "AI한테 맡기면 첫 문장이 꼭 '최근 무엇이 화제입니다' 하고 시작하잖아요. 저는 첫 세 문장 안에
  * 독자가 겪는 상황, 곧 나올 답, 그리고 계속 읽을 이유를 넣습니다."
  *
- * Three shapes are flagged, all by wording only (no model call, no length rule):
+ * Four shapes are flagged, all by wording only (no model call, no length rule):
  *   1. news lead  — the first sentence is a "최근/요즘 ○○가 화제·논란" report, or a bare "○○가 화제입니다".
  *   2. announcement — "알아볼게요 / 알아보겠습니다 / 끝까지 보세요", or any sentence that closes with "… 볼게요 /
  *      … 보겠습니다" ("순서대로 적어 볼게요"), anywhere in the introduction. Measured 2026-12-01 on the first three
@@ -12,6 +12,9 @@
  *   3. stock opening — the first sentence says where the reader met the post ("피드에서 ○○ 소식을 보면 … 헷갈리죠").
  *      Measured 2026-12-01: 12 of the app's own 44 saved homefeed drafts opened this way, against 1 of 360 live
  *      homefeed posts of the last 7 days. Live posts open with the event, a scene, a number or a quoted line.
+ *   4. reader-state opening — the first sentence guesses how the reader feels ("…헷갈리기 쉽다", "…흐릿할 수 있다",
+ *      "…갈피가 안 잡히죠"). Added 2026-12-09 with the owner's R16 prompt: a same-material comparison showed all three
+ *      saved posts opening this way, while R16 opens on the title's scene, a number or a quoted line.
  * Pure function with no imports so validators on either side of a cycle can use it.
  */
 
@@ -35,10 +38,17 @@ const FEED_PATH_OPENING = /^(?:피드|홈\s*피드|홈판|타임라인|추천\s*
 const SAW_THE_NEWS = /(?:소식|기사|뉴스|이야기|보도|장면|사진|영상|글)(?:을|를|과|와|도|까지)?\s*(?:같이|함께|연달아|나란히|한꺼번에)?\s*(?:보(?:면|고|다|니|는데|셨|았|았는데)|봤(?:는데|다면|을)|접하(?:고|면|셨)|듣(?:고|다))/u;
 const EMPATHY_TAIL = /(?:헷갈|궁금|싶|고민|당황|의아|막막)[^.?!]{0,14}(?:죠|잖아요|거예요|수 있어요|수 있죠|겁니다|됩니다|실 거예요|셨다면)[.?!…]*$/u;
 
+// Reader-state opening: a state word in the first sentence, and no quotation mark (a quoted "갈피를 잡을 수 없었다" is a
+// person's own line, not a guess about the reader).
+const READER_STATE_WORD = /(?:헷갈|흐릿|갈피|궁금하(?:셨|실|죠)|감이\s*안\s*(?:잡|와|오)|뭐가\s*뭔지)/u;
+const QUOTE_MARK = /["“”'‘’「」『』]/u;
+
 export const NEWS_LEAD_ISSUE =
-  '도입부가 "최근 ○○가 화제입니다"류 뉴스 리드로 시작 — 첫 세 문장은 독자가 겪는 상황, 곧 나올 답, 계속 읽을 이유로 연다';
+  '도입부가 "최근 ○○가 화제입니다"류 뉴스 리드로 시작 — 제목의 장면·숫자·당사자 발언으로 연다';
 export const ANNOUNCEMENT_ISSUE =
-  '도입부에 "알아볼게요"류 진행 안내 예고 — 예고 대신 독자 상황과 곧 나올 답으로 연다';
+  '도입부에 "알아볼게요"류 진행 안내 예고 — 예고 대신 제목의 장면과, 숨긴 것 하나를 푸는 문장으로 연다';
+export const READER_STATE_OPENING_ISSUE =
+  '도입부 첫 문장이 "헷갈리기 쉽다·흐릿할 수 있다"처럼 독자의 상태를 말함 — 제목의 장면·숫자·당사자 발언으로 연다';
 export const STOCK_OPENING_ISSUE =
   '도입부 첫 문장이 "피드에서 ○○ 소식을 보면 헷갈리죠"류 정해진 꼴 — 글을 만난 경로 대신 사건·장면·숫자·자료 속 말로 연다';
 
@@ -58,6 +68,10 @@ function isProgressNotice(sentence: string): boolean {
   return ANNOUNCEMENT.test(sentence) || (NOTICE_ENDING.test(sentence) && !SCENE_SETUP.test(sentence));
 }
 
+function isReaderStateOpening(first: string): boolean {
+  return READER_STATE_WORD.test(first) && !QUOTE_MARK.test(first);
+}
+
 function isStockOpening(first: string): boolean {
   return FEED_PATH_OPENING.test(first) || (SAW_THE_NEWS.test(first) && EMPATHY_TAIL.test(first));
 }
@@ -69,6 +83,7 @@ export function findIntroOpeningIssues(intro: string | undefined): string[] {
   const issues: string[] = [];
   if (isNewsLead(sentences[0])) issues.push(NEWS_LEAD_ISSUE);
   if (isStockOpening(sentences[0])) issues.push(STOCK_OPENING_ISSUE);
+  if (isReaderStateOpening(sentences[0]) && !issues.includes(STOCK_OPENING_ISSUE)) issues.push(READER_STATE_OPENING_ISSUE);
   if (sentences.slice(0, ANNOUNCEMENT_WINDOW).some(isProgressNotice)) {
     issues.push(ANNOUNCEMENT_ISSUE);
   }

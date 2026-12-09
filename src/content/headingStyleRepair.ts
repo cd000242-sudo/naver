@@ -8,9 +8,11 @@
  *
  * [2026-09-04 measured, 24 posts] Homefeed was excluded outright because its contract allows
  * sentence signposts ("이 조건에서 갈립니다"). The measurement says the allowance became the rule:
- * SEO produced 0 sentence-style headings out of 44, while homefeed ran 4/7, 4/6, 4/5, 3/5. The same
- * contract also forbids making every heading one shape (prompts/homefeed/base.prompt: "모든 소제목을
- * 질문형, 명사형, 같은 길이로 맞추지 않는다"). So homefeed keeps a minority and only the excess is rewritten.
+ * SEO produced 0 sentence-style headings out of 44, while homefeed ran 4/7, 4/6, 4/5, 3/5. So homefeed kept a
+ * minority and only the excess was rewritten into noun phrases.
+ * [2026-12-09 R16] That rewrite is gone for homefeed: the owner's R16 prompt writes every homefeed heading as a
+ * sentence that carries a reversal or a new fact, and the noun-label rewrite was one of the places that turned such
+ * headings back into short tags. Homefeed keeps every sentence-style heading; only broken fragments are repaired.
  *
  * Pure parts (prompt / parse / validate) are unit-tested; the network call is injected.
  */
@@ -41,8 +43,11 @@ export function isHeadingRepairEligibleMode(mode: unknown): boolean {
 /** Sentence-style headings a mode may keep. Homefeed keeps a minority; search modes keep none. */
 export function sentenceStyleAllowance(mode: unknown, total: number): number {
   const count = Math.max(0, Math.floor(total));
-  return String(mode || '').trim() === 'homefeed' ? Math.floor(count / 2) : 0;
+  return String(mode || '').trim() === 'homefeed' ? count : 0;
 }
+
+/** A homefeed heading this long is a sentence with a demonstrative ("이 조건에서 …"), never a clipped fragment. */
+const HOMEFEED_FRAGMENT_MAX_CHARS = 12;
 
 /**
  * [2026-09-04 measured] 3 of 8 SEO posts opened with a fragment heading — "의 출발점", "의 핵심",
@@ -70,12 +75,15 @@ export function collectSentenceStyleHeadingIndexes(headings: readonly HeadingLik
 
 /**
  * Which headings this mode actually sends for a rewrite. Fragments always go — no mode wants
- * "의 출발점". Sentence-style titles go only beyond the mode's allowance, earliest kept first, so a
- * homefeed post keeps its opening signposts and loses the ones that made every heading one shape.
+ * "의 출발점" (a homefeed heading longer than a short fragment is a sentence and stays). Sentence-style titles go only
+ * beyond the mode's allowance, earliest kept first; homefeed's allowance is every heading.
  */
 export function selectHeadingRepairTargets(headings: readonly HeadingLike[], mode: unknown): number[] {
   const titled = headings.map((heading, index) => ({ index, title: String(heading?.title || '').trim() }));
-  const fragments = titled.filter(({ title }) => title.length > 0 && isFragmentHeadingTitle(title)).map(({ index }) => index);
+  const homefeed = String(mode || '').trim() === 'homefeed';
+  const fragments = titled
+    .filter(({ title }) => title.length > 0 && isFragmentHeadingTitle(title) && (!homefeed || title.length <= HOMEFEED_FRAGMENT_MAX_CHARS))
+    .map(({ index }) => index);
   const sentences = titled
     .filter(({ title }) => title.length > 0 && isSentenceStyleHeadingTitle(title) && !isFragmentHeadingTitle(title))
     .map(({ index }) => index);

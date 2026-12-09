@@ -56,6 +56,13 @@ describe('heading title style guard (v2.11.140)', () => {
         primaryKeyword: '키워드',
         subKeywords: '',
       });
+      // [2026-12-09 R16] 홈판 소제목은 15~35자의 문장 한 줄(반전·새 사실)이라 홈판만 자기 블록을 쓴다.
+      if (mode === 'homefeed') {
+        expect(prompt).toContain('[소제목 스타일 — 홈판]');
+        expect(prompt).toMatch(/15~35자의 문장 한 줄/u);
+        expect(prompt).not.toContain('[소제목 스타일 — 모든 모드 공통]');
+        continue;
+      }
       expect(prompt).toContain('[소제목 스타일 — 모든 모드 공통]');
       /*
        * [2026-09-01] "완결 문장으로 끝나는 소제목 금지" 문구를 박제하고 있었다.

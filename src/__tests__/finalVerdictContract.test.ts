@@ -59,8 +59,15 @@ describe('finalVerdict — 판단이 소제목보다 앞이다', () => {
 });
 
 describe('결론 계약 — 모드별로 finalVerdict 로 돌아온다 (병기 아님, 교체)', () => {
-  it.each(MODES)('%s 의 결론 계약이 finalVerdict 를 가리킨다', (mode) => {
+  // [2026-12-09 R16] 홈판 결론은 판단으로 "돌아와 매듭짓는" 요약이 아니라, 판단을 되풀이하지 않고 둘 중 하나를 고르게 하는 질문이다.
+  //   그래도 계약은 finalVerdict 를 가리킨다(되풀이 금지로).
+  it.each(MODES.filter((mode) => mode !== 'homefeed'))('%s 의 결론 계약이 finalVerdict 를 가리킨다', (mode) => {
     expect(format(mode)).toMatch(/(?:conclusion|결론)[^\n]{0,80}finalVerdict/);
+  });
+
+  it('homefeed 의 결론 계약은 finalVerdict 를 되풀이하지 않고 질문으로 닫으라고 한다', () => {
+    expect(format('homefeed')).toMatch(/- conclusion: 요약·교훈·정리 없이[^\n]*finalVerdict 의 판단을 되풀이하지 않는다/);
+    expect(format('homefeed')).toContain('conclusion 은 이 판단을 되풀이하지 않고 판단이 갈리는 지점을 독자가 고르게 하는 질문으로 닫는다');
   });
 
   it('요약 반복형 결론 계약("핵심 요약 2~3줄")은 남아 있지 않다', () => {

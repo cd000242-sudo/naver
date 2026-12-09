@@ -11,8 +11,8 @@
 //   mate/base.prompt:73                 5~7
 //   business/base.prompt:82             5~7
 //   affiliate/shopping_expert_review:18 4~7
-//   homefeed/base.prompt [STRUCTURE]    4~6 ([2026-11-16] 홈판 지침 v5.2 — 소제목 4~6개)
-//   homefeed/issue-story.prompt         4~6 ([2026-11-16] 방송·가십 지침도 4~6 — 예전 0~3 에서 변경)
+//   homefeed/base.prompt [STRUCTURE]    3~5 ([2026-12-09] R16 홈판 지침 — 소제목 3~5개. 그 전에는 4~6)
+//   homefeed/issue-story.prompt         3~5 ([2026-12-09] R16 과 같은 값 — 그 전에는 4~6, 예전 0~3)
 //   homefeed/fashion.prompt             3~4 ([2026-11-16] 패션은 짧게: 소제목 3~4개)
 //   seo/base.prompt                     개수 고정 없음 → 구조 변동 허용 폭 3~8
 //
@@ -30,8 +30,8 @@ const RANGES: Record<string, HeadingCountRange> = {
   mate: { min: 5, max: 7, source: 'mate/base.prompt' },
   business: { min: 5, max: 7, source: 'business/base.prompt' },
   affiliate: { min: 4, max: 7, source: 'affiliate/shopping_expert_review.prompt' },
-  homefeed: { min: 4, max: 6, source: 'homefeed/base.prompt' },
-  'homefeed-issue': { min: 4, max: 6, source: 'homefeed/issue-story.prompt' },
+  homefeed: { min: 3, max: 5, source: 'homefeed/base.prompt' },
+  'homefeed-issue': { min: 3, max: 5, source: 'homefeed/issue-story.prompt' },
   'homefeed-fashion': { min: 3, max: 4, source: 'homefeed/fashion.prompt' },
 };
 

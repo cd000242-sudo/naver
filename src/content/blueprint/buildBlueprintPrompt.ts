@@ -5,6 +5,7 @@
  * quote and snippet be copied verbatim from the material — the parser drops anything that is not.
  */
 import { BLUEPRINT_LIMITS } from './blueprintSchema';
+import { HOMEFEED_OPENING_SCENE_RULE } from '../homefeedR16Rules';
 
 export interface BlueprintPromptInput {
   readonly keyword: string;
@@ -26,7 +27,9 @@ const DEFAULT_MATERIAL_MAX_CHARS = 45_000;
 
 function modeFraming(mode: string): string {
   if (mode === 'homefeed') {
-    return '독자는 검색하지 않고 피드에서 이 글을 만난다. readerSituation 은 그 사람이 지금 겪고 있는 장면(헷갈리는 것, 막힌 것, 결정 못 한 것)이어야 한다. "피드에서 ○○를 보고"처럼 글을 만난 경로는 적지 않는다.';
+    // [2026-12-09 R16] The first sentence of a homefeed post is the title's scene, not the reader's mood: the old wording
+    // ("헷갈리는 것, 막힌 것") is where every saved post's "…헷갈리기 쉽다" opening came from.
+    return `독자는 검색하지 않고 피드에서 이 글을 만난다. readerSituation 은 도입 첫 문장이 될 장면이다 — 자료에 실제로 있는 사건·숫자·당사자의 실제 발언 가운데 이 글의 제목이 앞세울 한 가지와, 그것이 나온 상황. 독자가 헷갈리는지·궁금해하는지 같은 독자의 기분은 적지 않는다. "피드에서 ○○를 보고"처럼 글을 만난 경로도 적지 않는다. (${HOMEFEED_OPENING_SCENE_RULE})`;
   }
   return '독자는 이 키워드를 검색해서 들어온다. readerSituation 은 그 검색을 하게 만든 상황(무엇을 몰라서, 무엇을 정하려고)이어야 한다.';
 }
@@ -38,16 +41,25 @@ function modeFraming(mode: string): string {
  * information-lookup axes, and the 설계도 runs BEFORE the body call, so its skeleton wins on
  * ordering. Homefeed carries its own role list in prompts/homefeed/base.prompt and only three of
  * the seven overlapped (조건·예외·비교). The four that did not (정의·절차·비용·확인처) pull a feed
- * article toward a lookup article, while the four homefeed roles that matter
- * (상황과 핵심 답·선택이 갈리는 기준·실수하기 쉬운 지점·안전한 다음 행동) were never offered.
+ * article toward a lookup article.
+ * [2026-12-09 R16] Homefeed no longer asks for roles at all: each heading candidate carries one reversal or new fact,
+ * in an order that follows the strongest scene, not the article's own order.
  *
  * Only homefeed branches here. business (PASTOR-5) and mate (정의/판단기준/단계/비교표) carry their
  * own body contracts and have the same mismatch, but that is unmeasured — they keep the default
  * until there is evidence rather than being changed blind.
  */
+function skeletonShape(mode: string): string {
+  const L = BLUEPRINT_LIMITS;
+  if (mode === 'homefeed') {
+    return `소제목 후보 3~5개(각 15~${L.headingMaxChars}자, 그 대목의 반전이나 새 사실이 담긴 문장 한 줄. "3년의 공백" 같은 명사 딱지·목차 라벨은 쓰지 않는다)`;
+  }
+  return `소제목 후보 ${L.skeletonMin}~${L.skeletonMax}개(각 ${L.headingMaxChars}자 이내, 명사구 또는 짧은 질문형)`;
+}
+
 function skeletonAxes(mode: string): string {
   if (mode === 'homefeed') {
-    return '역할(상황과 핵심 답 · 선택이 갈리는 기준 · 조건과 예외 · 비교 또는 순서 · 실수하기 쉬운 지점 · 안전한 다음 행동)을 하나씩 맡는다. 정의나 용어 설명으로 한 칸을 쓰지 않는다.';
+    return '반전 또는 새 사실을 하나씩 맡는다. 기사 순서나 시간순이 아니라 가장 센 장면에서 시작해 한 줄기로 이어지게 늘어놓는다. 정의나 용어 설명으로 한 칸을 쓰지 않는다.';
   }
   return '질의 축(정의·조건·절차·비용·비교·예외·확인처)을 하나씩 맡는다.';
 }
@@ -64,9 +76,12 @@ export function buildBlueprintPrompt(input: BlueprintPromptInput): string {
   const angleRule = confirmedTitle
     ? `- angle: 확정 제목이 독자에게 답하겠다고 약속한 질문 하나(${L.angleMaxChars}자 이내). 제목과 다른 각도를 새로 만들지 않는다.`
     : `- angle: 이 글이 답할 질문 하나(${L.angleMaxChars}자 이내). 키워드를 검색한 사람이 실제로 묻는 것.`;
+  // [2026-12-09 R16] The homefeed body carries one author-opinion paragraph and a closing question by contract; a blogger's
+  // own impressions in the material must not come back as an excluded subject that fights that contract.
+  const formNote = input.mode === 'homefeed' ? ' 글 형식으로 들어가는 작성자 의견 문단과 끝 질문은 자료의 주제가 아니므로 적지 않는다.' : '';
   const offTopicRule = confirmedTitle
-    ? `- offTopic: 자료에 있지만 확정 제목의 질문에 답하지 않아 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄). 관련 단어가 같아도 질문에 답하지 않으면 여기에 적는다. 없으면 빈 배열.`
-    : `- offTopic: 자료에 있지만 이 키워드의 질문과 무관해 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄). 없으면 빈 배열.`;
+    ? `- offTopic: 자료에 있지만 확정 제목의 질문에 답하지 않아 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄). 관련 단어가 같아도 질문에 답하지 않으면 여기에 적는다.${formNote} 없으면 빈 배열.`
+    : `- offTopic: 자료에 있지만 이 키워드의 질문과 무관해 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄).${formNote} 없으면 빈 배열.`;
   return [
     `아래 [자료]를 읽고, ${subject} 로 쓸 블로그 글의 설계도를 JSON 하나로만 출력한다. 설명·마크다운·코드펜스 금지.`,
     '',
@@ -75,7 +90,7 @@ export function buildBlueprintPrompt(input: BlueprintPromptInput): string {
     `- readerSituation: 독자의 구체 상황 1문장(${L.readerSituationMaxChars}자 이내). ${modeFraming(input.mode)}`,
     `- quotes: 자료 안에 있는 당사자 발언을 최대 ${L.quotesMax}개. text 는 자료 원문을 한 글자도 바꾸지 않고 그대로 옮긴다(따옴표는 뺀다). speaker 는 자료가 밝힌 발언자, 없으면 빈 문자열. 발언이 없으면 빈 배열.`,
     `- facts: 이 글에 쓸 핵심 사실 최대 ${L.factsMax}개. claim 은 짧게 정리한 사실, snippet 은 그 사실이 적힌 자료 원문 발췌(${L.snippetMinChars}~${L.snippetMaxChars}자, 그대로 복사). 수치·날짜·금액은 snippet 에 있는 것만.`,
-    `- skeleton: 소제목 후보 ${L.skeletonMin}~${L.skeletonMax}개(각 ${L.headingMaxChars}자 이내, 명사구 또는 짧은 질문형). 서로 다른 ${skeletonAxes(input.mode)}`,
+    `- skeleton: ${skeletonShape(input.mode)}. 서로 다른 ${skeletonAxes(input.mode)}`,
     offTopicRule,
     // [SPEC-EVENT-RETRIEVAL-2026] 자료가 여러 사건을 담고 있을 때 어느 것이 중심인지 모델만 안다.
     //   판정은 코드가 하되(eventCohesion), 누가·언제인지는 여기서 받는다.

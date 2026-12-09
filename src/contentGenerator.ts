@@ -208,6 +208,7 @@ import { applyPostDraftFactCheck } from './content/postDraftFactCheck.js';
 import { applyIssueDisciplineAudit } from './content/issueDisciplineAudit.js';
 import { checkTitleAnswer, describeTitleAnswer } from './content/titleAnswerCheck.js';
 import { describeIntroFix, describeIntroFixStart, judgeIntroFix } from './content/homefeedIntroFixVerdict.js';
+import { HOMEFEED_OPENING_SCENE_RULE } from './content/homefeedR16Rules.js';
 import type { PreviousPostHookRegister } from './automation/previousPostHookPhrases.js';
 // [2026-09-06 사장님] 제목의 궁금증을 본문이 안 풀면 한 번 다시 쓴다 — 기준 1번의 재생성 연결.
 import { TITLE_ANSWER_RETRY_FLOOR, buildTitleAnswerRetryInstruction, shouldRetryForTitleAnswer } from './content/titleAnswerRetry.js';
@@ -1466,14 +1467,14 @@ ${schema}
 
 [TASK]
 홈판 모드 도입부만 다시 작성하세요. 아래 "고칠 점"만 고치고, 문제없는 문장은 그대로 둡니다.
-- 2~4문장. 배경 설명/요약/정리 금지
+- 2~3문장. 배경 설명/요약/정리 금지. 제목이 숨긴 것 하나를 도입 끝에서 풀고, 다음 궁금증 하나를 남긴다.
 - 현재 도입부와 제목에 있는 이름·숫자·날짜·인용은 그대로 쓴다. 거기에 없는 사실·숫자·인용은 더하지 않는다.
-- 첫 문장은 사건·장면·숫자·자료 속 말로 연다. "피드에서 ○○를 보면", "○○ 소식을 보고 헷갈리셨죠"처럼 글을 만난 경로나 정해진 공감 문구로 열지 않는다.
+- ${HOMEFEED_OPENING_SCENE_RULE} "피드에서 ○○를 보면", "○○ 소식을 보고 궁금하셨죠"처럼 글을 만난 경로나 정해진 공감 문구로도 열지 않는다.
 - "최근 ○○가 화제입니다" 같은 뉴스 리드, "알아볼게요/적어 볼게요/살펴보겠습니다"처럼 "~해 볼게요·~해 보겠습니다"로 끝나는 진행 안내를 쓰지 않는다.
 - 말투(어미)는 현재 도입부와 같게 쓴다. 존댓말이면 존댓말, 평서체면 평서체 — 본문과 말투가 갈리면 안 된다.
 - ⚠️ 서브키워드 1개 이상 도입부에 자연스럽게 포함
 ${issues.length > 0 ? `- 고칠 점(게이트 지적):\n${issues.map((issue) => `  · ${issue}`).join('\n')}` : ''}
-${readerSituation ? `- 참고할 독자 상황(설계도 — 문구를 그대로 옮기지 않는다): ${readerSituation}` : ''}
+${readerSituation ? `- 참고할 도입 첫 장면(설계도 — 문구를 그대로 옮기지 않는다): ${readerSituation}` : ''}
 
 제목: ${selectedTitle || '(없음)'}
 ${(() => {
@@ -1832,7 +1833,7 @@ export function finalizeStructuredContent(
 
   // ✅ 소제목 길이 제한 (60자 이내로 완화 - 너무 짧으면 정보 전달력 하락)
   if (shouldRunLegacySemanticPostDraftMutation(promptVariant, 'truncate-heading-titles')) {
-    finalContent = truncateHeadingTitles(finalContent, 60);
+    finalContent = truncateHeadingTitles(finalContent, 60, { allowSentenceStyle: source.contentMode === 'homefeed' });
   }
 
   const manualTitleOverride = normalizeManualTitleOverride((source as any).manualTitleOverride);
@@ -2078,9 +2079,9 @@ export function finalizeStructuredContent(
         finalContent.conclusion,
       ].filter(Boolean).join('\n');
       const bodyKeepsPromise = (text: string): boolean => {
-        const ta = checkTitleAnswer({ title: text, primaryKeyword: String(finalPK), introduction: String(finalContent.introduction || ''), body: bodyForTitleSwap });
+        const ta = checkTitleAnswer({ title: text, primaryKeyword: String(finalPK), introduction: String(finalContent.introduction || ''), body: bodyForTitleSwap, mode: String(source.contentMode || '') });
         if (!ta.checked) return true;
-        if (ta.answerRate >= TITLE_ANSWER_RETRY_FLOOR) return true;
+        if (ta.answerRate >= (ta.retryFloor ?? TITLE_ANSWER_RETRY_FLOOR)) return true;
         console.log(`[FinalQualityGate] 후보 제외 — 본문이 약속을 안 갚음(응답 ${Math.round(ta.answerRate * 100)}%, 미상환: ${ta.promised.filter((w) => !bodyForTitleSwap.includes(w)).join(', ')}): "${text}"`);
         return false;
       };
@@ -6740,7 +6741,7 @@ async function generateStructuredContentInternal(
         },
       );
       if (blueprintRun.result) {
-        blueprintBlock = renderBlueprintMaterial(blueprintRun.result.blueprint, { quoteFloor: 2 });
+        blueprintBlock = renderBlueprintMaterial(blueprintRun.result.blueprint, { quoteFloor: 2, mode: blueprintMode });
         blueprintQuotes = blueprintRun.result.blueprint.quotes.map((q) => q.text);
         blueprintQuoteItems = blueprintRun.result.blueprint.quotes.map((q) => ({ text: q.text, speaker: q.speaker }));
         blueprintReaderSituation = blueprintRun.result.blueprint.readerSituation;
@@ -8702,6 +8703,7 @@ async function generateStructuredContentInternal(
             const _taTitle = String((optimized as any)?.selectedTitle || (optimized as any)?.title || '');
             const _ta = checkTitleAnswer({
               title: _taTitle,
+              mode: String(source.contentMode || ''),
               primaryKeyword: getPrimaryKeywordFromSource(source as any),
               introduction: String((optimized as any)?.introduction || ''),
               body: [

@@ -54,6 +54,7 @@ describe('문장형 소제목 보정', () => {
 /**
  * [2026-09-04 실측] SEO 44개 소제목 중 서술형 0개, 홈판은 4/7·4/6·4/5·3/5.
  * 홈판은 서술형을 절반까지 남기고 초과분만 고친다. 조각("의 출발점")은 전 모드에서 고친다.
+ * [2026-12-09 R16] 홈판은 서술형 소제목을 전부 남긴다(반전·새 사실이 담긴 문장이 R16 소제목이다). 조각만 고친다.
  */
 describe('모드별 서술형 허용치와 보정 대상', () => {
   const homefeed = [
@@ -64,16 +65,16 @@ describe('모드별 서술형 허용치와 보정 대상', () => {
     { title: '신청 순서와 준비 서류' },
   ];
 
-  it('홈판은 절반까지 허용, 검색 모드는 0', () => {
-    expect(sentenceStyleAllowance('homefeed', 5)).toBe(2);
-    expect(sentenceStyleAllowance('homefeed', 6)).toBe(3);
+  it('홈판은 전부 허용, 검색 모드는 0', () => {
+    expect(sentenceStyleAllowance('homefeed', 5)).toBe(5);
+    expect(sentenceStyleAllowance('homefeed', 6)).toBe(6);
     expect(sentenceStyleAllowance('seo', 6)).toBe(0);
     expect(sentenceStyleAllowance('custom', 6)).toBe(0);
   });
 
-  it('홈판은 초과분만, 앞쪽 이정표는 남긴다', () => {
+  it('홈판은 서술형 소제목을 하나도 보정 대상으로 보내지 않는다', () => {
     expect(collectSentenceStyleHeadingIndexes(homefeed)).toEqual([0, 1, 3]);
-    expect(selectHeadingRepairTargets(homefeed, 'homefeed')).toEqual([3]);
+    expect(selectHeadingRepairTargets(homefeed, 'homefeed')).toEqual([]);
     expect(selectHeadingRepairTargets(homefeed, 'seo')).toEqual([0, 1, 3]);
   });
 
@@ -97,16 +98,20 @@ describe('모드별 서술형 허용치와 보정 대상', () => {
     expect(search).not.toContain('검색 목차형 라벨');
   });
 
-  it('홈판 보정은 초과분 소제목만 바꾼다', async () => {
+  it('홈판 보정은 서술형 소제목을 건드리지 않고 모델도 부르지 않는다', async () => {
+    let calls = 0;
     const out = await repairSentenceStyleHeadings({ headings: homefeed }, { mode: 'homefeed', keyword: '청년월세지원' }, {
-      complete: async () => '["이미 받는 주거비 지원이 있다면"]',
+      complete: async () => { calls += 1; return '["이미 받는 주거비 지원이 있다면"]'; },
     });
-    expect(out.headings.map((h) => h.title)).toEqual([
-      '먼저, 지역 사업 기준부터 나눠 봐야 해요',
-      '나이·무주택·소득을 같이 충족해야 합니다',
-      '월세가 60만 원을 넘는 계약이라면',
-      '이미 받는 주거비 지원이 있다면',
-      '신청 순서와 준비 서류',
-    ]);
+    expect(calls).toBe(0);
+    expect(out.headings.map((h) => h.title)).toEqual(homefeed.map((h) => h.title));
+  });
+
+  it('홈판 보정은 잘린 조각만 다시 쓴다', async () => {
+    const withFragment = [{ title: '의 출발점' }, ...homefeed];
+    const out = await repairSentenceStyleHeadings({ headings: withFragment }, { mode: 'homefeed', keyword: '청년월세지원' }, {
+      complete: async () => '["지원 자격의 출발점"]',
+    });
+    expect(out.headings.map((h) => h.title)).toEqual(['지원 자격의 출발점', ...homefeed.map((h) => h.title)]);
   });
 });
