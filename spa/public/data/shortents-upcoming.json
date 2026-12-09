@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T23:37:09.733Z",
+ "builtAt": "2026-12-09T23:47:13.067Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,18 +16,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 3,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-09T22:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵 저지 연좌농성장하는 장동혁 대표",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218790?sid=100"
+     "title": "국민의힘 이틀째 조희대 대법원장 탄핵 결사 저지 연좌농성",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016490320?sid=100"
     },
     {
      "title": "장동혁 대표, 대법원장 탄핵저지 철야 농성",
@@ -36,75 +36,42 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004218792?sid=100"
     },
     {
-     "title": "민주당, 오늘 조희대 대법원장 탄핵안 표결 추진...국민의힘 강력 반발",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-09T23:20:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74217"
+     "title": "조희대 대법원장 탄핵 저지 연좌농성장하는 장동혁 대표",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-09T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218790?sid=100"
     }
    ]
   },
   {
    "keyword": "장신영 아들, 중앙대·동국대 합격",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-09T22:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "장신영♥강경준 첫째 아들, 중앙대·동국대 동시 합격 소식... 합격통지...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-09T23:46:00.000Z",
+     "link": "https://www.insight.co.kr/news/585518"
+    },
+    {
+     "title": "“압도적 축하”…장신영 큰 아들 대학 합격증 이름 석자 ‘눈길’, 왜...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-09T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005775852?sid=103"
+    },
+    {
      "title": "장신영 첫째 아들, 중앙대·동국대 연기 전공 동시 합격",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-09T23:34:00.000Z",
      "link": "https://m.entertain.naver.com/article/469/0000970547"
-    },
-    {
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-09T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004182006"
-    },
-    {
-     "title": "장신영 장남, 중앙대·동국대 연극학부 동시 합격 '경사'",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-09T23:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330733"
-    }
-   ]
-  },
-  {
-   "keyword": "연애하자 성희롱한 치매니까",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T22:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"연애하자\" 70대 택시기사, 20대 일본인 女승객 성희롱…\"치매니까 봐달...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-09T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617012?sid=102"
-    },
-    {
-     "title": "日 여성 성희롱한 70대 택시기사…치매라 봐달라더니 \"그 여자 꽃뱀\" 돌...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453312?sid=102"
-    },
-    {
-     "title": "일본 여성 성희롱한 택시 기사 \"그녀가 먼저 호감 표시…'애인하자' 했...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336573?sid=102"
     }
    ]
   },
@@ -141,43 +108,43 @@
    ]
   },
   {
-   "keyword": "뮤즈",
+   "keyword": "한준호 청문회 여야 격돌",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-09T23:02:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-09T22:25:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "메타 '뮤즈', 한국 시장 진출...AI 에이전트 경쟁 불붙는다",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T23:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000082"
+     "title": "학력부터 육아휴직까지...한준호 청문회 여야 격돌 예고",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453315?sid=100"
     },
     {
-     "title": "[단독]스마트폰서 독립한 AI 비서…메타 '뮤즈 참' 써보니",
+     "title": "여야, 한준호 청문회서 격돌 예고…임웅순 외교 검증도 주목",
      "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-09T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005854412?sid=105"
+     "publishedAt": "2026-12-09T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854398?sid=100"
     },
     {
-     "title": "메타 '뮤즈' 韓 출시…국내 AI 에이전트 경쟁 본격화",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-09T23:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210075624558"
+     "title": "\"낙마 관철\" vs \"무차별 낙인\"…한준호·임웅순 인사청문회 여야 격돌",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-09T22:25:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091813"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1364,
-  "matched": 693,
-  "avgLeadMin": 581,
+  "flagged": 1361,
+  "matched": 690,
+  "avgLeadMin": 584,
   "recent": [
    {
     "keyword": "배당",
