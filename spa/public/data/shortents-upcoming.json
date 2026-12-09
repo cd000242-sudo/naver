@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T15:10:40.329Z",
+ "builtAt": "2026-12-09T15:20:44.017Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "조희대 탄핵안 표결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 9,
+   "press": 10,
+   "firstArticleAt": "2026-12-09T14:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 민주당 대법원장 탄핵안 발의…'아니면 말고'식 정치는 곤란",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-09T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005363997?sid=110"
+    },
+    {
+     "title": "국회 정기회 종료…국힘 필리버스터 중단, 조희대 탄핵안 처리 수순",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T15:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453221?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵안, 9일 국회 본회의 보고…이르면 10일 표결",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-09T15:10:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612092359535561"
+    }
+   ]
+  },
+  {
    "keyword": "이스라엘 UTJ 연정 합류",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-09T13:42:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-09T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,7 +61,7 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000934729?sid=104"
     },
     {
-     "title": "네타냐후 축출 '청신호'…이스라엘 차기 총리 후보, 연정 합의",
+     "title": "네타냐후 축출 ‘청신호’…이스라엘 차기 총리 후보, 연정 합의",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-09T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012310310?sid=104"
@@ -43,34 +75,35 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵안 표결",
+   "keyword": "전도연, 여성영화인상 수상",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 6,
-   "press": 7,
-   "firstArticleAt": "2026-12-09T14:11:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회, 조희대 탄핵 임박…與 \"오늘 표결\" 요청",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934732?sid=100"
+     "title": "[ET포토] 전도연, '올해의영화인상 수상'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T15:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495229"
     },
     {
-     "title": "이르면 오늘 조희대 탄핵안 표결...조 의장 결정 주목",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444634?sid=100"
+     "title": "전도연, 19년 만에 다시 여성영화인상 수상…\"더 정진하겠다\" 눈물[종합...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-09T15:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796828456532351011"
     },
     {
-     "title": "박수 친 與, 책상 친 野…조희대 탄핵안 보고에 국회 아수라장",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-09T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063732?sid=100"
+     "title": "\"칸의 여왕 무게 버거웠다\" 전도연, 여성영화인상 수상에 '눈물'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005453218"
     }
    ]
   },
@@ -80,10 +113,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T13:47:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-09T14:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -104,38 +137,6 @@
      "press": "zdnet.co.kr",
      "publishedAt": "2026-12-09T14:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/092/0002448950?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "전도연, 여성영화인상 수상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T13:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전도연, 19년 만에 다시 여성영화인상 수상…\"더 정진하겠다\" 눈물[종합...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-09T15:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796828456532351011"
-    },
-    {
-     "title": "전도연, 눈물로 맞이한 여성영화인상…염혜란·정호연도 수상 영예(종합...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-09T14:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000524812"
-    },
-    {
-     "title": "\"칸의 여왕 무게 버거웠다\" 전도연, 여성영화인상 수상에 '눈물'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T14:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005453218"
     }
    ]
   }
