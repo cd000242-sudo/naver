@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T00:17:27.653Z",
+ "builtAt": "2026-12-09T00:27:30.754Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 14,
-   "press": 43,
+   "articles90": 56,
+   "recent20": 7,
+   "press": 47,
    "firstArticleAt": "2026-12-08T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반도체가 끌어올린 한국 경제…GDP 47년 만에 '최고', 민간소비는 뒷걸...",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-09T00:12:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5067382"
+     "title": "한국 경제 3분기 1.1% 성장…반도체 훈풍에 국민소득 3.8% 증가",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T00:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850899"
     },
     {
-     "title": "ADB, 한국 경제성장률 '올해 3.8%·내년 3.2%'로 상향",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-09T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395741?sid=101"
+     "title": "'반도체 호황' 3분기 명목 GDP 29.7%↑…47년 만에 최대폭",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-09T00:22:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612090841217652bb91c46fcd_1"
     },
     {
-     "title": "3분기 GDP 1.1% 성장…민간소비는 뒷걸음",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-09T00:06:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143437"
+     "title": "반도체 호황에 3분기 명목 GDP 급증…민간소비는 0.2% 감소",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-09T00:20:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612090026"
+    }
+   ]
+  },
+  {
+   "keyword": "비상경제장관회의 이형일 부총리",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 54,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-08T23:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이형일 “성장의 온기 국민에게 고루 닿도록…일자리·서민금융·주거 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-09T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164196?sid=101"
+    },
+    {
+     "title": "이형일 \"경쟁국보다 불리한 대우 없도록 외교·통상 역량 집중\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T00:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000231"
+    },
+    {
+     "title": "이형일 \"성장 온기 민생에 충분히 못 닿아\"…대외 환경도 \"한층 엄중\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-09T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001044800?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 기업투자 16.4조",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-08T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 16.4조 투자 '현장 애로' 뚫는다…경유 보조금 내년 3월까지 연장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T00:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000186"
+    },
+    {
+     "title": "정부, AI 데이터센터·반도체 등 16.4조 원 기업투자 촉진",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-09T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309555?sid=101"
+    },
+    {
+     "title": "정부, 16.4조 기업 투자 길 터준다…AI·반도체 규제 완화",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-09T00:16:00.000Z",
+     "link": "https://magazine.hankyung.com/job-joy/article/202612098276d"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T22:52:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-08T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,42 +131,10 @@
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091147"
     },
     {
-     "title": "'김민재 풀타임' 뮌헨, 안방에서 프라하에 충격패",
-     "press": "ytn.co.kr",
+     "title": "'김민재 풀타임' 뮌헨, 안방서 프라하에 5실점...3-5 충격패",
+     "press": "joongang.co.kr",
      "publishedAt": "2026-12-09T00:07:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/052/0002444124"
-    }
-   ]
-  },
-  {
-   "keyword": "정부 기업투자 16.4조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-08T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정부, 16.4조 기업 투자 길 터준다…AI·반도체 규제 완화",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-09T00:16:00.000Z",
-     "link": "https://magazine.hankyung.com/job-joy/article/202612098276d"
-    },
-    {
-     "title": "정부, 16.4조 기업투자 '속도전'…AI·반도체·배터리 규제 풀어 길 터준...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-09T00:06:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69164"
-    },
-    {
-     "title": "AI·반도체·배터리에 '16.4조 원' 투자 물꼬…규제 빗장 푼다",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-08T23:38:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123577"
+     "link": "https://m.sports.naver.com/wfootball/article/025/0003571174"
     }
    ]
   },
@@ -111,45 +143,83 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-08T22:49:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-08T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강원 산지 눈폭탄, 향로봉 43.1㎝ 쌓여…11일까지 최대 70㎝ 이상 예고",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T00:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850900"
+    },
+    {
+     "title": "[날씨] 강원 산지 덮친 습설…11일까지 70㎝ 더 온다",
+     "press": "newstree.kr",
+     "publishedAt": "2026-12-09T00:24:00.000Z",
+     "link": "https://www.newstree.kr/article/view/ntr202612090001"
+    },
     {
      "title": "강원 산지 대설경보…향로봉 47㎝, 모레까지 70㎝ 더",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-09T00:06:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297025"
-    },
-    {
-     "title": "[날씨] 강원 산간 최대 70cm↑ 눈 폭탄...'무거운 습설' 주의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444123?sid=103"
-    },
-    {
-     "title": "향로봉 43㎝·설악산 31.4㎝ 폭설…강원 북부산지 모레까지 더 온다",
-     "press": "kado.net",
-     "publishedAt": "2026-12-08T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216012?sid=103"
     }
    ]
   },
   {
-   "keyword": "한준호 유학 휴직 논란",
+   "keyword": "민지, 응답하라 작가 신작 데뷔",
    "sources": [
     "nate"
    ],
    "articles90": 9,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T22:53:00.000Z",
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-08T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴진스 민지, '응답하라' 작가 신작으로 배우 데뷔하나…\"결정된 작품 ...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-09T00:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110285570340"
+    },
+    {
+     "title": "뉴진스 민지, 드라마 '서울예전'으로 연기 데뷔?… 어도어 \"결정된 작품...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-09T00:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970295"
+    },
+    {
+     "title": "뉴진스 민지, 데뷔작 정해졌나⋯'서울예전' 출연설에 \"결정된 작품 無\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-09T00:06:00.000Z",
+     "link": "http://www.joynews24.com/view/2035355"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 유학 인정 사과 조치",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"거짓말엔 뛰어난 기억력 필요\"…한준호에게 돌아온 부메랑, 36개 검증 ...",
+     "press": "ilyoseoul.co.kr",
+     "publishedAt": "2026-12-09T00:24:00.000Z",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526189"
+    },
     {
      "title": "박지원 \"한준호, 자아도취로 말 꼬여 거짓말…결정적 한 방은 없어\"",
      "press": "edaily.co.kr",
@@ -161,20 +231,14 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-09T00:00:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/327776/?sc=Naver"
-    },
-    {
-     "title": "한준호, 학력부터 육아휴직까지…검증할수록 늘어나는 의혹",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-08T23:54:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102870"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1611,
-  "matched": 845,
+  "flagged": 1610,
+  "matched": 844,
   "avgLeadMin": 594,
   "recent": [
    {
