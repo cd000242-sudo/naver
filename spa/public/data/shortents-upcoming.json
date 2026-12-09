@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T03:38:42.992Z",
+ "builtAt": "2026-12-09T03:48:46.714Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,51 +8,51 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵소추안",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 64,
-   "recent20": 7,
+   "articles90": 66,
+   "recent20": 8,
    "press": 45,
-   "firstArticleAt": "2026-12-09T02:52:00.000Z",
+   "firstArticleAt": "2026-12-09T02:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與, 曺 대법원장 탄핵소추안 발의",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-09T03:36:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230836"
+     "title": "'직무정지'부터 '정년 각하'까지…조희대와 사법부의 운명은",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-09T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000143943?sid=102"
     },
     {
-     "title": "대법원장 탄핵소추안 발의…헌정사상 두 번째",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-09T03:34:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514775"
+     "title": "민주당, 진보4당과 함께 조희대 탄핵소추안 발의",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-09T03:46:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261209500467"
     },
     {
-     "title": "범여권 5당, 조희대 탄핵안 공동 발의…이르면 내일 표결 추진",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-09T03:34:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028929"
+     "title": "41년 만의 대법원장 탄핵…민주당 ‘속도전’에 사법부 정면 반발",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-09T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005775397?sid=102"
     }
    ]
   },
   {
    "keyword": "먹는 임신중지약 허가",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 55,
-   "recent20": 4,
-   "press": 43,
-   "firstArticleAt": "2026-12-09T02:10:00.000Z",
+   "articles90": 44,
+   "recent20": 2,
+   "press": 34,
+   "firstArticleAt": "2026-12-09T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,10 +114,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-09T02:12:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-09T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,81 +142,23 @@
    ]
   },
   {
-   "keyword": "삼성전자 피지컬 AI 실증",
+   "keyword": "철도노조 10일 파업 예고",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-09T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이통 3사, 6G 비전 페스트서 로봇·가전 품은 '피지컬 AI' 경쟁",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-09T03:06:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142093"
-    },
-    {
-     "title": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-09T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448846?sid=105"
-    },
-    {
-     "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…산업용 로봇부터 6G까지 기술...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-09T02:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850914"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 김민석 대표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372368?sid=100"
-    },
-    {
-     "title": "김민석·정청래, 대통령·국민 앞에 약속한 '통합' 실천으로 보여줘야....",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-09T03:12:00.000Z",
-     "link": "http://www.breaknews.com/1258087"
-    },
-    {
-     "title": "김민석 \"'청년 일자리 특위' 구성…당 젊게 만들 것\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-09T03:04:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323543&inflow=N"
-    }
-   ]
-  },
-  {
-   "keyword": "철도노조 총파업 예고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 26,
+   "articles90": 20,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T02:10:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-09T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조용호 오산시장 \"철도파업 시민 불편·사고 예방에 행정력 집중\"",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-09T03:46:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=98299"
+    },
     {
      "title": "서울시, 철도노조 파업 대비…서울 지하철 1·3·4호선 증차",
      "press": "news.sbs.co.kr",
@@ -224,32 +166,63 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001409216?sid=102"
     },
     {
-     "title": "철도노조 10일 총파업 예고…지하철 상황은?",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016488724?sid=102"
+     "title": "내일 철도노조 파업… 서울 지하철 1·3·4호선 증차",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-09T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014332?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "SF9 찬희, 1월 11일 입대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T02:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SF9 찬희, 내년 1월 군악대 입대…별도의 행사 無 [공식]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-09T03:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055731"
     },
     {
-     "title": "철도노조 총파업 예고…열차 상황은?",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016488722?sid=102"
+     "title": "'SF9' 찬희, 내년 1월 11일 현역 입대…군악대 최종 합격→별도 행사 無",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-09T03:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411181"
+    },
+    {
+     "title": "SF9 찬희, 내년 1월 11일 입대…군악대 합격",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T03:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000559923"
     }
    ]
   },
   {
    "keyword": "가족계획 시즌2 주역들",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-09T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "찐옥수수 나눠 먹고 똘똘 뭉쳤다⋯'가족계획2', 도주 끝내고 추격 시작...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-09T03:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658770"
+    },
     {
      "title": "[종합] 쿠팡플레이 첫 시즌제 연 '가족계획2'…배두나가 이끄는 확장판",
      "press": "ajunews.com",
@@ -261,24 +234,82 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-09T03:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/629/0000559928"
-    },
-    {
-     "title": "'가족계획2' 주역들, 시즌2로 돌아온 최강 패밀리",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-09T03:14:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945050"
     }
    ]
   },
   {
-   "keyword": "하현승 부산고 운동기구 기증",
+   "keyword": "박소연 기상캐스터",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T02:15:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-09T02:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KBS 박소연 기상캐스터, 지난달 결혼했다…뒤늦게 전한 경사",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-09T03:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002088413"
+    },
+    {
+     "title": "박소연 KBS 기상캐스터, 11월 극비 결혼…신랑도 비공개",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-09T03:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004131810"
+    },
+    {
+     "title": "박소연 기상캐스터, 지난달 21일 결혼…\"평온을 주는 사람\"[셀럽샷]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-09T02:50:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796782544532300005"
+    }
+   ]
+  },
+  {
+   "keyword": "lng선",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T02:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한화오션, 3.2조 원 규모 LNG선 수주… 역대 최대 상선 계약",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-09T03:16:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262075"
+    },
+    {
+     "title": "한화오션, LNG선 10척에 3조 2,222억원 확보…역대 최대 상선 계약에 주...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T03:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850917"
+    },
+    {
+     "title": "한화오션 LNG선 10척 3.2조 잭팟…K조선 “美 LNG만 믿는다”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-09T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571230?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "하현승, 부산고에 운동기구 기증",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,42 +334,42 @@
    ]
   },
   {
-   "keyword": "lng선",
+   "keyword": "lg cns",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T02:09:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-09T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한화오션, 3.2조 원 규모 LNG선 수주… 역대 최대 상선 계약",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-09T03:16:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262075"
+     "title": "\"LG엔솔發 후폭풍, K산업계 사이버공격 경계령\"…'모의해킹·24시간 관제...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014372244?sid=101"
     },
     {
-     "title": "한화오션, LNG선 10척에 3조 2,222억원 확보…역대 최대 상선 계약에 주...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-09T03:08:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850917"
+     "title": "LG전자, 해킹 여파에 사흘째 사내 업무시스템 ‘먹통’",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-09T02:54:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261209500371"
     },
     {
-     "title": "한화오션 LNG선 10척 3.2조 잭팟…K조선 “美 LNG만 믿는다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-09T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571230?sid=101"
+     "title": "LG엔솔 사이버 공격의 교훈과 대책",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-09T02:48:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=724986"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1581,
-  "matched": 820,
+  "flagged": 1579,
+  "matched": 817,
   "avgLeadMin": 587,
   "recent": [
    {
