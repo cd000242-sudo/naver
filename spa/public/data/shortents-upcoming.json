@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T01:37:53.288Z",
+ "builtAt": "2026-12-09T01:47:57.057Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "싼타페",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 66,
+   "articles90": 62,
    "recent20": 6,
-   "press": 60,
-   "firstArticleAt": "2026-12-09T00:09:00.000Z",
+   "press": 56,
+   "firstArticleAt": "2026-12-09T00:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차, ‘더 뉴 싼타페’ 디자인 첫 공개…전후면에 H자 조명",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065577430702197"
+    },
     {
      "title": "현대차, 3년 만에 새 단장한 싼타페 공개 … '플레오스 커넥트' 탑재",
      "press": "biz.newdaily.co.kr",
@@ -34,45 +40,38 @@
      "press": "nongaek.com",
      "publishedAt": "2026-12-09T01:34:00.000Z",
      "link": "http://www.nongaek.com/news/articleView.html?idxno=97782"
-    },
-    {
-     "title": "더 강해지고 더 세련되게…현대차 '더 뉴 싼타페' 공개",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-09T01:33:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091376"
     }
    ]
   },
   {
    "keyword": "3분기 명목 GDP 29.7%↑",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 6,
-   "press": 38,
-   "firstArticleAt": "2026-12-09T00:12:00.000Z",
+   "articles90": 41,
+   "recent20": 7,
+   "press": 40,
+   "firstArticleAt": "2026-12-09T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "3분기 GDP 가계-기업 분배 몫 격차 뚜렷",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-09T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836014?sid=101"
+     "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가… 47년 만 최고",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194965?sid=101"
     },
     {
-     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑...47년 만에 최대",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-09T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275537?sid=101"
+     "title": "반도체 호황 속 3분기 명목 GDP 29.7%↑…47년 만에 최고치",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-09T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409182?sid=101"
     },
     {
-     "title": "반도체가 밀어 올린 명목 GDP…가계 체감경기는 '온도차'",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-09T01:30:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092978"
+     "title": "명목성장률 47년만·총저축률 역대 '최고'…시차 두고 경제 환원",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-09T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218374?sid=101"
     }
    ]
   },
@@ -81,109 +80,138 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
+   "articles90": 51,
    "recent20": 25,
-   "press": 28,
-   "firstArticleAt": "2026-12-09T00:11:00.000Z",
+   "press": 35,
+   "firstArticleAt": "2026-12-09T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "촉법소년 기준 14세→13세 낮춘다…'가석방 없는 무기형' 도입도 추진",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-09T01:36:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173793"
+     "title": "정부 '초안전사회' 실현 위해 촉법연령 하향·가석방 없는 무기형 도입",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123629"
     },
     {
-     "title": "법무부, 촉법소년 만13세로 하향 추진",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T01:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000443"
+     "title": "촉법소년 기준 14세→13세 하향…가석방 없는 무기형 도입 추진",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320567"
     },
     {
-     "title": "촉법소년 연령 하향·가석방 없는 무기형 도입 추진 브리핑하는 이용철...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014371922?sid=102"
+     "title": "[속보] 촉법소년 '14세→13세'로 하향… 가석방 없는 무기형 도입",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194964?sid=102"
     }
    ]
   },
   {
    "keyword": "조희대 대법원장 출근",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-09T00:14:00.000Z",
+   "articles90": 63,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-09T00:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵소추안 발의 앞둔 조희대 대법원장, 묵묵부답 출근",
+     "press": "tbs.seoul.kr",
+     "publishedAt": "2026-12-09T01:44:00.000Z",
+     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3538954&seq_800=20531846"
+    },
+    {
+     "title": "‘탄핵안 발의’ 운명의 날…조희대 대법원장은 기자들 보자마자 입 ‘...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-09T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370111?sid=100"
+    },
     {
      "title": "탄핵소추안 발의 앞둔 조희대 대법원장 \"묵묵부답\"",
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-09T01:30:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546485"
-    },
-    {
-     "title": "국힘, 與 '조희대 탄핵' 추진에 \"명백한 사법 파괴\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-09T01:22:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177557?division=NAVER"
-    },
-    {
-     "title": "탄핵안 발의 앞둔 조희대 대법원장, 출근길엔 묵묵부답",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-09T01:14:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028826"
     }
    ]
   },
   {
    "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-12-09T00:08:00.000Z",
+   "firstArticleAt": "2026-12-09T00:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이형일 부총리 \"화물차·선박 유가보조금 내년 3월까지 연장\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-09T01:44:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123626"
+    },
+    {
+     "title": "이형일 \"신산업 제도적 기반 마련…16.4조 현장대기 투자 속도\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-09T01:38:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906041"
+    },
     {
      "title": "이형일 \"유가연동보조금 내년 3월 말까지 연장‥민생 안정·양극화 대응...",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-09T01:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001540954?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "교수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 14,
+   "press": 11,
+   "firstArticleAt": "2026-12-09T01:28:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[칼럼] 정완 경희대 명예교수 \"청년에게 닫힌 '생문'\"",
+     "press": "lawleader.co.kr",
+     "publishedAt": "2026-12-09T01:46:00.000Z",
+     "link": "https://www.lawleader.co.kr/news/articleView.html?idxno=20590"
     },
     {
-     "title": "이형일 “유가연동보조금 3달 연장…일자리·서민금융·주거 안정 방점...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-09T00:52:00.000Z",
-     "link": "https://www.viva100.com/article/20261209500358"
+     "title": "성균관대 김동환 교수팀, 붙이기만 하면 식품 신선도 알려주는 '스마트...",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-09T01:45:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502418"
     },
     {
-     "title": "이형일 \"대미 통상불확실성 상존···양국간 이익 균형 유지\"",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-09T00:51:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645323"
+     "title": "이재성 인천대 교수, ‘세계 상위 2% 연구자’ 4년 연속 선정",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-09T01:44:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261209500140"
     }
    ]
   },
   {
    "keyword": "김민재 뮌헨, 프라하에 충격패",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-09T00:15:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-09T00:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,43 +236,107 @@
    ]
   },
   {
-   "keyword": "이민호, 허깨비 출연 확정",
+   "keyword": "위원장",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 8,
+   "press": 7,
+   "firstArticleAt": "2026-12-09T01:30:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이기인 비대위원장과 대화 나누는 정점식 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014371967?sid=100"
+    },
+    {
+     "title": "이창훈 민간위원장과 인사 나누는 한성숙 총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T01:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000484"
+    },
+    {
+     "title": "‘추미애호’ 첫 도정자문위원장에 ‘택시 기사 폭행’ 논란 이용구 전...",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-09T01:38:00.000Z",
+     "link": "https://www.kyeongin.com/article/1776290"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 활동",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T00:13:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "송강호·이민호, 사극 영화 ‘허깨비’ 주연 확정…산골 형제로 첫 호흡",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-09T01:28:00.000Z",
-     "link": "https://www.viva100.com/article/20261209500415"
+     "title": "대통령 중재에도 김어준 찾아간 정청래, 김민석 신천지 해명에 “소도 ...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-09T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053924?sid=100"
     },
     {
-     "title": "이민호, 송강호와 형제 호흡…'허깨비' 출연 확정",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-09T01:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000559796"
+     "title": "김민석·정청래 화합하라며 내놓은 양장피… 中선 ‘따로 논다’는 뜻",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-09T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014299?sid=100"
     },
     {
-     "title": "이민호, 송강호와 첫 연기 합 맞춘다…'허깨비' 합류 확정",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-09T01:12:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110286884255"
+     "title": "정청래, 김민석 해명에 \"소도 웃을 일…화끈하게 직접 사과해야\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-09T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422567?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "5세대 이동 통신",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, AI 통신망으로 로봇 실증…공장 순찰·용접 수행",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-09T01:44:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323529&inflow=N"
+    },
+    {
+     "title": "[통신 기자재 점검] [KMW] 숨 고르기 들어간 연구개발…기술 역량 유지 ...",
+     "press": "topdaily.kr",
+     "publishedAt": "2026-12-09T01:09:00.000Z",
+     "link": "https://www.topdaily.kr/articles/113309"
+    },
+    {
+     "title": "하나페이·위성통신에 양자내성암호 시험…민간 전환 가이드 초안 배포",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-09T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005853932?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1596,
-  "matched": 828,
-  "avgLeadMin": 583,
+  "flagged": 1597,
+  "matched": 825,
+  "avgLeadMin": 585,
   "recent": [
    {
     "keyword": "핸드볼 H리그 개막",
