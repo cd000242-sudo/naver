@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T01:27:49.755Z",
+ "builtAt": "2026-12-09T01:37:53.288Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,125 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "싼타페",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 66,
+   "recent20": 6,
+   "press": 60,
+   "firstArticleAt": "2026-12-09T00:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차, 3년 만에 새 단장한 싼타페 공개 … '플레오스 커넥트' 탑재",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-09T01:34:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950124.html"
+    },
+    {
+     "title": "현대차, 싼타페 부분변경 베일 벗었다…실내도 확 바꿨다",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-09T01:34:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97782"
+    },
+    {
+     "title": "더 강해지고 더 세련되게…현대차 '더 뉴 싼타페' 공개",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-09T01:33:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091376"
+    }
+   ]
+  },
+  {
+   "keyword": "3분기 명목 GDP 29.7%↑",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 6,
+   "press": 38,
+   "firstArticleAt": "2026-12-09T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "3분기 GDP 가계-기업 분배 몫 격차 뚜렷",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-09T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836014?sid=101"
+    },
+    {
+     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑...47년 만에 최대",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-09T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275537?sid=101"
+    },
+    {
+     "title": "반도체가 밀어 올린 명목 GDP…가계 체감경기는 '온도차'",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-09T01:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092978"
+    }
+   ]
+  },
+  {
+   "keyword": "촉법소년 연령 하향",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 42,
+   "recent20": 25,
+   "press": 28,
+   "firstArticleAt": "2026-12-09T00:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "촉법소년 기준 14세→13세 낮춘다…'가석방 없는 무기형' 도입도 추진",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-09T01:36:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173793"
+    },
+    {
+     "title": "법무부, 촉법소년 만13세로 하향 추진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T01:35:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000443"
+    },
+    {
+     "title": "촉법소년 연령 하향·가석방 없는 무기형 도입 추진 브리핑하는 이용철...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014371922?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "조희대 대법원장 출근",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 63,
-   "recent20": 6,
-   "press": 26,
+   "articles90": 64,
+   "recent20": 2,
+   "press": 27,
    "firstArticleAt": "2026-12-09T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵소추안 발의 앞둔 조희대 대법원장 \"묵묵부답\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-09T01:30:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546485"
+    },
     {
      "title": "국힘, 與 '조희대 탄핵' 추진에 \"명백한 사법 파괴\"",
      "press": "news.cpbc.co.kr",
@@ -33,44 +138,6 @@
      "press": "m-i.kr",
      "publishedAt": "2026-12-09T01:14:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2028826"
-    },
-    {
-     "title": "민주당 탄핵안 발의 당일까지 침묵 지킨 조희대 대법원장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-09T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164242?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "3분기 명목 GDP 29.7%↑ 최고 기록",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-08T23:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체 호황에 명목 GDP 29.7% 증가…민간소비는 뒷걸음",
-     "press": "mediaus.co.kr",
-     "publishedAt": "2026-12-09T01:16:00.000Z",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319468"
-    },
-    {
-     "title": "한은 \"3분기 실질 GDP 성장률 1.1%\" 올해 1인당 국민소득 4만5000弗 전망",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-09T01:14:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367258"
-    },
-    {
-     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑…47년 만 '최고'",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-09T01:14:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758370"
     }
    ]
   },
@@ -80,13 +147,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-09T00:00:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이형일 \"유가연동보조금 내년 3월 말까지 연장‥민생 안정·양극화 대응...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-09T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540954?sid=101"
+    },
     {
      "title": "이형일 “유가연동보조금 3달 연장…일자리·서민금융·주거 안정 방점...",
      "press": "viva100.com",
@@ -98,27 +171,28 @@
      "press": "seoulfn.com",
      "publishedAt": "2026-12-09T00:51:00.000Z",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645323"
-    },
-    {
-     "title": "이형일 \"통상 불확실성 대응 총력…모두의 성장 구현하겠다\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218332?sid=101"
     }
    ]
   },
   {
    "keyword": "김민재 뮌헨, 프라하에 충격패",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-08T23:58:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민재 풀타임에도 뮌헨 3-5 충격패…챔피언스리그 2연패",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-09T01:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96606"
+    },
     {
      "title": "\"정말 창피한 경기력이었다\" 김민재 풀타임에도 안방서 5실점… 바이에...",
      "press": "besteleven.com",
@@ -130,54 +204,54 @@
      "press": "spochoo.com",
      "publishedAt": "2026-12-09T01:00:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/529/0000079501"
-    },
-    {
-     "title": "김민재 대굴욕! '풀타임'에도 프라하에 3-5 충격패…뮌헨 13년 만의 불명...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-09T00:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/139/0002257198"
     }
    ]
   },
   {
-   "keyword": "한준호 고액후원자 논란",
+   "keyword": "이민호, 허깨비 출연 확정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-09T00:00:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-09T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주진우 \"한준호, 보좌진 부자에게 990만원 후원받고 채용\"…매관매직 의...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-09T01:20:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330608"
+     "title": "송강호·이민호, 사극 영화 ‘허깨비’ 주연 확정…산골 형제로 첫 호흡",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-09T01:28:00.000Z",
+     "link": "https://www.viva100.com/article/20261209500415"
     },
     {
-     "title": "한준호에 등 돌린 민심…임명 반대 53.9%·찬성 24.5%",
+     "title": "이민호, 송강호와 형제 호흡…'허깨비' 출연 확정",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-09T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000559784?sid=100"
+     "publishedAt": "2026-12-09T01:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000559796"
     },
     {
-     "title": "학력은 고쳤지만 의혹은 더 늘었다…한준호, '청문회 리스크' 눈덩이",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009334563?sid=102"
+     "title": "이민호, 송강호와 첫 연기 합 맞춘다…'허깨비' 합류 확정",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-09T01:12:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110286884255"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1597,
-  "matched": 832,
-  "avgLeadMin": 582,
+  "flagged": 1596,
+  "matched": 828,
+  "avgLeadMin": 583,
   "recent": [
+   {
+    "keyword": "핸드볼 H리그 개막",
+    "hitKeyword": "이한범 핸드볼 반칙",
+    "hitAt": "2026-12-09T10:30:00+09:00",
+    "leadMin": 3950
+   },
    {
     "keyword": "강원 산간 폭설",
     "hitKeyword": "강원 산간 대설경보",
@@ -231,12 +305,6 @@
     "hitKeyword": "이혜숙 중학생 구출",
     "hitAt": "2026-12-09T09:00:00+09:00",
     "leadMin": 13
-   },
-   {
-    "keyword": "김민재 뮌헨 풀타임 승리",
-    "hitKeyword": "김민재 실점 빌미",
-    "hitAt": "2026-12-09T08:30:00+09:00",
-    "leadMin": 5570
    }
   ]
  }
