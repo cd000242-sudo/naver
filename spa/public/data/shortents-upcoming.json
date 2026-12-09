@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T15:40:52.440Z",
+ "builtAt": "2026-12-09T15:50:56.144Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 11,
-   "press": 36,
-   "firstArticleAt": "2026-12-09T14:15:00.000Z",
+   "articles90": 46,
+   "recent20": 14,
+   "press": 40,
+   "firstArticleAt": "2026-12-09T14:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "철도노사, 총파업 피하고 막판 합의… 열차 정상 운행",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453222?sid=101"
+     "title": "철도 노사 막판 잠정합의…10일 예정 총파업 철회",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-09T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364004?sid=102"
     },
     {
-     "title": "[속보]철도노조·코레일 협상 타결…총파업 철회·열차 정상 운행",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-09T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123282?sid=102"
+     "title": "[속보]철도 노사교섭 극적 타결로 10일 총파업 유보···오늘 열차 정상...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-09T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053940?sid=102"
     },
     {
-     "title": "9시간 마라톤 교섭 끝 철도 총파업 '유보'…인력·승진·노동환경 접점...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-09T15:36:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305973"
+     "title": "철도 노사, 인력 충원 등 ‘합의’…철도노조 10일 총파업 ‘유보’",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-09T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707538?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-09T14:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "네타냐후 15년 철옹성 붕괴 초읽기…핵심 우군까지 야권연정 합류",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453223?sid=104"
+    },
     {
      "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
      "press": "ytn.co.kr",
@@ -65,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-09T14:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000934729?sid=104"
-    },
-    {
-     "title": "네타냐후 축출 ‘청신호’…이스라엘 차기 총리 후보, 연정 합의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-09T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310310?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T14:15:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-09T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T14:12:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,10 +145,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T14:16:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,9 +175,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1386,
-  "matched": 720,
-  "avgLeadMin": 575,
+  "flagged": 1385,
+  "matched": 719,
+  "avgLeadMin": 576,
   "recent": [
    {
     "keyword": "NHN 페이코 해킹 주가 급락",
