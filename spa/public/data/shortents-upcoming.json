@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T15:20:44.017Z",
+ "builtAt": "2026-12-09T15:30:47.766Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
   {
    "keyword": "조희대 탄핵안 표결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 9,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
    "firstArticleAt": "2026-12-09T14:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 대법원장 탄핵안 발의, 사법 독립 흔드는 폭거다",
+     "press": "segye.com",
+     "publishedAt": "2026-12-09T15:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004181939?sid=110"
+    },
     {
      "title": "[사설] 민주당 대법원장 탄핵안 발의…'아니면 말고'식 정치는 곤란",
      "press": "hankyung.com",
@@ -33,12 +39,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-09T15:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005453221?sid=100"
-    },
-    {
-     "title": "조희대 대법원장 탄핵안, 9일 국회 본회의 보고…이르면 10일 표결",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-09T15:10:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612092359535561"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T13:54:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-09T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444640?sid=104"
+    },
     {
      "title": "'네타냐후 축출' 가시화…아이젠코트, 초정통파 유대 정당과 연정 합의",
      "press": "yonhapnewstv.co.kr",
@@ -65,12 +71,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-09T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012310310?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트, 초정통파와 막판 연정 합의…10일 새 정부 출범·...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-09T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005616937?sid=104"
     }
    ]
   },
@@ -80,30 +80,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 4,
    "press": 5,
-   "firstArticleAt": "2026-12-09T13:52:00.000Z",
+   "firstArticleAt": "2026-12-09T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[ET포토] 전도연, '올해의영화인상 수상'",
+     "title": "[ET포토] 전도연, '여전한 연기 전성기'",
      "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495229"
+     "publishedAt": "2026-12-09T15:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495231"
     },
     {
-     "title": "전도연, 19년 만에 다시 여성영화인상 수상…\"더 정진하겠다\" 눈물[종합...",
-     "press": "celuvmedia.com",
+     "title": "[ET포토] 장항중, '전도연에게 즉석에서 러브콜'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T15:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495230"
+    },
+    {
+     "title": "'여성영화인상' 전도연 \"아직 정점 아냐...새로운 도전 이어가겠다\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-09T15:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788549"
+    }
+   ]
+  },
+  {
+   "keyword": "넥슨 강대현 내정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T14:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넥슨, 신임 대표에 강대현 내정… 핵심 IP 성장·AI 기술 혁신 이끈다",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-09T15:04:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364080"
+    },
+    {
+     "title": "넥슨 일본법인 대표이사에 강대현",
+     "press": "joongang.co.kr",
      "publishedAt": "2026-12-09T15:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796828456532351011"
+     "link": "https://n.news.naver.com/mnews/article/025/0003571412?sid=105"
     },
     {
-     "title": "\"칸의 여왕 무게 버거웠다\" 전도연, 여성영화인상 수상에 '눈물'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T14:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005453218"
+     "title": "넥슨 새 대표에 강대현… 이정헌 대표, 내년 3월 퇴진",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-09T14:46:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46160"
     }
    ]
   },
@@ -144,7 +176,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1387,
-  "matched": 723,
+  "matched": 722,
   "avgLeadMin": 579,
   "recent": [
    {
