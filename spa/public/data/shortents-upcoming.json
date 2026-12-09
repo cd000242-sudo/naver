@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-08T23:57:21.392Z",
+ "builtAt": "2026-12-09T00:07:24.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,196 +11,194 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "삼성전자 모덱서스 인수",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 98,
-   "recent20": 34,
-   "press": 87,
-   "firstArticleAt": "2026-12-08T23:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성, 美 데이터센터 냉각업체 19조에 인수…인수설 전 주가의 2.5배",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-08T23:56:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230975"
-    },
-    {
-     "title": "삼성전자, 美 모덱서스 19조에 인수…AI 냉각시장서 '북미·유럽' 양 날...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-08T23:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906013"
-    },
-    {
-     "title": "삼성전자, 美 AI데이터센터 냉각사업 선두주자 '모덱서스' 19조원에 품는...",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-08T23:56:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91097"
-    }
-   ]
-  },
-  {
    "keyword": "3분기 GDP 성장률 상향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 5,
-   "press": 35,
+   "articles90": 48,
+   "recent20": 14,
+   "press": 41,
    "firstArticleAt": "2026-12-08T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "3분기 GDP 성장률 상향…가계는 뒷걸음",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-08T23:54:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297016"
+     "title": "ADB, 내년 韓 경제 성장률 전망 2.3%→3.2%로 상향",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-09T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210341?sid=101"
     },
     {
-     "title": "3분기 명목GDP 29.7% 껑충…47년만 최고",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-08T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063534?sid=101"
+     "title": "\"반도체가 끌었다\"…3분기 성장률 1.1%로 속보치 상회",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-09T00:02:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569820"
     },
     {
-     "title": "3분기 명목 GDP 29.7%↑…‘반도체 호황’ 47년 만에 최대",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-08T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251403?sid=101"
+     "title": "ADB, 韓성장률 올해 3.8%·내년 3.2%로 상향…AI 반도체 호황",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-09T00:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448675"
     }
    ]
   },
   {
-   "keyword": "기술주 반등 나스닥 상승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 37,
-   "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-08T22:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[마켓무버]뉴욕증시, FOMC 앞두고 일제히 상승…사이버보안·소프트웨어...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-08T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006422495?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 3거래일 만에 반등…보안·기술주 강세에 나스닥 0.84%↑",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-08T23:54:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612090016"
-    },
-    {
-     "title": "소프트웨어 강세에 사흘 만에 반등한 뉴욕증시…나스닥 0.84% 상승 마감",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-08T23:52:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776470"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 셧다운 임시예산안",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-08T22:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 셧다운 임시예산안…민주당도 지지, 상원 변수는?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-08T23:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297009"
-    },
-    {
-     "title": "美하원, 셧다운 방지용 임시예산안 마련…“내년 3월까지 연장”",
-     "press": "koreatimes.com",
-     "publishedAt": "2026-12-08T23:24:00.000Z",
-     "link": "https://www.koreatimes.com/article/11634513?utm_source=naver"
-    },
-    {
-     "title": "미 국방부, 셧다운 대비 우크라이나 지원 중단·유럽 주둔 미군 감축 검...",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-08T23:12:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404887"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 유학 인정 사과 조치",
+   "keyword": "이민호, 송강호 형제로 허깨비 출연",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 19,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-08T23:08:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'허깨비' 이민호 캐스팅…송강호와 형제 호흡",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-08T23:58:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503366"
+    },
+    {
+     "title": "송강호·이민호, 형제로 만난다…코미디 사극 ‘허깨비’ 첫 호흡 [공식...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-08T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005775237"
+    },
+    {
+     "title": "이민호, 송강호 동생 된다…영화 ‘허깨비’ 출연 확정",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-08T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309235"
+    }
+   ]
+  },
+  {
+   "keyword": "김민재, 뮌헨 3-5 충격패",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-08T22:29:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-08T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'김민재 풀타임' 뮌헨, UCL 홈 경기서 프라하에 3-5 충격패",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-08T23:58:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014371581"
+    },
+    {
+     "title": "\"경악\" 韓 수비 리더 김민재 '평점 테러' 충격…'치명적인 패스→실점 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-08T23:47:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004473678"
+    },
+    {
+     "title": "'김민재 풀타임' 뮌헨, 아쉬운 수비…프라하에 3-5 충격패",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-08T23:45:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/448/0000656205"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 기업투자 16.4조",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-08T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 16.4조 기업투자 '속도전'…AI·반도체·배터리 규제 풀어 길 터준...",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-09T00:06:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69164"
+    },
+    {
+     "title": "AI·반도체·배터리에 '16.4조 원' 투자 물꼬…규제 빗장 푼다",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-08T23:38:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123577"
+    },
+    {
+     "title": "AI센터 입주규제 풀고 반도체에 용수···정부, 16.4조 투자 지원",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-08T23:38:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645303"
+    }
+   ]
+  },
+  {
+   "keyword": "강원 산간 폭설",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-08T22:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강원 산지 대설경보…향로봉 47㎝, 모레까지 70㎝ 더",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-09T00:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297025"
+    },
+    {
+     "title": "향로봉 43㎝·설악산 31.4㎝ 폭설…강원 북부산지 모레까지 더 온다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-08T23:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216012?sid=103"
+    },
+    {
+     "title": "[뉴스초점] 최장 겨울비에 폭설까지…12월 덮친 이상기후",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-08T23:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934416?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 유학 휴직 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-08T22:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박지원 \"한준호, 자아도취로 말 꼬여 거짓말…결정적 한 방은 없어\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-09T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006422506?sid=100"
+    },
+    {
+     "title": "'한준호' 현재까지 나온 의혹들 살짝 모아보니...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327776/?sc=Naver"
+    },
     {
      "title": "한준호, 학력부터 육아휴직까지…검증할수록 늘어나는 의혹",
      "press": "newsian.co.kr",
      "publishedAt": "2026-12-08T23:54:00.000Z",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102870"
-    },
-    {
-     "title": "한준호, 행안부 장관 청문회 D-1...의혹과 해명은? [뉴스UP]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-08T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444111?sid=100"
-    },
-    {
-     "title": "육아휴직 중 유학 인정…한준호 \"취지와 다르게 사용 사과…반납 조치\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-08T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005452644?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "아줌마가 구한 중학생",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T22:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"아줌마가 막아줄게\"…이혜숙, 성범죄 위기 중학생 구했다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-08T23:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/417/0001167233"
-    },
-    {
-     "title": "\"아줌마가 막아줄 테니 빨리 뛰어가\"...수상한 남성 따라붙은 여중생 구...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-08T23:06:00.000Z",
-     "link": "https://www.insight.co.kr/news/585341"
-    },
-    {
-     "title": "“아줌마가 막아줄게, 빨리 뛰어”…성범죄 위기 중학생 구한 이혜숙, ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-08T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005775207?sid=103"
     }
    ]
   }
@@ -208,9 +206,45 @@
  "hitRate": {
   "days": 7,
   "flagged": 1618,
-  "matched": 846,
-  "avgLeadMin": 583,
+  "matched": 849,
+  "avgLeadMin": 595,
   "recent": [
+   {
+    "keyword": "삼성·넥슨, 플레이커넥트 공개",
+    "hitKeyword": "삼성 AI 안경 공개",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 8433
+   },
+   {
+    "keyword": "삼성 넥슨 플레이커넥트 공개",
+    "hitKeyword": "삼성 AI 안경 공개",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 8392
+   },
+   {
+    "keyword": "뉴욕증시 기술주 강세로 상승",
+    "hitKeyword": "뉴욕증시 기술주 반등",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "삼성전자 모덱서스 인수",
+    "hitKeyword": "삼성전자 모덱서스 인수",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "기술주 반등 나스닥 상승",
+    "hitKeyword": "뉴욕증시 기술주 반등",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "아줌마가 구한 중학생",
+    "hitKeyword": "이혜숙 중학생 구출",
+    "hitAt": "2026-12-09T09:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "김민재 뮌헨 풀타임 승리",
     "hitKeyword": "김민재 실점 빌미",
@@ -234,42 +268,6 @@
     "hitKeyword": "촉법소년 기준 하향",
     "hitAt": "2026-12-09T07:00:00+09:00",
     "leadMin": 134
-   },
-   {
-    "keyword": "메가스피드 중국 정보기관",
-    "hitKeyword": "메가스피드 칩 유출 기소",
-    "hitAt": "2026-12-09T07:00:00+09:00",
-    "leadMin": 84
-   },
-   {
-    "keyword": "트럼프 셧다운 미군 이동",
-    "hitKeyword": "트럼프 셧다운 경고",
-    "hitAt": "2026-12-09T06:30:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "뉴진스 해린 혜인 컴백",
-    "hitKeyword": "뉴진스 2인조 복귀",
-    "hitAt": "2026-12-09T06:30:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "철도노조 총파업 결의대회",
-    "hitKeyword": "철도노조 총파업 예고",
-    "hitAt": "2026-12-09T06:00:00+09:00",
-    "leadMin": 949
-   },
-   {
-    "keyword": "촉법소년 연령 13세 하향",
-    "hitKeyword": "촉법연령 13세 하향",
-    "hitAt": "2026-12-09T06:00:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "이마트 에브리데이 통합 매출 증가",
-    "hitKeyword": "아이스크림 매출 증가",
-    "hitAt": "2026-12-08T23:00:00+09:00",
-    "leadMin": 3833
    }
   ]
  }
