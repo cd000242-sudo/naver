@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T02:58:28.262Z",
+ "builtAt": "2026-12-09T03:08:32.051Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,26 +8,84 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "가석방 없는 무기형 추진",
+   "keyword": "먹는 임신중지약 허가",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 10,
+   "articles90": 57,
+   "recent20": 7,
    "press": 47,
-   "firstArticleAt": "2026-12-09T01:29:00.000Z",
+   "firstArticleAt": "2026-12-09T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "촉법소년 연령 낮추고 가석방 없는 무기형 도입 추진··· 정부, 초안전...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-09T02:52:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563811"
+     "title": "임신중지약 국내 판매 허가…낙태죄 헌법불합치 7년 만에(종합)",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-09T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218466?sid=102"
     },
+    {
+     "title": "식약처, 먹는 임신중지약 ‘미프지미소정’ 허가",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-09T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838810?sid=102"
+    },
+    {
+     "title": "[특징주] 현대약품, 국내 첫 먹는 임신중지약 허가에 20% 급등",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-09T03:00:00.000Z",
+     "link": "https://www.viva100.com/article/20261209500371"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵소추안 발의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 68,
+   "recent20": 28,
+   "press": 43,
+   "firstArticleAt": "2026-12-09T02:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "범여권, 조희대 탄핵안 발의…오후 본회의 보고 뒤 이르면 내일 표결",
+     "press": "busan.com",
+     "publishedAt": "2026-12-09T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411032?sid=100"
+    },
+    {
+     "title": "범여권 5당, 조희대 탄핵안 발의…본회의 보고 예정",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-09T03:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612090083?mtm_campaign=naver"
+    },
+    {
+     "title": "국힘 “대법원장 탄핵은 의회 쿠데타…국회 일정 전면 보이콧 검토”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-09T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768468?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "가석방 없는 무기형 도입 추진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 42,
+   "recent20": 3,
+   "press": 40,
+   "firstArticleAt": "2026-12-09T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "정부, 만 13세부터 형사처벌 추진…가석방 없는 무기형 도입",
      "press": "wolyo.co.kr",
@@ -39,70 +97,140 @@
      "press": "00news.co.kr",
      "publishedAt": "2026-12-09T02:52:00.000Z",
      "link": "http://www.00news.co.kr/news/articleView.html?idxno=108728"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 피지컬 AI 실증",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 8,
-   "press": 39,
-   "firstArticleAt": "2026-12-09T01:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
+    },
     {
-     "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…산업용 로봇부터 6G까지 기술...",
-     "press": "jemin.com",
+     "title": "촉법소년 연령 낮추고 가석방 없는 무기형 도입 추진··· 정부, 초안전...",
+     "press": "dkilbo.com",
      "publishedAt": "2026-12-09T02:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850914"
-    },
-    {
-     "title": "LG유플러스, 차세대 통신·AI 기반 미래 생활상 소개…'6G 비전 페스트'...",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-09T02:46:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731250"
-    },
-    {
-     "title": "이통3사 '6G 비전 페스트 2026' 총출동… '피지컬 AI 두뇌' 6G 패권 경쟁",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-09T02:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455937"
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563811"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 출근중",
+   "keyword": "한준호 임명 반대 여론",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-09T01:52:00.000Z",
+   "articles90": 31,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-09T01:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여권 5당, 조희대 탄핵안 발의…본회의 의결 거쳐 헌재로",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-09T02:50:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317285"
+     "title": "한준호 임명 '반대 53.9% vs 찬성 24.5%'...李지지율도 2.6%p 하락[KSOI]",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-09T03:02:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330651"
     },
     {
-     "title": "與, 조희대 탄핵소추안 발의…헌정사 두 번째 대법원장 탄핵안",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-09T02:48:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658763"
+     "title": "‘상습 거짓말’ 한준호, 채용비리 의혹까지… 국힘 “전형적 매관매직...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-09T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838785?sid=100"
     },
     {
-     "title": "헌정사 첫 '대법원장 탄핵 심판' 초읽기…향후 절차는?",
+     "title": "[KSOI] 한준호 임명 반대 54%, 찬성 25%",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-09T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469624?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 저지 공동성명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-09T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "범여권 조희대 탄핵소추안 공동발의…이번주 처리 전망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-09T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934493?sid=100"
+    },
+    {
+     "title": "與, 조희대 탄핵 발의… ‘사법독립’ 흔들다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-09T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838794?sid=100"
+    },
+    {
+     "title": "국힘·개혁신당 “부당 탄핵… 즉각 철회를” 공동성명",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-09T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002838791?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 청년기구 발언",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-09T01:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"'청년 일자리 특위' 구성…당 젊게 만들 것\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-09T03:04:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323543&inflow=N"
+    },
+    {
+     "title": "정청래, 조희대 탄핵·김민석 공개 사과·조국혁신당 합당 촉구",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-09T03:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297202"
+    },
+    {
+     "title": "'정청래 겨냥 아냐' 김민석 해명에, 정청래 \"소도 웃을 일\"",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-09T02:54:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750323"
+    }
+   ]
+  },
+  {
+   "keyword": "가족계획 시즌2 주역들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-09T02:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] '가족계획' 시즌2, 화려한 주역들",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-09T02:38:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788401"
+    },
+    {
+     "title": "포즈 취하는 가족계획 시즌2 주역들",
      "press": "newsis.com",
-     "publishedAt": "2026-12-09T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372220?sid=102"
+     "publishedAt": "2026-12-09T02:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014372172"
+    },
+    {
+     "title": "[TD포토] 배두나-박병은-로몬-이수현 '가족계획2' 주역들",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-09T02:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055698"
     }
    ]
   },
@@ -112,24 +240,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 13,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T01:31:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-09T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "모두발언하는 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T01:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000499"
-    },
     {
      "title": "국가기후위기대응위원회 전체회의 주재하는 한성숙 국무총리",
      "press": "newspim.com",
      "publishedAt": "2026-12-09T01:45:00.000Z",
      "link": "https://www.newspim.com/news/view/20261209000501"
+    },
+    {
+     "title": "모두발언하는 한성숙 국무총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T01:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000499"
     },
     {
      "title": "국가기후위기대응위원회 전체회의, 발언하는 한성숙 총리",
@@ -138,111 +266,32 @@
      "link": "https://www.newspim.com/news/view/20261209000502"
     }
    ]
-  },
-  {
-   "keyword": "젤렌스키 북한군 5만명 파병",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T01:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젤렌스키 “러시아, 북한군 5만명 더 받으려 해”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-09T02:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658756"
-    },
-    {
-     "title": "젤렌스키 “러, 북한군 5만명 추가 투입 계획”…북·러 군사밀착 경고",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-09T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164296?sid=104"
-    },
-    {
-     "title": "젤렌스키 \"러, 북한군 5만명 추가 파병 계획\"…\"우크라이나 겨냥 아냐\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-09T01:30:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888675"
-    }
-   ]
-  },
-  {
-   "keyword": "황정민 스토킹 40대 여 구속",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T01:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'잠정조치 기간 중 황정민 스토킹' 40대 女, 결국 구속",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-09T02:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330654"
-    },
-    {
-     "title": "SNS로 가족 신상 유포→추가 고소…황정민 스토킹 女, 결국 구속 [이슈&...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-09T02:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055680"
-    },
-    {
-     "title": "황정민 스토킹 혐의 女, 가족 개인정보까지 폭로 계속…결국 구속 [ST이...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-09T01:36:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110287094523"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표의 청년 관련 활동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-09T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'정청래 겨냥 아냐' 김민석 해명에, 정청래 \"소도 웃을 일\"",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-09T02:54:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750323"
-    },
-    {
-     "title": "‘정년연장’ 청년층 달래기 나선 與",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-09T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734600?sid=100"
-    },
-    {
-     "title": "與 정년연장 ‘복병’ 된 청년민심…상설기구·의무고용 확대 검토",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-09T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002734544?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1589,
-  "matched": 826,
+  "flagged": 1586,
+  "matched": 825,
   "avgLeadMin": 588,
   "recent": [
+   {
+    "keyword": "장현성",
+    "hitKeyword": "장현성 부부 동상이몽 출연",
+    "hitAt": "2026-12-09T12:00:00+09:00",
+    "leadMin": 685
+   },
+   {
+    "keyword": "장현성 연애 의부증 고백",
+    "hitKeyword": "장현성 부부 동상이몽 출연",
+    "hitAt": "2026-12-09T12:00:00+09:00",
+    "leadMin": 655
+   },
+   {
+    "keyword": "한화오션 LNG선 10척 수주",
+    "hitKeyword": "한화오션 LNG선 수주",
+    "hitAt": "2026-12-09T12:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "현대 싼타페",
     "hitKeyword": "싼타페 디자인 공개",
@@ -284,24 +333,6 @@
     "hitKeyword": "강원 폭설 추가 예보",
     "hitAt": "2026-12-09T11:00:00+09:00",
     "leadMin": 233
-   },
-   {
-    "keyword": "강원 70㎝ 폭설 예상",
-    "hitKeyword": "강원 폭설 추가 예보",
-    "hitAt": "2026-12-09T11:00:00+09:00",
-    "leadMin": 173
-   },
-   {
-    "keyword": "김민재, 뮌헨 3-5 충격패",
-    "hitKeyword": "김민재 패스 미스 혹평",
-    "hitAt": "2026-12-09T11:00:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "김민재, 프라하에 3-5 패배",
-    "hitKeyword": "김민재 패스 미스 혹평",
-    "hitAt": "2026-12-09T11:00:00+09:00",
-    "leadMin": 82
    }
   ]
  }
