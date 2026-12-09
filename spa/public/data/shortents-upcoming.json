@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T02:48:19.720Z",
+ "builtAt": "2026-12-09T02:58:28.262Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "가석방 없는 무기형 추진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 66,
-   "recent20": 8,
-   "press": 51,
-   "firstArticleAt": "2026-12-09T01:20:00.000Z",
+   "articles90": 59,
+   "recent20": 10,
+   "press": 47,
+   "firstArticleAt": "2026-12-09T01:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, 촉법연령 하향·가석방 없는 무기형 도입…이용철 \"초안전사회 실...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-09T02:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261209105756237"
+     "title": "촉법소년 연령 낮추고 가석방 없는 무기형 도입 추진··· 정부, 초안전...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-09T02:52:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=563811"
     },
     {
-     "title": "중1도 형사처벌 받는다…기준 연령 '만13세' 하향 추진(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372204?sid=102"
+     "title": "정부, 만 13세부터 형사처벌 추진…가석방 없는 무기형 도입",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-09T02:52:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321832"
     },
     {
-     "title": "\"때 무르익었다\"…촉법소년 13세로 하향·가석방 없는 무기형 도입(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009334962?sid=102"
+     "title": "3년 만에 다시 꺼낸 '가석방 없는 무기형'",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-09T02:52:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108728"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 45,
-   "firstArticleAt": "2026-12-09T01:20:00.000Z",
+   "articles90": 42,
+   "recent20": 8,
+   "press": 39,
+   "firstArticleAt": "2026-12-09T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…산업용 로봇부터 6G까지 기술...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T02:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850914"
+    },
     {
      "title": "LG유플러스, 차세대 통신·AI 기반 미래 생활상 소개…'6G 비전 페스트'...",
      "press": "cstimes.com",
@@ -65,12 +71,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-09T02:44:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3455937"
-    },
-    {
-     "title": "삼성전자, SKT·KT와 AI 네트워크 기반 피지컬 AI 서비스 실증",
-     "press": "koit.co.kr",
-     "publishedAt": "2026-12-09T02:42:00.000Z",
-     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210348"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-09T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "범여권 5당, 조희대 탄핵안 발의…본회의 의결 거쳐 헌재로",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-09T02:50:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317285"
+    },
+    {
+     "title": "與, 조희대 탄핵소추안 발의…헌정사 두 번째 대법원장 탄핵안",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-09T02:48:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658763"
+    },
+    {
      "title": "헌정사 첫 '대법원장 탄핵 심판' 초읽기…향후 절차는?",
      "press": "newsis.com",
      "publishedAt": "2026-12-09T02:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014372220?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵' 초읽기…野 '보이콧'·유엔 '경고' 속 與 강행 수순",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-09T02:32:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=590948"
-    },
-    {
-     "title": "[뉴스분석] 조희대 탄핵안 269쪽 들여다보니…계엄부터 재판 절차·격려...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T02:09:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000542"
     }
    ]
   },
@@ -112,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
+   "articles90": 22,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-09T01:19:00.000Z",
+   "firstArticleAt": "2026-12-09T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -136,39 +136,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-09T01:45:00.000Z",
      "link": "https://www.newspim.com/news/view/20261209000502"
-    }
-   ]
-  },
-  {
-   "keyword": "황정민 스토킹 40대 여 구속",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T01:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'잠정조치 기간 중 황정민 스토킹' 40대 女, 결국 구속",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-09T02:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330654"
-    },
-    {
-     "title": "SNS로 가족 신상 유포→추가 고소…황정민 스토킹 女, 결국 구속 [이슈&...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-09T02:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055680"
-    },
-    {
-     "title": "황정민 스토킹 혐의 女, 가족 개인정보까지 폭로 계속…결국 구속 [ST이...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-09T01:36:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110287094523"
     }
    ]
   },
@@ -201,6 +168,71 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-09T01:30:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888675"
+    }
+   ]
+  },
+  {
+   "keyword": "황정민 스토킹 40대 여 구속",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T01:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'잠정조치 기간 중 황정민 스토킹' 40대 女, 결국 구속",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-09T02:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330654"
+    },
+    {
+     "title": "SNS로 가족 신상 유포→추가 고소…황정민 스토킹 女, 결국 구속 [이슈&...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-09T02:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055680"
+    },
+    {
+     "title": "황정민 스토킹 혐의 女, 가족 개인정보까지 폭로 계속…결국 구속 [ST이...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-09T01:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110287094523"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표의 청년 관련 활동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-09T02:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'정청래 겨냥 아냐' 김민석 해명에, 정청래 \"소도 웃을 일\"",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-09T02:54:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750323"
+    },
+    {
+     "title": "‘정년연장’ 청년층 달래기 나선 與",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-09T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734600?sid=100"
+    },
+    {
+     "title": "與 정년연장 ‘복병’ 된 청년민심…상설기구·의무고용 확대 검토",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-09T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002734544?sid=100"
     }
    ]
   }
