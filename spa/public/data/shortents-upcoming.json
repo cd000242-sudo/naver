@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T16:00:59.798Z",
+ "builtAt": "2026-12-09T16:11:04.455Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "철도노조 총파업 예고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 11,
-   "press": 42,
+   "articles90": 52,
+   "recent20": 5,
+   "press": 43,
    "firstArticleAt": "2026-12-09T14:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코레일 노사 잠정 합의안 극적 타결…총파업 철회",
-     "press": "shinailbo.co.kr",
+     "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-09T15:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093368"
+     "link": "https://n.news.naver.com/mnews/article/001/0016490125?sid=102"
+    },
+    {
+     "title": "철도 노사, 막판 극적 합의…10일 총파업 유보·열차 정상 운행",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-09T15:54:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906165"
     },
     {
      "title": "철도노조·코레일 협상 타결…10일 총파업 철회·열차 정상 운행(종합)",
      "press": "news1.kr",
      "publishedAt": "2026-12-09T15:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009336404?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "철도 본교섭 재개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 36,
+   "recent20": 3,
+   "press": 29,
+   "firstArticleAt": "2026-12-09T14:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T15:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014373967?sid=101"
     },
     {
      "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-09T15:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016490125?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 UTJ 연정 합류",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-09T14:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘 15년 권력 붕괴 초읽기…핵심 우군까지 야권연정 합류",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453223?sid=104"
     },
     {
-     "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444640?sid=104"
-    },
-    {
-     "title": "'네타냐후 축출' 가시화…아이젠코트, 초정통파 유대 정당과 연정 합의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T14:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934729?sid=104"
+     "title": "철도 노사, 막판 극적 합의…10일 총파업 유보·열차 정상 운행",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-09T15:54:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906165"
     }
    ]
   },
@@ -103,6 +103,70 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-09T14:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000934728?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘 UTJ 연정 합류",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T14:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘 15년 권력 붕괴 초읽기…핵심 우군까지 야권연정 합류",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453223?sid=104"
+    },
+    {
+     "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444640?sid=104"
+    },
+    {
+     "title": "'네타냐후 축출' 가시화…아이젠코트, 초정통파 유대 정당과 연정 합의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-09T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934729?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "넥슨 강대현 대표 내정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T14:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[경제계 인사]오픈AI 한국대표에 정기현씨 外",
+     "press": "donga.com",
+     "publishedAt": "2026-12-09T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768616?sid=101"
+    },
+    {
+     "title": "넥슨, 신임 대표에 강대현 내정… 핵심 IP 성장·AI 기술 혁신 이끈다",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-09T15:04:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364080"
+    },
+    {
+     "title": "넥슨 일본법인 대표이사에 강대현",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-09T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571412?sid=105"
     }
    ]
   },
@@ -141,7 +205,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1384,
+  "flagged": 1386,
   "matched": 718,
   "avgLeadMin": 576,
   "recent": [
