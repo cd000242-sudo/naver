@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T15:30:47.766Z",
+ "builtAt": "2026-12-09T15:40:52.440Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵안 표결",
+   "keyword": "철도노조 총파업 예고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-09T14:11:00.000Z",
+   "articles90": 41,
+   "recent20": 11,
+   "press": 36,
+   "firstArticleAt": "2026-12-09T14:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 대법원장 탄핵안 발의, 사법 독립 흔드는 폭거다",
-     "press": "segye.com",
-     "publishedAt": "2026-12-09T15:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004181939?sid=110"
-    },
-    {
-     "title": "[사설] 민주당 대법원장 탄핵안 발의…'아니면 말고'식 정치는 곤란",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-09T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363997?sid=110"
-    },
-    {
-     "title": "국회 정기회 종료…국힘 필리버스터 중단, 조희대 탄핵안 처리 수순",
+     "title": "철도노사, 총파업 피하고 막판 합의… 열차 정상 운행",
      "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T15:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453221?sid=100"
+     "publishedAt": "2026-12-09T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453222?sid=101"
+    },
+    {
+     "title": "[속보]철도노조·코레일 협상 타결…총파업 철회·열차 정상 운행",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-09T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123282?sid=102"
+    },
+    {
+     "title": "9시간 마라톤 교섭 끝 철도 총파업 '유보'…인력·승진·노동환경 접점...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-09T15:36:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305973"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-09T14:07:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-09T14:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,67 +75,67 @@
    ]
   },
   {
+   "keyword": "후티 사우디 킹덤타워 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-09T14:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "예멘 후티, 사우디 랜드마크 '킹덤타워' 등 5곳 보복 타격…13명 부상",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-09T15:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005616945?sid=104"
+    },
+    {
+     "title": "후티 반군 “사우디 리야드 킹덤타워 등 5곳 보복 타격”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-09T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310313?sid=104"
+    },
+    {
+     "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-09T14:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934728?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "전도연, 여성영화인상 수상",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 4,
+   "articles90": 10,
+   "recent20": 5,
    "press": 5,
    "firstArticleAt": "2026-12-09T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[ET포토] 전도연, '여전한 연기 전성기'",
+     "title": "[ET포토] 염혜란, '올해의 연기상 수상'",
      "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495231"
+     "publishedAt": "2026-12-09T15:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495234"
     },
     {
-     "title": "[ET포토] 장항중, '전도연에게 즉석에서 러브콜'",
+     "title": "[ET포토] 전도연, '분위기를 즐기며'",
      "press": "etnews.com",
-     "publishedAt": "2026-12-09T15:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003495230"
+     "publishedAt": "2026-12-09T15:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495233"
     },
     {
-     "title": "'여성영화인상' 전도연 \"아직 정점 아냐...새로운 도전 이어가겠다\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-09T15:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788549"
-    }
-   ]
-  },
-  {
-   "keyword": "넥슨 강대현 내정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T14:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥슨, 신임 대표에 강대현 내정… 핵심 IP 성장·AI 기술 혁신 이끈다",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-09T15:04:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364080"
-    },
-    {
-     "title": "넥슨 일본법인 대표이사에 강대현",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-09T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571412?sid=105"
-    },
-    {
-     "title": "넥슨 새 대표에 강대현… 이정헌 대표, 내년 3월 퇴진",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-09T14:46:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46160"
+     "title": "[ET포토] 전도연, '붉어지는 눈시울'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T15:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003495232"
     }
    ]
   },
@@ -146,12 +146,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-09T14:01:00.000Z",
+   "firstArticleAt": "2026-12-09T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국전자인증 회전율 138%…정보보안주 손바뀜 활발",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-09T15:30:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1796830049695041276"
+    },
     {
      "title": "[2026 정보보호산업인의 밤] 배경훈 부총리 \"정부가 보안기업 VVIP 고객 ...",
      "press": "dailysecu.com",
@@ -163,21 +169,15 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-09T14:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006423049?sid=101"
-    },
-    {
-     "title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-09T14:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448950?sid=105"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1387,
-  "matched": 722,
-  "avgLeadMin": 579,
+  "flagged": 1386,
+  "matched": 720,
+  "avgLeadMin": 575,
   "recent": [
    {
     "keyword": "NHN 페이코 해킹 주가 급락",
