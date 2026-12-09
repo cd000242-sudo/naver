@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T22:26:44.978Z",
+ "builtAt": "2026-12-09T22:36:48.096Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,98 @@
   {
    "keyword": "철도 총파업 유보",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 19,
-   "firstArticleAt": "2026-12-09T21:00:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-09T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[이슈 직썰] \"교통대란 피했다\"…철도 노사 극적 타결, 총파업 유보",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-09T22:34:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156436"
+    },
+    {
+     "title": "철도노조 총파업 유보, 군포 지하철 1·4호선 정상 운행",
+     "press": "mediagunpo.co.kr",
+     "publishedAt": "2026-12-09T22:32:00.000Z",
+     "link": "http://www.mediagunpo.co.kr/22229"
+    },
     {
      "title": "철도노조·코레일, 총파업 9시간 앞두고 극적 타결 … 열차 정상 운행",
      "press": "queen.co.kr",
      "publishedAt": "2026-12-09T22:20:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467709"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 미사일 발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-09T21:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북, 어제 발사한 단거리탄도미사일 관련 보도 안 해",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374102?sid=100"
     },
     {
-     "title": "철도 노사 교섭 타결…오늘 열차 정상 운행",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-09T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981983?sid=102"
+     "title": "[천지일보 이슈종합] 출입국자 첫 1억명·철도노조 총파업 유보·북한 미...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-09T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456193"
     },
     {
-     "title": "철도노사, 총파업 9시간 앞두고 극적 타결…10일 모든 열차 정상 운행",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-09T22:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888759"
+     "title": "北, 단거리 탄도미사일 발사 관련 보도 없어",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016490221?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "나는 솔로",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘나는 솔로’ 34기 최종 두 커플 나왔는데 모두 결별 “현커 없다”",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-09T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195888"
+    },
+    {
+     "title": "\"나 너무 찌질하지\"..34기 눈물바다, 영식♥영숙·영호♥현숙 최커[나는...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-09T22:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494350"
+    },
+    {
+     "title": "나는솔로 34기, 현커無",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-09T22:20:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612100028"
     }
    ]
   },
@@ -47,13 +113,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T21:00:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "희귀질환 76종 의료비 지원 추가…부양의무자 기준 2029년 폐지",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-09T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548566?sid=101"
+    },
     {
      "title": "희귀질환 의료비 지원 문턱 낮춘다…‘부양의무자 기준’ 2029년 완전 폐...",
      "press": "kyeonggi.com",
@@ -65,22 +137,28 @@
      "press": "bosa.co.kr",
      "publishedAt": "2026-12-09T21:18:00.000Z",
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018530"
-    },
-    {
-     "title": "가족과 연락 끊긴 희귀질환자, 의료비 지원받을 길 열린다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-09T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423094?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1369,
-  "matched": 700,
-  "avgLeadMin": 564,
+  "flagged": 1366,
+  "matched": 698,
+  "avgLeadMin": 571,
   "recent": [
+   {
+    "keyword": "가능한 사랑 4개 부문 후보",
+    "hitKeyword": "오바마 가능한 사랑 추천",
+    "hitAt": "2026-12-10T07:30:00+09:00",
+    "leadMin": 2880
+   },
+   {
+    "keyword": "삼성 피지컬 AI 실증",
+    "hitKeyword": "삼성 구글 AI 안경 공개",
+    "hitAt": "2026-12-10T07:30:00+09:00",
+    "leadMin": 1202
+   },
    {
     "keyword": "철도노조 총파업 예고",
     "hitKeyword": "철도노조 파업 유보",
@@ -128,18 +206,6 @@
     "hitKeyword": "철도노조 파업 협상",
     "hitAt": "2026-12-09T17:30:00+09:00",
     "leadMin": 301
-   },
-   {
-    "keyword": "철도노조 10일 파업 예고",
-    "hitKeyword": "철도노조 파업 협상",
-    "hitAt": "2026-12-09T17:30:00+09:00",
-    "leadMin": 281
-   },
-   {
-    "keyword": "철도노조 총파업",
-    "hitKeyword": "철도노조 파업 협상",
-    "hitAt": "2026-12-09T17:30:00+09:00",
-    "leadMin": 221
    }
   ]
  }
