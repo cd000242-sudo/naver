@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T02:38:16.507Z",
+ "builtAt": "2026-12-09T02:48:19.720Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,119 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "가석방 없는 무기형 추진",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 68,
-   "recent20": 6,
-   "press": 54,
-   "firstArticleAt": "2026-12-09T01:11:00.000Z",
+   "articles90": 66,
+   "recent20": 8,
+   "press": 51,
+   "firstArticleAt": "2026-12-09T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, 촉법소년 연령 '14세→13세' 하향...'가석방 없는 무기형' 도입 추...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-09T02:34:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=61980"
+     "title": "정부, 촉법연령 하향·가석방 없는 무기형 도입…이용철 \"초안전사회 실...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-09T02:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261209105756237"
     },
     {
-     "title": "정부, 가석방 없는 무기형·촉법연령 만 13세로 하향 추진",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-09T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001981868?sid=102"
+     "title": "중1도 형사처벌 받는다…기준 연령 '만13세' 하향 추진(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014372204?sid=102"
     },
     {
-     "title": "법무부, '가석방 없는 무기형' 도입 추진…법원이 선고 때 선택",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-09T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005363699?sid=102"
+     "title": "\"때 무르익었다\"…촉법소년 13세로 하향·가석방 없는 무기형 도입(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009334962?sid=102"
     }
    ]
   },
   {
    "keyword": "삼성 피지컬 AI 실증",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 50,
-   "recent20": 5,
-   "press": 47,
-   "firstArticleAt": "2026-12-09T01:10:00.000Z",
+   "recent20": 10,
+   "press": 45,
+   "firstArticleAt": "2026-12-09T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배경훈 부총리 \"6G 기술 투자 늘려야\"…국제표준화·실증 지원 의지 표명",
+     "title": "LG유플러스, 차세대 통신·AI 기반 미래 생활상 소개…'6G 비전 페스트'...",
      "press": "cstimes.com",
-     "publishedAt": "2026-12-09T02:34:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731246"
+     "publishedAt": "2026-12-09T02:46:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731250"
     },
     {
-     "title": "삼성전자, AI 기반 네트워크 활용해 석유화학·조선소 현장서 피지컬 AI...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-09T02:28:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454050"
+     "title": "이통3사 '6G 비전 페스트 2026' 총출동… '피지컬 AI 두뇌' 6G 패권 경쟁",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-09T02:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455937"
     },
     {
-     "title": "LG유플러스, '6G 비전 페스트' 참가... AI가 통신망 관리하는 자율 운영...",
-     "press": "hinews.co.kr",
-     "publishedAt": "2026-12-09T02:28:00.000Z",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026120911245529249284fa285d_48"
-    }
-   ]
-  },
-  {
-   "keyword": "한화오션 LNG선 10척 수주",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-09T01:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한화오션, 3.2조 LNG선 계약 창사 이래 최대..원가 부담 여전",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-09T02:26:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4349948"
-    },
-    {
-     "title": "한화오션, LNG선 10척 '3조2000억' 수주..창사 이래 최대금액",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-09T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005616508?sid=101"
-    },
-    {
-     "title": "한화오션, LNG선 10척 3.2조 '잭팟'…상선 단일 계약 사상 최대",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-09T01:58:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261209500148"
+     "title": "삼성전자, SKT·KT와 AI 네트워크 기반 피지컬 AI 서비스 실증",
+     "press": "koit.co.kr",
+     "publishedAt": "2026-12-09T02:42:00.000Z",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210348"
     }
    ]
   },
   {
    "keyword": "조희대 대법원장 출근중",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T01:11:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌정사 첫 '대법원장 탄핵 심판' 초읽기…향후 절차는?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014372220?sid=102"
+    },
     {
      "title": "'조희대 탄핵' 초읽기…野 '보이콧'·유엔 '경고' 속 與 강행 수순",
      "press": "newsgn.com",
@@ -132,12 +103,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-09T02:09:00.000Z",
      "link": "https://www.newspim.com/news/view/20261209000542"
-    },
-    {
-     "title": "조희대 탄핵·조작기소특검 '쌍끌이 역풍'…'제2의 조국 사태' 이재명 정...",
-     "press": "ilyoseoul.co.kr",
-     "publishedAt": "2026-12-09T02:04:00.000Z",
-     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526014"
     }
    ]
   },
@@ -147,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 30,
+   "articles90": 29,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-09T01:11:00.000Z",
+   "firstArticleAt": "2026-12-09T01:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,38 +136,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-09T01:45:00.000Z",
      "link": "https://www.newspim.com/news/view/20261209000502"
-    }
-   ]
-  },
-  {
-   "keyword": "젤렌스키 북한군 5만명 파병",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T01:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젤렌스키 “러시아, 북한군 5만명 더 받으려 해”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-09T02:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2658756"
-    },
-    {
-     "title": "젤렌스키 “러, 북한군 5만명 추가 투입 계획”…북·러 군사밀착 경고",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-09T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164296?sid=104"
-    },
-    {
-     "title": "젤렌스키 \"러, 북한군 5만명 추가 파병 계획\"…\"우크라이나 겨냥 아냐\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-09T01:30:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888675"
     }
    ]
   },
@@ -238,13 +171,45 @@
      "link": "http://www.stoo.com/article.php?aid=110287094523"
     }
    ]
+  },
+  {
+   "keyword": "젤렌스키 북한군 5만명 파병",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T01:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젤렌스키 “러시아, 북한군 5만명 더 받으려 해”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-09T02:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658756"
+    },
+    {
+     "title": "젤렌스키 “러, 북한군 5만명 추가 투입 계획”…북·러 군사밀착 경고",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-09T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164296?sid=104"
+    },
+    {
+     "title": "젤렌스키 \"러, 북한군 5만명 추가 파병 계획\"…\"우크라이나 겨냥 아냐\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-09T01:30:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888675"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1592,
-  "matched": 828,
-  "avgLeadMin": 596,
+  "flagged": 1589,
+  "matched": 826,
+  "avgLeadMin": 588,
   "recent": [
    {
     "keyword": "현대 싼타페",
