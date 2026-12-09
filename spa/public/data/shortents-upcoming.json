@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T22:16:41.753Z",
+ "builtAt": "2026-12-09T22:26:44.978Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "노사 총파업 유보",
+   "keyword": "철도 총파업 유보",
    "sources": [
     "nate"
    ],
    "articles90": 19,
-   "recent20": 10,
+   "recent20": 7,
    "press": 19,
-   "firstArticleAt": "2026-12-09T20:56:00.000Z",
+   "firstArticleAt": "2026-12-09T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "철도노조·코레일, 총파업 9시간 앞두고 극적 타결 … 열차 정상 운행",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-09T22:20:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467709"
+    },
     {
      "title": "철도 노사 교섭 타결…오늘 열차 정상 운행",
      "press": "mbn.co.kr",
@@ -33,12 +39,6 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-09T22:14:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888759"
-    },
-    {
-     "title": "철도 노사 '극적 타결'…10일 총파업 유보·열차 정상 운행",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-09T22:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892379"
     }
    ]
   },
@@ -78,8 +78,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1369,
-  "matched": 701,
-  "avgLeadMin": 563,
+  "matched": 700,
+  "avgLeadMin": 564,
   "recent": [
    {
     "keyword": "철도노조 총파업 예고",
