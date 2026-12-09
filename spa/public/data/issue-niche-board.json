@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-09T23:28:41.116Z",
+  "publishedAt": "2026-12-09T23:52:44.398Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 240,
+    "candidates": 206,
     "niche": 0,
-    "preemption": 13,
+    "preemption": 12,
     "pending": 0
   },
   "freeSample": {
@@ -15,6 +15,125 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "유하나 성우",
+      "issue": "유하나",
+      "topic": "유하나",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 174,
+      "documentCountMeasured": true,
+      "searchVolume": 10,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 10",
+        "문서수 174",
+        "선점 후보 — 경쟁 문서 174건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "유하나가 남편 이용규 음주운전 구형 당일 맥주잔 영상으로 논란을 샀다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "유하나 성우 이용규 음주운전 구형 당일 맥주 영상 논란",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "유하나 성우가 남편 구형날 올린 맥주 영상 보고 다들 멈칫했더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "유하나 이용규",
+          "searchVolume": 200,
+          "frame": "generic"
+        },
+        {
+          "keyword": "유하나 남편",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "유하나 인스타",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "유하나 이용규",
+          "searchVolume": 200,
+          "documentCount": 2345,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "유하나 남편",
+          "searchVolume": 20,
+          "documentCount": 1674,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 7,
+      "kinTop": [
+        {
+          "title": "클로저스 한판 성우좀",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=2&docId=250175323&answerNo=1",
+          "views": 5987,
+          "answers": 2
+        },
+        {
+          "title": "정혜원 성우님",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=304&docId=363784879&answerNo=1",
+          "views": 2299,
+          "answers": 1
+        },
+        {
+          "title": "클로저스 Npc 우정미 유하나 성우 누구예요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=204&docId=311015851&answerNo=1",
+          "views": 34,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "파수ai 연봉",
       "issue": "파수AI",
@@ -58,7 +177,7 @@
         }
       ],
       "whySearch": {
-        "text": "파수AI가 문서·데이터 보안 솔루션에 양자내성암호 적용을 앞당겨서",
+        "text": "파수AI가 문서 보안 솔루션에 양자내성암호(PQC) 적용을 앞당긴다",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -66,12 +185,12 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "파수ai 연봉 신입 초봉부터 평균연봉 채용조건까지",
+          "text": "파수ai 연봉 신입 초봉과 채용 조건까지 비교",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "파수ai 연봉 보러 왔다가 복지 쪽에서 의외로 멈칫했어요",
+          "text": "파수ai 연봉 신입 초봉 보려다가 채용 공고에서 멈추더라고요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -82,7 +201,69 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셍슈 AI 아바타",
+      "issue": "셍슈 AI",
+      "topic": "셍슈 AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 3,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 3",
+        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셍슈 AI 아바타 비두 S3 실시간 영상 편집 뭐가 다른가",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셍슈 AI 아바타가 숏폼 드라마 만든다는 게 비두 S3 얘기더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -98,7 +279,7 @@
       "verdict": "preemption",
       "preemptionKind": "no-demand",
       "serp": null,
-      "documentCount": 31,
+      "documentCount": 30,
       "documentCountMeasured": true,
       "searchVolume": null,
       "searchVolumeLt10": true,
@@ -110,8 +291,8 @@
       "frontalDocCount": 0,
       "freshFrontalCount": 0,
       "reasons": [
-        "문서수 31",
-        "선점 후보 — 경쟁 문서 31건, 수요 미검출"
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -128,7 +309,7 @@
         }
       ],
       "whySearch": {
-        "text": "파수AI가 문서·데이터 보안 솔루션에 양자내성암호 적용을 앞당겨서",
+        "text": "파수AI가 문서 보안 솔루션에 양자내성암호(PQC) 적용을 앞당긴다",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -136,39 +317,355 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "파수ai 초봉 신입 연봉·복지 채용조건까지 비교",
+          "text": "파수ai 초봉 신입 연봉과 채용 처우까지 정리",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "파수ai 초봉 보고 채용 지원했다가 연봉표에서 멈칫하게 되더라고요",
+          "text": "파수ai 초봉만 보고 지원했다가 처우에서 많이들 갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "비두 S3 기능",
+      "issue": "비두 S3",
+      "topic": "비두 S3",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 6,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 6",
+        "선점 후보 — 경쟁 문서 6건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "비두 S3 기능 실시간 AI 아바타부터 영상 편집까지 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "비두 S3 기능 써보니 비두 AI 아바타가 말을 다르게 받더라고요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
       },
       "subKeywords": [
         {
-          "keyword": "파수ai 채용",
+          "keyword": "비두 AI",
           "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "파수ai 연봉",
-          "searchVolume": 10,
           "frame": "generic"
         }
       ],
       "keywordPool": [
         {
-          "keyword": "파수ai 채용",
+          "keyword": "비두 AI",
           "searchVolume": 40,
-          "documentCount": 801,
+          "documentCount": 688,
           "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": [
+        {
+          "title": "갤럭시 기능",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070402&docId=275714215&answerNo=1",
+          "views": 64,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "파수ai 블라인드",
+      "issue": "파수AI",
+      "topic": "파수AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 57,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 57",
+        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
-          "keyword": "파수ai 연봉",
-          "searchVolume": 10,
-          "documentCount": 229,
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "파수AI가 문서 보안 솔루션에 양자내성암호(PQC) 적용을 앞당긴다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셍슈 AI",
+      "issue": "셍슈 AI",
+      "topic": "셍슈 AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 11,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 11",
+        "선점 후보 — 경쟁 문서 11건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셍슈 AI 비두 S3 실시간 아바타 영상 편집 기능 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셍슈 AI 비두 S3로 숏폼 드라마 만든다는데 다들 놓치는 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셍슈 AI 비두",
+      "issue": "셍슈 AI",
+      "topic": "셍슈 AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 10,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 10",
+        "선점 후보 — 경쟁 문서 10건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셍슈 AI 비두 S3 실시간 아바타 영상 편집 기능 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셍슈 AI 비두 S3가 실시간 아바타까지 된다는데 많이들 놓치는 부분",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "비두 S3 공개",
+      "issue": "비두 S3",
+      "topic": "비두 S3",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 9,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 9",
+        "선점 후보 — 경쟁 문서 9건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "비두 S3 공개 실시간 AI 아바타 영상편집 기능 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "비두 S3 공개 소식에 비두 AI 실시간 아바타 어디까지 되나 눌러봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "비두 AI",
+          "searchVolume": 40,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "비두 AI",
+          "searchVolume": 40,
+          "documentCount": 688,
           "source": "ai-verified"
         }
       ],
@@ -176,7 +673,242 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "유하나 짱구",
+      "issue": "유하나",
+      "topic": "유하나",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 77,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 77",
+        "선점 후보 — 경쟁 문서 77건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "유하나가 남편 이용규 음주운전 구형 당일 맥주잔 영상으로 논란을 샀다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 13,
+      "kinTop": [
+        {
+          "title": "짱구는 못말려 극장판에 나오는 차미리 아나운서 언니랑 유....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30308&docId=265554551&answerNo=1",
+          "views": 899,
+          "answers": 1
+        },
+        {
+          "title": "짱구는 못말려 극장판 핸더랜드의 모험? 거기에 짱구가 트럼....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130405&docId=219136937&answerNo=1",
+          "views": 782,
+          "answers": 1
+        },
+        {
+          "title": "짱구는 못말려 극장판 핸더랜드 six colors boy 노래 한국어",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30308&docId=357456943&answerNo=1",
+          "views": 542,
+          "answers": 1
+        },
+        {
+          "title": "짱구 극장판 핸더랜드에 나오는 캐릭터 이름",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30308&docId=281231700&answerNo=1",
+          "views": 154,
+          "answers": 1
+        },
+        {
+          "title": "짱구는 못말려 극장판 핸더랜드 대모험 유하나 노래",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30308&docId=338998958&answerNo=1",
+          "views": 151,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "비두 S3",
+      "issue": "비두 S3",
+      "topic": "비두 S3",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 20,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 20",
+        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 '비두 S3'를 공개했다",
+        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "비두 S3 공개, 실시간 AI 아바타 영상 편집 되나",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "비두 S3 실시간 AI 아바타 영상 편집 어디까지 되는지 봤더니",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 4,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "파수ai 총 주식수",
+      "issue": "파수AI",
+      "topic": "파수AI",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 182,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 182",
+        "선점 후보 — 경쟁 문서 182건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "파수AI가 문서 보안 솔루션에 양자내성암호(PQC) 적용을 앞당긴다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "파수ai 총 주식수 상장·유통주식수와 시가총액까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "파수ai 총 주식수 세어보다 주가가 왜 이러나 싶어 다시 들여다봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "파수ai 주가",
+          "searchVolume": 16030,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "파수ai 주가",
+          "searchVolume": 16030,
+          "documentCount": 9373,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-09T23:48:13.921Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -240,89 +972,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "비두 S3 기능",
-      "issue": "비두 S3",
-      "topic": "비두 S3",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 6,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 6",
-        "선점 후보 — 경쟁 문서 6건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 비두 S3를 공개해서",
-        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "비두 S3 기능 실시간 아바타·영상 편집 어디까지 되는지 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "비두 S3 기능 하나씩 눌러보다 비두 AI 영상 편집에서 멈칫했어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "비두 AI",
-          "searchVolume": 40,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "비두 AI",
-          "searchVolume": 40,
-          "documentCount": 688,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": [
-        {
-          "title": "갤럭시 기능",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070402&docId=275714215&answerNo=1",
-          "views": 63,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셍슈 AI 사용법",
@@ -388,7 +1039,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셍슈 AI 성능",
@@ -450,7 +1102,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "비두 S3 사용법",
@@ -525,7 +1178,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "비두 S3 출시",
@@ -600,286 +1254,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "파수ai 블라인드",
-      "issue": "파수AI",
-      "topic": "파수AI",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 57,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 57",
-        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "파수AI가 문서·데이터 보안 솔루션에 양자내성암호 적용을 앞당겨서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "셍슈 AI",
-      "issue": "셍슈 AI",
-      "topic": "셍슈 AI",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 11,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 11",
-        "선점 후보 — 경쟁 문서 11건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "셍슈 AI가 비두 S3를 공개하며 중국 AI 영상 생성 경쟁이 주목받아서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "셍슈 AI 비두 S3, 실시간 아바타·영상 편집 어디까지 되나",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "셍슈 AI 비두 S3 공개됐는데 중국 AI 영상 수준 많이들 착각하던데요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "비두 S3",
-      "issue": "비두 S3",
-      "topic": "비두 S3",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 20,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 20",
-        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        }
-      ],
-      "whySearch": {
-        "text": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 비두 S3를 공개해서",
-        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "비두 S3 실시간 AI 아바타 영상 편집 어디까지 되나",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "비두 S3로 아바타 영상 만들다가 비두 AI 설정에서 한참 막혔네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "비두 AI",
-          "searchVolume": 40,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "비두 AI",
-          "searchVolume": 40,
-          "documentCount": 688,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 4,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "파수ai 총 주식수",
-      "issue": "파수AI",
-      "topic": "파수AI",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 182,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 182",
-        "선점 후보 — 경쟁 문서 182건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "파수AI가 문서·데이터 보안 솔루션에 양자내성암호 적용을 앞당겨서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "파수ai 총 주식수, 양자내성암호 적용 소식까지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "파수ai 총 주식수 찾다가 파수ai 주가 흐름까지 들여다보게 됐네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "파수ai 주가",
-          "searchVolume": 16030,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "파수ai 주가",
-          "searchVolume": 16030,
-          "documentCount": 9373,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-09T23:23:58.821Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "김민재 혹평 세례받아",
@@ -951,7 +1327,8 @@
       "monetize": null,
       "measuredAt": "2026-12-09T23:23:58.821Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셍슈 AI 기업",
@@ -5251,9 +5628,9 @@
       "issue": "미 연준 기준금리",
       "issueType": "policy",
       "lane": "realtime",
-      "issueStatus": "dead",
+      "issueStatus": "rising",
       "isHot": true,
-      "why": "연준이 기준금리 0.25%p 올리며 내년 두 차례 추가 인상을 시사해서",
+      "why": "연준이 기준금리 0.25%p 올리며 내년 2회 추가 인상을 시사했다",
       "headlines": [
         {
           "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망”",
@@ -5262,16 +5639,16 @@
           "link": "https://n.news.naver.com/mnews/article/056/0012310387?sid=104"
         },
         {
-          "title": "미 연준, 기준금리 0.25%p 인상…3개월 만에 추가 긴축",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-09T19:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001981977?sid=104"
+          "title": "미 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사",
+          "press": "sidae.com",
+          "publishedAt": "2026-12-09T22:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/417/0001167379?sid=101"
         },
         {
-          "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+          "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-09T19:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016490156?sid=104"
+          "publishedAt": "2026-12-09T21:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016490204?sid=104"
         }
       ],
       "concentrated": [
@@ -5285,49 +5662,12 @@
       "rowCount": 0
     },
     {
-      "issue": "철도 노사",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "dead",
-      "isHot": true,
-      "why": "철도 노사가 교섭을 타결해 총파업을 유보하고 열차가 정상 운행돼서",
-      "headlines": [
-        {
-          "title": "[2보] 철도 노사, 교섭 타결…10일 총파업 유보",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-09T14:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016490120?sid=004"
-        },
-        {
-          "title": "철도 노사, 교섭 타결…오늘 열차 정상운행",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-09T15:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002836168?sid=102"
-        },
-        {
-          "title": "철도 노사 교섭 타결…오늘 열차 정상 운행",
-          "press": "mbn.co.kr",
-          "publishedAt": "2026-12-09T22:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001981983?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "철도",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
       "issue": "나는 솔로",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "나는 솔로 34기가 최종 두 커플을 맺었지만 현재 모두 결별해서",
+      "why": "34기 최종선택에서 영식·영숙, 영호·현숙 두 커플이 탄생했다",
       "headlines": [
         {
           "title": "나는솔로 34기, 현커無",
@@ -5336,16 +5676,16 @@
           "link": "https://www.bntnews.co.kr/article/view/bnt202612100028"
         },
         {
-          "title": "34기 광수 결국 눈물…영식♥영숙, 영호♥현숙 최종 커플 (나는 솔로)",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-09T22:41:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003546115"
+          "title": "‘나는 솔로’ 두 커플 나왔다…현숙의 선택, 최고의 1분",
+          "press": "sports.khan.co.kr",
+          "publishedAt": "2026-12-09T23:11:00.000Z",
+          "link": "https://m.entertain.naver.com/article/144/0001154231"
         },
         {
-          "title": "‘나는 솔로’ 34기, 두 커플 탄생…영식♥영숙·영호♥현숙 최종 선택",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-09T22:41:00.000Z",
-          "link": "https://m.entertain.naver.com/article/009/0005775838"
+          "title": "나는솔로 34기, 최종선택 결과",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-09T23:22:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297735"
         }
       ],
       "concentrated": [
@@ -5390,119 +5730,17 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "엔비디아 반도체 밀반출",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "미 당국이 엔비디아 AI 반도체의 중국 밀반출을 공개하고 조사에 나서서",
-      "headlines": [
-        {
-          "title": "美 법무부, AI 반도체 中 밀반출 행각 공개",
-          "press": "segye.com",
-          "publishedAt": "2026-12-09T12:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004181901?sid=104"
-        },
-        {
-          "title": "메가스피드, 엔비디아 반도체 밀반출 기소된 中 기업인과 연관성 부인",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-09T16:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014373971?sid=104"
-        },
-        {
-          "title": "미 국무 “엔비디아 반도체 중국 밀반출, 철저히 조사”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-09T18:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012310341?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엔비디아",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "날씨",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "전국에 겨울비가 내리고 강원 산지에 30cm 이상 폭설이 쏟아져서",
-      "headlines": [
-        {
-          "title": "전국 대부분 겨울비…강원 산지 30㎝ 이상 폭설[오늘날씨]",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-09T15:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014373928?sid=102"
-        },
-        {
-          "title": "[날씨] 목요일 전국 흐리고 비…강원 산지는 30㎝ 이상 눈",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-09T11:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016490055?sid=102"
-        },
-        {
-          "title": "[오늘 날씨] 수도권, 최대 10㎜ 비 내려…밤부터 차차 그쳐",
-          "press": "sidae.com",
-          "publishedAt": "2026-12-09T19:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/417/0001167369?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "서울 날씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "부산 날씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 서울",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 캔버스 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 la",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 뉴욕",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 섭씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "날씨 시카고",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
       "nextWave": [
         {
-          "keyword": "주말 날씨",
-          "reason": "비 그친 뒤 주말 관심",
+          "keyword": "광수 정숙",
+          "reason": "둘 관계 결말 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "나는솔로 35기",
+          "reason": "다음 기수 기대",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -5511,66 +5749,40 @@
       "rowCount": 0
     },
     {
-      "issue": "한준호 청문회 진행",
+      "issue": "조희대 탄핵 저지",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "한준호 후보자 청문회가 열리는데 임명 반대 여론이 53.9%로 높아서",
+      "why": "국민의힘이 조희대 대법원장 탄핵 저지에 총력전을 펴고 표결이 임박했다",
       "headlines": [
         {
-          "title": "여야, 오늘 '한준호 난타전' 예고…임웅순 청문회도 주목",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-09T20:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016490167?sid=100"
+          "title": "범여권, 초유의 대법원장 탄핵 가시화",
+          "press": "segye.com",
+          "publishedAt": "2026-12-09T08:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004181842?sid=100"
         },
         {
-          "title": "청와대, 한준호 논란에 “오늘 청문회서 책임 있게 설명할 것”",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-09T10:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002836153?sid=100"
+          "title": "개혁신당 이기인, 열흘만에 단식 중단…\"曺 탄핵저지 투쟁 이어갈 것\"",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-09T07:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005854259?sid=100"
         },
         {
-          "title": "한준호 임명 반대 53.9%·찬성 24.5%[KSOI]",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-09T01:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001210406?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "에릭센 현역 은퇴",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "손흥민 전 토트넘 동료 에릭센이 34세에 현역 은퇴를 공식 발표해서",
-      "headlines": [
-        {
-          "title": "[오피셜] ‘심정지 극복→인간승리’ 손흥민과 ‘DESK’ 멤버로 토트넘...",
-          "press": "sports.khan.co.kr",
-          "publishedAt": "2026-12-09T16:49:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/144/0001154193"
-        },
-        {
-          "title": "손흥민과 동갑인데 벌써 축구화 벗는다…'두 차례 쓰러진' 에릭센, 34세...",
-          "press": "xportsnews.com",
-          "publishedAt": "2026-12-09T23:10:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/311/0002088611"
-        },
-        {
-          "title": "손흥민과 토트넘 전성기 이끌었던 에릭센 은퇴…\"이젠 아이들과 축구\"",
+          "title": "'조희대 탄핵' 저지 사활 건 국민의힘…철야농성·도보행진 검토",
           "press": "mt.co.kr",
-          "publishedAt": "2026-12-09T21:58:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/008/0005453300"
+          "publishedAt": "2026-12-09T05:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005452928?sid=100"
         }
       ],
       "concentrated": [
         {
-          "keyword": "에릭센",
+          "keyword": "조희대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "조희대 탄핵",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -5579,18 +5791,296 @@
       "rowCount": 0
     },
     {
-      "issue": "혈당",
+      "issue": "철도노조 총파업",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "철도노조와 코레일이 협상을 타결해 10일 총파업을 철회했다",
+      "headlines": [
+        {
+          "title": "코레일-철도노조, 4차 본교섭 재개…총파업 여부 '분수령'",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-09T11:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014373878?sid=101"
+        },
+        {
+          "title": "철도노조, 총파업 9시간 앞두고 유보…임단협 잠정합의",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-09T15:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004218761?sid=101"
+        },
+        {
+          "title": "철도노조·코레일 협상 타결…10일 총파업 철회·열차 정상 운행(상보)",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-09T15:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009336398?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "철도노조 총파업 철회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "철도노조",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "이강인 1-1 무승부",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "이강인 교체출전한 아틀레티코가 PSV와 1-1 무승부를 거뒀다",
+      "headlines": [
+        {
+          "title": "AT 마드리드, 막판 실점으로 PSV와 1대 1 무승부…빗나간 이강인 왼발슛",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-09T23:15:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/055/0001409432"
+        },
+        {
+          "title": "'이강인 전반 교체투입' 아틀레티코, PSV와 1대1 무승부",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-09T22:50:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/214/0001541168"
+        },
+        {
+          "title": "'이강인 교체출전' AT마드리드, 아인트호벤과 1-1 무승부",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-09T22:27:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/003/0014374104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한준호",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "한준호 임명 반대가 53.9%로 찬성 24.5%의 두 배에 달했다",
+      "headlines": [
+        {
+          "title": "[단독] 한준호에 사무실 내준 과외 제자…수상한 정부 지원금 3억",
+          "press": "joongang.co.kr",
+          "publishedAt": "2026-12-09T20:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/025/0003571465?sid=100"
+        },
+        {
+          "title": "한준호 임명 ‘반대 53.9% vs 찬성 24.5%’",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-09T01:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004014300?sid=100"
+        },
+        {
+          "title": "국힘 \"한준호 비서관, 후원금 낸 뒤 채용\"…韓측 \"전액 반환\"(종합)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-09T11:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016490056?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한준호 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "행안부장관 한준호",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 아나운서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 학력",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 프로필",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 국회의원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 연세대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "한준호 행안부장관",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "한준호 임명 강행",
+          "reason": "임명 여부 최대 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "한준호 사퇴",
+          "reason": "사퇴 여론 확인",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "엔비디아 분기보고서 제출",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "먹는 순서와 음식으로 혈당을 낮추는 관리법이 화제라서",
+      "why": "엔비디아가 분기보고서를 지각 제출하고 젠슨 황 연봉을 1달러로 삭감했다",
       "headlines": [
         {
-          "title": "지원 대상 늘리고 부양의무 기준 폐지…희귀질환 의료비 부담 낮춘다",
-          "press": "newsis.com",
+          "title": "엔비디아, 분기보고서 지각 제출…젠슨 황 연봉 1달러만 받기로",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-09T22:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009336552?sid=101"
+        },
+        {
+          "title": "\"젠슨 황 복귀 후 연봉 1300원\"...엔비디아, 분기보고서 지각 제출",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-09T23:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005453311?sid=104"
+        },
+        {
+          "title": "엔비디아, 분기보고서 지각 제출…젠슨 황, 연봉 1달러만 받기로",
+          "press": "sidae.com",
+          "publishedAt": "2026-12-09T22:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/417/0001167382?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "유하나",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "유하나가 남편 이용규 음주운전 구형 당일 맥주잔 영상으로 논란을 샀다",
+      "headlines": [
+        {
+          "title": "‘음주운전’ 이용규 구형날인데 건배사진…논란 일자 아내가 한 일",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-09T23:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005775840?sid=102"
+        },
+        {
+          "title": "유하나, ♥이용규 음주운전 징역 구형날 맥주라니...삭제 후 '진실의 입...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-09T22:30:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004473968"
+        },
+        {
+          "title": "유하나, ♥이용규 음주운전 구형 당일..맥주잔 들고 '치어스'→의미심장...",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-09T22:39:00.000Z",
+          "link": "https://m.entertain.naver.com/article/108/0003494355"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이용규 유하나",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 이용규",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 인스타",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 근황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 디시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 배우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 성우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유하나 작가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "유하나 사과",
+          "reason": "입장 표명 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "유하나 이혼",
+          "reason": "관계 향방 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "희귀질환 의료비 지원",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "dead",
+      "isHot": true,
+      "why": "희귀질환 의료비 지원에 76종 추가, 부양의무자 기준은 2029년 폐지된다",
+      "headlines": [
+        {
+          "title": "희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지",
+          "press": "yna.co.kr",
           "publishedAt": "2026-12-09T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014374053?sid=102"
+          "link": "https://n.news.naver.com/mnews/article/001/0016490196?sid=102"
         },
         {
           "title": "희귀질환자 의료비 지원 확대…부양의무자 기준 단계적 폐지",
@@ -5607,172 +6097,58 @@
       ],
       "concentrated": [
         {
-          "keyword": "혈당 낮추는 음식",
+          "keyword": "희귀질환 의료비지원 재산기준",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "혈당 영양제",
+          "keyword": "희귀질환",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "혈당 낮추는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "혈당 수치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "혈당 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "혈당 낮추는 과일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "혈당 스파이크 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "혈당 물",
+          "keyword": "희귀질환 의료비",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [
-        {
-          "keyword": "혈당 운동",
-          "reason": "음식 다음 운동 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "혈당 식단표",
-          "reason": "구체적 식단 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
+      "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "김소현",
+      "issue": "장신영 아들",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "rising",
       "isHot": true,
-      "why": "김소현이 예능에서 8살 연하 남편 손준호와의 신혼 일화를 공개해서",
+      "why": "장신영 첫째 아들 위정안이 중앙대·동국대 연기과에 동시 합격했다",
       "headlines": [
         {
-          "title": "김소현, 포항공대 영재원 아들 근황 전했다",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-09T22:39:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014374113"
-        },
-        {
-          "title": "김소현 \"♥손준호와 짧은 연애…신혼 때 팬티 찢어\"",
+          "title": "'강경준♥' 장신영, 첫째 아들 중앙대·동국대 연기 전공 '동시 합격'",
           "press": "news1.kr",
-          "publishedAt": "2026-12-09T14:31:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009336389"
+          "publishedAt": "2026-12-09T22:25:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009336558"
         },
         {
-          "title": "'8살 연하♥' 손준호 팬티 찢은 김소현 \"좋아서 그런 게 아니라…\"",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-09T14:37:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004473940"
+          "title": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-09T13:13:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014373906"
+        },
+        {
+          "title": "장신영 아들, 친부 성 따른 ‘위정안’이었다…중앙대·동국대 동시 합...",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-09T22:58:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005775839"
         }
       ],
       "concentrated": [
         {
-          "keyword": "뮤지컬배우 김소현",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김소현 배우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김소현 손준호",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김소현 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김소현 뮤지컬",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김소현 추영우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김동률 김소현",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "손준호 김소현",
+          "keyword": "장신영",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [
-        {
-          "keyword": "김소현 아들",
-          "reason": "포항공대 영재원 화제",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "김민재 혹평 세례받아",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "김민재가 부진한 경기로 독일 언론에서 최저 평점과 혹평을 받아서",
-      "headlines": [
-        {
-          "title": "'겨우 한 경기 못한건데' 獨언론, 김민재에 최저 평점 세례 '김민재에게...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-09T23:08:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/076/0004473975"
-        },
-        {
-          "title": "대형사고! '3순위 센터백' 김민재, 최하점+혹평 세례 \"정말 어설픈 플레...",
-          "press": "stnsports.co.kr",
-          "publishedAt": "2026-01-22T01:05:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/450/0000148519"
-        },
-        {
-          "title": "김민재 선발 기회 온다...'KIM 경쟁자들' 혹평 세례! 英 매체 \"콤파니 감...",
-          "press": "mydaily.co.kr",
-          "publishedAt": "2025-11-27T20:38:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/117/0004012767"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
@@ -5782,7 +6158,7 @@
       "lane": "tech",
       "issueStatus": "dead",
       "isHot": false,
-      "why": "구글이 제미나이 에이전트와 AI 동료 미니를 출시해서",
+      "why": "구글이 제미나이 에이전트와 이메일 가진 AI 동료 '미니'를 출시했다",
       "headlines": [
         {
           "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
@@ -5824,7 +6200,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "구글 올해 검색어 1위가 제미나이로 꼽히고 나노 바나나3를 공개해서",
+      "why": "올해 구글 검색어 1위는 제미나이, 구글이 나노 바나나 3도 공개했다",
       "headlines": [
         {
           "title": "올해 구글 검색어 1위는 '제미나이'",
@@ -5839,10 +6215,10 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016490147?sid=104"
         },
         {
-          "title": "구글 보고서에 한숨 돌린 비트코인…6.5% 급등하며 5만달러 회복",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-09T17:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014373974?sid=104"
+          "title": "구글·삼전 손잡은 AI 안경 베일 벗었다…사생활 우려는?",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-09T12:10:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001409358?sid=101"
         }
       ],
       "concentrated": [
@@ -5896,7 +6272,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "국내 AI 코딩 모델이 클로드 코드의 90% 수준이라는 평가가 나와서",
+      "why": "시선AI 인트라젠엑스가 코딩 평가서 클로드 코드의 90% 수준을 구현했다",
       "headlines": [
         {
           "title": "업스테이지 '솔라 미니 4.5', 소형 AI 모델 글로벌 최상위권 진입",
@@ -5927,7 +6303,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 비두 S3를 공개해서",
+      "why": "셍슈 AI가 실시간 AI 아바타·영상 편집 모델 '비두 S3'를 공개했다",
       "headlines": [
         {
           "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
@@ -5952,7 +6328,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "셍슈 AI가 비두 S3를 공개하며 중국 AI 영상 생성 경쟁이 주목받아서",
+      "why": "셍슈 AI가 영상 편집 모델 '비두 S3'를 공개했다",
       "headlines": [
         {
           "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
@@ -5974,15 +6350,7 @@
         }
       ],
       "concentrated": [],
-      "nextWave": [
-        {
-          "keyword": "셍슈 AI 사용법",
-          "reason": "모델 공개 활용 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
+      "nextWave": [],
       "rowCount": 0
     },
     {
@@ -5991,7 +6359,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "EU 회원국이 한국 자동차 부품의 유럽산 인정을 두고 합의에 실패해서",
+      "why": "EU 회원국이 한국 자동차 부품의 '유럽산' 인정에 프랑스 반대로 합의 불발됐다",
       "headlines": [
         {
           "title": "EU회원국, 韓부품 등 '메이드 인 유럽' 인정에 이견…합의 불발",
@@ -6000,16 +6368,16 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016490143?sid=104"
         },
         {
-          "title": "EU 전기차 우대정책에 도요타 유럽 공급망 '비상'",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-09T07:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014373472?sid=104"
-        },
-        {
           "title": "EU, 韓 자동차 부품 '유럽산' 인정 합의 불발…프랑스 반대",
           "press": "view.asiae.co.kr",
           "publishedAt": "2026-12-09T22:34:00.000Z",
           "link": "https://n.news.naver.com/mnews/article/277/0005854376?sid=101"
+        },
+        {
+          "title": "EU 전기차 우대정책에 도요타 유럽 공급망 '비상'",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-09T07:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014373472?sid=104"
         }
       ],
       "concentrated": [
@@ -6054,7 +6422,15 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
+      "nextWave": [
+        {
+          "keyword": "EU 재협상",
+          "reason": "다음 논의 시점 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -6063,7 +6439,7 @@
       "lane": "tech",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "파수AI가 문서·데이터 보안 솔루션에 양자내성암호 적용을 앞당겨서",
+      "why": "파수AI가 문서 보안 솔루션에 양자내성암호(PQC) 적용을 앞당긴다",
       "headlines": [
         {
           "title": "파수AI, 문서 보안에 PQC 적용 앞당겨",
@@ -6129,7 +6505,21 @@
       "nextWave": [
         {
           "keyword": "파수AI 주가",
-          "reason": "발표 뒤 주가 반응",
+          "reason": "주가 반응 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "파수AI 실적",
+          "reason": "향후 실적 기대",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "파수AI 전망",
+          "reason": "성장성 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -6143,7 +6533,7 @@
       "lane": "tech",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "오픈AI가 한국 대표로 정기현 전 LG전자 부사장을 영입해서",
+      "why": "오픈AI가 한국 대표로 정기현 전 LG전자 부사장을 영입했다",
       "headlines": [
         {
           "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
@@ -6208,21 +6598,60 @@
       ],
       "nextWave": [
         {
-          "keyword": "오픈AI 한국 투자",
-          "reason": "투트랙 승부수 관심",
+          "keyword": "오픈AI 한국투자",
+          "reason": "투자 계획 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
           "keyword": "오픈AI 데이터센터",
-          "reason": "한국 인프라 투자 주목",
+          "reason": "국내 설립 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 채용",
+          "reason": "국내 채용 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
       "rowCount": 0
+    },
+    {
+      "issue": "김민재 혹평 세례받아",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "김민재가 부진한 경기로 독일 언론에서 최저 평점과 혹평을 받아서",
+      "headlines": [
+        {
+          "title": "'겨우 한 경기 못한건데' 獨언론, 김민재에 최저 평점 세례 '김민재에게...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-09T23:08:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/076/0004473975"
+        },
+        {
+          "title": "대형사고! '3순위 센터백' 김민재, 최하점+혹평 세례 \"정말 어설픈 플레...",
+          "press": "stnsports.co.kr",
+          "publishedAt": "2026-01-22T01:05:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/450/0000148519"
+        },
+        {
+          "title": "김민재 선발 기회 온다...'KIM 경쟁자들' 혹평 세례! 英 매체 \"콤파니 감...",
+          "press": "mydaily.co.kr",
+          "publishedAt": "2025-11-27T20:38:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/117/0004012767"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "컴업 찾은 한성숙",
