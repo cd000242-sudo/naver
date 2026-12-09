@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T03:28:38.781Z",
+ "builtAt": "2026-12-09T03:38:42.992Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,39 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "현대차",
+   "keyword": "조희대 대법원장 탄핵소추안",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate",
+    "daum"
    ],
-   "articles90": 65,
-   "recent20": 9,
-   "press": 52,
-   "firstArticleAt": "2026-12-09T02:00:00.000Z",
+   "articles90": 64,
+   "recent20": 7,
+   "press": 45,
+   "firstArticleAt": "2026-12-09T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, ‘더 뉴 싼타페’ 디자인 최초 공개..3년 만 부분변경",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "http://www.breaknews.com/1258102"
+     "title": "與, 曺 대법원장 탄핵소추안 발의",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-09T03:36:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230836"
     },
     {
-     "title": "현대차 넥쏘, 1회 충전 1468㎞ 주행..수소차 기네스 세계기록",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "http://www.breaknews.com/1258101"
+     "title": "대법원장 탄핵소추안 발의…헌정사상 두 번째",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-09T03:34:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514775"
     },
     {
-     "title": "현대차 넥쏘, 日 '수소 대동맥'서 기네스 신기록",
-     "press": "koreastocknews.com",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122760"
+     "title": "범여권 5당, 조희대 탄핵안 공동 발의…이르면 내일 표결 추진",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-09T03:34:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028929"
     }
    ]
   },
@@ -47,62 +49,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 6,
-   "press": 49,
-   "firstArticleAt": "2026-12-09T02:01:00.000Z",
+   "articles90": 55,
+   "recent20": 4,
+   "press": 43,
+   "firstArticleAt": "2026-12-09T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "먹는 임신중지약 7년 만에 빗장 해제",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-09T03:36:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108730"
+    },
+    {
+     "title": "먹는 임신중지약 판매 정식 허가…낙태죄 헌법불합치 7년만",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-09T03:34:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327824/?sc=Naver"
+    },
     {
      "title": "식약처, 먹는 임신중지약 '미프지미소' 허가…임신 9주까지 사용 가능",
      "press": "iminju.net",
      "publishedAt": "2026-12-09T03:26:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=173804"
-    },
-    {
-     "title": "[속보] 먹는 임신중지약 '미프지미소' 국내 판매 허용…식약처 품목 허...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123221?sid=102"
-    },
-    {
-     "title": "먹는 임신중지약 '미프지미소' 허가…국내에서도 사용 가능",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-09T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409214?sid=102"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵소추안 발의",
+   "keyword": "국세청 알박기 탈세 세무조사",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 15,
-   "press": 48,
-   "firstArticleAt": "2026-12-09T02:41:00.000Z",
+   "articles90": 38,
+   "recent20": 0,
+   "press": 33,
+   "firstArticleAt": "2026-12-09T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 판사출신 의원, 대법원장 탄핸소추안 발의 관련 긴급 기자회견",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372381?sid=100"
+     "title": "알박기 대가 100억에 탈세까지‥84명 세무조사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-09T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001540982?sid=101"
     },
     {
-     "title": "대법원장 탄핸소추안 발의 관련 긴급 기자회견하는 국민의힘 판사출신...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372380?sid=100"
+     "title": "‘알박기’에 ‘기획부동산’까지…개발 지역 탈세 세무조사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-09T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309766?sid=101"
     },
     {
-     "title": "범여권 5당, 조희대 대법원장 탄핵안 발의…금주 처리",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-09T03:24:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368684"
+     "title": "국세청 개발지역 탈세혐의자 84명 세무조사로 드러난 주요 탈세혐의 사...",
+     "press": "intn.co.kr",
+     "publishedAt": "2026-12-09T03:06:00.000Z",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000818"
     }
    ]
   },
@@ -112,62 +114,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 31,
+   "articles90": 28,
    "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-12-09T02:02:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-09T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법무부 \"형사미성년자 13세...가석방 없는 무기형\" 추진",
+     "press": "lec.co.kr",
+     "publishedAt": "2026-12-09T03:30:00.000Z",
+     "link": "http://www.lec.co.kr/news/articleView.html?idxno=753164"
+    },
+    {
+     "title": "'영구격리' 가석방 없는 무기형…인권침해·교정시설 과밀 과제",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016488766?sid=102"
+    },
     {
      "title": "촉법소년 상한 13세로 낮추고 ‘가석방 없는 무기형’ 신설한다",
      "press": "theopiniontimes.news",
      "publishedAt": "2026-12-09T03:20:00.000Z",
      "link": "https://theopiniontimes.news/%ec%b4%89%eb%b2%95%ec%86%8c%eb%85%84-%ec%83%81%ed%95%9c-13%ec%84%b8%eb%a1%9c-%eb%82%ae%ec%b6%94%ea%b3%a0-%ea%b0%80%ec%84%9d%eb%b0%a9-%ec%97%86%eb%8a%94-%eb%ac%b4%ea%b8%b0%ed%98%95/"
-    },
-    {
-     "title": "정부, 가석방 없는 무기형 도입…\"흉악범 영구 격리\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-09T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409213?sid=102"
-    },
-    {
-     "title": "중1도 중범죄면 형사처벌…가석방 없는 무기형 추진",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934496?sid=102"
     }
    ]
   },
   {
-   "keyword": "한준호 임명 반대 여론",
+   "keyword": "삼성전자 피지컬 AI 실증",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 28,
-   "recent20": 1,
-   "press": 25,
-   "firstArticleAt": "2026-12-09T01:59:00.000Z",
+   "articles90": 21,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-09T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘거짓말 논란’ 한준호 행안부 장관 임명 반대 53.9%·찬성 24.5%",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-09T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691021?sid=100"
+     "title": "이통 3사, 6G 비전 페스트서 로봇·가전 품은 '피지컬 AI' 경쟁",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-09T03:06:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142093"
     },
     {
-     "title": "한준호 임명 '반대 53.9% vs 찬성 24.5%'...李지지율도 2.6%p 하락[KSOI]",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-09T03:02:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330651"
+     "title": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-09T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448846?sid=105"
     },
     {
-     "title": "‘상습 거짓말’ 한준호, 채용비리 의혹까지… 국힘 “전형적 매관매직...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-09T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002838785?sid=100"
+     "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…산업용 로봇부터 6G까지 기술...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T02:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850914"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-09T02:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발언하는 김민석 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014372368?sid=100"
+    },
+    {
+     "title": "김민석·정청래, 대통령·국민 앞에 약속한 '통합' 실천으로 보여줘야....",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-09T03:12:00.000Z",
+     "link": "http://www.breaknews.com/1258087"
+    },
+    {
+     "title": "김민석 \"'청년 일자리 특위' 구성…당 젊게 만들 것\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-09T03:04:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323543&inflow=N"
     }
    ]
   },
@@ -176,10 +210,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-09T02:00:00.000Z",
+   "articles90": 26,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-09T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,66 +238,35 @@
    ]
   },
   {
-   "keyword": "김민석 대표 발언",
+   "keyword": "가족계획 시즌2 주역들",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 김민석 대표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372355?sid=100"
-    },
-    {
-     "title": "김민석·정청래, 대통령·국민 앞에 약속한 '통합' 실천으로 보여줘야....",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-09T03:12:00.000Z",
-     "link": "http://www.breaknews.com/1258087"
-    },
-    {
-     "title": "김민석 \"'청년 일자리 특위' 구성…당 젊게 만들 것\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-09T03:04:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323543&inflow=N"
-    }
-   ]
-  },
-  {
-   "keyword": "성균관대 합격한 성동일 딸",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-09T02:00:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-09T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배우 성동일 딸 성빈 성균관대 합격",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-09T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571239?sid=102"
+     "title": "[종합] 쿠팡플레이 첫 시즌제 연 '가족계획2'…배두나가 이끄는 확장판",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-09T03:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261209121931537"
     },
     {
-     "title": "성동일 자식 농사 대박…딸 성빈, 현대무용으로 성균관대 합격",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-09T02:56:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1796783486532301005"
+     "title": "류승범 떠나고 박병은 합류…'가족계획2', 시즌1 영광 재현할까(종합)",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T03:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000559928"
     },
     {
-     "title": "박명수 딸은 한예종·성동일 딸은 성균관대…'무용 전공' 2세들 잇따른 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-09T02:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002088400"
+     "title": "'가족계획2' 주역들, 시즌2로 돌아온 최강 패밀리",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-09T03:14:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945050"
     }
    ]
   },
@@ -272,10 +275,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-09T02:05:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-09T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,76 +303,50 @@
    ]
   },
   {
-   "keyword": "사업",
+   "keyword": "lng선",
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 14,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T03:20:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "영양군보건소, 2026년 금연사업 최우수 기관상 수상",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545238"
-    },
-    {
-     "title": "영양읍, 농촌중심지활성화사업 기본계획 원안 승인",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545250"
-    },
-    {
-     "title": "영천시, 건강증진사업 성과 빛났다…경북도 평가 2개 부문 수상",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-09T03:26:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545236"
-    }
-   ]
-  },
-  {
-   "keyword": "번역가",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T02:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-09T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI로 번역해놓고 '김주헌 옮김'⋯가상 번역가 내세운 출판사, 끝내 사과",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-09T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001082475?sid=102"
+     "title": "한화오션, 3.2조 원 규모 LNG선 수주… 역대 최대 상선 계약",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-09T03:16:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262075"
     },
     {
-     "title": "AI 번역 숨기고 가짜 번역가 내세운 글항아리…사과·환불에도 논란 확...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014372237?sid=103"
+     "title": "한화오션, LNG선 10척에 3조 2,222억원 확보…역대 최대 상선 계약에 주...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-09T03:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850917"
     },
     {
-     "title": "“결국 터질게 터졌다”…AI로 ‘딸깍’ 번역 후 가짜 번역가 내세운 출...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-09T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691007?sid=103"
+     "title": "한화오션 LNG선 10척 3.2조 잭팟…K조선 “美 LNG만 믿는다”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-09T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571230?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1583,
-  "matched": 822,
-  "avgLeadMin": 589,
+  "flagged": 1581,
+  "matched": 820,
+  "avgLeadMin": 587,
   "recent": [
+   {
+    "keyword": "성균관대 합격한 성동일 딸",
+    "hitKeyword": "성빈 성균관대 합격",
+    "hitAt": "2026-12-09T12:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "장현성",
     "hitKeyword": "장현성 부부 동상이몽 출연",
@@ -423,12 +400,6 @@
     "hitKeyword": "한화오션 LNG선 수주",
     "hitAt": "2026-12-09T11:00:00+09:00",
     "leadMin": 8190
-   },
-   {
-    "keyword": "강원 폭설 70㎝",
-    "hitKeyword": "강원 폭설 추가 예보",
-    "hitAt": "2026-12-09T11:00:00+09:00",
-    "leadMin": 233
    }
   ]
  }
