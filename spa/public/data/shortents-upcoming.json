@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T15:00:36.015Z",
+ "builtAt": "2026-12-09T15:10:40.329Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-09T13:35:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T13:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +43,99 @@
    ]
   },
   {
-   "keyword": "일본 홍콩 공항 시스템 장애",
+   "keyword": "조희대 탄핵안 표결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T13:33:00.000Z",
+   "articles90": 7,
+   "recent20": 6,
+   "press": 7,
+   "firstArticleAt": "2026-12-09T14:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "항공 시스템 장애에 대한항공·아시아나 예약·발권 차질",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-09T13:36:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003007"
+     "title": "국회, 조희대 탄핵 임박…與 \"오늘 표결\" 요청",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-09T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934732?sid=100"
     },
     {
-     "title": "전산 장애로 대한항공 예약·발권 차질…\"정상 복구\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T13:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218755?sid=101"
+     "title": "이르면 오늘 조희대 탄핵안 표결...조 의장 결정 주목",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T15:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444634?sid=100"
     },
     {
-     "title": "日·홍콩 공항 잇단 시스템 장애…항공기 수백편 운항 차질",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T13:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336371?sid=104"
+     "title": "박수 친 與, 책상 친 野…조희대 탄핵안 보고에 국회 아수라장",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-09T15:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063732?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "보안",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T13:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[2026 정보보호산업인의 밤] 배경훈 부총리 \"정부가 보안기업 VVIP 고객 ...",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-12-09T14:32:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210116"
+    },
+    {
+     "title": "\"보안 공격에 전시체제 대응\"…이더리움, 내년 3월말까지 양자내성 확보",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-09T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423049?sid=101"
+    },
+    {
+     "title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-09T14:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002448950?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "전도연, 여성영화인상 수상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T13:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전도연, 19년 만에 다시 여성영화인상 수상…\"더 정진하겠다\" 눈물[종합...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-09T15:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796828456532351011"
+    },
+    {
+     "title": "전도연, 눈물로 맞이한 여성영화인상…염혜란·정호연도 수상 영예(종합...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-09T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000524812"
+    },
+    {
+     "title": "\"칸의 여왕 무게 버거웠다\" 전도연, 여성영화인상 수상에 '눈물'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005453218"
     }
    ]
   }
@@ -78,9 +143,15 @@
  "hitRate": {
   "days": 7,
   "flagged": 1387,
-  "matched": 724,
-  "avgLeadMin": 578,
+  "matched": 723,
+  "avgLeadMin": 579,
   "recent": [
+   {
+    "keyword": "NHN 페이코 해킹 주가 급락",
+    "hitKeyword": "NHN페이코 해킹",
+    "hitAt": "2026-12-10T00:00:00+09:00",
+    "leadMin": 772
+   },
    {
     "keyword": "이란",
     "hitKeyword": "이란 경제 고립 100일",
@@ -134,12 +205,6 @@
     "hitKeyword": "JTBC 표절 의혹 해명",
     "hitAt": "2026-12-09T16:30:00+09:00",
     "leadMin": 7615
-   },
-   {
-    "keyword": "국세청 알박기 탈세 세무조사",
-    "hitKeyword": "국세청 탈세 세무조사",
-    "hitAt": "2026-12-09T15:30:00+09:00",
-    "leadMin": 171
    }
   ]
  }
