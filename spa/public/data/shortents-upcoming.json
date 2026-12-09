@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T02:08:04.993Z",
+ "builtAt": "2026-12-09T02:18:08.589Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "싼타페",
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 46,
-   "recent20": 6,
-   "press": 46,
-   "firstArticleAt": "2026-12-09T00:40:00.000Z",
+   "articles90": 38,
+   "recent20": 4,
+   "press": 38,
+   "firstArticleAt": "2026-12-09T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,66 +44,34 @@
    ]
   },
   {
-   "keyword": "김민석 대표 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T00:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정청래 \"김민석, SNS 사과 말고 공개적으로 말하라\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-09T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002538869?sid=100"
-    },
-    {
-     "title": "모두발언하는 김민석 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009334709?sid=100"
-    },
-    {
-     "title": "김민석 “청년일자리특위 신속 구성...청년 취·창업 지원 확대”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-09T01:48:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143501"
-    }
-   ]
-  },
-  {
    "keyword": "오픈AI, 정기현 한국 대표 선임",
    "sources": [
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 4,
    "press": 11,
-   "firstArticleAt": "2026-12-09T00:40:00.000Z",
+   "firstArticleAt": "2026-12-09T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오픈AI, 정기현 한국 대표 선임…소비자·기업 사업 이원화",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-09T01:54:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95535"
+     "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장… 소비자·기업 사업 이원...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-09T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970330?sid=105"
     },
     {
-     "title": "오픈AI 한국 대표에 정기현 전 LG전자 부사장",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-09T01:48:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261209500036"
+     "title": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장 선임",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-09T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003487900?sid=105"
     },
     {
-     "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장 선임",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-09T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275542?sid=101"
+     "title": "오픈AI 한국 대표에 정기현 전 LG전자 부사장…국내 사업 강화",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-09T02:12:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026120911065299241"
     }
    ]
   },
@@ -116,10 +84,16 @@
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-09T00:47:00.000Z",
+   "firstArticleAt": "2026-12-09T00:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스분석] 조희대 탄핵안 269쪽 들여다보니…계엄부터 재판 절차·격려...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T02:09:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261209000542"
+    },
     {
      "title": "조희대 탄핵·조작기소특검 '쌍끌이 역풍'…'제2의 조국 사태' 이재명 정...",
      "press": "ilyoseoul.co.kr",
@@ -131,12 +105,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-09T01:52:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1181656"
-    },
-    {
-     "title": "대법원장 탄핵안 발의 초읽기…조희대, 관련 입장 '묵묵부답'",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-09T01:12:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092948"
     }
    ]
   },
@@ -145,10 +113,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-09T00:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-09T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -178,10 +146,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T00:42:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-09T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,81 +174,23 @@
    ]
   },
   {
-   "keyword": "이도현·전소니, 파괴지황 형사 콤비",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이도현·전소니, 범죄 맞서는 형사 콤비로…'파괴지황' 2027년 방송",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-09T02:02:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630439"
-    },
-    {
-     "title": "이도현X전소니 콤비 떴다...상상 초월 범죄자 처단 '파괴지황'",
-     "press": "nc.press",
-     "publishedAt": "2026-12-09T01:54:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=632978"
-    },
-    {
-     "title": "이도현, 이번엔 범죄 액션물…전소니와 ‘파괴지황’서 수사 호흡",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-09T01:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261209500316"
-    }
-   ]
-  },
-  {
-   "keyword": "한성숙 총리, 기후위원회 주재",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T01:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국가기후위기대응위원회 전체회의, 발언하는 한성숙 총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T01:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000502"
-    },
-    {
-     "title": "한성숙 총리, 국가기후위기대응위원회 전체회의 주재",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T01:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000500"
-    },
-    {
-     "title": "국가기후위기대응위원회 전체회의 주재하는 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T01:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261209000501"
-    }
-   ]
-  },
-  {
    "keyword": "NHN 페이코 해킹 주가 급락",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-09T00:40:00.000Z",
+   "firstArticleAt": "2026-12-09T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "NHN페이코, 신분증 사본까지 탈탈 털렸다…606만 회원정보 유출 '날벼락...",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-09T02:08:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/09/2026120980064.html"
+    },
     {
      "title": "코스피, 美 금리 결정 앞두고 1% 가까이 하락...NHN 해킹 여파 10% 급락",
      "press": "m-economynews.com",
@@ -292,12 +202,6 @@
      "press": "hansbiz.co.kr",
      "publishedAt": "2026-12-09T01:06:00.000Z",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891932"
-    },
-    {
-     "title": "[특징주] NHN, 570만명 개인정보 유출 사고에 장 초반 10%대 급락",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016488079?sid=101"
     }
    ]
   }
