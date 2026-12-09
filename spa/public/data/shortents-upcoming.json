@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T01:17:46.605Z",
+ "builtAt": "2026-12-09T01:27:49.755Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "조희대 대법원장 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 63,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-09T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘, 與 '조희대 탄핵' 추진에 \"명백한 사법 파괴\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-09T01:22:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177557?division=NAVER"
+    },
+    {
+     "title": "탄핵안 발의 앞둔 조희대 대법원장, 출근길엔 묵묵부답",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-09T01:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2028826"
+    },
+    {
+     "title": "민주당 탄핵안 발의 당일까지 침묵 지킨 조희대 대법원장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-09T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164242?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "3분기 명목 GDP 29.7%↑ 최고 기록",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-08T23:50:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-08T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,28 +61,29 @@
      "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319468"
     },
     {
-     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑…47년 만 '최고'",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-09T01:14:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758370"
-    },
-    {
      "title": "한은 \"3분기 실질 GDP 성장률 1.1%\" 올해 1인당 국민소득 4만5000弗 전망",
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-09T01:14:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367258"
+    },
+    {
+     "title": "반도체 호황에 3분기 명목 GDP 29.7%↑…47년 만 '최고'",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-09T01:14:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758370"
     }
    ]
   },
   {
    "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T23:48:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-09T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,17 +108,55 @@
    ]
   },
   {
+   "keyword": "김민재 뮌헨, 프라하에 충격패",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-08T23:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"정말 창피한 경기력이었다\" 김민재 풀타임에도 안방서 5실점… 바이에...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-09T01:03:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149666"
+    },
+    {
+     "title": "19년간 챔스 1승도 없던 팀에 안방서 5실점이라니…바이에른 뮌헨 충격...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-09T01:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/529/0000079501"
+    },
+    {
+     "title": "김민재 대굴욕! '풀타임'에도 프라하에 3-5 충격패…뮌헨 13년 만의 불명...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-09T00:56:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/139/0002257198"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 고액후원자 논란",
    "sources": [
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 4,
    "press": 9,
-   "firstArticleAt": "2026-12-08T23:54:00.000Z",
+   "firstArticleAt": "2026-12-09T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주진우 \"한준호, 보좌진 부자에게 990만원 후원받고 채용\"…매관매직 의...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-09T01:20:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330608"
+    },
     {
      "title": "한준호에 등 돌린 민심…임명 반대 53.9%·찬성 24.5%",
      "press": "news.tf.co.kr",
@@ -97,53 +168,15 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-09T01:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009334563?sid=102"
-    },
-    {
-     "title": "한준호, 육아휴직 중 '나홀로 싱가폴 유학' 인정·사과…급여 반납도 검...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-09T01:10:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=133853"
-    }
-   ]
-  },
-  {
-   "keyword": "민지 배우 데뷔 확정 소식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-08T23:49:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[공식] 민지, 멤버 중 첫 신호탄 쏘나…‘응답하라’ 신작 물망에 어도...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-09T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286542"
-    },
-    {
-     "title": "뉴진스 민지, ‘응칠’ 작가와 손잡고 배우 데뷔?…어도어 “확정된 작...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-09T00:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149642"
-    },
-    {
-     "title": "뉴진스 민지, 배우 전향 하루 만에 '데뷔작 확정설'…\"연기 도전하고 싶...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-08T23:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643143"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1603,
-  "matched": 837,
-  "avgLeadMin": 584,
+  "flagged": 1597,
+  "matched": 832,
+  "avgLeadMin": 582,
   "recent": [
    {
     "keyword": "강원 산간 폭설",
