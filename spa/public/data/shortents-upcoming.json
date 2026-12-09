@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T04:59:13.291Z",
+ "builtAt": "2026-12-09T05:09:20.165Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,119 +11,211 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵안 제출",
+   "keyword": "조희대 대법원장 탄핵소추안",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 28,
-   "firstArticleAt": "2026-12-09T03:34:00.000Z",
+   "articles90": 71,
+   "recent20": 22,
+   "press": 44,
+   "firstArticleAt": "2026-12-09T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘, 조희대 탄핵 저지 총력전…철야농성·필리버스터 검토",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-09T04:56:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892092"
+     "title": "범여권 5당, 조희대 대법원장 탄핵안 발의",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-09T05:08:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259475"
     },
     {
-     "title": "대법원장 직무정지 땐 전원합의체 11명...재판·인사 영향은",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-09T04:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569901"
+     "title": "범여권 5당, 조희대 탄핵안 발의…가결시 헌정사 최초 [대법원장 탄핵 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-09T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005616607?sid=100"
     },
     {
-     "title": "조희대 대법원장 탄핵안 발의...국민의힘, 전면 필리버스터 맞불",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-09T04:50:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74183"
+     "title": "조희대 대법원장 탄핵소추 초읽기…헌재 결정까지 얼마나 걸릴까",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-09T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005452912?sid=102"
     }
    ]
   },
   {
-   "keyword": "먹는 임신중지약 허가",
+   "keyword": "철도노조 총파업",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-09T03:34:00.000Z",
+   "articles90": 32,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-09T03:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임신중지약 '미프진' 국내 첫 허가…낙태죄 헌법불합치 7년만",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-09T04:58:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261209500313"
+     "title": "철도지하철노조협의회 \"철도노조 총파업 지지\"",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-09T05:04:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086167"
     },
     {
-     "title": "먹는 임신중지약 '미프지미소', 내년 1분기 실제 처방 전망...이상사례 ...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-09T04:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788439"
+     "title": "오산시, 철도노조 파업 대비 비상 수송대책 마련",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016489021?sid=102"
     },
-    {
-     "title": "李대통령, 임신중지약 허가에 \"주장·고집만으로 다다르기 어려운 지점...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009335314?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "철도노조 10일 파업 예고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 10,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "철도노조 10일 무기한 파업 예고…코레일 막판 교섭에 열차 운행 촉각",
      "press": "jemin.com",
      "publishedAt": "2026-12-09T04:54:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=850931"
-    },
-    {
-     "title": "철도노조 총파업 초읽기",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218499?sid=102"
-    },
-    {
-     "title": "철도 노조 '총파업 D-1'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218498?sid=102"
     }
    ]
   },
   {
-   "keyword": "가족계획 시즌2 출연하는",
+   "keyword": "관세청 마약 밀수 전면전 선포",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T03:30:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-09T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배우 배두나, 철이의 빈자리와 인간다워지는 영수… '가족계획' 시즌2 제...",
-     "press": "withinnews.co.kr",
-     "publishedAt": "2026-12-09T04:36:00.000Z",
-     "link": "http://withinnews.co.kr/news/view.html?section=1&category=157&item=&no=41224"
+     "title": "관세청, 국경 사수 33개 공항·항만 총동원 '마약과의 전면전' 선포",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-09T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003494973?sid=102"
     },
+    {
+     "title": "마약 찾는 탐지견 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559959?sid=102"
+    },
+    {
+     "title": "관세청, 마약 밀매 전면전 선포 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559958?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "사관학교 폐교저지 규탄대회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 39,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-09T03:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, 사관학교 통합 반대 집회 동참… 국방위 법안 상정 앞두고 존...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-09T05:08:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612091406338160b3279dfb36_12"
+    },
+    {
+     "title": "장동혁 \"사관학교 폐교 막으려면 2028년 전에 정권 끝내야\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-09T05:02:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906078"
+    },
+    {
+     "title": "장동혁 \"사관학교 폐교, 우수 장교 양성 아닌 정치군인 만드는 것이 목...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-09T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000559970?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대기업",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-09T04:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대기업 17곳이 딥테크 스타트업과 손잡자…투자·납품 성과 쏟아져",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-09T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005616608?sid=101"
+    },
+    {
+     "title": "'사외이사 99.4%' 대기업 감사위…경영진 제소 요청 5건은 부결",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014372695?sid=101"
+    },
+    {
+     "title": "대기업 때려치우고 월 1000?…21살 왁싱숍 여사장 등장에 업계 발칵",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-09T04:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181693"
+    }
+   ]
+  },
+  {
+   "keyword": "박소연 기상캐스터",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-09T04:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박소연 기상캐스터, 17일 만에 알린 결혼",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-09T05:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261209135722748"
+    },
+    {
+     "title": "\"가족 중심의 작은 예식\"… 박소연 기상캐스터, 11월 결혼 뒤늦게 알려",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-09T05:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970366"
+    },
+    {
+     "title": "박소연 기상캐스터 이미 유부녀였다 “신랑은 평온을 안겨주는 사람”",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-09T04:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195685"
+    }
+   ]
+  },
+  {
+   "keyword": "가족계획 시즌2 주역들",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T03:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "더 단단해진 가족애와 복수 '가족계획' 시즌2 두 번째 계획",
      "press": "withinnews.co.kr",
@@ -131,52 +223,32 @@
      "link": "http://withinnews.co.kr/news/view.html?section=1&category=157&item=&no=41223"
     },
     {
-     "title": "'가족계획2', 쿠팡플레이 첫 시즌제…더 화려해진 두 번째 작전",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-09T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167284?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "6G 시장 점유율 20%",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-09T03:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배경훈 부총리 “AI시대가 요구하는 새로운 길 6G, 2030년까지 글로벌 점...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-09T04:52:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950228.html"
+     "title": "\"더 커진 세계관 기대\"...배두나·박병은·로몬·이수현 '가족계획2'",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-09T04:18:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=63484"
     },
     {
-     "title": "배경훈 \"6G가 피지컬 AI 시대 주도…2030년 시장점유율 20%\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-09T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016488980?sid=105"
-    },
-    {
-     "title": "배경훈 \"2030년 6G 네트워크 점유율 20% 도전…기술 투자 늘려달라\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-09T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005854135?sid=105"
+     "title": "찐옥수수 나눠 먹고 똘똘 뭉쳤다⋯'가족계획2', 도주 끝내고 추격 시작...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-09T03:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2658770"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1571,
-  "matched": 808,
+  "flagged": 1567,
+  "matched": 806,
   "avgLeadMin": 586,
   "recent": [
+   {
+    "keyword": "삼성전자 피지컬 AI 실증",
+    "hitKeyword": "삼성전자 모덱서스 베팅",
+    "hitAt": "2026-12-09T14:00:00+09:00",
+    "leadMin": 81
+   },
    {
     "keyword": "번역가",
     "hitKeyword": "글항아리 가짜 번역가",
@@ -228,12 +300,6 @@
    {
     "keyword": "3분기 명목 GDP 29.7%↑ 최고 기록",
     "hitKeyword": "日 GDP 6위 전망",
-    "hitAt": "2026-12-09T11:30:00+09:00",
-    "leadMin": 82
-   },
-   {
-    "keyword": "민지 배우 데뷔 확정 소식",
-    "hitKeyword": "민지 배우 데뷔설",
     "hitAt": "2026-12-09T11:30:00+09:00",
     "leadMin": 82
    }
