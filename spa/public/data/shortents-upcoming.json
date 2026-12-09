@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T02:18:08.589Z",
+ "builtAt": "2026-12-09T02:28:12.122Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "삼성 피지컬 AI 실증",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 83,
+   "recent20": 6,
+   "press": 75,
+   "firstArticleAt": "2026-12-09T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "통신 3사, '6G 비전 페스트 2026' 참가…피지컬 AI 받칠 차세대 네트워크...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-09T02:22:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906052"
+    },
+    {
+     "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-09T02:20:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579412001625"
+    },
+    {
+     "title": "삼성전자, SKT·KT와 손잡고 산업현장 '피지컬 AI' 실증 성공",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-09T02:18:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126490"
+    }
+   ]
+  },
+  {
+   "keyword": "가석방 없는 무기형 추진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 69,
+   "recent20": 9,
+   "press": 54,
+   "firstArticleAt": "2026-12-09T01:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법무부, 촉법소년 연령 14→13세 하향...'가석방 없는 무기형' 도입 추진",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-09T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395766?sid=100"
+    },
+    {
+     "title": "법무부 “촉법소년 연령 14→13세·가석방 없는 무기형 도입”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-09T02:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014319?sid=102"
+    },
+    {
+     "title": "무기징역에도 20년 뒤 가석방 가능성에 '벌벌'.. '가석방 없는 무기형' ...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-09T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087759?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "싼타페",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 38,
-   "recent20": 4,
-   "press": 38,
-   "firstArticleAt": "2026-12-09T00:49:00.000Z",
+   "articles90": 33,
+   "recent20": 0,
+   "press": 33,
+   "firstArticleAt": "2026-12-09T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 5,
    "press": 11,
-   "firstArticleAt": "2026-12-09T00:50:00.000Z",
+   "firstArticleAt": "2026-12-09T01:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오픈AI 신임 한국 대표에 정기현 전 LG전자 부사장",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-09T02:24:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261209500199"
+    },
     {
      "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장… 소비자·기업 사업 이원...",
      "press": "hankookilbo.com",
@@ -66,12 +136,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-09T02:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003487900?sid=105"
-    },
-    {
-     "title": "오픈AI 한국 대표에 정기현 전 LG전자 부사장…국내 사업 강화",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-09T02:12:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026120911065299241"
     }
    ]
   },
@@ -81,10 +145,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-09T00:58:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-09T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,10 +177,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T00:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-09T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -147,7 +211,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-09T01:04:00.000Z",
    "exclusive": false,
@@ -179,7 +243,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-09T01:06:00.000Z",
    "exclusive": false,
@@ -208,7 +272,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1595,
+  "flagged": 1597,
   "matched": 828,
   "avgLeadMin": 587,
   "recent": [
