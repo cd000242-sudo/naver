@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T00:57:40.072Z",
+ "builtAt": "2026-12-09T01:07:43.639Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "3분기 명목 GDP 29.7%↑ 최고 기록",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-08T23:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[인사이트 뉴스] 반도체가 끌어올린 한국 경제…명목 GDP 47년 만에 최고...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-09T01:00:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9350"
+    },
+    {
+     "title": "3분기 실질 GDP 성장률 1.1%…\"1인당 국민소득 4만5천불 가능\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014371729?sid=101"
+    },
+    {
+     "title": "3분기 성장률 1.1%...명목 GDP, 47년 만에 최고 상승",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444161?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-08T23:30:00.000Z",
+   "articles90": 35,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-08T23:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,73 +75,73 @@
    ]
   },
   {
-   "keyword": "김민재, 프라하에 3-5 패배",
+   "keyword": "조희대 대법원장 출근",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-08T23:30:00.000Z",
+   "articles90": 57,
+   "recent20": 8,
+   "press": 20,
+   "firstArticleAt": "2026-12-09T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민재 풀타임 뛰었는데…무려 5골이나 허용하더니 결국 '충격'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-09T00:56:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181582"
+     "title": "탄핵안 발의 앞둔 조희대 대법원장, 출근길 묵묵부답",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-09T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012309598?sid=102"
     },
     {
-     "title": "김민재 대굴욕! \"17cm나 작은 선수와 공중볼 경합조차 못 해\"…뮌헨 5실...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-09T00:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/139/0002257198"
+     "title": "조희대 대법원장, 탄핵소추안 발의 앞두고 침묵 출근",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-09T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014295?sid=102"
     },
     {
-     "title": "[챔피언스리그] '김민재 풀타임' 뮌헨, 안방서 프라하에 5골이나 내주고...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-09T00:52:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143450"
+     "title": "오늘 탄핵소추안 발의 앞둔 조희대… '묵묵부답' 출근",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-09T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000194962?sid=102"
     }
    ]
   },
   {
-   "keyword": "강원 산간 폭설",
+   "keyword": "김민재, 프라하에 3-5 패배",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-08T23:41:00.000Z",
+   "articles90": 24,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-08T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강원도 '대설 특보' 확대…무거운 '습설' 주의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-09T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934436?sid=102"
+     "title": "최저 평점 굴욕! 김민재 어쩌나…5실점 대참사→\"완전히 컨디션 잃은 듯...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-09T01:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000227897"
     },
     {
-     "title": "강원 향로봉 52.5cm '눈폭탄'…산지 모레까지 최대 70cm 폭설 예보",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-09T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218320?sid=102"
+     "title": "\"김민재 북한에 넘겨라\" 폭탄 발언! 현지팬 도 넘은 인신공격…\"배다른...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-09T01:02:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004473700"
     },
     {
-     "title": "강원 산지 70cm ↑ 폭설‥서울 12월 최장 강수",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-09T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001540910?sid=102"
+     "title": "나와야 할 땐 머뭇, 지켜야 할 땐 튀어 나가! '5실점 희생양' 김민재, 판...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-09T01:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000115693"
     }
    ]
   },
   {
    "keyword": "한준호 고액후원자 논란",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
    "recent20": 1,
@@ -138,14 +169,52 @@
      "link": "https://www.wikitree.co.kr/articles/1181606"
     }
    ]
+  },
+  {
+   "keyword": "민지 배우 데뷔 확정 소식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-08T23:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식] 민지, 멤버 중 첫 신호탄 쏘나…‘응답하라’ 신작 물망에 어도...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-09T01:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001286542"
+    },
+    {
+     "title": "뉴진스 민지, ‘응칠’ 작가와 손잡고 배우 데뷔?…어도어 “확정된 작...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-09T00:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149642"
+    },
+    {
+     "title": "뉴진스 민지, 배우 전향 하루 만에 '데뷔작 확정설'…\"연기 도전하고 싶...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-08T23:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643143"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1609,
-  "matched": 841,
-  "avgLeadMin": 590,
+  "flagged": 1605,
+  "matched": 839,
+  "avgLeadMin": 589,
   "recent": [
+   {
+    "keyword": "강원 산간 폭설",
+    "hitKeyword": "강원 산간 대설경보",
+    "hitAt": "2026-12-09T10:00:00+09:00",
+    "leadMin": 53
+   },
    {
     "keyword": "3분기 GDP 성장률 상향",
     "hitKeyword": "명목 GDP 성장률 최고",
@@ -199,12 +268,6 @@
     "hitKeyword": "김민재 실점 빌미",
     "hitAt": "2026-12-09T08:30:00+09:00",
     "leadMin": 5570
-   },
-   {
-    "keyword": "메가스피드 중국 정보기관",
-    "hitKeyword": "메가스피드 칩 유출 의혹",
-    "hitAt": "2026-12-09T08:00:00+09:00",
-    "leadMin": 23
    }
   ]
  }
