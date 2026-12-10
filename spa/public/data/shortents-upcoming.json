@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T02:08:04.968Z",
+ "builtAt": "2026-12-10T02:18:07.988Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
-  {
-   "keyword": "제네시스 G90 디자인 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 54,
-   "recent20": 9,
-   "press": 54,
-   "firstArticleAt": "2026-12-10T00:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제네시스, ‘더 뉴 G90’ 디자인 공개…차체 70㎜ 길어졌다",
-     "press": "datanews.co.kr",
-     "publishedAt": "2026-12-10T02:04:00.000Z",
-     "link": "http://www.datanews.co.kr/news/article.html?no=148103"
-    },
-    {
-     "title": "제네시스, 부분변경 '더 뉴 G90' 디자인 공개",
-     "press": "cnbizm.com",
-     "publishedAt": "2026-12-10T02:02:00.000Z",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324432"
-    },
-    {
-     "title": "제네시스, 그릴 없애고 MLA 헤드램프 적용한 '더 뉴 G90' 디자인 공개",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T02:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456263"
-    }
-   ]
-  },
   {
    "keyword": "한준호 장관 후보자",
    "sources": [
     "nate"
    ],
-   "articles90": 76,
-   "recent20": 69,
-   "press": 39,
-   "firstArticleAt": "2026-12-10T01:47:00.000Z",
-   "exclusive": true,
+   "articles90": 80,
+   "recent20": 79,
+   "press": 44,
+   "firstArticleAt": "2026-12-10T01:58:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 각종 논란에 “사회 탓하지 않겠다…모든 과정에서 콤플렉스”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735158?sid=100"
+     "title": "한준호 \"학력 콤플렉스 분명 있었다…저 자신 이기기 위해 애써\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T02:16:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788754"
     },
     {
-     "title": "한준호 “학력 콤플렉스 분명히 있었다…자신 이기려 애쓴 과정”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691440?sid=100"
+     "title": "자료 들어보이는 한준호 후보자",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374874?sid=100"
     },
     {
-     "title": "與 내부서도 한준호 논란 우려…김영진 “청문회 후 청와대가 결정”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768759?sid=100"
+     "title": "자료 넘기면서 답하는 한준호 후보자",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374875?sid=100"
     }
    ]
   },
@@ -80,24 +48,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 65,
+   "articles90": 45,
    "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-10T00:39:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-10T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "어쩌면 마지막 출근길?…탄핵안 표결 앞두고 침묵한 조희대",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063741?sid=100"
+    },
     {
      "title": "탄핵안 표결 앞둔 조희대 대법원장… 침묵 유지 [뉴시스Pic]",
      "press": "newsis.com",
      "publishedAt": "2026-12-10T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014374831?sid=102"
-    },
-    {
-     "title": "[헤럴드pic] 굳은 표정의 조희대 대법원장",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735143?sid=102"
     },
     {
      "title": "[헤럴드pic] 조희대 대법원장 ‘운명의 날’",
@@ -113,23 +81,23 @@
     "nate"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-12-10T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "특검, '활동비 의혹' 위철환 선관위원장 대행 참고인 조사",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-10T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541217?sid=102"
-    },
-    {
      "title": "특검, ‘활동비 부당지급 의혹’ 위철환 중앙선관위원장 직무대행 참고...",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-10T01:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012310531?sid=102"
+    },
+    {
+     "title": "특검, '활동비 의혹' 위철환 선관위원장 대행 참고인 조사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541217?sid=102"
     },
     {
      "title": "특검, 활동비 전용 의혹 관련 중앙선관위원장 대행 참고인 조사",
@@ -146,12 +114,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-10T00:42:00.000Z",
+   "firstArticleAt": "2026-12-10T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"조희대 탄핵? 일제 샴푸 사다 쓴 李대통령이 탄핵 0순위\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469820?sid=100"
+    },
     {
      "title": "[포토] 발언하는 장동혁 대표",
      "press": "view.asiae.co.kr",
@@ -163,21 +137,15 @@
      "press": "newstomato.com",
      "publishedAt": "2026-12-10T01:46:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323675&inflow=N"
-    },
-    {
-     "title": "장동혁 \"조희대 탄핵은 내란···헌재, 국회 통과 즉시 기각해야\"",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-10T01:34:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156478"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1349,
-  "matched": 675,
-  "avgLeadMin": 544,
+  "flagged": 1345,
+  "matched": 674,
+  "avgLeadMin": 532,
   "recent": [
    {
     "keyword": "나는 솔로",
