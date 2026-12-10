@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T17:44:30.249Z",
+ "builtAt": "2026-12-10T17:54:34.039Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,46 +11,14 @@
  "measured": 30,
  "candidates": [
   {
-   "keyword": "미국 셧다운 임시예산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T16:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T17:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
-    },
-    {
-     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
-    },
-    {
-     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000006"
-    }
-   ]
-  },
-  {
    "keyword": "조희대 대법원장 탄핵",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T16:22:00.000Z",
+   "firstArticleAt": "2026-12-10T16:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,6 +39,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T17:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445223?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 셧다운 임시예산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T16:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T17:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
+    },
+    {
+     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000006"
+    },
+    {
+     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
     }
    ]
   }
