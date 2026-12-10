@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T22:37:18.441Z",
+ "builtAt": "2026-12-10T22:47:21.673Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,78 +16,50 @@
     "signal.bz"
    ],
    "articles90": 22,
-   "recent20": 3,
+   "recent20": 7,
    "press": 20,
-   "firstArticleAt": "2026-12-10T21:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "네타냐후 시대 일단 막 내려…가디 아이젠코트, 이스라엘 새 총리 취임",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-10T22:36:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405913"
-    },
-    {
-     "title": "네타냐후 이스라엘 총리, 19년만에 권자에서 물러나...군 참모총장 출신...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-10T22:32:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261211072450652aaae0046f_30"
-    },
-    {
-     "title": "'19년 집권' 네타냐후 실각…이스라엘 아이젠코트 정부 출범",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-10T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982166?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "위성락 핵잠 협의 재개",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T21:13:00.000Z",
+   "firstArticleAt": "2026-12-10T21:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美국무장관 만난 위성락 안보실장 “신속한 핵잠 협의 재개 합의”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571817?sid=104"
+     "title": "이스라엘 아이젠코트 정부 출범⋯네타냐후 19년 집권 종식",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083129?sid=104"
     },
     {
-     "title": "위성락 \"한미, 핵잠·농축·재처리 협의 신속 재개 합의\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445260?sid=104"
+     "title": "아이젠코트 총리 취임... 이스라엘 어떻게 달라지나?",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617682?sid=104"
     },
     {
-     "title": "위성락 \"미국과 핵잠·농축 협의 재개...전작권 생산적 논의\"",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-10T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142566?sid=100"
+     "title": "이스라엘 아이젠코트 정부 출범... 네타냐후 퇴진",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-10T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539132?sid=104"
     }
    ]
   },
   {
    "keyword": "한준호 과장 의혹 사과",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-10T21:10:00.000Z",
+   "firstArticleAt": "2026-12-10T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“잘하고 계셔요♥”…청문회 도중 한준호에게 하트 보낸 사람, 알고 보...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T22:42:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182290"
+    },
     {
      "title": "野 사퇴 촉구에…한준호 \"신뢰 못 쌓아 송구, 실력엔 자부심\"",
      "press": "hankyung.com",
@@ -99,12 +71,71 @@
      "press": "mediatoday.co.kr",
      "publishedAt": "2026-12-10T22:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/006/0000139219?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "위성락 핵잠 협의 재개",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T21:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위성락 \"美와 핵잠·핵연료 농축 협의 신속 재개 합의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935191?sid=104"
     },
     {
-     "title": "\"왜 과거를 부풀릴까\"…공직 검증 논란으로 본 '자기과장'의 심리 기전",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377090?sid=100"
+     "title": "美국무장관 만난 위성락 안보실장 “신속한 핵잠 협의 재개 합의”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571817?sid=104"
+    },
+    {
+     "title": "위성락 \"한미, 핵잠·농축·재처리 협의 신속 재개 합의\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445260?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵심판 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T21:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 운명 가를 헌재 절차 시작…오늘 주심 배당",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364555?sid=102"
+    },
+    {
+     "title": "[뉴스초점] 헌정사상 첫 대법원장 탄핵심판 개시…조희대 직무정지",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T22:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935190?sid=102"
+    },
+    {
+     "title": "오세훈, 조희대 탄핵 가결에 “與, ‘민주’ 간판 달고 ‘반민주’ 길로...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735574?sid=102"
     }
    ]
   },
@@ -113,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T21:13:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T21:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북 외무성도 한미 NCG회의에 반발…“비핵화는 위헌, 우리의 적”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T22:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311255?sid=100"
+    },
     {
      "title": "북 외무성도 한미NCG에 반발…“비핵화는 우리의 적”",
      "press": "donga.com",
@@ -131,53 +168,15 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T21:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935186?sid=100"
-    },
-    {
-     "title": "북 외무성도 한미NCG에 반발…\"비핵화는 우리의 적\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377073?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "띠별 운세",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T21:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2026년 12월 11일 금요일 띠별 운세… 말띠 '대길', 소띠·...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-10T22:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086466"
-    },
-    {
-     "title": "[오늘의 띠별 운세] 2026년 12월 11일 금요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-10T21:56:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772348"
-    },
-    {
-     "title": "[AI] 오늘으 띠별 운세...2026.12.11(금요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-10T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69309"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1338,
-  "matched": 652,
-  "avgLeadMin": 498,
+  "flagged": 1337,
+  "matched": 650,
+  "avgLeadMin": 490,
   "recent": [
    {
     "keyword": "SF9 찬희, 1월 11일 입대",
