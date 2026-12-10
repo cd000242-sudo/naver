@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T10:21:14.538Z",
+ "builtAt": "2026-12-10T10:31:19.028Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 29,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 소추",
+   "keyword": "대법원장 탄핵 국회 의결",
    "sources": [
     "daum"
    ],
-   "articles90": 82,
-   "recent20": 82,
+   "articles90": 89,
+   "recent20": 45,
    "press": 58,
-   "firstArticleAt": "2026-12-10T10:06:00.000Z",
+   "firstArticleAt": "2026-12-10T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 \"탄핵소추 의결 유감…헌재서 부당성 밝히겠다\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560669?sid=102"
+     "title": "'국민' 5번·'헌법' 4번·'독립' 3번…조희대, 탄핵 부당성 호소",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144101?sid=102"
     },
     {
-     "title": "조희대 대법원장 대국민 담화문 발표",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-10T10:20:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467321"
+     "title": "민주당 “헌재, 탄핵소추안에 대한 엄중한 판단 내려줘야”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735498?sid=100"
     },
     {
-     "title": "[속보] 조희대 대법원장에 탄핵 소추의결서 송달…직무정지",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T10:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659597"
+     "title": "조희대, 탄핵안 처리에 “유감” 6가지 사유도 조목조목 반박",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-10T10:28:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261210500735"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 2,
-   "press": 45,
-   "firstArticleAt": "2026-12-10T09:00:00.000Z",
+   "articles90": 33,
+   "recent20": 1,
+   "press": 29,
+   "firstArticleAt": "2026-12-10T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조원태 \"누가 '준비됐는지'가 중요\"…통합 D-7, 호반 겨냥 견제구",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T10:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364468?sid=101"
+    },
     {
      "title": "조원태, 한진칼 지분 늘리는 호반에 견제구...\"꿈꾸는 사람과 준비된 사...",
      "press": "joongangenews.com",
@@ -65,12 +71,6 @@
      "press": "weekly.hankooki.com",
      "publishedAt": "2026-12-10T10:08:00.000Z",
      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198338"
-    },
-    {
-     "title": "한진칼 지분 경쟁에 조원태 \"항공업 꿈꾸는 사람과 준비된 사람 달라\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445065?sid=101"
     }
    ]
   },
@@ -79,15 +79,15 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-12-10T08:55:00.000Z",
+   "articles90": 31,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑, 北 연속 미사일 도발에 긴급 점검… “대응 제한 없다”",
+     "title": "靑, 北 연속 미사일 도발에 긴급 점검… “감시·대응 문제 없어\"",
      "press": "chosun.com",
      "publishedAt": "2026-12-10T10:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004014649?sid=100"
@@ -111,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
    "firstArticleAt": "2026-12-10T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주사에 락스 섞은 30대男, 구속…\"옆에서 반응 지켜봤다\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T10:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083090?sid=102"
+    },
     {
      "title": "\"죄송합니다\" 울먹이기도…락스 주사 방사선사 결국 구속",
      "press": "wowtv.co.kr",
@@ -125,16 +131,42 @@
      "link": "https://n.news.naver.com/mnews/article/215/0001275797?sid=102"
     },
     {
-     "title": "주사액에 락스 섞은 방사선사 구속…“도주 우려”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-10T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707888?sid=102"
+     "title": "주사액에 락스·주방세제 섞어…30대 방사선사 구속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310879?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 계급",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T09:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "순경 다음이 경위? 경찰 계급도 모르자…\"무슨 전문성\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524994?sid=100"
     },
     {
-     "title": "환자 주사액에 락스·세제 섞은 방사선사 구속…“도주 우려”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836334?sid=102"
+     "title": "경찰 계급 모르는 행안장관 후보자…“순경 다음 경위”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370343?sid=100"
+    },
+    {
+     "title": "\"순경 다음 경위\" 경찰 계급도 오답…보좌진 채용 \"대가성 없어\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-10T10:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982123?sid=100"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T08:55:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T09:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,46 +203,14 @@
    ]
   },
   {
-   "keyword": "벤투 감독 전북 선임",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T08:55:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘월드컵 16강’ 벤투 돌아온다…K리그1 전북현대 새 사령탑",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-10T10:14:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/658/0000163657"
-    },
-    {
-     "title": "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T10:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005651941"
-    },
-    {
-     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-10T09:34:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 대통령 활동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T08:52:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-10T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,14 +235,46 @@
    ]
   },
   {
+   "keyword": "벤투 감독 전북 선임",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T09:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘월드컵 16강’ 벤투 돌아온다…K리그1 전북현대 새 사령탑",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-10T10:14:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/658/0000163657"
+    },
+    {
+     "title": "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005651941"
+    },
+    {
+     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T09:34:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
+    }
+   ]
+  },
+  {
    "keyword": "미노이, DJ 펌킨 저격",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T08:57:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,34 +299,34 @@
    ]
   },
   {
-   "keyword": "수능 10년 응시 제한 법안 통과",
+   "keyword": "10대 여성 다리 밑 장난이었다",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T08:52:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T09:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘AI 커닝시 수능 10년 응시 제한’ 법안 국회 본회의 통과",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571686?sid=100"
+     "title": "술 취해 10대 여성 다리 밑으로 던져…20대 남성 ‘살인미수’ 체포",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310887?sid=102"
     },
     {
-     "title": "'수능 AI 커닝시 10년 응시 제한' 법안 국회 본회의 통과",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935034?sid=100"
+     "title": "10대 여성 다리 밑으로 던진 어이상실 20대…\"술 취해 장난\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T09:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788831"
     },
     {
-     "title": "수능서 AI 악용 부정행위 시 10년 간 응시 제한",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-10T09:10:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62075"
+     "title": "술 취해 10대 여성 다리 밑으로 떨어뜨린 20대…\"장난이었다\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364443?sid=102"
     }
    ]
   },
@@ -331,77 +363,13 @@
    ]
   },
   {
-   "keyword": "민희진 다니엘 공방",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'330억 소송' 어도어 vs 다니엘, 민희진 효과 두고 평행선…재판부 \"구체...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-10T09:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055963"
-    },
-    {
-     "title": "어도어 측 “민희진 대체 가능” vs 다니엘 측 “같은 성과 못 내”…법...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776335?sid=102"
-    },
-    {
-     "title": "\"민희진 없이도 뉴진스는 성공했을까?\"…어도어vs다니엘 재판의 화두 [M...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T09:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132268"
-    }
-   ]
-  },
-  {
-   "keyword": "10억",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T09:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[코인 이슈 예측] 프리딕트펀(PREDICT) FDV 10억 달러 돌파 확률 26%…하...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "http://coinreaders.com/277731"
-    },
-    {
-     "title": "이태복 성남시체육회장 '출사표' ... 종목단체 중심 운영 · 후원 10억 원...",
-     "press": "siminsori.com",
-     "publishedAt": "2026-12-10T10:02:00.000Z",
-     "link": "https://www.siminsori.com/news/articleView.html?idxno=402778"
-    },
-    {
-     "title": "수원특례시, 사랑의 온도탑 100도 향해…10억원 모금 돌입",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-10T10:00:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892901"
-    }
-   ]
-  },
-  {
    "keyword": "지수",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-10T09:04:00.000Z",
    "exclusive": false,
@@ -460,41 +428,105 @@
    ]
   },
   {
-   "keyword": "10대 여성 다리 밑 장난이었다",
+   "keyword": "10억",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T09:06:00.000Z",
+   "firstArticleAt": "2026-12-10T09:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "10대 여성 다리 밑으로 던진 어이상실 20대…\"술 취해 장난\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T09:52:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788831"
+     "title": "[코인 이슈 예측] 프리딕트펀(PREDICT) FDV 10억 달러 돌파 확률 26%…하...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-10T10:10:00.000Z",
+     "link": "http://coinreaders.com/277731"
     },
     {
-     "title": "술 취해 10대 여성 다리 밑으로 떨어뜨린 20대…\"장난이었다\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-10T09:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364443?sid=102"
+     "title": "이태복 성남시체육회장 '출사표' ... 종목단체 중심 운영 · 후원 10억 원...",
+     "press": "siminsori.com",
+     "publishedAt": "2026-12-10T10:02:00.000Z",
+     "link": "https://www.siminsori.com/news/articleView.html?idxno=402778"
     },
     {
-     "title": "\"취중 장난이었다\"는데...CCTV엔 \"女 번쩍 들어서 던졌다\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-10T09:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275790?sid=102"
+     "title": "수원특례시, 사랑의 온도탑 100도 향해…10억원 모금 돌입",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892901"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 10년 응시 제한 법안 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T09:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘AI 커닝시 수능 10년 응시 제한’ 법안 국회 본회의 통과",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571686?sid=100"
+    },
+    {
+     "title": "'수능 AI 커닝시 10년 응시 제한' 법안 국회 본회의 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935034?sid=100"
+    },
+    {
+     "title": "수능서 AI 악용 부정행위 시 10년 간 응시 제한",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-10T09:10:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62075"
+    }
+   ]
+  },
+  {
+   "keyword": "민희진 다니엘 공방",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T09:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'330억 소송' 어도어 vs 다니엘, 민희진 효과 두고 평행선…재판부 \"구체...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-10T09:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055963"
+    },
+    {
+     "title": "어도어 측 “민희진 대체 가능” vs 다니엘 측 “같은 성과 못 내”…법...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776335?sid=102"
+    },
+    {
+     "title": "\"민희진 없이도 뉴진스는 성공했을까?\"…어도어vs다니엘 재판의 화두 [M...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T09:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132268"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1352,
+  "flagged": 1351,
   "matched": 654,
   "avgLeadMin": 514,
   "recent": [
