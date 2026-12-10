@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T01:27:46.858Z",
+ "builtAt": "2026-12-10T01:37:50.315Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,148 +8,190 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "조희대 탄핵안 표결",
+   "keyword": "제네시스 더 뉴 G90 디자인 공개",
    "sources": [
-    "signal.bz"
+    "nate"
+   ],
+   "articles90": 58,
+   "recent20": 12,
+   "press": 58,
+   "firstArticleAt": "2026-12-10T00:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제네시스, '더 뉴 G90' 디자인 공개...車업계 '럭셔리 경쟁'은?",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-10T01:36:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173931"
+    },
+    {
+     "title": "제네시스, '더 뉴 G90' 디자인 최초 공개…럭셔리 플래그십 세단 완성도...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-10T01:36:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512866"
+    },
+    {
+     "title": "제네시스 '더 뉴 G90' 디자인 공개…그릴 지우고 램프로 브랜드 얼굴 새...",
+     "press": "the-pr.co.kr",
+     "publishedAt": "2026-12-10T01:36:00.000Z",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63694"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 조희대 대법원장",
+   "sources": [
+    "signal.bz",
+    "nate"
    ],
    "articles90": 68,
-   "recent20": 25,
-   "press": 43,
-   "firstArticleAt": "2026-12-09T23:58:00.000Z",
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-10T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與 \"국회법 절차 따라 대법원장 탄핵안 처리\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T01:26:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777762"
-    },
-    {
-     "title": "與 \"조희대 탄핵안 본회의 표결 대비 오후 3시부터 경내 대기\"",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-10T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033886?sid=100"
-    },
-    {
-     "title": "한병도, 曺탄핵안에 \"사법부 수장 개인의 헌법적 책임 문제\"",
+     "title": "출근하는 조희대 대법원장",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490764?sid=100"
+     "publishedAt": "2026-12-10T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016490808?sid=102"
+    },
+    {
+     "title": "탄핵안 표결 앞둔 조희대‥출근길 질문에 '묵묵부답'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541213?sid=102"
+    },
+    {
+     "title": "[포토] ‘헌정사 최초’ 될까…탄핵안 표결 앞둔 조희대 출근길 ‘묵묵...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836206?sid=100"
     }
    ]
   },
   {
-   "keyword": "5호선 운행 중단",
+   "keyword": "산업은행 해킹 정보유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 2,
-   "press": 41,
-   "firstArticleAt": "2026-12-09T23:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지하철 5호선, 광나루역 연기로 운행 중단",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T01:20:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297897"
-    },
-    {
-     "title": "[현장 포토] 5호선 광나루역 한때 운행 중단…빗속 출근길 천호역 일대...",
-     "press": "hanyangeconomy.com",
-     "publishedAt": "2026-12-10T01:08:00.000Z",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80159"
-    },
-    {
-     "title": "연기로 중단됐던 5호선 열차 운행 재개…선로 확인 완료",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T01:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100051?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "박진영, 독립유공자 후손에 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
+   "articles90": 25,
    "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-09T23:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박진영, 독립유공자 후손에 5100만원 기부… ‘유퀴즈’ 상금까지",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210696?sid=102"
-    },
-    {
-     "title": "시청률 14.3% 찍더니 통 큰 결단… ‘김태웅’ 박진영의 뜻밖의 행보에...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-10T01:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286810"
-    },
-    {
-     "title": "김유정X박진영 ‘100일의 거짓말’ 종영했는데…넷플릭스 글로벌 역주행...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-10T01:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195917"
-    }
-   ]
-  },
-  {
-   "keyword": "한미 핵협의그룹 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T00:03:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-10T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한미, 제7차 핵협의그룹 회의…북핵 억제 실행체계 강화",
+     "title": "'산업은행 해킹' 17개국 IP 확인…주민등록번호 등 유출",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-10T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982040?sid=102"
+    },
+    {
+     "title": "산업은행 해킹에 17개국·지역 IP…216명 정보 유출",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-10T01:30:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55751"
+    },
+    {
+     "title": "'고객정보 유출' 산업은행 해킹에 17개국 IP 동원…금융위 보고까지 23시...",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-10T01:28:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51348"
+    }
+   ]
+  },
+  {
+   "keyword": "국가사이버안보전략 발표",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T00:08:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "청와대, 해킹·개인정보 유출 속 범부처 합동 국가 사이버 안보 전략 발...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-10T01:26:00.000Z",
+     "link": "http://www.breaknews.com/1258477"
+    },
+    {
+     "title": "靑 안보실, ‘국가사이버안보전략’ 발표… AI로 위협 선제 차단·기반...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-10T01:20:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261210101148397f"
+    },
+    {
+     "title": "李정부 국가사이버안보전략 발표…민·관·군 간 신속 정보 공유",
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-10T01:10:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093460"
-    },
-    {
-     "title": "한미, 북핵 대응 공조 강화…\"북한 비핵화 변함없는 공동 목표\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-10T01:10:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173875"
-    },
-    {
-     "title": "한미 “北 비핵화 변함없다”…美의회는 전작권 ‘견제’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735088?sid=100"
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093489"
     }
    ]
   },
   {
-   "keyword": "장동혁 대표 발언",
+   "keyword": "서울지하철",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 24,
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-10T00:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 지하철 5호선 광나루역 열차 운행 재개…연기 진압 완료",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182047?sid=102"
+    },
+    {
+     "title": "서울지하철 5호선 광나루역 화재로 운행 중단…군자~강동 양방향 운행 ...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-10T01:32:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379216"
+    },
+    {
+     "title": "서울 지하철 5호선 광나루역 연기 사고…출근길 교통 혼란, 오전 9시 3분...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-10T00:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851071"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 25,
    "recent20": 1,
-   "press": 12,
+   "press": 13,
    "firstArticleAt": "2026-12-10T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"조희대 탄핵은 내란···헌재, 국회 통과 즉시 기각해야\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-10T01:34:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156478"
+    },
     {
      "title": "장동혁 \"조희대 탄핵안 통과 즉시 기각해야…이재명 재판 재개하라\"",
      "press": "kado.net",
@@ -161,22 +203,207 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-10T00:58:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448910"
+    }
+   ]
+  },
+  {
+   "keyword": "정책조정회의 한병도 원내대표 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T00:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한병도 “탄핵소추안 처리할 것…국민의힘 표결 임하라”",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-10T01:08:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261210500167"
     },
     {
-     "title": "장동혁 \"曺 탄핵, 헌정사 흑역사로 기록될 것…李 재판 재개해야\"",
+     "title": "한병도, 조희대 탄핵 표결 앞두고 野 압박…\"본회의 표결 임해야\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T01:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210095344144"
+    },
+    {
+     "title": "[포토] 더불어민주당 정책조정회의",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T00:50:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004073"
+    }
+   ]
+  },
+  {
+   "keyword": "나는 솔로",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T00:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남의 계약결혼이 끝나는데, 왜 내가 아쉬울까",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-10T01:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/047/0002539010"
+    },
+    {
+     "title": "나는솔로 34기 최커·현커 결과",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-10T01:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612100182"
+    },
+    {
+     "title": "‘나는 솔로’ 34기, 영식♥영숙·영호♥현숙 최종 커플..두 쌍 탄생",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-10T01:04:00.000Z",
+     "link": "http://www.breaknews.com/1258465"
+    }
+   ]
+  },
+  {
+   "keyword": "노동자",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김포시, 경비·청소 노동자 휴게시설 규제 개선… 행안부 최우수상",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001082784?sid=102"
+    },
+    {
+     "title": "건설노동자 자녀 대학 등록금 전액 지원…14일부터 장학생 모집",
+     "press": "idsn.co.kr",
+     "publishedAt": "2026-12-10T01:20:00.000Z",
+     "link": "https://idsn.co.kr/news/view/1065575864478827"
+    },
+    {
+     "title": "그들은 왜 철도노조에 힘을 실어줬나…교육·지자체 노동자까지 연대",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182045?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 시계 착용 한준호 후보자",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-10T01:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'李대통령 시계' 찬 한준호, 학력·경력 의혹 취재진 질문에 '묵묵부답...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T01:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337143?sid=100"
+    },
+    {
+     "title": "이재명 대통령 시계 착용한 한준호 행안부 장관 후보자",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374545?sid=100"
+    },
+    {
+     "title": "이재명 대통령 손목시계 착용한 한준호 후보자",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337043?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "확대거시경제금융회의 이형일 부총리",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-10T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토]확대거시경제금융회의 모두발언하는 이형일 부총리",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423237?sid=100"
+     "publishedAt": "2026-12-10T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423240?sid=101"
+    },
+    {
+     "title": "[포토]이형일 부총리, 확대거시경제금융회의 모두발언",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423239?sid=101"
+    },
+    {
+     "title": "[포토] 확대거시경제금융회의",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423234?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1357,
-  "matched": 679,
-  "avgLeadMin": 563,
+  "flagged": 1360,
+  "matched": 682,
+  "avgLeadMin": 561,
   "recent": [
+   {
+    "keyword": "노사 총파업 유보",
+    "hitKeyword": "철도 총파업 유보",
+    "hitAt": "2026-12-10T10:30:00+09:00",
+    "leadMin": 193
+   },
+   {
+    "keyword": "철도 총파업 유보",
+    "hitKeyword": "철도 총파업 유보",
+    "hitAt": "2026-12-10T10:30:00+09:00",
+    "leadMin": 183
+   },
+   {
+    "keyword": "박진영, 5100만원 유공자 기부",
+    "hitKeyword": "박진영 5100만원 기부",
+    "hitAt": "2026-12-10T10:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "이강인 1-1 무승부 기록",
+    "hitKeyword": "아틀레티코 PSV 무승부",
+    "hitAt": "2026-12-10T10:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "박진영, 독립유공자 후손에 기부",
+    "hitKeyword": "박진영 5100만원 기부",
+    "hitAt": "2026-12-10T10:30:00+09:00",
+    "leadMin": 42
+   },
    {
     "keyword": "광나루역",
     "hitKeyword": "광나루역 화재",
@@ -205,36 +432,6 @@
     "keyword": "장신영 아들, 중앙대·동국대 합격",
     "hitKeyword": "장신영 아들 대학 합격",
     "hitAt": "2026-12-10T09:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "배당",
-    "hitKeyword": "삼성전자 배당 매수 기대",
-    "hitAt": "2026-12-10T08:30:00+09:00",
-    "leadMin": 3081
-   },
-   {
-    "keyword": "이강인 1-1 무승부",
-    "hitKeyword": "이강인 극장골 불발",
-    "hitAt": "2026-12-10T08:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "유하나, 징역 구형 당일 논란 삭제",
-    "hitKeyword": "유하나 음주 게시물 논란",
-    "hitAt": "2026-12-10T08:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "한준호 조종사 시험 발언 논란",
-    "hitKeyword": "세종 흉기살해 발언 논란",
-    "hitAt": "2026-12-10T08:00:00+09:00",
-    "leadMin": 3353
-   },
-   {
-    "keyword": "나는 솔로",
-    "hitKeyword": "나는솔로 34기 최종선택",
-    "hitAt": "2026-12-10T08:00:00+09:00",
     "leadMin": 23
    }
   ]
