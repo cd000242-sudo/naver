@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T14:02:46.653Z",
+ "builtAt": "2026-12-10T14:12:50.771Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 14,
-   "press": 46,
-   "firstArticleAt": "2026-12-10T12:34:00.000Z",
+   "articles90": 65,
+   "recent20": 13,
+   "press": 43,
+   "firstArticleAt": "2026-12-10T12:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵에 대법관회의 이르면 11일 개최… 권한대행 체제 대응 주...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T14:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456591"
+     "title": "로이터 \"군사정권도 못한 대법원장 탄핵안 통과\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T14:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776390?sid=102"
     },
     {
-     "title": "참여연대 \"대법원장 탄핵안 졸속 추진…사회적 갈등 우려\"",
+     "title": "외신, 조희대 대법원장 탄핵 긴급 타전… FT “李대통령과 사법부 충돌...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-10T14:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210905?sid=102"
+    },
+    {
+     "title": "외신, 조희대 탄핵안 가결 긴급 타전···“여당·사법부 갈등 고조”",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423730?sid=100"
-    },
-    {
-     "title": "조희대 대법원장 탄핵안 가결, 헌정사상 '첫 탄핵심판'",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-10T13:58:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248478"
+     "publishedAt": "2026-12-10T14:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423733?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 14,
-   "press": 22,
+   "articles90": 26,
+   "recent20": 8,
+   "press": 23,
    "firstArticleAt": "2026-12-10T13:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 11월 CPI 전월비 0.1% 하락…연준 금리 인상 직후 물가 둔화 신호",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-10T14:10:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131565"
+    },
     {
      "title": "[종합] 美 11월 CPI 3.7% 상승·근원물가 2.9%로 가속…연준 추가 긴축 전...",
      "press": "newspim.com",
@@ -65,12 +71,6 @@
      "press": "coinreaders.com",
      "publishedAt": "2026-12-10T13:58:00.000Z",
      "link": "http://coinreaders.com/277770"
-    },
-    {
-     "title": "美 11월 소비자물가 전월 대비 0.1%↓…예상치 부합",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T13:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571718?sid=104"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T12:38:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T13:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T12:39:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T12:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T12:33:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T12:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,10 +173,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
+  "flagged": 1342,
   "matched": 658,
-  "avgLeadMin": 548,
+  "avgLeadMin": 559,
   "recent": [
+   {
+    "keyword": "우리카드 2연승",
+    "hitKeyword": "우리카드 연승 마감",
+    "hitAt": "2026-12-10T23:00:00+09:00",
+    "leadMin": 7538
+   },
    {
     "keyword": "강원 16강 진출",
     "hitKeyword": "레알 챔스 16강 직행",
@@ -230,12 +236,6 @@
     "hitKeyword": "구로 10대 여성 추락",
     "hitAt": "2026-12-10T22:30:00+09:00",
     "leadMin": 28
-   },
-   {
-    "keyword": "기사",
-    "hitKeyword": "청담동 배달기사 집단행동",
-    "hitAt": "2026-12-10T22:00:00+09:00",
-    "leadMin": 3771
    }
   ]
  }
