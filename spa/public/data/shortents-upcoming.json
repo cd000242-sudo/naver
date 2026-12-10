@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T03:58:42.021Z",
+ "builtAt": "2026-12-10T04:08:45.373Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,35 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "한준호 경력 과장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 58,
-   "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-10T02:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “학력 콤플렉스 있었다…재직한 회사서 열등감 느껴”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063854?sid=100"
-    },
-    {
-     "title": "한준호, 전북체전 1위·태권도 3단 과장 인정… 경찰 계급도 제대로 답...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-10T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087821?sid=100"
-    },
-    {
-     "title": "한준호 청문회...꼬리 무는 의혹 답변은? ② [시사정각]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444888?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "경찰 계급",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 36,
-   "firstArticleAt": "2026-12-10T02:32:00.000Z",
+   "articles90": 36,
+   "recent20": 5,
+   "press": 35,
+   "firstArticleAt": "2026-12-10T02:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 인종차별 발언 \"죄송하고 부끄러웠다\"…경찰 계급은 정확히 답...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-10T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139201?sid=100"
+    },
+    {
+     "title": "“순경, 경위, 경감, 경정”…한준호, 경찰 계급 묻자 경장·경사 빠뜨려",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776012?sid=100"
+    },
     {
      "title": "한준호, 경찰 계급·조정교부금 질문에 잇단 오답",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002444889?sid=102"
-    },
-    {
-     "title": "한준호, 전북체전 1위·태권도 3단 과장 인정… 경찰 계급도 제대로 답...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-10T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087821?sid=100"
-    },
-    {
-     "title": "여야, 한준호 청문회서 '경찰 계급' 설전…한준호 \"순경부터 경위, 경감...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375252?sid=100"
     }
    ]
   },
@@ -79,30 +48,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 36,
-   "recent20": 2,
+   "articles90": 35,
+   "recent20": 4,
    "press": 30,
-   "firstArticleAt": "2026-12-10T02:33:00.000Z",
+   "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오후 4시 본회의서 '조희대 탄핵안' 표결 처리…의장측 \"절차 준수\"(종합...",
+     "title": "조희대 탄핵안, 오후 4시 표결... 대법원장 탄핵 임박",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423380?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 표결 임박…범여권·사법부 정면충돌",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-10T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/611926?ref=naver"
+    },
+    {
+     "title": "조희대 탄핵안 오후 4시께 표결 처리…사상 초유 대법원장 탄핵심판 눈...",
      "press": "news1.kr",
      "publishedAt": "2026-12-10T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009337620?sid=100"
-    },
-    {
-     "title": "국회 본회의 오후 4시 개의…‘조희대 탄핵안’ 표결 예정",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063853?sid=100"
-    },
-    {
-     "title": "국회, 오후 4시 본회의 개최…조희대 대법원장 탄핵안 표결 예정",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T03:38:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100102?mtm_campaign=naver"
     }
    ]
   },
@@ -111,13 +80,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 23,
+   "articles90": 20,
    "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-10T02:29:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-10T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“난 저주하지 않아” 이혜영, 전 남편 이상민 저격 아닌 눈물의 고백…...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T04:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132129"
+    },
     {
      "title": "언론사 단전·단수 지시 이상민…대법, ‘내란중요임무 종사’ 14일 선고...",
      "press": "biz.heraldcorp.com",
@@ -129,12 +104,6 @@
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-10T03:36:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230899"
-    },
-    {
-     "title": "대법원, 이상민 사건 14일 선고... 전원합의체에서 소부로",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-10T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539040?sid=102"
     }
    ]
   },
@@ -143,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T02:29:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-10T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신임 방위사업청장에 김일동 차장 임명, 청와대 \"방산 강국 이끌 적임자...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-10T04:02:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454170"
+    },
     {
      "title": "李대통령, 신임 방위사업청장에 김일동 차장 임명",
      "press": "dt.co.kr",
@@ -161,12 +136,6 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-10T03:44:00.000Z",
      "link": "https://www.viva100.com/article/20261210500617"
-    },
-    {
-     "title": "신임 방사청장에 김일동 임명…개청준비단 거친 방위사업 전문가",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-10T03:22:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317401"
     }
    ]
   },
@@ -177,28 +146,28 @@
    ],
    "articles90": 19,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T02:35:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-10T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민성장펀드 출범 1년…내년 40조원 규모 금융지원 추진[한 컷]",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-10T03:42:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121011544822003"
+     "title": "국민성장펀드 내년 40조…대출보다 투자 확대",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-10T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/611833?ref=naver"
     },
     {
-     "title": "이억원·서정진, 국민성장펀드의 지속 가능한 성장 전략 모색[한 컷]",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-10T03:42:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121012000197496"
+     "title": "국민성장펀드, AI 보안·핵심광물 등 6대 분야 투자 확대",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-10T04:00:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269516"
     },
     {
-     "title": "로봇부터 핵심광물까지…국민성장펀드, 3차 프로젝트로 보폭 넓힌다",
+     "title": "이억원 “국민성장펀드 내년 40조원 공급…성장 결실 맺어야”",
      "press": "joseilbo.com",
-     "publishedAt": "2026-12-10T03:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395881?sid=101"
+     "publishedAt": "2026-12-10T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395882?sid=101"
     }
    ]
   },
@@ -207,72 +176,148 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T02:35:00.000Z",
+   "articles90": 12,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "재사용발사체 발사장 고흥으로 확정",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-10T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/611900?ref=naver"
+    },
+    {
+     "title": "전남광주특별시, 1조 원대 제2우주센터 고흥 유치 확정",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-10T03:58:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027558"
+    },
     {
      "title": "공영민 고흥군수, 우주항공도시 완성 속도…제2우주센터 고흥 유치 확정",
      "press": "sentv.co.kr",
      "publishedAt": "2026-12-10T03:54:00.000Z",
      "link": "https://www.sentv.co.kr/article/view/sentv202612100126"
-    },
-    {
-     "title": "1조 원대 제2우주센터 고흥 확정…2034년 시설 구축 목표",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T03:52:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100106?mtm_campaign=naver"
-    },
-    {
-     "title": "고흥에 1조 원대 제2우주센터 들어선다…국가 우주발사 거점 확대",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218946?sid=102"
     }
    ]
   },
   {
-   "keyword": "주사액에 락스 섞은 방사선사",
+   "keyword": "이형일 증안펀드 가동",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T02:52:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T02:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주사액에 락스 섞은 방사선사 구속심사…\"병원장에 불만\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934903?sid=102"
+     "title": "정부 \"증안펀드 가동 준비 차질 없이 진행\"",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-10T03:44:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5068296"
     },
     {
-     "title": "주사액에 락스 섞은 방사선사 구속 심사···\"병원장에게 불만 있어 범...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T03:52:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245681"
+     "title": "美 금리 인상에 이형일 \"증안펀드 가동 준비 차질없이 진행\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-10T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548653?sid=101"
     },
     {
-     "title": "[속보] 주사액에 락스 섞은 방사선사 구속심사 종료…\"병원장에게 불만...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-10T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411223?sid=102"
+     "title": "이형일 \"금리 상승기 채무조정 확대…증안펀드 준비도 차질없이\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275706?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "안창호 인권위원장 사퇴와 지지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T02:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안창호 인권위원장 사퇴 촉구와 지지",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491303?sid=102"
+    },
+    {
+     "title": "인권의날 또 아수라장…안창호, '尹 방어권' 사과 계획 없어(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375215?sid=102"
+    },
+    {
+     "title": "인권위원장을 향한 사퇴 촉구와 지지 손팻말",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491296?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 후보자 자료 준비 중입니다.",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"학력 콤플렉스 분명 있었다\"…경력·이력 의혹도 해명(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375253?sid=100"
+    },
+    {
+     "title": "[속보] 주진우 \"인공위성 알고리즘 개발했냐?\".. 한준호 답변은",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-10T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049460?sid=100"
+    },
+    {
+     "title": "“경찰계급 말해달라” 기습 질문에 한준호가 당황하면 꺼낸 말 (영상)",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T03:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182062"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1331,
-  "matched": 662,
-  "avgLeadMin": 513,
+  "flagged": 1326,
+  "matched": 659,
+  "avgLeadMin": 502,
   "recent": [
+   {
+    "keyword": "안세영 미야자키 역전승",
+    "hitKeyword": "안세영 미야자키 역전승",
+    "hitAt": "2026-12-10T13:00:00+09:00",
+    "leadMin": 42
+   },
+   {
+    "keyword": "안세영 미야자키 2-1 역전승",
+    "hitKeyword": "안세영 미야자키 역전승",
+    "hitAt": "2026-12-10T13:00:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "이혼",
     "hitKeyword": "굿파트너2 이혼 전략",
@@ -320,18 +365,6 @@
     "hitKeyword": "철도 총파업 유보",
     "hitAt": "2026-12-10T10:30:00+09:00",
     "leadMin": 193
-   },
-   {
-    "keyword": "철도 총파업 유보",
-    "hitKeyword": "철도 총파업 유보",
-    "hitAt": "2026-12-10T10:30:00+09:00",
-    "leadMin": 183
-   },
-   {
-    "keyword": "박진영, 5100만원 유공자 기부",
-    "hitKeyword": "박진영 5100만원 기부",
-    "hitAt": "2026-12-10T10:30:00+09:00",
-    "leadMin": 53
    }
   ]
  }
