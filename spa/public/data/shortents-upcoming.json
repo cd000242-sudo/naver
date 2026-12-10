@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T17:14:14.937Z",
+ "builtAt": "2026-12-10T17:24:21.137Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,38 +10,6 @@
  },
  "measured": 30,
  "candidates": [
-  {
-   "keyword": "조희대 대법원장 가결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T15:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 대법원장 탄핵안 가결…\"사유 부당, 심판서 밝히겠다\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T16:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778817"
-    },
-    {
-     "title": "청와대, 조희대 탄핵안 통과에 \"헌법기관의 고유 권한 존중\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445213?sid=100"
-    },
-    {
-     "title": "[사설] 대법원장 탄핵안 가결한 與, 후대가 엄정히 판단할 것",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T16:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890605?sid=110"
-    }
-   ]
-  },
   {
    "keyword": "미국 셧다운 임시예산",
    "sources": [
@@ -55,22 +23,54 @@
    "capped": false,
    "samples": [
     {
-     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
-    },
-    {
      "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T16:37:00.000Z",
      "link": "https://www.newspim.com/news/view/20261211000006"
     },
     {
+     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
+    },
+    {
      "title": "'이란 전쟁 예산 갈등' 미 의회, 셧다운 방지용 임시예산 처리 선회",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T16:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445211?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 가결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T15:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'87년 헌법' 첫 대법원장 탄핵소추...헌재, 이르면 오늘 주심 배당",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T17:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445223?sid=102"
+    },
+    {
+     "title": "조희대 대법원장 탄핵안 가결…\"사유 부당, 심판서 밝히겠다\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-10T16:46:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778817"
+    },
+    {
+     "title": "청와대, 조희대 탄핵안 통과에 \"헌법기관의 고유 권한 존중\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445213?sid=100"
     }
    ]
   },
