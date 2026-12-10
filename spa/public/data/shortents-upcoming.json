@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T22:07:07.654Z",
+ "builtAt": "2026-12-10T22:17:10.857Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "네타냐후",
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 43,
-   "recent20": 5,
-   "press": 38,
-   "firstArticleAt": "2026-12-10T20:38:00.000Z",
+   "articles90": 42,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-10T20:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 네타냐후 실각⋯참모총장 출신 아이젠코트 총리 취임",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659631"
+     "title": "19년 집권한 네타냐후 결국 실각…최장수 총리가 권력을 잃은 이유",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T22:16:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182282"
     },
     {
-     "title": "이스라엘 15대 총리에 아이젠코트 … 19년 네타냐후 시대 막 내려",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150012.html"
+     "title": "이스라엘 네타냐후 시대 막 내려… 아이젠코트 새 총리 취임",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T22:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456625"
     },
     {
-     "title": "아이젠코트, 이스라엘 총리 취임…네타냐후 4년 만에 퇴진(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T21:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339306?sid=104"
+     "title": "실각된 네타냐후 이스라엘 총리 \"새 연정 생각보다 빨리 무너질 것\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617675?sid=104"
     }
    ]
   },
@@ -48,30 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T20:40:00.000Z",
+   "articles90": 23,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-10T20:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘 정권 교체에 美 대이란 전쟁 출구 전략, 종전 아닌 '승리 포장...",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-10T22:14:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42182"
+    },
+    {
+     "title": "실각된 네타냐후 이스라엘 총리 \"새 연정 생각보다 빨리 무너질 것\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617675?sid=104"
+    },
     {
      "title": "이스라엘 네타냐후 실각⋯참모총장 출신 아이젠코트 총리 취임",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-10T22:04:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2659631"
-    },
-    {
-     "title": "이스라엘 15대 총리에 아이젠코트 … 19년 네타냐후 시대 막 내려",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150012.html"
-    },
-    {
-     "title": "아이젠코트, 이스라엘 총리 취임…네타냐후 4년 만에 퇴진(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T21:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339306?sid=104"
     }
    ]
   },
@@ -81,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
    "firstArticleAt": "2026-12-10T20:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "위성락 \"미국과 핵잠·농축 협의 재개...전작권 생산적 논의\"",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-10T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142566?sid=100"
+    },
     {
      "title": "위성락 \"美와 핵잠·핵농축 등 안보 협의 신속 재개키로\"",
      "press": "biz.sbs.co.kr",
@@ -99,12 +105,102 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-10T21:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004691765?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황 불륜 판단착오",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T20:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황 \"불륜은 안보상 판단 착오\"…中 밀수 막기 위해 AI 칩 소유권 유...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T21:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211065355649"
     },
     {
-     "title": "정보공유 풀리자 핵잠 협의 재가동…한미 안보 '정상 궤도' 복귀",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339303?sid=104"
+     "title": "\"불륜은 안보상 판단착오\"…열흘새 3번 청문회 불려 나온 젠슨 황",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275818?sid=104"
+    },
+    {
+     "title": "“불륜은 안보상 판단착오” 고개 숙인 젠슨 황…칩 밀반입 의혹에 트럼...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735562?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "띠별 운세",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 띠별 운세] 2026년 12월 11일 금요일",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-10T21:56:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772348"
+    },
+    {
+     "title": "[AI] 오늘으 띠별 운세...2026.12.11(금요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-10T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69309"
+    },
+    {
+     "title": "[오늘의 운세] 2026년 12월 11일 (금) 띠별운세 '이번 주를 산뜻하게 마...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-10T21:20:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105053"
+    }
+   ]
+  },
+  {
+   "keyword": "다리오 아모데이 CEO 선정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "타임지 '2026년 올해의 인물'에 앤트로픽 CEO 다리오 아모데이 선정",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2026-12-10T22:16:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602956"
+    },
+    {
+     "title": "美타임 '올해의 인물' 앤트로픽 CEO 다리오 아모데이",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-10T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548780?sid=104"
+    },
+    {
+     "title": "美타임 '올해의 인물' 앤트로픽 CEO 아모데이...\"AI시대 예언자\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T21:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788899"
     }
    ]
   },
@@ -113,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T20:44:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,6 +233,38 @@
      "press": "ebn.co.kr",
      "publishedAt": "2026-12-10T20:50:00.000Z",
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734384"
+    }
+   ]
+  },
+  {
+   "keyword": "법안",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T20:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵안 통과시킨 민주당…남겨진 건 법안 '전면 필버'",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165213?sid=100"
+    },
+    {
+     "title": "18년간 비만 법안 '30.2%' 입법 결실···통합 관리체계는 미완성",
+     "press": "monews.co.kr",
+     "publishedAt": "2026-12-10T20:58:00.000Z",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416324"
+    },
+    {
+     "title": "'여의도 먹구름' 약사사회 관심 법안 처리도 '시계 제로'",
+     "press": "kpanews.co.kr",
+     "publishedAt": "2026-12-10T20:56:00.000Z",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551195"
     }
    ]
   },
@@ -175,9 +303,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1339,
-  "matched": 654,
-  "avgLeadMin": 526,
+  "flagged": 1341,
+  "matched": 653,
+  "avgLeadMin": 518,
   "recent": [
    {
     "keyword": "BWF 월드투어 파이널스",
