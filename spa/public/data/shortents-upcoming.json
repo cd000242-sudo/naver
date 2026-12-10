@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T14:12:50.771Z",
+ "builtAt": "2026-12-10T14:22:56.088Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "탄핵된 조희대 대법원장",
+   "keyword": "조희대 대법원장 탄핵",
    "sources": [
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 13,
+   "articles90": 67,
+   "recent20": 14,
    "press": 43,
-   "firstArticleAt": "2026-12-10T12:43:00.000Z",
+   "firstArticleAt": "2026-12-10T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로이터 \"군사정권도 못한 대법원장 탄핵안 통과\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T14:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776390?sid=102"
+     "title": "曺탄핵안 표결 전후 여야 충돌...고성·몸싸움에 국힘 의원 9명 부상",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T14:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788876"
     },
     {
-     "title": "외신, 조희대 대법원장 탄핵 긴급 타전… FT “李대통령과 사법부 충돌...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T14:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210905?sid=102"
+     "title": "탄핵안 가결에 사법부 \"침통\"…대응 수위 높이나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T14:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935120?sid=102"
     },
     {
-     "title": "외신, 조희대 탄핵안 가결 긴급 타전···“여당·사법부 갈등 고조”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T14:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423733?sid=100"
+     "title": "국민의힘 절반이 호응한 '이기인 단식'…개혁신당, '曺 탄핵 국면'으로...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T14:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165200?sid=100"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 26,
-   "recent20": 8,
+   "recent20": 1,
    "press": 23,
    "firstArticleAt": "2026-12-10T13:22:00.000Z",
    "exclusive": false,
@@ -80,7 +80,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-10T13:03:00.000Z",
    "exclusive": false,
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T12:46:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-10T12:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +139,66 @@
    ]
   },
   {
-   "keyword": "이 대통령 13~19일 G20",
+   "keyword": "북, 이틀 연속 발사",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-10T12:44:00.000Z",
+   "firstArticleAt": "2026-12-10T13:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령, G20 정상회의 참석 위해 미국·페루·캐나다 순방길…트...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-10T13:34:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=325972"
+     "title": "北, 동해상으로 또 탄도미사일 발사…김여정 \"핵보유국 절대불가침\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T13:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935112?sid=100"
     },
     {
-     "title": "李대통령, G20 참석차 미주 순방…트럼프와 정상회담?",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-10T13:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469978?sid=100"
+     "title": "북, 이틀 연속 탄도미사일 발사...\"900km 비행\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T13:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445165?sid=100"
     },
     {
-     "title": "李 대통령, 美 G20참석차 13일 순방길",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-10T12:44:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568039"
+     "title": "'비핵화' 반발한 北, 연이틀 탄도미사일 발사…김여정 \"핵보유국 지위,...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T13:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376930?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "BWF 월드투어 파이널스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-10T13:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓 23위, 日 월드투어랭킹 3위 완파!…백하나-이소희 무려 11연속 득점 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-10T13:23:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002088875"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나 조",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T13:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492902"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T13:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492901"
     }
    ]
   }
