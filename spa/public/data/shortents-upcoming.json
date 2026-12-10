@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T15:43:29.635Z",
+ "builtAt": "2026-12-10T15:53:34.665Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 9,
-   "press": 31,
-   "firstArticleAt": "2026-12-10T14:14:00.000Z",
+   "articles90": 43,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-10T14:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "헌정사 최초 대법원장 탄핵 ‘가결’...항의하는 국민의힘",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-10T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707914?sid=100"
+     "title": "靑만찬 사흘 뒤 국회 가결… “이재명에 의한, 이재명을 위한 탄핵”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014745?sid=100"
     },
     {
-     "title": "사법수장을 탄핵 심판대 세우다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571794?sid=100"
+     "title": "홍준표, 조희대 탄핵에 \"야당 국회의원 총사퇴하고 거리로 나서라…이제...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-10T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045302?sid=100"
     },
     {
-     "title": "[단독] 조희대 대법원장 탄핵에 대학가 첫 시국선언…한양대학교 정책과...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-10T15:36:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134091"
+     "title": "조희대 \"사유 부당‥탄핵심판서 밝힐 것\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T15:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541392?sid=102"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-10T14:37:00.000Z",
    "exclusive": false,
@@ -81,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-10T14:36:00.000Z",
    "exclusive": false,
@@ -108,12 +108,44 @@
    ]
   },
   {
+   "keyword": "경찰 계급",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T14:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 청문회, 경찰계급 답변 오류까지…정춘생 문자 공개하며 진영논...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-10T15:50:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635302"
+    },
+    {
+     "title": "\"학력 콤플렉스 있어\" 사과…경찰 계급 질문에는",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409673?sid=100"
+    },
+    {
+     "title": "여야, 한준호 청문회서 '경찰 계급'·'골수 이식' 각종 논란 두고 난타전...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T14:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376942?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "창기트윈스",
    "sources": [
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-10T14:31:00.000Z",
    "exclusive": false,
