@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T02:48:15.616Z",
+ "builtAt": "2026-12-10T02:58:19.611Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한준호 후보자 인사청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 92,
-   "recent20": 92,
-   "press": 36,
-   "firstArticleAt": "2026-12-10T02:32:00.000Z",
+   "articles90": 91,
+   "recent20": 91,
+   "press": 39,
+   "firstArticleAt": "2026-12-10T02:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "순경 다음 경위? 경찰 계급 모르는 한준호에 野 \"어지간하면 그만두라\"",
+     "title": "한준호 “나에 대한 고발건, 행안부 장관돼도 적극 회피할 것···보고도...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488177?sid=100"
+    },
+    {
+     "title": "혁신당서도 한준호 사퇴 요구…황현선 \"어느 국민이 믿겠나\"",
      "press": "sisajournal.com",
-     "publishedAt": "2026-12-10T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144022?sid=100"
+     "publishedAt": "2026-12-10T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144023?sid=100"
     },
     {
-     "title": "진종오 “태권도 3단 맞나” 추궁…한준호 “사실관계 달라”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735269?sid=100"
+     "title": "[포토] 선서하는 한준호 행정안전부 장관 후보자",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-10T02:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050156.html"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 14일 선고",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 43,
+   "recent20": 6,
+   "press": 36,
+   "firstArticleAt": "2026-12-10T01:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원, 이상민 내란중요임무종사 상고심 14일 선고",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-10T02:56:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457503"
     },
     {
-     "title": "생각에 잠긴 한준호 행정안전부 장관 후보자",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164877?sid=100"
+     "title": "대법, '내란 중요임무 종사' 이상민 14일 선고…전합 아닌 소부(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337512?sid=102"
+    },
+    {
+     "title": "대법, 이상민 前행안장관 내란 상고심 14일 선고...구속만료 나흘 전",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617239?sid=102"
     }
    ]
   },
@@ -48,29 +80,29 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 0,
+   "recent20": 2,
    "press": 20,
-   "firstArticleAt": "2026-12-10T01:22:00.000Z",
+   "firstArticleAt": "2026-12-10T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"집값 하락세 확산, 급격한 변동 대비해야\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-10T02:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240273"
+    },
+    {
+     "title": "李대통령 \"강남 등 집값하락 확산 ... 시장 급격한 변동 가능성 유의\"",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-10T02:48:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134669"
+    },
     {
      "title": "李대통령 \"강남 중심 집값 하락 확산 … 시장 급격한 변동 가능성 유의...",
      "press": "queen.co.kr",
      "publishedAt": "2026-12-10T02:26:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467731"
-    },
-    {
-     "title": "이 대통령 “강남 등 집값 하락 확산…변동성 극심은 투기적 요소 때문...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488164?sid=100"
-    },
-    {
-     "title": "이 대통령 \"강남 등 집값하락 확산…급격한 변동 가능성 유의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934867?sid=100"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 15,
+   "articles90": 25,
+   "recent20": 2,
+   "press": 16,
    "firstArticleAt": "2026-12-10T01:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "주사액에 락스·주방세제 섞은 방사선사…구속 갈림길",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453519?sid=102"
+    },
+    {
+     "title": "주사액에 락스 섞은 방사선사, 구속심사 종료…울먹이며 \"죄송\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375042?sid=102"
+    },
+    {
      "title": "환자 주사액에 락스 섞은 방사선사…\"병원장에 불만\"",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-10T02:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001275698?sid=102"
-    },
-    {
-     "title": "주사액에 '락스' 섞은 30대 방사선사 구속 기로",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444835?sid=102"
-    },
-    {
-     "title": "환자 7명 맞은 주사액에 락스·세제…30대 방사선사 구속기로",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691446?sid=102"
     }
    ]
   },
@@ -112,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
    "press": 13,
-   "firstArticleAt": "2026-12-10T01:28:00.000Z",
+   "firstArticleAt": "2026-12-10T01:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,10 +177,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 0,
    "press": 13,
-   "firstArticleAt": "2026-12-10T01:19:00.000Z",
+   "firstArticleAt": "2026-12-10T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -178,7 +210,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 4,
+   "recent20": 2,
    "press": 11,
    "firstArticleAt": "2026-12-10T01:36:00.000Z",
    "exclusive": false,
@@ -205,35 +237,67 @@
    ]
   },
   {
+   "keyword": "차주영 유연석 로맨스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T01:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차주영, ENA '나의 트로이카' 주연 확정",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-10T02:40:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612100198"
+    },
+    {
+     "title": "차주영, 유연석 만난다..50년 시간 초월 시대 로맨스 '나의 트로이카' 출...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T02:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005651751"
+    },
+    {
+     "title": "차주영, ‘나의 트로이카’ 주연 천하영 役 낙점",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-10T02:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154284"
+    }
+   ]
+  },
+  {
    "keyword": "경제",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 11,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T02:40:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T02:46:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "이형일 경제부총리 \"증안펀드 차질없이 가동 준비\"",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-10T02:46:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630754"
+     "title": "딜레마 빠진 韓경제… 긴축 급한데, 정부는 돈풀기",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839070?sid=101"
     },
     {
-     "title": "대구광역시 수성구, '사회연대경제 활성화 유공' 대구시장 기관 표창…...",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-10T02:46:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772268"
+     "title": "[인사] 농협중앙회·농협경제지주",
+     "press": "ngetnews.com",
+     "publishedAt": "2026-12-10T02:56:00.000Z",
+     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556896"
     },
     {
-     "title": "[아유경제_부동산] LH '청약플러스', IT 서비스관리 국제표준 인증 획득",
-     "press": "areyou.co.kr",
-     "publishedAt": "2026-12-10T02:46:00.000Z",
-     "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100227"
+     "title": "李 \"급격한 부동산 시장 침체, 경제 전반에 큰 충격\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001082830?sid=100"
     }
    ]
   },
@@ -243,10 +307,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 19,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-10T01:23:00.000Z",
+   "firstArticleAt": "2026-12-10T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -263,17 +327,49 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016490948?sid=100"
     },
     {
-     "title": "개인정보 유출 대응 기술지원 협의회 주재하는 송경희 위원장",
+     "title": "개인정보 유출 대응 기술지원 협의회, 발언하는 송경희 위원장",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T01:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000511"
+     "link": "https://www.newspim.com/news/view/20261210000509"
+    }
+   ]
+  },
+  {
+   "keyword": "정책조정회의 한병도 원내대표 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한병도 \"조희대 탄핵, 사법부 수장 개인의 헌법적 책임 문제\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-10T01:50:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323677&inflow=N"
+    },
+    {
+     "title": "한병도 \"조희대 탄핵은 사법부 수장 개인 책임 문제…국민의힘도 표결 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T01:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164797?sid=100"
+    },
+    {
+     "title": "한병도 \"조희대 탄핵은 사법부 통제 아닌 개인의 헌법적 책임 문제\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-10T01:40:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321045"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1334,
+  "flagged": 1335,
   "matched": 670,
   "avgLeadMin": 522,
   "recent": [
