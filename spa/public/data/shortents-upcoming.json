@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T12:12:00.345Z",
+ "builtAt": "2026-12-10T12:22:04.304Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "조희대 탄핵안 가결",
+   "keyword": "조희대 대법원장 탄핵 소추",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 72,
-   "recent20": 9,
-   "press": 53,
-   "firstArticleAt": "2026-12-10T10:46:00.000Z",
-   "exclusive": true,
+   "articles90": 88,
+   "recent20": 15,
+   "press": 56,
+   "firstArticleAt": "2026-12-10T11:13:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "曺 “탄핵사유 사실과 다르며 부당… 계엄 관련 일체 불응 지시” [조희...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182215?sid=102"
+    },
+    {
+     "title": "與 “사법 쿠데타” “탄핵 사유 차고 넘쳐” 속도전 [조희대 대법원장...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182214?sid=100"
+    },
+    {
+     "title": "[TN 현장] 국힘 의원 부상자 속출...헌정사상 첫 대법원장 탄핵소추안 국...",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-10T12:20:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131573"
+    }
+   ]
+  },
+  {
+   "keyword": "김여정 지위 불가침",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 6,
+   "press": 30,
+   "firstArticleAt": "2026-12-10T11:17:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵안 국회 가결",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-10T12:10:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724005"
+     "title": "北 김여정, 한미NCG회의에 강력 반발…\"핵보유국지위 절대불가침\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935094?sid=100"
     },
     {
-     "title": "조희대 탄핵안 가결...\"사법 내란\" vs \"사필귀정\"",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-12-10T12:08:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261210173902AE09956&id=214429"
+     "title": "김여정 \"핵 보유국 지위, 절대 불가침\"...한미 핵협의그룹회의 비난",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-10T12:12:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327980/?sc=Naver"
     },
     {
-     "title": "헌정 첫 대법원장 탄핵안 가결…민주당 “역사적 사명감으로 결단 내렸...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311015?sid=100"
+     "title": "김여정 \"핵보유국지위 절대불가침…대북 정책 실패\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219226?sid=100"
     }
    ]
   },
@@ -47,10 +79,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 7,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T10:51:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-10T11:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본 방위성 \"北, 탄도미사일 최소 2발 발사\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219228?sid=101"
+    },
+    {
+     "title": "北, 동해상으로 또 탄도미사일 발사…G20 앞두고 이틀 무력 시위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935088?sid=161"
+    },
+    {
+     "title": "일 방위성 \"북, 탄도미사일 최소 2발 발사...EEZ 밖 낙하\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445130?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "북한, 이틀 연속 도발",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T11:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,10 +131,74 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004182208?sid=100"
     },
     {
-     "title": "일 방위성 \"북, 탄도미사일 최소 2발 발사...EEZ 밖 낙하\"",
+     "title": "북한 이틀 연속 탄도미사일 발사…미한일 “안보리 결의 위반·도발 중...",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-10T11:59:00.000Z",
+     "link": "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html"
+    }
+   ]
+  },
+  {
+   "keyword": "10대 여성 다리 아래",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T11:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "다리에서 여성 던지고 \"장난이었다\"...20대 남성 체포",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445130?sid=104"
+     "publishedAt": "2026-12-10T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445135?sid=102"
+    },
+    {
+     "title": "10대 여성 결국 '중태'…\"태연히 현장 떠났다\" 충격 장면",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409644?sid=102"
+    },
+    {
+     "title": "5m 다리 아래로 집어던지고 \"장난\"…10대 여성 중태",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T11:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525005?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 13~19일 G20",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T11:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, G20 참석차 13~19일 순방...페루 공식 방문도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445136?sid=100"
+    },
+    {
+     "title": "이 대통령, G20 무대서 트럼프와 양자 정상회담 추진",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T12:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488363?sid=100"
+    },
+    {
+     "title": "이 대통령, 미국 G20 참석…13∼19일 순방길",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T11:10:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546708"
     }
    ]
   },
@@ -79,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T10:46:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T11:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,75 +233,11 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434466"
     }
    ]
-  },
-  {
-   "keyword": "천대엽 권한대행 체제",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T10:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법원 권한대행 체제, 사법행정·내란재판 연쇄 차질 우려…대법 전합...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836357?sid=102"
-    },
-    {
-     "title": "[조희대 탄핵] 헌정사 첫 '사법수장 직무정지', 천대엽 권한대행 체제 ...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-10T11:23:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750483"
-    },
-    {
-     "title": "대법원장 공백에 전원합의체 선고 힘들듯…대행은 천대엽 대법관",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T11:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768886?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이주영, 연속 3점슛!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T10:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[BK 리뷰] ‘대구의 왕 대관식?’ 이주영이 열고 라건아가 끝냈다... 한...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-10T12:08:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089907"
-    },
-    {
-     "title": "‘12점 7Ast 이주영이 팀을 바꿨다’ 가스공사, DB 꺾고 3연승 달렸다",
-     "press": null,
-     "publishedAt": "2026-12-10T12:07:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000305955"
-    },
-    {
-     "title": "[사진] 이주영, 짜릿한 연속 3점슛 포효",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T10:43:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/109/0005651967"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
+  "flagged": 1348,
   "matched": 657,
   "avgLeadMin": 522,
   "recent": [
