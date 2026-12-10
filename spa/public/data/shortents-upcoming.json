@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T12:32:08.502Z",
+ "builtAt": "2026-12-10T12:42:12.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵 소추",
@@ -16,61 +16,93 @@
     "nate"
    ],
    "articles90": 88,
-   "recent20": 13,
+   "recent20": 10,
    "press": 57,
-   "firstArticleAt": "2026-12-10T11:17:00.000Z",
+   "firstArticleAt": "2026-12-10T11:18:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "초유의 대법원장 직무정지…曺 권한 잃고 예우는 유지",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-10T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195205?sid=102"
+     "title": "조희대 사퇴 촉구하던 참여연대마저 “급박하게 추진된 탄핵, 사회 갈등...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T12:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768895?sid=102"
     },
     {
-     "title": "범여권, 조희대 기자회견에 \"반성문 아닌 변론문…여론전 안타까워\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339151?sid=100"
+     "title": "민주당 주도, 조희대 대법원장 탄핵안 공동 발의…헌정사상 두 번째",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-10T12:38:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632969"
     },
     {
-     "title": "참여연대 \"대법원장 탄핵안 졸속 추진…사회적 갈등 우려\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T12:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492874?sid=102"
+     "title": "윤석열 탄핵소추 김진한 변호사도 “조희대 탄핵, 위헌 사유 안 보여”...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836362?sid=102"
     }
    ]
   },
   {
    "keyword": "김여정 지위 불가침",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 4,
-   "press": 33,
+   "articles90": 39,
+   "recent20": 6,
+   "press": 36,
    "firstArticleAt": "2026-12-10T11:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김여정, 한·미 “비핵화 공동 목표” 발표에 “일방적·비현실적” 반...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488374?sid=100"
+     "title": "김여정, '北 비핵화' 한미NCG 강력 반발…\"핵보유의지 재천명\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492883?sid=100"
     },
     {
-     "title": "김여정 “핵보유국 지위 불변”···한미 비핵화 목표에 반발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423716?sid=100"
+     "title": "北김여정, 한미NCG에 반발…\"'비핵화' 만번 합창해도 현실 못 바꿔\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T12:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376911?sid=100"
     },
     {
-     "title": "김여정 \"핵보유국 지위 절대불가침\"…한미 NCG에 강력 반발",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T12:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888873"
+     "title": "북한 김여정, 한미 NCG회의에 강력 반발…\"핵보유국 지위 절대 불가침\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409655?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "양경수 민주노총 위원장 3선",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 29,
+   "recent20": 9,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T11:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492884?sid=102"
+    },
+    {
+     "title": "민주노총 첫 3선 위원장 양경수…투쟁·교섭 병행 전략 탄력 받나",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376912?sid=102"
+    },
+    {
+     "title": "양경수, 민주노총 첫 3선 위원장…사회적 대화 논의 속도 낼 듯",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492876?sid=102"
     }
    ]
   },
@@ -82,10 +114,16 @@
    "articles90": 16,
    "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-10T11:10:00.000Z",
+   "firstArticleAt": "2026-12-10T11:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북한 김여정, 한미 NCG회의에 강력 반발…\"핵보유국 지위 절대 불가침\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409655?sid=102"
+    },
     {
      "title": "北, G20 목전 탄도미사일 도발에 담화까지…\"비핵화 운운, 뻔뻔\"(종합3보...",
      "press": "yna.co.kr",
@@ -97,59 +135,59 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-10T12:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004219228?sid=101"
-    },
-    {
-     "title": "北, 동해상으로 또 탄도미사일 발사…G20 앞두고 이틀 무력 시위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935088?sid=161"
     }
    ]
   },
   {
-   "keyword": "북한, 이틀 연속 도발",
+   "keyword": "서영교 법사위원장 탄핵소추의결서",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T11:10:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T11:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北, G20 목전 탄도미사일 도발에 담화까지…\"비핵화 운운, 뻔뻔\"(종합3보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492875?sid=100"
+     "title": "서영교, 헌재에 탄핵소추의결서 접수 \"헌법적·공적 이익 커\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167534?sid=100"
     },
     {
-     "title": "北, 동해상으로 또 탄도미사일 발사…G20 앞두고 이틀 무력 시위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935088?sid=161"
+     "title": "[조희대 탄핵] '가결' 즉시 헌재로 달려간 서영교...헌재, '2026헌나1' '헌...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-10T11:31:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750484"
     },
     {
-     "title": "北, 또 탄도미사일 발사… 이틀 연속 도발",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182208?sid=100"
+     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 제출…탄핵심판 절차 시작",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T11:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691691?sid=100"
     }
    ]
   },
   {
    "keyword": "10대 여성 다리 아래",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-10T11:08:00.000Z",
+   "firstArticleAt": "2026-12-10T11:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "술 취해 10대 여성 다리 밑으로 던져…20대 남성 ‘살인미수’ 체포",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311030?sid=102"
+    },
     {
      "title": "다리에서 여성 던지고 \"장난이었다\"...20대 남성 체포",
      "press": "ytn.co.kr",
@@ -161,76 +199,70 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-10T12:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409644?sid=102"
-    },
-    {
-     "title": "5m 다리 아래로 집어던지고 \"장난\"…10대 여성 중태",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525005?sid=102"
     }
    ]
   },
   {
-   "keyword": "이 대통령 13~19일 G20",
+   "keyword": "경찰 계급",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-10T11:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, G20 참석차 13~19일 순방...페루 공식 방문도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445136?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 무대서 트럼프와 양자 정상회담 추진",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T12:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488363?sid=100"
-    },
-    {
-     "title": "이 대통령, 미국 G20 참석…13∼19일 순방길",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-10T11:10:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546708"
-    }
-   ]
-  },
-  {
-   "keyword": "LG 계열사 해킹 조사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:24:00.000Z",
+   "firstArticleAt": "2026-12-10T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG그룹 3개사 연쇄 해킹, 민관합동조사단 가동",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-10T11:38:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123936"
+     "title": "역량 봐달라더니 \"순경 다음은 경위\"…경찰 계급도 '오답'",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656634?sid=100"
     },
     {
-     "title": "LG계열사 해킹 사고에 과기부 민관합동조사 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691690?sid=105"
+     "title": "\"순경 다음 경위\" 경찰 계급 틀린 한준호…사과·해명 반복",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935086?sid=102"
     },
     {
-     "title": "정부, 'LG 계열사 해킹' 민관합동조사단 구성",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-10T11:24:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434466"
+     "title": "주호영, 한준호에 '정직성·전문성' 맹공…\"경찰 계급도 모르면서\"",
+     "press": "bzeronews.com",
+     "publishedAt": "2026-12-10T11:18:00.000Z",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826643"
+    }
+   ]
+  },
+  {
+   "keyword": "BWF 월드투어 파이널스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T11:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"미야자키의 날인가?\" 안세영 충격패 위기에 BWF 중계진도 신났다?…AN ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-10T12:04:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002088863"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 조별리그 2차전 승리한 서승재-김원호",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492859"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 서승재-김원호",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:57:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492854"
     }
    ]
   }
@@ -241,6 +273,24 @@
   "matched": 656,
   "avgLeadMin": 523,
   "recent": [
+   {
+    "keyword": "방사선사",
+    "hitKeyword": "락스 주사 방사선사 구속",
+    "hitAt": "2026-12-10T21:30:00+09:00",
+    "leadMin": 290
+   },
+   {
+    "keyword": "주사액에 락스 섞은 방사선사",
+    "hitKeyword": "락스 주사 방사선사 구속",
+    "hitAt": "2026-12-10T21:30:00+09:00",
+    "leadMin": 129
+   },
+   {
+    "keyword": "벤투 감독",
+    "hitKeyword": "벤투 전북 감독 선임",
+    "hitAt": "2026-12-10T21:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "파르나스호텔 고객정보 유출",
     "hitKeyword": "롯데온 고객정보 유출",
@@ -282,24 +332,6 @@
     "hitKeyword": "미 민주당 AI 규제 추진",
     "hitAt": "2026-12-10T20:00:00+09:00",
     "leadMin": 623
-   },
-   {
-    "keyword": "벤투 전북 감독 선임",
-    "hitKeyword": "벤투 전북 감독 선임",
-    "hitAt": "2026-12-10T19:30:00+09:00",
-    "leadMin": 150
-   },
-   {
-    "keyword": "전북 벤투 감독 선임",
-    "hitKeyword": "벤투 전북 감독 선임",
-    "hitAt": "2026-12-10T19:30:00+09:00",
-    "leadMin": 109
-   },
-   {
-    "keyword": "벤투 감독 선임",
-    "hitKeyword": "벤투 전북 감독 선임",
-    "hitAt": "2026-12-10T19:30:00+09:00",
-    "leadMin": 99
    }
   ]
  }
