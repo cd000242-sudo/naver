@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T22:27:14.589Z",
+ "builtAt": "2026-12-10T22:37:18.441Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "네타냐후",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 41,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-10T20:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이스라엘 아이젠코트 새 정부 출범…19년 집권 네타냐후 실각",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-10T22:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123365?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트 정부 출범...'19년 집권' 네타냐후 실각",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445262?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트, 58대 50 의회 신임 얻어 총리 취임…네타냐후 실...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-10T22:20:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004550"
-    }
-   ]
-  },
-  {
    "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T20:58:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-10T21:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 정권 교체에 美 대이란 전쟁 출구 전략, 종전 아닌 '승리 포장...",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-10T22:14:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42182"
+     "title": "네타냐후 시대 일단 막 내려…가디 아이젠코트, 이스라엘 새 총리 취임",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-10T22:36:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405913"
     },
     {
-     "title": "실각된 네타냐후 이스라엘 총리 \"새 연정 생각보다 빨리 무너질 것\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617675?sid=104"
+     "title": "네타냐후 이스라엘 총리, 19년만에 권자에서 물러나...군 참모총장 출신...",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-10T22:32:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261211072450652aaae0046f_30"
     },
     {
-     "title": "이스라엘 15대 총리에 아이젠코트 … 19년 네타냐후 시대 막 내려",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150012.html"
+     "title": "'19년 집권' 네타냐후 실각…이스라엘 아이젠코트 정부 출범",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-10T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982166?sid=104"
     }
    ]
   },
@@ -81,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 14,
    "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-10T21:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美국무장관 만난 위성락 안보실장 “신속한 핵잠 협의 재개 합의”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571817?sid=104"
+    },
     {
      "title": "위성락 \"한미, 핵잠·농축·재처리 협의 신속 재개 합의\"",
      "press": "ytn.co.kr",
@@ -99,76 +72,103 @@
      "press": "womennews.co.kr",
      "publishedAt": "2026-12-10T22:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/310/0000142566?sid=100"
-    },
-    {
-     "title": "위성락 \"美와 핵잠·핵농축 등 안보 협의 신속 재개키로\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-10T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548774?sid=101"
     }
    ]
   },
   {
    "keyword": "한준호 과장 의혹 사과",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 2,
-   "press": 9,
+   "press": 11,
    "firstArticleAt": "2026-12-10T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "野 사퇴 촉구에…한준호 \"신뢰 못 쌓아 송구, 실력엔 자부심\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364553?sid=100"
+    },
+    {
+     "title": "한준호 임명? 경향신문 \"부적격\" 경향 유튜브 \"70%는 해명\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-10T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139219?sid=102"
+    },
+    {
      "title": "\"왜 과거를 부풀릴까\"…공직 검증 논란으로 본 '자기과장'의 심리 기전",
      "press": "newsis.com",
      "publishedAt": "2026-12-10T22:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014377090?sid=100"
-    },
-    {
-     "title": "[초점] 사과로 넘기기엔 너무 많은 의혹…한준호, 장관 자질·신뢰성 시...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-10T22:10:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103030"
-    },
-    {
-     "title": "野 \"국민에 사과하고 사퇴하라\"…한준호 \"능력은 자부, 신뢰 쌓겠다\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T21:54:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788900"
     }
    ]
   },
   {
-   "keyword": "美 11월 물가 3.7% 상승",
+   "keyword": "북한 NCG 반발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 8,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T21:22:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-10T21:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11월 美소비자물가 3.7%↑…기름값 떨어져도 밥상물가 고공행진",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T22:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165232?sid=104"
+     "title": "북 외무성도 한미NCG에 반발…“비핵화는 우리의 적”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769044?sid=100"
     },
     {
-     "title": "美 물가 둔화에도 뉴욕증시 흔들…고금리 장기화에 세계경제 긴장",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-10T21:36:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=326851"
+     "title": "北외무성도 한미NCG회의에 반발…\"비핵화는 위헌, 우리의 적\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T21:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935186?sid=100"
     },
     {
-     "title": "[N2 모닝 경제 브리핑-12월 11일] 美 증시, 고물가·AI 투자 불안에 3대 ...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-10T21:22:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261210500062"
+     "title": "북 외무성도 한미NCG에 반발…\"비핵화는 우리의 적\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377073?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "띠별 운세",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 2026년 12월 11일 금요일 띠별 운세… 말띠 '대길', 소띠·...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-10T22:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086466"
+    },
+    {
+     "title": "[오늘의 띠별 운세] 2026년 12월 11일 금요일",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-10T21:56:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772348"
+    },
+    {
+     "title": "[AI] 오늘으 띠별 운세...2026.12.11(금요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-10T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69309"
     }
    ]
   }
@@ -176,9 +176,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 1338,
-  "matched": 649,
-  "avgLeadMin": 495,
+  "matched": 652,
+  "avgLeadMin": 498,
   "recent": [
+   {
+    "keyword": "SF9 찬희, 1월 11일 입대",
+    "hitKeyword": "12월 11일 운세",
+    "hitAt": "2026-12-11T07:30:00+09:00",
+    "leadMin": 2561
+   },
+   {
+    "keyword": "지수",
+    "hitKeyword": "뉴욕증시 3대 지수 급락",
+    "hitAt": "2026-12-11T07:30:00+09:00",
+    "leadMin": 769
+   },
+   {
+    "keyword": "서울 아파트값 2주 연속 하락",
+    "hitKeyword": "강남 아파트값 하락",
+    "hitAt": "2026-12-11T07:30:00+09:00",
+    "leadMin": 366
+   },
+   {
+    "keyword": "2026년 12월 11일 운세",
+    "hitKeyword": "12월 11일 운세",
+    "hitAt": "2026-12-11T07:30:00+09:00",
+    "leadMin": 33
+   },
    {
     "keyword": "BWF 월드투어 파이널스",
     "hitKeyword": "안세영 파이널스 2연승",
@@ -214,30 +238,6 @@
     "hitKeyword": "조원태 합병 소회",
     "hitAt": "2026-12-11T06:30:00+09:00",
     "leadMin": 326
-   },
-   {
-    "keyword": "트럼프 무역휴전 연장",
-    "hitKeyword": "트럼프 해외미군 철수 발언",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 316
-   },
-   {
-    "keyword": "트럼프 시진핑 통화",
-    "hitKeyword": "트럼프 해외미군 철수 발언",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 205
-   },
-   {
-    "keyword": "뮤즈",
-    "hitKeyword": "메타 뮤즈 국내 출시",
-    "hitAt": "2026-12-11T00:00:00+09:00",
-    "leadMin": 923
-   },
-   {
-    "keyword": "미국 11월 CPI",
-    "hitKeyword": "미국 CPI 발표",
-    "hitAt": "2026-12-11T00:00:00+09:00",
-    "leadMin": 57
    }
   ]
  }
