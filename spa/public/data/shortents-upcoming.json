@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T00:07:19.801Z",
+ "builtAt": "2026-12-10T00:17:22.824Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,76 +11,12 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "미국 금리 인상 필요",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 45,
-   "recent20": 9,
-   "press": 40,
-   "firstArticleAt": "2026-12-09T22:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 연준 기준금리 인상…코스피·삼성전자·SK하이닉스 반등할까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T00:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297791"
-    },
-    {
-     "title": "[국제금융 브리핑] 연준, 금리 0.25%p 인상하고 내년 2회 추가 예고...워...",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-10T00:02:00.000Z",
-     "link": "https://www.tokenpost.kr/news/economy/452403"
-    },
-    {
-     "title": "美 연준 기준금리 0.25%p 인상",
-     "press": "bigtanews.co.kr",
-     "publishedAt": "2026-12-10T00:02:00.000Z",
-     "link": "https://www.bigtanews.co.kr/article/view/big202612100003"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 저지 농성",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-09T22:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임시국회 첫날 여야 격돌 예고…청문회·조희대 탄핵 표결",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-09T23:58:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093411"
-    },
-    {
-     "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336693?sid=100"
-    },
-    {
-     "title": "장동혁, 로텐더홀서 밤새 연좌농성…‘조희대 탄핵안 저지’ 총력",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-09T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "대법원장 탄핵 연좌농성",
    "sources": [
     "nate"
    ],
    "articles90": 21,
-   "recent20": 3,
+   "recent20": 0,
    "press": 12,
    "firstArticleAt": "2026-12-09T22:51:00.000Z",
    "exclusive": false,
@@ -111,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 3,
    "press": 11,
    "firstArticleAt": "2026-12-09T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 강원 산지 20㎝ 눈 더 내려…무거운 습설 주의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934815?sid=103"
+    },
     {
      "title": "수도권 새벽·강원 아침에 비·눈 그쳐…주말 앞두고 아침 0도 [내일날씨...",
      "press": "news1.kr",
@@ -129,12 +71,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T00:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002444735?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 저지 농성",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-09T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임시국회 첫날 여야 격돌 예고…청문회·조희대 탄핵 표결",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-09T23:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093411"
     },
     {
-     "title": "엿새째 이어진 눈비, 밤부터 그쳐…강원산지 최고 20㎝ 더 적설",
-     "press": "yna.co.kr",
+     "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336693?sid=100"
+    },
+    {
+     "title": "장동혁, 로텐더홀서 밤새 연좌농성…‘조희대 탄핵안 저지’ 총력",
+     "press": "ichannela.com",
      "publishedAt": "2026-12-09T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490352?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
     }
    ]
   },
@@ -143,62 +111,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
    "firstArticleAt": "2026-12-09T22:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "\"내 후배 아니었어?\"…최강욱도 한준호 자료 보고 '갸우뚱'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423209?sid=100"
+    },
+    {
+     "title": "한준호 오늘 청문회…학력·경력부터 후원자 채용까지 검증대",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-10T00:14:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102948"
+    },
+    {
      "title": "한준호가 지난해 이준석이 거짓말했다면서 한 말... 지금 보니 정말 황...",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-10T00:04:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1181955"
-    },
-    {
-     "title": "한준호 “풍남초 출신”이라더니… 교육부 기록엔 ‘전주동초’",
-     "press": "jjan.kr",
-     "publishedAt": "2026-12-09T23:58:00.000Z",
-     "link": "https://www.jjan.kr/article/20261210500016"
-    },
-    {
-     "title": "들끓는 탄핵 정국...여야 극단 대치 속 한준호 청문회",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-09T23:56:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317364"
     }
    ]
   },
   {
-   "keyword": "콜롬비아 대통령 드론 테러",
+   "keyword": "kia 타이거즈",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-09T22:42:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-09T23:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "콜롬비아 대통령 노린 드론 테러 발생…시민 1명 숨지고 1명 위중",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-09T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970545?sid=104"
+     "title": "前KIA 좌완 토마스 파노니, '류현진 친정팀'과 마이너 계약…빅리그 데...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-10T00:10:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/076/0004473999"
     },
     {
-     "title": "콜롬비아 대통령 \"날 겨냥해 드론 테러...배후 추적\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-09T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444721?sid=104"
+     "title": "2017 KIA가 마지막…스토브리그 큰 손, 다음 해 성적은?",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-09T23:31:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/119/0003164685"
     },
     {
-     "title": "콜롬비아 대통령 노린 드론 테러…빗나가 민간인 사망",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-09T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423131?sid=104"
+     "title": "김도영 보법이 다르다, 처음 본 배우에게 \"시구 와주세요\" 선언…\"KIA와...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-09T23:06:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000643272"
     }
    ]
   }
