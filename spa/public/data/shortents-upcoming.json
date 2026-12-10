@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T09:51:01.317Z",
+ "builtAt": "2026-12-10T10:01:05.836Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,48 +8,48 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵안 가결",
+   "keyword": "조희대 대법원장 탄핵 소추",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 87,
-   "recent20": 70,
-   "press": 47,
-   "firstArticleAt": "2026-12-10T09:26:00.000Z",
+   "articles90": 91,
+   "recent20": 81,
+   "press": 58,
+   "firstArticleAt": "2026-12-10T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌정사 첫 대법원장 탄핵심판 개시",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-10T09:50:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94269"
+     "title": "조희대 탄핵 가결했지만…與 내부서도 \"인용 100% 자신 못 해\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004447"
     },
     {
-     "title": "'헌정사상 첫 대법원장 탄핵소추'에 김민석 \"헌법재판소가 엄중한 판단...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165164?sid=100"
+     "title": "조희대 “탄핵안 의결 유감…부당함 탄핵심판서 밝히겠다”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-10T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063987?sid=100"
     },
     {
-     "title": "헌정사 첫 대법원장 탄핵안 국회 통과…경주 출신 조희대 직무정지·헌...",
-     "press": "idaegu.com",
-     "publishedAt": "2026-12-10T09:50:00.000Z",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667660"
+     "title": "與 \"조희대 탄핵 의결은 역사적 소명…헌재 엄중한 판단을\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376723?sid=100"
     }
    ]
   },
   {
-   "keyword": "조원태 한진그룹 회장",
+   "keyword": "조원태 회장 기자간담회",
    "sources": [
     "nate"
    ],
    "articles90": 74,
-   "recent20": 2,
-   "press": 45,
+   "recent20": 1,
+   "press": 36,
    "firstArticleAt": "2026-12-10T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -79,10 +79,106 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-10T08:24:00.000Z",
+   "articles90": 46,
+   "recent20": 1,
+   "press": 29,
+   "firstArticleAt": "2026-12-10T08:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, 동해상으로 또 단거리탄도미사일 발사…연이틀 도발",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T09:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839199?sid=100"
+    },
+    {
+     "title": "靑, 北 탄도미사일 발사에 긴급안보상황점검회의…즉각 중단 촉구",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165157?sid=100"
+    },
+    {
+     "title": "북, 이틀 연속 탄도미사일 발사...'한미 NCG 회의'에 불만?",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-12-10T09:38:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 38,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-10T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] '조희대 대법원장 탄핵' 답변하는 김민석 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456537"
+    },
+    {
+     "title": "김민석 “조희대 탄핵, 국회 무거운 결단…헌재 엄정한 판단 기대”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310855?sid=100"
+    },
+    {
+     "title": "김민석 “세대교체가 제 사명…‘86세대’ 오래 있었다”",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-10T09:52:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1796896155444801093"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 발언",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T08:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령 \"균형발전, 지방정부 역할 중요…지방의회도 내실화해야\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560652?sid=100"
+    },
+    {
+     "title": "李대통령, G20정상회의서 트럼프 만난다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T09:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617535?sid=100"
+    },
+    {
+     "title": "李대통령, 13일부터 美 G20 순방…트럼프 주최 만찬·한미회담 주목",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-10T09:16:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888859"
+    }
+   ]
+  },
+  {
+   "keyword": "북 탄도미사일 발사 긴급회의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,162 +203,34 @@
    ]
   },
   {
-   "keyword": "김민석",
+   "keyword": "16강 벤투 전북",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 37,
-   "recent20": 22,
-   "press": 21,
-   "firstArticleAt": "2026-12-10T08:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'헌정사상 첫 대법원장 탄핵소추'에 김민석 \"헌법재판소가 엄중한 판단...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165164?sid=100"
-    },
-    {
-     "title": "조희대 탄핵안에 투표하는 김민석-신장식",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219187?sid=100"
-    },
-    {
-     "title": "김민석, 曺 탄핵안 가결 “엄중한 헌재 판단 내려주길”",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-10T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163640?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 발언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
+   "articles90": 11,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-10T08:22:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-10T08:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 \"균형발전, 지방정부 역할 중요…지방의회도 내실화해야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560652?sid=100"
+     "title": "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005651941"
     },
     {
-     "title": "李대통령, G20정상회의서 트럼프 만난다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617535?sid=100"
+     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T09:34:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
     },
     {
-     "title": "李대통령, 13일부터 美 G20 순방…트럼프 주최 만찬·한미회담 주목",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T09:16:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888859"
-    }
-   ]
-  },
-  {
-   "keyword": "탄도미사일이면 이틀 도발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T08:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 동해상으로 또 SRBM 발사…G20 앞두고 이틀 연속 도발(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492612?sid=100"
-    },
-    {
-     "title": "北 이틀 연속 단거리 탄도미사일 도발, 비행거리 900㎞로 늘려 수위 높여...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617523?sid=100"
-    },
-    {
-     "title": "北, 이틀 연속 SRBM 도발…軍 \"900㎞ 이상 비행\"에 안보실 긴급점검",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T09:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888858"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T08:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰 계급도 모르는 행안장관 후보자… 범진보마저 사퇴 요구",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617534?sid=100"
-    },
-    {
-     "title": "경찰 계급 묻자… 한준호 “순경·경위·경장” 잘못 답해 [한준호 인사...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182174?sid=100"
-    },
-    {
-     "title": "이력 논란에 고개 숙인 한준호…경찰·지방재정 답변도 지적받아",
-     "press": "iusm.co.kr",
-     "publishedAt": "2026-12-10T09:06:00.000Z",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071571"
-    }
-   ]
-  },
-  {
-   "keyword": "선관위 개표상황표 위조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T08:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선관위 특검 첫 구속기소, '개표상황표 위조' 경기 광주 선관위 직원",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-10T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469953?sid=102"
-    },
-    {
-     "title": "선관위 특검 1호 기소, 교육감 개표상황표 위조 직원",
-     "press": "00news.co.kr",
+     "title": "\"안녕하세요~\" 파울루 벤투 감독, 태극마크 대신 '전북' 지휘봉",
+     "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108777"
-    },
-    {
-     "title": "선관위특검, '개표상황표 위조' 광주선관위 직원 구속기소",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T09:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888866"
+     "link": "https://m.sports.naver.com/kfootball/article/437/0000524980"
     }
    ]
   },
@@ -271,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T08:22:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T08:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,35 +267,66 @@
    ]
   },
   {
-   "keyword": "벤투 감독 전북 선임",
+   "keyword": "선관위 개표상황표 위조",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T08:28:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T08:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-10T09:34:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
+     "title": "선관위 특검 첫 구속기소, '개표상황표 위조' 경기 광주 선관위 직원",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469953?sid=102"
     },
     {
-     "title": "\"안녕하세요~\" 파울루 벤투 감독, 태극마크 대신 '전북' 지휘봉",
-     "press": "news.jtbc.co.kr",
+     "title": "선관위 특검 1호 기소, 교육감 개표상황표 위조 직원",
+     "press": "00news.co.kr",
      "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/437/0000524980"
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108777"
     },
     {
-     "title": "벤투 사단, 전북현대 사령탑으로 화려한 복귀",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-10T09:10:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892875"
+     "title": "선관위특검, '개표상황표 위조' 광주선관위 직원 구속기소",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-10T09:24:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888866"
+    }
+   ]
+  },
+  {
+   "keyword": "경주한수원 WK리그 MVP",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T08:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[WK포토] 창단 첫 우승 이끈 경주한수원 장슬기, WK리그 최고의 별 등극",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-10T09:48:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115781"
+    },
+    {
+     "title": "[WK포토] 장슬기, WK리그 MVP 수상",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-10T09:45:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115779"
+    },
+    {
+     "title": "경주한수원 장슬기, WK리그 MVP…박남열 감독은 감독상 수상",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T09:05:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014376548"
     }
    ]
   },
@@ -336,10 +335,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T08:38:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T08:48:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -360,6 +359,38 @@
      "press": "ggilbo.com",
      "publishedAt": "2026-12-10T09:04:00.000Z",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198842"
+    }
+   ]
+  },
+  {
+   "keyword": "장모 최은순 벌금 700만원 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T08:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "尹 장모 최은순, 농지 불법 임대 혐의로 벌금 700만원",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310851?sid=102"
+    },
+    {
+     "title": "윤석열 장모 최은순, ‘농지 불법 임대’ 벌금 700만원 확정",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836314?sid=102"
+    },
+    {
+     "title": "‘尹 장모’ 최은순, 농지 불법 임대 혐의 벌금 700만원",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-10T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707861?sid=102"
     }
    ]
   },
@@ -396,38 +427,6 @@
    ]
   },
   {
-   "keyword": "모카와 불화설에 해명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아일릿 원희, 볼 꼬집기 영상 오해?→모카와 불화설 직접 해명…\"내 리...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-10T08:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000497686"
-    },
-    {
-     "title": "아일릿 원희, 모카와 불거진 ‘볼꼬집’ 불화설 직접 해명…“우리 이렇...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-10T08:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546251"
-    },
-    {
-     "title": "볼 꼬집히고 정색?…아일릿 원희, 모카와 때아닌 불화설에 \"오해 없길\" ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-10T08:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643397"
-    }
-   ]
-  },
-  {
    "keyword": "잠수함",
    "sources": [
     "google"
@@ -458,11 +457,43 @@
      "link": "https://www.kyeongin.com/article/1776430"
     }
    ]
+  },
+  {
+   "keyword": "퇴근하는 김상환",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-10T09:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌정사 첫 대법원장 탄핵심판 개시…김상환 헌재소장 '침묵 퇴근'[조희...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376620?sid=102"
+    },
+    {
+     "title": "퇴근하는 김상환 헌재소장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376622?sid=102"
+    },
+    {
+     "title": "청사 나서는 김상환 헌재소장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376601?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1350,
+  "flagged": 1354,
   "matched": 650,
   "avgLeadMin": 511,
   "recent": [
