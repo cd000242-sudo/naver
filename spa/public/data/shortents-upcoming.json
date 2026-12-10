@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T03:38:34.244Z",
+ "builtAt": "2026-12-10T03:48:37.912Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "한준호 학력 콤플렉스",
    "sources": [
     "daum"
    ],
-   "articles90": 77,
-   "recent20": 8,
-   "press": 59,
-   "firstArticleAt": "2026-12-10T02:09:00.000Z",
+   "articles90": 63,
+   "recent20": 2,
+   "press": 51,
+   "firstArticleAt": "2026-12-10T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 44,
-   "recent20": 6,
-   "press": 41,
-   "firstArticleAt": "2026-12-10T02:09:00.000Z",
+   "articles90": 41,
+   "recent20": 2,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰계급 답 못한 한준호 “순경 다음 경위”…‘투포환·태권도 3단’...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014585?sid=100"
+    },
     {
      "title": "한준호, 경찰 계급 묻자 ‘경장·경사’ 빠뜨려…주호영 “어지간하면 ...",
      "press": "segye.com",
@@ -65,59 +71,91 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-10T03:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001982066?sid=100"
-    },
-    {
-     "title": "한준호, 경찰 계급 묻자 '경장·경사' 빼먹어…조정교부금도 오답(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491300?sid=102"
     }
    ]
   },
   {
-   "keyword": "고위험 주담대 규제 강화",
+   "keyword": "조희대 탄핵소추안 표결 예정",
    "sources": [
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-10T03:00:00.000Z",
+   "articles90": 36,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-10T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대출금리 올라도 가계 빚 5.8조 불어…“고가주택·고액 주담대 문턱 높...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776010?sid=101"
+     "title": "국회, 오후 4시 본회의 개최…조희대 대법원장 탄핵안 표결 예정",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T03:38:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100102?mtm_campaign=naver"
     },
     {
-     "title": "11월 가계대출 5.8조↑…고위험 주담대 위험가중치 최대 4배 상향",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-10T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395879?sid=101"
+     "title": "[속보] 국회 오후 4시 본회의 개의…조희대 탄핵소추안 표결",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-10T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890426?sid=100"
     },
     {
-     "title": "\"내년 대출 문턱 높아진다\"…고가주택·고액 주담대 위험가중치 최대 4...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-10T03:10:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231044"
+     "title": "조희대 탄핵 표결 임박… 원내 돌파구 없는 국민의힘, 또다시 장외로",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-10T03:30:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239445"
     }
    ]
   },
   {
-   "keyword": "김일동 차장 방사청장 임명",
+   "keyword": "이상민",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-10T02:09:00.000Z",
+   "articles90": 32,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-10T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "언론사 단전·단수 지시 이상민…대법, ‘내란중요임무 종사’ 14일 선고...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735289?sid=102"
+    },
+    {
+     "title": "대법, 이상민 전 장관 내란 사건 12월 14일 선고… 전합→소부",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-10T03:36:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230899"
+    },
+    {
+     "title": "대법원, 이상민 사건 14일 선고... 전원합의체에서 소부로",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-10T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539040?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김일동 차장 임명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-10T02:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 신임 방위사업청장에 김일동 차장 임명",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-10T03:44:00.000Z",
+     "link": "https://www.viva100.com/article/20261210500617"
+    },
     {
      "title": "신임 방사청장에 김일동 임명…개청준비단 거친 방위사업 전문가",
      "press": "straightnews.co.kr",
@@ -129,44 +167,38 @@
      "press": "viewsnnews.com",
      "publishedAt": "2026-12-10T03:18:00.000Z",
      "link": "https://www.viewsnnews.com/article?q=240272"
-    },
-    {
-     "title": "신임 방사청장에 김일동",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-10T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839075?sid=100"
     }
    ]
   },
   {
-   "keyword": "안세영 미야자키 2-1 역전승",
+   "keyword": "국민성장펀드 제3차 전략위원회",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 23,
+   "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-10T02:41:00.000Z",
+   "firstArticleAt": "2026-12-10T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1세트 내줬지만 3세트는 21-3…자비없는 안세영, 57연승 질주",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T03:37:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/011/0004691468"
+     "title": "이억원·서정진, 국민성장펀드의 지속 가능한 성장 전략 모색[한 컷]",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-10T03:42:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121012000197496"
     },
     {
-     "title": "'V12 도전' 안세영, 日 미야자키에 역전승…'왕중왕전' 월드투어 파이널...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-10T03:36:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065583265938864"
+     "title": "국민성장펀드 출범 1년…내년 40조원 규모 금융지원 추진[한 컷]",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-10T03:42:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121011544822003"
     },
     {
-     "title": "'1차전 충격패' 안세영 어쩌나 했는데…오늘 일본 상대로 쓴 '레전드 경...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T03:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182073"
+     "title": "로봇부터 핵심광물까지…국민성장펀드, 3차 프로젝트로 보폭 넓힌다",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-10T03:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395881?sid=101"
     }
    ]
   },
@@ -175,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 12,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T02:10:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-10T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,106 +235,41 @@
    ]
   },
   {
-   "keyword": "신동, 테슬라 개조 사과",
+   "keyword": "주사액에 락스 섞은 방사선사",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T02:11:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신동, 테슬라 안전장치 해제 기능 소개 논란에 사과…\"몰랐다는 건 변명...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-10T03:34:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630775"
-    },
-    {
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-10T03:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328620"
-    },
-    {
-     "title": "신동, 차량 '불법 개조' 논란에 사과…\"법적 기준 몰랐다\" 영상 삭제 [엑...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-10T03:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002088692"
-    }
-   ]
-  },
-  {
-   "keyword": "니돈내산 김숙 이준·최미나수 케미 0점",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T02:36:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[SC현장] \"GD 소비취향 궁금해\"…정규 편성 돌아온 '니돈내산', ENA 승부...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-10T03:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474065"
+     "title": "[속보] 주사액에 락스 섞은 방사선사 구속심사 종료…\"병원장에게 불만...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-10T03:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411223?sid=102"
     },
     {
-     "title": "앙숙 관계→남모를 취향까지…'니돈내산', 이질감 없는 상극의 조화 [종...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-10T03:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055869"
+     "title": "병원장한테 불만 있어서?…환자 주사액에 '락스·세제' 섞은 방사선사,...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144026?sid=102"
     },
     {
-     "title": "“박보검 예능? 어떻게 이겨요, 하지만”…‘케미 0점’ 이준X최미나수...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-10T03:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815603"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 출근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 대법원장 탄핵 표결 오늘 오후…가결부터 직무정지까지",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T03:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298003"
-    },
-    {
-     "title": "'탄핵안 표결 임박' 법원 긴장감...조희대 출근길 침묵",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444864?sid=102"
-    },
-    {
-     "title": "조희대, 탄핵안 의결 앞두고 ‘묵묵부답’",
+     "title": "주사액에 락스·주방세제 섞어…30대 방사선사, 구속 갈림길",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310629?sid=102"
+     "publishedAt": "2026-12-10T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310631?sid=102"
     }
    ]
   },
   {
    "keyword": "위철환 중앙선관위원장 직무대행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
@@ -334,9 +301,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1331,
-  "matched": 666,
-  "avgLeadMin": 511,
+  "flagged": 1330,
+  "matched": 662,
+  "avgLeadMin": 513,
   "recent": [
    {
     "keyword": "이혼",
