@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T04:03:51.180Z",
+  "generatedAt": "2026-12-10T04:28:20.832Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -4148,74 +4148,6 @@
       ]
     },
     {
-      "id": "df88d77fb4fe69cd",
-      "urls": [
-        "https://kinghell.tistory.com/entry/%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%ED%83%88%EB%9D%BD-%EC%9D%B4%EC%9D%98%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-%EA%B8%B0%ED%95%9C%EA%B3%BC-%EC%A6%9D%EB%B9%99%EC%84%9C%EB%A5%98-%EC%A0%9C%EC%B6%9C-%EB%B0%8F-%EC%9E%AC%EC%8B%A0%EC%B2%AD-%EC%B0%A8%EC%9D%B4",
-        "https://seniorguides.tistory.com/209"
-      ],
-      "guide": {
-        "direction": "탈락 통보를 받은 사람은 왜 떨어졌는지(소득·재산·통장잔액 중 어디서 걸렸는지) 모르고, 이의신청과 재신청 중 뭘 해야 하는지 헷갈린다. 고수 글은 '이의신청 방법'과 '신고 대상 30일 기한'으로 나뉘어 둘의 차이를 한 번에 못 준다. 탈락 기준표와 이의신청·재신청 절차 비교, 증빙서류 목록을 한 번에 줘서 끝낸다.",
-        "searchTargets": [
-          "기초연금 탈락 기준",
-          "기초연금 탈락 이유",
-          "기초연금 탈락 후 재신청",
-          "기초연금 탈락 통보"
-        ],
-        "mustInclude": [
-          "기초연금 탈락 기준(소득인정액 선정기준액, 재산·통장잔액 환산 기준) (확인 필요: 국민연금공단 공식 기준)",
-          "이의신청 기한(통보일로부터 며칠 이내) (확인 필요: 국민연금공단 안내문)",
-          "이의신청 시 필요 증빙서류(통장거래내역, 가족관계증명서 등 — 지식인 사례 참고)",
-          "이의신청과 재신청의 절차·처리기간 비교표",
-          "탈락 통보 방식과 시점 (확인 필요: 공단 홈페이지 공지)"
-        ],
-        "mustAvoid": [
-          "생계급여·의료급여 등 다른 복지제도 선정 기준과 기초연금 기준을 섞어 쓰지 말 것",
-          "산재장해 재활급여 같은 개별 사례를 일반 탈락 기준처럼 일반화하지 말 것",
-          "통장잔액만으로 탈락 여부가 결정된다고 단순화하지 말 것"
-        ],
-        "checkBefore": [
-          "기초연금 선정기준액과 재산 환산 기준(국민연금공단 공식 발표)",
-          "이의신청 기한이 통보일로부터 며칠인지(국민연금공단 안내문)",
-          "탈락 통보 방식·시점(공단 홈페이지 공지)"
-        ],
-        "solves": [
-          "왜 탈락했는지 몰라 답답함 → 소득·재산·통장잔액별 탈락 기준을 정리",
-          "이의신청과 재신청이 뭐가 다른지 헷갈림 → 절차·기간을 비교표로 구분",
-          "이의신청 증빙서류를 몰라 접수가 늦어짐 → 서류 목록과 제출 순서 안내"
-        ],
-        "actionTitles": [
-          "기초연금 탈락 기준 확인하고 이의신청하는 방법",
-          "기초연금 탈락 후 재신청과 이의신청 차이 비교"
-        ]
-      },
-      "at": "2026-12-07T23:45:20.116Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "생계급여 신청",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61001&docId=496179871&answerNo=1&qb=6riw7LSI7Jew6riIIO2DiOudvSDsnbTsnZjsi6Dssq0g6riw7ZWcIOymneu5meyEnOulmA==",
-          "views": 116,
-          "answers": 3,
-          "askedAt": "2026.12.01"
-        },
-        {
-          "title": "26년에는 신용사면 계획이 없나요 ?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60203&docId=492521313&answerNo=1&qb=6riw7LSI7Jew6riIIO2DiOudvSDsnbTsnZjsi6Dssq0g6riw7ZWcIOymneu5meyEnOulmA==",
-          "views": 2835,
-          "answers": 4,
-          "askedAt": "2026.03.18"
-        },
-        {
-          "title": "기초연금 소득 계산시 산재장해인 정부승인 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100403&docId=490507742&answerNo=2&qb=6riw7LSI7Jew6riIIO2DiOudvSDsnbTsnZjsi6Dssq0g6riw7ZWcIOymneu5meyEnOulmA==",
-          "views": 594,
-          "answers": 5,
-          "askedAt": "2025.12.02"
-        }
-      ]
-    },
-    {
       "id": "412f35a238f09f5d",
       "urls": [
         "https://pro-gramming.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EC%98%A4%EB%8A%98",
@@ -7161,67 +7093,6 @@
           "views": 185,
           "answers": 4,
           "askedAt": "2026.11.27"
-        }
-      ]
-    },
-    {
-      "id": "dc1601dd5faf89fb",
-      "urls": [
-        "https://mway2.tistory.com/6492",
-        "https://mway2.tistory.com/6486",
-        "https://mway2.tistory.com/6485",
-        "https://mway2.tistory.com/6479",
-        "https://mway2.tistory.com/6476",
-        "https://mway2.tistory.com/6475"
-      ],
-      "guide": {
-        "direction": "검색자는 '쌀 한 포대' 일화의 실제 배경과 현재 나이·결혼·남자친구·수입 근황을 궁금해하지만 요약과 참고자료에 구체 사실이 없어 고수 글처럼 숫자·날짜로 못 박기 어렵다. 다른 가수 근황글(금잔디·김다나 등)은 고생담 뒤 현재 상태를 표로 정리했는데, 구수경 편은 일화와 TOP7 경력의 구체 시점이 비어 있다. 이 글은 생년월일·데뷔 시점·TOP7 출연 프로그램명·현재 활동을 원문 확인 후 표로 채워야 완성된다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "쌀 한 포대 받고 노래하던 무명가수 시절 구체 시기·배경 (확인 필요: 인터뷰·기사 원문)",
-          "국가대표 TOP7 출연 프로그램명과 방영 시기 (확인 필요: 방송사 공지)",
-          "나이/생년월일 (확인 필요: 공식 프로필)",
-          "아버지 관련 일화 내용 (확인 필요: 인터뷰 원문)",
-          "결혼 여부·남자친구·수입 근황 (확인 필요: 최근 인터뷰 기사)"
-        ],
-        "mustAvoid": [
-          "제공된 황신혜 관련 자료를 구수경 서사에 혼용·인용하는 것",
-          "결혼·남자친구 관련 사생활을 추측성으로 서술하는 것"
-        ],
-        "checkBefore": [
-          "구수경의 생년월일·프로필 - 공식 소속사·방송 프로필",
-          "'쌀 한 포대' 일화와 국가대표 TOP7 출연 사실 - 원문 인터뷰·방송 기사"
-        ],
-        "solves": [
-          "구수경 나이가 궁금함 → 정확한 생년월일 확인 후 프로필 표로 제공",
-          "쌀 한 포대 일화가 실화인지 궁금함 → 원문 인터뷰 인용으로 배경 설명",
-          "결혼·남자친구·수입 근황이 궁금함 → 확인된 사실만 정리, 불확실한 부분은 명시"
-        ]
-      },
-      "at": "2026-12-07T23:45:20.116Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "탤랜트 황신혜나이는",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3031101&docId=248717317&answerNo=5&qb=7Zmp7Iug7Zic7ZSE66Gc7ZWE",
-          "views": 24340,
-          "answers": 4,
-          "askedAt": "2022.07.02"
-        },
-        {
-          "title": "황신혜 새치커버 스틱, 실제 사용 후기는 어....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=5030102&docId=485631627&answerNo=2&qb=7Zmp7Iug7Zic7ZSE66Gc7ZWE",
-          "views": 1386,
-          "answers": 4,
-          "askedAt": "2025.06.02"
-        },
-        {
-          "title": "배우 황신혜의 나이가 화제인 이유는 무엇일....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30104&docId=490688929&answerNo=1&qb=7Zmp7Iug7Zic7ZSE66Gc7ZWE",
-          "views": 782,
-          "answers": 1,
-          "askedAt": "2025.12.10"
         }
       ]
     },
@@ -16041,71 +15912,6 @@
       "provider": "claude"
     },
     {
-      "id": "b90295c405c14b88",
-      "urls": [
-        "https://donpoint.co.kr/regional-pension-amount/"
-      ],
-      "guide": {
-        "direction": "지식인은 '지역가입자로 내는 보험료가 노후에 얼마로 돌아오는지' 구체적 금액을 묻는다. 고수 블로그 제목은 '얼마일까' 질문만 던지고 월 보험료별 수령액 표나 최소 납부금액 기준은 안 보여준다. 이 글은 월 보험료 구간별 예상 수령액, 최소금액 기준, 납부예외 신청 조건을 표로 묶어 계산까지 끝내게 한다.",
-        "searchTargets": [
-          "국민연금 지역가입자 금액",
-          "국민연금 지역가입자 최소금액",
-          "국민연금 지역가입자 납부예외",
-          "국민연금 지역가입자 신청"
-        ],
-        "mustInclude": [
-          "월 보험료별 예상 수령액 표(확인 필요: 국민연금공단 내연금 계산기 수치)",
-          "지역가입자 최소 납부금액 기준(확인 필요: 기준소득월액 하한액)",
-          "납부예외 신청 조건(소득 없음·실직 등)과 신청 방법",
-          "지역가입자와 임의가입자의 보험료 산정 방식 차이"
-        ],
-        "mustAvoid": [
-          "국민연금 수령액을 월 최소 노후생활비(130만~150만원)와 같다고 과장",
-          "지역가입자와 임의가입자·사업장가입자를 혼동해 서술"
-        ],
-        "checkBefore": [
-          "국민연금공단 홈페이지 '내연금' 계산기에서 실제 보험료별 수령액 확인",
-          "기준소득월액 상·하한액 최신 고시 확인"
-        ],
-        "solves": [
-          "월 보험료별로 노후에 얼마 받는지 모름 → 보험료 구간별 수령액 표로 확인",
-          "지역가입자 최소 납부금액이 얼마인지 모름 → 최소금액 기준 제시",
-          "소득 없을 때 납부예외 신청이 되는지 모름 → 신청 조건과 방법 정리"
-        ],
-        "actionTitles": [
-          "국민연금 지역가입자 금액, 월 보험료별 수령액 계산하기",
-          "국민연금 지역가입자 신청방법, 최소금액 기준부터 확인",
-          "국민연금 지역가입자 납부예외, 신청 조건 확인하는 법"
-        ]
-      },
-      "at": "2026-12-09T00:14:54.742Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국민연금 수령액, 정말 노후 생활에 충분할까....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=493687621&answerNo=4&qb=6rWt66+87Jew6riIIOyngOyXreqwgOyeheyekCDsiJjroLnslaEg67O07ZeY66OM67OEIOuFuO2bhA==",
-          "views": 417,
-          "answers": 5,
-          "askedAt": "2026.09.04"
-        },
-        {
-          "title": "현재나이55세인데 지금재산을 연금저축몰빵 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=495998738&answerNo=1&qb=6rWt66+87Jew6riIIOyngOyXreqwgOyeheyekCDsiJjroLnslaEg67O07ZeY66OM67OEIOuFuO2bhA==",
-          "views": 198,
-          "answers": 10,
-          "askedAt": "2026.11.18"
-        },
-        {
-          "title": "건강보험료에 대해 문의드립니다.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=495951176&answerNo=3&qb=6rWt66+87Jew6riIIOyngOyXreqwgOyeheyekCDsiJjroLnslaEg67O07ZeY66OM67OEIOuFuO2bhA==",
-          "views": 187,
-          "answers": 9,
-          "askedAt": "2026.11.14"
-        }
-      ]
-    },
-    {
       "id": "cdc02ca52eef2d69",
       "urls": [
         "https://seniorguides.tistory.com/211"
@@ -18572,72 +18378,6 @@
           "views": 207,
           "answers": 6,
           "askedAt": "2026.09.16"
-        }
-      ]
-    },
-    {
-      "id": "9c59a60bc51119b2",
-      "urls": [
-        "https://queenohora.tistory.com/931",
-        "https://bariro.tistory.com/entry/%EC%B2%AD%EC%86%8C%EB%85%84-%EB%AA%A8%EB%91%90%EC%9D%98%EC%B9%B4%EB%93%9C-20-%ED%99%98%EA%B8%89-%EC%8B%A0%EC%B2%AD%EB%B0%A9%EB%B2%95-%EB%B0%9C%EA%B8%89%EB%B6%80%ED%84%B0-%EB%93%B1%EB%A1%9D%EA%B9%8C%EC%A7%80-%EC%88%9C%EC%84%9C"
-      ],
-      "guide": {
-        "direction": "온라인 신청자는 '사이트 접속 후 어디를 눌러야 하는지', '현장 신청과 뭐가 다른지'에서 막힌다. 고수 글은 1,000·3,000·10,000원 대상 구분은 짚었지만 현장 vs 온라인 차이와 미성년자 가능 여부는 공식 안내와 후기가 엇갈려 비워져 있다. 이 글은 대상 조건표와 신청 단계, 현장·온라인 비교로 끝낸다.",
-        "searchTargets": [
-          "출국납부금 환급 신청",
-          "출국납부금 환급 대상",
-          "출국납부금 환급 금액",
-          "출국납부금 환급 미성년자"
-        ],
-        "mustInclude": [
-          "1,000원·3,000원·10,000원 환급 대상 구분 기준표(확인 필요: 공식 사이트 공지)",
-          "온라인 신청 절차: 공식 사이트 접속 → 본인 인증(휴대폰) → 신청 클릭 순서",
-          "현장 신청 가능 여부와 온라인 신청 차이(공식 안내 vs 실제 후기 엇갈림 정리)",
-          "미성년자 신청 가능 여부(확인 필요: 공식 공지)"
-        ],
-        "mustAvoid": [
-          "공식 사이트가 아닌 유사 사이트·대행 서비스로 안내",
-          "환급액·대상을 모든 출국자에게 해당하는 것처럼 과장",
-          "현장 신청 가능 여부를 확인 없이 확정적으로 안내(공식 안내와 실제 후기가 다름)"
-        ],
-        "checkBefore": [
-          "출국납부금 환급 공식 누리집의 신청 대상·기간 공지",
-          "현장 신청 가능 여부에 대한 최신 공식 안내(온라인 전환 여부)"
-        ],
-        "solves": [
-          "온라인 신청 절차를 모르겠다 → 사이트 접속부터 본인 인증까지 단계별 순서로 답",
-          "1,000·3,000·10,000원 대상이 헷갈린다 → 조건표로 구분",
-          "현장 신청도 되는지 모르겠다 → 공식 안내와 실제 후기 비교로 정리"
-        ],
-        "actionTitles": [
-          "출국납부금 환급 신청, 온라인 대상·절차 한눈에 정리",
-          "출국납부금 환급 미성년자도 신청 되는지 확인하는 법"
-        ]
-      },
-      "at": "2026-12-09T12:28:11.673Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "출국납부금 환급 신청, 온라인으로 어떻게 진....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=403&docId=487749753&answerNo=6&qb=7Lac6rWt64Kp67aA6riIIO2ZmOq4iSDsi6Dssq3rsKnrspUxIOqzteyLnQ==",
-          "views": 464,
-          "answers": 15,
-          "askedAt": "2025.08.09"
-        },
-        {
-          "title": "해외여행 후 출국납부금 환급, 신청 절차가 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=51003&docId=492957373&answerNo=3&qb=7Lac6rWt64Kp67aA6riIIO2ZmOq4iSDsi6Dssq3rsKnrspUxIOqzteyLnQ==",
-          "views": 279,
-          "answers": 7,
-          "askedAt": "2026.04.14"
-        },
-        {
-          "title": "출국납부금 환급 신청 시 필요한 서류와 절차....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=403&docId=488187930&answerNo=1&qb=7Lac6rWt64Kp67aA6riIIO2ZmOq4iSDsi6Dssq3rsKnrspUxIOqzteyLnQ==",
-          "views": 257,
-          "answers": 13,
-          "askedAt": "2025.08.22"
         }
       ]
     },
