@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T16:03:42.248Z",
+ "builtAt": "2026-12-10T16:13:46.511Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-10T14:34:00.000Z",
+   "articles90": 32,
+   "recent20": 1,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T14:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -43,15 +43,14 @@
    ]
   },
   {
-   "keyword": "트럼프 미중 무역휴전 연장",
+   "keyword": "트럼프 무역휴전 연장",
    "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T14:37:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -62,49 +61,16 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009339194?sid=104"
     },
     {
+     "title": "내년 1월 만료 미·중 무역 휴전…트럼프 \"연장할 것\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-10T15:32:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630908"
+    },
+    {
      "title": "트럼프, 시진핑 만남 앞두고 \"미중 무역휴전 연장될것\"",
      "press": "newsis.com",
      "publishedAt": "2026-12-10T15:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014376967?sid=104"
-    },
-    {
-     "title": "트럼프 “美中 무역휴전 연장할 것”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182251?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "조원태 회장 기자간담회",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T14:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "호반과 지분 경쟁 조원태 “실적 보면 아실 것”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
-    },
-    {
-     "title": "조원태 “여객 편의 높이고 방산 키울것”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768916?sid=101"
-    },
-    {
-     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
     }
    ]
   },
@@ -114,7 +80,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-10T14:59:00.000Z",
    "exclusive": false,
@@ -171,12 +137,45 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014376970?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "조원태 회장 기자간담회",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "호반과 지분 경쟁 조원태 “실적 보면 아실 것”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
+    },
+    {
+     "title": "조원태 “여객 편의 높이고 방산 키울것”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768916?sid=101"
+    },
+    {
+     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1346,
-  "matched": 658,
+  "matched": 657,
   "avgLeadMin": 537,
   "recent": [
    {
