@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T11:31:43.664Z",
+ "builtAt": "2026-12-10T11:41:47.776Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,46 +11,46 @@
  "measured": 30,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵 가결",
+   "keyword": "조희대 대법원장 탄핵",
    "sources": [
     "nate"
    ],
-   "articles90": 82,
-   "recent20": 34,
-   "press": 47,
-   "firstArticleAt": "2026-12-10T10:56:00.000Z",
+   "articles90": 90,
+   "recent20": 35,
+   "press": 51,
+   "firstArticleAt": "2026-12-10T11:06:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 제출…탄핵심판 절차 시작",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691691?sid=100"
+     "title": "부산시의회 국민의힘, 조희대 대법원장 탄핵 반대...“소추안 철회해야...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083105?sid=102"
     },
     {
-     "title": "외신, '조희대 탄핵소추' 주목…\"韓 삼권분립 시험대\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339117?sid=104"
+     "title": "조희대 탄핵안 절차 개시됐지만 국회 본회의 지연",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-10T11:38:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819445"
     },
     {
-     "title": "국민의힘, 탄핵안 처리에 \"사법부 숨통 끊어...대통령 재판 재개해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445108?sid=100"
+     "title": "[포토] '조희대 대법원장 탄핵안 가결' 헌법재판소 경계 강화",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T11:38:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456569"
     }
    ]
   },
   {
-   "keyword": "락스 섞은 방사선사 구속",
+   "keyword": "주사액 락스 방사선사 구속",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T10:09:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T10:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +75,78 @@
    ]
   },
   {
-   "keyword": "경찰 계급",
+   "keyword": "북한 미사일 발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T10:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, 이틀 연속 탄도미사일 도발",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-10T11:38:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659602"
+    },
+    {
+     "title": "북한 이틀 연속 탄도미사일 발사. G20 정상회의 겨냥?",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-10T11:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240285"
+    },
+    {
+     "title": "日 \"北, 탄도미사일 최소 2발 발사…日EEZ 밖 낙하\"(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492823?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽 권한대행 체제",
    "sources": [
     "daum"
    ],
    "articles90": 8,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T10:04:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-10T10:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[조희대 탄핵] 헌정사 첫 '사법수장 직무정지', 천대엽 권한대행 체제 ...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-10T11:23:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750483"
+    },
+    {
+     "title": "대법원장 공백에 전원합의체 선고 힘들듯…대행은 천대엽 대법관",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768886?sid=102"
+    },
+    {
+     "title": "대법원 권한대행 체제로‥내란 재판 영향 없나?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T10:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541346?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 계급",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T10:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,16 +173,21 @@
   {
    "keyword": "조원태 한진그룹 회장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T10:08:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T10:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조원태 “미주·동남아 노선 확대”…호반과 경쟁엔 “난 준비된 사람”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488328?sid=101"
+    },
     {
      "title": "조원태 회장 \"항공업, 준비된 사람은 달라\"…'지분경쟁' 호반 직격",
      "press": "jasm.co.kr",
@@ -130,86 +199,16 @@
      "press": "livebiz.today",
      "publishedAt": "2026-12-10T11:16:00.000Z",
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207485"
-    },
-    {
-     "title": "조원태, 지분경쟁 호반 겨냥 \"꿈꾸는 자와 준비된 사람 있어\"",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-10T11:10:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003110"
     }
    ]
   },
   {
-   "keyword": "천대엽 권한대행 체제",
+   "keyword": "미노이, 저격 논란 경찰서 안 가려고",
    "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T10:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[조희대 탄핵] 헌정사 첫 사법수장 직무정지, 천대엽 권한대행 체제 돌...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-10T11:23:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750483"
-    },
-    {
-     "title": "대법원장 공백에 전원합의체 선고 힘들듯…대행은 천대엽 대법관",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T11:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768886?sid=102"
-    },
-    {
-     "title": "대법원 권한대행 체제로‥내란 재판 영향 없나?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-10T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541346?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "LG 계열사 해킹 조사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG계열사 해킹 사고에 과기부 민관합동조사 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691690?sid=105"
-    },
-    {
-     "title": "정부, 'LG 계열사 해킹' 민관합동조사단 구성",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-10T11:24:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434466"
-    },
-    {
-     "title": "LG CNS·LG전자·LG에너지솔루션 해킹 파문…정부, 합동조사단 출범",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-10T10:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851153"
-    }
-   ]
-  },
-  {
-   "keyword": "미노이, DJ 펌킨 저격",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-10T10:12:00.000Z",
    "exclusive": false,
@@ -232,38 +231,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-10T10:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005453848"
-    }
-   ]
-  },
-  {
-   "keyword": "수능 10년 응시 제한",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T10:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수능 부정행위땐 10년간 응시 제한…통신기기 단순 소지도 1년간 제한",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768887?sid=102"
-    },
-    {
-     "title": "'수능 부정행위 시 10년 응시 제한' 법안 국회 통과",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445091?sid=100"
-    },
-    {
-     "title": "수능 부정행위자 10년 응시 제한",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T10:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776366?sid=102"
     }
    ]
   },
@@ -300,49 +267,23 @@
    ]
   },
   {
-   "keyword": "유승민 ANOC 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T10:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유승민 대한체육회장, ANOC 총회 참석…국제 교류·협력 논의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T10:32:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001409620"
-    },
-    {
-     "title": "유승민 대한체육회장, 제28차 ANOC 총회 참석…국제 교류·협력 확대",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T10:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/119/0003165168"
-    },
-    {
-     "title": "유승민 체육회장, ANOC 총회 참석…\"국제 스포츠계와 소통·협력\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T10:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014376759"
-    }
-   ]
-  },
-  {
    "keyword": "서영교 법사위 접수",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-10T10:10:00.000Z",
+   "firstArticleAt": "2026-12-10T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[조희대 탄핵] '가결' 즉시 헌재로 달려간 서영교...헌재, '2026헌나1' '헌...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-10T11:31:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750484"
+    },
     {
      "title": "조희대 탄핵심판 막 올랐다…서영교, 헌재에 소추의결서 제출",
      "press": "kukinews.com",
@@ -354,86 +295,22 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-10T11:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014376870?sid=100"
-    },
-    {
-     "title": "탄핵소추의결서 송달 돌입…헌재에 서영교·조희대엔 국회 관계자 출발...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339031?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전 경찰서 안 가려고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T10:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘광고 노쇼 논란’ 미노이, DJ펌킨 저격…“경찰서 안 가려고 이렇게까...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T11:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776370"
-    },
-    {
-     "title": "미노이, 전 소속사 대표 공개 저격…\"경찰서 안 가려고 날 이렇게\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T10:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005453848"
-    },
-    {
-     "title": "또 입 연 미노이, 전 소속사 대표 공개 저격…\"오빠 경찰서 안가려고\" [...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T10:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132283"
-    }
-   ]
-  },
-  {
-   "keyword": "지수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미국 11월 소비자물가지수(CPI) 발표 시간에 쏠리는 눈\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T11:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778681"
-    },
-    {
-     "title": "울산 아파트 분양전망지수 3개월 연속 하락",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310921?sid=101"
-    },
-    {
-     "title": "BofA, S&P 500 내년 목표치 7,800 유지...\"지수 말고 낙폭주 봐라\"",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-10T10:02:00.000Z",
-     "link": "http://coinreaders.com/277730"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1351,
+  "flagged": 1350,
   "matched": 657,
   "avgLeadMin": 518,
   "recent": [
+   {
+    "keyword": "개인정보",
+    "hitKeyword": "롯데온 개인정보 유출",
+    "hitAt": "2026-12-10T20:30:00+09:00",
+    "leadMin": 49
+   },
    {
     "keyword": "고발당한 한준호 민주당",
     "hitKeyword": "미 민주당 AI 규제 추진",
@@ -487,12 +364,6 @@
     "hitKeyword": "구로 10대 여성 추락",
     "hitAt": "2026-12-10T19:30:00+09:00",
     "leadMin": 9
-   },
-   {
-    "keyword": "이마트 에브리데이 PL 매출 ↑",
-    "hitKeyword": "이마트 최저배당 상향",
-    "hitAt": "2026-12-10T19:00:00+09:00",
-    "leadMin": 6494
    }
   ]
  }
