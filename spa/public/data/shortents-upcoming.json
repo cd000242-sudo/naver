@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T10:11:10.045Z",
+ "builtAt": "2026-12-10T10:21:14.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 29,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵안 가결",
+   "keyword": "조희대 탄핵 소추",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 89,
-   "recent20": 87,
-   "press": 51,
-   "firstArticleAt": "2026-12-10T09:51:00.000Z",
+   "articles90": 82,
+   "recent20": 82,
+   "press": 58,
+   "firstArticleAt": "2026-12-10T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청와대, 조희대 탄핵안 가결…\"헌법적 절차 존중\"",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321395"
+     "title": "조희대 \"탄핵소추 의결 유감…헌재서 부당성 밝히겠다\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T10:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560669?sid=102"
     },
     {
-     "title": "[포토] 조희대 대법원장 탄핵안 가결",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259497"
+     "title": "조희대 대법원장 대국민 담화문 발표",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-10T10:20:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467321"
     },
     {
-     "title": "‘조희대 탄핵안’ 국회 본회의 가결...헌정사 초유 대법원장 탄핵소추",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143999"
+     "title": "[속보] 조희대 대법원장에 탄핵 소추의결서 송달…직무정지",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-10T10:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659597"
     }
    ]
   },
@@ -47,9 +47,9 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 75,
+   "articles90": 69,
    "recent20": 2,
-   "press": 47,
+   "press": 45,
    "firstArticleAt": "2026-12-10T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -79,10 +79,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
+   "articles90": 38,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-10T08:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "靑, 北 연속 미사일 도발에 긴급 점검… “대응 제한 없다”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014649?sid=100"
+    },
+    {
+     "title": "靑, 北 미사일 발사에 긴급회의 소집…\"감시·대응 제한 없어\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T10:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219196?sid=100"
+    },
+    {
+     "title": "북, 이틀 연속 탄도미사일 발사",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-10T10:02:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94270"
+    }
+   ]
+  },
+  {
+   "keyword": "주사액에 락스 섞은 방사선사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
    "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-12-10T08:42:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-10T09:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"죄송합니다\" 울먹이기도…락스 주사 방사선사 결국 구속",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275797?sid=102"
+    },
+    {
+     "title": "주사액에 락스 섞은 방사선사 구속…“도주 우려”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-10T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707888?sid=102"
+    },
+    {
+     "title": "환자 주사액에 락스·세제 섞은 방사선사 구속…“도주 우려”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T10:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836334?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "북, 이틀 연속 발사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T08:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,81 +171,23 @@
    ]
   },
   {
-   "keyword": "김민석",
+   "keyword": "벤투 감독 전북 선임",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 27,
-   "firstArticleAt": "2026-12-10T09:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 항의받는 더불어민주당 김민석 대표",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259496"
-    },
-    {
-     "title": "김민석 \"역사적 사명감으로 무거운 결단…헌재, 엄중한 판단 기대\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-10T10:06:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449046"
-    },
-    {
-     "title": "범여권, '曺 탄핵안' 가결 환영…김민석 \"무거운 결단\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339003?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "북 탄도미사일 발사 긴급회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
+   "articles90": 8,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T08:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북, 이틀 연속 탄도미사일 발사",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-10T10:02:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94270"
-    },
-    {
-     "title": "북, 이틀 연속 탄도미사일 발사...'한미 NCG 회의'에 불만?",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-10T09:38:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
-    },
-    {
-     "title": "靑, 北 탄도미사일 발사에 긴급안보상황점검회의…즉각 중단 촉구",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165157?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "16강 벤투 전북",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T08:42:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-10T08:55:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘월드컵 16강’ 벤투 돌아온다…K리그1 전북현대 새 사령탑",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-10T10:14:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/658/0000163657"
+    },
     {
      "title": "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극...",
      "press": "osen.co.kr",
@@ -193,12 +199,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-10T09:34:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
-    },
-    {
-     "title": "\"안녕하세요~\" 파울루 벤투 감독, 태극마크 대신 '전북' 지휘봉",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/437/0000524980"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T08:42:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-10T08:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -221,16 +221,80 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116975"
     },
     {
-     "title": "박완수 경남지사 \"미래대응기금으로 전국 민자도로 인수를\" 대통령에게...",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-10T09:42:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022008"
-    },
-    {
      "title": "남종섭 경기도의장 \"지방도 미래 준비 재정여력 필요\"...李대통령 \"지방...",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-10T09:42:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778630"
+    },
+    {
+     "title": "박완수 경남지사 \"미래대응기금으로 전국 민자도로 인수를\" 대통령에게...",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-10T09:42:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022008"
+    }
+   ]
+  },
+  {
+   "keyword": "미노이, DJ 펌킨 저격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T08:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미노이, '광고 노쇼' 논란 2년 만에 재점화⋯\"펌킨 오빠 진짜 나빠요\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-10T10:12:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659595"
+    },
+    {
+     "title": "\"경찰서 안 가려고\" 미노이, '광고 노쇼' 논란 2년 만에 돌연 DJ 펌킨 저...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T09:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005651937"
+    },
+    {
+     "title": "미노이, 광고 노쇼→진정성 논란→소속사 대표 저격까지…\"경찰서 안 가...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-10T09:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411374"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 10년 응시 제한 법안 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T08:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘AI 커닝시 수능 10년 응시 제한’ 법안 국회 본회의 통과",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571686?sid=100"
+    },
+    {
+     "title": "'수능 AI 커닝시 10년 응시 제한' 법안 국회 본회의 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935034?sid=100"
+    },
+    {
+     "title": "수능서 AI 악용 부정행위 시 10년 간 응시 제한",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-10T09:10:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62075"
     }
    ]
   },
@@ -239,10 +303,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T08:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T09:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,67 +331,34 @@
    ]
   },
   {
-   "keyword": "미노이, DJ 펌킨 저격",
+   "keyword": "민희진 다니엘 공방",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T08:46:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"경찰서 안 가려고\" 미노이, '광고 노쇼' 논란 2년 만에 돌연 DJ 펌킨 저...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T09:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005651937"
+     "title": "'330억 소송' 어도어 vs 다니엘, 민희진 효과 두고 평행선…재판부 \"구체...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-10T09:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055963"
     },
     {
-     "title": "미노이, 광고 노쇼→진정성 논란→소속사 대표 저격까지…\"경찰서 안 가...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-10T09:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411374"
-    },
-    {
-     "title": "미노이, '광고 노쇼 논란' 2년 만에 DJ 펌킨 공개 저격 \"경찰서 안 가려...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-10T09:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643407"
-    }
-   ]
-  },
-  {
-   "keyword": "지수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T08:48:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "BofA, S&P 500 내년 목표치 7,800 유지...\"지수 말고 낙폭주 봐라\"",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-10T10:02:00.000Z",
-     "link": "http://coinreaders.com/277730"
-    },
-    {
-     "title": "진주 지수면 지사협 사랑의 김장 나눔 행사",
-     "press": "gndomin.com",
+     "title": "어도어 측 “민희진 대체 가능” vs 다니엘 측 “같은 성과 못 내”…법...",
+     "press": "mk.co.kr",
      "publishedAt": "2026-12-10T09:12:00.000Z",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=500446"
+     "link": "https://n.news.naver.com/mnews/article/009/0005776335?sid=102"
     },
     {
-     "title": "미래에셋운용, 미국 3대 지수 ETF 상장 첫 주 430억원 순매수",
-     "press": "fetv.co.kr",
-     "publishedAt": "2026-12-10T09:08:00.000Z",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315177"
+     "title": "\"민희진 없이도 뉴진스는 성공했을까?\"…어도어vs다니엘 재판의 화두 [M...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T09:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132268"
     }
    ]
   },
@@ -336,12 +367,12 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T08:45:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T09:39:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "[코인 이슈 예측] 프리딕트펀(PREDICT) FDV 10억 달러 돌파 확률 26%…하...",
@@ -364,73 +395,106 @@
    ]
   },
   {
-   "keyword": "경주한수원 WK리그 MVP",
+   "keyword": "지수",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-10T08:48:00.000Z",
+   "firstArticleAt": "2026-12-10T09:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[WK포토] 창단 첫 우승 이끈 경주한수원 장슬기, WK리그 최고의 별 등극",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-10T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115781"
+     "title": "BofA, S&P 500 내년 목표치 7,800 유지...\"지수 말고 낙폭주 봐라\"",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-10T10:02:00.000Z",
+     "link": "http://coinreaders.com/277730"
     },
     {
-     "title": "[WK포토] 장슬기, WK리그 MVP 수상",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-10T09:45:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115779"
+     "title": "진주 지수면 지사협 사랑의 김장 나눔 행사",
+     "press": "gndomin.com",
+     "publishedAt": "2026-12-10T09:12:00.000Z",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=500446"
     },
     {
-     "title": "경주한수원 장슬기, WK리그 MVP…박남열 감독은 감독상 수상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T09:05:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014376548"
+     "title": "미래에셋운용, 미국 3대 지수 ETF 상장 첫 주 430억원 순매수",
+     "press": "fetv.co.kr",
+     "publishedAt": "2026-12-10T09:08:00.000Z",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315177"
     }
    ]
   },
   {
-   "keyword": "퇴근하는 김상환",
+   "keyword": "장모 농지 임대 혐의 벌금",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T09:15:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T09:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌정사 첫 대법원장 탄핵심판 개시…김상환 헌재소장 '침묵 퇴근'[조희...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376620?sid=102"
+     "title": "'농지 불법 임대 혐의' 尹 장모 최은순 벌금형",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656592?sid=102"
     },
     {
-     "title": "퇴근하는 김상환 헌재소장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376622?sid=102"
+     "title": "尹 장모 최은순, 농지 불법 임대 혐의로 벌금 700만원",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310851?sid=102"
     },
     {
-     "title": "청사 나서는 김상환 헌재소장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376601?sid=102"
+     "title": "윤석열 장모 최은순, ‘농지 불법 임대’ 벌금 700만원 확정",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836314?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "10대 여성 다리 밑 장난이었다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T09:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10대 여성 다리 밑으로 던진 어이상실 20대…\"술 취해 장난\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T09:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788831"
+    },
+    {
+     "title": "술 취해 10대 여성 다리 밑으로 떨어뜨린 20대…\"장난이었다\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364443?sid=102"
+    },
+    {
+     "title": "\"취중 장난이었다\"는데...CCTV엔 \"女 번쩍 들어서 던졌다\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T09:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275790?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1347,
+  "flagged": 1352,
   "matched": 654,
   "avgLeadMin": 514,
   "recent": [
