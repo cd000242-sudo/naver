@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T16:54:03.524Z",
+ "builtAt": "2026-12-10T17:04:08.279Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,12 +13,12 @@
   {
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T15:28:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T15:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -43,19 +43,51 @@
    ]
   },
   {
-   "keyword": "이스라엘",
+   "keyword": "미국 셧다운 임시예산",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 7,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T15:33:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-10T15:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 신임 이스라엘 총리 후보에 \"탁월한 총리 될 것\"",
+     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
+    },
+    {
+     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000006"
+    },
+    {
+     "title": "'이란 전쟁 예산 갈등' 미 의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T16:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445211?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T15:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 이스라엘 아이젠코트에 \"탁월한 총리 될 것\"",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-10T16:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016492935?sid=104"
@@ -73,78 +105,13 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001210912?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "조원태 회장 기자간담회",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T15:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조원태 \"통합 대한항공, 세계 어느 항공사에도 밀리지 않게\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T16:42:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778816"
-    },
-    {
-     "title": "호반에 맞선 조원태 \"준비된 사람 따로 있다\"…한진칼 최대주주 복귀 눈...",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-10T16:34:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329617"
-    },
-    {
-     "title": "호반과 지분 경쟁 조원태 “실적 보면 아실 것”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 아파트값 2주 연속 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T15:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 아파트 시장 '찬바람'...전세는 96주째 상승 행진",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445206?sid=101"
-    },
-    {
-     "title": "서울 아파트값 2주 연속 하락… 전셋값은 오름 폭 커져",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014680?sid=101"
-    },
-    {
-     "title": "서울 아파트값 낙폭 확대, 분당·과천도 하락",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T15:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890587?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1347,
-  "matched": 657,
-  "avgLeadMin": 537,
+  "matched": 656,
+  "avgLeadMin": 536,
   "recent": [
    {
     "keyword": "뮤즈",
