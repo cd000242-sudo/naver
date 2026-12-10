@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T04:59:04.589Z",
+ "builtAt": "2026-12-10T05:09:08.110Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,95 +8,127 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "국회 정문 차량 화재",
+   "keyword": "국회 정문 앞 차량 화재",
    "sources": [
     "daum"
    ],
-   "articles90": 55,
-   "recent20": 31,
-   "press": 43,
-   "firstArticleAt": "2026-12-10T04:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국회 정문 지나던 차량서 불…운전자 병원 이송",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310665?sid=102"
-    },
-    {
-     "title": "[포토] 국회 정문 앞 차량서 화재…트렁크서 핸드마이크·서한문 발견",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T04:58:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050225.html"
-    },
-    {
-     "title": "국회 정문 앞에서 차량 화재 사고 발생···경찰, 운전자 분신 시도 추...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T04:58:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245687"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵안 표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 6,
-   "press": 34,
-   "firstArticleAt": "2026-12-10T03:30:00.000Z",
+   "articles90": 52,
+   "recent20": 23,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T04:17:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵안 오늘 표결…오후 4시 본회의",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-10T04:58:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467287"
+     "title": "국회 정문 앞 차량서 폭발음과 함께 불…차 안에는 태극기와 스피커",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-10T05:06:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733203"
     },
     {
-     "title": "조희대 탄핵심판 임박…헌재 판단과 여야 셈법은",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-10T04:50:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723916"
+     "title": "[단독]국회 정문 앞 차량 화재…김민석 민주당 대표 향한 메시지 발견",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-10T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707743?sid=102"
     },
     {
-     "title": "오늘 오후 4시 본회의…'조희대 탄핵소추안' 표결 예정",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453566?sid=100"
+     "title": "국회 앞 차량 폭발 화재로 운전자 병원 이송…내부엔 집회물품(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375509?sid=102"
     }
    ]
   },
   {
-   "keyword": "국민성장펀드 제3차 전략위원회",
+   "keyword": "임웅순 외교장관 후보자",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 6,
+   "articles90": 27,
+   "recent20": 8,
    "press": 17,
-   "firstArticleAt": "2026-12-10T03:35:00.000Z",
+   "firstArticleAt": "2026-12-10T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민성장펀드, 내년 40조 이상 공급...우주항공·양자로 확대",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-10T04:56:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721906"
+     "title": "임웅순 \"한미 안보협의 진전 노력…대북 독자제재도 검토 가능\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218981?sid=100"
     },
     {
-     "title": "국민성장펀드 출범 1주년 기념 및 3차 전략위원회",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T04:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890432?sid=101"
+     "title": "임웅순 \"대미 투자 진행 속도로 핵잠 협의 이뤄지도록 노력\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409526?sid=100"
+    },
+    {
+     "title": "조희대 탄핵·한준호 싱가포르 발언까지…임웅순 청문회 野 공세",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560439?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대전 강도살인 지성오 송치",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T04:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전 도심서 일면식 없는 여성 ‘흉기 살해’ 지성오, 강도 살인 혐의 ...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-10T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707744?sid=102"
+    },
+    {
+     "title": "대전 강도살인 피의자 지성오 구속 송치",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934935?sid=102"
+    },
+    {
+     "title": "'대전 강도살인' 지성오 구속 송치...복싱 유튜버 출신",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T05:04:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788779"
+    }
+   ]
+  },
+  {
+   "keyword": "국민성장펀드 1주년 행사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T03:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민성장펀드 내년 40조로 확대…로봇·AI 보안 등 주력 지원",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-10T05:08:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269637"
+    },
+    {
+     "title": "李정부 국민성장펀드, 내년 '반도체→로봇·피지컬 AI' 투자축 이동",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617308?sid=101"
     },
     {
      "title": "이억원 \"국민성장펀드 내년 40조원 공급…우주항공·양자까지 확대\"",
@@ -109,15 +141,22 @@
   {
    "keyword": "과징금",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-12-10T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "같은 아디다스 대리점인데 왜 주문 막혔나…‘일방 등급제’에 과징금...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735326?sid=101"
+    },
     {
      "title": "아디다스코리아, 대리점 상품 주문 제한…공정위, 과징금 2억5500만원",
      "press": "ftoday.co.kr",
@@ -129,76 +168,6 @@
      "press": "widedaily.com",
      "publishedAt": "2026-12-10T04:40:00.000Z",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306105"
-    },
-    {
-     "title": "초등교사 개인정보 45만 건 유출…아이스크림미디어 17억 원대 과징금",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-10T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195120?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김일동 차장 임명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T03:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 방사청장에 김일동 차장 임명…\"방산 강국 이끌 적임자\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-10T04:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143833"
-    },
-    {
-     "title": "李, K-방산 도약 이끌기 위해 방사청장에 김일동 차장 임명",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-10T04:42:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758657"
-    },
-    {
-     "title": "李 대통령, 신임 방사청장에 김일동 차장 임명…\"20년 방위 전문가\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-10T04:42:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173914"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 14일 선고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T03:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'내란 중요임무' 이상민, 오는 14일 상고심 선고…구속만료 나흘 전",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-10T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982069?sid=100"
-    },
-    {
-     "title": "구속 만료 앞두고...대법원, 이상민 ‘내란 중요임무 종사’ 사건 14일 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691490?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵' 고려했나…이상민 내란 혐의 상고심 12월14일 선고",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-10T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144036?sid=102"
     }
    ]
   },
@@ -208,7 +177,7 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 5,
+   "recent20": 4,
    "press": 5,
    "firstArticleAt": "2026-12-10T03:53:00.000Z",
    "exclusive": false,
@@ -235,81 +204,23 @@
    ]
   },
   {
-   "keyword": "한준호 후보자 자료 준비 중",
+   "keyword": "안창호 인권위원장 사퇴 촉구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 \"태권도 단증·투포환 이력 과장된 부분 있어...송구\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-10T04:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570261"
-    },
-    {
-     "title": "“태권도 3단, 투포환 1등”이라던 한준호, 결국 이렇게 인정했다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T04:50:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182074"
-    },
-    {
-     "title": "한준호 \"학력 콤플렉스 분명 있었다\"…경력·이력 의혹도 해명(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375253?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "수능 부정행위 심의 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T03:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수능 부정행위 심의 90일까지 연장 추진",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-10T04:16:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546662"
-    },
-    {
-     "title": "수능 점수 11일 통지…수학이 변수",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-10T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/611856?ref=naver"
-    },
-    {
-     "title": "교육부, 수능 부정행위 심의 90일까지 연장 추진",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934905?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "안창호 위원장 사퇴촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-10T03:30:00.000Z",
+   "firstArticleAt": "2026-12-10T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"내란 비호 안창호는 사과하라\"…인권의 날 기념식서 사퇴 요구 쏟아져",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T05:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210140128132"
+    },
     {
      "title": "\"사퇴\" vs \"수호\" 아수라장 된 인권의 날…안창호 찬반 충돌 고스란히 생...",
      "press": "sisajournal.com",
@@ -321,22 +232,22 @@
      "press": "m-economynews.com",
      "publishedAt": "2026-12-10T04:40:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74251"
-    },
-    {
-     "title": "인권의날 행사 아수라장…위원장 \"尹방어권 사과? 의미 없어\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491427?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
-  "matched": 655,
+  "flagged": 1316,
+  "matched": 653,
   "avgLeadMin": 493,
   "recent": [
+   {
+    "keyword": "입단식",
+    "hitKeyword": "구자욱 SSG 입단식",
+    "hitAt": "2026-12-10T14:00:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "방사선사 락스 주사액",
     "hitKeyword": "방사선사 락스 구속심사",
@@ -390,12 +301,6 @@
     "hitKeyword": "더 뉴 G90 디자인 공개",
     "hitAt": "2026-12-10T12:30:00+09:00",
     "leadMin": 82
-   },
-   {
-    "keyword": "제네시스 g90",
-    "hitKeyword": "더 뉴 G90 디자인 공개",
-    "hitAt": "2026-12-10T12:30:00+09:00",
-    "leadMin": 22
    }
   ]
  }
