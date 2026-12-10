@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T05:39:19.521Z",
+ "builtAt": "2026-12-10T05:49:22.839Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,94 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 84,
-   "recent20": 16,
-   "press": 56,
-   "firstArticleAt": "2026-12-10T04:32:00.000Z",
+   "articles90": 85,
+   "recent20": 12,
+   "press": 57,
+   "firstArticleAt": "2026-12-10T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 50대 男, \"조희대 탄핵 반대\" 주장하며 국회 앞에서 분신",
+     "title": "국회 정문 앞 승용차 화재…분신 추정 운전자 병원 이송",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-10T05:42:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323709&inflow=N"
+    },
+    {
+     "title": "국회 앞 폭발 차량서 발견된 종이엔···“김민석 당대표가 국민의힘 ...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488208?sid=100"
+    },
+    {
+     "title": "[포토] 국회 정문 앞에서 차량 화재 사고 발생... 분신 시도",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-10T05:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210143447288"
-    },
-    {
-     "title": "[포토] 국회 정문 앞 차량 화재…50대 운전자 심정지 상태로 이송",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T05:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210143356286"
-    },
-    {
-     "title": "국회 정문 앞 폭발음과 함께 차량 화재…운전자 심정지",
-     "press": "babytimes.co.kr",
-     "publishedAt": "2026-12-10T05:34:00.000Z",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=74973"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 청문회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 90,
-   "recent20": 25,
-   "press": 49,
-   "firstArticleAt": "2026-12-10T04:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘논란의 한준호’ 학력 누락·이력 과장에 경찰계급도 오답",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-10T05:38:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210021371455"
-    },
-    {
-     "title": "“순경 다음 경위”…한준호. 경찰 계급 순서 답 못해",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310691?sid=004"
-    },
-    {
-     "title": "한준호 \"투포환 소년체전 예선 1위…결선 실격해 입상 못해\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453616?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 아파트값 하락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 35,
-   "recent20": 3,
-   "press": 34,
-   "firstArticleAt": "2026-12-10T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 아파트값 2주째 하락세...외곽 주춤도 뚜렷",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444931?sid=101"
-    },
-    {
-     "title": "서울 아파트값 2주 연속 하락…강남3구 이어 한강벨트·외곽도 상승세 ...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-10T05:30:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512950"
-    },
-    {
-     "title": "서울 아파트값 2주 연속 하락…강남 3구 이어 한강벨트도 내림세 확대",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768794?sid=101"
+     "publishedAt": "2026-12-10T05:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210143618297"
     }
    ]
   },
@@ -112,94 +48,125 @@
     "signal.bz"
    ],
    "articles90": 40,
-   "recent20": 6,
-   "press": 33,
-   "firstArticleAt": "2026-12-10T04:10:00.000Z",
+   "recent20": 9,
+   "press": 35,
+   "firstArticleAt": "2026-12-10T04:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "국회, 오늘 오후 4시 본회의…조희대 대법원장 탄핵안 표결",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-10T05:38:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123980"
+     "title": "법조인 159명, 조희대 탄핵안 철회 촉구… “탄핵은 마음에 들지 않는 판...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101447062720b3279dfb36_12"
     },
     {
-     "title": "국회, 오후 4시 '조희대 탄핵안' 표결…가결 땐 첫 대법원장 탄핵 심판",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-10T05:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003495589?sid=100"
+     "title": "曺 탄핵안 오늘 표결…與 내부서도 \"중대 위헌인지 논쟁 소지\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364234?sid=100"
     },
     {
-     "title": "조희대 대법원장 탄핵안 표결, 12월 10일 오후 4시",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-10T05:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058352?sid=100"
+     "title": "한병도 “빨리 회의 소집” 정점식 “조희대 탄핵안 상정 않아야”…긴...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T05:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370292?sid=100"
     }
    ]
   },
   {
-   "keyword": "11월 가계대출 증가",
+   "keyword": "임웅순 외교장관 후보자",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
+   "articles90": 46,
+   "recent20": 21,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 임웅순 외교장관 후보자, 질의에 답변",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456397"
+    },
+    {
+     "title": "[포토] 물 마시는 임웅순 장관 후보자",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456398"
+    },
+    {
+     "title": "[포토] 답변하는 임웅순 외교장관 후보자",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T05:46:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456393"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 경찰 계급 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 8,
    "press": 20,
-   "firstArticleAt": "2026-12-10T04:12:00.000Z",
+   "firstArticleAt": "2026-12-10T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "은행 가계대출 11월 4.7조 증가…증가세 지속",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-10T05:38:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124015"
+     "title": "‘李대통령 시계’ 한준호 진땀 청문회 “사과…과장…기억나지 않아”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735357?sid=100"
     },
     {
-     "title": "11월 전 금융권 가계대출 5.8조↑…주담대 늘고 신용대출 줄어",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-10T05:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101355329830806"
+     "title": "한준호 “학력 콤플렉스 있었다”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-10T05:42:00.000Z",
+     "link": "https://www.viva100.com/article/20261210500728"
     },
     {
-     "title": "가계대출 48조 돌파…당국, 고위험 주담대 자본규제 강화",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-10T05:14:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329502"
+     "title": "한준호 행정안전부 장관 후보자, 경찰 계급에서 경장·경사 '누락'···...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-10T05:42:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245689"
     }
    ]
   },
   {
-   "keyword": "임웅순 후보자 인사청문회",
+   "keyword": "기아",
    "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 34,
-   "recent20": 13,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T04:16:00.000Z",
+   "articles90": 23,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-10T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "물마시는 임웅순 외교부 장관 후보자",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T05:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778208"
+     "title": "송호성 기아 사장, 지역 상생 공로로 대통령 표창 수상",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-10T05:44:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434270"
     },
     {
-     "title": "임웅순 \"미·북 대화 조기 재개 환경 만드는 것이 급선무\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T05:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000888"
+     "title": "한국앤컴퍼니그룹, 이동 취약계층에 기아 EV5 기증",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691517?sid=101"
     },
     {
-     "title": "與野, 임웅순 청문회서 '외교 현안' 정책 검증···조희대·한준호도 도...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-10T05:34:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410024"
+     "title": "현대차·기아, '수입차 험지' 日서 B2B로 활로…택시·물류 정조준",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375728?sid=101"
     }
    ]
   },
@@ -211,10 +178,16 @@
    "articles90": 18,
    "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-10T04:12:00.000Z",
+   "firstArticleAt": "2026-12-10T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대전서 61만원 뺏고 30대 여성 살해한 지성오 구속 송치",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T05:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210143722304"
+    },
     {
      "title": "대전 강도살인 피의자 지성오 구속 송치",
      "press": "newspim.com",
@@ -226,44 +199,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-10T05:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000560461?sid=102"
-    },
-    {
-     "title": "‘대전 강도살인’ 30대 여성 살해한 지성오 구속 송치",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890441?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "국민성장펀드 1주년 행사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T04:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민성장펀드, 내년 40조원 공급 추진…AI·로봇·미래 모빌리티 집중 육...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-10T05:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851103"
-    },
-    {
-     "title": "[포토] 국민성장펀드 출범 1주년, 이억원 금융위원장 참석",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T05:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210142655255"
-    },
-    {
-     "title": "국민성장펀드 내년 40조원 지원…피지컬AI 등 6개 분야 투자",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-10T05:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1143845"
     }
    ]
   },
@@ -273,29 +208,93 @@
     "google"
    ],
    "articles90": 16,
-   "recent20": 5,
+   "recent20": 7,
    "press": 15,
-   "firstArticleAt": "2026-12-10T04:12:00.000Z",
+   "firstArticleAt": "2026-12-10T04:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "등급 낮으면 주문도 못 한다…아디다스코리아, 과징금 2.55억",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617364?sid=101"
+    },
+    {
+     "title": "공정위, '대리점 상품 주문 제한한' 아디다스코리아에 과징금 부과",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-10T05:46:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065590306630721"
+    },
     {
      "title": "영업익 78% 급감한 가상자산…10% 과징금·지분규제 이중고",
      "press": "ftoday.co.kr",
      "publishedAt": "2026-12-10T05:36:00.000Z",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371733"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 영어 1등급 9.76% 증가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수능 영어·국어 지난해보다 쉬웠다…수학·탐구영역 대입 변수",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-10T05:46:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092084"
     },
     {
-     "title": "[단독] 60억 과징금 물고도… 토스, 또 마이데이터 꼼수 논란",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T05:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210791?sid=101"
+     "title": "수능 영어 1등급 9.76%…지난해보다 3배 이상 늘었다",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-10T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195129?sid=102"
     },
     {
-     "title": "[DSR제강 리스크] 과징금 경감 소송 지속… 내부거래 전담위원회 미설치",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-10T05:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086264"
+     "title": "올해 수능, 국어·영어 작년보다 쉬워져…수학, 상대적 변별력↑",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164965?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강기둥 쌍둥이 아빠 됐다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T04:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김수현 친구' 강기둥, 쌍둥이 아빠 됐다...결혼 2년 만 결실 [RE:스타]",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-10T05:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411321"
+    },
+    {
+     "title": "강기둥, 쌍둥이 아빠 됐다…“다감이 발 툭, 다정이 발 쏙”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T05:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776056"
+    },
+    {
+     "title": "‘재벌집’ 강기둥 쌍둥이 아빠 됐다…결혼 2년만 경사",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-10T05:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196001"
     }
    ]
   },
@@ -305,12 +304,18 @@
     "google"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-10T04:10:00.000Z",
+   "firstArticleAt": "2026-12-10T04:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "양산시 지적직 공무원 모임, 장학금 100만원 기탁",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-10T05:46:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591250"
+    },
     {
      "title": "제천시학원연합회, 학생 3곳 '반딧불 장학금' 300만원 전달",
      "press": "gukjenews.com",
@@ -322,52 +327,13 @@
      "press": "kwnews.co.kr",
      "publishedAt": "2026-12-10T05:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001236940?sid=102"
-    },
-    {
-     "title": "'3년 연속' 단양구경시장상인회 400만 원… 충북 단양장학회에 장학금 ...",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-10T05:22:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116816"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은 바타 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T04:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지예은, ♥바타와 결혼하자마자 ‘런닝맨’ 출근…신혼여행보다 일이 먼...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-10T05:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546210"
-    },
-    {
-     "title": "지예은♥바타 결혼식 D-2, 최지우랑 같은 곳서 결혼하고 허니문 대신 ‘...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-10T05:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001195995"
-    },
-    {
-     "title": "지예은♥바타, 결혼식은 어디?…백종원·소유진→신지, 최지우가 선택한...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-10T05:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546208"
     }
    ]
   },
   {
    "keyword": "안창호 인권위원장 사퇴 촉구",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 2,
@@ -397,7 +363,7 @@
    ]
   },
   {
-   "keyword": "AI 안경 출시",
+   "keyword": "삼성-구글 AI 안경",
    "sources": [
     "nate"
    ],
@@ -429,41 +395,41 @@
    ]
   },
   {
-   "keyword": "구제역",
+   "keyword": "설영희 디자이너 패션쇼",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T04:34:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T04:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안성 돼지농장 2곳서 구제역 추가 발생… 긴급 방역",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-10T05:24:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776406"
-    },
-    {
-     "title": "경기 안성 돼지농장서 구제역 추가 발생…양성축 90두 확인",
-     "press": "news.ifm.kr",
+     "title": "설영희 디자이너 특별 패션쇼",
+     "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-10T05:10:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=486916"
+     "link": "https://n.news.naver.com/mnews/article/079/0004218988?sid=103"
     },
     {
-     "title": "안성 돼지농장 2곳서 구제역 추가 확인…경기·충북 인접지 이동제한",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-10T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136021?sid=102"
+     "title": "설영희 디자이너, 특별 패션쇼",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218987?sid=103"
+    },
+    {
+     "title": "'설영희 오뜨꾸뛰르 인 밀라노' 패션쇼",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218984?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1312,
+  "flagged": 1316,
   "matched": 647,
   "avgLeadMin": 493,
   "recent": [
