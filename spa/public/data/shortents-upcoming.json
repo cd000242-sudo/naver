@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T01:07:39.768Z",
+ "builtAt": "2026-12-10T01:17:42.703Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "5호선 운행 중단",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 5,
-   "press": 56,
-   "firstArticleAt": "2026-12-09T23:42:00.000Z",
+   "articles90": 85,
+   "recent20": 2,
+   "press": 55,
+   "firstArticleAt": "2026-12-09T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[현장 포토] 5호선 광나루역 한때 운행 중단…빗속 출근길 천호역 일대...",
+     "press": "hanyangeconomy.com",
+     "publishedAt": "2026-12-10T01:08:00.000Z",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80159"
+    },
     {
      "title": "연기로 중단됐던 5호선 열차 운행 재개…선로 확인 완료",
      "press": "kukinews.com",
@@ -34,12 +40,38 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-10T00:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004691382?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵안 표결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 56,
+   "recent20": 16,
+   "press": 38,
+   "firstArticleAt": "2026-12-09T23:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌정사 첫 대법원장 탄핵안 가결 초읽기…조희대 '묵묵부답'",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-10T01:16:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093427"
     },
     {
-     "title": "5호선 '광나루역' 선로서 연기…군자~강동 양방향 운행 재개",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T00:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210095350145"
+     "title": "주호영 \"조희대 탄핵은 위헌…민주당 정신 차려야\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-10T01:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029371"
+    },
+    {
+     "title": "민주당, 조희대 탄핵안 10일 표결 추진… 曺, 출근길에도 침묵",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-10T01:14:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101009036943b3279dfb36_12"
     }
    ]
   },
@@ -49,62 +81,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-09T23:40:00.000Z",
+   "articles90": 35,
+   "recent20": 6,
+   "press": 31,
+   "firstArticleAt": "2026-12-09T23:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "박진영, 독립유공자 후손 위해 5100만원 기부..‘유퀴즈’ 상금 보태",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-10T01:04:00.000Z",
-     "link": "http://www.breaknews.com/1258468"
+     "title": "시청률 14.3% 찍더니 통 큰 결단… ‘김태웅’ 박진영의 뜻밖의 행보에...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-10T01:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001286810"
     },
     {
-     "title": "박진영, 독립유공자 후손 위해 기부…'100일의 거짓말' 출연 계기",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-10T00:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002444768"
+     "title": "김유정X박진영 ‘100일의 거짓말’ 종영했는데…넷플릭스 글로벌 역주행...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-10T01:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001195917"
     },
     {
-     "title": "배우 박진영, 독립유공자 후손 위해 5,100만원 '쾌척'…선행으로 이어진...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T00:56:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245642"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵안 표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 45,
-   "recent20": 14,
-   "press": 31,
-   "firstArticleAt": "2026-12-09T23:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'탄핵안 표결 임박' 조희대, 출근길 '묵묵부답'…오후 직무정지 가능성",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T01:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210093543990"
-    },
-    {
-     "title": "한병도 \"조희대 탄핵은 사법부 수장 개인 문제…국힘, 표결 의무 다하라...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014374540?sid=100"
-    },
-    {
-     "title": "민주당, 오늘 조희대 탄핵안 표결 추진…曺 '침묵'·국힘 '농성'",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-10T01:02:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733160"
+     "title": "‘100일의 거짓말’ 박진영, 독립유공자 후손들 위해 5100만원 기부",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488151?sid=103"
     }
    ]
   },
@@ -113,30 +113,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-09T23:39:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-09T23:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미, 북핵 대응 공조 강화…\"북한 비핵화 변함없는 공동 목표\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-10T01:10:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173875"
+    },
+    {
+     "title": "한미, 제7차 핵협의그룹 회의…북핵 억제 실행체계 강화",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-10T01:10:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093460"
+    },
     {
      "title": "한미 “北 비핵화 변함없다”…美의회는 전작권 ‘견제’",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-10T01:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002735088?sid=100"
-    },
-    {
-     "title": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490644?sid=100"
-    },
-    {
-     "title": "한미, 북 비핵화 목표 재확인",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-10T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005854532?sid=100"
     }
    ]
   },
@@ -146,13 +146,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
+   "articles90": 24,
    "recent20": 2,
-   "press": 11,
+   "press": 12,
    "firstArticleAt": "2026-12-10T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"조희대 탄핵안 통과 즉시 기각해야…이재명 재판 재개하라\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-10T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216270?sid=100"
+    },
     {
      "title": "장동혁 \"曺탄핵, 李재판 막기 위한 탄핵 내란…헌정사에 흑역사\"",
      "press": "news.einfomax.co.kr",
@@ -164,77 +170,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-10T00:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006423237?sid=100"
-    },
-    {
-     "title": "장동혁, '조희대 탄핵안'에 밤샘 농성 돌입... 국힘, 자정 넘겨 규탄대회",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970554?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "확대거시경제금융회의 이형일 부총리",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T23:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]확대거시경제금융회의 모두발언하는 이형일 부총리",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423240?sid=101"
-    },
-    {
-     "title": "[포토]이형일 부총리, 확대거시경제금융회의 모두발언",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423239?sid=101"
-    },
-    {
-     "title": "[포토] 확대거시경제금융회의",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423234?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "음바페 2골 레알 16강 직행",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T23:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'음바페 멀티골' 레알 마드리드, 적지서 아스널 4-2 격파…UCL 16강 직행...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T00:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110307462468"
-    },
-    {
-     "title": "'음바페 멀티골' 레알 마드리드, 아스널 4-2 격파…UCL 16강행",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-09T23:50:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014374231"
-    },
-    {
-     "title": "[UCL] '음바페 멀티골' 레알 마드리드, 아스널 4-2 제압…6전 전승으로 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-09T23:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000087"
     }
    ]
   }
