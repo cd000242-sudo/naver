@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T22:57:26.378Z",
+ "builtAt": "2026-12-10T23:07:31.217Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "급락 나스닥 3.03%",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 60,
+   "recent20": 15,
+   "press": 54,
+   "firstArticleAt": "2026-12-10T21:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비트코인 -6.9%…CPI·뉴욕증시 급락에 5만달러 하루 만에 반납",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-10T23:06:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722018"
+    },
+    {
+     "title": "뉴욕증시 3% 급락에 AI 투자 경고등…美 긴축·재정 부담도 확대[뉴스새...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423808?sid=101"
+    },
+    {
+     "title": "'AI 자금조달난' 현실화, 美주가 3%대 급락",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-10T23:02:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240296"
+    }
+   ]
+  },
   {
    "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 10,
-   "press": 22,
-   "firstArticleAt": "2026-12-10T21:34:00.000Z",
+   "articles90": 23,
+   "recent20": 8,
+   "press": 21,
+   "firstArticleAt": "2026-12-10T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "네타냐후 밀어낸 아이젠코트 이스라엘 새 총리는?",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423809?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트 정권 교체...네타냐후 실각",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-10T23:04:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148198"
+    },
     {
      "title": "이스라엘 정권 교체 성공…‘아이젠코트호’ 출범",
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-10T22:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000163699?sid=104"
-    },
-    {
-     "title": "이스라엘 새 총리 아이젠코트 취임…네타냐후 실각",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T22:54:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245727"
-    },
-    {
-     "title": "이스라엘 정권교체…네타냐후 19년 집권 끝냈다",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691780?sid=104"
     }
    ]
   },
@@ -51,10 +83,16 @@
    "articles90": 11,
    "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-10T21:33:00.000Z",
+   "firstArticleAt": "2026-12-10T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "위성락 \"미국과 핵잠·핵연료농축 협의 재개하기로\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-10T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982181?sid=104"
+    },
     {
      "title": "위성락 “한미 핵잠·농축·재처리 협의 신속 재개 합의…방미해 2차 회...",
      "press": "biz.heraldcorp.com",
@@ -66,86 +104,60 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T22:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935191?sid=104"
-    },
-    {
-     "title": "美국무장관 만난 위성락 안보실장 “신속한 핵잠 협의 재개 합의”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571817?sid=104"
     }
    ]
   },
   {
-   "keyword": "한준호 과장 의혹 사과",
+   "keyword": "트럼프, 미중 무역휴전 연장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T21:34:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실·강유정 오늘 인사청문회…두 후보자 둘러싼 의혹 총정리",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T22:54:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182294"
+     "title": "미, 고물가·긴축 우려에 뉴욕증시 급락...트럼프 \"미중 무역휴전 연장...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T22:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445263?sid=104"
     },
     {
-     "title": "“잘하고 계셔요♥”…청문회 도중 한준호에게 하트 보낸 사람, 알고 보...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T22:42:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182290"
+     "title": "[이슈분석] '트럼프식 다자주의' 시험대 G20 임박…미중회담 주목",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-10T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548776?sid=101"
     },
     {
-     "title": "野 사퇴 촉구에…한준호 \"신뢰 못 쌓아 송구, 실력엔 자부심\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-10T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364553?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 NCG 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T21:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北외무성도 한미NCG회의에 반발…“비핵화는 위헌이자 우리의 적”",
+     "title": "트럼프, 내주 시진핑 만남 앞두고 “美中 무역휴전 연장할 것”",
      "press": "kukinews.com",
-     "publishedAt": "2026-12-10T22:48:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110014?mtm_campaign=naver"
-    },
-    {
-     "title": "북 외무성도 한미 NCG회의에 반발…“비핵화는 위헌, 우리의 적”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T22:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311255?sid=100"
-    },
-    {
-     "title": "북 외무성도 한미NCG에 반발…“비핵화는 우리의 적”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769044?sid=100"
+     "publishedAt": "2026-12-10T21:58:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612110012?mtm_campaign=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1336,
+  "flagged": 1335,
   "matched": 649,
-  "avgLeadMin": 489,
+  "avgLeadMin": 482,
   "recent": [
+   {
+    "keyword": "다리오 아모데이 앤트로픽 CEO",
+    "hitKeyword": "아모데이 올해의 인물",
+    "hitAt": "2026-12-11T08:00:00+09:00",
+    "leadMin": 63
+   },
+   {
+    "keyword": "다리오 아모데이 CEO 선정",
+    "hitKeyword": "아모데이 올해의 인물",
+    "hitAt": "2026-12-11T08:00:00+09:00",
+    "leadMin": 43
+   },
    {
     "keyword": "SF9 찬희, 1월 11일 입대",
     "hitKeyword": "12월 11일 운세",
@@ -193,18 +205,6 @@
     "hitKeyword": "조원태 합병 소회",
     "hitAt": "2026-12-11T06:30:00+09:00",
     "leadMin": 367
-   },
-   {
-    "keyword": "트럼프 미중 무역휴전 연장",
-    "hitKeyword": "트럼프 해외미군 철수 발언",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 357
-   },
-   {
-    "keyword": "조원태 회장 기자간담회",
-    "hitKeyword": "조원태 합병 소회",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 326
    }
   ]
  }
