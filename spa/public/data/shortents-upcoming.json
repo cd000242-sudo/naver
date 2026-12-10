@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T12:42:12.820Z",
+ "builtAt": "2026-12-10T12:52:16.862Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 10,
-   "press": 57,
-   "firstArticleAt": "2026-12-10T11:18:00.000Z",
+   "articles90": 84,
+   "recent20": 13,
+   "press": 52,
+   "firstArticleAt": "2026-12-10T11:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "조희대 사퇴 촉구하던 참여연대마저 “급박하게 추진된 탄핵, 사회 갈등...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T12:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768895?sid=102"
+     "title": "\"나 밟고 가면 살인미수로 고소\"…조희대 탄핵에 국회 상황",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T12:46:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182241"
     },
     {
-     "title": "민주당 주도, 조희대 대법원장 탄핵안 공동 발의…헌정사상 두 번째",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-10T12:38:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=632969"
+     "title": "조희대 대법원장 탄핵 당론에도 깨진 단일대오…범여권 8표 이탈",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-10T12:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195206?sid=100"
     },
     {
-     "title": "윤석열 탄핵소추 김진한 변호사도 “조희대 탄핵, 위헌 사유 안 보여”...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836362?sid=102"
+     "title": "헌정사 첫 대법원장 탄핵안 통과…조희대 직무정지",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-10T12:44:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568036"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 6,
+   "articles90": 38,
+   "recent20": 4,
    "press": 36,
-   "firstArticleAt": "2026-12-10T11:17:00.000Z",
+   "firstArticleAt": "2026-12-10T11:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김여정, 한미NCG회의에 강력반발…\"핵보유국지위 절대불가침\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-10T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982152?sid=100"
+    },
+    {
+     "title": "김여정 한미 핵협의그룹 반발…“핵보유국 지위는 절대불가침의 실체”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836365?sid=100"
+    },
     {
      "title": "김여정, '北 비핵화' 한미NCG 강력 반발…\"핵보유의지 재천명\"(종합)",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-10T12:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016492883?sid=100"
-    },
-    {
-     "title": "北김여정, 한미NCG에 반발…\"'비핵화' 만번 합창해도 현실 못 바꿔\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376911?sid=100"
-    },
-    {
-     "title": "북한 김여정, 한미 NCG회의에 강력 반발…\"핵보유국 지위 절대 불가침\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409655?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "양경수 민주노총 위원장 3선",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 9,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T11:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T12:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492884?sid=102"
-    },
-    {
-     "title": "민주노총 첫 3선 위원장 양경수…투쟁·교섭 병행 전략 탄력 받나",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376912?sid=102"
-    },
-    {
-     "title": "양경수, 민주노총 첫 3선 위원장…사회적 대화 논의 속도 낼 듯",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492876?sid=102"
     }
    ]
   },
@@ -112,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 0,
    "press": 14,
    "firstArticleAt": "2026-12-10T11:26:00.000Z",
    "exclusive": false,
@@ -139,14 +107,78 @@
    ]
   },
   {
+   "keyword": "슈화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T12:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "슈화, 악의적 합성편집 SNS 계정에 분노…\"거지같은 네 인생 재밌냐?\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T12:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132319"
+    },
+    {
+     "title": "아이들 슈화, 겨드랑이 체모 합성 사진에 분노…“거지 같은 인생 재밌...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-10T12:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154402"
+    },
+    {
+     "title": "걸그룹이 겨드랑이 털 노출?..슈화, 악의적 사진 박제에 \"거지같은 네 인...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-10T12:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474266"
+    }
+   ]
+  },
+  {
+   "keyword": "10대 여성 다리 아래",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T12:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "20대 남성, 지인 여성 5m 다리 아래로 떨어뜨리곤 \"장난이었다\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656640?sid=102"
+    },
+    {
+     "title": "술 취해 10대 여성 다리 밑으로 던져…20대 남성 ‘살인미수’ 체포",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311030?sid=102"
+    },
+    {
+     "title": "다리에서 여성 던지고 \"장난이었다\"...20대 남성 체포",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445135?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "서영교 법사위원장 탄핵소추의결서",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T11:13:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T11:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,78 +203,14 @@
    ]
   },
   {
-   "keyword": "10대 여성 다리 아래",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T11:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "술 취해 10대 여성 다리 밑으로 던져…20대 남성 ‘살인미수’ 체포",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311030?sid=102"
-    },
-    {
-     "title": "다리에서 여성 던지고 \"장난이었다\"...20대 남성 체포",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445135?sid=102"
-    },
-    {
-     "title": "10대 여성 결국 '중태'…\"태연히 현장 떠났다\" 충격 장면",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409644?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "역량 봐달라더니 \"순경 다음은 경위\"…경찰 계급도 '오답'",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-10T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656634?sid=100"
-    },
-    {
-     "title": "\"순경 다음 경위\" 경찰 계급 틀린 한준호…사과·해명 반복",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935086?sid=102"
-    },
-    {
-     "title": "주호영, 한준호에 '정직성·전문성' 맹공…\"경찰 계급도 모르면서\"",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-10T11:18:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826643"
-    }
-   ]
-  },
-  {
    "keyword": "BWF 월드투어 파이널스",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:22:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-10T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,9 +237,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1347,
-  "matched": 656,
-  "avgLeadMin": 523,
+  "flagged": 1344,
+  "matched": 653,
+  "avgLeadMin": 509,
   "recent": [
    {
     "keyword": "방사선사",
