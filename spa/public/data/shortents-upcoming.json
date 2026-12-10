@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T14:33:00.104Z",
+ "builtAt": "2026-12-10T14:43:04.121Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 11,
-   "press": 42,
-   "firstArticleAt": "2026-12-10T13:04:00.000Z",
+   "articles90": 55,
+   "recent20": 9,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T13:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설]끝내 대법원장 탄핵소추… 헌재가 얼룩을 지워낼 수 있을까",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T14:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768913?sid=110"
+     "title": "유엔 경고 속 사상 첫 대법원장 탄핵…FT·NYT, 한국 사법부 독립 위기 ...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T14:42:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004543"
     },
     {
-     "title": "드러누운 野, 터져 나온 고성…헌정사 첫 대법원장 탄핵에 국회 아수라...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063762?sid=100"
+     "title": "참여연대도 조희대 탄핵소추 우려… \"한국 사회에 불행한 일\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T14:36:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456606"
     },
     {
-     "title": "[종합] 조희대 탄핵소추안 범여권 주도로 가결, 연말 여야 대립 격화",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-10T14:28:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261210501435"
+     "title": "與, '탄핵사유 반박' 조희대에 \"반성 없이 구구절절 변명만\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T14:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788881"
     }
    ]
   },
   {
-   "keyword": "미국 11월 CPI 상승",
+   "keyword": "미국 11월 CPI",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 28,
    "recent20": 1,
-   "press": 24,
+   "press": 23,
    "firstArticleAt": "2026-12-10T13:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국증시 장초반 하락…CPI 예상 부합에도 AI 자금난 부담",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T14:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298446"
+    },
     {
      "title": "美 11월 소비자 물가 3.7% 상승…물가 상승 압박 지속(종합)",
      "press": "news1.kr",
@@ -66,44 +71,6 @@
      "press": "ntoday.co.kr",
      "publishedAt": "2026-12-10T14:10:00.000Z",
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131565"
-    },
-    {
-     "title": "美 물가 3.7% 상승…기름값 내려도 고물가, 추가 금리 인상에 무게",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571720?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "슈화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T13:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이들 슈화, 악의적 합성 게시물에 직접 일침 \"거지같은 인생 재밌어졌...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T14:00:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110321477383"
-    },
-    {
-     "title": "아이들 슈화, 합성 사진에 직접 대응",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T13:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298421"
-    },
-    {
-     "title": "“거지같은 인생 재밌어졌냐” 슈화, 악성 합성 사진에 직접 등판…팬들...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-10T13:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286971"
     }
    ]
   },
@@ -113,7 +80,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-10T13:42:00.000Z",
    "exclusive": false,
@@ -140,98 +107,34 @@
    ]
   },
   {
-   "keyword": "정춘생 한준호 사퇴요구",
+   "keyword": "이윤석",
    "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T13:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[정치 talk] 기승전 '난타전' 한준호 청문회",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-10T14:16:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108773"
-    },
-    {
-     "title": "\"윤건영이었으면\"…여야 질타로 얼룩진 한준호 청문회 '말말말'(종합)",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560685?sid=100"
-    },
-    {
-     "title": "아니고, 아니고, 아니었다…한준호, 청문회서 위증 경고까지 받고 사과",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T13:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063757?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "북, 이틀 연속 발사",
-   "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-10T13:37:00.000Z",
+   "firstArticleAt": "2026-12-10T13:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北, 동해상으로 또 탄도미사일 발사…김여정 \"핵보유국 절대불가침\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T13:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935112?sid=100"
+     "title": "이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T14:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652144"
     },
     {
-     "title": "북, 이틀 연속 탄도미사일 발사...\"900km 비행\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445165?sid=100"
+     "title": "이윤석, 가발 벗고 탈모 상태 공개 \"어머니도 우셔\" (갓경규)",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-10T14:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056018"
     },
     {
-     "title": "'비핵화' 반발한 北, 연이틀 탄도미사일 발사…김여정 \"핵보유국 지위,...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T13:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376930?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "BWF 월드투어 파이널스",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T13:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓 23위, 日 월드투어랭킹 3위 완파!…백하나-이소희 무려 11연속 득점 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-10T13:23:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002088875"
-    },
-    {
-     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나 조",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492902"
-    },
-    {
-     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492901"
+     "title": "‘54세’ 이윤석, 가발 벗은 ‘쌩머리’ 최초 공개…이경규도 충격받은...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-10T13:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154409"
     }
    ]
   }
@@ -239,9 +142,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 1344,
-  "matched": 658,
-  "avgLeadMin": 559,
+  "matched": 661,
+  "avgLeadMin": 558,
   "recent": [
+   {
+    "keyword": "조원태 한진그룹 회장",
+    "hitKeyword": "조원태 호반 견제",
+    "hitAt": "2026-12-10T23:30:00+09:00",
+    "leadMin": 289
+   },
+   {
+    "keyword": "조원태 회장 기자간담회",
+    "hitKeyword": "조원태 호반 견제",
+    "hitAt": "2026-12-10T23:30:00+09:00",
+    "leadMin": 269
+   },
+   {
+    "keyword": "이주영, 연속 3점슛!",
+    "hitKeyword": "가스공사 이주영 활약",
+    "hitAt": "2026-12-10T23:30:00+09:00",
+    "leadMin": 138
+   },
+   {
+    "keyword": "슈화",
+    "hitKeyword": "슈화 합성사진 분노",
+    "hitAt": "2026-12-10T23:30:00+09:00",
+    "leadMin": 98
+   },
    {
     "keyword": "우리카드 2연승",
     "hitKeyword": "우리카드 연승 마감",
@@ -277,30 +204,6 @@
     "hitKeyword": "대한항공 정비사업",
     "hitAt": "2026-12-10T22:30:00+09:00",
     "leadMin": 229
-   },
-   {
-    "keyword": "10대 여성 다리 장난이었다",
-    "hitKeyword": "구로 10대 여성 추락",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 138
-   },
-   {
-    "keyword": "10대 여성 다리 아래",
-    "hitKeyword": "구로 10대 여성 추락",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 68
-   },
-   {
-    "keyword": "양경수 민주노총 3선",
-    "hitKeyword": "양경수 민주노총 당선",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "10대 여성 다리 장난",
-    "hitKeyword": "구로 10대 여성 추락",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 28
    }
   ]
  }
