@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T16:23:50.538Z",
+ "builtAt": "2026-12-10T16:33:55.560Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,12 +13,13 @@
   {
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 35,
+   "articles90": 29,
    "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-10T15:00:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-10T15:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -47,10 +48,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T14:56:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,67 +76,34 @@
    ]
   },
   {
-   "keyword": "경찰 계급",
+   "keyword": "이스라엘",
    "sources": [
     "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-10T14:59:00.000Z",
+   "firstArticleAt": "2026-12-10T15:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰 계급도 몰라… 거짓말 못지않은 한준호의 ‘무능’",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T15:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014749?sid=100"
+     "title": "아이젠코트, 초정통파 손잡고 정권교체… 분열된 이스라엘은 그대로",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-10T16:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970751?sid=104"
     },
     {
-     "title": "한준호 청문회, 경찰계급 답변 오류까지…정춘생 문자 공개하며 진영논...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-10T15:50:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635302"
+     "title": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-10T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210912?sid=104"
     },
     {
-     "title": "\"학력 콤플렉스 있어\" 사과…경찰 계급 질문에는",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409673?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조원태 회장 기자간담회",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "호반과 지분 경쟁 조원태 “실적 보면 아실 것”",
-     "press": "chosun.com",
+     "title": "노벨평화상 필라이 \"트럼프 무책임...이스라엘, 국제법 존중해야\"",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
-    },
-    {
-     "title": "조원태 “여객 편의 높이고 방산 키울것”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768916?sid=101"
-    },
-    {
-     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/052/0002445203?sid=104"
     }
    ]
   },
@@ -172,34 +140,34 @@
    ]
   },
   {
-   "keyword": "이스라엘",
+   "keyword": "경찰 계급",
    "sources": [
     "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-10T15:33:00.000Z",
+   "firstArticleAt": "2026-12-10T15:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210912?sid=104"
+     "title": "경찰 계급도 몰라… 거짓말 못지않은 한준호의 ‘무능’",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014749?sid=100"
     },
     {
-     "title": "노벨평화상 필라이 \"트럼프 무책임...이스라엘, 국제법 존중해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445203?sid=104"
+     "title": "한준호 청문회, 경찰계급 답변 오류까지…정춘생 문자 공개하며 진영논...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-10T15:50:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635302"
     },
     {
-     "title": "트럼프, 이스라엘 의회 표결 앞두고 \"아이젠코트 잘 해낼 것\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376970?sid=104"
+     "title": "\"학력 콤플렉스 있어\" 사과…경찰 계급 질문에는",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409673?sid=100"
     }
    ]
   }
