@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-09T23:57:16.711Z",
+ "builtAt": "2026-12-10T00:07:19.801Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,18 +11,55 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 저지 농성",
+   "keyword": "미국 금리 인상 필요",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 45,
+   "recent20": 9,
+   "press": 40,
+   "firstArticleAt": "2026-12-09T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 연준 기준금리 인상…코스피·삼성전자·SK하이닉스 반등할까",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T00:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297791"
+    },
+    {
+     "title": "[국제금융 브리핑] 연준, 금리 0.25%p 인상하고 내년 2회 추가 예고...워...",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-10T00:02:00.000Z",
+     "link": "https://www.tokenpost.kr/news/economy/452403"
+    },
+    {
+     "title": "美 연준 기준금리 0.25%p 인상",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-10T00:02:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612100003"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 저지 농성",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
    "recent20": 4,
-   "press": 13,
+   "press": 14,
    "firstArticleAt": "2026-12-09T22:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "임시국회 첫날 여야 격돌 예고…청문회·조희대 탄핵 표결",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-09T23:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093411"
+    },
     {
      "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
      "press": "news1.kr",
@@ -34,118 +71,150 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-09T23:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
-    },
-    {
-     "title": "국민의힘 “대법원장 탄핵은 의회 쿠데타”…필버·규탄",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-09T23:48:00.000Z",
-     "link": "http://www.breaknews.com/1258434"
     }
    ]
   },
   {
-   "keyword": "장신영 아들, 중앙대·동국대 합격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-09T22:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장신영♥강경준 첫째 아들, 중앙대·동국대 동시 합격 소식... 합격통지...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-09T23:46:00.000Z",
-     "link": "https://www.insight.co.kr/news/585518"
-    },
-    {
-     "title": "“압도적 축하”…장신영 큰 아들 대학 합격증 이름 석자 ‘눈길’, 왜...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-09T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005775852?sid=103"
-    },
-    {
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기 전공 동시 합격",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-09T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000970547"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 청문회 여야 격돌",
+   "keyword": "대법원장 탄핵 연좌농성",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T23:12:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-09T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "학력·경력에 후원자 채용까지…한준호 오늘 청문회",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-09T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617025?sid=100"
+     "title": "국민의힘 의원들 '탄핵 반대' 이틀째 국회서 연좌농성",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-09T23:56:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546625"
     },
     {
-     "title": "학력부터 육아휴직까지...한준호 청문회 여야 격돌 예고",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-09T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453315?sid=100"
+     "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-09T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336693?sid=100"
     },
     {
-     "title": "여야, 한준호 청문회서 격돌 예고…임웅순 외교 검증도 주목",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-09T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005854398?sid=100"
+     "title": "장동혁, 로텐더홀서 밤새 연좌농성…‘조희대 탄핵안 저지’ 총력",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-09T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
     }
    ]
   },
   {
-   "keyword": "희귀질환 의료비 지원 확대",
+   "keyword": "전국 겨울비 강원 눈",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T22:50:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-09T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "희귀질환 의료비 지원 문턱 낮춘다…부양의무자 기준 2029년 폐지",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-09T23:00:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245637"
+     "title": "수도권 새벽·강원 아침에 비·눈 그쳐…주말 앞두고 아침 0도 [내일날씨...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336733?sid=103"
     },
     {
-     "title": "희귀질환자 의료비 지원 문턱 낮춘다…2029년 부양의무자 소득·재산 기...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-09T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182003?sid=103"
+     "title": "[날씨] 수도권 등 중서부 비구름 발달...강원 산간 20cm 폭설",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444735?sid=103"
     },
     {
-     "title": "희귀질환 의료비 부양의무자 기준, 2029년 완전 폐지…대상 76개 확대",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-09T22:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091822"
+     "title": "엿새째 이어진 눈비, 밤부터 그쳐…강원산지 최고 20㎝ 더 적설",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-09T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016490352?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 준비 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-09T22:52:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호가 지난해 이준석이 거짓말했다면서 한 말... 지금 보니 정말 황...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T00:04:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1181955"
+    },
+    {
+     "title": "한준호 “풍남초 출신”이라더니… 교육부 기록엔 ‘전주동초’",
+     "press": "jjan.kr",
+     "publishedAt": "2026-12-09T23:58:00.000Z",
+     "link": "https://www.jjan.kr/article/20261210500016"
+    },
+    {
+     "title": "들끓는 탄핵 정국...여야 극단 대치 속 한준호 청문회",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-09T23:56:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317364"
+    }
+   ]
+  },
+  {
+   "keyword": "콜롬비아 대통령 드론 테러",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T22:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "콜롬비아 대통령 노린 드론 테러 발생…시민 1명 숨지고 1명 위중",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-09T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970545?sid=104"
+    },
+    {
+     "title": "콜롬비아 대통령 \"날 겨냥해 드론 테러...배후 추적\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-09T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444721?sid=104"
+    },
+    {
+     "title": "콜롬비아 대통령 노린 드론 테러…빗나가 민간인 사망",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-09T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423131?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1360,
-  "matched": 689,
-  "avgLeadMin": 584,
+  "flagged": 1364,
+  "matched": 690,
+  "avgLeadMin": 583,
   "recent": [
+   {
+    "keyword": "장신영 아들, 중앙대·동국대 합격",
+    "hitKeyword": "장신영 아들 대학 합격",
+    "hitAt": "2026-12-10T09:00:00+09:00",
+    "leadMin": 23
+   },
    {
     "keyword": "배당",
     "hitKeyword": "삼성전자 배당 매수 기대",
@@ -199,12 +268,6 @@
     "hitKeyword": "철도노조 파업 유보",
     "hitAt": "2026-12-10T07:00:00+09:00",
     "leadMin": 379
-   },
-   {
-    "keyword": "NHN 페이코 해킹 주가 급락",
-    "hitKeyword": "NHN페이코 해킹",
-    "hitAt": "2026-12-10T00:00:00+09:00",
-    "leadMin": 772
    }
   ]
  }
