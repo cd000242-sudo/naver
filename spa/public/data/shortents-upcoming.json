@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T08:50:36.131Z",
+ "builtAt": "2026-12-10T09:00:40.442Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "고객 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 78,
-   "recent20": 9,
-   "press": 68,
-   "firstArticleAt": "2026-12-10T07:22:00.000Z",
+   "articles90": 63,
+   "recent20": 7,
+   "press": 55,
+   "firstArticleAt": "2026-12-10T07:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "롯데온, 고객 714만명 개인정보 유출…CI·환불계좌 정보까지 노출",
-     "press": "ezyeconomy.com",
-     "publishedAt": "2026-12-10T08:48:00.000Z",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242744"
+     "title": "코웨이, 고객 7만8000명 개인정보 유출…\"접근 경로 차단·긴급 조치 ...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-10T08:58:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630862"
     },
     {
-     "title": "롯데온, 회원 714만명 개인정보 침해 사고…통관부호·공동현관 비밀번...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-10T08:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851131"
+     "title": "롯데온, 고객 714만명 개인정보 유출",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-10T08:56:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131569"
     },
     {
-     "title": "'714만명' 현관 비번·환불계좌 털렸다…롯데온, 개인정보 유출 '발칵'",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-10T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107026?sid=101"
+     "title": "롯데온도 뚫렸다…고객 714만명 개인정보 유출",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210175002155"
     }
    ]
   },
@@ -47,126 +47,190 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 10,
-   "press": 45,
-   "firstArticleAt": "2026-12-10T07:21:00.000Z",
+   "articles90": 57,
+   "recent20": 9,
+   "press": 39,
+   "firstArticleAt": "2026-12-10T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북한, 이틀 연속 탄도미사일 도발…동해상으로 수발 발사",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-10T08:46:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173942"
+     "title": "북한, 이틀 연속 탄도미사일 발사…G20 앞 무력시위",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167515?sid=100"
     },
     {
-     "title": "여야, 연이틀 탄도미사일 쏜 北 강력 규탄…\"중단 촉구에도 연속 도발\"",
+     "title": "日정부 \"北, 탄도미사일 추정 발사체 발사…선박 피해 없어\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-10T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009338738?sid=100"
+     "publishedAt": "2026-12-10T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009338759?sid=104"
     },
     {
-     "title": "北, 동해상으로 또 SRBM 발사…G20 앞두고 이틀 연속 도발",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T08:44:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788826"
+     "title": "[속보]국가안보실, 북한 탄도미사일 발사에 긴급점검회의 개최",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376489?sid=100"
     }
    ]
   },
   {
-   "keyword": "벤투 감독 선임",
+   "keyword": "벤투 감독 전북 선임",
    "sources": [
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 2,
-   "press": 44,
-   "firstArticleAt": "2026-12-10T07:22:00.000Z",
+   "articles90": 41,
+   "recent20": 4,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T07:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'카타르월드컵 16강' 벤투, 전북현대 감독으로 K리그 입성",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T08:59:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/417/0001167516"
+    },
+    {
+     "title": "이승우 날벼락! 벤투와 악연 어쩌나?…BENTO 전북 부임 공식발표→'코리...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-10T08:55:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002088823"
+    },
     {
      "title": "벤투·이정효·김기동, 왕좌를 둘러싼 지략 대결 [K리그]",
      "press": "newsq.co.kr",
      "publishedAt": "2026-12-10T08:44:00.000Z",
      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501286"
-    },
-    {
-     "title": "[오피셜] 미쳤다! '탈 K리그급' 명장 벤투, 전북 11대 감독으로...계약 조...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-10T08:42:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/139/0002257272"
-    },
-    {
-     "title": "전북에 벤투 빼앗기더니…카자흐스탄축구협회, 결국 '자국 출신 대표팀...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-10T08:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091215"
     }
    ]
   },
   {
-   "keyword": "이 대통령 G20·페루 순방",
+   "keyword": "롯데온 714만명 정보 유출",
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-10T07:23:00.000Z",
+   "articles90": 36,
+   "recent20": 6,
+   "press": 35,
+   "firstArticleAt": "2026-12-10T07:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "롯데온, 고객 714만명 개인정보 유출",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-10T08:56:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131569"
+    },
+    {
+     "title": "롯데온도 뚫렸다…고객 714만명 개인정보 유출",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210175002155"
+    },
+    {
+     "title": "롯데온, 고객 714만명 개인정보 유출…CI·환불계좌 정보까지 노출",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-10T08:48:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242744"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 저지 규탄합니다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 43,
+   "recent20": 7,
+   "press": 31,
+   "firstArticleAt": "2026-12-10T07:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 대법원장 탄핵소추안 표결 돌입… 국민의힘 불참",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T08:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456499"
+    },
+    {
+     "title": "조희대 탄핵안 표결 강행에 野, 육탄 저지…아수라장된 국회[CBS뉴스룸]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219137?sid=100"
+    },
+    {
+     "title": "'의장실 앞 저지 농성' 국힘 의원 9명 부상…구급차 이송",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409604?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "13~19일 순방 G20",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 5,
+   "press": 27,
+   "firstArticleAt": "2026-12-10T07:31:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한, 이틀 연속 탄도미사일 발사…G20 앞 무력시위",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167515?sid=100"
+    },
+    {
+     "title": "이 대통령, 13일 G20 참석차 출국…한미 정상회담 성사 주목",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100228?mtm_campaign=naver"
+    },
     {
      "title": "이재명 대통령, 13~19일 미국·페루 순방…G20 정상회의 참석",
      "press": "kyongbuk.co.kr",
      "publishedAt": "2026-12-10T08:48:00.000Z",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093832"
-    },
-    {
-     "title": "李, 13~19일 G20·페루 순방…트럼프와 정상회담 추진",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691625?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 참석차 방미… 한미 정상회담 추진",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970704?sid=100"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 저지 대회",
+   "keyword": "이재명 대통령",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 47,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-10T07:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
+   "articles90": 26,
+   "recent20": 12,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T08:26:00.000Z",
+   "exclusive": true,
+   "capped": true,
    "samples": [
     {
-     "title": "의장실 앞 드러누운 국힘, 조희대 탄핵 표결 1시간 15분 지연",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-10T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539105?sid=100"
+     "title": "9일 만에 李대통령 다시 만난 추경호…TK신공항 TF 구성 논의 가시화",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219138?sid=102"
     },
     {
-     "title": "국민의힘 '조희대 탄핵소추안' 표결 규탄… \"李탈옥 화룡점정\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T08:42:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456491"
+     "title": "이 대통령 \"강남 등 집값 하락 확산…변동 유의해야\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546674"
     },
     {
-     "title": "국민의힘, 탄핵안 표결 앞두고 '결사항전' 돌입...도보 행진-장외집회 ...",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-10T08:36:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131567"
+     "title": "이 대통령, 13일 G20 참석차 출국…한미 정상회담 성사 주목",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T08:54:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100228?mtm_campaign=naver"
     }
    ]
   },
@@ -175,13 +239,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
+   "articles90": 25,
    "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-12-10T07:21:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-10T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, '개표상황표 위조 의혹' 경기 광주시선관위 직원 구속기소",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144085?sid=102"
+    },
     {
      "title": "개표 마감하려 상황표 위조 혐의…선관위 특검 첫 기소",
      "press": "ajunews.com",
@@ -193,56 +263,146 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-10T08:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000560626?sid=102"
-    },
-    {
-     "title": "특검, '개표상황표 위조' 혐의 지역선관위 직원 기소... 출범 석달 만",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970699?sid=102"
     }
    ]
   },
   {
-   "keyword": "북, 동해상 미상 발사체 발사",
+   "keyword": "조정식 본회의 개의",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T07:21:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-10T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[현장] 조정식 이동 과정서 국힘 의원들 부상…\"집단 폭행\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-10T08:52:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368803"
+    },
+    {
+     "title": "曺 탄핵안 올린 국회에 119 출동…국힘 \"조정식 의장, 짓밟고 지나가\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423611?sid=100"
+    },
+    {
+     "title": "국힘, 조희대 탄핵 반발 연좌농성…본회의 지연 끝 표결 돌입",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-10T08:42:00.000Z",
+     "link": "https://www.viva100.com/article/20261210501150"
+    }
+   ]
+  },
+  {
+   "keyword": "동해상으로 미상 발사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T07:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한, 동해상으로 미상 발사체 발사…이틀 연속 무력 도발",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-10T08:29:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326004"
+    },
+    {
+     "title": "“북한, 이틀 연속 미상 발사체 발사”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310797?sid=100"
+    },
     {
      "title": "北, 동해상으로 발사체…탄도미사일이면 이틀 연속 도발",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T08:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935004?sid=100"
-    },
-    {
-     "title": "北, 이틀 연속 무력시위…한미 ‘북한 비핵화’ 재확인 당일 또 발사체...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T07:54:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100211?mtm_campaign=naver"
-    },
-    {
-     "title": "합참 \"北, 동해상으로 또 발사체 발사\"...한일 군 당국 분석 중",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-10T07:52:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570359"
     }
    ]
   },
   {
-   "keyword": "전원주 5개월만 유튜브 복귀",
+   "keyword": "경찰 계급",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T07:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'경찰계급' 논란 한준호, 천하의 박지원도 감당 불능?...\"옹호했다가......",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-10T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123340?sid=100"
+    },
+    {
+     "title": "한준호, 경찰계급 묻자 “순경 다음 경위”…거짓말에 자질부족까지",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776324?sid=100"
+    },
+    {
+     "title": "경찰 계급 묻자, 한준호 “순경 다음 경위”…김병기 비리 ‘보도 무마...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691626?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T07:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "탄핵소추안 투표 마친 김민석-신장식 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376458?sid=100"
+    },
+    {
+     "title": "대법원장 탄핵소추안 투표하는 김민석-신장식",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376456?sid=100"
+    },
+    {
+     "title": "조희대 탄핵소추안 투표하는 김민석·신장식",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T08:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009338703?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전원주, 5개월 만에 유튜브 복귀",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T07:28:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T07:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -267,98 +427,34 @@
    ]
   },
   {
-   "keyword": "정춘생 한준호 사퇴요구",
+   "keyword": "본회의장 향하는 국힘 규탄 의원들",
    "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T07:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"과장했다\" \"기억 안 난다\"…한준호 청문회, 여당 엄호에도 번지는 사퇴...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T08:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045255?sid=100"
-    },
-    {
-     "title": "한준호, 경찰계급 묻자 “순경 다음 경위”…거짓말에 자질부족까지",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776324?sid=100"
-    },
-    {
-     "title": "경찰 계급 묻자, 한준호 “순경 다음 경위”…김병기 비리 ‘보도 무마...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691626?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석",
-   "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 16,
    "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T07:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법원장 탄핵소추안 투표하는 김민석-신장식",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376456?sid=100"
-    },
-    {
-     "title": "탄핵소추안 투표 마친 김민석-신장식 대표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376458?sid=100"
-    },
-    {
-     "title": "조희대 탄핵소추안 투표하는 김민석·신장식",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009338703?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 6,
    "press": 8,
-   "firstArticleAt": "2026-12-10T07:32:00.000Z",
+   "firstArticleAt": "2026-12-10T07:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 경찰계급 묻자 “순경 다음 경위”…거짓말에 자질부족까지",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776324?sid=100"
+     "title": "'의장실 앞 연좌농성' 국힘 의원 9명 부상... 구급차로 병원행",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-10T08:58:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890325"
     },
     {
-     "title": "경찰 계급 묻자, 한준호 “순경 다음 경위”…김병기 비리 ‘보도 무마...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691626?sid=100"
+     "title": "'조희대 탄핵 표결' 의장실 막는 국힘 뚫고 본회의장 향하는 조정식 [TF...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560628?sid=100"
     },
     {
-     "title": "'경찰 계급도 모르는 행안부 장관' 한준호 청문회, 자질 논란 속출",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045251?sid=100"
+     "title": "국힘, 조희대 탄핵 반발 연좌농성…본회의 지연 끝 표결 돌입",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-10T08:42:00.000Z",
+     "link": "https://www.viva100.com/article/20261210501150"
     }
    ]
   },
@@ -367,10 +463,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T07:22:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T07:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -395,45 +491,13 @@
    ]
   },
   {
-   "keyword": "수성못",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T07:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구 수성구의회, 수성못 난개발 막을 특위 구성",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-10T08:36:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093824"
-    },
-    {
-     "title": "'수성못 축조' 100주년 앞두고 수성구의회, 특별위원회 구성",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-10T07:54:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733289"
-    },
-    {
-     "title": "대구수성구의회, 내년 예산 4억2천만원 삭감...수성못 ‘새로운 100년’...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-10T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469923?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "잠수함",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-10T07:32:00.000Z",
    "exclusive": false,
@@ -460,12 +524,44 @@
    ]
   },
   {
-   "keyword": "미라 봉인된 신비 개막",
+   "keyword": "수성못",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T07:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 수성구의회, 수성못 난개발 막을 특위 구성",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-10T08:36:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093824"
+    },
+    {
+     "title": "'수성못 축조' 100주년 앞두고 수성구의회, 특별위원회 구성",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-10T07:54:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733289"
+    },
+    {
+     "title": "대구수성구의회, 내년 예산 4억2천만원 삭감...수성못 ‘새로운 100년’...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469923?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미라 봉인된 신비",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-10T07:35:00.000Z",
    "exclusive": false,
@@ -494,7 +590,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1343,
+  "flagged": 1350,
   "matched": 638,
   "avgLeadMin": 489,
   "recent": [
