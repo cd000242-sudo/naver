@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T23:17:34.501Z",
+ "builtAt": "2026-12-10T23:27:38.127Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
-  {
-   "keyword": "급락 나스닥 3.03%",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 54,
-   "recent20": 13,
-   "press": 48,
-   "firstArticleAt": "2026-12-10T21:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘 증시]美증시 급락에 하락 출발 전망",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-10T23:16:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1796944450695161276"
-    },
-    {
-     "title": "美 반도체 급락…프리마켓서 삼성전자 3%·SK하이닉스 5% 하락",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339343?sid=101"
-    },
-    {
-     "title": "美 증시 급락·강달러 쇼크…환율 1330원대로 상승[외환브리핑]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423812?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 21,
+   "articles90": 26,
+   "recent20": 4,
+   "press": 24,
    "firstArticleAt": "2026-12-10T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘, 아이젠코트 연립정부 출범...네타냐후 실각",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445268?sid=104"
+     "title": "트럼프, 이스라엘 새 총리 아이젠코트와 통화…\"훌륭하게 일할 것\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T23:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788964"
     },
     {
-     "title": "네타냐후 밀어낸 아이젠코트 이스라엘 새 총리는?",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423809?sid=104"
+     "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…\"탁월한 총리될 것\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493079?sid=104"
     },
     {
-     "title": "이스라엘 아이젠코트 정권 교체...네타냐후 실각",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-10T23:04:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148198"
+     "title": "'굿바이 네타냐후'... 아이젠코트 새정권 출범으로 이스라엘 정권교체",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-10T23:20:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890357"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵심판 진행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-10T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌정 초유 대법원장 탄핵심판 본격화…오늘 주심 배당",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-10T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123368?sid=102"
+    },
+    {
+     "title": "국회서 헌재로 넘어간 조희대 대법원장 탄핵안…민주당의 노림수 셋",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453945?sid=100"
+    },
+    {
+     "title": "조희대 탄핵안 가결 하루 만…오늘 헌재서 결정되는 중요한 절차",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T23:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182295"
     }
    ]
   },
   {
    "keyword": "위성락 핵잠 협의 재개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T21:50:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +107,66 @@
    ]
   },
   {
-   "keyword": "한준호 실력 자부심 송구",
+   "keyword": "비핵화는 우리의 적",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T21:54:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T21:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주진우 “의무병 복무한 한준호, 아나운서 땐 헌병대라고 해...청년들 납...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488401?sid=100"
-    },
-    {
-     "title": "한준호 \"신뢰 쌓겠다\"… 국힘 \"자진 사퇴해야\"",
+     "title": "北 \"비핵화는 위헌\"…한미 NCG 회의 결과 강력 반발",
      "press": "jnilbo.com",
-     "publishedAt": "2026-12-10T23:06:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092255"
+     "publishedAt": "2026-12-10T23:13:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092256"
     },
     {
-     "title": "국힘, 한준호 청문회서 자진 사퇴 압박…한 후보자 \"추진력에 자부심\"",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T23:06:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245731"
+     "title": "北외무성 \"비핵화는 위헌\"…한미 NCG에 핵사용 교리 발동 거론",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T23:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211075650689"
+    },
+    {
+     "title": "北외무성도 한미NCG회의에 반발…“비핵화는 위헌이자 우리의 적”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T22:48:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612110014?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "김지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T22:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "은퇴 안 했다던 김지수, 프라하선 여행사 대표…원룸은 “남자 하숙생 ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-10T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149806"
+    },
+    {
+     "title": "음주 운전 김지수, 프라하 원룸 최초 공개 \"막 삽니다\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-10T22:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96720"
+    },
+    {
+     "title": "'음주운전' 김지수, 韓 떠나 프라하 원룸살이…\"그냥 막산다\" ('김지수'...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-10T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788464"
     }
    ]
   },
@@ -175,8 +206,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1332,
-  "matched": 648,
-  "avgLeadMin": 482,
+  "matched": 646,
+  "avgLeadMin": 483,
   "recent": [
    {
     "keyword": "다리오 아모데이 앤트로픽 CEO",
