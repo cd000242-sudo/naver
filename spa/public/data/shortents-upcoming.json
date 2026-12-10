@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T07:30:03.121Z",
+ "builtAt": "2026-12-10T07:40:07.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "코웨이 개인정보 유출",
+   "keyword": "고객 개인정보 유출",
    "sources": [
-    "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 91,
-   "recent20": 10,
-   "press": 89,
-   "firstArticleAt": "2026-12-10T06:02:00.000Z",
-   "exclusive": false,
+   "articles90": 87,
+   "recent20": 27,
+   "press": 75,
+   "firstArticleAt": "2026-12-10T06:42:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "코웨이, 개인정보 유출…과거 198만 명 피해",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298176"
+     "title": "쿠팡만의 문제였나?…6000억 과징금에도 정보유출 대란 [뉴스Q]",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-10T07:38:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501279"
     },
     {
-     "title": "코웨이, 고객 7만8000명 개인정보 유출…일부 카드 유효기간·계좌정보...",
-     "press": "digitalchosun.dizzo.com",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080140.html"
+     "title": "코웨이, 고객 약 7만8000명 개인정보 유출...이름·휴대전화번호 등 포함",
+     "press": "womentimes.co.kr",
+     "publishedAt": "2026-12-10T07:38:00.000Z",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108727"
     },
     {
-     "title": "코웨이, 고객 정보 7만8천건 유출…“머리 숙여 사과”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-10T07:24:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210021281625"
+     "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+     "press": "boannews.com",
+     "publishedAt": "2026-12-10T07:38:00.000Z",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=147913"
     }
    ]
   },
   {
-   "keyword": "이 대통령 순방",
+   "keyword": "이재명 대통령 G20 순방",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 13,
-   "press": 42,
+   "articles90": 61,
+   "recent20": 15,
+   "press": 53,
    "firstArticleAt": "2026-12-10T06:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령, 13~19일 美·페루 순방…한미 정상회담 성사 주목",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-10T07:26:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131558"
+     "title": "李, 13~19일 G20·페루 순방…K-방산·핵심광물 협력 확대",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-10T07:38:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758735"
     },
     {
-     "title": "이 대통령, 미 G20 계기 13∼19일 해외 순방...트럼프 만찬 참석",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445003?sid=100"
+     "title": "李, G20서 한·미 정상회담 추진…“부동산 급랭 땐 경제 충격” [오늘 ...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182142?sid=100"
     },
     {
-     "title": "李대통령, ‘트럼프 홈그라운드 G20’서 통상·공급망 총력전",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063925?sid=100"
+     "title": "이 대통령, 美 G20 참석차 13∼19일 순방길",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-10T07:36:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819435"
     }
    ]
   },
@@ -81,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T06:06:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-10T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -101,10 +100,10 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000560561?sid=102"
     },
     {
-     "title": "국회 차량 화재…조 대법원장 탄핵 반대 주장 분신 시도",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-10T07:20:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546678"
+     "title": "[영상] 대법원장 탄핵 반대 50대, 국회 앞 분신…심정지 이송",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492093?sid=100"
     }
    ]
   },
@@ -113,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
+   "articles90": 21,
+   "recent20": 9,
    "press": 17,
-   "firstArticleAt": "2026-12-10T06:05:00.000Z",
+   "firstArticleAt": "2026-12-10T06:11:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[단독][2027수능] '사탐런 통로' 생윤 쇼크 '1등급컷 1만7115명 동점' ..만...",
-     "press": "veritas-a.com",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642244"
+     "title": "수능 채점 결과 10일 발표·성적표 11일 배부…TK 수험생 정시 ‘눈치작...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-10T07:36:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261210500568"
     },
     {
-     "title": "국·수 1등급 컷 하락·영어 1등급 급증…'사탐런' 심화",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-10T07:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733277"
+     "title": "영어 난도 널뛰더니 열에 한명은 1등급…수학이 대입당락 가른다(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492251?sid=102"
     },
     {
-     "title": "[2027수능] '물불 아닌 적정 난도' 만점자 감소 4명 .. 표점 최고점 국어...",
-     "press": "veritas-a.com",
-     "publishedAt": "2026-12-10T07:24:00.000Z",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642312"
+     "title": "수능 만점자 4명 나왔다…부정행위로 채점 제외 475명",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409582?sid=102"
     }
    ]
   },
@@ -146,29 +145,125 @@
     "google"
    ],
    "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T06:02:00.000Z",
+   "recent20": 8,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T06:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수익률 긍정적이라는 기아 주식...100주 있으면 배당금 얼마?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182174"
-    },
-    {
-     "title": "중국계 PHEV, 현대차·기아 빈자리 공략…BYD·지커부터 뷰익·KGM까지",
+     "title": "기아, 직원들에 40만원 상당 선물 지급 추진…현대차 노조 동일 지급 요...",
      "press": "widedaily.com",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306149"
+     "publishedAt": "2026-12-10T07:36:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306160"
     },
     {
-     "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려...",
+     "title": "기아 송호성 사장, ‘지역-기업 상생 협업’ 대통령 표창",
+     "press": "busan.com",
+     "publishedAt": "2026-12-10T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411281?sid=101"
+    },
+    {
+     "title": "기아, 美서 '마일스' 아기 찾는다…텔루라이드 내건 새해둥이 마케팅",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-10T07:34:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110920"
+    }
+   ]
+  },
+  {
+   "keyword": "전원주 유튜브 복귀",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-10T06:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'출연료 갈등·경도인지장애' 전원주, 5개월 만에 유튜브 복귀…AI 콘텐...",
      "press": "newsis.com",
+     "publishedAt": "2026-12-10T07:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014376223"
+    },
+    {
+     "title": "'건강 이상설' 전원주, 유튜브 활동 복귀…\"새로운 방식 선보여\" [공식]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-10T07:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000055934"
+    },
+    {
+     "title": "[공식] '건강 이상' 전원주, 5개월 만에 AI로 돌아온다…기존 제작진과...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-10T07:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788413"
+    }
+   ]
+  },
+  {
+   "keyword": "판사 탄핵 반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "曺탄핵안 표결 앞두고 \"브레이크 밟아달라\"·\"헌정 파괴\"(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492174?sid=102"
+    },
+    {
+     "title": "대법원장 탄핵 표결 앞두고…판사들 \"브레이크 밟아달라\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423529?sid=102"
+    },
+    {
+     "title": "조희대 탄핵에 법조계 원로들 반발…\"다수 의석이 헌법 위에 설 수 없다...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-10T07:16:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733270"
+    }
+   ]
+  },
+  {
+   "keyword": "안세영 역전승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T06:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘역전 여제’ 안세영, 57연승 질주… 시즌 12승-최다 연승 신기록 초읽...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/020/0003768836"
+    },
+    {
+     "title": "'한 번도 이긴 적 없는 높은 장벽' 日 눈물 펑펑…'세계 최강' 안세영 어...",
+     "press": "sportschosun.com",
      "publishedAt": "2026-12-10T07:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376205?sid=101"
+     "link": "https://m.sports.naver.com/general/article/076/0004474151"
+    },
+    {
+     "title": "'이럴 수가' 안세영의 이례적인 고백 \"긴장해서 몸이 잘 움직이지 않았...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-10T07:16:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/477/0000643387"
     }
    ]
   },
@@ -177,13 +272,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 0,
+   "articles90": 9,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-10T06:03:00.000Z",
+   "firstArticleAt": "2026-12-10T06:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스특보] 한준호 '경찰 계급' 답변…장관 전문성 논란",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934997?sid=100"
+    },
     {
      "title": "한준호 \"순경 위는 경위, 경감‥\" 경찰 계급도 잘못 답변",
      "press": "imnews.imbc.com",
@@ -195,54 +296,49 @@
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-10T07:04:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434265"
-    },
-    {
-     "title": "[영상] \"학력 콤플렉스\"‥'경찰 소관부처' 장관인데 '계급'도 모른다?",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444994?sid=100"
     }
    ]
   },
   {
-   "keyword": "2026 한국협의 결과브리핑",
+   "keyword": "방사선사",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T06:01:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T06:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아세안+3 거시경제조사기구(AMRO) 2026년 한국 연례협의 결과브리핑",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001040"
+     "title": "주사액에 락스·주방세제 섞어…30대 방사선사, 구속 갈림길",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524959?sid=102"
     },
     {
-     "title": "AMRO 2026년 한국 연례협의 결과브리핑",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001037"
+     "title": "[바로이뉴스] 환자 주사액에 락스 섞은 방사선사…구속 심사 후 울먹이...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409583?sid=102"
     },
     {
-     "title": "AMRO 2026년 한국 연례협의 결과 주요내용 발표하는 키안 헹 페 AMRO 연례...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001034"
+     "title": "주사액에 '락스' 섞은 방사선사 구속심사 종료...\"병원장에 불만\"",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-10T07:06:00.000Z",
+     "link": "https://www.insight.co.kr/news/585682"
     }
    ]
   },
   {
-   "keyword": "박상용 검사 징계위 출석",
+   "keyword": "박상용 징계위 출석",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-10T06:15:00.000Z",
    "exclusive": false,
@@ -301,15 +397,47 @@
    ]
   },
   {
+   "keyword": "2026 한국협의 결과브리핑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아세안+3 거시경제조사기구(AMRO) 2026년 한국 연례협의 결과브리핑",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T06:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001040"
+    },
+    {
+     "title": "AMRO 2026년 한국 연례협의 결과브리핑",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T06:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001037"
+    },
+    {
+     "title": "AMRO 2026년 한국 연례협의 결과 주요내용 발표하는 키안 헹 페 AMRO 연례...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T06:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001034"
+    }
+   ]
+  },
+  {
    "keyword": "축사하는 김민석 대표",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T06:03:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-10T06:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -329,50 +457,35 @@
      "title": "축사하는 김민석 대표",
      "press": "newsis.com",
      "publishedAt": "2026-12-10T06:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375911?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "듄: 파트 3",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T06:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "티모시 내한 없어 아쉽지만..'듄: 파트3' 역대 최고 예매량 경신 '깜짝'",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T07:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005651884"
-    },
-    {
-     "title": "우주를 입은 여인들! ‘듄: 파트 3’ 런던 프리미어 룩",
-     "press": "vogue.co.kr",
-     "publishedAt": "2026-12-10T06:18:00.000Z",
-     "link": "https://www.vogue.co.kr/2026/12/10/%ec%9a%b0%ec%a3%bc%eb%a5%bc-%ec%9e%85%ec%9d%80-%ec%97%ac%ec%9d%b8%eb%93%a4-%eb%93%84-%ed%8c%8c%ed%8a%b8-3-%eb%9f%b0%eb%8d%98-%ed%94%84%eb%a6%ac%eb%af%b8%ec%96%b4-%eb%a3%a9/?utm_source=naver&utm_medium=partnership"
-    },
-    {
-     "title": "티모시 샬라메 인생 연기 터졌다…'듄: 파트 3' 해외 극찬 쏟아졌다",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-10T06:08:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503408"
+     "link": "https://n.news.naver.com/mnews/article/003/0014375915?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1329,
-  "matched": 638,
-  "avgLeadMin": 479,
+  "flagged": 1331,
+  "matched": 640,
+  "avgLeadMin": 478,
   "recent": [
+   {
+    "keyword": "한준호 학력 콤플렉스",
+    "hitKeyword": "최산 콤플렉스 고백",
+    "hitAt": "2026-12-10T16:30:00+09:00",
+    "leadMin": 252
+   },
+   {
+    "keyword": "이해창 잔류군 야수코치",
+    "hitKeyword": "키움 이해창 코치 영입",
+    "hitAt": "2026-12-10T16:30:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "서울 아파트값 2주 연속 하락",
+    "hitKeyword": "서울 아파트값 하락",
+    "hitAt": "2026-12-10T16:30:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "서울 아파트값 하락",
     "hitKeyword": "서울 아파트값 하락",
@@ -414,24 +527,6 @@
     "hitKeyword": "구자욱 SSG 입단식",
     "hitAt": "2026-12-10T14:00:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "방사선사 락스 주사액",
-    "hitKeyword": "방사선사 락스 구속심사",
-    "hitAt": "2026-12-10T13:30:00+09:00",
-    "leadMin": 102
-   },
-   {
-    "keyword": "10대 여성 다리 아래 던진 20대 체포",
-    "hitKeyword": "다리 추락 남성 체포",
-    "hitAt": "2026-12-10T13:30:00+09:00",
-    "leadMin": 72
-   },
-   {
-    "keyword": "고위험 주담대 규제 강화",
-    "hitKeyword": "주담대 위험가중치 상향",
-    "hitAt": "2026-12-10T13:30:00+09:00",
-    "leadMin": 51
    }
   ]
  }
