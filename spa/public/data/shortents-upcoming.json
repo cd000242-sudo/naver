@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T04:08:45.373Z",
+ "builtAt": "2026-12-10T04:18:49.284Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "조희대 탄핵소추안 표결 예정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 5,
+   "press": 33,
+   "firstArticleAt": "2026-12-10T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국회 본회의 오후 4시...조희대 탄핵소추안 표결",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-10T04:16:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457507"
+    },
+    {
+     "title": "조희대 탄핵안 가결되면 직무정지...대법원 수개월 업무 지장 불가피",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-10T04:12:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659328"
+    },
+    {
+     "title": "조희대 탄핵안 오늘 표결…오후 4시 국회 본회의 개최",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-10T04:10:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906237"
+    }
+   ]
+  },
   {
    "keyword": "경찰 계급",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 36,
-   "recent20": 5,
-   "press": 35,
-   "firstArticleAt": "2026-12-10T02:39:00.000Z",
+   "articles90": 27,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-10T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 경찰 계급 묻자 “순경·경위”…학력 위조엔 잘못 인정",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T04:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423383?sid=100"
+    },
     {
      "title": "한준호, 인종차별 발언 \"죄송하고 부끄러웠다\"…경찰 계급은 정확히 답...",
      "press": "mediatoday.co.kr",
@@ -34,44 +72,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-10T04:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005776012?sid=100"
-    },
-    {
-     "title": "한준호, 경찰 계급·조정교부금 질문에 잇단 오답",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444889?sid=102"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵소추안 표결 예정",
+   "keyword": "한준호 태권도 단증 과장",
    "sources": [
     "daum"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-10T03:02:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵안, 오후 4시 표결... 대법원장 탄핵 임박",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423380?sid=100"
+     "title": "한준호, '태권도 3단 거짓' 지적에 \"과장한 부분 송구\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491363?sid=102"
     },
     {
-     "title": "조희대 탄핵 표결 임박…범여권·사법부 정면충돌",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-10T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/611926?ref=naver"
+     "title": "한준호, 인종차별 발언 \"죄송하고 부끄러웠다\"…경찰 계급은 정확히 답...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-10T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139201?sid=100"
     },
     {
-     "title": "조희대 탄핵안 오후 4시께 표결 처리…사상 초유 대법원장 탄핵심판 눈...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337620?sid=100"
+     "title": "한준호의 \"사실관계가 다르다\"…거짓말이었다면 \"잘못했습니다\"라고 하...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-10T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045090?sid=100"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
+   "articles90": 18,
    "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T02:42:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-10T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +140,34 @@
    ]
   },
   {
-   "keyword": "김일동 차장 임명",
+   "keyword": "제2우주센터 고흥 확정",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T02:42:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신임 방위사업청장에 김일동 차장 임명, 청와대 \"방산 강국 이끌 적임자...",
-     "press": "businesspost.co.kr",
+     "title": "국가 제2우주센터 고흥 건립 확정",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167449?sid=102"
+    },
+    {
+     "title": "전남광주 고흥군 제2우주센터 유치 성공…\"2.5조 생산 유발 효과\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T04:09:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000748"
+    },
+    {
+     "title": "재사용발사체 발사장 고흥으로 확정",
+     "press": "naeil.com",
      "publishedAt": "2026-12-10T04:02:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454170"
-    },
-    {
-     "title": "李대통령, 신임 방위사업청장에 김일동 차장 임명",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063856?sid=100"
-    },
-    {
-     "title": "이 대통령, 신임 방위사업청장에 김일동 차장 임명",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-10T03:44:00.000Z",
-     "link": "https://www.viva100.com/article/20261210500617"
+     "link": "https://www.naeil.com/news/read/611900?ref=naver"
     }
    ]
   },
@@ -144,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 17,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T02:44:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-10T02:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,34 +204,34 @@
    ]
   },
   {
-   "keyword": "제2우주센터 고흥 확정",
+   "keyword": "김일동 차장 임명",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T02:44:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "재사용발사체 발사장 고흥으로 확정",
-     "press": "naeil.com",
+     "title": "신임 방위사업청장에 김일동 차장 임명, 청와대 \"방산 강국 이끌 적임자...",
+     "press": "businesspost.co.kr",
      "publishedAt": "2026-12-10T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/611900?ref=naver"
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454170"
     },
     {
-     "title": "전남광주특별시, 1조 원대 제2우주센터 고흥 유치 확정",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-10T03:58:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027558"
+     "title": "李대통령, 신임 방위사업청장에 김일동 차장 임명",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-10T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063856?sid=100"
     },
     {
-     "title": "공영민 고흥군수, 우주항공도시 완성 속도…제2우주센터 고흥 유치 확정",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-10T03:54:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612100126"
+     "title": "이 대통령, 신임 방위사업청장에 김일동 차장 임명",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-10T03:44:00.000Z",
+     "link": "https://www.viva100.com/article/20261210500617"
     }
    ]
   },
@@ -208,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T02:46:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이형일 부총리, 미국 금리 인상에 증안펀드 가동 대비…금융시장 방어 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-10T04:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851095"
+    },
     {
      "title": "정부 \"증안펀드 가동 준비 차질 없이 진행\"",
      "press": "newsinside.kr",
@@ -226,12 +264,6 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-10T03:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000548653?sid=101"
-    },
-    {
-     "title": "이형일 \"금리 상승기 채무조정 확대…증안펀드 준비도 차질없이\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-10T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275706?sid=101"
     }
    ]
   },
@@ -268,34 +300,34 @@
    ]
   },
   {
-   "keyword": "한준호 후보자 자료 준비 중입니다.",
+   "keyword": "구제역",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-10T03:00:00.000Z",
+   "firstArticleAt": "2026-12-10T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 \"학력 콤플렉스 분명 있었다\"…경력·이력 의혹도 해명(종합)",
+     "title": "안성 돼지농장 2곳 구제역 추가 발생…양성축 90마리 확인",
      "press": "newsis.com",
-     "publishedAt": "2026-12-10T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375253?sid=100"
+     "publishedAt": "2026-12-10T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375106?sid=101"
     },
     {
-     "title": "[속보] 주진우 \"인공위성 알고리즘 개발했냐?\".. 한준호 답변은",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-10T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049460?sid=100"
+     "title": "경기 안성 돼지농장 2곳서 구제역 추가 확인",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-10T02:56:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177618?division=NAVER"
     },
     {
-     "title": "“경찰계급 말해달라” 기습 질문에 한준호가 당황하면 꺼낸 말 (영상)",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T03:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182062"
+     "title": "경기 안성 돼지 농장서 또 구제역 확인…방역 강화",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310603?sid=101"
     }
    ]
   }
