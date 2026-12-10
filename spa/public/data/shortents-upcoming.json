@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T00:57:36.263Z",
+ "builtAt": "2026-12-10T01:07:39.768Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,167 +8,168 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "5호선 운행 중단",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 85,
-   "recent20": 12,
-   "press": 55,
+   "articles90": 88,
+   "recent20": 5,
+   "press": 56,
    "firstArticleAt": "2026-12-09T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "연기로 중단됐던 5호선 열차 운행 재개…선로 확인 완료",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T01:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100051?mtm_campaign=naver"
+    },
+    {
+     "title": "광나루역 연기 진압 완료…5호선 군자~강동 운행 재개",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691382?sid=102"
+    },
+    {
      "title": "5호선 '광나루역' 선로서 연기…군자~강동 양방향 운행 재개",
      "press": "ajunews.com",
      "publishedAt": "2026-12-10T00:56:00.000Z",
      "link": "https://www.ajunews.com/view/20261210095350145"
-    },
-    {
-     "title": "서울교통공사 \"광나루역 연기 진압…5호선 운행 재개\"",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-10T00:56:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512852"
-    },
-    {
-     "title": "5호선 광나루역 연기 발생…운행 정상화",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T00:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297853"
     }
    ]
   },
   {
-   "keyword": "박진영, 5100만원 유공자 기부",
+   "keyword": "박진영, 독립유공자 후손에 기부",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 25,
+   "articles90": 33,
    "recent20": 7,
-   "press": 23,
-   "firstArticleAt": "2026-12-09T23:32:00.000Z",
+   "press": 32,
+   "firstArticleAt": "2026-12-09T23:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "박진영, 독립유공자 후손 위해 기부…‘유퀴즈’ 상금에 사비 5000만원",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T00:54:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100049?mtm_campaign=naver"
+     "title": "박진영, 독립유공자 후손 위해 5100만원 기부..‘유퀴즈’ 상금 보태",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-10T01:04:00.000Z",
+     "link": "http://www.breaknews.com/1258468"
     },
     {
-     "title": "얼굴도 마음도 국보급…박진영, 7개월 만에 독립유공자 후손 위해 5100만...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-10T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286801"
+     "title": "박진영, 독립유공자 후손 위해 기부…'100일의 거짓말' 출연 계기",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-10T00:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002444768"
     },
     {
-     "title": "갓세븐 박진영, 독립유공자 후손에 5100만원 기부…'유퀴즈' 상금도 보태",
-     "press": "kado.net",
-     "publishedAt": "2026-12-10T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216265?sid=102"
+     "title": "배우 박진영, 독립유공자 후손 위해 5,100만원 '쾌척'…선행으로 이어진...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-10T00:56:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245642"
     }
    ]
   },
   {
-   "keyword": "이혼",
+   "keyword": "조희대 탄핵안 표결",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-09T23:29:00.000Z",
+   "articles90": 45,
+   "recent20": 14,
+   "press": 31,
+   "firstArticleAt": "2026-12-09T23:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라x김혜윤 특별 이혼 전략 \"뜻밖의 사건 주목\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-10T00:48:00.000Z",
-     "link": "http://www.joynews24.com/view/2035850"
+     "title": "'탄핵안 표결 임박' 조희대, 출근길 '묵묵부답'…오후 직무정지 가능성",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T01:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210093543990"
     },
     {
-     "title": "\"이혼 상태인 것 같아\"…이혜정, ♥이희준과 부부 테스트→공개된 결과...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-10T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411272"
+     "title": "한병도 \"조희대 탄핵은 사법부 수장 개인 문제…국힘, 표결 의무 다하라...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374540?sid=100"
     },
     {
-     "title": "전남편 이혼 변호사 된 장나라, 위기? (굿파트너2)",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-10T00:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154253"
+     "title": "민주당, 오늘 조희대 탄핵안 표결 추진…曺 '침묵'·국힘 '농성'",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-10T01:02:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733160"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 연좌농성",
+   "keyword": "한미 핵협의그룹 회의",
    "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-09T23:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미 “北 비핵화 변함없다”…美의회는 전작권 ‘견제’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735088?sid=100"
+    },
+    {
+     "title": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016490644?sid=100"
+    },
+    {
+     "title": "한미, 북 비핵화 목표 재확인",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-10T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854532?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대표 발언",
+   "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 3,
+   "articles90": 23,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-09T23:35:00.000Z",
+   "firstArticleAt": "2026-12-10T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 밤새 국회 지키며 曺 탄핵 저지…거리 집회까지 ‘결사항전’ 채...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735063?sid=100"
+     "title": "장동혁 \"曺탄핵, 李재판 막기 위한 탄핵 내란…헌정사에 흑역사\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-10T00:58:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448910"
+    },
+    {
+     "title": "장동혁 \"曺 탄핵, 헌정사 흑역사로 기록될 것…李 재판 재개해야\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423237?sid=100"
     },
     {
      "title": "장동혁, '조희대 탄핵안'에 밤샘 농성 돌입... 국힘, 자정 넘겨 규탄대회",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-10T00:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000970554?sid=100"
-    },
-    {
-     "title": "장동혁 \"대법원장 탄핵, 사법 테러이자 탄핵 내란…기각 반나절이면 충...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T00:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014374437?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이강인 1-1 무승부 기록",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-09T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이강인 교체 출전' 아틀레티코 마드리드, PSV 에인트호번과 1-1 무승부",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T00:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110307778970"
-    },
-    {
-     "title": "이강인 왼발에 뒤집힐 뻔한 경기…시메오네도 '털썩', 아틀레티코는 선...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-10T00:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000497536"
-    },
-    {
-     "title": "'이강인 교체 출전' AT 마드리드, PSV와 무승부…레알, 16강행(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T00:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009336874"
     }
    ]
   },
@@ -177,10 +178,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
+   "articles90": 21,
    "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-09T23:29:00.000Z",
+   "firstArticleAt": "2026-12-09T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,109 +206,51 @@
    ]
   },
   {
-   "keyword": "이정후 10주기",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-09T23:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "故 이정후, 오늘 별세 10주기",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-10T00:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612100153"
-    },
-    {
-     "title": "아역배우 출신 故이정후, 오늘 10주기…위암 투병 끝 32세 사망",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T00:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005775899"
-    },
-    {
-     "title": "故이정후, 오늘 10주기…위암 투병 끝 사망",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014374429"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 청문회 보고 책임져야",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-09T23:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "잠시 후 한준호 인사청문회…허위학력·부풀리기 쟁점",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934834?sid=100"
-    },
-    {
-     "title": "김영진 행안위원장 “한준호, 청문회서 입장 분명히 하면 국민이 판단할...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735049?sid=100"
-    },
-    {
-     "title": "[정치쇼] 김영진 \"한준호? 청문회 보고 청와대가 판단…조희대 탄핵 기...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409447?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "노동자",
+   "keyword": "음바페 2골 레알 16강 직행",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-09T23:34:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-09T23:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "돌봄 공백은 7일 안에 메우고, 추위 속 노동자에겐 따뜻한 쉼을...구미시...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-10T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469794?sid=102"
+     "title": "'음바페 멀티골' 레알 마드리드, 적지서 아스널 4-2 격파…UCL 16강 직행...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-10T00:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110307462468"
     },
     {
-     "title": "건설노동자 자녀 20명 등록금 전액 지원…학기마다 보조금 50만원 별도",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-09T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164693?sid=102"
+     "title": "'음바페 멀티골' 레알 마드리드, 아스널 4-2 격파…UCL 16강행",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-09T23:50:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014374231"
     },
     {
-     "title": "노동법 밖의 노동자들-일하는 사람 기본법 발의에 부쳐",
-     "press": "incheonin.com",
-     "publishedAt": "2026-12-09T23:34:00.000Z",
-     "link": "http://www.incheonin.com/news/articleView.html?idxno=122908"
+     "title": "[UCL] '음바페 멀티골' 레알 마드리드, 아스널 4-2 제압…6전 전승으로 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-09T23:44:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000087"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1366,
-  "matched": 683,
-  "avgLeadMin": 565,
+  "flagged": 1361,
+  "matched": 681,
+  "avgLeadMin": 561,
   "recent": [
+   {
+    "keyword": "광나루역",
+    "hitKeyword": "광나루역 화재",
+    "hitAt": "2026-12-10T10:00:00+09:00",
+    "leadMin": 23
+   },
    {
     "keyword": "기준금리 0.25%P 인상",
     "hitKeyword": "미국 기준금리 인상",
@@ -361,12 +304,6 @@
     "hitKeyword": "나는솔로 34기 최종선택",
     "hitAt": "2026-12-10T08:00:00+09:00",
     "leadMin": 23
-   },
-   {
-    "keyword": "철도 노사, 총파업 유보",
-    "hitKeyword": "철도 노사 잠정 합의",
-    "hitAt": "2026-12-10T08:00:00+09:00",
-    "leadMin": 13
    }
   ]
  }
