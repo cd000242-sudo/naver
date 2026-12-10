@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T07:19:57.625Z",
+ "builtAt": "2026-12-10T07:30:03.121Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,94 +16,62 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 97,
+   "articles90": 91,
    "recent20": 10,
-   "press": 95,
-   "firstArticleAt": "2026-12-10T05:52:00.000Z",
+   "press": 89,
+   "firstArticleAt": "2026-12-10T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코웨이, 개인정보 유출…\"재발 방지에 최선\"",
-     "press": "ngetnews.com",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556917"
+     "title": "코웨이, 개인정보 유출…과거 198만 명 피해",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298176"
     },
     {
-     "title": "코웨이, 고객 7만 8000명 개인정보 유출…판매인 모바일 시스템 해킹",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-10T07:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195140?sid=102"
+     "title": "코웨이, 고객 7만8000명 개인정보 유출…일부 카드 유효기간·계좌정보...",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080140.html"
     },
     {
-     "title": "롯데온, 회원 714만명 개인정보 유출…경찰 수사 의뢰",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219059?sid=101"
+     "title": "코웨이, 고객 정보 7만8천건 유출…“머리 숙여 사과”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261210021281625"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵소추",
+   "keyword": "이 대통령 순방",
    "sources": [
     "daum"
    ],
-   "articles90": 51,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-10T05:50:00.000Z",
-   "exclusive": false,
+   "articles90": 50,
+   "recent20": 13,
+   "press": 42,
+   "firstArticleAt": "2026-12-10T06:26:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 표결 앞두고…판사들 \"브레이크 밟아달라\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423529?sid=102"
+     "title": "李 대통령, 13~19일 美·페루 순방…한미 정상회담 성사 주목",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-10T07:26:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131558"
     },
     {
-     "title": "국힘, 민주 의원 얼굴 펼침막 바닥에 깔고 ‘조희대 탄핵’ 규탄",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836271?sid=100"
+     "title": "이 대통령, 미 G20 계기 13∼19일 해외 순방...트럼프 만찬 참석",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445003?sid=100"
     },
     {
-     "title": "조희대 탄핵에 법조계 원로들 반발…\"다수 의석이 헌법 위에 설 수 없다...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733270"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 아파트값 2주 연속 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-10T05:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "분당도 결국, 집값 하락폭 더 커졌다…李대통령 “경착륙 막아야” 경고...",
+     "title": "李대통령, ‘트럼프 홈그라운드 G20’서 통상·공급망 총력전",
      "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T07:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063922?sid=101"
-    },
-    {
-     "title": "서울 아파트값 2주 연속 하락…강남3구 하락세 뚜렷",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-10T07:14:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261210161151396183d402397f_1"
-    },
-    {
-     "title": "[부동산풍향계] 서울 아파트값 2주째 하락…낙폭도 커졌다",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-10T07:14:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029661"
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063925?sid=100"
     }
    ]
   },
@@ -114,29 +82,61 @@
     "nate"
    ],
    "articles90": 25,
-   "recent20": 1,
+   "recent20": 3,
    "press": 23,
-   "firstArticleAt": "2026-12-10T05:52:00.000Z",
+   "firstArticleAt": "2026-12-10T06:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[영상] 대법원장 탄핵 반대 50대, 국회 앞 분신…심정지 이송",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T07:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492093?sid=100"
+     "title": "[자막뉴스] 민주당원 출신 윤석열 지지자…\"조희대 탄핵 반대\" 국회 앞 ...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409579?sid=100"
     },
     {
-     "title": "국회 앞 분신 시도…\"조희대 탄핵 반대\" 50대 심정지 이송",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T06:52:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888843"
+     "title": "조희대 탄핵 반대 외친 남성, 국회 앞서 차량 분신 시도 [TF포착]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560561?sid=102"
     },
     {
-     "title": "[종합] '조희대 탄핵 반대' 尹 지지자, 국회 앞 차량 화재로 중상...분신...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001059"
+     "title": "국회 차량 화재…조 대법원장 탄핵 반대 주장 분신 시도",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T07:20:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546678"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 영어 1등급 비율 증가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-10T06:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독][2027수능] '사탐런 통로' 생윤 쇼크 '1등급컷 1만7115명 동점' ..만...",
+     "press": "veritas-a.com",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642244"
+    },
+    {
+     "title": "국·수 1등급 컷 하락·영어 1등급 급증…'사탐런' 심화",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733277"
+    },
+    {
+     "title": "[2027수능] '물불 아닌 적정 난도' 만점자 감소 4명 .. 표점 최고점 국어...",
+     "press": "veritas-a.com",
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642312"
     }
    ]
   },
@@ -145,62 +145,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T05:55:00.000Z",
+   "articles90": 15,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T06:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기아 송호성 사장, 2026 지역-기업 상생 협업 대통령 표창 수상",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-10T07:02:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602947"
+     "title": "수익률 긍정적이라는 기아 주식...100주 있으면 배당금 얼마?",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182174"
     },
     {
-     "title": "美, 중국차 수입 15년 빗장…현대차·기아, '반격의 시간' 왔다",
-     "press": "insightkorea.co.kr",
-     "publishedAt": "2026-12-10T06:40:00.000Z",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261061"
+     "title": "중국계 PHEV, 현대차·기아 빈자리 공략…BYD·지커부터 뷰익·KGM까지",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306149"
     },
     {
-     "title": "기아 송호성 사장, '지역-기업 상생 협업' 대통령 표창 수상",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-10T06:36:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612101534501154de3f0aa1be_7"
-    }
-   ]
-  },
-  {
-   "keyword": "하는 이재명 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T05:51:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “이 대통령 뜻 있을 것”→\"장관직 수락은 본인 판단\"...말 바꿔",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-10T07:06:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327940/?sc=Naver"
-    },
-    {
-     "title": "이 대통령, 13~19일 마이애미 G20 정상회의·페루 순방",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T07:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050278.html"
-    },
-    {
-     "title": "李대통령, 13~19일 美 G20 정상회의·페루 공식방문…한미 정상회담도 추...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T07:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659494"
+     "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376205?sid=101"
     }
    ]
   },
@@ -209,11 +177,11 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T05:54:00.000Z",
-   "exclusive": true,
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T06:03:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -237,114 +205,55 @@
    ]
   },
   {
-   "keyword": "수능 영어 1등급 3배 증가",
+   "keyword": "2026 한국협의 결과브리핑",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T05:58:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T06:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "2027학년도 수능 국어 최고점 8점 하락…영어 1등급 비율 3배",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-10T07:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029655"
-    },
-    {
-     "title": "[2027수능]영어 변별력 잃고 ‘사탐 복병’…눈치싸움 치열해진다",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-10T07:04:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261210500929"
-    },
-    {
-     "title": "2027학년도 수능 영어 1등급 4만 7,006명…지난해 3배 급증에 정시 판도...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-10T06:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851109"
-    }
-   ]
-  },
-  {
-   "keyword": "한국 연례협의 결과 브리핑",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T05:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AMRO \"한국 내년 4.0% 성장… AI 호황, 투자·고용·가계소득으로 연결해...",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134683"
-    },
-    {
-     "title": "AMRO, 한국 성장률 전망 대폭 상향…\"AI 반도체 호황, 고용·가계소득으...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-10T06:56:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467773"
-    },
     {
      "title": "아세안+3 거시경제조사기구(AMRO) 2026년 한국 연례협의 결과브리핑",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T06:30:00.000Z",
      "link": "https://www.newspim.com/news/view/20261210001040"
-    }
-   ]
-  },
-  {
-   "keyword": "강기둥 쌍둥이 아빠 됐다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T05:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'39세' 강기둥, 결혼 2년 만에 '경사'→쌍둥이 아빠 됐다…초보아빠 설...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-10T07:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000497655"
     },
     {
-     "title": "강기둥, 결혼 2년 만에 쌍둥이 아빠 됐다…\"감사합니다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T07:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014376129"
+     "title": "AMRO 2026년 한국 연례협의 결과브리핑",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T06:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001037"
     },
     {
-     "title": "강기둥, 쌍둥이 아빠 됐다…두 아들 발 사진 공개",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T06:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298138"
+     "title": "AMRO 2026년 한국 연례협의 결과 주요내용 발표하는 키안 헹 페 AMRO 연례...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T06:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001034"
     }
    ]
   },
   {
    "keyword": "박상용 검사 징계위 출석",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T05:52:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T06:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "직무정지 8개월 만에 박상용 징계위…조작기소 특검도 징계 사안 검토 ...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T07:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210152632582"
+    },
     {
      "title": "‘쌍방울 대북송금 수사’ 박상용, 징계위 출석…“징계 부당성 소명할...",
      "press": "edaily.co.kr",
@@ -356,12 +265,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-10T06:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000524938?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "사모펀드",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T06:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "금감원, 증권사 사모펀드·랩 운용 점검항목 10개 마련",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-10T07:26:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105602"
     },
     {
-     "title": "‘대북 송금 수사’ 박상용 검사, 징계위 출석...“부당성 소명하겠다”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T06:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014611?sid=102"
+     "title": "한화갤러리아, 파이브가이즈 사모펀드에 350억원에 판다(종합)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449019"
+    },
+    {
+     "title": "증권사 사모펀드 내부통제 또 '허점'…290억 제재에도 이해상충 관리 미...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-10T06:19:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325946"
     }
    ]
   },
@@ -371,10 +306,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T05:55:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T06:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -405,7 +340,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-10T06:08:00.000Z",
    "exclusive": false,
@@ -430,43 +365,11 @@
      "link": "https://www.maxmovie.com/news/articleView.html?idxno=503408"
     }
    ]
-  },
-  {
-   "keyword": "한-체 원전 협력 체결식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T06:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한-체 원전산업 기업 협력 체결식 [포토]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T06:12:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659449"
-    },
-    {
-     "title": "한-체 원전산업 기업 협력 체결식, 공동성명 발표하는 김정관 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:08:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000992"
-    },
-    {
-     "title": "'한-체 원전산업 기업 협력 체결식'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T06:08:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000994"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1327,
+  "flagged": 1329,
   "matched": 638,
   "avgLeadMin": 479,
   "recent": [
