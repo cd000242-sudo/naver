@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T11:51:51.724Z",
+ "builtAt": "2026-12-10T12:01:56.178Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 85,
-   "recent20": 28,
-   "press": 52,
-   "firstArticleAt": "2026-12-10T11:04:00.000Z",
+   "articles90": 90,
+   "recent20": 29,
+   "press": 55,
+   "firstArticleAt": "2026-12-10T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사상 초유 대법원장 탄핵심판 개시…사건번호 '2026헌나1'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935085?sid=102"
+     "title": "사상 첫 대법원장 탄핵안 통과...이재명 대통령은 청주서 회식하고 시민...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617621?sid=100"
     },
     {
-     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 접수…탄핵심판 시작",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-10T11:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167534?sid=100"
+     "title": "외신, 조희대 탄핵안 통과 긴급 타전…“韓 헌정사상 초유의 사태”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T11:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165190?sid=104"
     },
     {
-     "title": "靑, 조희대 탄핵에 \"헌법기관 고유한 권한 행사 존중\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T11:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935084?sid=100"
+     "title": "NYT \"李 무죄 뒤집어 '정치 폭탄' 터뜨린 조희대…헌재 늦어지면 사법부...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T11:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469963?sid=104"
     }
    ]
   },
@@ -79,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
+   "articles90": 13,
+   "recent20": 6,
+   "press": 12,
    "firstArticleAt": "2026-12-10T10:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 北김여정 \"핵보유국 지위, 절대불가침\"…탄도미사일 발사 후",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-10T11:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083112?sid=100"
+     "title": "김여정 “북한의 핵보유국 지위는 절대 불가침”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-10T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890559?sid=100"
     },
     {
-     "title": "北, 이틀 연속 동해로 탄도미사일 발사…900㎞ 이상 비행",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T11:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100263?mtm_campaign=naver"
+     "title": "日 \"北, 탄도미사일 최소 2발 발사‥日EEZ 밖 낙하\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541368?sid=104"
     },
     {
-     "title": "北, 이틀 연속 탄도미사일 도발",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T11:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659602"
+     "title": "北 김여정 \"핵보유국 지위, 절대불가침\"…日, 北 탄도미사일 최소 2발 발...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T11:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617620?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "벤투 감독",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T10:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'월드컵 원정 16강' 벤투 전 대표팀 감독, 전북 새 사령탑…2년 계약",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-10T11:54:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327979/?sc=Naver"
+    },
+    {
+     "title": "'4년 만에 한국행' 벤투‥2년간 K리그1 전북 지휘봉",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T11:41:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/214/0001541369"
+    },
+    {
+     "title": "\"안녕하세요!\" 벤투, 한국어 인사로 입 열었다...\"전북 감독직 정말 영광...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-10T11:34:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/139/0002257276"
     }
    ]
   },
@@ -143,13 +175,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T10:24:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법원 권한대행 체제, 사법행정·내란재판 연쇄 차질 우려…대법 전합...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836357?sid=102"
+    },
     {
      "title": "[조희대 탄핵] 헌정사 첫 '사법수장 직무정지', 천대엽 권한대행 체제 ...",
      "press": "polinews.co.kr",
@@ -161,44 +199,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-10T11:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003768886?sid=102"
-    },
-    {
-     "title": "대법원 권한대행 체제로‥내란 재판 영향 없나?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-10T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541346?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이용철 청주교도소 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T10:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청주교도소 찾은 이용철 법무장관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T11:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492845?sid=102"
-    },
-    {
-     "title": "이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492843?sid=102"
-    },
-    {
-     "title": "이용철 법무부 장관, 청주교도소 찾아 과밀수용 실태 점검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339118?sid=102"
     }
    ]
   },
@@ -235,13 +235,45 @@
    ]
   },
   {
-   "keyword": "미노이, 저격 논란 경찰서 안 가려고",
+   "keyword": "이용철 청주교도소 방문",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T10:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청주교도소 찾은 이용철 법무장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492845?sid=102"
+    },
+    {
+     "title": "이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492843?sid=102"
+    },
+    {
+     "title": "이용철 법무부 장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339118?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전 경찰서 안 가려고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
+   "press": 3,
    "firstArticleAt": "2026-12-10T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -253,55 +285,23 @@
      "link": "https://m.entertain.naver.com/article/009/0005776370"
     },
     {
-     "title": "‘광고 노쇼 논란’ 미노이, 돌연 전 소속사 대표 DJ펌킨 저격…“오빠...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-10T11:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546266"
-    },
-    {
      "title": "미노이, 전 소속사 대표 공개 저격…\"경찰서 안 가려고 날 이렇게\"",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-10T10:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005453848"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T10:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주호영, 한준호에 '정직성·전문성' 맹공…\"경찰 계급도 모르면서\"",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-10T11:18:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826643"
     },
     {
-     "title": "툭 하면 “기억 안 난다” “자료 못 찾아”…경찰계급도 잘 몰라(종합...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-10T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163687?sid=100"
-    },
-    {
-     "title": "순경 다음이 경위? 경찰 계급도 모르자…\"무슨 전문성\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524994?sid=100"
+     "title": "또 입 연 미노이, 전 소속사 대표 공개 저격…\"오빠 경찰서 안가려고\" [...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T10:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132283"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
+  "flagged": 1347,
   "matched": 656,
   "avgLeadMin": 519,
   "recent": [
