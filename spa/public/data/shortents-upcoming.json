@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T03:08:22.501Z",
+ "builtAt": "2026-12-10T03:18:26.393Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "한준호 후보자 인사청문회",
+   "keyword": "한준호 학력 콤플렉스",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 95,
-   "recent20": 67,
-   "press": 38,
-   "firstArticleAt": "2026-12-10T02:45:00.000Z",
+   "articles90": 89,
+   "recent20": 16,
+   "press": 61,
+   "firstArticleAt": "2026-12-10T01:52:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "한준호 청문회 초반부터 공방…野 \"의혹만 수십개\"·與 \"누락이 은폐냐...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934888?sid=100"
+     "title": "한준호 “학력 콤플렉스 있었다…상당 부분 과장 송구”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691462?sid=102"
     },
     {
-     "title": "[포토] 자리 향하는 한준호 행안부 장관 후보자",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T03:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456300"
+     "title": "한준호 청문회서, 채현일 “청년·미래세대 희망”…주호영 “경찰 계급...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310624?sid=100"
     },
     {
-     "title": "국회, 한준호 후보자 인사검증 치열",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T03:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777918"
+     "title": "한준호 “전체를 허위라 말하는 것은 유감”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839115?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 내란 사건 선고",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 45,
+   "recent20": 7,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T01:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법, 이상민 구속 만료 나흘 앞둔 14일 선고…'조희대 직무정지' 대비...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-10T03:16:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317400"
+    },
+    {
+     "title": "대법원, 이상민 '언론사 단전·단수'…내란사건 14일 선고",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409506?sid=102"
+    },
+    {
+     "title": "조희대 직무정지 초읽기…尹내란 재판·대법관 제청 차질 불가피(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337585?sid=102"
     }
    ]
   },
@@ -47,63 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "articles90": 27,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-10T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주특별시·고흥군, '1조원 규모 제2우주센터 고흥 확정' 환영",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617257?sid=102"
+    },
+    {
+     "title": "1조원대 제2우주센터 고흥에 들어선다···2034년까지 250만평 조성",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-10T03:13:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645454"
+    },
     {
      "title": "고흥군, 1조 원대 제2우주센터 유치…우주산업 생태계 구축",
      "press": "thefairnews.co.kr",
      "publishedAt": "2026-12-10T03:02:00.000Z",
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97212"
-    },
-    {
-     "title": "전남광주 고흥에 제2우주센터 유치 브리핑",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337499?sid=102"
-    },
-    {
-     "title": "1조 원 규모 제2우주센터 유치한 고흥, 국가 우주산업 핵심거점 된다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-10T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839050?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "제네시스 g90",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T01:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "그릴 없애고 미래로 성큼…제네시스, '더 뉴 G90' 디자인 공개",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218923?sid=101"
-    },
-    {
-     "title": "제네시스, 대형 세단 '더 뉴 G90' 내·외장 디자인 최초 공개",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-10T02:38:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454135"
-    },
-    {
-     "title": "[현대차기아] 제네시스, 5년 만에 G90 부분변경 모델 디자인 공개…현대...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-10T02:26:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2410528"
     }
    ]
   },
@@ -113,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 4,
+   "recent20": 1,
    "press": 18,
    "firstArticleAt": "2026-12-10T02:00:00.000Z",
    "exclusive": false,
@@ -140,14 +139,111 @@
    ]
   },
   {
+   "keyword": "김일동 방사청장 임명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-10T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신임 방사청장에 김일동",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839075?sid=100"
+    },
+    {
+     "title": "신임 방위사업청장에 김일동 차장 승진 임명...\"방산강국 이끌 적임자\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444844?sid=100"
+    },
+    {
+     "title": "신임 방사청장에 김일동 차장…개청 이후 두 번째 내부 승진",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T02:44:00.000Z",
+     "link": "https://www.ajunews.com/view/20261210113727761"
+    }
+   ]
+  },
+  {
+   "keyword": "제네시스 g90",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T01:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘더 뉴 G90 외장’ 첫 공개",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839102?sid=103"
+    },
+    {
+     "title": "그릴 없애고 미래로 성큼…제네시스, '더 뉴 G90' 디자인 공개",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218923?sid=101"
+    },
+    {
+     "title": "제네시스, 대형 세단 '더 뉴 G90' 내·외장 디자인 최초 공개",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-10T02:38:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454135"
+    }
+   ]
+  },
+  {
+   "keyword": "안세영 미야자키 역전승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-10T02:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안세영, 월드투어 파이널스 역전승…미야자키 꺾고 2연승·8전 전승",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T03:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298001"
+    },
+    {
+     "title": "안세영 57연승 질주 ... 日 세계 8위 꺾고 사실상 4강 行 확정",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014583?sid=104"
+    },
+    {
+     "title": "초유의 12승 겨냥한 안세영, '왕중왕전'서 미야자키에 역전승",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T03:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016491224"
+    }
+   ]
+  },
+  {
    "keyword": "한체코 원전 추진",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 11,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T01:42:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-10T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +273,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-10T01:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -205,15 +301,48 @@
    ]
   },
   {
+   "keyword": "출근하는 조희대 대법원장",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T01:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'탄핵안 표결 임박' 법원 긴장감...조희대 출근길 침묵",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T03:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444864?sid=102"
+    },
+    {
+     "title": "이르면 오늘 직무 정지 조희대 대법원장, 출근길 침묵",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T02:22:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546653"
+    },
+    {
+     "title": "어쩌면 마지막 출근길?…탄핵안 표결 앞두고 침묵한 조희대",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063741?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "위철환 중앙선관위원장 직무대행",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 5,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T01:39:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -238,47 +367,14 @@
    ]
   },
   {
-   "keyword": "출근하는 조희대 대법원장",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이르면 오늘 직무 정지 조희대 대법원장, 출근길 침묵",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-10T02:22:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546653"
-    },
-    {
-     "title": "어쩌면 마지막 출근길?…탄핵안 표결 앞두고 침묵한 조희대",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063741?sid=100"
-    },
-    {
-     "title": "탄핵안 표결 앞둔 조희대 대법원장… 침묵 유지 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014374831?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "정책조정회의 한병도 원내대표",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,14 +399,110 @@
    ]
   },
   {
+   "keyword": "금융감독원",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T02:11:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "토스뱅크, 금융사기계좌 수 50.7% 감소…금융감독원장상 수상",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-10T03:06:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143601"
+    },
+    {
+     "title": "토스뱅크, 보이스피싱 예방 공로 금융감독원장상 수상",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-10T02:42:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171182"
+    },
+    {
+     "title": "신한라이프, 조직적 보험사기 다수 적발로 금융감독원장상 수상",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-10T02:18:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171237"
+    }
+   ]
+  },
+  {
+   "keyword": "10대 여성 다리 아래 던진 20대 체포",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "10대 女 다리 아래로 던진 20대 긴급체포…피해자 중환자실",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617225?sid=102"
+    },
+    {
+     "title": "10대 여성 다리 아래로 던진 20대男 긴급체포…피해자 위중",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182067?sid=102"
+    },
+    {
+     "title": "10대 여성 안아 들고 다리 아래로 던진 20대, 살인미수로 긴급 체포",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524883?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "진종오",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T02:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "진종오, 한준호에 투포환·태권도 질문…청문회 초토화 [현장영상]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370266?sid=100"
+    },
+    {
+     "title": "진종오 “태권도 3단 맞나” 추궁…한준호 “사실관계 달라”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735269?sid=100"
+    },
+    {
+     "title": "한준호 모두발언 경청하는 진종오 의원 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560374?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "개인정보 유출 대응 협의회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T01:41:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-10T01:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -327,18 +519,18 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016490947?sid=100"
     },
     {
-     "title": "개인정보 유출 대응 기술지원 협의회 참석하는 송경희 개인정보보호위...",
+     "title": "인사 나누는 송경희 개인정보보호위원회 위원장",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T01:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000504"
+     "link": "https://www.newspim.com/news/view/20261210000510"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1334,
-  "matched": 669,
+  "flagged": 1338,
+  "matched": 668,
   "avgLeadMin": 523,
   "recent": [
    {
