@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T13:12:25.428Z",
+ "builtAt": "2026-12-10T13:22:29.662Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,55 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵 소추",
+   "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 73,
-   "recent20": 11,
-   "press": 43,
-   "firstArticleAt": "2026-12-10T11:43:00.000Z",
+   "articles90": 75,
+   "recent20": 8,
+   "press": 44,
+   "firstArticleAt": "2026-12-10T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 \"북미대화 물꼬 트는 게 유일 대안\"…여야, 조희대 탄핵 공방(종...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T13:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560682?sid=100"
+     "title": "민주당 “조희대 회견은 구구절절 변명…반성문 내놓아야”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T13:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768898?sid=100"
     },
     {
-     "title": "'87년 헌법' 첫 대법원장 탄핵소추...헌재, 이르면 내일 주심 배당",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T13:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445150?sid=102"
+     "title": "헌정사 첫 대법원장 탄핵심판 개시…사건번호 ‘2026헌나1’",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-10T13:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003063996?sid=100"
     },
     {
-     "title": "조희대 탄핵심판 접수한 헌재, '2026헌나1' 부여…천대엽 권한대행",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-10T13:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851220"
+     "title": "'조희대 탄핵' 외신도 촉각…\"삼권분립 훼손 우려\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T13:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275808?sid=104"
     }
    ]
   },
   {
-   "keyword": "김여정 비핵화 목표 반발",
+   "keyword": "김여정 핵보유국 지위",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 0,
-   "press": 30,
-   "firstArticleAt": "2026-12-10T11:46:00.000Z",
+   "articles90": 24,
+   "recent20": 1,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T11:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김여정 \"핵보유국 지위 절대 불가침\"…한·미 비핵화 기조 반발",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-10T13:18:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323828&inflow=N"
+    },
     {
      "title": "김여정, 한미NCG회의에 강력반발…\"핵보유국지위 절대불가침\"",
      "press": "mbn.mk.co.kr",
@@ -65,12 +71,6 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-10T12:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836365?sid=100"
-    },
-    {
-     "title": "北, 연이틀 미사일 도발에 김여정 등판…“비핵화 운운, 뻔뻔 극치”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571714?sid=100"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T11:48:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-10T11:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T11:43:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T12:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 정회 중 '청와대 문자' 포착...부인하다 \"송구\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445156?sid=100"
+    },
     {
      "title": "\"동네 대회 나갔나\"·\"인사권자 연락 없나\"…문자 논란까지",
      "press": "yonhapnewstv.co.kr",
@@ -125,16 +131,10 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000935104?sid=100"
     },
     {
-     "title": "한준호 \"골수 기증 아닌 헌혈이었다…무지한 탓\" 또 사과",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-10T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144103?sid=100"
-    },
-    {
-     "title": "한준호 “나 지금 상황 어떤가요”···“잘하고 계셔요❤️” 청와대...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488379?sid=100"
+     "title": "청문회 중 “잘하고 계셔요” 문자, 한준호 “청와대 관계자 맞다. 송구...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-10T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000053960?sid=102"
     }
    ]
   },
@@ -144,13 +144,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-10T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이들 슈화, 악의적 합성 사진에 \"네 인생 재밌어졌냐\" 일침",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-10T13:18:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796907721532404007"
+    },
     {
      "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐...",
      "press": "osen.co.kr",
@@ -162,44 +168,38 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-10T12:40:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004132319"
-    },
-    {
-     "title": "아이들 슈화, 겨드랑이 체모 합성 사진에 분노…“거지 같은 인생 재밌...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-10T12:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154402"
     }
    ]
   },
   {
-   "keyword": "10대 여성 다리 장난",
+   "keyword": "이 대통령, 13~19일 G20 순방 참석",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T12:04:00.000Z",
-   "exclusive": false,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T12:09:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "20대 남성, 지인 여성 5m 다리 아래로 떨어뜨리곤 \"장난이었다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-10T12:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656640?sid=102"
+     "title": "李대통령, G20 참석차 미주 순방…트럼프와 정상회담?",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T13:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469978?sid=100"
     },
     {
-     "title": "술 취해 10대 여성 다리 밑으로 던져…20대 남성 ‘살인미수’ 체포",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311030?sid=102"
+     "title": "이 대통령, 13~19일 미·페루 순방…G20 정상회의 참석",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409657?sid=100"
     },
     {
-     "title": "다리에서 여성 던지고 \"장난이었다\"...20대 남성 체포",
+     "title": "이 대통령, G20 참석차 13~19일 순방...페루 공식 방문도",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T12:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445135?sid=102"
+     "publishedAt": "2026-12-10T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445136?sid=100"
     }
    ]
   },
@@ -232,6 +232,38 @@
      "press": "jejumbc.com",
      "publishedAt": "2026-12-10T12:02:00.000Z",
      "link": "https://jejumbc.com/NewsArticle/878234"
+    }
+   ]
+  },
+  {
+   "keyword": "탄도미사일이면 이틀 연속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T11:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, 동해상으로 또 탄도미사일 발사…G20 앞두고 이틀 무력 시위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935088?sid=161"
+    },
+    {
+     "title": "北, 또 탄도미사일 발사… 이틀 연속 도발",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182208?sid=100"
+    },
+    {
+     "title": "북한 이틀 연속 탄도미사일 발사…미한일 “안보리 결의 위반·도발 중...",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-10T11:59:00.000Z",
+     "link": "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html"
     }
    ]
   },
@@ -272,38 +304,38 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 8,
+   "recent20": 3,
    "press": 2,
    "firstArticleAt": "2026-12-10T11:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나 조",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T13:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492902"
+    },
+    {
      "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:07:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492899"
+     "publishedAt": "2026-12-10T13:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016492901"
     },
     {
      "title": "BWF 월드투어 파이널스 조별리그 2차전 치르는 이소희-백하나",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-10T13:07:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016492898"
-    },
-    {
-     "title": "\"미야자키의 날인가?\" 안세영 충격패 위기에 BWF 중계진도 신났다?…AN ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-10T12:04:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002088863"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
-  "matched": 651,
+  "flagged": 1346,
+  "matched": 650,
   "avgLeadMin": 516,
   "recent": [
    {
