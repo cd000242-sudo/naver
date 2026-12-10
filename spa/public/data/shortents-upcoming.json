@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T08:00:16.242Z",
+ "builtAt": "2026-12-10T08:10:19.960Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,92 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "고객 개인정보 유출",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 84,
-   "recent20": 12,
-   "press": 71,
-   "firstArticleAt": "2026-12-10T06:49:00.000Z",
+   "articles90": 81,
+   "recent20": 21,
+   "press": 70,
+   "firstArticleAt": "2026-12-10T06:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "롯데온, 714만명 개인정보 유출…홈페이지·문자 공지",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-10T07:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548712?sid=101"
+     "title": "코웨이, 고객정보 7만8000명분 유출... 900명은 결제정보도 노출",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204754"
     },
     {
-     "title": "롯데쇼핑 롯데온, 고객 714만명 개인정보 유출…보안 불감증 민낯 '2차 ...",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-10T07:58:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244500"
+     "title": "롯데ON, 외부 비인가 접속으로 714만 명 개인정보 유출",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42176"
     },
     {
-     "title": "롯데온, 고객 714만명 개인정보 유출...“경찰 수사 의뢰”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-10T07:54:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659531"
+     "title": "롯데온, 고객 714만명 개인정보 유출... 추대식 대표 공식 사과",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204762"
     }
    ]
   },
   {
-   "keyword": "이재명 대통령 G20 순방",
+   "keyword": "롯데온",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 63,
-   "recent20": 7,
-   "press": 56,
-   "firstArticleAt": "2026-12-10T06:31:00.000Z",
+   "articles90": 55,
+   "recent20": 14,
+   "press": 55,
+   "firstArticleAt": "2026-12-10T06:45:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "롯데온, 고객 714만명 개인정보 유출... 추대식 대표 공식 사과",
+     "press": "meconomynews.com",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204762"
+    },
+    {
+     "title": "롯데온, 해킹으로 회원 714만명 개인정보 유출…코웨이는 7만8천명",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-10T08:04:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83113"
+    },
+    {
+     "title": "롯데온, 회원 714만명 개인정보 유출…불법 로그인 확인",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-10T08:04:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570365"
+    }
+   ]
+  },
+  {
+   "keyword": "13~19일 G20 페루 순방",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 47,
+   "recent20": 4,
+   "press": 44,
+   "firstArticleAt": "2026-12-10T06:41:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, G20 참석 13∼19일 미국 등 순방",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T07:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541314?sid=100"
+    },
     {
      "title": "이재명 대통령, 13~19일 G20·페루 순방… '대체불가 파트너' 강조",
      "press": "jbnews.com",
@@ -65,44 +105,102 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-10T07:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005617451?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 정상회의 참석차 13일 출국... 트럼프와 어떤 얘기?",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-10T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539092?sid=100"
     }
    ]
   },
   {
-   "keyword": "벤투 전북 감독 선임",
+   "keyword": "북한 미사일 발사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 45,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-10T06:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 합참 “北, 평양 일대서 동해상 단거리 탄도미사일 수발 발사”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T08:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691602?sid=100"
+    },
+    {
+     "title": "[속보] 군 \"북한, 평양 일대서 동해상으로 단거리탄도미사일 수발 발사...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182198"
+    },
+    {
+     "title": "北, 동해상으로 발사체…탄도미사일이면 이틀 연속 도발",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935004?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 저지 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 58,
+   "recent20": 17,
+   "press": 32,
+   "firstArticleAt": "2026-12-10T06:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대법원장 탄핵안 처리 항의' 국회의장실 앞에 누운 국민의힘 의원들 [...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376337?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 결사 저지 규탄대회 연 국민의힘",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T08:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001202"
+    },
+    {
+     "title": "'조희대 탄핵안' 표결 앞두고 대치... 국힘, 의장실 앞 복도 점거",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-10T08:04:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61685"
+    }
+   ]
+  },
+  {
+   "keyword": "전원주 유튜브 복귀",
    "sources": [
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 13,
-   "press": 41,
-   "firstArticleAt": "2026-12-10T07:02:00.000Z",
+   "articles90": 18,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-10T06:57:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전북현대, 새 사령탑에 '파울루 벤투' 선임",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-10T07:58:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/659/0000049471"
+     "title": "전원주 유튜브 복귀, '출연료 갈등' 딛고 AI 콘텐츠 도전",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-10T08:08:00.000Z",
+     "link": "http://www.joynews24.com/view/2036185"
     },
     {
-     "title": "전북 현대 파울루 벤투 감독 선임…“큰 책임감으로 팬들의 기대 맞출 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T07:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/028/0002836287"
+     "title": "'유튜브 중단' 5개월 만에…'건강이상설' 돌던 전원주 근황",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T07:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364312?sid=103"
     },
     {
-     "title": "[공식발표] '벤버지'가 돌아왔다! 전북 현대, 파울루 벤투 감독 선임…...",
-     "press": "spotvnews.co.kr",
+     "title": "‘출연료 갈등’ 전원주, 5개월만 유튜브 복귀..채널명 바꾸고 AI 손잡았...",
+     "press": "osen.co.kr",
      "publishedAt": "2026-12-10T07:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/477/0000643393"
+     "link": "https://m.entertain.naver.com/article/109/0005651904"
     }
    ]
   },
@@ -111,13 +209,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 9,
+   "articles90": 18,
+   "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-10T06:33:00.000Z",
+   "firstArticleAt": "2026-12-10T06:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘, 조희대 탄핵 반대 농성…\"이재명 탈옥의 화룡점정\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-10T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195163?sid=100"
+    },
     {
      "title": "“사법 독립 명복을 빈다”…현직 검사들, 조희대 탄핵 공개 반발",
      "press": "edaily.co.kr",
@@ -129,12 +233,6 @@
      "press": "newscham.net",
      "publishedAt": "2026-12-10T07:54:00.000Z",
      "link": "https://newscham.net/130289/"
-    },
-    {
-     "title": "국회의장실 입구 점거한 국민의힘...'조희대 탄핵안' 본회의 개의 50분째...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T07:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001181"
     }
    ]
   },
@@ -143,10 +241,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T06:32:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T06:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,81 +269,23 @@
    ]
   },
   {
-   "keyword": "2026년 한국 협의 결과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T06:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AMRO, 한국 성장률 올해 3.9%·내년 4% 전망",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-10T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395913?sid=101"
-    },
-    {
-     "title": "AMRO \"내년 한국 4% 성장…AI 투자 수혜\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-10T07:42:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906280"
-    },
-    {
-     "title": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492235?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "출입 논란 아파트 앞 배달기사들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T06:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청담 고급 아파트 ‘배달 오토바이 금지’ 논란…라이더들 ‘차별’ 반...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T07:32:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100198?mtm_campaign=naver"
-    },
-    {
-     "title": "\"차별 말라\" 청담동 아파트 쫓아간 배달 라이더들, 무슨 일?",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-10T07:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982090?sid=102"
-    },
-    {
-     "title": "우체부는 ‘통과’ 배달원은 ‘걸어서’…강남 아파트에 라이더노조 공...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776149?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "경찰 계급",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-10T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰 계급도 모르는 한준호…개인 논란엔 사과·해명 반복",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-10T08:06:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261210500623"
+    },
     {
      "title": "[뉴스특보] 한준호 '경찰 계급' 답변…장관 전문성 논란",
      "press": "yonhapnewstv.co.kr",
@@ -257,19 +297,44 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-10T07:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541294?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 등급컷",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T07:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지난해보다 쉬웠던 수능 영어·국어…수학은 상대적 변별력↑",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-10T07:58:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456024"
     },
     {
-     "title": "학력 누락 사과한 한준호, 경찰 계급 질문에도 진땀…野 사퇴 압박",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-10T07:04:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434265"
+     "title": "[단독][2027수능] '사탐런 통로' 생윤 쇼크 '1등급컷 1만7115명 동점' ..만...",
+     "press": "veritas-a.com",
+     "publishedAt": "2026-12-10T07:28:00.000Z",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642244"
+    },
+    {
+     "title": "[2027수능] '물불 아닌 적정 난도' 만점자 감소 4명 .. 표점 최고점 국어...",
+     "press": "veritas-a.com",
+     "publishedAt": "2026-12-10T07:24:00.000Z",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642312"
     }
    ]
   },
   {
    "keyword": "방사선사",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -300,76 +365,12 @@
    ]
   },
   {
-   "keyword": "유연석 매력적 라이어 옥자연",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T06:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[Y터뷰] '라이어' 옥자연 \"감명 준 서현진·매력적인 유연석…연말 꼭 수...",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-10T07:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002444995"
-    },
-    {
-     "title": "형사에서 성범죄 피해자로…‘라이어’ 옥자연 “혼자가 아니라는 말 전...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-10T06:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154348"
-    },
-    {
-     "title": "‘라이어’ 옥자연, 현직 수사관 소개받아 자문 구했다…이화영 비하인...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T06:42:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182146"
-    }
-   ]
-  },
-  {
-   "keyword": "안세영 미야자키 역전승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T07:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘역전 여제’ 안세영, 57연승 질주… 시즌 12승-최다 연승 신기록 초읽...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T07:28:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/020/0003768836"
-    },
-    {
-     "title": "'한 번도 이긴 적 없는 높은 장벽' 日 눈물 펑펑…'세계 최강' 안세영 어...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-10T07:27:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004474151"
-    },
-    {
-     "title": "'이럴 수가' 안세영의 이례적인 고백 \"긴장해서 몸이 잘 움직이지 않았...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-10T07:16:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000643387"
-    }
-   ]
-  },
-  {
    "keyword": "수성못",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-10T07:21:00.000Z",
    "exclusive": false,
@@ -396,12 +397,44 @@
    ]
   },
   {
+   "keyword": "옥자연 유연석 매력적",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T06:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[Y터뷰] '라이어' 옥자연 \"감명 준 서현진·매력적인 유연석…연말 꼭 수...",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-10T07:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002444995"
+    },
+    {
+     "title": "형사에서 성범죄 피해자로…‘라이어’ 옥자연 “혼자가 아니라는 말 전...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-10T06:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154348"
+    },
+    {
+     "title": "‘라이어’ 옥자연, 현직 수사관 소개받아 자문 구했다…이화영 비하인...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T06:42:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182146"
+    }
+   ]
+  },
+  {
    "keyword": "사모펀드",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-10T07:24:00.000Z",
    "exclusive": false,
@@ -430,10 +463,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1336,
-  "matched": 638,
-  "avgLeadMin": 479,
+  "flagged": 1339,
+  "matched": 641,
+  "avgLeadMin": 493,
   "recent": [
+   {
+    "keyword": "서울 집값 하락인가?",
+    "hitKeyword": "서울 분당 집값 하락",
+    "hitAt": "2026-12-10T17:00:00+09:00",
+    "leadMin": 9950
+   },
+   {
+    "keyword": "이재명 집값 하락",
+    "hitKeyword": "서울 분당 집값 하락",
+    "hitAt": "2026-12-10T17:00:00+09:00",
+    "leadMin": 312
+   },
+   {
+    "keyword": "신동, 테슬라 개조 사과",
+    "hitKeyword": "신동 테슬라 개조 논란",
+    "hitAt": "2026-12-10T17:00:00+09:00",
+    "leadMin": 110
+   },
+   {
+    "keyword": "안세영 역전승",
+    "hitKeyword": "안세영 왕중왕전 역전승",
+    "hitAt": "2026-12-10T17:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "한준호 학력 콤플렉스",
     "hitKeyword": "최산 콤플렉스 고백",
@@ -469,30 +526,6 @@
     "hitKeyword": "수능 채점 결과 발표",
     "hitAt": "2026-12-10T15:30:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "서울 아파트값 2주 연속 하락",
-    "hitKeyword": "서울 아파트값 하락",
-    "hitAt": "2026-12-10T15:30:00+09:00",
-    "leadMin": 0
-   },
-   {
-    "keyword": "5호선 운행 중단",
-    "hitKeyword": "5호선 화재",
-    "hitAt": "2026-12-10T15:00:00+09:00",
-    "leadMin": 333
-   },
-   {
-    "keyword": "신동, 테슬라 개조 사과",
-    "hitKeyword": "신동 테슬라 개조 논란",
-    "hitAt": "2026-12-10T14:30:00+09:00",
-    "leadMin": 121
-   },
-   {
-    "keyword": "입단식",
-    "hitKeyword": "구자욱 SSG 입단식",
-    "hitAt": "2026-12-10T14:00:00+09:00",
-    "leadMin": 21
    }
   ]
  }
