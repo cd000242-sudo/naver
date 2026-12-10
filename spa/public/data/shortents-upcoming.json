@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T17:54:34.039Z",
+ "builtAt": "2026-12-10T18:04:38.536Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,15 +13,21 @@
   {
    "keyword": "조희대 대법원장 탄핵",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-10T16:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[노트북을 열며] 조희대 탄핵소추는 자업자득",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-10T17:56:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457557"
+    },
     {
      "title": "조희대 탄핵 의결 직후 민주당 참여 법조인 이탈…정지웅 변호사 경찰개...",
      "press": "imaeil.com",
@@ -33,12 +39,38 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-10T17:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001890611?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 시진핑 통화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T17:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"시진핑과 '중국계 이민자 피살 사건' 통화...제도 개혁해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T17:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445228?sid=104"
     },
     {
-     "title": "'87년 헌법' 첫 대법원장 탄핵소추...헌재, 이르면 오늘 주심 배당",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T17:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445223?sid=102"
+     "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T17:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935133?sid=104"
+    },
+    {
+     "title": "트럼프 \"시진핑과 통화…재키 량 유족, 장례식 참석 가능\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T17:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000009"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T16:30:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-10T16:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,16 +93,16 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
     },
     {
-     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000006"
-    },
-    {
      "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T16:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
+    },
+    {
+     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000006"
     }
    ]
   }
@@ -78,7 +110,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1346,
-  "matched": 656,
+  "matched": 655,
   "avgLeadMin": 536,
   "recent": [
    {
