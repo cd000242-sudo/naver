@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T17:34:26.124Z",
+ "builtAt": "2026-12-10T17:44:30.249Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 30,
  "candidates": [
   {
    "keyword": "미국 셧다운 임시예산",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T16:12:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T16:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,26 +29,25 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
     },
     {
-     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000006"
-    },
-    {
      "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T16:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
+    },
+    {
+     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T16:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000006"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵 가결",
+   "keyword": "조희대 대법원장 탄핵",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 7,
    "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-10T16:22:00.000Z",
@@ -62,48 +61,16 @@
      "link": "https://n.news.naver.com/mnews/article/088/0001045304?sid=102"
     },
     {
+     "title": "조희대 다음은… 법원행정처 폐지·법관징계법 개정 움직임",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-10T17:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890611?sid=100"
+    },
+    {
      "title": "'87년 헌법' 첫 대법원장 탄핵소추...헌재, 이르면 오늘 주심 배당",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-10T17:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445223?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 탄핵안 가결…\"사유 부당, 심판서 밝히겠다\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T16:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778817"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 무역휴전 연장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T16:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"(종...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-10T17:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449067"
-    },
-    {
-     "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…中, 대두 추가 구매 약속\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-10T16:56:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449066"
-    },
-    {
-     "title": "트럼프 \"中과 무역 휴전 연장\"…G20 정상회담 앞두고 유화책",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T16:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617640?sid=104"
     }
    ]
   }
