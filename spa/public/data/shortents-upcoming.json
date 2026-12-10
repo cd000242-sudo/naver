@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T18:04:38.536Z",
+ "builtAt": "2026-12-10T21:57:04.048Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,111 +8,244 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵",
+   "keyword": "아이젠코트 네타냐후 실각",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T16:38:00.000Z",
-   "exclusive": false,
+   "articles90": 35,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-10T20:28:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[노트북을 열며] 조희대 탄핵소추는 자업자득",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-10T17:56:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457557"
+     "title": "19년 최장기 총리 네타냐후, 막내린 불사조 신화?…이스라엘 새 정부 출...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839245?sid=104"
     },
     {
-     "title": "조희대 탄핵 의결 직후 민주당 참여 법조인 이탈…정지웅 변호사 경찰개...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T17:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045304?sid=102"
+     "title": "이스라엘 아이젠코트 총리 취임...네타냐후 실각",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-10T21:44:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97281"
     },
     {
-     "title": "조희대 다음은… 법원행정처 폐지·법관징계법 개정 움직임",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T17:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890611?sid=100"
+     "title": "이스라엘 아이젠코트 연정 신임투표 통과…네타냐후 실각",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364539?sid=104"
     }
    ]
   },
   {
-   "keyword": "트럼프 시진핑 통화",
+   "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T17:24:00.000Z",
-   "exclusive": false,
+   "articles90": 26,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-10T20:29:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"시진핑과 '중국계 이민자 피살 사건' 통화...제도 개혁해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T17:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445228?sid=104"
+     "title": "이스라엘 아이젠코트 총리 취임...네타냐후 실각",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-10T21:44:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97281"
     },
     {
-     "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T17:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935133?sid=104"
+     "title": "이스라엘 아이젠코트 총리 취임, 네타냐후 19년 집권 막 내려",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-10T21:42:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42180"
     },
     {
-     "title": "트럼프 \"시진핑과 통화…재키 량 유족, 장례식 참석 가능\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T17:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000009"
+     "title": "이스라엘 아이젠코트 연정 신임투표 통과…네타냐후 실각",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364539?sid=104"
     }
    ]
   },
   {
-   "keyword": "미국 셧다운 임시예산",
+   "keyword": "위성락 핵잠 협의 재개",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-10T20:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위성락 “美와 핵잠, 농축·재처리 협의 신속 재개키로...한미관계, 긍정...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691765?sid=104"
+    },
+    {
+     "title": "정보공유 풀리자 핵잠 협의 재가동…한미 안보 '정상 궤도' 복귀",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339303?sid=104"
+    },
+    {
+     "title": "방미 위성락 “한·미 핵잠·농축·재처리 협의 신속 재개키로…한·미...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182301?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "2026년 12월 11일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 띠별 운세] 2026년 12월 11일 금요일",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-10T21:56:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772348"
+    },
+    {
+     "title": "[AI] 오늘으 띠별 운세...2026.12.11(금요일)",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-10T21:30:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69309"
+    },
+    {
+     "title": "[오늘의 운세] 11일 금요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-10T21:26:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197735"
+    }
+   ]
+  },
+  {
+   "keyword": "다리오 아모데이 앤트로픽 CEO",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美타임 '올해의 인물' 앤트로픽 CEO 아모데이...\"AI시대 예언자\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-10T21:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788899"
+    },
+    {
+     "title": "앤트로픽 아모데이, 타임 '올해의 인물'…AI 분야 2년 연속",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364535?sid=104"
+    },
+    {
+     "title": "美 타임 ‘올해의 인물’에 앤트로픽 CEO…AI 개발자이자 위험 경고자",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735552?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "27기 부부 이야기",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-10T16:37:00.000Z",
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T17:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
+     "title": "기억 아내 “남편 자녀 있는데 부부관계 요구, 그냥 넘어갔더니 각방”...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-10T21:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196210"
     },
     {
-     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
+     "title": "아내 \"플라잉 니킥 맞아\" VS 남편 \"기억 조작\"…'이숙캠' 27기 부부, 폭행...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-10T21:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110321549107"
     },
     {
-     "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T16:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000006"
+     "title": "\"격투기 선수도 못 해\"..기억 부부의 플라잉 니킥 진실 공방[★밤TView][...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-10T21:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494660"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
+  "flagged": 1339,
   "matched": 655,
-  "avgLeadMin": 536,
+  "avgLeadMin": 530,
   "recent": [
+   {
+    "keyword": "양경수, 민주노총 첫 3선",
+    "hitKeyword": "민주노총 양경수 당선",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 387
+   },
+   {
+    "keyword": "조원태 한진그룹 회장",
+    "hitKeyword": "조원태 합병 소회",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 367
+   },
+   {
+    "keyword": "트럼프 미중 무역휴전 연장",
+    "hitKeyword": "트럼프 해외미군 철수 발언",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 357
+   },
+   {
+    "keyword": "조원태 회장 기자간담회",
+    "hitKeyword": "조원태 합병 소회",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 326
+   },
+   {
+    "keyword": "트럼프 무역휴전 연장",
+    "hitKeyword": "트럼프 해외미군 철수 발언",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 316
+   },
+   {
+    "keyword": "트럼프 시진핑 통화",
+    "hitKeyword": "트럼프 해외미군 철수 발언",
+    "hitAt": "2026-12-11T06:30:00+09:00",
+    "leadMin": 205
+   },
    {
     "keyword": "뮤즈",
     "hitKeyword": "메타 뮤즈 국내 출시",
@@ -136,42 +269,6 @@
     "hitKeyword": "조원태 호반 견제",
     "hitAt": "2026-12-10T23:30:00+09:00",
     "leadMin": 289
-   },
-   {
-    "keyword": "조원태 회장 기자간담회",
-    "hitKeyword": "조원태 호반 견제",
-    "hitAt": "2026-12-10T23:30:00+09:00",
-    "leadMin": 269
-   },
-   {
-    "keyword": "이주영, 연속 3점슛!",
-    "hitKeyword": "가스공사 이주영 활약",
-    "hitAt": "2026-12-10T23:30:00+09:00",
-    "leadMin": 138
-   },
-   {
-    "keyword": "슈화",
-    "hitKeyword": "슈화 합성사진 분노",
-    "hitAt": "2026-12-10T23:30:00+09:00",
-    "leadMin": 98
-   },
-   {
-    "keyword": "우리카드 2연승",
-    "hitKeyword": "우리카드 연승 마감",
-    "hitAt": "2026-12-10T23:00:00+09:00",
-    "leadMin": 7538
-   },
-   {
-    "keyword": "강원 2-0 프놈펜 16강 진출",
-    "hitKeyword": "레알 챔스 16강 직행",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 9546
-   },
-   {
-    "keyword": "정비사업 활성화 촉구",
-    "hitKeyword": "대한항공 정비사업",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 3529
    }
   ]
  }
