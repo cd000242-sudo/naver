@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T13:52:42.212Z",
+ "builtAt": "2026-12-10T14:02:46.653Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵 가결",
+   "keyword": "탄핵된 조희대 대법원장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 57,
-   "recent20": 9,
-   "press": 38,
-   "firstArticleAt": "2026-12-10T12:23:00.000Z",
+   "articles90": 69,
+   "recent20": 14,
+   "press": 46,
+   "firstArticleAt": "2026-12-10T12:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 청문회도 曺탄핵 공방…野 \"삼권분립 사망\"·與 \"내로남불\"(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492913?sid=100"
+     "title": "대법원장 탄핵에 대법관회의 이르면 11일 개최… 권한대행 체제 대응 주...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456591"
     },
     {
-     "title": "외신도 주목한 조희대 탄핵 가결…\"한국 여당-사법부 갈등 심화\" 보도",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T13:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409667?sid=102"
+     "title": "참여연대 \"대법원장 탄핵안 졸속 추진…사회적 갈등 우려\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T13:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423730?sid=100"
     },
     {
-     "title": "민주당, 조희대 '탄핵 사유 반박'에 \"반성 없이 변명만\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T13:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970742?sid=100"
+     "title": "조희대 대법원장 탄핵안 가결, 헌정사상 '첫 탄핵심판'",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-10T13:58:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248478"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 11월 CPI",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 14,
+   "press": 22,
+   "firstArticleAt": "2026-12-10T13:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] 美 11월 CPI 3.7% 상승·근원물가 2.9%로 가속…연준 추가 긴축 전...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T13:59:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210001502"
+    },
+    {
+     "title": "미국 CPI 예상보다 낮았는데 비트코인은 급락…근원물가가 발목 잡았나",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-10T13:58:00.000Z",
+     "link": "http://coinreaders.com/277770"
+    },
+    {
+     "title": "美 11월 소비자물가 전월 대비 0.1%↓…예상치 부합",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T13:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571718?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "슈화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T12:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아이들 슈화, 악의적 합성 게시물에 직접 일침 \"거지같은 인생 재밌어졌...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110321477383"
+    },
+    {
+     "title": "아이들 슈화, 합성 사진에 직접 대응",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T13:48:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298421"
+    },
+    {
+     "title": "“거지같은 인생 재밌어졌냐” 슈화, 악성 합성 사진에 직접 등판…팬들...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-10T13:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001286971"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T12:29:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T12:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,79 +139,13 @@
    ]
   },
   {
-   "keyword": "슈화",
+   "keyword": "이 대통령 13~19일 G20",
    "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T12:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이들 슈화, 합성 사진에 직접 대응",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T13:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298421"
-    },
-    {
-     "title": "“거지같은 인생 재밌어졌냐” 슈화, 악성 합성 사진에 직접 등판…팬들...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-10T13:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286971"
-    },
-    {
-     "title": "아이들 슈화 “거지 같은 인생 괜찮냐” 겨드랑이 체모 합성 사진에 분...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-10T13:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546279"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T12:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰 계급도 모르는 한준호…“순경 다음은, 경위…?”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-10T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839212?sid=100"
-    },
-    {
-     "title": "경찰계급, 순경 다음 경위?...전문성도 도마에",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T13:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445154?sid=102"
-    },
-    {
-     "title": "[김종석의 리포트]경찰 계급도 조정교부금도 몰랐다",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-10T12:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370373?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령, 13~19일 G20 순방 참석",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
    "firstArticleAt": "2026-12-10T12:33:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -165,17 +163,17 @@
      "link": "https://n.news.naver.com/mnews/article/002/0002469978?sid=100"
     },
     {
-     "title": "이 대통령, 13~19일 미·페루 순방…G20 정상회의 참석",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409657?sid=100"
+     "title": "李 대통령, 美 G20참석차 13일 순방길",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-10T12:44:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568039"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1344,
+  "flagged": 1345,
   "matched": 658,
   "avgLeadMin": 548,
   "recent": [
