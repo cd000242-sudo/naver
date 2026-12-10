@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T05:09:08.110Z",
+ "builtAt": "2026-12-10T05:19:11.913Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 21,
  "candidates": [
   {
-   "keyword": "국회 정문 앞 차량 화재",
+   "keyword": "국회 앞 차량 폭발",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 23,
-   "press": 38,
-   "firstArticleAt": "2026-12-10T04:17:00.000Z",
+   "articles90": 30,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-10T04:09:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[종합] 국회 앞 차량 화재…운전자는 '윤 어게인' 활동한 민주당 권리당...",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-10T05:18:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321915"
+    },
+    {
+     "title": "국회 정문 앞 차량 돌진 후 '펑'…50대 운전자 병원 이송",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167470?sid=102"
+    },
     {
      "title": "국회 정문 앞 차량서 폭발음과 함께 불…차 안에는 태극기와 스피커",
      "press": "hidomin.com",
      "publishedAt": "2026-12-10T05:06:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=733203"
-    },
-    {
-     "title": "[단독]국회 정문 앞 차량 화재…김민석 민주당 대표 향한 메시지 발견",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-10T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707743?sid=102"
-    },
-    {
-     "title": "국회 앞 차량 폭발 화재로 운전자 병원 이송…내부엔 집회물품(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375509?sid=102"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 8,
+   "articles90": 28,
+   "recent20": 7,
    "press": 17,
-   "firstArticleAt": "2026-12-10T03:46:00.000Z",
+   "firstArticleAt": "2026-12-10T03:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 \"한미 안보협의 진전 노력…대북 독자제재도 검토 가능\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218981?sid=100"
+     "title": "외교장관 인사청문회서도 ‘조희대 탄핵’ 설전…‘한준호 발언’ 질의...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012310680?sid=100"
     },
     {
-     "title": "임웅순 \"대미 투자 진행 속도로 핵잠 협의 이뤄지도록 노력\"",
+     "title": "임웅순 \"미북대화로 물꼬 트는 게 유일 대안…제재 유연 대응 여지\"",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409526?sid=100"
+     "publishedAt": "2026-12-10T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409528?sid=100"
     },
     {
-     "title": "조희대 탄핵·한준호 싱가포르 발언까지…임웅순 청문회 野 공세",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560439?sid=100"
+     "title": "임웅순 \"북미 대화로 물꼬 트는 게 유일한 대안‥제재 유연대응 여지\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541269?sid=100"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 17,
    "recent20": 6,
-   "press": 14,
+   "press": 16,
    "firstArticleAt": "2026-12-10T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전 도심서 일면식 없는 여성 ‘흉기 살해’ 지성오, 강도 살인 혐의 ...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-10T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003707744?sid=102"
+     "title": "‘대전 강도살인’ 30대 여성 살해한 지성오 구속 송치",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-10T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890441?sid=102"
     },
     {
-     "title": "대전 강도살인 피의자 지성오 구속 송치",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934935?sid=102"
+     "title": "대전서 30대 여성 위협해 61만 원 뺏고 살해한 지성오 구속 송치",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-10T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409527?sid=102"
     },
     {
-     "title": "'대전 강도살인' 지성오 구속 송치...복싱 유튜버 출신",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T05:04:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788779"
+     "title": "대전서 30대 여성 돈 빼앗고 살해한 지성오 구속 송치",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691500?sid=102"
     }
    ]
   },
@@ -111,30 +111,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T03:41:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민성장펀드, 내년 40조로 확대…피지컬 AI·핵심광물 우선 투자",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-10T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053432?sid=101"
+    },
+    {
+     "title": "첫해 목표 넘긴 국민성장펀드…금융위도 짚은 ‘쏠림·편중’",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T05:14:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100119?mtm_campaign=naver"
+    },
     {
      "title": "국민성장펀드 내년 40조로 확대…로봇·AI 보안 등 주력 지원",
      "press": "whitepaper.co.kr",
      "publishedAt": "2026-12-10T05:08:00.000Z",
      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269637"
-    },
-    {
-     "title": "李정부 국민성장펀드, 내년 '반도체→로봇·피지컬 AI' 투자축 이동",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617308?sid=101"
-    },
-    {
-     "title": "이억원 \"국민성장펀드 내년 40조원 공급…우주항공·양자까지 확대\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-10T04:44:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004214"
     }
    ]
   },
@@ -145,7 +145,7 @@
     "google"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-12-10T03:56:00.000Z",
    "exclusive": false,
@@ -172,22 +172,54 @@
    ]
   },
   {
-   "keyword": "AI 안경 출시",
+   "keyword": "장학금",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T03:53:00.000Z",
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T03:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠틀몬스터·삼성·구글 'AI 안경 출시'",
+     "title": "용인 처인장학회, 중·고생 12명에 장학금 전달 \"용인의 미래\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-10T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337832?sid=101"
+     "publishedAt": "2026-12-10T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337938?sid=102"
+    },
+    {
+     "title": "[포토뉴스]홍천나누미봉사단, 홍천교육지원청에 장학금 기탁",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-10T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001236935?sid=102"
+    },
+    {
+     "title": "부산 이전시 선박 건조부터 전월세, 자녀 장학금까지… 내년부터 해운사...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-10T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210780?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 안경 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T03:53:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성·구글·젠틀몬스터 협업 'AI 안경' 국내 공식 출시",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-10T05:18:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269643"
     },
     {
      "title": "젠틀몬스터와 만난 삼성·구글 협업 AI 안경 출시",
@@ -196,25 +228,31 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009337831?sid=101"
     },
     {
-     "title": "삼성·구글·젠몬 협업 AI 안경에 관심집중",
+     "title": "젠틀몬스터·삼성·구글 'AI 안경 출시'",
      "press": "news1.kr",
-     "publishedAt": "2026-12-10T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337829?sid=101"
+     "publishedAt": "2026-12-10T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337832?sid=101"
     }
    ]
   },
   {
-   "keyword": "안창호 인권위원장 사퇴 촉구",
+   "keyword": "안창호 인권위원장 사퇴와 지지",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-10T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "안창호 인권위원장, '윤석열 방어권 권고' 추가 사과 일축",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T05:14:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546670"
+    },
     {
      "title": "\"내란 비호 안창호는 사과하라\"…인권의 날 기념식서 사퇴 요구 쏟아져",
      "press": "ajunews.com",
@@ -226,21 +264,47 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-10T04:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144043?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 가계대출 5.8조 증가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 가계대출 5.8조원 늘어…집단대출 늘며 주담대 4.1조원↑",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-10T05:12:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95582"
     },
     {
-     "title": "안창호 인권위원장, ‘尹 방어권 권고’ 추가 사과 일축...인권의 날 행...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-10T04:40:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74251"
+     "title": "11월 가계대출 5.8조 증가…대기업대출 5.4조↑",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-10T04:56:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83099"
+    },
+    {
+     "title": "11월 가계대출 5.8조 늘어…주담대 증가폭은 확대",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-10T04:44:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612101340591248de3f0aa1be_7"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 653,
-  "avgLeadMin": 493,
+  "flagged": 1317,
+  "matched": 652,
+  "avgLeadMin": 492,
   "recent": [
    {
     "keyword": "입단식",
