@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T15:53:34.665Z",
+ "builtAt": "2026-12-10T16:03:42.248Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵 가결",
+   "keyword": "조희대 대법원장 가결",
    "sources": [
-    "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 43,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-10T14:24:00.000Z",
+   "articles90": 35,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-10T14:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "대통령 이어 대법원장까지…다시 '탄핵의 시간', 정국 '시계제로'",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T15:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144106?sid=100"
+    },
+    {
+     "title": "조희대 2000자 반박문… “계엄사 요청 일체 응하지 말라 지시했다”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014747?sid=102"
+    },
     {
      "title": "靑만찬 사흘 뒤 국회 가결… “이재명에 의한, 이재명을 위한 탄핵”",
      "press": "chosun.com",
      "publishedAt": "2026-12-10T15:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004014745?sid=100"
-    },
-    {
-     "title": "홍준표, 조희대 탄핵에 \"야당 국회의원 총사퇴하고 거리로 나서라…이제...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045302?sid=100"
-    },
-    {
-     "title": "조희대 \"사유 부당‥탄핵심판서 밝힐 것\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-10T15:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541392?sid=102"
     }
    ]
   },
   {
    "keyword": "트럼프 미중 무역휴전 연장",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-10T14:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"중국과 무역 휴전 연장\"…내주 시진핑과 회담",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339194?sid=104"
+    },
     {
      "title": "트럼프, 시진핑 만남 앞두고 \"미중 무역휴전 연장될것\"",
      "press": "newsis.com",
@@ -66,23 +72,18 @@
      "press": "segye.com",
      "publishedAt": "2026-12-10T15:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004182251?sid=104"
-    },
-    {
-     "title": "트럼프 “미중 무역휴전 연장할 것”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-10T15:12:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211027111751"
     }
    ]
   },
   {
-   "keyword": "조원태 한진그룹 회장",
+   "keyword": "조원태 회장 기자간담회",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
    "firstArticleAt": "2026-12-10T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -94,16 +95,16 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
     },
     {
-     "title": "[신(新)인물탐구(79)] 한진그룹 조원태 회장② 경영 성과 - 하늘과 땅에...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261210500229"
-    },
-    {
      "title": "조원태 “여객 편의 높이고 방산 키울것”",
      "press": "donga.com",
      "publishedAt": "2026-12-10T15:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003768916?sid=101"
+    },
+    {
+     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
     }
    ]
   },
@@ -112,13 +113,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-10T14:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰 계급도 몰라… 거짓말 못지않은 한준호의 ‘무능’",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014749?sid=100"
+    },
     {
      "title": "한준호 청문회, 경찰계급 답변 오류까지…정춘생 문자 공개하며 진영논...",
      "press": "cbci.co.kr",
@@ -130,51 +137,45 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-10T15:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409673?sid=100"
-    },
-    {
-     "title": "여야, 한준호 청문회서 '경찰 계급'·'골수 이식' 각종 논란 두고 난타전...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T14:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376942?sid=100"
     }
    ]
   },
   {
-   "keyword": "창기트윈스",
+   "keyword": "이스라엘",
    "sources": [
     "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T14:31:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T14:50:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "'아! 정말 눈물 나게 왜 이래' \"사실 저도 '창기 트윈스'라는 말 참 좋아...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000497739"
+     "title": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-10T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210912?sid=104"
     },
     {
-     "title": "“창기 트윈스라는 말 참 좋아했습니다, LG에서 행복했습니다” 이젠 창...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T15:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004132338"
+     "title": "노벨평화상 필라이 \"트럼프 무책임...이스라엘, 국제법 존중해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T15:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445203?sid=104"
     },
     {
-     "title": "\"창기 트윈스라는 말, 저도 그 말을 참 좋아했습니다…지금까지 홍창기...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-10T15:00:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000643418"
+     "title": "트럼프, 이스라엘 의회 표결 앞두고 \"아이젠코트 잘 해낼 것\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376970?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1344,
+  "flagged": 1346,
   "matched": 658,
   "avgLeadMin": 537,
   "recent": [
