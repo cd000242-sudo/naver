@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T00:17:22.824Z",
+ "builtAt": "2026-12-10T00:27:26.263Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 연좌농성",
+   "keyword": "미국 금리 인상 전망",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-09T22:51:00.000Z",
+   "articles90": 62,
+   "recent20": 13,
+   "press": 51,
+   "firstArticleAt": "2026-12-09T23:26:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "국민의힘 의원들 '탄핵 반대' 이틀째 국회서 연좌농성",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-09T23:56:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546625"
+     "title": "한은 \"美 긴축 당분간 이어질 것\"…내년 추가 금리 인상 경계",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-10T00:26:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734318"
     },
     {
-     "title": "'曺대법원장 탄핵안' 표결 임박…장동혁 로텐더홀 밤샘 농성",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-09T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336693?sid=100"
+     "title": "美 내년에도 금리 두 차례 인상 시사…한은 “각별한 경계감 갖고 점검...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691359?sid=101"
     },
     {
-     "title": "장동혁, 로텐더홀서 밤새 연좌농성…‘조희대 탄핵안 저지’ 총력",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-09T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370236?sid=100"
+     "title": "美 연준, 내년 두 차례 추가 인상 시사…한은도 금리 더 올리나",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-10T00:24:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434105"
     }
    ]
   },
   {
-   "keyword": "전국 겨울비 강원 눈",
+   "keyword": "5호선 운행 중단",
    "sources": [
-    "signal.bz"
+    "nate",
+    "daum"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-09T22:52:00.000Z",
+   "articles90": 64,
+   "recent20": 22,
+   "press": 50,
+   "firstArticleAt": "2026-12-09T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 강원 산지 20㎝ 눈 더 내려…무거운 습설 주의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000934815?sid=103"
+     "title": "서울 지하철 5호선 운행 재개…광나루역 연기 발생 상황 종료",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-10T00:26:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123878"
     },
     {
-     "title": "수도권 새벽·강원 아침에 비·눈 그쳐…주말 앞두고 아침 0도 [내일날씨...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009336733?sid=103"
+     "title": "5호선 광나루역 전 구간 열차 정상 운행",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-10T00:26:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307771"
     },
     {
-     "title": "[날씨] 수도권 등 중서부 비구름 발달...강원 산간 20cm 폭설",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444735?sid=103"
+     "title": "광나루역 선로서 연기 발생…5호선 군자~강동역 열차 운행 재개",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423218?sid=102"
     }
    ]
   },
@@ -80,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-09T22:59:00.000Z",
    "exclusive": false,
@@ -107,34 +108,98 @@
    ]
   },
   {
-   "keyword": "한준호 청문회 준비 중",
+   "keyword": "전국 겨울비 강원 눈",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-09T22:52:00.000Z",
-   "exclusive": true,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-09T22:58:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"내 후배 아니었어?\"…최강욱도 한준호 자료 보고 '갸우뚱'",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423209?sid=100"
+     "title": "[날씨] 전국 곳곳 겨울비…강원, 최대 20cm 이상 폭설",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524852?sid=103"
     },
     {
-     "title": "한준호 오늘 청문회…학력·경력부터 후원자 채용까지 검증대",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-10T00:14:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102948"
+     "title": "[날씨] 강원 산지 20㎝ 눈 더 내려…무거운 습설 주의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934815?sid=103"
     },
     {
-     "title": "한준호가 지난해 이준석이 거짓말했다면서 한 말... 지금 보니 정말 황...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T00:04:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1181955"
+     "title": "수도권 새벽·강원 아침에 비·눈 그쳐…주말 앞두고 아침 0도 [내일날씨...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009336733?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 여야 격돌",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-09T23:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호·임웅순 오늘 인사청문회…여야 '한준호 의혹' 격돌 예고",
+     "press": "kado.net",
+     "publishedAt": "2026-12-10T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216260?sid=100"
+    },
+    {
+     "title": "행안위·외통위 '가동'…장관 후보 한준호·임웅순 '현미경 검증'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-09T23:58:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231030"
+    },
+    {
+     "title": "임시국회 첫날 여야 격돌 예고…청문회·조희대 탄핵 표결",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-09T23:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093411"
+    }
+   ]
+  },
+  {
+   "keyword": "이형일 부총리 확대거시경제금융회의 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-09T23:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대화 나누는 이형일-신현송-이억원",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T00:22:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000254"
+    },
+    {
+     "title": "'확대 거시경제금융회의'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T00:22:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000255"
+    },
+    {
+     "title": "확대 거시경제금융회의 참석하는 이형일-신현송-이억원-홍지선-이찬진",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T00:21:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000244"
     }
    ]
   },
@@ -174,9 +239,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1364,
-  "matched": 690,
-  "avgLeadMin": 583,
+  "flagged": 1365,
+  "matched": 688,
+  "avgLeadMin": 584,
   "recent": [
    {
     "keyword": "장신영 아들, 중앙대·동국대 합격",
