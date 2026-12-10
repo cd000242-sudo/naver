@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T11:41:47.776Z",
+ "builtAt": "2026-12-10T11:51:51.724Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 30,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵",
+   "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 90,
-   "recent20": 35,
-   "press": 51,
-   "firstArticleAt": "2026-12-10T11:06:00.000Z",
+   "articles90": 85,
+   "recent20": 28,
+   "press": 52,
+   "firstArticleAt": "2026-12-10T11:04:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "부산시의회 국민의힘, 조희대 대법원장 탄핵 반대...“소추안 철회해야...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-10T11:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083105?sid=102"
+     "title": "사상 초유 대법원장 탄핵심판 개시…사건번호 '2026헌나1'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935085?sid=102"
     },
     {
-     "title": "조희대 탄핵안 절차 개시됐지만 국회 본회의 지연",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-10T11:38:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819445"
+     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 접수…탄핵심판 시작",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167534?sid=100"
     },
     {
-     "title": "[포토] '조희대 대법원장 탄핵안 가결' 헌법재판소 경계 강화",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T11:38:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456569"
+     "title": "靑, 조희대 탄핵에 \"헌법기관 고유한 권한 행사 존중\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935084?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T10:14:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-10T10:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,29 +80,61 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 4,
    "press": 9,
-   "firstArticleAt": "2026-12-10T10:12:00.000Z",
+   "firstArticleAt": "2026-12-10T10:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 北김여정 \"핵보유국 지위, 절대불가침\"…탄도미사일 발사 후",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083112?sid=100"
+    },
+    {
+     "title": "北, 이틀 연속 동해로 탄도미사일 발사…900㎞ 이상 비행",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-10T11:42:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612100263?mtm_campaign=naver"
+    },
     {
      "title": "北, 이틀 연속 탄도미사일 도발",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-10T11:38:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2659602"
+    }
+   ]
+  },
+  {
+   "keyword": "조원태 한진그룹 회장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T11:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조원태 대한항공 경영권 위태…호반 마음먹기에 달렸다",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-10T11:50:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123938"
     },
     {
-     "title": "북한 이틀 연속 탄도미사일 발사. G20 정상회의 겨냥?",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-10T11:32:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240285"
-    },
-    {
-     "title": "日 \"北, 탄도미사일 최소 2발 발사…日EEZ 밖 낙하\"(종합2보)",
-     "press": "yna.co.kr",
+     "title": "조원태 “미주·동남아 노선 확대”…호반과 경쟁엔 “난 준비된 사람”",
+     "press": "khan.co.kr",
      "publishedAt": "2026-12-10T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492823?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/032/0003488328?sid=101"
+    },
+    {
+     "title": "조원태 회장 \"항공업, 준비된 사람은 달라\"…'지분경쟁' 호반 직격",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-10T11:18:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/327976/?sc=Naver"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T10:16:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,66 +171,66 @@
    ]
   },
   {
-   "keyword": "경찰 계급",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T10:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주호영, 한준호에 '정직성·전문성' 맹공…\"경찰 계급도 모르면서\"",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-10T11:18:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826643"
-    },
-    {
-     "title": "툭 하면 “기억 안 난다” “자료 못 찾아”…경찰계급도 잘 몰라(종합...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-10T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163687?sid=100"
-    },
-    {
-     "title": "순경 다음이 경위? 경찰 계급도 모르자…\"무슨 전문성\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524994?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조원태 한진그룹 회장",
+   "keyword": "이용철 청주교도소 방문",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T10:21:00.000Z",
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조원태 “미주·동남아 노선 확대”…호반과 경쟁엔 “난 준비된 사람”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488328?sid=101"
+     "title": "청주교도소 찾은 이용철 법무장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492845?sid=102"
     },
     {
-     "title": "조원태 회장 \"항공업, 준비된 사람은 달라\"…'지분경쟁' 호반 직격",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-10T11:18:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/327976/?sc=Naver"
+     "title": "이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492843?sid=102"
     },
     {
-     "title": "호반에 불편한 심기 드러낸 조원태 회장...\"항공업 꿈꾸는 사람과 준비...",
-     "press": "livebiz.today",
+     "title": "이용철 법무부 장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339118?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서영교 법사위 접수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 접수…탄핵심판 시작",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167534?sid=100"
+    },
+    {
+     "title": "[조희대 탄핵] '가결' 즉시 헌재로 달려간 서영교...헌재, '2026헌나1' '헌...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-10T11:31:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750484"
+    },
+    {
+     "title": "조희대 탄핵심판 막 올랐다…서영교, 헌재에 소추의결서 제출",
+     "press": "kukinews.com",
      "publishedAt": "2026-12-10T11:16:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207485"
+     "link": "https://www.kukinews.com/article/view/kuk202612100258?mtm_campaign=naver"
     }
    ]
   },
@@ -207,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T10:12:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,75 +267,43 @@
    ]
   },
   {
-   "keyword": "이용철 청주교도소 방문",
+   "keyword": "경찰 계급",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T10:24:00.000Z",
+   "firstArticleAt": "2026-12-10T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이용철 법무부 장관, 청주교도소 찾아 과밀수용 실태 점검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339118?sid=102"
+     "title": "주호영, 한준호에 '정직성·전문성' 맹공…\"경찰 계급도 모르면서\"",
+     "press": "bzeronews.com",
+     "publishedAt": "2026-12-10T11:18:00.000Z",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=826643"
     },
     {
-     "title": "이용철 법무장관 취임 후 첫 교정시설 방문…청주교도소서 과밀수용 실...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182199?sid=102"
+     "title": "툭 하면 “기억 안 난다” “자료 못 찾아”…경찰계급도 잘 몰라(종합...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-10T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163687?sid=100"
     },
     {
-     "title": "[동정] 이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492790?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "서영교 법사위 접수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[조희대 탄핵] '가결' 즉시 헌재로 달려간 서영교...헌재, '2026헌나1' '헌...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-10T11:31:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750484"
-    },
-    {
-     "title": "조희대 탄핵심판 막 올랐다…서영교, 헌재에 소추의결서 제출",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T11:16:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612100258?mtm_campaign=naver"
-    },
-    {
-     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 제출…대법원장엔 소추의결...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376870?sid=100"
+     "title": "순경 다음이 경위? 경찰 계급도 모르자…\"무슨 전문성\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524994?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1350,
-  "matched": 657,
-  "avgLeadMin": 518,
+  "flagged": 1346,
+  "matched": 656,
+  "avgLeadMin": 519,
   "recent": [
    {
     "keyword": "개인정보",
