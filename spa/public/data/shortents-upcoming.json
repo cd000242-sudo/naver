@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T14:22:56.088Z",
+ "builtAt": "2026-12-10T14:33:00.104Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "조희대 대법원장 탄핵",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 67,
-   "recent20": 14,
-   "press": 43,
-   "firstArticleAt": "2026-12-10T12:53:00.000Z",
+   "articles90": 58,
+   "recent20": 11,
+   "press": 42,
+   "firstArticleAt": "2026-12-10T13:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "曺탄핵안 표결 전후 여야 충돌...고성·몸싸움에 국힘 의원 9명 부상",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T14:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788876"
+     "title": "[사설]끝내 대법원장 탄핵소추… 헌재가 얼룩을 지워낼 수 있을까",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768913?sid=110"
     },
     {
-     "title": "탄핵안 가결에 사법부 \"침통\"…대응 수위 높이나",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T14:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935120?sid=102"
+     "title": "드러누운 野, 터져 나온 고성…헌정사 첫 대법원장 탄핵에 국회 아수라...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063762?sid=100"
     },
     {
-     "title": "국민의힘 절반이 호응한 '이기인 단식'…개혁신당, '曺 탄핵 국면'으로...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T14:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165200?sid=100"
+     "title": "[종합] 조희대 탄핵소추안 범여권 주도로 가결, 연말 여야 대립 격화",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-10T14:28:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261210501435"
     }
    ]
   },
   {
-   "keyword": "미국 11월 CPI",
+   "keyword": "미국 11월 CPI 상승",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 26,
+   "articles90": 28,
    "recent20": 1,
-   "press": 23,
+   "press": 24,
    "firstArticleAt": "2026-12-10T13:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 11월 소비자 물가 3.7% 상승…물가 상승 압박 지속(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339180?sid=104"
+    },
     {
      "title": "美 11월 CPI 전월비 0.1% 하락…연준 금리 인상 직후 물가 둔화 신호",
      "press": "ntoday.co.kr",
@@ -61,16 +68,10 @@
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131565"
     },
     {
-     "title": "[종합] 美 11월 CPI 3.7% 상승·근원물가 2.9%로 가속…연준 추가 긴축 전...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T13:59:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001502"
-    },
-    {
-     "title": "미국 CPI 예상보다 낮았는데 비트코인은 급락…근원물가가 발목 잡았나",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-10T13:58:00.000Z",
-     "link": "http://coinreaders.com/277770"
+     "title": "美 물가 3.7% 상승…기름값 내려도 고물가, 추가 금리 인상에 무게",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571720?sid=101"
     }
    ]
   },
@@ -79,10 +80,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T13:03:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-10T13:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,17 +108,55 @@
    ]
   },
   {
-   "keyword": "한준호 청와대 문자 논란",
+   "keyword": "기억부부",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T12:59:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T13:42:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "아내엔 무심, AI엔 다정..서장훈 \"27기 '기억 부부', 난생 처음 보는 캐...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-10T14:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494644"
+    },
+    {
+     "title": "'기억 부부' 남편 \"난 계좌이체 못해\"…서장훈 쓴소리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009339176"
+    },
+    {
+     "title": "\"둘 중 하나가 미치긴 했다\"…'이혼숙려캠프' 서장훈X이동건, 기억부부...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T13:54:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298436"
+    }
+   ]
+  },
+  {
+   "keyword": "정춘생 한준호 사퇴요구",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T13:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[정치 talk] 기승전 '난타전' 한준호 청문회",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-10T14:16:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108773"
+    },
     {
      "title": "\"윤건영이었으면\"…여야 질타로 얼룩진 한준호 청문회 '말말말'(종합)",
      "press": "news.tf.co.kr",
@@ -125,16 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000560685?sid=100"
     },
     {
-     "title": "한준호 “골수기증 아닌 헌혈” 번복…정춘생 “나도 반명이냐”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571716?sid=100"
-    },
-    {
-     "title": "조희대 탄핵안 국회 통과...한준호 청문회 난타전 [포커스]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445161?sid=100"
+     "title": "아니고, 아니고, 아니었다…한준호, 청문회서 위증 경고까지 받고 사과",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063757?sid=100"
     }
    ]
   },
@@ -205,7 +238,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1342,
+  "flagged": 1344,
   "matched": 658,
   "avgLeadMin": 559,
   "recent": [
