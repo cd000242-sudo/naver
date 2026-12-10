@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T15:33:25.444Z",
+ "builtAt": "2026-12-10T15:43:29.635Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -14,32 +14,32 @@
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
     "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 49,
+   "articles90": 45,
    "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-10T14:06:00.000Z",
-   "exclusive": false,
+   "press": 31,
+   "firstArticleAt": "2026-12-10T14:14:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"사법부 독립 위협\" \"군사정권 때도 부결\"… 주요 외신, 조희대 탄핵안...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456611"
+     "title": "헌정사 최초 대법원장 탄핵 ‘가결’...항의하는 국민의힘",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-10T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003707914?sid=100"
     },
     {
-     "title": "조희대 직무정지 23분 뒤 공수처 \"천대엽 수사중\"…사법부 사정정국으로...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045300?sid=102"
+     "title": "사법수장을 탄핵 심판대 세우다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571794?sid=100"
     },
     {
-     "title": "헌재, 대법원장 탄핵심판 '2026헌나1' 접수...헌법·법률 위반 중대성 쟁...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-10T15:30:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570432"
+     "title": "[단독] 조희대 대법원장 탄핵에 대학가 첫 시국선언…한양대학교 정책과...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-10T15:36:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134091"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-10T14:37:00.000Z",
    "exclusive": false,
@@ -78,16 +78,21 @@
   {
    "keyword": "조원태 한진그룹 회장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-10T14:10:00.000Z",
+   "firstArticleAt": "2026-12-10T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호반과 지분 경쟁 조원태 “실적 보면 아실 것”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014690?sid=101"
+    },
     {
      "title": "[신(新)인물탐구(79)] 한진그룹 조원태 회장② 경영 성과 - 하늘과 땅에...",
      "press": "news2day.co.kr",
@@ -99,85 +104,47 @@
      "press": "donga.com",
      "publishedAt": "2026-12-10T15:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003768916?sid=101"
-    },
-    {
-     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
     }
    ]
   },
   {
-   "keyword": "정춘생 한준호 사퇴 요구",
+   "keyword": "창기트윈스",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T14:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "골수 기증 했다던 한준호…민주당 위증죄 우려에 “헌혈”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571788?sid=100"
-    },
-    {
-     "title": "'골수 이식'이랬다가 \"헌혈, 죄송\"…범여권서도 \"사퇴\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T15:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409674?sid=100"
-    },
-    {
-     "title": "[종합] 한준호, 각종 의혹에 \"과장·기억 불확실\"…범여권서도 \"사퇴하...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T15:13:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210001485"
-    }
-   ]
-  },
-  {
-   "keyword": "이윤석",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-10T14:04:00.000Z",
+   "firstArticleAt": "2026-12-10T14:31:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "press": "newsis.com",
+     "title": "'아! 정말 눈물 나게 왜 이래' \"사실 저도 '창기 트윈스'라는 말 참 좋아...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-10T15:32:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000497739"
+    },
+    {
+     "title": "“창기 트윈스라는 말 참 좋아했습니다, LG에서 행복했습니다” 이젠 창...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T15:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004132338"
+    },
+    {
+     "title": "\"창기 트윈스라는 말, 저도 그 말을 참 좋아했습니다…지금까지 홍창기...",
+     "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-10T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014376945"
-    },
-    {
-     "title": "이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T14:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652144"
-    },
-    {
-     "title": "이윤석, 가발 벗고 탈모 상태 공개 \"어머니도 우셔\" (갓경규)",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-10T14:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056018"
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000643418"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1347,
-  "matched": 661,
-  "avgLeadMin": 543,
+  "flagged": 1344,
+  "matched": 658,
+  "avgLeadMin": 537,
   "recent": [
    {
     "keyword": "뮤즈",
