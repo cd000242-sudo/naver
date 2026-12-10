@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T23:37:41.791Z",
+ "builtAt": "2026-12-10T23:47:44.822Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,98 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "AI 긴축 우려에 증시 급락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 73,
+   "recent20": 17,
+   "press": 53,
+   "firstArticleAt": "2026-12-10T22:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[아주경제 코이너스 브리핑] 美 긴축 장기화 우려에…비트코인 4만7000달...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T23:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211083414811"
+    },
+    {
+     "title": "뉴욕증시, AI 자금난·긴축 우려에 3% 안팎 급락",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-10T23:46:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110008"
+    },
+    {
+     "title": "[브라질증시] 재정 패키지 후퇴·월가 급락에 1.51% 하락…헤알화 약세",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T23:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000127"
+    }
+   ]
+  },
+  {
    "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
    "articles90": 24,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T22:12:00.000Z",
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T22:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"트럼프, 아이젠코트 이스라엘 신임 총리와 통화...수주 내 회동\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T23:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000101"
+     "title": "19년 집권 네타냐후 실각…이스라엘 새 총리에 아이젠코트",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063766?sid=104"
+    },
+    {
+     "title": "이스라엘 정권 교체…'아이젠코트호' 출범",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-10T23:38:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029818"
     },
     {
      "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…“탁월한 총리될 것”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-10T23:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012311296?sid=104"
-    },
-    {
-     "title": "트럼프, 이스라엘 새 총리 아이젠코트와 통화…\"훌륭하게 일할 것\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-10T23:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788964"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵심판 진행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 9,
-   "press": 18,
-   "firstArticleAt": "2026-12-10T22:16:00.000Z",
+   "articles90": 26,
+   "recent20": 12,
+   "press": 22,
+   "firstArticleAt": "2026-12-10T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[국민의 시선] 조희대 대법원장 탄핵…사법부를 견제하는 국회, 그 국회...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-10T23:34:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519069"
+     "title": "헌재, 대법원장 탄핵심판 본격화…김상환 소장은 침묵 출근",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165249?sid=102"
     },
     {
-     "title": "헌재, 조희대 '파면 심리' 착수…전산 추첨으로 사건 배정",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-10T23:34:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231070"
+     "title": "헌정사상 최초 조희대 대법원장 탄핵소추안 가결",
+     "press": "legaltimes.co.kr",
+     "publishedAt": "2026-12-10T23:44:00.000Z",
+     "link": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97608"
     },
     {
-     "title": "헌재, 조희대 탄핵심판 착수…주심 재판관 지정",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-10T23:33:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092260"
+     "title": "헌재, 오늘부터 조희대 탄핵심판 절차 시작할 듯 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377172?sid=102"
     }
    ]
   },
@@ -82,12 +113,18 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-10T22:14:00.000Z",
+   "firstArticleAt": "2026-12-10T22:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김지수, 프라하 집 공개 “단칸방…작품 생각 안 하고 산다”",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T23:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525060"
+    },
     {
      "title": "'여행사 대표' 김지수, 프라하 원룸 공개…\"남자 하숙생 같은 집…온수...",
      "press": "news1.kr",
@@ -99,20 +136,13 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-10T22:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/410/0001149806"
-    },
-    {
-     "title": "음주 운전 김지수, 프라하 원룸 최초 공개 \"막 삽니다\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-10T22:38:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96720"
     }
    ]
   },
   {
    "keyword": "비핵화는 우리의 적",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 1,
@@ -142,43 +172,43 @@
    ]
   },
   {
-   "keyword": "위성락 한미, 핵잠 신속 재개",
+   "keyword": "남유정, 보험 자격증 취득!",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T22:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓美, 핵추진 잠수함·핵연료 농축·재처리 협의 신속 재개 합의",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-10T23:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74277"
+     "title": "결별 후 2년…남유정, 제2의 인생 준비 하나? \"최근 손해보험설계사 자...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T23:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132386"
     },
     {
-     "title": "위성락 “한미 핵잠·농축·재처리 협의 신속 재개 합의…방미해 2차 회...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735586?sid=100"
+     "title": "브브걸 출신 남유정, 보험설계사 자격증 땄다 \"우울 지수 높아져\"…왜?...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-10T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330861"
     },
     {
-     "title": "위성락 \"美와 핵잠·핵연료 농축 협의 신속 재개 합의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935191?sid=104"
+     "title": "솔로라서2, 남유정 집 공개",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-10T22:58:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110047"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 644,
-  "avgLeadMin": 485,
+  "flagged": 1326,
+  "matched": 640,
+  "avgLeadMin": 487,
   "recent": [
    {
     "keyword": "슈화",
