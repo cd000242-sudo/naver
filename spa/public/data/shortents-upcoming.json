@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T04:18:49.284Z",
+ "builtAt": "2026-12-10T04:28:53.814Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 33,
+   "articles90": 39,
+   "recent20": 4,
+   "press": 34,
    "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국회, 오후 4시 본회의…조희대 탄핵안 표결 예정",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934913?sid=100"
+    },
     {
      "title": "국회 본회의 오후 4시...조희대 탄핵소추안 표결",
      "press": "goodmorningcc.com",
@@ -33,77 +39,38 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-10T04:12:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2659328"
-    },
-    {
-     "title": "조희대 탄핵안 오늘 표결…오후 4시 국회 본회의 개최",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-10T04:10:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906237"
     }
    ]
   },
   {
    "keyword": "경찰 계급",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 27,
+   "articles90": 23,
    "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-10T02:49:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-10T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 경찰 계급 묻자…경장·경사 빼고 대답",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370272?sid=115"
+    },
+    {
+     "title": "경찰계급 모르고 교부금도 모르고...한준호 혼쭐",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-10T04:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240274"
+    },
     {
      "title": "한준호, 경찰 계급 묻자 “순경·경위”…학력 위조엔 잘못 인정",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-10T04:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006423383?sid=100"
-    },
-    {
-     "title": "한준호, 인종차별 발언 \"죄송하고 부끄러웠다\"…경찰 계급은 정확히 답...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-10T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139201?sid=100"
-    },
-    {
-     "title": "“순경, 경위, 경감, 경정”…한준호, 경찰 계급 묻자 경장·경사 빠뜨려",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776012?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 태권도 단증 과장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T02:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, '태권도 3단 거짓' 지적에 \"과장한 부분 송구\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491363?sid=102"
-    },
-    {
-     "title": "한준호, 인종차별 발언 \"죄송하고 부끄러웠다\"…경찰 계급은 정확히 답...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-10T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139201?sid=100"
-    },
-    {
-     "title": "한준호의 \"사실관계가 다르다\"…거짓말이었다면 \"잘못했습니다\"라고 하...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045090?sid=100"
     }
    ]
   },
@@ -112,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 18,
+   "articles90": 15,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T02:49:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조희대 탄핵' 고려했나…이상민 내란 혐의 상고심 12월14일 선고",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144036?sid=102"
+    },
     {
      "title": "“난 저주하지 않아” 이혜영, 전 남편 이상민 저격 아닌 눈물의 고백…...",
      "press": "mydaily.co.kr",
@@ -130,12 +103,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-10T03:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002735289?sid=102"
-    },
-    {
-     "title": "대법, 이상민 전 장관 내란 사건 12월 14일 선고… 전합→소부",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-10T03:36:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230899"
     }
    ]
   },
@@ -144,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
    "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "고흥에 1조 원대 '제2우주센터' 들어선다…한화 등 50개 기업 유치·2만...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469848?sid=102"
+    },
+    {
+     "title": "1조대 제2우주센터 고흥 유치 확정…2034년까지 조성",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453550?sid=102"
+    },
+    {
      "title": "국가 제2우주센터 고흥 건립 확정",
      "press": "sidae.com",
      "publishedAt": "2026-12-10T04:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001167449?sid=102"
-    },
-    {
-     "title": "전남광주 고흥군 제2우주센터 유치 성공…\"2.5조 생산 유발 효과\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T04:09:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000748"
-    },
-    {
-     "title": "재사용발사체 발사장 고흥으로 확정",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-10T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/611900?ref=naver"
     }
    ]
   },
@@ -176,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
+   "articles90": 16,
+   "recent20": 0,
    "press": 10,
-   "firstArticleAt": "2026-12-10T02:53:00.000Z",
+   "firstArticleAt": "2026-12-10T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T02:52:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-10T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신임 방위사업청장에 김일동 차장...방산 수출·첨단전력 확보 과제",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-10T04:28:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570241"
+    },
     {
      "title": "신임 방위사업청장에 김일동 차장 임명, 청와대 \"방산 강국 이끌 적임자...",
      "press": "businesspost.co.kr",
@@ -226,12 +199,38 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-10T03:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003063856?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "안창호 위원장 사퇴촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T03:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인권의날 행사 아수라장…위원장 \"尹방어권 사과? 의미 없어\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491427?sid=102"
     },
     {
-     "title": "이 대통령, 신임 방위사업청장에 김일동 차장 임명",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-10T03:44:00.000Z",
-     "link": "https://www.viva100.com/article/20261210500617"
+     "title": "안창호 인권위원장 사퇴 촉구와 지지",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491303?sid=102"
+    },
+    {
+     "title": "안창호 인권위원장 사퇴 촉구",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491301?sid=102"
     }
    ]
   },
@@ -240,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T02:50:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T03:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,75 +267,75 @@
    ]
   },
   {
-   "keyword": "안창호 인권위원장 사퇴와 지지",
+   "keyword": "한준호 후보자 자료 준비 중",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T02:56:00.000Z",
+   "firstArticleAt": "2026-12-10T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안창호 인권위원장 사퇴 촉구와 지지",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491303?sid=102"
-    },
-    {
-     "title": "인권의날 또 아수라장…안창호, '尹 방어권' 사과 계획 없어(종합)",
+     "title": "한준호 \"학력 콤플렉스 분명 있었다\"…경력·이력 의혹도 해명(종합)",
      "press": "newsis.com",
-     "publishedAt": "2026-12-10T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375215?sid=102"
+     "publishedAt": "2026-12-10T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375253?sid=100"
     },
     {
-     "title": "인권위원장을 향한 사퇴 촉구와 지지 손팻말",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491296?sid=102"
+     "title": "[속보] 주진우 \"인공위성 알고리즘 개발했냐?\".. 한준호 답변은",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-10T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049460?sid=100"
+    },
+    {
+     "title": "한준호 “태권도 단증·체전 1등 사실관계 달라”…청문회서 사과",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-10T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136010?sid=100"
     }
    ]
   },
   {
-   "keyword": "구제역",
+   "keyword": "11월 가계대출 5.8조 상승",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-10T02:50:00.000Z",
+   "firstArticleAt": "2026-12-10T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안성 돼지농장 2곳 구제역 추가 발생…양성축 90마리 확인",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375106?sid=101"
+     "title": "11월 가계대출 5.8조↑…고위험 주담대 위험가중치 최대 4배 상향",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-10T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395879?sid=101"
     },
     {
-     "title": "경기 안성 돼지농장 2곳서 구제역 추가 확인",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-10T02:56:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177618?division=NAVER"
+     "title": "11월 가계 빚 5.8조↑…4억 초과 주담대 '핀셋 규제'",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167437?sid=101"
     },
     {
-     "title": "경기 안성 돼지 농장서 또 구제역 확인…방역 강화",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012310603?sid=101"
+     "title": "집단대출 급증에 11월 가계대출 5.8조 증가…대기업대출 2.3배 ↑",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571559?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1326,
-  "matched": 659,
-  "avgLeadMin": 502,
+  "flagged": 1322,
+  "matched": 655,
+  "avgLeadMin": 494,
   "recent": [
    {
     "keyword": "안세영 미야자키 역전승",
