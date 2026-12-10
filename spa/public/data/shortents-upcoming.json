@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T06:09:30.617Z",
+ "builtAt": "2026-12-10T06:19:34.384Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 81,
-   "recent20": 4,
-   "press": 57,
-   "firstArticleAt": "2026-12-10T04:40:00.000Z",
+   "articles90": 75,
+   "recent20": 8,
+   "press": 52,
+   "firstArticleAt": "2026-12-10T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'尹 지지' 50대, 국회 앞 분신시도로 심정지…태극기·호소문 발견",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144050?sid=102"
+     "title": "국회 정문 앞 ‘분신 추정’ 차량 화재…윤석열 지지자 “대법원장 탄핵...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836262?sid=102"
     },
     {
-     "title": "[현장 포토] 비 내리는 국회 정문, 폭발음과 자욱한 연기로 아수라장",
-     "press": "hanyangeconomy.com",
-     "publishedAt": "2026-12-10T05:56:00.000Z",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80166"
+     "title": "국회 앞 승용차 화재, 분신 추정…SNS엔 \"조희대 탄핵 반대\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453652?sid=102"
     },
     {
-     "title": "국회 앞 폭발 차량 운전자, SNS에 '조희대 탄핵 반대'…\"엄청 큰 '펑' 소...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375815?sid=102"
+     "title": "민주당 권리당원서 尹 지지자로…‘조희대 탄핵 반대’ 외친 50대, 국회...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182114?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 수학 변별력",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 64,
+   "recent20": 11,
+   "press": 44,
+   "firstArticleAt": "2026-12-10T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수능 영어 1등급 3배로 늘었다⋯국어·수학이 대입 변수",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001082926?sid=102"
+    },
+    {
+     "title": "수능 영어·국어 작년보다 쉬워…수학 상대적 변별력 커져(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491897?sid=102"
+    },
+    {
+     "title": "올해 수능 만점자 4명…벌어진 탐구 격차·'사탐런' 정시 변수",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560494?sid=102"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 58,
-   "recent20": 12,
-   "press": 37,
+   "articles90": 61,
+   "recent20": 9,
+   "press": 40,
    "firstArticleAt": "2026-12-10T05:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "수능 영어·국어 작년보다 쉬웠다…올해 정시 '수학 영향력' 커진다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T06:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453642?sid=102"
+     "title": "올해 수능 만점자 4명…벌어진 탐구 격차·'사탐런' 정시 변수",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560494?sid=102"
     },
     {
-     "title": "올해 수능 만점자 4명…재학생·졸업생 각 2명",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-10T06:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370299?sid=102"
+     "title": "수능, 영어 쉬워졌지만 국어·수학 만점자 감소...상위권 입시 변수로",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-10T06:10:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570295"
     },
     {
-     "title": "평가원, 2027학년도 수능 채점 결과 영어 1등급 3.11→9.76%…정시 최상...",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518078"
+     "title": "평가원장 \"수능 결과, 출제 의도 부합‥올해 만점자 4명\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541277?sid=102"
     }
    ]
   },
@@ -80,29 +112,29 @@
     "signal.bz"
    ],
    "articles90": 27,
-   "recent20": 8,
-   "press": 25,
-   "firstArticleAt": "2026-12-10T04:43:00.000Z",
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-10T04:57:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, '이력 과장' 사과에도 자질·도덕성 논란 확산",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892707"
+     "title": "한준호 입에서 나온 의미심장한 말... 이 대통령, 끝내 임명 강행하나",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182143"
     },
     {
-     "title": "\"도덕 리스크에 흔들리는 리더십\"…한준호, 전문성 도마에 올라",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423445?sid=102"
+     "title": "[현장] 거짓말 논란에, 경찰 계급도 모르는 행안부 장관 후보자 : 임명 ...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262820"
     },
     {
-     "title": "한준호 \"학력 콤플렉스 있었다\"…경찰 계급도 못 대",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-10T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167486?sid=100"
+     "title": "한준호 \"학력 콤플렉스 있었다\"…경력·이력 의혹 해명·사과",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-10T06:10:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95587"
     }
    ]
   },
@@ -112,30 +144,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 21,
-   "recent20": 3,
+   "articles90": 22,
+   "recent20": 5,
    "press": 20,
-   "firstArticleAt": "2026-12-10T04:40:00.000Z",
+   "firstArticleAt": "2026-12-10T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "FA 홍창기, 4년 100억원에 기아 타이거즈行",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-10T06:08:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029614"
+     "title": "기아, 현대차와 美 로비 법인 공유…통상·보안 대응 강화",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065593161134543"
     },
     {
-     "title": "송호성 기아 사장, 지역 상생 앞장 ‘대통령 표창’",
-     "press": "news.dealsitetv.com",
-     "publishedAt": "2026-12-10T06:02:00.000Z",
-     "link": "https://news.dealsitetv.com/articles/179894"
+     "title": "[현장]현대차·기아 '2026 KTF' PBV 다양화 핵심···'차체 모듈화' 전시",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=269529"
     },
     {
-     "title": "기아대책 이상범 선교사, 해외봉사상 국무총리 표창",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617376?sid=103"
+     "title": "장 볼 곳 사라진 시골 마을에 PV5가 간다…기아 송호성 사장 대통령 표...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-10T06:10:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092109"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T04:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "원로 법조인 159명, 조희대 탄핵 철회 촉구…탄핵사유도 반박",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-10T06:18:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321922"
+    },
     {
      "title": "조희대 탄핵안 표결 앞두고 변호사 159명 반대 성명…즉시 철회 촉구",
      "press": "gukjenews.com",
@@ -162,12 +200,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-10T06:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541276?sid=102"
-    },
-    {
-     "title": "前 대법관·검찰총장 등 법조원로들, 曺 대법원장 탄핵 철회 촉구",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210803?sid=102"
     }
    ]
   },
@@ -176,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T04:42:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T04:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,98 +236,66 @@
    ]
   },
   {
-   "keyword": "AMRO 내년 성장률 전망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AMRO \"한국 내년 4.0% 성장...AI 호황을 일자리·소득으로“",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-10T05:50:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74258"
-    },
-    {
-     "title": "AMRO, 내년 韓 성장률 2.7→4.0% 대폭 상향…\"반도체 호황, 가계 온기는...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T05:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000851"
-    },
-    {
-     "title": "AMRO, 한국 경제성장률 올해 3.9%·내년 4.0%",
-     "press": "taxtimes.co.kr",
-     "publishedAt": "2026-12-10T05:34:00.000Z",
-     "link": "https://www.taxtimes.co.kr/news/article.html?no=278192"
-    }
-   ]
-  },
-  {
    "keyword": "장학금",
    "sources": [
     "google"
    ],
    "articles90": 16,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T04:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[한양대] 첨단학과 증원·나군 최초합격 전원 장학금…정시 1,467명 선발",
+     "press": "kyosu.net",
+     "publishedAt": "2026-12-10T06:12:00.000Z",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213631"
+    },
+    {
+     "title": "[삼육대] 1인당 장학금 7년 연속 '서울권 1위'…수능 높은순 '35-25-25-15%'...",
+     "press": "kyosu.net",
+     "publishedAt": "2026-12-10T06:10:00.000Z",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213585"
+    },
     {
      "title": "국립목포대, 재학생 1인당 장학금 435만 원",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-10T06:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000123326?sid=102"
-    },
-    {
-     "title": "청양사랑인재육성장학회, '故 명위진 뜻 기려'... 46명에 장학금",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518889"
-    },
-    {
-     "title": "NH농협은행 충남 아산시조합운영협의회, 아산시미래장학회에 장학금 1천...",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-10T06:04:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116849"
     }
    ]
   },
   {
-   "keyword": "이재명 지방시대엑스포",
+   "keyword": "과징금",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T05:18:00.000Z",
-   "exclusive": false,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-10T04:59:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "추경호 대구시장과 악수하는 이재명 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016491836?sid=100"
+     "title": "영업이익률 32% 거두며 17억 과징금 맞은 아이스크림미디어, 경보 울리고...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-10T06:12:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612101429549351204ead0791_12"
     },
     {
-     "title": "2026 대한민국 지방시대 엑스포 개막식 퍼포먼스 하는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009338114?sid=100"
+     "title": "'대리점에 재판매 최저가 강요' 크라운제과, 과징금 9800만원",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-10T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195133?sid=101"
     },
     {
-     "title": "기념사 하는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009338118?sid=100"
+     "title": "아디다스코리아, 대리점 상품 주문 제한에 과징금 2억5500만원",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156530"
     }
    ]
   },
@@ -304,13 +304,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 21,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-10T05:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘대북 송금 수사’ 박상용 검사, 징계위 출석...“부당성 소명하겠다”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014611?sid=102"
+    },
     {
      "title": "'대북송금 수사' 박상용 징계위 출석…\"대통령 재판 무력화 우려\"",
      "press": "news.tvchosun.com",
@@ -322,44 +328,70 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-10T05:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000560486?sid=102"
-    },
-    {
-     "title": "박상용 검사, 검사징계위 출석...\"징계 부당성 소명\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002444943?sid=102"
     }
    ]
   },
   {
-   "keyword": "과징금",
+   "keyword": "이재명 지방시대엑스포",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
+   "articles90": 24,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-10T04:40:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-10T05:25:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아디다스코리아, 대리점 상품 주문 제한에 과징금 2억5500만원",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-10T06:06:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156530"
+     "title": "지방시대엑스포 개막식 참석한 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491906?sid=100"
     },
     {
-     "title": "KB증권, 강진두 단독 체제로… 과징금 부담 속 리더십 교체",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-10T05:52:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364104"
+     "title": "지방시대엑스포 개막식 도중 생각에 잠긴 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491905?sid=100"
     },
     {
-     "title": "등급 낮으면 주문도 못 한다…아디다스코리아, 과징금 2.55억",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617364?sid=101"
+     "title": "이 대통령, 2026 지방시대엑스포 개막식 참석",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014375941?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "AMRO 韓 성장률 전망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T05:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AMRO, 내년 韓 성장률 2.7→4.0% 대폭 상향…\"반도체 호황, 가계 온기는...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T05:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000851"
+    },
+    {
+     "title": "AMRO, 내년 韓성장률 전망치 두 달 만에 '2.7%→4.0%' 상향",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-10T05:32:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448986"
+    },
+    {
+     "title": "AMRO “韓 에너지 지원 단계적 종료해야”… 최고가격제 정상화 주문",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T05:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691511?sid=101"
     }
    ]
   },
@@ -368,30 +400,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T04:45:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T05:14:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "슈퍼주니어 신동, 테슬라 논란 사과",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298111"
+    },
+    {
+     "title": "신동, 차량 불법 개조 논란 사과…\"모르고 했다는 게 변명 될 수 없어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T06:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009338221"
+    },
     {
      "title": "“광고하다가 걸린 거지 뭐” 신동, 테슬라 불법 개조 사과했지만‥“...",
      "press": "heraldmuse.com",
      "publishedAt": "2026-12-10T06:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/112/0003815609"
-    },
-    {
-     "title": "슈주 신동, 테슬라 후진 경고음 끄고 시연하다…논란 일자 \"너무 몰랐다...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063747?sid=102"
-    },
-    {
-     "title": "신동, “신기함만으로 영상 만들어…” 테슬라 모듈 논란에 고개 숙여 ...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-10T05:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001286873"
     }
    ]
   },
@@ -400,10 +432,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T04:51:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -424,6 +456,38 @@
      "press": "whitepaper.co.kr",
      "publishedAt": "2026-12-10T05:18:00.000Z",
      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269643"
+    }
+   ]
+  },
+  {
+   "keyword": "설영희 디자이너 패션쇼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T04:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 설영희 디자이너, 한국 전통의 현대적 해석",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854792?sid=102"
+    },
+    {
+     "title": "[포토] 설영희 디자이너, 밀라노 패션위크 '쿠튀르 및 문화유산 부문 우...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182115?sid=103"
+    },
+    {
+     "title": "[포토] 설영희 디자이너, 밀라노 패션위크 수상 특별 패션쇼",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-10T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005854791?sid=102"
     }
    ]
   },
@@ -458,43 +522,11 @@
      "link": "https://www.christiantoday.co.kr/news/379222"
     }
    ]
-  },
-  {
-   "keyword": "설영희 디자이너 패션쇼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "설영희 디자이너 특별 패션쇼",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218988?sid=103"
-    },
-    {
-     "title": "설영희 디자이너, 특별 패션쇼",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218987?sid=103"
-    },
-    {
-     "title": "'설영희 오뜨꾸뛰르 인 밀라노' 패션쇼",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218984?sid=103"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
+  "flagged": 1319,
   "matched": 646,
   "avgLeadMin": 491,
   "recent": [
