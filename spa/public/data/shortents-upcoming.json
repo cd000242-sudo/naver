@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T15:13:16.900Z",
+ "builtAt": "2026-12-10T15:23:21.045Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵소추안 가결",
+   "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 13,
-   "press": 36,
-   "firstArticleAt": "2026-12-10T13:45:00.000Z",
+   "articles90": 50,
+   "recent20": 11,
+   "press": 35,
+   "firstArticleAt": "2026-12-10T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-10T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014678?sid=110"
+    },
+    {
+     "title": "참여연대 “대법원장 탄핵안 가결, 자초했지만 불행한 일”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571775?sid=100"
+    },
     {
      "title": "\"사법 독립 침해…부당함 밝힐 것\" 조희대, 유감 표명",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-10T15:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409671?sid=102"
-    },
-    {
-     "title": "대법원장 직무를 멈춘 오늘, 이재명 정권의 몰락이 시작됐습니다",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-10T15:10:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245716"
-    },
-    {
-     "title": "[사설] 삼권분립 무너졌다...헌정 첫 대법원장 탄핵소추·직무정지",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970750?sid=110"
     }
    ]
   },
   {
-   "keyword": "한준호, 청와대 문자 송구 인정",
+   "keyword": "조원태 한진그룹 회장",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T13:50:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T14:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조원태의 새로운 비행 “어느 항공사에도 뒤처지지 않을 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571751?sid=101"
+    },
+    {
+     "title": "호반 겨냥 조원태 \"실적 보면 어떤 사람인지 알 것\"",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-10T14:40:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367370"
+    },
+    {
+     "title": "조원태 회장, 호반 겨냥 \"꿈꾸는 사람 있고 준비된 사람이 있다\"",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-10T14:36:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306221"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청와대 문자 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T14:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,48 +94,48 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003165202?sid=102"
     },
     {
-     "title": "\"나 지금 상황 어떤가요?\" \"잘하고 계세요♥\"…한준호, 靑 관계자와 문...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-10T14:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045292?sid=100"
+     "title": "한준호, '靑관계자 추정 인사와 문자' 구설…\"송구하게 생각\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492921?sid=100"
     },
     {
-     "title": "\"나 지금 상황 어떤가요?\" \"잘하고 계세요\"…한준호, 靑 관계자와 휴대...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014376938?sid=100"
+     "title": "‘희대의 탄핵’ 파장은?…한준호에 “잘하고 계셔요♥” 임명 강행 예...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311186?sid=100"
     }
    ]
   },
   {
-   "keyword": "양경수, 민주노총 첫 3선",
+   "keyword": "현대건설 GS칼텍스 8연승 저지",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T13:59:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주노총 첫 3선 위원장 양경수",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-10T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571724?sid=102"
+     "title": "'조던 맹활약' 현대건설, GS건설 완파…'임재영 폭발' 대한항공 승리",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T14:34:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935123"
     },
     {
-     "title": "민주노총 양경수 체제 3년 더…경사노위 복귀 재추진할 듯",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691721?sid=102"
+     "title": "'메가 손가락 골절인데' 7연승 선두 잡았다! 현대건설 대반전, GS칼텍스...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-10T14:27:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/108/0003494645"
     },
     {
-     "title": "양경수, 민주노총 첫 3선 위원장 당선‥\"사회적 교섭 추진\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-10T14:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541386?sid=102"
+     "title": "\"리시브 안받으니 편하긴 해요\" GS칼텍스 8연승 저지 주역 현대건설 조...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-10T13:54:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004132327"
     }
    ]
   },
@@ -111,10 +144,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T13:44:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T14:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,77 +170,13 @@
      "link": "https://m.entertain.naver.com/article/440/0000056018"
     }
    ]
-  },
-  {
-   "keyword": "슈화",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T13:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이들 슈화, 겨드랑이 체모 합성에 \"거지 같은 인생 재밌어졌냐\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014376946"
-    },
-    {
-     "title": "아이들 슈화, 악의적 합성 게시물에 직접 일침 \"거지같은 인생 재밌어졌...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T14:00:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110321477383"
-    },
-    {
-     "title": "아이들 슈화, 합성 사진에 직접 대응",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T13:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298421"
-    }
-   ]
-  },
-  {
-   "keyword": "기억부부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T13:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아내엔 무심, AI엔 다정..서장훈 \"27기 '기억 부부', 난생 처음 보는 캐...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-10T14:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494644"
-    },
-    {
-     "title": "'기억 부부' 남편 \"난 계좌이체 못해\"…서장훈 쓴소리",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T14:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009339176"
-    },
-    {
-     "title": "\"둘 중 하나가 미치긴 했다\"…'이혼숙려캠프' 서장훈X이동건, 기억부부...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T13:54:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298436"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
-  "matched": 662,
-  "avgLeadMin": 542,
+  "flagged": 1347,
+  "matched": 661,
+  "avgLeadMin": 543,
   "recent": [
    {
     "keyword": "뮤즈",
