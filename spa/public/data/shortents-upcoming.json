@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T09:40:57.341Z",
+ "builtAt": "2026-12-10T09:51:01.317Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 68,
-   "press": 59,
-   "firstArticleAt": "2026-12-10T09:17:00.000Z",
+   "articles90": 87,
+   "recent20": 70,
+   "press": 47,
+   "firstArticleAt": "2026-12-10T09:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵안 가결 직무정지",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-10T09:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261210027091685"
+     "title": "헌정사 첫 대법원장 탄핵심판 개시",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94269"
     },
     {
-     "title": "오세훈, 與 주도 대법원장 탄핵안 가결에 \"'민주' 간판 달고 '반민주' 길...",
+     "title": "'헌정사상 첫 대법원장 탄핵소추'에 김민석 \"헌법재판소가 엄중한 판단...",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165161?sid=102"
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165164?sid=100"
     },
     {
-     "title": "조희대 대법원장 탄핵안, 찬성169표로 국회 통과…헌재 탄핵 심판으로(...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-10T09:40:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449036"
+     "title": "헌정사 첫 대법원장 탄핵안 국회 통과…경주 출신 조희대 직무정지·헌...",
+     "press": "idaegu.com",
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667660"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 6,
+   "articles90": 74,
+   "recent20": 2,
    "press": 45,
    "firstArticleAt": "2026-12-10T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한진칼 지분 경쟁에 조원태 \"항공업 꿈꾸는 사람과 준비된 사람 달라\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T09:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445065?sid=101"
+    },
     {
      "title": "조원태 \"대한항공, 세계 어디에도 뒤지지 않는 항공사로\"",
      "press": "fnnews.com",
@@ -65,44 +71,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-10T09:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005364444?sid=101"
-    },
-    {
-     "title": "\"난 준비된 사람\"… '지분 매입' 호반에 '한 방' 날린 조원태",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617539?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "대한항공 무인기 개발",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 37,
-   "firstArticleAt": "2026-12-10T08:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대한항공, 유가·환율 이중고 속 실적 방어 원동력은 [TF현장]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560650?sid=101"
-    },
-    {
-     "title": "[비즈+]항공기 만들고 고치고 하늘길 연결까지…대한항공, 사업 영토 넓...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-10T09:32:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121299"
-    },
-    {
-     "title": "[현장] 군용기 정비부터 무인기 개발까지…대한항공, 항공우주 매출 1조...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-10T09:28:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261210500359"
     }
    ]
   },
@@ -111,24 +79,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 8,
-   "press": 34,
-   "firstArticleAt": "2026-12-10T08:11:00.000Z",
+   "articles90": 53,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-10T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "북, 이틀 연속 탄도미사일 발사...'한미 NCG 회의'에 불만?",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-10T09:38:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
-    },
     {
      "title": "靑, 北 탄도미사일 발사에 긴급안보상황점검회의…즉각 중단 촉구",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-10T09:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165157?sid=100"
+    },
+    {
+     "title": "북, 이틀 연속 탄도미사일 발사...'한미 NCG 회의'에 불만?",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-12-10T09:38:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
     },
     {
      "title": "北, 동해상으로 또 SRBM 발사…G20 앞두고 이틀 연속 도발(종합2보)",
@@ -139,17 +107,55 @@
    ]
   },
   {
+   "keyword": "김민석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 37,
+   "recent20": 22,
+   "press": 21,
+   "firstArticleAt": "2026-12-10T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'헌정사상 첫 대법원장 탄핵소추'에 김민석 \"헌법재판소가 엄중한 판단...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165164?sid=100"
+    },
+    {
+     "title": "조희대 탄핵안에 투표하는 김민석-신장식",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219187?sid=100"
+    },
+    {
+     "title": "김민석, 曺 탄핵안 가결 “엄중한 헌재 판단 내려주길”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-10T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163640?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "이재명 대통령 발언",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 19,
    "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T08:11:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-10T08:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령 \"균형발전, 지방정부 역할 중요…지방의회도 내실화해야\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560652?sid=100"
+    },
     {
      "title": "李대통령, G20정상회의서 트럼프 만난다",
      "press": "fnnews.com",
@@ -161,12 +167,6 @@
      "press": "gokorea.kr",
      "publishedAt": "2026-12-10T09:16:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888859"
-    },
-    {
-     "title": "이 대통령, 4대 지방협의체에 \"태양광 발전사업 대대적 추진하자\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T09:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409612?sid=100"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 17,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T08:11:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-10T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,77 +203,12 @@
    ]
   },
   {
-   "keyword": "선관위 개표상황표 위조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T08:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선관위 특검 첫 구속기소, '개표상황표 위조' 경기 광주 선관위 직원",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-10T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002469953?sid=102"
-    },
-    {
-     "title": "선관위 특검 1호 기소, 교육감 개표상황표 위조 직원",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108777"
-    },
-    {
-     "title": "선관위특검, '개표상황표 위조' 광주선관위 직원 구속기소",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-10T09:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888866"
-    }
-   ]
-  },
-  {
-   "keyword": "벤투 감독 전북 선임",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T08:13:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-10T09:34:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
-    },
-    {
-     "title": "\"안녕하세요~\" 파울루 벤투 감독, 태극마크 대신 '전북' 지휘봉",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T09:26:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/437/0000524980"
-    },
-    {
-     "title": "벤투 사단, 전북현대 사령탑으로 화려한 복귀",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-10T09:10:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892875"
-    }
-   ]
-  },
-  {
    "keyword": "경찰 계급",
    "sources": [
     "daum"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 0,
    "press": 12,
    "firstArticleAt": "2026-12-10T08:26:00.000Z",
    "exclusive": false,
@@ -300,34 +235,99 @@
    ]
   },
   {
+   "keyword": "선관위 개표상황표 위조",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-10T08:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선관위 특검 첫 구속기소, '개표상황표 위조' 경기 광주 선관위 직원",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-10T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002469953?sid=102"
+    },
+    {
+     "title": "선관위 특검 1호 기소, 교육감 개표상황표 위조 직원",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-10T09:26:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108777"
+    },
+    {
+     "title": "선관위특검, '개표상황표 위조' 광주선관위 직원 구속기소",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-10T09:24:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888866"
+    }
+   ]
+  },
+  {
    "keyword": "미노이, DJ 펌킨 저격",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-10T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"경찰서 안 가려고\" 미노이, '광고 노쇼' 논란 2년 만에 돌연 DJ 펌킨 저...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-10T09:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005651937"
+    },
+    {
+     "title": "미노이, 광고 노쇼→진정성 논란→소속사 대표 저격까지…\"경찰서 안 가...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-10T09:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411374"
+    },
+    {
      "title": "미노이, '광고 노쇼 논란' 2년 만에 DJ 펌킨 공개 저격 \"경찰서 안 가려...",
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-10T09:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000643407"
+    }
+   ]
+  },
+  {
+   "keyword": "벤투 감독 전북 선임",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T08:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "벤투, K리그1 전북 지휘봉...지도력 입증 과제",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T09:34:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004497"
     },
     {
-     "title": "'광고 촬영 노쇼 논란' 미노이, DJ 펌킨 공개 저격 \"진짜 나빠\"",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T09:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110319834914"
+     "title": "\"안녕하세요~\" 파울루 벤투 감독, 태극마크 대신 '전북' 지휘봉",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T09:26:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/437/0000524980"
     },
     {
-     "title": "미노이, '광고 노쇼 사건' 후 또 DJ 펌킨 저격 \"오빠 잘 지내요?\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-10T08:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000055957"
+     "title": "벤투 사단, 전북현대 사령탑으로 화려한 복귀",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-10T09:10:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892875"
     }
    ]
   },
@@ -360,102 +360,6 @@
      "press": "ggilbo.com",
      "publishedAt": "2026-12-10T09:04:00.000Z",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198842"
-    }
-   ]
-  },
-  {
-   "keyword": "방사선사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T08:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"병원장에 불만 품어\"… 환자 주사액에 락스·세제 섞은 방사선사 구속",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970724?sid=102"
-    },
-    {
-     "title": "주사액에 락스 섞은 방사선사 구속...\"도주 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445061?sid=102"
-    },
-    {
-     "title": "[속보]‘락스 주사액’ 방사선사 구속…법원 “도주 우려”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-10T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423660?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "잠수함",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T08:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-10T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364414?sid=101"
-    },
-    {
-     "title": "李 대통령, 다음 주 페루 방문…남미 첫 잠수함 수출 등 'K-방산' 본계약...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-10T08:38:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261210173341986120ae620e86_1"
-    },
-    {
-     "title": "하토야마 전 日총리 “한국 핵잠수함 추진 안 하는 게 좋겠다”",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-10T08:32:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776430"
-    }
-   ]
-  },
-  {
-   "keyword": "박진영 독립유공자 후손",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T08:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박진영, 독립유공자 후손 위해 5100만원 기부...'유퀴즈' 상금 포함",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-10T08:52:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307809"
-    },
-    {
-     "title": "[영상클립] 독립유공자 후손에 5100만원 기부한 박진영…김유정은 일본...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-10T08:34:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518906"
-    },
-    {
-     "title": "'유퀴즈' 상금에 사비 더했다…박진영, 독립유공자 후손에 5100만 원 쾌척...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-10T08:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110319442799"
     }
    ]
   },
@@ -522,11 +426,43 @@
      "link": "https://m.entertain.naver.com/article/477/0000643397"
     }
    ]
+  },
+  {
+   "keyword": "잠수함",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T08:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-10T09:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364414?sid=101"
+    },
+    {
+     "title": "李 대통령, 다음 주 페루 방문…남미 첫 잠수함 수출 등 'K-방산' 본계약...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-10T08:38:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261210173341986120ae620e86_1"
+    },
+    {
+     "title": "하토야마 전 日총리 “한국 핵잠수함 추진 안 하는 게 좋겠다”",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-10T08:32:00.000Z",
+     "link": "https://www.kyeongin.com/article/1776430"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1355,
+  "flagged": 1350,
   "matched": 650,
   "avgLeadMin": 511,
   "recent": [
