@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T22:17:10.857Z",
+ "builtAt": "2026-12-10T22:27:14.589Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "네타냐후",
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 42,
-   "recent20": 9,
+   "articles90": 41,
+   "recent20": 6,
    "press": 37,
-   "firstArticleAt": "2026-12-10T20:54:00.000Z",
+   "firstArticleAt": "2026-12-10T20:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "19년 집권한 네타냐후 결국 실각…최장수 총리가 권력을 잃은 이유",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T22:16:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182282"
+     "title": "이스라엘 아이젠코트 새 정부 출범…19년 집권 네타냐후 실각",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-10T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123365?sid=104"
     },
     {
-     "title": "이스라엘 네타냐후 시대 막 내려… 아이젠코트 새 총리 취임",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T22:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456625"
+     "title": "이스라엘 아이젠코트 정부 출범...'19년 집권' 네타냐후 실각",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T22:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445262?sid=104"
     },
     {
-     "title": "실각된 네타냐후 이스라엘 총리 \"새 연정 생각보다 빨리 무너질 것\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617675?sid=104"
+     "title": "이스라엘 아이젠코트, 58대 50 의회 신임 얻어 총리 취임…네타냐후 실...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-10T22:20:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004550"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-10T20:54:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-10T20:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -68,10 +68,10 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005617675?sid=104"
     },
     {
-     "title": "이스라엘 네타냐후 실각⋯참모총장 출신 아이젠코트 총리 취임",
-     "press": "etoday.co.kr",
+     "title": "이스라엘 15대 총리에 아이젠코트 … 19년 네타냐후 시대 막 내려",
+     "press": "newdaily.co.kr",
      "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659631"
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150012.html"
     }
    ]
   },
@@ -83,11 +83,17 @@
    ],
    "articles90": 18,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-10T20:53:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-10T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "위성락 \"한미, 핵잠·농축·재처리 협의 신속 재개 합의\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445260?sid=104"
+    },
     {
      "title": "위성락 \"미국과 핵잠·농축 협의 재개...전작권 생산적 논의\"",
      "press": "womennews.co.kr",
@@ -99,108 +105,38 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-10T22:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000548774?sid=101"
-    },
-    {
-     "title": "위성락 “美와 핵잠 협의 신속 재개키로...한미관계, 긍정 궤도”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691765?sid=104"
     }
    ]
   },
   {
-   "keyword": "젠슨 황 불륜 판단착오",
+   "keyword": "한준호 과장 의혹 사과",
    "sources": [
     "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T20:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황 \"불륜은 안보상 판단 착오\"…中 밀수 막기 위해 AI 칩 소유권 유...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T21:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211065355649"
-    },
-    {
-     "title": "\"불륜은 안보상 판단착오\"…열흘새 3번 청문회 불려 나온 젠슨 황",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-10T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275818?sid=104"
-    },
-    {
-     "title": "“불륜은 안보상 판단착오” 고개 숙인 젠슨 황…칩 밀반입 의혹에 트럼...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-10T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735562?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "띠별 운세",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 띠별 운세] 2026년 12월 11일 금요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-10T21:56:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772348"
-    },
-    {
-     "title": "[AI] 오늘으 띠별 운세...2026.12.11(금요일)",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-10T21:30:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69309"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 11일 (금) 띠별운세 '이번 주를 산뜻하게 마...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-10T21:20:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105053"
-    }
-   ]
-  },
-  {
-   "keyword": "다리오 아모데이 CEO 선정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T21:00:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "타임지 '2026년 올해의 인물'에 앤트로픽 CEO 다리오 아모데이 선정",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-10T22:16:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602956"
+     "title": "\"왜 과거를 부풀릴까\"…공직 검증 논란으로 본 '자기과장'의 심리 기전",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377090?sid=100"
     },
     {
-     "title": "美타임 '올해의 인물' 앤트로픽 CEO 다리오 아모데이",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-10T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548780?sid=104"
+     "title": "[초점] 사과로 넘기기엔 너무 많은 의혹…한준호, 장관 자질·신뢰성 시...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-10T22:10:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103030"
     },
     {
-     "title": "美타임 '올해의 인물' 앤트로픽 CEO 아모데이...\"AI시대 예언자\"",
+     "title": "野 \"국민에 사과하고 사퇴하라\"…한준호 \"능력은 자부, 신뢰 쌓겠다\"",
      "press": "slist.kr",
-     "publishedAt": "2026-12-10T21:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788899"
+     "publishedAt": "2026-12-10T21:54:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=788900"
     }
    ]
   },
@@ -210,12 +146,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-10T20:50:00.000Z",
+   "firstArticleAt": "2026-12-10T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "11월 美소비자물가 3.7%↑…기름값 떨어져도 밥상물가 고공행진",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T22:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165232?sid=104"
+    },
     {
      "title": "美 물가 둔화에도 뉴욕증시 흔들…고금리 장기화에 세계경제 긴장",
      "press": "geconomy.co.kr",
@@ -227,85 +169,15 @@
      "press": "news2day.co.kr",
      "publishedAt": "2026-12-10T21:22:00.000Z",
      "link": "https://www.news2day.co.kr/article/20261210500062"
-    },
-    {
-     "title": "美 물가·긴축 공포에 뉴욕증시 급락…코스피 하방압력",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-10T20:50:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734384"
-    }
-   ]
-  },
-  {
-   "keyword": "법안",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T20:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵안 통과시킨 민주당…남겨진 건 법안 '전면 필버'",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165213?sid=100"
-    },
-    {
-     "title": "18년간 비만 법안 '30.2%' 입법 결실···통합 관리체계는 미완성",
-     "press": "monews.co.kr",
-     "publishedAt": "2026-12-10T20:58:00.000Z",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416324"
-    },
-    {
-     "title": "'여의도 먹구름' 약사사회 관심 법안 처리도 '시계 제로'",
-     "press": "kpanews.co.kr",
-     "publishedAt": "2026-12-10T20:56:00.000Z",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551195"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 해명과 사과 반복",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T21:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 이력 번복·청탁 의혹에 범여권도 “사퇴”…고심 깊어진 靑",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691763?sid=100"
-    },
-    {
-     "title": "'해명에 정정 거듭' 한준호 청문회…국민의힘 낙마 총공세에 진심어린 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165218?sid=100"
-    },
-    {
-     "title": "말 아끼던 靑, 내부선 '하트 문자'까지…한준호 거취는 '청문회 뒤 여론...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165211?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1341,
-  "matched": 653,
-  "avgLeadMin": 518,
+  "flagged": 1338,
+  "matched": 649,
+  "avgLeadMin": 495,
   "recent": [
    {
     "keyword": "BWF 월드투어 파이널스",
