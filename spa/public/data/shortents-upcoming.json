@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T02:38:12.842Z",
+ "builtAt": "2026-12-10T02:48:15.616Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 2,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "한준호 후보자 인사청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 92,
+   "recent20": 92,
+   "press": 36,
+   "firstArticleAt": "2026-12-10T02:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "순경 다음 경위? 경찰 계급 모르는 한준호에 野 \"어지간하면 그만두라\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144022?sid=100"
+    },
+    {
+     "title": "진종오 “태권도 3단 맞나” 추궁…한준호 “사실관계 달라”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735269?sid=100"
+    },
+    {
+     "title": "생각에 잠긴 한준호 행정안전부 장관 후보자",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003164877?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 집값 하락",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-10T01:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"강남 중심 집값 하락 확산 … 시장 급격한 변동 가능성 유의...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-10T02:26:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467731"
+    },
+    {
+     "title": "이 대통령 “강남 등 집값 하락 확산…변동성 극심은 투기적 요소 때문...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488164?sid=100"
+    },
+    {
+     "title": "이 대통령 \"강남 등 집값하락 확산…급격한 변동 가능성 유의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934867?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "방사선사 락스 주사액",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T01:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "환자 주사액에 락스 섞은 방사선사…\"병원장에 불만\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-10T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275698?sid=102"
+    },
+    {
+     "title": "주사액에 '락스' 섞은 30대 방사선사 구속 기로",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444835?sid=102"
+    },
+    {
+     "title": "환자 7명 맞은 주사액에 락스·세제…30대 방사선사 구속기로",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691446?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "출근하는 조희대 대법원장",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-10T01:11:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,6 +136,104 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-10T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014374831?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "위철환 중앙선관위원장 직무대행",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-10T01:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선관위 특검, '활동비 의혹' 위철환 참고인 소환",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T02:22:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546654"
+    },
+    {
+     "title": "선관위 특검 '활동비 부당 지급 의혹' 위철환 선관위원장 대행 소환 조...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-10T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000524888?sid=102"
+    },
+    {
+     "title": "특검, '활동비 의혹' 위철환 선관위원장 대행 참고인 조사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541217?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "주호영",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T01:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[시포TV] 주호영, 한준호에 \"경찰관 계급도 모르면서 무슨 전문성?\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-10T02:44:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368753"
+    },
+    {
+     "title": "한준호, 경찰 계급도 제대로 못 맞혀…주호영 \"더 욕보지 말고 그만두라...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-10T02:40:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=173893"
+    },
+    {
+     "title": "\"경찰 계급도 모르면서 무슨 전문성?\" 한준호 자질 직격한 주호영",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218906?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "경제",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 11,
+   "press": 10,
+   "firstArticleAt": "2026-12-10T02:40:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "이형일 경제부총리 \"증안펀드 차질없이 가동 준비\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-10T02:46:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630754"
+    },
+    {
+     "title": "대구광역시 수성구, '사회연대경제 활성화 유공' 대구시장 기관 표창…...",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-10T02:46:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772268"
+    },
+    {
+     "title": "[아유경제_부동산] LH '청약플러스', IT 서비스관리 국제표준 인증 획득",
+     "press": "areyou.co.kr",
+     "publishedAt": "2026-12-10T02:46:00.000Z",
+     "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100227"
     }
    ]
   },
@@ -66,20 +260,20 @@
      "title": "개인정보 유출 대응 기술지원 협의회",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-10T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490953?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016490948?sid=100"
     },
     {
-     "title": "개인정보 유출 대응 기술지원 협의회, 발언하는 송경희 개인정보보호위...",
+     "title": "개인정보 유출 대응 기술지원 협의회 주재하는 송경희 위원장",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T01:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000513"
+     "link": "https://www.newspim.com/news/view/20261210000511"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
+  "flagged": 1334,
   "matched": 670,
   "avgLeadMin": 522,
   "recent": [
