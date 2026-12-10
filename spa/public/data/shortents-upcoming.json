@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T13:22:29.662Z",
+ "builtAt": "2026-12-10T13:32:33.985Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,52 +13,53 @@
   {
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 75,
+   "articles90": 67,
    "recent20": 8,
-   "press": 44,
-   "firstArticleAt": "2026-12-10T11:54:00.000Z",
+   "press": 41,
+   "firstArticleAt": "2026-12-10T12:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당 “조희대 회견은 구구절절 변명…반성문 내놓아야”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-10T13:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003768898?sid=100"
+     "title": "曺 대법원장 탄핵에 갈라진 충청 정가…與 \"헌법적 책임\" vs 野 \"사법권 ...",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-10T13:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195208?sid=100"
     },
     {
-     "title": "헌정사 첫 대법원장 탄핵심판 개시…사건번호 ‘2026헌나1’",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T13:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063996?sid=100"
+     "title": "외신, 조희대 탄핵 가결 주목…“한국 여당-사법부 갈등 심화”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T13:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311175?sid=104"
     },
     {
-     "title": "'조희대 탄핵' 외신도 촉각…\"삼권분립 훼손 우려\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-10T13:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275808?sid=104"
+     "title": "사법부 수장까지 탄핵…조희대 대법원장 탄핵안 국회 통과",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-10T13:23:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326020"
     }
    ]
   },
   {
-   "keyword": "김여정 핵보유국 지위",
+   "keyword": "김여정 한미NCG 반발",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 24,
+   "articles90": 11,
    "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-10T11:53:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-10T12:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김여정 \"핵보유국 지위 절대 불가침\"…한·미 비핵화 기조 반발",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-10T13:18:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323828&inflow=N"
+     "title": "김여정 “핵보유국 지위, 절대불가침…대북정책 실패 증거”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T13:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839213?sid=100"
     },
     {
      "title": "김여정, 한미NCG회의에 강력반발…\"핵보유국지위 절대불가침\"",
@@ -75,46 +76,14 @@
    ]
   },
   {
-   "keyword": "북한 미사일 발사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T11:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한 김여정, 한미 NCG회의에 강력 반발…\"핵보유국 지위 절대 불가침\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409655?sid=102"
-    },
-    {
-     "title": "北, G20 목전 탄도미사일 도발에 담화까지…\"비핵화 운운, 뻔뻔\"(종합3보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492875?sid=100"
-    },
-    {
-     "title": "일본 방위성 \"北, 탄도미사일 최소 2발 발사\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219228?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 청와대 문자 논란",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T12:01:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T12:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,13 +113,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 2,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-10T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이들 슈화 “거지 같은 인생 괜찮냐” 겨드랑이 체모 합성 사진에 분...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-10T13:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546279"
+    },
     {
      "title": "아이들 슈화, 악의적 합성 사진에 \"네 인생 재밌어졌냐\" 일침",
      "press": "celuvmedia.com",
@@ -162,18 +137,13 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-10T13:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005652136"
-    },
-    {
-     "title": "슈화, 악의적 합성편집 SNS 계정에 분노…\"거지같은 네 인생 재밌냐?\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T12:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132319"
     }
    ]
   },
   {
    "keyword": "이 대통령, 13~19일 G20 순방 참석",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -204,138 +174,42 @@
    ]
   },
   {
-   "keyword": "제주 실종 허위종결 사건",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T12:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주 '장모씨 실종·사망 사건'…\"타살 혐의점 없어\" 종결",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935090?sid=161"
-    },
-    {
-     "title": "실종 허위 종결 여성 사망... 경찰 \"범죄 혐의점 없어\"",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-10T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087848?sid=102"
-    },
-    {
-     "title": "제주 30대 여성 실종 사건‥타살 혐의점 없어 수사 마무리",
-     "press": "jejumbc.com",
-     "publishedAt": "2026-12-10T12:02:00.000Z",
-     "link": "https://jejumbc.com/NewsArticle/878234"
-    }
-   ]
-  },
-  {
-   "keyword": "탄도미사일이면 이틀 연속",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 동해상으로 또 탄도미사일 발사…G20 앞두고 이틀 무력 시위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-10T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935088?sid=161"
-    },
-    {
-     "title": "北, 또 탄도미사일 발사… 이틀 연속 도발",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182208?sid=100"
-    },
-    {
-     "title": "북한 이틀 연속 탄도미사일 발사…미한일 “안보리 결의 위반·도발 중...",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-10T11:59:00.000Z",
-     "link": "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html"
-    }
-   ]
-  },
-  {
-   "keyword": "이종임 요리연구가",
+   "keyword": "경찰 계급",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T11:54:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'특종세상' 요리연구가 이종임 근황 공개…딸 향한 후회 고백",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-10T12:06:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306481"
+     "title": "경찰 계급도 모르는 한준호…“순경 다음은, 경위…?”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839212?sid=100"
     },
     {
-     "title": "원조 요리연구가 이종임, 딸 박보경 어린 시절 상처에 '눈물'",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T11:56:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778634"
+     "title": "경찰계급, 순경 다음 경위?...전문성도 도마에",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T13:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445154?sid=102"
     },
     {
-     "title": "특종세상 이종임, 딸 박보경과 근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-10T11:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612100303"
-    }
-   ]
-  },
-  {
-   "keyword": "BWF 월드투어 파이널스",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 2,
-   "firstArticleAt": "2026-12-10T11:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나 조",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492902"
-    },
-    {
-     "title": "BWF 월드투어 파이널스 조별리그 2차전 나선 이소희-백하나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492901"
-    },
-    {
-     "title": "BWF 월드투어 파이널스 조별리그 2차전 치르는 이소희-백하나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T13:07:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016492898"
+     "title": "[김종석의 리포트]경찰 계급도 조정교부금도 몰랐다",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370373?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
-  "matched": 650,
+  "flagged": 1345,
+  "matched": 649,
   "avgLeadMin": 516,
   "recent": [
    {
