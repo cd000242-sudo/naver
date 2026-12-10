@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T23:27:38.127Z",
+ "builtAt": "2026-12-10T23:37:41.791Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,148 +8,92 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이스라엘 정권교체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-10T21:58:00.000Z",
+   "articles90": 24,
+   "recent20": 6,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"트럼프, 아이젠코트 이스라엘 신임 총리와 통화...수주 내 회동\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T23:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000101"
+    },
+    {
+     "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…“탁월한 총리될 것”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311296?sid=104"
+    },
     {
      "title": "트럼프, 이스라엘 새 총리 아이젠코트와 통화…\"훌륭하게 일할 것\"",
      "press": "slist.kr",
      "publishedAt": "2026-12-10T23:26:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=788964"
-    },
-    {
-     "title": "트럼프, 이스라엘 아이젠코트에 축하 전화…\"탁월한 총리될 것\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493079?sid=104"
-    },
-    {
-     "title": "'굿바이 네타냐후'... 아이젠코트 새정권 출범으로 이스라엘 정권교체",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-10T23:20:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890357"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵심판 진행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-10T22:00:00.000Z",
+   "articles90": 21,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-10T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌정 초유 대법원장 탄핵심판 본격화…오늘 주심 배당",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-10T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123368?sid=102"
+     "title": "[국민의 시선] 조희대 대법원장 탄핵…사법부를 견제하는 국회, 그 국회...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-10T23:34:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519069"
     },
     {
-     "title": "국회서 헌재로 넘어간 조희대 대법원장 탄핵안…민주당의 노림수 셋",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T23:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453945?sid=100"
+     "title": "헌재, 조희대 '파면 심리' 착수…전산 추첨으로 사건 배정",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-10T23:34:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231070"
     },
     {
-     "title": "조희대 탄핵안 가결 하루 만…오늘 헌재서 결정되는 중요한 절차",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T23:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182295"
-    }
-   ]
-  },
-  {
-   "keyword": "위성락 핵잠 협의 재개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-10T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "위성락 \"한미, 핵잠·핵연료농축 협의 신속히 재개하기로\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T23:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211080537714"
-    },
-    {
-     "title": "韓美, 핵추진 잠수함·핵연료 농축·재처리 협의 신속 재개 합의",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-10T23:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74277"
-    },
-    {
-     "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445267?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "비핵화는 우리의 적",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T21:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 \"비핵화는 위헌\"…한미 NCG 회의 결과 강력 반발",
+     "title": "헌재, 조희대 탄핵심판 착수…주심 재판관 지정",
      "press": "jnilbo.com",
-     "publishedAt": "2026-12-10T23:13:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092256"
-    },
-    {
-     "title": "北외무성 \"비핵화는 위헌\"…한미 NCG에 핵사용 교리 발동 거론",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T23:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211075650689"
-    },
-    {
-     "title": "北외무성도 한미NCG회의에 반발…“비핵화는 위헌이자 우리의 적”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-10T22:48:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110014?mtm_campaign=naver"
+     "publishedAt": "2026-12-10T23:33:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092260"
     }
    ]
   },
   {
    "keyword": "김지수",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T22:06:00.000Z",
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'여행사 대표' 김지수, 프라하 원룸 공개…\"남자 하숙생 같은 집…온수...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T23:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009339365"
+    },
     {
      "title": "은퇴 안 했다던 김지수, 프라하선 여행사 대표…원룸은 “남자 하숙생 ...",
      "press": "mk.co.kr",
@@ -161,54 +105,87 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-10T22:38:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96720"
-    },
-    {
-     "title": "'음주운전' 김지수, 韓 떠나 프라하 원룸살이…\"그냥 막산다\" ('김지수'...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-10T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788464"
     }
    ]
   },
   {
-   "keyword": "트럼프, 미중 무역휴전 연장",
+   "keyword": "비핵화는 우리의 적",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T21:58:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-10T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 내년 1월 만료 미중 무역휴전에 \"연장할 것\"",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-10T23:14:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148199"
+     "title": "북한 외무성 \"비핵화는 위헌이며 우리의 적\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560702?sid=100"
     },
     {
-     "title": "미, 고물가·긴축 우려에 뉴욕증시 급락...트럼프 \"미중 무역휴전 연장...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T22:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445263?sid=104"
+     "title": "北 \"비핵화는 위헌\"…한미 NCG 회의 결과 강력 반발",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-10T23:13:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092256"
     },
     {
-     "title": "[이슈분석] '트럼프식 다자주의' 시험대 G20 임박…미중회담 주목",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-10T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548776?sid=101"
+     "title": "北외무성 \"비핵화는 위헌\"…한미 NCG에 핵사용 교리 발동 거론",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-10T23:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211075650689"
+    }
+   ]
+  },
+  {
+   "keyword": "위성락 한미, 핵잠 신속 재개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T22:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓美, 핵추진 잠수함·핵연료 농축·재처리 협의 신속 재개 합의",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-10T23:10:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74277"
+    },
+    {
+     "title": "위성락 “한미 핵잠·농축·재처리 협의 신속 재개 합의…방미해 2차 회...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-10T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735586?sid=100"
+    },
+    {
+     "title": "위성락 \"美와 핵잠·핵연료 농축 협의 신속 재개 합의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935191?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 646,
-  "avgLeadMin": 483,
+  "flagged": 1328,
+  "matched": 644,
+  "avgLeadMin": 485,
   "recent": [
+   {
+    "keyword": "슈화",
+    "hitKeyword": "슈화 합성사진 일침",
+    "hitAt": "2026-12-11T08:30:00+09:00",
+    "leadMin": 507
+   },
    {
     "keyword": "다리오 아모데이 앤트로픽 CEO",
     "hitKeyword": "아모데이 올해의 인물",
@@ -262,12 +239,6 @@
     "hitKeyword": "민주노총 양경수 당선",
     "hitAt": "2026-12-11T06:30:00+09:00",
     "leadMin": 387
-   },
-   {
-    "keyword": "조원태 한진그룹 회장",
-    "hitKeyword": "조원태 합병 소회",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 367
    }
   ]
  }
