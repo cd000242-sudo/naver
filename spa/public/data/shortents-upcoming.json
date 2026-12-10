@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T13:32:33.985Z",
+ "builtAt": "2026-12-10T13:42:37.789Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,65 +13,32 @@
   {
    "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 67,
-   "recent20": 8,
-   "press": 41,
-   "firstArticleAt": "2026-12-10T12:04:00.000Z",
+   "articles90": 62,
+   "recent20": 9,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T12:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "曺 대법원장 탄핵에 갈라진 충청 정가…與 \"헌법적 책임\" vs 野 \"사법권 ...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-10T13:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195208?sid=100"
+     "title": "외신, 조희대 탄핵안 가결 주목···“한국 정치 양극화·사법부 갈등 ...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T13:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488383?sid=100"
     },
     {
-     "title": "외신, 조희대 탄핵 가결 주목…“한국 여당-사법부 갈등 심화”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-10T13:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311175?sid=104"
+     "title": "與, '탄핵 사유 반박' 조희대에 \"변명 아닌 반성문 내놔야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935109?sid=100"
     },
     {
-     "title": "사법부 수장까지 탄핵…조희대 대법원장 탄핵안 국회 통과",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-10T13:23:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326020"
-    }
-   ]
-  },
-  {
-   "keyword": "김여정 한미NCG 반발",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T12:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김여정 “핵보유국 지위, 절대불가침…대북정책 실패 증거”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-10T13:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839213?sid=100"
-    },
-    {
-     "title": "김여정, 한미NCG회의에 강력반발…\"핵보유국지위 절대불가침\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-10T12:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982152?sid=100"
-    },
-    {
-     "title": "김여정 한미 핵협의그룹 반발…“핵보유국 지위, 절대불가침 실체”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836365?sid=100"
+     "title": "'曺탄핵소추안 가결' 대법원장 직무정지 사태 현실화",
+     "press": "ujeil.com",
+     "publishedAt": "2026-12-10T13:36:00.000Z",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396814"
     }
    ]
   },
@@ -81,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T12:11:00.000Z",
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"잘하고 계셔요♥\"…한준호, 청문회 도중 청와대와 주고받은 문자 보니",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063758?sid=100"
+    },
     {
      "title": "한준호, 정회 중 '청와대 문자' 포착...부인하다 \"송구\"",
      "press": "ytn.co.kr",
@@ -98,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T13:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935104?sid=100"
-    },
-    {
-     "title": "청문회 중 “잘하고 계셔요” 문자, 한준호 “청와대 관계자 맞다. 송구...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-10T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053960?sid=102"
     }
    ]
   },
@@ -116,7 +83,7 @@
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-10T12:12:00.000Z",
+   "firstArticleAt": "2026-12-10T12:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -127,16 +94,16 @@
      "link": "https://m.entertain.naver.com/article/241/0003546279"
     },
     {
+     "title": "아이들 슈화, 겨드랑이 털 합성 사진에 ...\"인생 재밌어졌냐\" 댓글 등판",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T13:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005453866"
+    },
+    {
      "title": "아이들 슈화, 악의적 합성 사진에 \"네 인생 재밌어졌냐\" 일침",
      "press": "celuvmedia.com",
      "publishedAt": "2026-12-10T13:18:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1796907721532404007"
-    },
-    {
-     "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T13:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652136"
     }
    ]
   },
@@ -147,12 +114,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-10T12:09:00.000Z",
+   "firstArticleAt": "2026-12-10T12:17:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, G20 정상회의 참석 위해 미국·페루·캐나다 순방길…트...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-10T13:34:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325972"
+    },
     {
      "title": "李대통령, G20 참석차 미주 순방…트럼프와 정상회담?",
      "press": "pressian.com",
@@ -164,12 +137,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-10T12:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409657?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 참석차 13~19일 순방...페루 공식 방문도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445136?sid=100"
     }
    ]
   },
@@ -204,73 +171,105 @@
      "link": "https://n.news.naver.com/mnews/article/449/0000370373?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "국회 정문에 차량",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-10T12:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[김종석의 샷]국회 정문 앞에서 차량 ‘펑’",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T12:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370381?sid=102"
+    },
+    {
+     "title": "\"조희대 탄핵 반대\"…尹 지지자, 국회 앞 분신",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656630?sid=102"
+    },
+    {
+     "title": "50대 남성, 국회 앞서 차 몰고 분신 시도",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-10T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488366?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
-  "matched": 649,
-  "avgLeadMin": 516,
+  "flagged": 1344,
+  "matched": 658,
+  "avgLeadMin": 548,
   "recent": [
+   {
+    "keyword": "강원 16강 진출",
+    "hitKeyword": "레알 챔스 16강 직행",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 9988
+   },
+   {
+    "keyword": "강원 2-0 프놈펜 16강 진출",
+    "hitKeyword": "레알 챔스 16강 직행",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 9546
+   },
+   {
+    "keyword": "정비사업 활성화 촉구",
+    "hitKeyword": "대한항공 정비사업",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 3529
+   },
+   {
+    "keyword": "사업",
+    "hitKeyword": "대한항공 정비사업",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 2041
+   },
+   {
+    "keyword": "대한항공 무인기 개발",
+    "hitKeyword": "대한항공 정비사업",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 229
+   },
+   {
+    "keyword": "10대 여성 다리 장난이었다",
+    "hitKeyword": "구로 10대 여성 추락",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 138
+   },
+   {
+    "keyword": "10대 여성 다리 아래",
+    "hitKeyword": "구로 10대 여성 추락",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 68
+   },
+   {
+    "keyword": "양경수 민주노총 3선",
+    "hitKeyword": "양경수 민주노총 당선",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "10대 여성 다리 장난",
+    "hitKeyword": "구로 10대 여성 추락",
+    "hitAt": "2026-12-10T22:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "기사",
     "hitKeyword": "청담동 배달기사 집단행동",
     "hitAt": "2026-12-10T22:00:00+09:00",
     "leadMin": 3771
-   },
-   {
-    "keyword": "양경수 민주노총 위원장 3선",
-    "hitKeyword": "양경수 민주노총 당선",
-    "hitAt": "2026-12-10T22:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "방사선사",
-    "hitKeyword": "락스 주사 방사선사 구속",
-    "hitAt": "2026-12-10T21:30:00+09:00",
-    "leadMin": 290
-   },
-   {
-    "keyword": "주사액에 락스 섞은 방사선사",
-    "hitKeyword": "락스 주사 방사선사 구속",
-    "hitAt": "2026-12-10T21:30:00+09:00",
-    "leadMin": 129
-   },
-   {
-    "keyword": "벤투 감독",
-    "hitKeyword": "벤투 전북 감독 선임",
-    "hitAt": "2026-12-10T21:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "파르나스호텔 고객정보 유출",
-    "hitKeyword": "롯데온 고객정보 유출",
-    "hitAt": "2026-12-10T21:00:00+09:00",
-    "leadMin": 3620
-   },
-   {
-    "keyword": "주사액 락스 방사선사 구속",
-    "hitKeyword": "주사액 락스 혼입 구속",
-    "hitAt": "2026-12-10T21:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "락스 섞은 방사선사 구속",
-    "hitKeyword": "주사액 락스 혼입 구속",
-    "hitAt": "2026-12-10T21:00:00+09:00",
-    "leadMin": 38
-   },
-   {
-    "keyword": "개인정보",
-    "hitKeyword": "롯데온 개인정보 유출",
-    "hitAt": "2026-12-10T20:30:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "고발당한 한준호 민주당",
-    "hitKeyword": "미 민주당 AI 규제 추진",
-    "hitAt": "2026-12-10T20:00:00+09:00",
-    "leadMin": 7097
    }
   ]
  }
