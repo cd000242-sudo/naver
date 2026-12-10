@@ -8,11 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
+          "keyword": "주사액에 락스 섞은 방사선사 구속",
+          "title": "주사액에 락스 섞은 방사선사 구속",
+          "rawKeyword": "주사액에 락스 섞은 방사선사 구속",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "주사액에 락스",
+            "주사액 락스",
+            "주사액 락스 혼입",
+            "락스 주사액",
+            "구속 뜻",
+            "구속적부심",
+            "구속적부심 뜻",
+            "구속복"
+          ],
+          "expansionSeed": "주사액"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
           "keyword": "조희대 대법원장 탄핵 소추",
           "title": "조희대 대법원장 탄핵 소추",
           "rawKeyword": "조희대 대법원장 탄핵 소추",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "조희대 탄핵",
@@ -27,13 +48,108 @@
           "expansionSeed": "조희대"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "국회 정문에 차량",
+          "title": "국회 정문에 차량",
+          "rawKeyword": "국회 정문에 차량",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "국회의원 선거",
+            "국회의사당",
+            "국회전자청원",
+            "국회의원",
+            "국회의장",
+            "국회도서관",
+            "국회 본회의",
+            "국회 프락치 사건"
+          ],
+          "expansionSeed": "국회"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "미국 11월 CPI",
+          "title": "미국 11월 CPI",
+          "rawKeyword": "미국 11월 CPI",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "미국 11월 cpi",
+            "미국 11월 cpi 발표",
+            "미국 11월 cpi 예상",
+            "미국 11월 cpi 전망",
+            "미국 11월 cpi 발표 시간",
+            "미국 11월 cpi 예상치",
+            "미국 11월 cpi 발표일",
+            "미국 11월 cpi 발표 일정"
+          ],
+          "expansionSeed": "미국 11월 CPI"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "이 대통령 13~19일 G20 순방 참석",
+          "title": "이 대통령 13~19일 G20 순방 참석",
+          "rawKeyword": "이 대통령 13~19일 G20 순방 참석",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "역대 대통령 순서",
+            "대통령 임기",
+            "대통령 지지율",
+            "대통령선거",
+            "대통령 월급",
+            "대통령 순서",
+            "대통령 비서실장",
+            "미국 대통령"
+          ],
+          "expansionSeed": "대통령"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "20대 장난 10대 다리 아래",
+          "title": "20대 장난 10대 다리 아래",
+          "rawKeyword": "20대 장난 10대 다리 아래",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "20대 대통령",
+            "20대 여자 선물",
+            "20대클럽",
+            "20대 여배우",
+            "20대 사망",
+            "20대 암",
+            "20대 여자 가방",
+            "산아래"
+          ],
+          "expansionSeed": "20대"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "임호선",
+          "title": "임호선",
+          "rawKeyword": "임호선",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": []
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "한준호 청와대 문자 논란",
           "title": "한준호 청와대 문자 논란",
           "rawKeyword": "한준호 청와대 문자 논란",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "한준호 나무위키",
@@ -48,162 +164,46 @@
           "expansionSeed": "한준호"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "현대건설 GS칼텍스 8연승 저지",
-          "title": "현대건설 GS칼텍스 8연승 저지",
-          "rawKeyword": "현대건설 GS칼텍스 8연승 저지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "현대건설 배구단",
-            "현대건설주가",
-            "현대건설 조던",
-            "현대건설기계",
-            "현대건설 채용",
-            "현대건설 아파트",
-            "현대건설 연봉",
-            "현대건설 메가"
-          ],
-          "expansionSeed": "현대건설"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "슈화 국적",
-          "title": "슈화",
-          "rawKeyword": "슈화",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "아이들 슈화",
-            "슈화 나무위키",
-            "슈화 국적",
-            "슈화 드레스",
-            "슈화 피부",
-            "여자아이들 슈화",
-            "슈화 영화",
-            "슈화 사주"
-          ],
-          "expansionSeed": "슈화"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "북한 미사일 발사",
-          "title": "북한 미사일 발사",
-          "rawKeyword": "북한 미사일 발사",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "북한 미사일 발사 도발",
-            "북한 미사일 발사 빈도",
-            "북한 미사일 발사하는 꿈",
-            "북한 미사일 발사 횟수",
-            "북한 미사일 발사 현황"
-          ],
-          "expansionSeed": "북한 미사일 발사"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "속초 음식영화제 시작",
-          "title": "속초 음식영화제 시작",
-          "rawKeyword": "속초 음식영화제 시작",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "속초국제음식영화제",
-            "속초음식영화제",
-            "속초 날씨",
-            "속초 맛집",
-            "속초 가볼만한곳",
-            "속초 중앙시장",
-            "속초 호텔",
-            "속초 숙소"
-          ],
-          "expansionSeed": "속초"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "김여정 핵보유국 지위",
-          "title": "김여정 핵보유국 지위",
-          "rawKeyword": "김여정 핵보유국 지위",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "김여정 쿠데타",
-            "북한 김여정",
-            "김여정 자녀",
-            "김정은 김여정",
-            "김여정 머리띠",
-            "김여정 사정없이",
-            "김여정 나무위키",
-            "김여정 스위스"
-          ],
-          "expansionSeed": "김여정"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "케이시 델라 로사",
-          "title": "케이시 델라 로사",
-          "rawKeyword": "케이시 델라 로사",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "케이시 노래",
-            "케이시 콘서트",
-            "케이시텍",
-            "케이시 포켓몬",
-            "에도가와 케이시",
-            "케이시에스",
-            "케이시스",
-            "로사비누"
-          ],
-          "expansionSeed": "케이시"
-        },
-        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "제주 실종 허위종결 사건",
-          "title": "제주 실종 허위종결 사건",
-          "rawKeyword": "제주 실종 허위종결 사건",
+          "keyword": "손태진",
+          "title": "손태진",
+          "rawKeyword": "손태진",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "제주 4.3 사건",
-            "제주 날씨",
-            "제주항공",
-            "제주 항공권",
-            "제주 가볼만한곳",
-            "제주 렌트카",
-            "제주 맛집",
-            "제주반도체"
+            "손태진 갤러리",
+            "손태진 콘서트",
+            "손태진의 트로트 라디오",
+            "손태진팬카페",
+            "손태진 라디오",
+            "손태진 나무위키",
+            "가수 손태진",
+            "손태진갤"
           ],
-          "expansionSeed": "제주"
+          "expansionSeed": "손태진"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "BWF 월드투어 파이널스",
-          "title": "BWF 월드투어 파이널스",
-          "rawKeyword": "BWF 월드투어 파이널스",
+          "keyword": "서울 아파트값 2주 연속 하락",
+          "title": "서울 아파트값 2주 연속 하락",
+          "rawKeyword": "서울 아파트값 2주 연속 하락",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "bwf 월드투어 파이널스 일정"
+            "서울 아파트값 하락",
+            "아파트값 하락",
+            "서울 아파트값",
+            "서울 날씨",
+            "오늘 서울 날씨",
+            "서울 가볼만한곳",
+            "서울 놀거리",
+            "서울 팝업"
           ],
-          "expansionSeed": "BWF 월드투어 파이널스"
+          "expansionSeed": "서울"
         }
       ]
     },
@@ -214,95 +214,11 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "이종임 요리연구가",
-          "title": "이종임 요리연구가",
-          "rawKeyword": "이종임 요리연구가",
+          "keyword": "서명옥 국회의원",
+          "title": "서명옥 국회의원",
+          "rawKeyword": "서명옥 국회의원",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
-          "source": "daum",
-          "expansions": [
-            "이종임김치",
-            "이종임 포기김치",
-            "이종임 도가니탕",
-            "이종임김치 10키로",
-            "이종임 석박지",
-            "이종임간장게장",
-            "이종임요리",
-            "이종임모시잎송편"
-          ],
-          "expansionSeed": "이종임"
-        },
-        {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "차승원 닭곰탕 밥차 운영",
-          "title": "차승원 닭곰탕 밥차 운영",
-          "rawKeyword": "차승원 닭곰탕 밥차 운영",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "차승원 나무위키",
-            "차승원 와이프",
-            "차승원 영화",
-            "차승원 어느날",
-            "차승원 성대모사",
-            "차승원 자녀",
-            "차승원 드라마",
-            "차승원 폭군"
-          ],
-          "expansionSeed": "차승원"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "김여정 비핵화 목표 반발",
-          "title": "김여정 비핵화 목표 반발",
-          "rawKeyword": "김여정 비핵화 목표 반발",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "김여정 쿠데타",
-            "북한 김여정",
-            "김여정 자녀",
-            "김정은 김여정",
-            "김여정 머리띠",
-            "김여정 사정없이",
-            "김여정 나무위키",
-            "김여정 스위스"
-          ],
-          "expansionSeed": "김여정"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "rsv 바이러스",
-          "title": "rsv 바이러스",
-          "rawKeyword": "rsv 바이러스",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "rsv 바이러스 증상",
-            "rsv 바이러스 전염",
-            "rsv 바이러스 증상 성인",
-            "rsv 바이러스 검사 방법",
-            "RSV 바이러스 비용",
-            "rsv 바이러스 약",
-            "rsv 바이러스 회복기",
-            "rsv 바이러스 성인"
-          ],
-          "expansionSeed": "rsv 바이러스"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "이광희 국회의원",
-          "title": "이광희 국회의원",
-          "rawKeyword": "이광희 국회의원",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
           "source": "daum",
           "expansions": [
             "국회의원 선거",
@@ -317,13 +233,45 @@
           "expansionSeed": "국회의원"
         },
         {
-          "id": "daum-6",
-          "rank": 6,
+          "id": "daum-2",
+          "rank": 2,
+          "keyword": "양경수 민주노총 3선 당선",
+          "title": "양경수 민주노총 3선 당선",
+          "rawKeyword": "양경수 민주노총 3선 당선",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "민주노총 양경수",
+            "엄길용 양경수",
+            "당선무효",
+            "당선무효형",
+            "당선증",
+            "신춘문예 당선작",
+            "당선 뜻",
+            "트럼프 당선일"
+          ],
+          "expansionSeed": "양경수"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "기억부부",
+          "title": "기억부부",
+          "rawKeyword": "기억부부",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": []
+        },
+        {
+          "id": "daum-4",
+          "rank": 4,
           "keyword": "경찰 계급",
           "title": "경찰 계급",
           "rawKeyword": "경찰 계급",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 97,
           "source": "daum",
           "expansions": [
             "경찰 계급도",
@@ -338,13 +286,34 @@
           "expansionSeed": "경찰 계급"
         },
         {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "슈화 합성 사진",
-          "title": "슈화 합성 사진",
-          "rawKeyword": "슈화 합성 사진",
+          "id": "daum-5",
+          "rank": 5,
+          "keyword": "이종임 요리연구가",
+          "title": "이종임 요리연구가",
+          "rawKeyword": "이종임 요리연구가",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "이종임김치",
+            "이종임 포기김치",
+            "이종임 도가니탕",
+            "이종임김치 10키로",
+            "이종임 석박지",
+            "이종임간장게장",
+            "이종임요리",
+            "이종임모시잎송편"
+          ],
+          "expansionSeed": "이종임"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "슈화 합성 사진 분노",
+          "title": "슈화 합성 사진 분노",
+          "rawKeyword": "슈화 합성 사진 분노",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
           "source": "daum",
           "expansions": [
             "아이들 슈화",
@@ -359,67 +328,67 @@
           "expansionSeed": "슈화"
         },
         {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "윤남노 돌아온 취사병 출연",
+          "title": "윤남노 돌아온 취사병 출연",
+          "rawKeyword": "윤남노 돌아온 취사병 출연",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "윤남노 식당",
+            "윤남노 복담주",
+            "윤남노 서브웨이",
+            "윤남노 나무위키",
+            "윤남노 짜파게티",
+            "윤남노 노뜨르",
+            "윤남노 한입핫도그",
+            "윤남노 라면"
+          ],
+          "expansionSeed": "윤남노"
+        },
+        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "한지현 배우",
-          "title": "한지현 배우",
-          "rawKeyword": "한지현 배우",
+          "keyword": "홍창기 KIA 4년 100억 계약",
+          "title": "홍창기 KIA 4년 100억 계약",
+          "rawKeyword": "홍창기 KIA 4년 100억 계약",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "배우 한지현",
-            "한지현 배우",
-            "한지현 나무위키",
-            "무쇠소녀단 한지현",
-            "한지현 펜트하우스",
-            "한지현 쌍둥이",
-            "한지현 프로필",
-            "무쇠소년단 한지현"
-          ],
-          "expansionSeed": "한지현"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
-          "keyword": "천대엽 대행 체제",
-          "title": "천대엽 대행 체제",
-          "rawKeyword": "천대엽 대행 체제",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "daum",
-          "expansions": [
-            "천대엽 대법관",
-            "체제 뜻",
-            "체제 체재",
-            "유신체제",
-            "빈체제",
-            "유신체제 뜻",
-            "준4군체제",
-            "체재 체제"
-          ],
-          "expansionSeed": "천대엽"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "홍창기 KIA행",
-          "title": "홍창기 KIA행",
-          "rawKeyword": "홍창기 KIA행",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "daum",
-          "expansions": [
+            "계약직 4년",
             "홍창기 fa",
             "홍창기 기아",
             "홍창기 두산",
             "홍창기 나무위키",
             "홍창기 롯데",
             "홍창기 삼성",
-            "홍창기 한화",
-            "기아 홍창기"
+            "홍창기 한화"
           ],
           "expansionSeed": "홍창기"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "남영호 침몰 사건",
+          "title": "남영호 침몰 사건",
+          "rawKeyword": "남영호 침몰 사건",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "남영호 침몰",
+            "1970 남영호",
+            "1970년 남영호",
+            "사건번호조회",
+            "나의사건검색",
+            "사건반장",
+            "대법원 나의사건",
+            "법원 사건조회"
+          ],
+          "expansionSeed": "남영호"
         }
       ]
     },
@@ -430,11 +399,32 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "北 탄도미사일이면 도발",
+          "title": "北 탄도미사일이면 도발",
+          "rawKeyword": "北 탄도미사일이면 도발",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "도발 뜻",
+            "북한 도발",
+            "국지도발",
+            "아구도발",
+            "도발하다",
+            "도발적",
+            "목함지뢰 도발",
+            "도바리"
+          ],
+          "expansionSeed": "도발"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
           "keyword": "서영교 법사위원장 탄핵소추의결서",
           "title": "서영교 법사위원장 탄핵소추의결서",
           "rawKeyword": "서영교 법사위원장 탄핵소추의결서",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "nate",
           "expansions": [
             "서영교프로필",
@@ -449,88 +439,60 @@
           "expansionSeed": "서영교"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "민주노총 첫 3선",
-          "title": "민주노총 첫 3선",
-          "rawKeyword": "민주노총 첫 3선",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "민주노총 선거",
-            "민주노총 위원장 선거",
-            "민주노총 간첩",
-            "민주노총 위원장",
-            "민주노총 엄길용",
-            "민주노총 양경수",
-            "민주노총 서울본부",
-            "민주노총 투표"
-          ],
-          "expansionSeed": "민주노총"
-        },
-        {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "현대건설 GS칼텍스 저지",
-          "title": "현대건설 GS칼텍스 저지",
-          "rawKeyword": "현대건설 GS칼텍스 저지",
+          "keyword": "환자 섞은 방사선사",
+          "title": "환자 섞은 방사선사",
+          "rawKeyword": "환자 섞은 방사선사",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "현대건설 배구단",
-            "현대건설주가",
-            "현대건설 조던",
-            "현대건설기계",
-            "현대건설 채용",
-            "현대건설 아파트",
-            "현대건설 연봉",
-            "현대건설 메가"
+            "방사선사 락스",
+            "방사선사 국가고시",
+            "방사선사 연봉",
+            "대한방사선사협회",
+            "방사선사 채용",
+            "방사선사 자격증",
+            "강서구 방사선사",
+            "방사선사협회"
           ],
-          "expansionSeed": "현대건설"
+          "expansionSeed": "방사선사"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "김여정 핵보유국 지위",
-          "title": "김여정 핵보유국 지위",
-          "rawKeyword": "김여정 핵보유국 지위",
+          "keyword": "BWF 월드투어 파이널스",
+          "title": "BWF 월드투어 파이널스",
+          "rawKeyword": "BWF 월드투어 파이널스",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "김여정 쿠데타",
-            "북한 김여정",
-            "김여정 자녀",
-            "김정은 김여정",
-            "김여정 머리띠",
-            "김여정 사정없이",
-            "김여정 나무위키",
-            "김여정 스위스"
+            "bwf 월드투어 파이널스 일정"
           ],
-          "expansionSeed": "김여정"
+          "expansionSeed": "BWF 월드투어 파이널스"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "월드투어 파이널스 조별리그",
-          "title": "월드투어 파이널스 조별리그",
-          "rawKeyword": "월드투어 파이널스 조별리그",
+          "keyword": "전원주 유튜브 복귀",
+          "title": "전원주 유튜브 복귀",
+          "rawKeyword": "전원주 유튜브 복귀",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "쇼트트랙 월드투어",
-            "안세영 월드투어",
-            "dp월드투어",
-            "월드투어 파이널",
-            "아이유 월드투어",
-            "에이티즈 월드투어",
-            "bts 월드투어",
-            "방탄 월드투어 일정"
+            "전원주 별세",
+            "전원주 며느리별세",
+            "전원주 치매",
+            "전원주 하이닉스",
+            "전원주근황",
+            "전원주택",
+            "전원주 나무위키",
+            "전원주 재산"
           ],
-          "expansionSeed": "월드투어"
+          "expansionSeed": "전원주"
         }
       ]
     },
@@ -2040,11 +2002,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+          "title": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+          "rawKeyword": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+          "description": "스타뉴스 최신 기사 · '하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121022332979522",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "하반신마취",
+            "하반신마비",
+            "하반신마취 부작용",
+            "하반신마비 배변",
+            "하반신마비 가수",
+            "하반신 저림",
+            "하반신 마비 원인",
+            "하반신마비 재활"
+          ],
+          "expansionSeed": "하반신",
+          "ago": "4분 전",
+          "agoMinutes": 4,
+          "publishedLabel": "2026-12-10T14:04:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121022332979522_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\" 최신 이슈와 핵심 내용 정리",
+              "home": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\", '하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\" 관련 확인할 점",
+              "topic": "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121022332979522",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121022332979522_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'하반신 마비' 현대화, 10kg 감량한 근황..\"오히려 더 건강해졌어요\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-10T14:09:09.182Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+          "title": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+          "rawKeyword": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+          "description": "스타뉴스 최신 기사 · 연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121021483310074",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "kma 경시대회",
+            "씨름대회",
+            "마라톤대회",
+            "하이록스 대회",
+            "수영대회",
+            "롤 대회",
+            "체육대회",
+            "겨울잠자기대회"
+          ],
+          "expansionSeed": "연우",
+          "ago": "5분 전",
+          "agoMinutes": 5,
+          "publishedLabel": "2026-12-10T14:03:18.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121021483310074_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔' 최신 이슈와 핵심 내용 정리",
+              "home": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔', 연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔' 관련 확인할 점",
+              "topic": "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121021483310074",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121021483310074_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "연우, 대회 3일 앞두고 부상 악재..넘어져 호흡 곤란까지 '아찔'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-10T14:09:09.182Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "차승원 가라사대 \"조미료 멀리하지 마라\"..계량 없이 뚝딱 초간단 육개장 비법",
           "title": "차승원 가라사대 \"조미료 멀리하지 마라\"..계량 없이 뚝딱 초간단 육개장 비법",
           "rawKeyword": "차승원 가라사대 \"조미료 멀리하지 마라\"..계량 없이 뚝딱 초간단 육개장 비법",
           "description": "스타뉴스 최신 기사 · 차승원 가라사대 \"조미료 멀리하지 마라\"..계량 없이 뚝딱 초간단 육개장 비법",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121020072427604",
           "sourceLabel": "스타뉴스",
@@ -2059,8 +2137,8 @@
             "차승원 폭군"
           ],
           "expansionSeed": "차승원",
-          "ago": "12분 전",
-          "agoMinutes": 12,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-10T12:56:21.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121020072427604_1.jpg",
           "insight": {
@@ -2096,13 +2174,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "설인아, 제작진 경기 중단 권유에도 끝내 완주..\"자존심 상해서 안 되죠\"",
           "title": "설인아, 제작진 경기 중단 권유에도 끝내 완주..\"자존심 상해서 안 되죠\"",
           "rawKeyword": "설인아, 제작진 경기 중단 권유에도 끝내 완주..\"자존심 상해서 안 되죠\"",
           "description": "스타뉴스 최신 기사 · 설인아, 제작진 경기 중단 권유에도 끝내 완주..\"자존심 상해서 안 되죠\"",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121021323490276",
           "sourceLabel": "스타뉴스",
@@ -2117,8 +2195,8 @@
             "설인아 본명"
           ],
           "expansionSeed": "설인아",
-          "ago": "16분 전",
-          "agoMinutes": 16,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-10T12:51:39.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121021323490276_1.jpg",
           "insight": {
@@ -2154,13 +2232,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "차승원 표 김장 내공 폭발..\"이광수, 내 김치 가져가고 유재석에 명절 선물 보내\" 폭로까지",
           "title": "차승원 표 김장 내공 폭발..\"이광수, 내 김치 가져가고 유재석에 명절 선물 보내\" 폭로까지",
           "rawKeyword": "차승원 표 김장 내공 폭발..\"이광수, 내 김치 가져가고 유재석에 명절 선물 보내\" 폭로까지",
           "description": "스타뉴스 최신 기사 · 차승원 표 김장 내공 폭발..\"이광수, 내 김치 가져가고 유재석에 명절 선물 보내\" 폭로까지",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/10/2026121020065970762",
           "sourceLabel": "스타뉴스",
@@ -2175,8 +2253,8 @@
             "차승원 폭군"
           ],
           "expansionSeed": "차승원",
-          "ago": "17분 전",
-          "agoMinutes": 17,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-10T12:50:58.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121020065970762_1.jpg",
           "insight": {
@@ -2212,13 +2290,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "손담비, 보법이 다르다..\"마운자로 NO, 쌍꺼풀 재수술은 YES\" 화끈 고백",
           "title": "손담비, 보법이 다르다..\"마운자로 NO, 쌍꺼풀 재수술은 YES\" 화끈 고백",
           "rawKeyword": "손담비, 보법이 다르다..\"마운자로 NO, 쌍꺼풀 재수술은 YES\" 화끈 고백",
           "description": "스타뉴스 최신 기사 · 손담비, 보법이 다르다..\"마운자로 NO, 쌍꺼풀 재수술은 YES\" 화끈 고백",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121021125277006",
           "sourceLabel": "스타뉴스",
@@ -2233,8 +2311,8 @@
             "손담비 나무위키"
           ],
           "expansionSeed": "손담비",
-          "ago": "27분 전",
-          "agoMinutes": 27,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-10T12:40:41.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121021125277006_1.jpg",
           "insight": {
@@ -2270,13 +2348,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "설인아, 2위→6위 추락에 사족보행까지..\"이대로 무너질 수 없어\"",
           "title": "설인아, 2위→6위 추락에 사족보행까지..\"이대로 무너질 수 없어\"",
           "rawKeyword": "설인아, 2위→6위 추락에 사족보행까지..\"이대로 무너질 수 없어\"",
           "description": "스타뉴스 최신 기사 · 설인아, 2위→6위 추락에 사족보행까지..\"이대로 무너질 수 없어\"",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121020255616710",
           "sourceLabel": "스타뉴스",
@@ -2291,8 +2369,8 @@
             "설인아 본명"
           ],
           "expansionSeed": "설인아",
-          "ago": "53분 전",
-          "agoMinutes": 53,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-10T12:14:42.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121020255616710_1.jpg",
           "insight": {
@@ -2328,13 +2406,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'대세' 걸그룹 만났다..있지 채령·리센느 미나미, 역대급 비주얼 조합",
           "title": "'대세' 걸그룹 만났다..있지 채령·리센느 미나미, 역대급 비주얼 조합",
           "rawKeyword": "'대세' 걸그룹 만났다..있지 채령·리센느 미나미, 역대급 비주얼 조합",
           "description": "스타뉴스 최신 기사 · '대세' 걸그룹 만났다..있지 채령·리센느 미나미, 역대급 비주얼 조합",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121020330847863",
           "sourceLabel": "스타뉴스",
@@ -2349,8 +2427,8 @@
             "배달공제조합"
           ],
           "expansionSeed": "대세",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-10T12:06:19.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121020330847863_1.jpg",
           "insight": {
@@ -2386,13 +2464,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "조세호, 조폭 친분 논란 후 극심한 불안감 \"'9세 연하' 아내, 조심했으면 좋겠다고..\"",
           "title": "조세호, 조폭 친분 논란 후 극심한 불안감 \"'9세 연하' 아내, 조심했으면 좋겠다고..\"",
           "rawKeyword": "조세호, 조폭 친분 논란 후 극심한 불안감 \"'9세 연하' 아내, 조심했으면 좋겠다고..\"",
           "description": "스타뉴스 최신 기사 · 조세호, 조폭 친분 논란 후 극심한 불안감 \"'9세 연하' 아내, 조심했으면 좋겠다고..\"",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121019534233591",
           "sourceLabel": "스타뉴스",
@@ -2407,8 +2485,8 @@
             "조폭 사망"
           ],
           "expansionSeed": "조세호",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-10T11:34:26.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121019534233591_1.jpg",
           "insight": {
@@ -2444,13 +2522,13 @@
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "\"난 이혼 생각 없어\" 졸혼 제안 남편의 항변..양나래 변호사 \"유책사유 될까?\"",
           "title": "\"난 이혼 생각 없어\" 졸혼 제안 남편의 항변..양나래 변호사 \"유책사유 될까?\"",
           "rawKeyword": "\"난 이혼 생각 없어\" 졸혼 제안 남편의 항변..양나래 변호사 \"유책사유 될까?\"",
           "description": "스타뉴스 최신 기사 · \"난 이혼 생각 없어\" 졸혼 제안 남편의 항변..양나래 변호사 \"유책사유 될까?\"",
-          "priority": 93,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121019204797301",
           "sourceLabel": "스타뉴스",
@@ -2465,8 +2543,8 @@
             "생각 뜻"
           ],
           "expansionSeed": "이혼",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-10T11:11:32.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121019204797301_1.jpg",
           "insight": {
@@ -2500,125 +2578,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-10T13:09:38.570Z"
           }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-          "title": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-          "rawKeyword": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-          "description": "스타뉴스 최신 기사 · 김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121018440938747",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "김우빈 야구 드라마",
-            "김우빈 신민아",
-            "김우빈 나무위키",
-            "김우빈 투병",
-            "김우빈 드라마",
-            "김우빈 결혼식",
-            "김우빈 기프트",
-            "김우빈 향수"
-          ],
-          "expansionSeed": "김우빈",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-10T11:10:52.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121018440938747_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지 최신 이슈와 핵심 내용 정리",
-              "home": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지, 김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지 관련 확인할 점",
-              "topic": "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/10/2026121018440938747",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121018440938747_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김우빈, 야구장서 뽐낸 독보적 피지컬..팬들 손편지에 화답까지"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-10T13:09:38.570Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-          "title": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-          "rawKeyword": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-          "description": "스타뉴스 최신 기사 · 오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/10/2026121018581387319",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "오마이걸 효정의 볼륨을 높여요",
-            "오마이걸 효정",
-            "오마이걸 아린",
-            "오마이걸 승희",
-            "오마이걸 유아",
-            "오마이걸 지호",
-            "오마이걸 유빈",
-            "오마이걸 미미"
-          ],
-          "expansionSeed": "오마이걸",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-10T10:43:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121018581387319_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥 최신 이슈와 핵심 내용 정리",
-              "home": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥, 오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥 관련 확인할 점",
-              "topic": "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/10/2026121018581387319",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121018581387319_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "오마이걸 효정 \"다시 기억해 주고 올까 의문..\" 日 팬들 응원에 울컥"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-10T13:09:38.570Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-10T13:11:45.778Z"
+  "updatedAt": "2026-12-10T14:10:57.827Z"
 }
