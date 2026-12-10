@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T14:53:08.019Z",
+ "builtAt": "2026-12-10T15:03:12.680Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 52,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-10T13:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“조희대 인품 훌륭”… 칭찬하던 민주당, 1년 7개월 갈등 끝 ‘파국’",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-10T14:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890573?sid=102"
-    },
-    {
-     "title": "ICJ “조희대 탄핵 규탄... ‘사법부 독립’ 국제법 위배”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-10T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014670?sid=104"
-    },
-    {
-     "title": "참여연대 \"대법원장 탄핵 졸속 추진...사회적 갈등 우려\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445184?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 11월 CPI",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T13:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국증시 장초반 하락…CPI 예상 부합에도 AI 자금난 부담",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-10T14:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298446"
-    },
-    {
-     "title": "美 11월 소비자 물가 3.7% 상승…물가 상승 압박 지속(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339180?sid=104"
-    },
-    {
-     "title": "美 11월 CPI 전월비 0.1% 하락…연준 금리 인상 직후 물가 둔화 신호",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-10T14:10:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131565"
-    }
-   ]
-  },
-  {
-   "keyword": "전용기 한준호 청문회",
+   "keyword": "조희대 대법원장 탄핵소추안 가결",
    "sources": [
     "daum"
    ],
+   "articles90": 43,
+   "recent20": 7,
+   "press": 34,
+   "firstArticleAt": "2026-12-10T13:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 헌정 초유 대법원장 직무정지…헌재 ‘사법 독립’ 수호해야",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691723?sid=110"
+    },
+    {
+     "title": "조희대 없는 대법원…대법관 제청·전합·법관 인사 '안갯속'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-10T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560691?sid=102"
+    },
+    {
+     "title": "한국 헌정사상 첫 대법원장 탄핵소추안 가결…조희대 직무정지",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-10T15:00:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512180"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호, 청와대 문자 송구 인정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T13:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안장관 후보자 인사청문회…잇단 의혹 해명 속 적극 반박도(종...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-10T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165202?sid=102"
+    },
+    {
+     "title": "\"나 지금 상황 어떤가요?\" \"잘하고 계세요♥\"…한준호, 靑 관계자와 문...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-10T14:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045292?sid=100"
+    },
+    {
+     "title": "\"나 지금 상황 어떤가요?\" \"잘하고 계세요\"…한준호, 靑 관계자와 휴대...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014376938?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "양경수, 민주노총 첫 3선",
+   "sources": [
+    "nate"
+   ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-10T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, '야당 패싱' 초교 생기부 제출 논란에 \"사과\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T14:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210223537560"
+     "title": "민주노총 첫 3선 위원장 양경수",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-10T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571724?sid=102"
     },
     {
-     "title": "[정치 talk] 기승전 '난타전' 한준호 청문회",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-10T14:16:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108773"
+     "title": "민주노총 양경수 체제 3년 더…경사노위 복귀 재추진할 듯",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691721?sid=102"
     },
     {
-     "title": "‘골수기증’ 했다더니…한준호, 위증 지적에 “헌혈이었다”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-10T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003063998?sid=100"
+     "title": "양경수, 민주노총 첫 3선 위원장 당선‥\"사회적 교섭 추진\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T14:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541386?sid=102"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-10T13:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014376945"
+    },
     {
      "title": "이윤석, 고작 50대인데···탈모로 어머니까지 울렸다('갓경규')",
      "press": "osen.co.kr",
@@ -129,22 +135,98 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-10T14:04:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000056018"
+    }
+   ]
+  },
+  {
+   "keyword": "슈화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T13:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아이들 슈화, 겨드랑이 체모 합성에 \"거지 같은 인생 재밌어졌냐\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014376946"
     },
     {
-     "title": "‘54세’ 이윤석, 가발 벗은 ‘쌩머리’ 최초 공개…이경규도 충격받은...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-10T13:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154409"
+     "title": "아이들 슈화, 악의적 합성 게시물에 직접 일침 \"거지같은 인생 재밌어졌...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110321477383"
+    },
+    {
+     "title": "아이들 슈화, 합성 사진에 직접 대응",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T13:48:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298421"
+    }
+   ]
+  },
+  {
+   "keyword": "기억부부",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T13:42:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "아내엔 무심, AI엔 다정..서장훈 \"27기 '기억 부부', 난생 처음 보는 캐...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-10T14:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494644"
+    },
+    {
+     "title": "'기억 부부' 남편 \"난 계좌이체 못해\"…서장훈 쓴소리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009339176"
+    },
+    {
+     "title": "\"둘 중 하나가 미치긴 했다\"…'이혼숙려캠프' 서장훈X이동건, 기억부부...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T13:54:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298436"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
-  "matched": 661,
-  "avgLeadMin": 558,
+  "flagged": 1346,
+  "matched": 662,
+  "avgLeadMin": 542,
   "recent": [
+   {
+    "keyword": "뮤즈",
+    "hitKeyword": "메타 뮤즈 국내 출시",
+    "hitAt": "2026-12-11T00:00:00+09:00",
+    "leadMin": 923
+   },
+   {
+    "keyword": "미국 11월 CPI",
+    "hitKeyword": "미국 CPI 발표",
+    "hitAt": "2026-12-11T00:00:00+09:00",
+    "leadMin": 57
+   },
+   {
+    "keyword": "미국 11월 CPI 상승",
+    "hitKeyword": "미국 CPI 발표",
+    "hitAt": "2026-12-11T00:00:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "조원태 한진그룹 회장",
     "hitKeyword": "조원태 호반 견제",
@@ -176,12 +258,6 @@
     "leadMin": 7538
    },
    {
-    "keyword": "강원 16강 진출",
-    "hitKeyword": "레알 챔스 16강 직행",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 9988
-   },
-   {
     "keyword": "강원 2-0 프놈펜 16강 진출",
     "hitKeyword": "레알 챔스 16강 직행",
     "hitAt": "2026-12-10T22:30:00+09:00",
@@ -192,18 +268,6 @@
     "hitKeyword": "대한항공 정비사업",
     "hitAt": "2026-12-10T22:30:00+09:00",
     "leadMin": 3529
-   },
-   {
-    "keyword": "사업",
-    "hitKeyword": "대한항공 정비사업",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 2041
-   },
-   {
-    "keyword": "대한항공 무인기 개발",
-    "hitKeyword": "대한항공 정비사업",
-    "hitAt": "2026-12-10T22:30:00+09:00",
-    "leadMin": 229
    }
   ]
  }
