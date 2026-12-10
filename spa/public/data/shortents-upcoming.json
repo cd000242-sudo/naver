@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T02:58:19.611Z",
+ "builtAt": "2026-12-10T03:08:22.501Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,161 +13,194 @@
   {
    "keyword": "한준호 후보자 인사청문회",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 91,
-   "recent20": 91,
-   "press": 39,
-   "firstArticleAt": "2026-12-10T02:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “나에 대한 고발건, 행안부 장관돼도 적극 회피할 것···보고도...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488177?sid=100"
-    },
-    {
-     "title": "혁신당서도 한준호 사퇴 요구…황현선 \"어느 국민이 믿겠나\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-10T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144023?sid=100"
-    },
-    {
-     "title": "[포토] 선서하는 한준호 행정안전부 장관 후보자",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-10T02:54:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050156.html"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 14일 선고",
-   "sources": [
     "nate"
    ],
-   "articles90": 43,
-   "recent20": 6,
-   "press": 36,
-   "firstArticleAt": "2026-12-10T01:55:00.000Z",
+   "articles90": 95,
+   "recent20": 67,
+   "press": 38,
+   "firstArticleAt": "2026-12-10T02:45:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "대법원, 이상민 내란중요임무종사 상고심 14일 선고",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-10T02:56:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457503"
+     "title": "한준호 청문회 초반부터 공방…野 \"의혹만 수십개\"·與 \"누락이 은폐냐...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-10T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000934888?sid=100"
     },
     {
-     "title": "대법, '내란 중요임무 종사' 이상민 14일 선고…전합 아닌 소부(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337512?sid=102"
+     "title": "[포토] 자리 향하는 한준호 행안부 장관 후보자",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-10T03:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456300"
     },
     {
-     "title": "대법, 이상민 前행안장관 내란 상고심 14일 선고...구속만료 나흘 전",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-10T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617239?sid=102"
+     "title": "국회, 한준호 후보자 인사검증 치열",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-10T03:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777918"
     }
    ]
   },
   {
-   "keyword": "이재명 집값 하락",
+   "keyword": "제2우주센터 고흥 확정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 28,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고흥군, 1조 원대 제2우주센터 유치…우주산업 생태계 구축",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-10T03:02:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97212"
+    },
+    {
+     "title": "전남광주 고흥에 제2우주센터 유치 브리핑",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009337499?sid=102"
+    },
+    {
+     "title": "1조 원 규모 제2우주센터 유치한 고흥, 국가 우주산업 핵심거점 된다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-10T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839050?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "제네시스 g90",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 19,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "그릴 없애고 미래로 성큼…제네시스, '더 뉴 G90' 디자인 공개",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-10T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004218923?sid=101"
+    },
+    {
+     "title": "제네시스, 대형 세단 '더 뉴 G90' 내·외장 디자인 최초 공개",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-10T02:38:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454135"
+    },
+    {
+     "title": "[현대차기아] 제네시스, 5년 만에 G90 부분변경 모델 디자인 공개…현대...",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2026-12-10T02:26:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2410528"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 지지율",
    "sources": [
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-10T01:30:00.000Z",
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-10T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"집값 하락세 확산, 급격한 변동 대비해야\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-10T02:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240273"
+     "title": "[정당 지지율] 민주당 35% 유지·국힘 3%p 상승",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-10T03:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297994"
     },
     {
-     "title": "李대통령 \"강남 등 집값하락 확산 ... 시장 급격한 변동 가능성 유의\"",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-10T02:48:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134669"
+     "title": "이 대통령 지지율 43%...민주 35%·국힘 26% 등[NBS]",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-10T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395874?sid=100"
     },
     {
-     "title": "李대통령 \"강남 중심 집값 하락 확산 … 시장 급격한 변동 가능성 유의...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-10T02:26:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467731"
+     "title": "40·50대 빼고 모두 부정평가 우세…李대통령 지지율 43% [NBS]",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656488?sid=100"
     }
    ]
   },
   {
-   "keyword": "방사선사 락스 주사액",
+   "keyword": "한체코 원전 추진",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T01:35:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주사액에 락스·주방세제 섞은 방사선사…구속 갈림길",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453519?sid=102"
+     "title": "판 깨졌던 체코 원전 '2라운드' 막 올랐다 … 대우건설도 등판해 재도전",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-10T03:06:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050111.html"
     },
     {
-     "title": "주사액에 락스 섞은 방사선사, 구속심사 종료…울먹이며 \"죄송\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375042?sid=102"
+     "title": "한-체코 정부, 서울서 두코바니 원전 사업의지 재천명…하블리첵 제1 부...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-10T02:48:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261210500384"
     },
     {
-     "title": "환자 주사액에 락스 섞은 방사선사…\"병원장에 불만\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-10T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275698?sid=102"
+     "title": "한·체코 원전기업 1조 1500억 원 규모 협력…첨단산업으로 확대",
+     "press": "hellot.net",
+     "publishedAt": "2026-12-10T02:46:00.000Z",
+     "link": "https://www.hellot.net/news/article.html?no=117048"
     }
    ]
   },
   {
-   "keyword": "출근하는 조희대 대법원장",
+   "keyword": "차주영 유연석 로맨스",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T01:29:00.000Z",
-   "exclusive": false,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T01:40:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이르면 오늘 직무 정지 조희대 대법원장, 출근길 침묵",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-10T02:22:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546653"
+     "title": "70년대 톱배우, 50년 후 서울로...차주영X유연석 시대 초월 로맨스 '나의...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-10T03:04:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633074"
     },
     {
-     "title": "어쩌면 마지막 출근길?…탄핵안 표결 앞두고 침묵한 조희대",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063741?sid=100"
+     "title": "[공식] 유연석, '6살 연하' 차주영과 만난다…경호원 변신→50년 초월한...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-10T03:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788353"
     },
     {
-     "title": "탄핵안 표결 앞둔 조희대 대법원장… 침묵 유지 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014374831?sid=102"
+     "title": "차주영, ENA '나의 트로이카' 주연 확정",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-10T02:40:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612100198"
     }
    ]
   },
@@ -177,10 +210,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T01:33:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-10T01:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,112 +238,79 @@
    ]
   },
   {
-   "keyword": "주호영",
+   "keyword": "출근하는 조희대 대법원장",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T01:36:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[시포TV] 주호영, 한준호에 \"경찰관 계급도 모르면서 무슨 전문성?\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-10T02:44:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368753"
+     "title": "이르면 오늘 직무 정지 조희대 대법원장, 출근길 침묵",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-10T02:22:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546653"
     },
     {
-     "title": "한준호, 경찰 계급도 제대로 못 맞혀…주호영 \"더 욕보지 말고 그만두라...",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-10T02:40:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173893"
+     "title": "어쩌면 마지막 출근길?…탄핵안 표결 앞두고 침묵한 조희대",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063741?sid=100"
     },
     {
-     "title": "\"경찰 계급도 모르면서 무슨 전문성?\" 한준호 자질 직격한 주호영",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-10T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004218906?sid=100"
+     "title": "탄핵안 표결 앞둔 조희대 대법원장… 침묵 유지 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-10T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014374831?sid=102"
     }
    ]
   },
   {
-   "keyword": "차주영 유연석 로맨스",
+   "keyword": "정책조정회의 한병도 원내대표",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-10T01:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차주영, ENA '나의 트로이카' 주연 확정",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-10T02:40:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612100198"
-    },
-    {
-     "title": "차주영, 유연석 만난다..50년 시간 초월 시대 로맨스 '나의 트로이카' 출...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T02:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005651751"
-    },
-    {
-     "title": "차주영, ‘나의 트로이카’ 주연 천하영 役 낙점",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-10T02:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154284"
-    }
-   ]
-  },
-  {
-   "keyword": "경제",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T02:46:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-10T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "딜레마 빠진 韓경제… 긴축 급한데, 정부는 돈풀기",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-10T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839070?sid=101"
+     "title": "李정부 '촉법소년 연령' 하향 추진에 한병도 \"형법·소년법 개정 추진\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617237?sid=100"
     },
     {
-     "title": "[인사] 농협중앙회·농협경제지주",
-     "press": "ngetnews.com",
-     "publishedAt": "2026-12-10T02:56:00.000Z",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=556896"
+     "title": "한병도 \"대법원장 잘못에 눈감는 것이 삼권분립 아냐\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541228?sid=100"
     },
     {
-     "title": "李 \"급격한 부동산 시장 침체, 경제 전반에 큰 충격\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-10T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001082830?sid=100"
+     "title": "한병도 “조희대 탄핵안, 사법부 수장 개인 책임 묻는 것”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-10T02:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659303"
     }
    ]
   },
   {
    "keyword": "개인정보 유출 대응 협의회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T01:30:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-10T01:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -324,55 +324,35 @@
      "title": "개인정보 유출 대응 기술지원 협의회",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-10T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016490948?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016490947?sid=100"
     },
     {
-     "title": "개인정보 유출 대응 기술지원 협의회, 발언하는 송경희 위원장",
+     "title": "개인정보 유출 대응 기술지원 협의회 참석하는 송경희 개인정보보호위...",
      "press": "newspim.com",
      "publishedAt": "2026-12-10T01:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000509"
-    }
-   ]
-  },
-  {
-   "keyword": "정책조정회의 한병도 원내대표 발언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T01:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한병도 \"조희대 탄핵, 사법부 수장 개인의 헌법적 책임 문제\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-10T01:50:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323677&inflow=N"
-    },
-    {
-     "title": "한병도 \"조희대 탄핵은 사법부 수장 개인 책임 문제…국민의힘도 표결 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-10T01:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003164797?sid=100"
-    },
-    {
-     "title": "한병도 \"조희대 탄핵은 사법부 통제 아닌 개인의 헌법적 책임 문제\"",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-10T01:40:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321045"
+     "link": "https://www.newspim.com/news/view/20261210000504"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
-  "matched": 670,
-  "avgLeadMin": 522,
+  "flagged": 1334,
+  "matched": 669,
+  "avgLeadMin": 523,
   "recent": [
+   {
+    "keyword": "kia 타이거즈",
+    "hitKeyword": "KIA 홍창기 영입",
+    "hitAt": "2026-12-10T12:00:00+09:00",
+    "leadMin": 163
+   },
+   {
+    "keyword": "음바페 레알 마드리드, 아스널에 4-2 승리",
+    "hitKeyword": "레알 아스널전 승리",
+    "hitAt": "2026-12-10T12:00:00+09:00",
+    "leadMin": 62
+   },
    {
     "keyword": "나는 솔로",
     "hitKeyword": "나는솔로 34기 최종선택",
@@ -420,18 +400,6 @@
     "hitKeyword": "미국 기준금리 인상",
     "hitAt": "2026-12-10T09:30:00+09:00",
     "leadMin": 83
-   },
-   {
-    "keyword": "미국 금리 인상 필요",
-    "hitKeyword": "미국 기준금리 인상",
-    "hitAt": "2026-12-10T09:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "미국 금리 인상 전망",
-    "hitKeyword": "미국 기준금리 인상",
-    "hitAt": "2026-12-10T09:30:00+09:00",
-    "leadMin": 3
    }
   ]
  }
