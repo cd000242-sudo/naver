@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T05:59:26.951Z",
+ "builtAt": "2026-12-10T06:09:30.617Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,25 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "국회 정문 차량 화재",
+   "keyword": "국회 앞 차량 화재",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 85,
-   "recent20": 7,
-   "press": 55,
-   "firstArticleAt": "2026-12-10T04:36:00.000Z",
+   "articles90": 81,
+   "recent20": 4,
+   "press": 57,
+   "firstArticleAt": "2026-12-10T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회 앞 폭발 차량 운전자, SNS에 '조희대 탄핵 반대'…\"엄청 큰 '펑' 소...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-10T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014375815?sid=102"
+     "title": "'尹 지지' 50대, 국회 앞 분신시도로 심정지…태극기·호소문 발견",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144050?sid=102"
     },
     {
      "title": "[현장 포토] 비 내리는 국회 정문, 폭발음과 자욱한 연기로 아수라장",
@@ -35,202 +35,299 @@
      "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80166"
     },
     {
-     "title": "국회 앞 차량 화재로 50대 남성 병원 이송...경찰 경위 조사",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-10T05:52:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570286"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 아파트값 하락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 45,
-   "recent20": 10,
-   "press": 39,
-   "firstArticleAt": "2026-12-10T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 아파트값 2주째 하락…분당·과천도 내려",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-10T05:58:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55775"
-    },
-    {
-     "title": "서울 아파트값 2주 연속 하락…전셋값 상승폭은 확대",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-10T05:54:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251423"
-    },
-    {
-     "title": "[오늘의 그래픽] 서울 아파트값 '내리막'…2년 10개월 만에 최대 낙폭",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009338128?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵안 표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 38,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-10T04:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
      "title": "국회 앞 폭발 차량 운전자, SNS에 '조희대 탄핵 반대'…\"엄청 큰 '펑' 소...",
      "press": "newsis.com",
      "publishedAt": "2026-12-10T05:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014375815?sid=102"
-    },
-    {
-     "title": "법조인 159명, 조희대 탄핵안 철회 촉구… “탄핵은 마음에 들지 않는 판...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-10T05:48:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612101447062720b3279dfb36_12"
-    },
-    {
-     "title": "'조희대 탄핵안' 오늘 표결…與 내부서도 \"중대 위헌 논쟁 소지\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-10T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364234?sid=100"
     }
    ]
   },
   {
-   "keyword": "임웅순 외교장관 후보자",
+   "keyword": "수능 채점 결과 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 9,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T04:31:00.000Z",
-   "exclusive": false,
+   "articles90": 58,
+   "recent20": 12,
+   "press": 37,
+   "firstArticleAt": "2026-12-10T05:00:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 임웅순 외교장관 후보자, 질의에 답변",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T05:48:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456397"
+     "title": "수능 영어·국어 작년보다 쉬웠다…올해 정시 '수학 영향력' 커진다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-10T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005453642?sid=102"
     },
     {
-     "title": "[포토] 물 마시는 임웅순 장관 후보자",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T05:48:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456398"
+     "title": "올해 수능 만점자 4명…재학생·졸업생 각 2명",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-10T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370299?sid=102"
     },
     {
-     "title": "[포토] 답변하는 임웅순 외교장관 후보자",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-10T05:46:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456393"
+     "title": "평가원, 2027학년도 수능 채점 결과 영어 1등급 3.11→9.76%…정시 최상...",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518078"
     }
    ]
   },
   {
    "keyword": "한준호 경찰 계급 논란",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-10T04:30:00.000Z",
-   "exclusive": false,
+   "articles90": 27,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-10T04:43:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "박지원 \"민주당서 유일하게 내가 한준호 옹호하고 있지만...\"",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-10T05:58:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182137"
+     "title": "한준호, '이력 과장' 사과에도 자질·도덕성 논란 확산",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892707"
     },
     {
-     "title": "[고하승 칼럼] 한준호, 이쯤에서 물러나라",
-     "press": "siminilbo.co.kr",
-     "publishedAt": "2026-12-10T05:58:00.000Z",
-     "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160286211491569"
+     "title": "\"도덕 리스크에 흔들리는 리더십\"…한준호, 전문성 도마에 올라",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423445?sid=102"
     },
     {
-     "title": "한준호, 청문회서 '경찰 계급·조정교부금' 오답 진땀…육아휴직·이력...",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-10T05:54:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251424"
+     "title": "한준호 \"학력 콤플렉스 있었다\"…경찰 계급도 못 대",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-10T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167486?sid=100"
     }
    ]
   },
   {
    "keyword": "기아",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 21,
-   "recent20": 4,
+   "recent20": 3,
    "press": 20,
-   "firstArticleAt": "2026-12-10T04:38:00.000Z",
+   "firstArticleAt": "2026-12-10T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FA 홍창기, 4년 100억원에 기아 타이거즈行",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-10T06:08:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029614"
+    },
+    {
+     "title": "송호성 기아 사장, 지역 상생 앞장 ‘대통령 표창’",
+     "press": "news.dealsitetv.com",
+     "publishedAt": "2026-12-10T06:02:00.000Z",
+     "link": "https://news.dealsitetv.com/articles/179894"
+    },
     {
      "title": "기아대책 이상범 선교사, 해외봉사상 국무총리 표창",
      "press": "fnnews.com",
      "publishedAt": "2026-12-10T05:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005617376?sid=103"
-    },
-    {
-     "title": "송호성 기아 사장, 지역 상생 공로로 대통령 표창 수상",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-10T05:44:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434270"
-    },
-    {
-     "title": "한국앤컴퍼니그룹, 이동 취약계층에 기아 EV5 기증",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-10T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691517?sid=101"
     }
    ]
   },
   {
-   "keyword": "대전 강도살인 지성오 송치",
+   "keyword": "조희대 탄핵 반대 성명",
    "sources": [
     "signal.bz"
    ],
    "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-10T04:31:00.000Z",
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵안 표결 앞두고 변호사 159명 반대 성명…즉시 철회 촉구",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-10T06:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778259"
+    },
+    {
+     "title": "전직 대법관·검찰총장 등 \"대법원장 탄핵은 헌정 파괴\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541276?sid=102"
+    },
+    {
+     "title": "前 대법관·검찰총장 등 법조원로들, 曺 대법원장 탄핵 철회 촉구",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-10T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001210803?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강기둥 쌍둥이 아빠 됐다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-10T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전서 61만원 뺏고 30대 여성 살해한 지성오 구속 송치",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T05:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261210143722304"
+     "title": "강기둥, 쌍둥이 아빠됐다…\"다감이 발 툭, 다정이 발 쏙\"[셀럽톡]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1796878916532377005"
     },
     {
-     "title": "대전 강도살인 피의자 지성오 구속 송치",
+     "title": "강기둥, 결혼 2년 만에 쌍둥이 형제 아빠 됐다…\"12월 4일생\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T06:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009338191"
+    },
+    {
+     "title": "강기둥, 결혼 2년 만에 쌍둥이 아빠 됐다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-10T06:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006423433"
+    }
+   ]
+  },
+  {
+   "keyword": "AMRO 내년 성장률 전망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T05:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AMRO \"한국 내년 4.0% 성장...AI 호황을 일자리·소득으로“",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-10T05:50:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74258"
+    },
+    {
+     "title": "AMRO, 내년 韓 성장률 2.7→4.0% 대폭 상향…\"반도체 호황, 가계 온기는...",
      "press": "newspim.com",
-     "publishedAt": "2026-12-10T05:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261210000849"
+     "publishedAt": "2026-12-10T05:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261210000851"
     },
     {
-     "title": "대전 강도살인 피의자 지성오 구속 송치…집행유예 기간 중 범행",
+     "title": "AMRO, 한국 경제성장률 올해 3.9%·내년 4.0%",
+     "press": "taxtimes.co.kr",
+     "publishedAt": "2026-12-10T05:34:00.000Z",
+     "link": "https://www.taxtimes.co.kr/news/article.html?no=278192"
+    }
+   ]
+  },
+  {
+   "keyword": "장학금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-10T04:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국립목포대, 재학생 1인당 장학금 435만 원",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-10T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123326?sid=102"
+    },
+    {
+     "title": "청양사랑인재육성장학회, '故 명위진 뜻 기려'... 46명에 장학금",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518889"
+    },
+    {
+     "title": "NH농협은행 충남 아산시조합운영협의회, 아산시미래장학회에 장학금 1천...",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-10T06:04:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116849"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 지방시대엑스포",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T05:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "추경호 대구시장과 악수하는 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016491836?sid=100"
+    },
+    {
+     "title": "2026 대한민국 지방시대 엑스포 개막식 퍼포먼스 하는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009338114?sid=100"
+    },
+    {
+     "title": "기념사 하는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009338118?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박상용 검사 징계위 출석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T05:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대북송금 수사' 박상용 징계위 출석…\"대통령 재판 무력화 우려\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-10T05:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656528?sid=102"
+    },
+    {
+     "title": "박상용, 법무부 징계위 출석…\"이재명 재판 무력화 우려\"",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T05:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560461?sid=102"
+     "publishedAt": "2026-12-10T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560486?sid=102"
+    },
+    {
+     "title": "박상용 검사, 검사징계위 출석...\"징계 부당성 소명\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T05:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002444943?sid=102"
     }
    ]
   },
@@ -239,13 +336,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-10T04:32:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-10T04:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "아디다스코리아, 대리점 상품 주문 제한에 과징금 2억5500만원",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156530"
+    },
     {
      "title": "KB증권, 강진두 단독 체제로… 과징금 부담 속 리더십 교체",
      "press": "biztribune.co.kr",
@@ -257,155 +360,59 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-10T05:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005617364?sid=101"
-    },
-    {
-     "title": "공정위, '대리점 상품 주문 제한한' 아디다스코리아에 과징금 부과",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-10T05:46:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065590306630721"
     }
    ]
   },
   {
-   "keyword": "수능 영어 1등급 9.76% 증가",
+   "keyword": "신동, 테슬라 개조 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수능 상위권 국어보다 수학에서 갈릴 듯⋯ \"수학 고득점자, 교체지원 유...",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-10T05:58:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261210500323"
-    },
-    {
-     "title": "수능 영어·국어 지난해보다 쉬웠다…수학·탐구영역 대입 변수",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-10T05:46:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092084"
-    },
-    {
-     "title": "수능 영어 1등급 9.76%…지난해보다 3배 이상 늘었다",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-10T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195129?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "강기둥 쌍둥이 아빠 됐다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-10T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강기둥, 결혼 2년만 쌍둥이 형제 품에 안았다 \"다정다감\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-10T05:56:00.000Z",
-     "link": "http://www.joynews24.com/view/2036048"
-    },
-    {
-     "title": "'김수현 친구' 강기둥, 쌍둥이 아빠 됐다...결혼 2년 만 결실 [RE:스타]",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-10T05:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411321"
-    },
-    {
-     "title": "‘재벌집’ 강기둥 쌍둥이 아빠 됐다…결혼 2년만 경사",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-10T05:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196001"
-    }
-   ]
-  },
-  {
-   "keyword": "장학금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-10T04:44:00.000Z",
-   "exclusive": false,
+   "press": 9,
+   "firstArticleAt": "2026-12-10T04:45:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "양산시 지적직 공무원 모임, 장학금 100만원 기탁",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-10T05:46:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=591250"
+     "title": "“광고하다가 걸린 거지 뭐” 신동, 테슬라 불법 개조 사과했지만‥“...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-10T06:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815609"
     },
     {
-     "title": "제천시학원연합회, 학생 3곳 '반딧불 장학금' 300만원 전달",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T05:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778168"
+     "title": "슈주 신동, 테슬라 후진 경고음 끄고 시연하다…논란 일자 \"너무 몰랐다...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-10T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063747?sid=102"
     },
     {
-     "title": "[포토뉴스] 화천렌탈 대표 군인재육성재단에 장학금 기탁",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-10T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236940?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "안창호 인권위원장 사퇴 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T04:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘안창호 사퇴’ 요구 속…올해 ‘인권의 날’ 기념식도 갈등·충돌",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T05:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836255?sid=102"
-    },
-    {
-     "title": "\"사퇴하라\" vs \"수호하라\"…인권의 날 기념식서 또 충돌[사진잇슈]",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970630?sid=102"
-    },
-    {
-     "title": "[포토] 인권의 날 기념식서 벌어진 아수라장…안창호 사퇴 촉구·지지 단...",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-10T05:32:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259488"
+     "title": "신동, “신기함만으로 영상 만들어…” 테슬라 모듈 논란에 고개 숙여 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-10T05:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001286873"
     }
    ]
   },
   {
    "keyword": "삼성-구글 AI 안경",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-10T04:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "60조 AI 안경 시장 열린다…삼성·구글 연합군 출격에 증강현실株 '함박...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512977"
+    },
     {
      "title": "[ET특징주]자이언트스텝, 삼성 AI 안경 출시에 상승세",
      "press": "etnews.com",
@@ -417,12 +424,38 @@
      "press": "whitepaper.co.kr",
      "publishedAt": "2026-12-10T05:18:00.000Z",
      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269643"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 등급컷",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T05:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2027 수능 성적표, 내일(11일)부터 배부 시작... 등급컷은?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-10T06:06:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198794"
     },
     {
-     "title": "젠틀몬스터와 만난 삼성·구글 협업 AI 안경 출시",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009337831?sid=101"
+     "title": "2027 수능, 과탐 이탈-사탐·제2외국어로 '쏠림'",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-10T06:00:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94248"
+    },
+    {
+     "title": "2027학년도 수능 등급컷 발표일 언제? 성적통지일 12월 11일...성적표 확...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-10T05:24:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379222"
     }
    ]
   },
@@ -431,10 +464,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-10T04:39:00.000Z",
+   "firstArticleAt": "2026-12-10T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -461,10 +494,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 647,
-  "avgLeadMin": 493,
+  "flagged": 1318,
+  "matched": 646,
+  "avgLeadMin": 491,
   "recent": [
+   {
+    "keyword": "5호선 운행 중단",
+    "hitKeyword": "5호선 화재",
+    "hitAt": "2026-12-10T15:00:00+09:00",
+    "leadMin": 333
+   },
    {
     "keyword": "신동, 테슬라 개조 사과",
     "hitKeyword": "신동 테슬라 개조 논란",
@@ -518,12 +557,6 @@
     "hitKeyword": "굿파트너2 이혼 전략",
     "hitAt": "2026-12-10T12:30:00+09:00",
     "leadMin": 173
-   },
-   {
-    "keyword": "제네시스 더 뉴 G90 디자인 공개",
-    "hitKeyword": "더 뉴 G90 디자인 공개",
-    "hitAt": "2026-12-10T12:30:00+09:00",
-    "leadMin": 112
    }
   ]
  }
