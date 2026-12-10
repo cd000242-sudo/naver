@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T11:21:39.099Z",
+ "builtAt": "2026-12-10T11:31:43.664Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 83,
-   "recent20": 49,
-   "press": 46,
-   "firstArticleAt": "2026-12-10T10:53:00.000Z",
-   "exclusive": true,
+   "articles90": 82,
+   "recent20": 34,
+   "press": 47,
+   "firstArticleAt": "2026-12-10T10:56:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌정사 첫 대법원장 탄핵심판…헌재 심리 절차와 쟁점은",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-10T11:20:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892899"
+     "title": "서영교 법사위원장, 헌재에 탄핵소추의결서 제출…탄핵심판 절차 시작",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T11:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691691?sid=100"
     },
     {
-     "title": "조희대 탄핵소추안 가결에 범여권 일제히 '환영'",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-10T11:20:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457553"
-    },
-    {
-     "title": "조희대, 6가지 탄핵사유 조목조목 반박…'기각 결정 받겠다' 의지",
+     "title": "외신, '조희대 탄핵소추' 주목…\"韓 삼권분립 시험대\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-10T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339114?sid=102"
+     "publishedAt": "2026-12-10T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339117?sid=104"
+    },
+    {
+     "title": "국민의힘, 탄핵안 처리에 \"사법부 숨통 끊어...대통령 재판 재개해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445108?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-10T09:54:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-10T10:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"손만 스쳐도 악!\" 끔찍한 고통‥'락스 주사' 이유 물었더니",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-10T11:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541355?sid=102"
+    },
     {
      "title": "주사액에 락스 몰래 넣은 방사선사…울먹이며 “죄송”",
      "press": "munhwa.com",
@@ -65,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T11:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935072?sid=102"
-    },
-    {
-     "title": "환자 주사액에 락스·주방세제 섞은 30대 방사선사 구속",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-10T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136138?sid=102"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-10T09:57:00.000Z",
+   "firstArticleAt": "2026-12-10T10:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,7 +113,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 4,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-10T10:08:00.000Z",
    "exclusive": false,
@@ -147,10 +147,16 @@
    "articles90": 8,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-10T09:55:00.000Z",
+   "firstArticleAt": "2026-12-10T10:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[조희대 탄핵] 헌정사 첫 사법수장 직무정지, 천대엽 권한대행 체제 돌...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-10T11:23:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750483"
+    },
     {
      "title": "대법원장 공백에 전원합의체 선고 힘들듯…대행은 천대엽 대법관",
      "press": "donga.com",
@@ -162,12 +168,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-10T10:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541346?sid=102"
-    },
-    {
-     "title": "[속보]조희대 탄핵심판 사건번호 '2026헌나1'…천대엽 대행",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T10:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000524999?sid=102"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T09:54:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LG계열사 해킹 사고에 과기부 민관합동조사 착수",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-10T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691690?sid=105"
+    },
+    {
+     "title": "정부, 'LG 계열사 해킹' 민관합동조사단 구성",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-10T11:24:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434466"
+    },
     {
      "title": "LG CNS·LG전자·LG에너지솔루션 해킹 파문…정부, 합동조사단 출범",
      "press": "jemin.com",
      "publishedAt": "2026-12-10T10:48:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851153"
-    },
-    {
-     "title": "정부, LG 계열사 해킹 조사 착수...민관합동조사단 구성",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T10:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445086?sid=101"
-    },
-    {
-     "title": "정부, LG 계열사 3곳 해킹 ‘중대사고’ 판단…민관조사단 구성, 본격 조...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488295?sid=101"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-10T10:12:00.000Z",
    "exclusive": false,
@@ -240,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-10T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수능 부정행위땐 10년간 응시 제한…통신기기 단순 소지도 1년간 제한",
+     "press": "donga.com",
+     "publishedAt": "2026-12-10T11:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003768887?sid=102"
+    },
     {
      "title": "'수능 부정행위 시 10년 응시 제한' 법안 국회 통과",
      "press": "ytn.co.kr",
@@ -258,12 +264,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-10T10:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005776366?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이용철 청주교도소 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T10:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용철 법무부 장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-10T11:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339118?sid=102"
     },
     {
-     "title": "‘수능 부정행위시 10년간 응시 제한’ 국회 본회의 통과",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-10T10:32:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240288"
+     "title": "이용철 법무장관 취임 후 첫 교정시설 방문…청주교도소서 과밀수용 실...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-10T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182199?sid=102"
+    },
+    {
+     "title": "[동정] 이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-10T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016492790?sid=102"
     }
    ]
   },
@@ -300,44 +332,12 @@
    ]
   },
   {
-   "keyword": "10억",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T10:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이태복 성남시체육회장 후보 등록…후원금 10억 원 조성 청사진 공개",
-     "press": "cfnews.kr",
-     "publishedAt": "2026-12-10T10:58:00.000Z",
-     "link": "https://www.cfnews.kr/news/article.html?no=114152"
-    },
-    {
-     "title": "[코인 이슈 예측] 프리딕트펀(PREDICT) FDV 10억 달러 돌파 확률 26%…하...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-10T10:10:00.000Z",
-     "link": "http://coinreaders.com/277731"
-    },
-    {
-     "title": "이태복 성남시체육회장 '출사표' ... 종목단체 중심 운영 · 후원 10억 원...",
-     "press": "siminsori.com",
-     "publishedAt": "2026-12-10T10:02:00.000Z",
-     "link": "https://www.siminsori.com/news/articleView.html?idxno=402778"
-    }
-   ]
-  },
-  {
    "keyword": "서영교 법사위 접수",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-10T10:10:00.000Z",
    "exclusive": false,
@@ -360,39 +360,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-10T10:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009339031?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "박진영 배우",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T10:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 박진영, 독립유공자 후손 위해 5100만원 기부",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488309?sid=103"
-    },
-    {
-     "title": "박진영만 있나…전현무·김숙도 독립유공자 후손에 선행 [MD이슈]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T10:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132285"
-    },
-    {
-     "title": "‘100일의 거짓말’ 배우 박진영, 독립운동가 후손들에 기부금",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-10T10:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/028/0002836335"
     }
    ]
   },
@@ -434,7 +401,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-10T10:02:00.000Z",
    "exclusive": false,
@@ -459,45 +426,13 @@
      "link": "http://coinreaders.com/277730"
     }
    ]
-  },
-  {
-   "keyword": "이용철 청주교도소 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T10:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용철 법무장관 취임 후 첫 교정시설 방문…청주교도소서 과밀수용 실...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-10T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182199?sid=102"
-    },
-    {
-     "title": "[동정] 이용철 법무장관, 청주교도소 찾아 과밀수용 실태 점검",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492790?sid=102"
-    },
-    {
-     "title": "이용철 법무장관, 청주교도소 방문…과밀수용 현장점검",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453843?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1354,
-  "matched": 659,
-  "avgLeadMin": 532,
+  "flagged": 1351,
+  "matched": 657,
+  "avgLeadMin": 518,
   "recent": [
    {
     "keyword": "고발당한 한준호 민주당",
