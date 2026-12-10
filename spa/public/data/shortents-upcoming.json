@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T17:24:21.137Z",
+ "builtAt": "2026-12-10T17:34:26.124Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "미국 셧다운 임시예산",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T15:56:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T16:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-10T17:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311203?sid=104"
+    },
     {
      "title": "美 상원, 셧다운 막기 위해 하원 임시예산안 채택 추진",
      "press": "newspim.com",
@@ -33,27 +39,28 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-10T16:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935132?sid=104"
-    },
-    {
-     "title": "'이란 전쟁 예산 갈등' 미 의회, 셧다운 방지용 임시예산 처리 선회",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T16:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445211?sid=104"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 가결",
+   "keyword": "조희대 대법원장 탄핵 가결",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 5,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-10T15:55:00.000Z",
+   "firstArticleAt": "2026-12-10T16:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 의결 직후 민주당 참여 법조인 이탈…정지웅 변호사 경찰개...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-10T17:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045304?sid=102"
+    },
     {
      "title": "'87년 헌법' 첫 대법원장 탄핵소추...헌재, 이르면 오늘 주심 배당",
      "press": "ytn.co.kr",
@@ -65,51 +72,45 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-10T16:46:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778817"
-    },
-    {
-     "title": "청와대, 조희대 탄핵안 통과에 \"헌법기관의 고유 권한 존중\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445213?sid=100"
     }
    ]
   },
   {
-   "keyword": "이스라엘",
+   "keyword": "트럼프 무역휴전 연장",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T15:56:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T16:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 이스라엘 아이젠코트에 \"탁월한 총리 될 것\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-10T16:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016492935?sid=104"
+     "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"(종...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-10T17:24:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449067"
     },
     {
-     "title": "아이젠코트, 초정통파 손잡고 정권교체… 분열된 이스라엘은 그대로",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T16:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970751?sid=104"
+     "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…中, 대두 추가 구매 약속\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-10T16:56:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449066"
     },
     {
-     "title": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-10T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210912?sid=104"
+     "title": "트럼프 \"中과 무역 휴전 연장\"…G20 정상회담 앞두고 유화책",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-10T16:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617640?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1347,
+  "flagged": 1346,
   "matched": 656,
   "avgLeadMin": 536,
   "recent": [
