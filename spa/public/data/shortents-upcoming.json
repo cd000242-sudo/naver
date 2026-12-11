@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T11:07:16.541Z",
+ "builtAt": "2026-12-11T11:17:19.996Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T09:38:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T09:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[종합] 인천가정법원, 曺 탄핵 논의 없이 전체 회의 종료",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-11T11:12:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487080"
+    },
     {
      "title": "조희대 탄핵안 가결에…전국 법관대표 21일 임시회의",
      "press": "ajunews.com",
@@ -33,12 +39,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-11T10:52:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3456852"
-    },
-    {
-     "title": "전국법관대표, 21일 임시회의…‘조희대 탄핵’ 유감 표명할 듯",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836542?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T09:38:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가조정 검토",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T11:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789138"
+    },
     {
      "title": "13차 석유 최고가격제…리터당 60원 인하",
      "press": "obsnews.co.kr",
@@ -65,12 +71,6 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-11T11:02:00.000Z",
      "link": "https://www.viva100.com/article/20261211500732"
-    },
-    {
-     "title": "석유 최고가격 5개월 만에 내렸다…휘발유·경유·등유 60원씩 인하",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-11T10:46:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103088"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T09:40:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T09:40:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,94 +144,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 12,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T09:41:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 독립 250주년 크리스마스 트리 점등식",
+     "title": "불 밝힌 미국 독립 250주년 기념 크리스마스 트리",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379071?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379072?sid=102"
     },
     {
      "title": "미국 독립 250주년 기념 크리스마스 트리 점등",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379066?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379069?sid=102"
     },
     {
-     "title": "미국 독립 250주년 기념 트리 점등",
+     "title": "개회사 하는 미셸 스틸 주한미국대사",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379074?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조원태, 한진칼 최대주주 복귀",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T09:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조원태, 한진칼 최대주주 복귀…호반 측과 지분율 격차 0.36%",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-11T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251866?sid=101"
-    },
-    {
-     "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-11T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496146?sid=103"
-    },
-    {
-     "title": "조원태 vs 호반, 칼 최대주주 지위두고 ‘엎치락 뒤치락’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T09:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182430?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "왕즈이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T09:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"안세영 넘었는가?\" 질문에…中 왕즈이 단호했다! \"한 번 이겼을 뿐이다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T10:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002089140"
-    },
-    {
-     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T10:30:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
-    },
-    {
-     "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T09:42:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000643538"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379075?sid=102"
     }
    ]
   },
