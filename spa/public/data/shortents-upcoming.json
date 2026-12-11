@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T16:59:30.974Z",
+ "builtAt": "2026-12-11T17:09:35.226Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "미국 셧다운 임시예산안",
+   "keyword": "전현무 나 혼자 산다",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:34:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T15:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 상원, 임시예산안 표결 예정…셧다운 회피 전망",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T16:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311946?sid=104"
+     "title": "전현무, '트민남' 포기 선언...\"힘들어서 못 따라가겠다\" (나 혼자 산다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T16:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089218"
     },
     {
-     "title": "美상원, 하원 임시예산안 표결 선회…연방정부 '셧다운' 막판 회피 수순",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618055?sid=104"
+     "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T16:04:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306553"
     },
     {
-     "title": "美상원, 하원 통과한 임시예산안 표결할 듯…셧다운 방지 수순",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494990?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "류현진",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이서진, 류현진 아내 사랑에 “난 나한테 모든 걸 해주는 여자를 좋아하...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T16:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498026"
-    },
-    {
-     "title": "‘비서진’ 배지현 “류현진, 싸워도 쿨해” [TV나우]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T15:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056142"
-    },
-    {
-     "title": "배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'..\"진짜 열 받아\" [비서진...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T15:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494883"
+     "title": "\"귀여워서 안 뛸 수 없다\" 전현무, '번식장 구조견' 순무 근황 공개",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652460"
     }
    ]
   },
@@ -80,12 +48,18 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T15:31:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T16:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은♥바타, 결혼 D-day…유재석 사회·김종국 축가",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T17:00:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306551"
+    },
     {
      "title": "'오늘 (12일) 결혼' 지예은♥바타, '미공개' 웨딩화보 또 풀렸다..달달 ...",
      "press": "osen.co.kr",
@@ -97,20 +71,14 @@
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-11T16:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001411512"
-    },
-    {
-     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652454"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 592,
+  "flagged": 1322,
+  "matched": 591,
   "avgLeadMin": 508,
   "recent": [
    {
