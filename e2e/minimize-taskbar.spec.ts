@@ -20,8 +20,9 @@ test.beforeAll(async () => {
     const nodeRequire = require('node:module').createRequire(root + '/package.json');
     electron.app.setAppPath(root);
     electron.app.on('browser-window-created', (_event, win) => {
-      const state = { skips: [], hides: 0 };
+      const state = { skips: [], hides: 0, readyToShow: false };
       win.__minimizeProbe = state;
+      win.once('ready-to-show', () => { state.readyToShow = true; });
       const setSkip = win.setSkipTaskbar.bind(win);
       win.setSkipTaskbar = skip => { state.skips.push(skip); setSkip(skip); };
       const hide = win.hide.bind(win);
@@ -39,6 +40,12 @@ test.beforeAll(async () => {
   }
   page = await waitForMainWindow(app);
   await expect(page.locator('#refresh-posts-list-btn')).toHaveAttribute('data-listener-added', 'true', { timeout: 45_000 });
+  // The production ready-to-show handler calls show(). Minimizing before that
+  // first paint lets startup show() restore the window on the macOS runner.
+  await expect.poll(() => app.evaluate(({ BrowserWindow }) => {
+    const win = BrowserWindow.getAllWindows().find(w => w.webContents.getURL().includes('index.html'))!;
+    return (win as any).__minimizeProbe.readyToShow;
+  }), { timeout: 45_000 }).toBe(true);
 });
 
 test.afterEach(async ({}, testInfo) => {
@@ -56,6 +63,10 @@ for (const trigger of ['native', 'legacy-ipc'] as const) {
       (win as any).__minimizeProbe.skips = [];
       (win as any).__minimizeProbe.hides = 0;
     });
+    await expect.poll(() => app.evaluate(({ BrowserWindow }) => {
+      const win = BrowserWindow.getAllWindows().find(w => w.webContents.getURL().includes('index.html'))!;
+      return { visible: win.isVisible(), minimized: win.isMinimized() };
+    })).toEqual({ visible: true, minimized: false });
     if (trigger === 'native') {
       await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows().find(w => w.webContents.getURL().includes('index.html'))!.minimize());
     } else {

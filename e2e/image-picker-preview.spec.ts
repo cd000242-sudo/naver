@@ -11,9 +11,10 @@ test('image replacement and addition offer large previews without changing selec
   const root = path.resolve(__dirname, '..');
   const heading = '크게 확인할 소제목';
   const folder = '미리보기 테스트 이미지';
-  // Match the isolated profile's real default. Renderer startup initializes
-  // account settings asynchronously; this does not race an unrelated override.
-  const imageBase = path.join(profile.env.USERPROFILE!, 'Downloads', 'naver-blog-images');
+  // macOS resolves Electron's downloads path through the OS rather than HOME.
+  // Keep the native fallback and account-startup default inside this fixture too.
+  const downloadsPath = path.join(profile.env.USERPROFILE!, 'Downloads');
+  const imageBase = path.join(downloadsPath, 'naver-blog-images');
   const imageFolder = path.join(imageBase, folder);
   const errors: string[] = [];
   try {
@@ -24,11 +25,20 @@ test('image replacement and addition offer large previews without changing selec
     for (let index = 0; index < images.length; index += 1) {
       await fs.writeFile(path.join(imageFolder, `0${index + 1}.png`), images[index]);
     }
+    const bootstrap = path.join(profile.root, 'image-preview-main.cjs');
+    await fs.writeFile(bootstrap, `
+      const electron = require('electron');
+      const root = ${JSON.stringify(root)};
+      electron.app.setAppPath(root);
+      electron.app.setPath('downloads', ${JSON.stringify(downloadsPath)});
+      require('node:module').createRequire(root + '/package.json')(root + '/dist/main.js');
+    `, 'utf8');
     app = await electron.launch({
-      args: [path.join(root, 'dist/main.js')], cwd: root,
+      args: [bootstrap], cwd: root,
       env: { ...process.env, ...profile.env, E2E_PUBLISH_CAPTURE_FILE: path.join(profile.root, 'must-not-publish.ndjson') },
     });
     const page = await waitForMainWindow(app);
+    expect(await app.evaluate(({ app }) => app.getPath('downloads'))).toBe(downloadsPath);
     page.on('pageerror', error => errors.push(error.message));
     page.on('dialog', dialog => { void dialog.dismiss(); });
     await expect(page.locator('#refresh-posts-list-btn')).toHaveAttribute('data-listener-added', 'true', { timeout: 45_000 });
