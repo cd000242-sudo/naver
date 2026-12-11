@@ -8,11 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
+          "keyword": "웅진씽크빅 개인정보 유출",
+          "title": "웅진씽크빅 개인정보 유출",
+          "rawKeyword": "웅진씽크빅 개인정보 유출",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "웅진씽크빅 유출",
+            "개인정보유출",
+            "페이코 개인정보유출",
+            "웅진씽크빅 공부방",
+            "웅진씽크빅 고객센터",
+            "웅진씽크빅 학습지",
+            "웅진씽크빅 패드",
+            "웅진씽크빅 주가"
+          ],
+          "expansionSeed": "웅진씽크빅"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
           "keyword": "천대엽 대법원장 권한대행",
           "title": "천대엽 대법원장 권한대행",
           "rawKeyword": "천대엽 대법원장 권한대행",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "대법원장 권한대행",
@@ -27,13 +48,34 @@
           "expansionSeed": "천대엽"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "이용수 할머니 99세 생신",
+          "title": "이용수 할머니 99세 생신",
+          "rawKeyword": "이용수 할머니 99세 생신",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "이용수 할머니",
+            "할머니 생신선물",
+            "이용수축구감독",
+            "이용수칙 뜻",
+            "이용수내과",
+            "이용수기 공모전 뜻",
+            "생신 축하 문구",
+            "생신 뜻"
+          ],
+          "expansionSeed": "이용수"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "삼성 구자욱 보상 박시후 지명",
           "title": "삼성 구자욱 보상 박시후 지명",
           "rawKeyword": "삼성 구자욱 보상 박시후 지명",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "구자욱 나무위키",
@@ -48,34 +90,76 @@
           "expansionSeed": "구자욱"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "시진핑 G20 방미",
-          "title": "시진핑 G20 방미",
-          "rawKeyword": "시진핑 G20 방미",
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "강호동",
+          "title": "강호동",
+          "rawKeyword": "강호동",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 96,
           "source": "naver",
           "expansions": [
-            "시진핑 나무위키",
-            "시진핑 임기",
-            "시진핑 중국집",
-            "시진핑 짤",
-            "시진핑 자녀",
-            "시진핑 점자",
-            "김정은 시진핑",
-            "중국 시진핑"
+            "강호동 나무위키",
+            "강호동 근황",
+            "강호동 와이프",
+            "강호동 강시후",
+            "강호동 회장",
+            "대탈출 강호동 하차",
+            "대탈출 강호동",
+            "강호동 하차"
           ],
-          "expansionSeed": "시진핑"
+          "expansionSeed": "강호동"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "러시아 우크라이나 공습",
+          "title": "러시아 우크라이나 공습",
+          "rawKeyword": "러시아 우크라이나 공습",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "러시아 우크라이나",
+            "러시아 공습",
+            "우크라이나 러시아 전쟁",
+            "우크라이나 러시아",
+            "러시아케익",
+            "러시아 전쟁",
+            "러시아 대통령",
+            "러시아 전투기"
+          ],
+          "expansionSeed": "러시아"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "라붐 유정 내일 결혼",
+          "title": "라붐 유정 내일 결혼",
+          "rawKeyword": "라붐 유정 내일 결혼",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "라붐 유정",
+            "라붐웨딩홀",
+            "라붐 율희",
+            "라붐 ost",
+            "라붐 솔빈",
+            "라붐 영화",
+            "광주 라붐웨딩홀",
+            "카페라붐"
+          ],
+          "expansionSeed": "라붐"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "이스라엘 정권교체 아이젠코트 취임",
           "title": "이스라엘 정권교체 아이젠코트 취임",
           "rawKeyword": "이스라엘 정권교체 아이젠코트 취임",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "이스라엘 총리",
@@ -90,130 +174,46 @@
           "expansionSeed": "이스라엘"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "석유 최고가 60원 인하",
-          "title": "석유 최고가 60원 인하",
-          "rawKeyword": "석유 최고가 60원 인하",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "석유 최고가격제",
-            "석유가격",
-            "석유난로",
-            "흥구석유",
-            "금호석유화학",
-            "한국쉘석유",
-            "한국석유",
-            "한국석유공사"
-          ],
-          "expansionSeed": "석유"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "김수현 지뢰 부상 장병 3억 기부",
-          "title": "김수현 지뢰 부상 장병 3억 기부",
-          "rawKeyword": "김수현 지뢰 부상 장병 3억 기부",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "김수현 김새론",
-            "aaa 김수현",
-            "김수현 김지원",
-            "김수현 배우",
-            "김수현갤",
-            "김새론 김수현",
-            "김수현 사주",
-            "안효섭 김수현"
-          ],
-          "expansionSeed": "김수현"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "21일 임시회의 탄핵 유감",
-          "title": "21일 임시회의 탄핵 유감",
-          "rawKeyword": "21일 임시회의 탄핵 유감",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "임시회의뜻",
-            "12월 21일 날씨",
-            "12월 21일",
-            "음력 11월21일",
-            "음력 12월 21일",
-            "1월 21일",
-            "9월 21일",
-            "11월 21일 날씨"
-          ],
-          "expansionSeed": "임시회"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "송혜교 공유 청불 공개",
-          "title": "송혜교 공유 청불 공개",
-          "rawKeyword": "송혜교 공유 청불 공개",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "송혜교 공유",
-            "공유 송혜교",
-            "송혜교 송중기",
-            "송혜교 나무위키",
-            "송혜교 단발",
-            "송혜교 드라마",
-            "송혜교 화장품",
-            "송혜교 리즈"
-          ],
-          "expansionSeed": "송혜교"
-        },
-        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "이상민 내란 사건 생중계 결정",
-          "title": "이상민 내란 사건 생중계 결정",
-          "rawKeyword": "이상민 내란 사건 생중계 결정",
+          "keyword": "일본 홋카이도 미사일 배치",
+          "title": "일본 홋카이도 미사일 배치",
+          "rawKeyword": "일본 홋카이도 미사일 배치",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "이상민 와이프",
-            "이상민 농구선수",
-            "이상민 장관",
-            "이상민 축구",
-            "이상민 감독",
-            "이상민 나무위키",
-            "이상민 배우",
-            "이상민 가수"
+            "일본 홋카이도",
+            "일본 환율",
+            "일본 항공권",
+            "일본 날씨",
+            "일본 여행",
+            "일본 오사카",
+            "일본 지진",
+            "일본 마운자로"
           ],
-          "expansionSeed": "이상민"
+          "expansionSeed": "일본"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "박상원",
-          "title": "박상원",
-          "rawKeyword": "박상원",
+          "keyword": "천천히 강렬하게",
+          "title": "천천히 강렬하게",
+          "rawKeyword": "천천히 강렬하게",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "한화 박상원",
-            "박상원 fa",
-            "박상원 배우",
-            "박상원 한화",
-            "박상원 나무위키",
-            "kt 박상원",
-            "박상원의원",
-            "배우 박상원"
+            "천천히 강렬하게 작가",
+            "천천히 강렬하게 몇부작",
+            "천천히 강렬하게 수위",
+            "천천히 강렬하게 나무위키",
+            "천천히 강렬하게 등장인물",
+            "천천히 강렬하게 원작",
+            "천천히 강렬하게 감독",
+            "천천히 강렬하게 설현"
           ],
-          "expansionSeed": "박상원"
+          "expansionSeed": "천천히 강렬하게"
         }
       ]
     },
@@ -245,44 +245,37 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "삼성 박시후 지명",
-          "title": "삼성 박시후 지명",
-          "rawKeyword": "삼성 박시후 지명",
+          "keyword": "이용수 할머니 백수연",
+          "title": "이용수 할머니 백수연",
+          "rawKeyword": "이용수 할머니 백수연",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "ssg 박시후",
-            "박시후 나락",
-            "박시후 나무위키",
-            "박시후 틱톡",
-            "박시후 야구",
-            "박시후 ssg",
-            "박시후 야구선수",
-            "삼성전자"
+            "이용수 할머니",
+            "이용수축구감독",
+            "이용수칙 뜻",
+            "이용수내과",
+            "이용수기 공모전 뜻",
+            "백수연 뜻",
+            "백수연회 뜻",
+            "할머니의 부뚜막"
           ],
-          "expansionSeed": "박시후"
+          "expansionSeed": "이용수"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "조원태 한진칼 최대주주 탈환",
-          "title": "조원태 한진칼 최대주주 탈환",
-          "rawKeyword": "조원태 한진칼 최대주주 탈환",
+          "keyword": "아이비 시카고",
+          "title": "아이비 시카고",
+          "rawKeyword": "아이비 시카고",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "한진칼 조원태",
-            "대한항공 조원태",
-            "조원태 회장",
-            "조원태 압수수색",
-            "조원태 나무위키",
-            "한진 조원태",
-            "조원태블록딜 뜻",
-            "한진칼 주가"
+            "아이비시카고브로드웨이"
           ],
-          "expansionSeed": "조원태"
+          "expansionSeed": "아이비 시카고"
         },
         {
           "id": "daum-4",
@@ -308,44 +301,51 @@
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "김선근 아나운서",
-          "title": "김선근 아나운서",
-          "rawKeyword": "김선근 아나운서",
+          "keyword": "곽상언 조희대 탄핵 반대",
+          "title": "곽상언 조희대 탄핵 반대",
+          "rawKeyword": "곽상언 조희대 탄핵 반대",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "김선근 아나운서"
+            "조희대 탄핵 반대",
+            "조희대 탄핵",
+            "조희대 탄핵 이유",
+            "조희대 탄핵안",
+            "탄핵 반대",
+            "곽상언의원",
+            "조희대 대법원장",
+            "조희대 임기"
           ],
-          "expansionSeed": "김선근"
+          "expansionSeed": "곽상언"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "부창부수 뜻",
-          "title": "부창부수 뜻",
-          "rawKeyword": "부창부수 뜻",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "부창부수 뜻",
-            "부창부수 반대말",
-            "부창부수의뜻",
-            "부창부수 유사어",
-            "부창부수 여필종부 뜻",
-            "부창부수란",
-            "부창부수 유래",
-            "부창부수 한자 뜻"
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2회 등장인물",
+            "굿파트너 2 시간",
+            "굿파트너 2화 배우",
+            "굿파트너 2 한변",
+            "굿파트너 2화 여자"
           ],
-          "expansionSeed": "부창부수"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "시국선언 뜻",
-          "title": "시국선언 뜻",
-          "rawKeyword": "시국선언 뜻",
+          "keyword": "시국선언",
+          "title": "시국선언",
+          "rawKeyword": "시국선언",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
@@ -362,65 +362,58 @@
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "네타냐후 총리 실각",
-          "title": "네타냐후 총리 실각",
-          "rawKeyword": "네타냐후 총리 실각",
+          "keyword": "한준호 사과",
+          "title": "한준호 사과",
+          "rawKeyword": "한준호 사과",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "네타냐후 실각",
-            "네타냐후 재판",
-            "이스라엘 네타냐후",
-            "네타냐후 임기",
-            "베냐민 네타냐후",
-            "네타냐후선거결과",
-            "트럼프 네타냐후",
-            "네타냐후 대통령"
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호 아나운서",
+            "한준호의원",
+            "한준호 학력",
+            "한준호 프로필",
+            "한준호 국회의원",
+            "한준호 연세대"
           ],
-          "expansionSeed": "네타냐후"
+          "expansionSeed": "한준호"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "김형연 조희대 탄핵 토론",
-          "title": "김형연 조희대 탄핵 토론",
-          "rawKeyword": "김형연 조희대 탄핵 토론",
+          "keyword": "김선근 아나운서",
+          "title": "김선근 아나운서",
+          "rawKeyword": "김선근 아나운서",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "조희대 탄핵",
-            "조희대 탄핵 이유",
-            "조희대 탄핵안",
-            "한동훈 김형연",
-            "김형연 의원",
-            "조희대 대법원장",
-            "조희대 임기",
-            "조희대고향"
+            "김선근 아나운서"
           ],
-          "expansionSeed": "김형연"
+          "expansionSeed": "김선근"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "안세영 파이널스 탈락",
-          "title": "안세영 파이널스 탈락",
-          "rawKeyword": "안세영 파이널스 탈락",
+          "keyword": "문성고등학교",
+          "title": "문성고등학교",
+          "rawKeyword": "문성고등학교",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "배드민턴 안세영",
-            "안세영 경기일정",
-            "안세영 패배",
-            "안세영 나무위키",
-            "안세영 연승",
-            "안세영 연봉",
-            "안세영 고향",
-            "안세영 냉부"
+            "강릉문성고등학교",
+            "창원문성고등학교",
+            "광주 문성고등학교",
+            "문성고등학교 교복",
+            "문성고등학교 길찾기",
+            "문성고등학교 기숙사",
+            "문성고등학교 졸업식",
+            "문성고등학교 축구부"
           ],
-          "expansionSeed": "안세영"
+          "expansionSeed": "문성고등학교"
         }
       ]
     },
@@ -431,11 +424,53 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "이용수 할머니 백수연",
+          "title": "이용수 할머니 백수연",
+          "rawKeyword": "이용수 할머니 백수연",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "이용수 할머니",
+            "이용수축구감독",
+            "이용수칙 뜻",
+            "이용수내과",
+            "이용수기 공모전 뜻",
+            "백수연 뜻",
+            "백수연회 뜻",
+            "할머니의 부뚜막"
+          ],
+          "expansionSeed": "이용수"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "삼성 박시후 지명",
+          "title": "삼성 박시후 지명",
+          "rawKeyword": "삼성 박시후 지명",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "ssg 박시후",
+            "박시후 나락",
+            "박시후 나무위키",
+            "박시후 틱톡",
+            "박시후 야구",
+            "박시후 ssg",
+            "박시후 야구선수",
+            "삼성전자"
+          ],
+          "expansionSeed": "박시후"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
           "keyword": "천천히 강렬하게",
           "title": "천천히 강렬하게",
           "rawKeyword": "천천히 강렬하게",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 98,
           "source": "nate",
           "expansions": [
             "천천히 강렬하게 작가",
@@ -450,82 +485,46 @@
           "expansionSeed": "천천히 강렬하게"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "21일 소집 유감",
-          "title": "21일 소집 유감",
-          "rawKeyword": "21일 소집 유감",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "12월 21일 날씨",
-            "12월 21일",
-            "음력 11월21일",
-            "음력 12월 21일",
-            "1월 21일",
-            "9월 21일",
-            "11월 21일 날씨",
-            "12월 21일 음력"
-          ],
-          "expansionSeed": "21일"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "조원태 한진칼 최대주주",
-          "title": "조원태 한진칼 최대주주",
-          "rawKeyword": "조원태 한진칼 최대주주",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "한진칼 조원태",
-            "대한항공 조원태",
-            "조원태 회장",
-            "조원태 압수수색",
-            "조원태 나무위키",
-            "한진 조원태",
-            "조원태블록딜 뜻",
-            "한진칼 주가"
-          ],
-          "expansionSeed": "조원태"
-        },
-        {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "조별리그 경기 나선",
-          "title": "조별리그 경기 나선",
-          "rawKeyword": "조별리그 경기 나선",
+          "keyword": "주진모 민혜연 성별은",
+          "title": "주진모 민혜연 성별은",
+          "rawKeyword": "주진모 민혜연 성별은",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "조별리그 경기방법",
-            "챔스 조별리그",
-            "2026 월드컵 조별리그",
-            "u17 월드컵 조별리그",
-            "조별리그 순위",
-            "조별리그 뜻",
-            "조별리그2위 우승",
-            "나선욱"
+            "민혜연 주진모",
+            "주진모 와이프",
+            "주진모 장동건",
+            "주진모 리즈",
+            "주진모 근황",
+            "주진모 박시연",
+            "주진모 사랑",
+            "주진모 영화"
           ],
-          "expansionSeed": "조별리그"
+          "expansionSeed": "주진모"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "미국 크리스마스 트리",
-          "title": "미국 크리스마스 트리",
-          "rawKeyword": "미국 크리스마스 트리",
+          "keyword": "10대 다리 20대",
+          "title": "10대 다리 20대",
+          "rawKeyword": "10대 다리 20대",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "미국 크리스마스트리 나무",
-            "미국 크리스마스트리 설치 기간"
+            "10대 여성 다리",
+            "10대 다리",
+            "성북구 10대 살인",
+            "10대가 10대에게",
+            "애플 10대 할인",
+            "10대 여성",
+            "10대향수",
+            "구로 10대"
           ],
-          "expansionSeed": "미국 크리스마스 트리"
+          "expansionSeed": "10대"
         }
       ]
     },
@@ -2035,11 +2034,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+          "title": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+          "rawKeyword": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+          "description": "스타뉴스 최신 기사 · 전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121120121285039",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "미담 뜻",
+            "미담헤어",
+            "제주미담",
+            "대구 미담식",
+            "담다미담",
+            "미담휴",
+            "미담식",
+            "아역배우"
+          ],
+          "expansionSeed": "전도연",
+          "ago": "28분 전",
+          "agoMinutes": 28,
+          "publishedLabel": "2026-12-11T11:39:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121120121285039_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담 최신 이슈와 핵심 내용 정리",
+              "home": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담, 전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담 관련 확인할 점",
+              "topic": "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121120121285039",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121120121285039_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "전도연, 아역 배우에 롱패딩까지 사서 입혔다..\"마음도 최고\" 母가 공개한 미담"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T12:09:31.755Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+          "title": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+          "rawKeyword": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+          "description": "스타뉴스 최신 기사 · 이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121119441379117",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "죽진않잖아",
+            "죽진결 뜻",
+            "발렌타인 30년산",
+            "30년 불멸의 닭발",
+            "히비키 30년",
+            "30년 띠",
+            "30년 전쟁",
+            "발렌타인 30년"
+          ],
+          "expansionSeed": "이혜영",
+          "ago": "56분 전",
+          "agoMinutes": 56,
+          "publishedLabel": "2026-12-11T11:10:56.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121119441379117_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\", 이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\" 관련 확인할 점",
+              "topic": "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121119441379117",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121119441379117_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이혜영, 30년 모은 희귀 명품백 줄줄이..\"다 팔면 굶어 죽진 않을 것\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T12:09:31.755Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "'라붐 출신' 김유정, 내일(12일) 결혼..♥금융인 예비남편 얼굴 공개",
           "title": "'라붐 출신' 김유정, 내일(12일) 결혼..♥금융인 예비남편 얼굴 공개",
           "rawKeyword": "'라붐 출신' 김유정, 내일(12일) 결혼..♥금융인 예비남편 얼굴 공개",
           "description": "스타뉴스 최신 기사 · '라붐 출신' 김유정, 내일(12일) 결혼..♥금융인 예비남편 얼굴 공개",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121119294654129",
           "sourceLabel": "스타뉴스",
@@ -2054,8 +2169,8 @@
             "김유정 작가"
           ],
           "expansionSeed": "김유정",
-          "ago": "3분 전",
-          "agoMinutes": 3,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T11:04:47.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121119294654129_1.jpg",
           "insight": {
@@ -2087,17 +2202,17 @@
               "'라붐 출신' 김유정, 내일(12일) 결혼..♥금융인 예비남편 얼굴 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "\"연말에 딱\" 홀리데이 룩 뽐낸 트와이스 정연..글로벌 팬심 홀린 비주얼",
           "title": "\"연말에 딱\" 홀리데이 룩 뽐낸 트와이스 정연..글로벌 팬심 홀린 비주얼",
           "rawKeyword": "\"연말에 딱\" 홀리데이 룩 뽐낸 트와이스 정연..글로벌 팬심 홀린 비주얼",
           "description": "스타뉴스 최신 기사 · \"연말에 딱\" 홀리데이 룩 뽐낸 트와이스 정연..글로벌 팬심 홀린 비주얼",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118090348697",
           "sourceLabel": "스타뉴스",
@@ -2112,8 +2227,8 @@
             "지조비주얼"
           ],
           "expansionSeed": "연말",
-          "ago": "11분 전",
-          "agoMinutes": 11,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:56:04.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118090348697_1.jpg",
           "insight": {
@@ -2145,17 +2260,17 @@
               "\"연말에 딱\" 홀리데이 룩 뽐낸 트와이스 정연..글로벌 팬심 홀린 비주얼"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "몬스타엑스 주헌, 근황 컷 공개..무대 밖 장꾸 케미부터 수트 핏까지",
           "title": "몬스타엑스 주헌, 근황 컷 공개..무대 밖 장꾸 케미부터 수트 핏까지",
           "rawKeyword": "몬스타엑스 주헌, 근황 컷 공개..무대 밖 장꾸 케미부터 수트 핏까지",
           "description": "스타뉴스 최신 기사 · 몬스타엑스 주헌, 근황 컷 공개..무대 밖 장꾸 케미부터 수트 핏까지",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118082020676",
           "sourceLabel": "스타뉴스",
@@ -2170,8 +2285,8 @@
             "몬스타엑스 주헌 영어"
           ],
           "expansionSeed": "몬스타엑스",
-          "ago": "20분 전",
-          "agoMinutes": 20,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:47:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118082020676_1.jpg",
           "insight": {
@@ -2203,17 +2318,17 @@
               "몬스타엑스 주헌, 근황 컷 공개..무대 밖 장꾸 케미부터 수트 핏까지"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "결혼 7년만 임신..주진모♥민혜연, 성별 최초 공개 \"아들맘 상이라고요?\"",
           "title": "결혼 7년만 임신..주진모♥민혜연, 성별 최초 공개 \"아들맘 상이라고요?\"",
           "rawKeyword": "결혼 7년만 임신..주진모♥민혜연, 성별 최초 공개 \"아들맘 상이라고요?\"",
           "description": "스타뉴스 최신 기사 · 결혼 7년만 임신..주진모♥민혜연, 성별 최초 공개 \"아들맘 상이라고요?\"",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118563517980",
           "sourceLabel": "스타뉴스",
@@ -2228,8 +2343,8 @@
             "아기 성별 주수"
           ],
           "expansionSeed": "결혼",
-          "ago": "24분 전",
-          "agoMinutes": 24,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:43:44.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118563517980_1.jpg",
           "insight": {
@@ -2261,17 +2376,17 @@
               "결혼 7년만 임신..주진모♥민혜연, 성별 최초 공개 \"아들맘 상이라고요?\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "51세 한고은, 한약 부작용 어쩌나..\"2kg 증량, 돌아서면 배고파\"",
           "title": "51세 한고은, 한약 부작용 어쩌나..\"2kg 증량, 돌아서면 배고파\"",
           "rawKeyword": "51세 한고은, 한약 부작용 어쩌나..\"2kg 증량, 돌아서면 배고파\"",
           "description": "스타뉴스 최신 기사 · 51세 한고은, 한약 부작용 어쩌나..\"2kg 증량, 돌아서면 배고파\"",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121119225987717",
           "sourceLabel": "스타뉴스",
@@ -2286,8 +2401,8 @@
             "한약 가격"
           ],
           "expansionSeed": "배고파",
-          "ago": "25분 전",
-          "agoMinutes": 25,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:42:09.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121119225987717_1.jpg",
           "insight": {
@@ -2319,17 +2434,17 @@
               "51세 한고은, 한약 부작용 어쩌나..\"2kg 증량, 돌아서면 배고파\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "\"병문안에 샴푸까지\" 황광희, 병원 화장실서 뭐하나 봤더니..뜻밖의 미담",
           "title": "\"병문안에 샴푸까지\" 황광희, 병원 화장실서 뭐하나 봤더니..뜻밖의 미담",
           "rawKeyword": "\"병문안에 샴푸까지\" 황광희, 병원 화장실서 뭐하나 봤더니..뜻밖의 미담",
           "description": "스타뉴스 최신 기사 · \"병문안에 샴푸까지\" 황광희, 병원 화장실서 뭐하나 봤더니..뜻밖의 미담",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118580272777",
           "sourceLabel": "스타뉴스",
@@ -2344,8 +2459,8 @@
             "황광희 나무위키"
           ],
           "expansionSeed": "황광희",
-          "ago": "46분 전",
-          "agoMinutes": 46,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:21:19.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118580272777_1.jpg",
           "insight": {
@@ -2377,17 +2492,17 @@
               "\"병문안에 샴푸까지\" 황광희, 병원 화장실서 뭐하나 봤더니..뜻밖의 미담"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "김준수·최예나, '사쿠란보' 듀엣으로 뭉쳤다..\"강나미 없는 강나미 보이스\" 화제",
           "title": "김준수·최예나, '사쿠란보' 듀엣으로 뭉쳤다..\"강나미 없는 강나미 보이스\" 화제",
           "rawKeyword": "김준수·최예나, '사쿠란보' 듀엣으로 뭉쳤다..\"강나미 없는 강나미 보이스\" 화제",
           "description": "스타뉴스 최신 기사 · 김준수·최예나, '사쿠란보' 듀엣으로 뭉쳤다..\"강나미 없는 강나미 보이스\" 화제",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118180658875",
           "sourceLabel": "스타뉴스",
@@ -2402,8 +2517,8 @@
             "사쿠란보 원곡"
           ],
           "expansionSeed": "강나미",
-          "ago": "52분 전",
-          "agoMinutes": 52,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T10:15:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118180658875_1.jpg",
           "insight": {
@@ -2435,17 +2550,17 @@
               "김준수·최예나, '사쿠란보' 듀엣으로 뭉쳤다..\"강나미 없는 강나미 보이스\" 화제"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T11:09:07.336Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "\"호텔 객실까지 전화\"..'70만 유튜버' 젼언니, 해외여행 중 소름 돋는 피해",
           "title": "\"호텔 객실까지 전화\"..'70만 유튜버' 젼언니, 해외여행 중 소름 돋는 피해",
           "rawKeyword": "\"호텔 객실까지 전화\"..'70만 유튜버' 젼언니, 해외여행 중 소름 돋는 피해",
           "description": "스타뉴스 최신 기사 · \"호텔 객실까지 전화\"..'70만 유튜버' 젼언니, 해외여행 중 소름 돋는 피해",
-          "priority": 93,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118350351117",
           "sourceLabel": "스타뉴스",
@@ -2460,8 +2575,8 @@
             "제주도 우박 피해"
           ],
           "expansionSeed": "유튜버",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-11T09:55:20.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118350351117_1.jpg",
           "insight": {
@@ -2493,127 +2608,11 @@
               "\"호텔 객실까지 전화\"..'70만 유튜버' 젼언니, 해외여행 중 소름 돋는 피해"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T10:09:15.091Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-          "title": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-          "rawKeyword": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-          "description": "스타뉴스 최신 기사 · \"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118010230915",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "고민중독",
-            "고민중독 가사",
-            "qwer 고민중독",
-            "고민중독 tj",
-            "고민중독 노래",
-            "고민중독 노래방",
-            "고민 중 띄어쓰기",
-            "고민중독 곡 정보"
-          ],
-          "expansionSeed": "고민중",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-11T09:49:14.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118010230915_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합 최신 이슈와 핵심 내용 정리",
-              "home": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합, \"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합 관련 확인할 점",
-              "topic": "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121118010230915",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118010230915_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"화음 고민중\" 김준수, 최예나와 '사쿠란보' 듀엣 성사..설레는 음색 조합"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T10:09:15.091Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-          "title": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-          "rawKeyword": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-          "description": "스타뉴스 최신 기사 · \"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121118191674072",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "일침 뜻",
-            "일침춘화",
-            "일침한의원",
-            "근처 주차장",
-            "공영주차장",
-            "김해공항 주차장",
-            "인천공항 주차장",
-            "청주공항 주차장"
-          ],
-          "expansionSeed": "주차장",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-11T09:32:30.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118191674072_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침 최신 이슈와 핵심 내용 정리",
-              "home": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침, \"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침 관련 확인할 점",
-              "topic": "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121118191674072",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121118191674072_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"집 가서 씻어\"..갓세븐 잭슨, 주차장까지 찾아온 男 사생팬에 일침"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T10:09:15.091Z"
+            "collectedAt": "2026-12-11T12:09:31.755Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-11T11:11:08.662Z"
+  "updatedAt": "2026-12-11T12:11:39.612Z"
 }
