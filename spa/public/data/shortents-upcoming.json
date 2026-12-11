@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T15:18:50.664Z",
+ "builtAt": "2026-12-11T15:28:55.104Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "류현진 비서진 배지현",
+   "keyword": "류현진",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-11T14:23:00.000Z",
    "exclusive": false,
@@ -43,44 +43,12 @@
    ]
   },
   {
-   "keyword": "중국산 부품 세탁",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T13:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "그리어 美무역대표 “한국, ‘中 부품 세탁’…美 기업에 피해 줘”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571972?sid=104"
-    },
-    {
-     "title": "\"한국 車, 中부품 세탁해 美서 돈 벌어\"… 美무역대표 '표적 관세' 정조...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618050?sid=101"
-    },
-    {
-     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "키이우 차량 폭발",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-11T14:00:00.000Z",
    "exclusive": false,
@@ -103,38 +71,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-11T14:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165633?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "구속",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T14:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 황정민 스토킹 여성, 구속에 징역형 실형 위기까지 간 까닭은…",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379142"
-    },
-    {
-     "title": "10대 여성 다리 아래로 던진 20대男 구속…피해자 위중한데 \"장난이었다...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063789?sid=102"
-    },
-    {
-     "title": "서울 구로구서 10대 여성 교량 아래로 던진 20대 구속…살인미수 혐의",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T14:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851316"
     }
    ]
   },
@@ -172,34 +108,66 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "구속",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T13:50:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T14:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 지승현, 김소은 외도 용서하고 재결합 [종합]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089208"
+     "title": "배우 황정민 스토킹 여성, 구속에 징역형 실형 위기까지 간 까닭은…",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379142"
     },
     {
-     "title": "‘굿파트너2’ 지승현, ‘불륜남’ 이어 ‘허수애비’ 등극…친딸 버리...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T14:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154582"
+     "title": "10대 여성 다리 아래로 던진 20대男 구속…피해자 위중한데 \"장난이었다...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063789?sid=102"
     },
     {
-     "title": "'굿파트너2' 김소은, 지승현 찾아 무릎 꿇었다...\"한 번만 봐줘\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T14:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089197"
+     "title": "서울 구로구서 10대 여성 교량 아래로 던진 20대 구속…살인미수 혐의",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T14:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851316"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "尹탄핵엔 응원봉, 曺탄핵엔 대자보…달라진 청년 민심, 왜?",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144207?sid=100"
+    },
+    {
+     "title": "[주간政談<상>] 한준호 거짓말 논란…\"어떤 기사 나올지 감도 안 왔다\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561044?sid=100"
+    },
+    {
+     "title": "李 지지율 ‘취임 후 최저’ 35%… 曺 탄핵·한준호 겹악재",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890755?sid=100"
     }
    ]
   },
@@ -209,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T14:10:00.000Z",
    "exclusive": false,
@@ -236,34 +204,34 @@
    ]
   },
   {
-   "keyword": "지예은 청첩장 모임",
+   "keyword": "굿파트너 2",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T13:56:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-11T14:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "방탄소년단(BTS) 진, 지예은♥바타 결혼식 불참한다 ('나 혼자 산다')",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498022"
+     "title": "'굿파트너2' 지승현, 김소은 외도 용서하고 재결합 [종합]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089208"
     },
     {
-     "title": "기안84, ‘예비 신부’ 지예은 저격에 각성…김신영 “순간 다 긁혔다”...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-11T14:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330960"
+     "title": "‘굿파트너2’ 지승현, ‘불륜남’ 이어 ‘허수애비’ 등극…친딸 버리...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T14:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154582"
     },
     {
-     "title": "'나 혼자 산다' 기안84, 훠궈 맛집서 지예은 결혼식 청첩장 모임",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T13:56:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306542"
+     "title": "'굿파트너2' 김소은, 지승현 찾아 무릎 꿇었다...\"한 번만 봐줘\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T14:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089197"
     }
    ]
   }
